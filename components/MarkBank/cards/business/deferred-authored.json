@@ -75,7 +75,8 @@
               "text": "CAT Capital Acquisition Tax"
             }
           ],
-          "lifted": "slice"
+          "lifted": "slice",
+          "presentation": "reference"
         }
       }
     },
@@ -484,7 +485,8 @@
               "text": "E =€240,000"
             }
           ],
-          "lifted": "slice"
+          "lifted": "slice",
+          "presentation": "reference"
         }
       }
     },
@@ -735,7 +737,8 @@
               "text": "5. The chain of command involves people working alongside each other in specific departments. FALSE"
             }
           ],
-          "lifted": "slice"
+          "lifted": "slice",
+          "presentation": "reference"
         }
       }
     },
@@ -827,34 +830,21 @@
           "items": [
             {
               "id": "e1",
-              "text": "Desk (Secondary) Research",
+              "text": "Desk (Secondary) Research involves gathering and reviewing existing information that has already been collected by others, It consists of looking through reports, files and the internet, and is carried out sitting at a computer or desk.",
               "detail": [
-                "involves gathering and reviewing existing information that has already been collected by others, It consists of looking through reports, files and the internet, and is carried out sitting at a computer or desk."
+                "Example: Government Publications: Government departments provide useful information to businesses about markets, both at home and abroad, e.g. the census from the Central Statistics Office (CSO)."
               ]
             },
             {
               "id": "e2",
-              "text": "Example: Government Publications:",
+              "text": "Field (Primary) Research involves gathering first-hand information from the marketplace. Researchers go into the marketplace (field) and find out information by making direct contact with potential customers.",
               "detail": [
-                "Government departments provide useful information to businesses about markets, both at home and abroad, e.g. the census from the Central Statistics Office (CSO)."
-              ]
-            },
-            {
-              "id": "e3",
-              "text": "Field (Primary) Research",
-              "detail": [
-                "involves gathering first-hand information from the marketplace. Researchers go into the marketplace (field) and find out information by making direct contact with potential customers."
-              ]
-            },
-            {
-              "id": "e4",
-              "text": "Example: Surveys:",
-              "detail": [
-                "Market researchers conduct an interview with consumers or potential consumers. These surveys can take place face-to-face, by telephone or online."
+                "Example: Surveys: Market researchers conduct an interview with consumers or potential consumers. These surveys can take place face-to-face, by telephone or online."
               ]
             }
           ],
-          "lifted": "slice"
+          "lifted": "slice",
+          "presentation": "reference"
         }
       }
     },
@@ -933,7 +923,8 @@
               "text": "5 — F"
             }
           ],
-          "lifted": "slice"
+          "lifted": "slice",
+          "presentation": "reference"
         }
       }
     },
@@ -1052,7 +1043,8 @@
               ]
             }
           ],
-          "lifted": "slice"
+          "lifted": "slice",
+          "presentation": "reference"
         }
       }
     },
@@ -1792,7 +1784,8 @@
               ]
             }
           ],
-          "lifted": "slice"
+          "lifted": "slice",
+          "lastPage": 11
         }
       }
     },
@@ -2223,7 +2216,8 @@
               ]
             }
           ],
-          "lifted": "slice"
+          "lifted": "slice",
+          "lastPage": 14
         }
       }
     },
@@ -2376,7 +2370,8 @@
               ]
             }
           ],
-          "lifted": "slice"
+          "lifted": "slice",
+          "lastPage": 17
         }
       }
     },
@@ -2784,7 +2779,7 @@
       "sourceLabel": "QUESTION PAPER",
       "sourceTitle": "2022 Business deferred · Section 3 Question 1",
       "questionRef": "2022 HL Section 3 Q1(C) — Deferred sitting",
-      "questionText": "Conflict between entrepreneurs, suppliers, employees and customers affects operations and can contribute to business failures.\n\nEvaluate the role of the Data Protection Commissioner (DPC) in protecting an individual’s personal data under the terms of the General Data Protection Regulation (GDPR) 2018.",
+      "questionText": "Evaluate the role of the Data Protection Commissioner (DPC) in protecting an individual’s personal data under the terms of the General Data Protection Regulation (GDPR) 2018.",
       "totalMarks": 20,
       "topicId": "business-2-12",
       "conceptId": "data-protection-commission-role",
@@ -3403,85 +3398,30 @@
           "items": [
             {
               "id": "e1",
-              "text": "Advantages"
+              "text": "Advantages",
+              "detail": [
+                "Partnerships have access to greater amounts of capital as up to twenty partners can bring financial resources to the business.",
+                "Partnerships have access to different skill sets as new partners may bring new skill sets and expertise to the business e.g. IT or marketing skills.",
+                "Partnership can lead to more effective decision making as the decision making process is shared eliciting different points of view and opinions from a range of talented people.",
+                "Ability to achieve economies of scale.",
+                "Financial information can remain confidential."
+              ]
             },
             {
               "id": "e2",
-              "text": "Partnerships have access to greater amounts of capital",
+              "text": "Disadvantages",
               "detail": [
-                "as up to twenty partners can bring financial resources to the business."
-              ]
-            },
-            {
-              "id": "e3",
-              "text": "Partnerships have access to different skill sets",
-              "detail": [
-                "as new partners may bring new skill sets and expertise to the business e.g. IT or marketing skills."
-              ]
-            },
-            {
-              "id": "e4",
-              "text": "Partnership can lead to more effective decision making",
-              "detail": [
-                "as the decision making process is shared eliciting different points of view and opinions from a range of talented people."
-              ]
-            },
-            {
-              "id": "e5",
-              "text": "Ability to achieve economies of scale."
-            },
-            {
-              "id": "e6",
-              "text": "Financial information can remain confidential."
-            },
-            {
-              "id": "e7",
-              "text": "Disadvantages"
-            },
-            {
-              "id": "e8",
-              "text": "Partners in the main have unlimited liability.",
-              "detail": [
-                "This means that they are responsible for the debts of the business if it goes bankrupt and may have to forfeit their personal assets in order to pay business debts"
-              ]
-            },
-            {
-              "id": "e9",
-              "text": "The partners are jointly and severally liable",
-              "detail": [
-                "for the debts of the business which means that they have a collective responsibility for each other’s debts and their personal assets can be used to clear the debts of their partners."
-              ]
-            },
-            {
-              "id": "e10",
-              "text": "Shared decision making could lead to differences of opinion",
-              "detail": [
-                ", disagreements, arguments between the partners, and lost opportunities. This could at best lead to delayed decision making or at worse lead to the dissolution of the artnership."
-              ]
-            },
-            {
-              "id": "e11",
-              "text": "The profits of the business have to be shared",
-              "detail": [
-                "according to the ratio set out in the deed of partnership."
-              ]
-            },
-            {
-              "id": "e12",
-              "text": "Not a separate legal entity",
-              "detail": [
-                "therefore partners and not the business can be sued in law."
-              ]
-            },
-            {
-              "id": "e13",
-              "text": "If one partner dies or resigns",
-              "detail": [
-                "the partnership must be dissolved."
+                "Partners in the main have unlimited liability. This means that they are responsible for the debts of the business if it goes bankrupt and may have to forfeit their personal assets in order to pay business debts",
+                "The partners are jointly and severally liable for the debts of the business which means that they have a collective responsibility for each other’s debts and their personal assets can be used to clear the debts of their partners.",
+                "Shared decision making could lead to differences of opinion , disagreements, arguments between the partners, and lost opportunities. This could at best lead to delayed decision making or at worse lead to the dissolution of the artnership.",
+                "The profits of the business have to be shared according to the ratio set out in the deed of partnership.",
+                "Not a separate legal entity therefore partners and not the business can be sued in law.",
+                "If one partner dies or resigns the partnership must be dissolved."
               ]
             }
           ],
-          "lifted": "slice"
+          "lifted": "slice",
+          "presentation": "reference"
         }
       }
     },
@@ -3647,7 +3587,7 @@
       "sourceLabel": "QUESTION PAPER",
       "sourceTitle": "2022 Business deferred · Section 3 Question 3",
       "questionRef": "2022 HL Section 3 Q3(B) — Deferred sitting",
-      "questionText": "Enterprise Ireland’s key priority for 2021 is to continue to develop its people and organisation to respond to the rapidly changing external environment, driven by external shocks and structural changes; for example, Brexit, COVID-19, digitalisation and climate change.\nAdapted from Enterprise Ireland’s Strategic Priorities 2021\n\nA business must choose the most appropriate channel of distribution to reach the largest number of consumers.\nOutline two channels of distribution which Irish businesses may consider when exporting globally.",
+      "questionText": "A business must choose the most appropriate channel of distribution to reach the largest number of consumers.\nOutline two channels of distribution which Irish businesses may consider when exporting globally.",
       "totalMarks": 20,
       "topicId": "business-6-15",
       "conceptId": "export-distribution-channels",
@@ -3931,63 +3871,27 @@
           "items": [
             {
               "id": "e1",
-              "text": "Opportunities:"
+              "text": "Opportunities:",
+              "detail": [
+                "Increased sales: Global firms have access to larger markets all over the world. This gives the the opportunity to increase their sales and profit.",
+                "Economies of Scale: As many globalised businesses buy raw materials in larger quantities, they benefit from economies of scale e.g. discounts for bulk purchases.",
+                "Marketing: A standardised global marketing campaign can increase brand awareness among consumers in global markets. The business can find it easier to expand into new markets or launch new products as consumers recognise the global brand name, e.g. Keogh’s Crisps",
+                "Spreading Risk: By operating in several global markets, the firm spreads its risk of failure. Sales in one market can compensate for falling sales in another market. This helps to reduce the likelihood of business failure."
+              ]
             },
             {
               "id": "e2",
-              "text": "Increased sales:",
+              "text": "Threats:",
               "detail": [
-                "Global firms have access to larger markets all over the world. This gives the the opportunity to increase their sales and profit."
-              ]
-            },
-            {
-              "id": "e3",
-              "text": "Economies of Scale:",
-              "detail": [
-                "As many globalised businesses buy raw materials in larger quantities, they benefit from economies of scale e.g. discounts for bulk purchases."
-              ]
-            },
-            {
-              "id": "e4",
-              "text": "Marketing:",
-              "detail": [
-                "A standardised global marketing campaign can increase brand awareness among consumers in global markets. The business can find it easier to expand into new markets or launch new products as consumers recognise the global brand name, e.g. Keogh’s Crisps"
-              ]
-            },
-            {
-              "id": "e5",
-              "text": "Spreading Risk:",
-              "detail": [
-                "By operating in several global markets, the firm spreads its risk of failure. Sales in one market can compensate for falling sales in another market. This helps to reduce the likelihood of business failure."
-              ]
-            },
-            {
-              "id": "e6",
-              "text": "Threats:"
-            },
-            {
-              "id": "e7",
-              "text": "Local consumers:",
-              "detail": [
-                "Consumers might not purchase a standardised product, so the business must adapt the product to suit local tastes. This customisation increases business costs."
-              ]
-            },
-            {
-              "id": "e8",
-              "text": "Local Customs",
-              "detail": [
-                "The global business must be aware of local customs. Consumer attitudes and behaviours are highly influenced by culture. When a company moves into a new market, business models should be modified to reflect local preferences, customs, and habits."
-              ]
-            },
-            {
-              "id": "e9",
-              "text": "Environmental penalties:",
-              "detail": [
-                "New legislation, higher tax or financial penalties will begin to affect businesses that breach environmental standards or fail to meet sustainability targets. Corporate Social Responsibility and environmental factors must be included as factors in planning the future of a business."
+                "Local consumers: Consumers might not purchase a standardised product, so the business must adapt the product to suit local tastes. This customisation increases business costs.",
+                "Local Customs The global business must be aware of local customs. Consumer attitudes and behaviours are highly influenced by culture. When a company moves into a new market, business models should be modified to reflect local preferences, customs, and habits.",
+                "Environmental penalties: New legislation, higher tax or financial penalties will begin to affect businesses that breach environmental standards or fail to meet sustainability targets. Corporate Social Responsibility and environmental factors must be included as factors in planning the future of a business."
               ]
             }
           ],
-          "lifted": "slice"
+          "lifted": "slice",
+          "lastPage": 25,
+          "presentation": "reference"
         }
       }
     },
@@ -4151,7 +4055,8 @@
               ]
             }
           ],
-          "lifted": "slice"
+          "lifted": "slice",
+          "lastPage": 26
         }
       }
     },
@@ -4247,7 +4152,7 @@
       "sourceLabel": "QUESTION PAPER",
       "sourceTitle": "2022 Business deferred · Section 3 Question 4",
       "questionRef": "2022 HL Section 3 Q4(B) — Deferred sitting",
-      "questionText": "Workers who are unfairly dismissed are set for higher compensation awards due to the COVID-19 crisis.\nAdapted from www.independent.ie\n\nDescribe the impact trade disputes could have on any three stakeholders in a business.",
+      "questionText": "Describe the impact trade disputes could have on any three stakeholders in a business.",
       "totalMarks": 15,
       "topicId": "business-0-14",
       "conceptId": "trade-dispute-stakeholder-impacts",
@@ -4402,7 +4307,7 @@
       "sourceLabel": "QUESTION PAPER",
       "sourceTitle": "2022 Business deferred · Section 3 Question 4",
       "questionRef": "2022 HL Section 3 Q4(C)(i) — Deferred sitting",
-      "questionText": "Workers who are unfairly dismissed are set for higher compensation awards due to the COVID-19 crisis.\nAdapted from www.independent.ie\n\nOutline the rights of consumers under the Sale of Goods & Supply of Services Act 1980.",
+      "questionText": "Outline the rights of consumers under the Sale of Goods & Supply of Services Act 1980.",
       "totalMarks": 10,
       "topicId": "business-0-13",
       "conceptId": "sale-of-goods-consumer-rights",
@@ -4524,7 +4429,7 @@
       "sourceLabel": "QUESTION PAPER",
       "sourceTitle": "2022 Business deferred · Section 3 Question 4",
       "questionRef": "2022 HL Section 3 Q4(C)(ii) — Deferred sitting",
-      "questionText": "Workers who are unfairly dismissed are set for higher compensation awards due to the COVID-19 crisis.\nAdapted from www.independent.ie\n\nExplain two forms of redress available to consumers for breach of the Act.",
+      "questionText": "Sale of Goods & Supply of Services Act 1980.\n\nExplain two forms of redress available to consumers for breach of the Act.",
       "totalMarks": 10,
       "topicId": "business-0-13",
       "conceptId": "consumer-redress-forms",
@@ -5327,7 +5232,8 @@
               ]
             }
           ],
-          "lifted": "slice"
+          "lifted": "slice",
+          "lastPage": 32
         }
       }
     },
@@ -5488,7 +5394,8 @@
               ]
             }
           ],
-          "lifted": "slice"
+          "lifted": "slice",
+          "lastPage": 33
         }
       }
     },
@@ -5504,7 +5411,7 @@
       "sourceLabel": "QUESTION PAPER",
       "sourceTitle": "2022 Business deferred · Section 3 Question 6",
       "questionRef": "2022 HL Section 3 Q6(B) — Deferred sitting",
-      "questionText": "Nintendo Switch OLED: bigger, more vibrant screen Nintendo has updated its Switch Console with a new screen that is bigger and more vibrant than its predecessor. The Switch OLED Model boosts the display to seven inches. The updated Switch also increases its built-in storage, doubling it to 64GB. There is a new adjustable kickstand and its audio has also improved.\nAdapted from The Irish Times\n\nDiscuss the factors a financial institution should consider when deciding to grant a business a loan.",
+      "questionText": "Discuss the factors a financial institution should consider when deciding to grant a business a loan.",
       "totalMarks": 20,
       "topicId": "business-3-16",
       "conceptId": "loan-decision-factors",
@@ -6892,7 +6799,8 @@
               ]
             }
           ],
-          "lifted": "slice"
+          "lifted": "slice",
+          "lastPage": 39
         }
       }
     },
@@ -7345,7 +7253,7 @@
           4,
           8
         ],
-        "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
+        "markingGuideNote": "Use the official answer key and the published sequence. Each correct answer counts once.",
         "expected": {
           "page": 8,
           "items": [
@@ -7362,7 +7270,8 @@
               "text": "AOB – Any Other Business"
             }
           ],
-          "lifted": "slice"
+          "lifted": "slice",
+          "presentation": "reference"
         }
       }
     },
@@ -7482,7 +7391,7 @@
           4,
           9
         ],
-        "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
+        "markingGuideNote": "Use the official answer key and the published sequence. Each correct answer counts once.",
         "expected": {
           "page": 9,
           "items": [
@@ -7507,7 +7416,8 @@
               "text": "(v) Facilitator"
             }
           ],
-          "lifted": "slice"
+          "lifted": "slice",
+          "presentation": "reference"
         }
       }
     },
@@ -7766,7 +7676,7 @@
           4,
           9
         ],
-        "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
+        "markingGuideNote": "Use the official answer key and the published sequence. Each correct answer counts once.",
         "expected": {
           "page": 9,
           "items": [
@@ -7791,7 +7701,8 @@
               "text": "5 — F"
             }
           ],
-          "lifted": "slice"
+          "lifted": "slice",
+          "presentation": "reference"
         }
       }
     },
@@ -8198,7 +8109,7 @@
           4,
           10
         ],
-        "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
+        "markingGuideNote": "Use the official answer key and the published sequence. Each correct answer counts once.",
         "expected": {
           "page": 10,
           "items": [
@@ -8219,7 +8130,8 @@
               "text": "(iv) Strength"
             }
           ],
-          "lifted": "slice"
+          "lifted": "slice",
+          "presentation": "reference"
         }
       }
     },
@@ -8337,7 +8249,7 @@
           4,
           8
         ],
-        "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
+        "markingGuideNote": "Use the official answer key and the published sequence. Each correct answer counts once.",
         "expected": {
           "page": 8,
           "items": [
@@ -8362,7 +8274,8 @@
               "text": "(v) FALSE"
             }
           ],
-          "lifted": "slice"
+          "lifted": "slice",
+          "presentation": "reference"
         }
       },
       "additionalTopicIds": [
@@ -8636,7 +8549,7 @@
           4,
           8
         ],
-        "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
+        "markingGuideNote": "Use the official answer key and the published sequence. Each correct answer counts once.",
         "expected": {
           "page": 8,
           "items": [
@@ -8649,7 +8562,8 @@
               "text": "(ii) Increase"
             }
           ],
-          "lifted": "slice"
+          "lifted": "slice",
+          "presentation": "reference"
         }
       }
     },
@@ -8844,7 +8758,7 @@
           4,
           8
         ],
-        "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
+        "markingGuideNote": "Use the official answer key and the published sequence. Each correct answer counts once.",
         "expected": {
           "page": 8,
           "items": [
@@ -8861,7 +8775,8 @@
               "text": "(ii) Cost of Sales"
             }
           ],
-          "lifted": "slice"
+          "lifted": "slice",
+          "presentation": "reference"
         }
       }
     },
@@ -8951,20 +8866,15 @@
           "items": [
             {
               "id": "e1",
-              "text": "This is the granting of a licence",
-              "detail": [
-                "/ permission by the franchisor to the franchisee allowing the right to supply and sell its product or service. The franchisee uses the name and logo of the franchisor. The fee for the licence is expensive and a percentage of sales/royalties/profits must be paid annually. The franchisee has the benefit of renting a well-established business name and a proven idea."
-              ]
+              "text": "This is the granting of a licence / permission by the franchisor to the franchisee allowing the right to supply and sell its product or service. The franchisee uses the name and logo of the franchisor. The fee for the licence is expensive and a percentage of sales/royalties/profits must be paid annually. The franchisee has the benefit of renting a well-established business name and a proven idea."
             },
             {
               "id": "e2",
-              "text": "Example:",
-              "detail": [
-                "Supermacs, McDonalds, Costa Coffee, Starbucks, KFC."
-              ]
+              "text": "Example: Supermacs, McDonalds, Costa Coffee, Starbucks, KFC."
             }
           ],
-          "lifted": "slice"
+          "lifted": "slice",
+          "presentation": "reference"
         }
       }
     },
@@ -12410,30 +12320,22 @@
           "items": [
             {
               "id": "e1",
-              "text": "Oral/Verbal:",
-              "detail": [
-                "Meetings, training days, team bonding, Mobile phone"
-              ]
+              "text": "Oral/Verbal: Meetings, training days, team bonding, Mobile phone"
             },
             {
               "id": "e2",
-              "text": "Written:",
-              "detail": [
-                "Notice board, memo, e-mail, text message, WhatsApp"
-              ]
+              "text": "Written: Notice board, memo, e-mail, text message, WhatsApp"
             },
             {
               "id": "e3",
-              "text": "Visual:",
-              "detail": [
-                "Overhead projector, social media, charts."
-              ]
+              "text": "Visual: Overhead projector, social media, charts."
             }
           ],
           "lifted": "slice",
           "notes": [
             "Accept two types from: Verbal, Written and Visual."
-          ]
+          ],
+          "presentation": "reference"
         }
       }
     },
@@ -13470,7 +13372,7 @@
           7,
           23
         ],
-        "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
+        "markingGuideNote": "Use the official answer key and the published sequence. Each correct answer counts once.",
         "expected": {
           "page": 23,
           "items": [
@@ -13483,7 +13385,8 @@
               "text": "World Wide Web"
             }
           ],
-          "lifted": "slice"
+          "lifted": "slice",
+          "presentation": "reference"
         }
       }
     },
@@ -13901,7 +13804,8 @@
               "text": "Brian Horan Brian Horan"
             }
           ],
-          "lifted": "slice"
+          "lifted": "slice",
+          "presentation": "reference"
         }
       },
       "additionalTopicIds": [
@@ -14650,7 +14554,8 @@
               "text": "= 2:1"
             }
           ],
-          "lifted": "slice"
+          "lifted": "slice",
+          "presentation": "reference"
         }
       }
     },
@@ -14742,7 +14647,8 @@
               "text": "= 1:1"
             }
           ],
-          "lifted": "slice"
+          "lifted": "slice",
+          "presentation": "reference"
         }
       }
     },
@@ -15679,7 +15585,8 @@
               "text": "FDI Foreign Direct Investment"
             }
           ],
-          "lifted": "slice"
+          "lifted": "slice",
+          "presentation": "reference"
         }
       },
       "additionalTopicIds": [
@@ -15784,28 +15691,29 @@
           4,
           13
         ],
-        "markingGuideNote": "The official support notes give possible responses, not an exhaustive list. Other relevant answers are considered on their merits. Apply the published allocation to your answer; do not count the same point twice.",
+        "markingGuideNote": "Use the official answer key and the published sequence. Each correct answer counts once.",
         "expected": {
           "page": 13,
           "items": [
             {
               "id": "e1",
-              "text": "Insurable Interest"
+              "text": "The policy holder must benefit by the continued existence of the item and suffer financially from its loss. — Insurable Interest"
             },
             {
               "id": "e2",
-              "text": "Utmost Good Faith"
+              "text": "The insured must declare all material facts about the item they wish to insure when completing the application form. — Utmost Good Faith"
             },
             {
               "id": "e3",
-              "text": "Indemnity"
+              "text": "A policy holder cannot make a profit from insurance. — Indemnity"
             },
             {
               "id": "e4",
-              "text": "Contribution"
+              "text": "The insured cannot take out two policies for the same risk and collect from both insurers. — Contribution"
             }
           ],
-          "lifted": "slice"
+          "lifted": "slice",
+          "presentation": "reference"
         }
       }
     },
@@ -16290,7 +16198,8 @@
               "text": "5 — F"
             }
           ],
-          "lifted": "slice"
+          "lifted": "slice",
+          "presentation": "reference"
         }
       }
     },
@@ -16490,7 +16399,8 @@
               "text": "5 — True"
             }
           ],
-          "lifted": "slice"
+          "lifted": "slice",
+          "presentation": "reference"
         }
       }
     },
@@ -16615,7 +16525,7 @@
       "sourceLabel": "QUESTION PAPER",
       "sourceTitle": "2023 Business deferred · Section 1 Question 6",
       "questionRef": "2023 HL Section 1 Q6(ii) — Deferred sitting",
-      "questionText": "(i) Using the figures below for Casey LTD, calculate the Acid Test Ratio for 2022. Show your workings\nCurrent Assets €94,000\nCurrent Liabilities €64,000\nClosing Stock €62,000\n\n(ii) If the Acid Test Ratio for Casey LTD for 2021 was 1.2:1, comment on the trend.",
+      "questionText": "Acid Test Ratio for 2022\nCurrent Assets €94,000\nCurrent Liabilities €64,000\nClosing Stock €62,000\n\n(ii) If the Acid Test Ratio for Casey LTD for 2021 was 1.2:1, comment on the trend.",
       "totalMarks": 4,
       "topicId": "business-3-19",
       "conceptId": "acid-test-ratio-trend",
@@ -16785,7 +16695,7 @@
       "sourceLabel": "QUESTION PAPER",
       "sourceTitle": "2023 Business deferred · Section 1 Question 7",
       "questionRef": "2023 HL Section 1 Q7(ii) — Deferred sitting",
-      "questionText": "(i) Identify one example of a community development organisation.\n(ii) Describe two services provided by the organisation you have named in part (i).",
+      "questionText": "(ii) Describe two services provided by the organisation you have named in part (i).",
       "totalMarks": 8,
       "topicId": "business-5-16",
       "conceptId": "community-development-services",
@@ -16882,7 +16792,9 @@
           ],
           "lifted": "slice"
         }
-      }
+      },
+      "practiceFocus": "2023 HL Section 1 Q7(ii) only.",
+      "stem": "(i) Identify one example of a community development organisation."
     },
     {
       "id": "bus-2023-hl-deferred-s1-q8",
@@ -16975,7 +16887,8 @@
               ]
             }
           ],
-          "lifted": "slice"
+          "lifted": "slice",
+          "presentation": "reference"
         }
       }
     },
@@ -17082,7 +16995,7 @@
       "sourceLabel": "QUESTION PAPER",
       "sourceTitle": "2023 Business deferred · Section 1 Question 9",
       "questionRef": "2023 HL Section 1 Q9(ii) — Deferred sitting",
-      "questionText": "(i) Using the following information, calculate the Breakeven Point for Bake and Cake LTD. Show your workings.\nFixed Costs €200,000\nVariable Costs per unit €55\nForecast Output (Sales) 10,000 units\nSelling Price €80\n\n(ii) Calculate the Margin of Safety at forecast sales of 10,000 units for Bake and Cake LTD.",
+      "questionText": "Fixed Costs €200,000\nVariable Costs per unit €55\nForecast Output (Sales) 10,000 units\nSelling Price €80\n\n(ii) Calculate the Margin of Safety at forecast sales of 10,000 units for Bake and Cake LTD.",
       "totalMarks": 4,
       "topicId": "business-3-19",
       "conceptId": "margin-of-safety",
@@ -17146,7 +17059,8 @@
               "text": "Margin of Safety = 10,000❶ – 8,000❶ = 2,000 units❷"
             }
           ],
-          "lifted": "slice"
+          "lifted": "slice",
+          "presentation": "reference"
         }
       }
     },
@@ -17271,42 +17185,23 @@
           "items": [
             {
               "id": "e1",
-              "text": "Internal"
+              "text": "Internal",
+              "detail": [
+                "Hobbies/interests/skills: Entrepreneurs may have an aptitude or a passion for something which may inspire an idea for a business. “Joanne has always had an interest in skincare...”",
+                "Experiences: Entrepreneurs may come up with ideas from a negative experience which they would like to improve or from a positive experience which they would like to copy. “..spent years trying to find suitable products for her sensitive skin.”"
+              ]
             },
             {
               "id": "e2",
-              "text": "Hobbies/interests/skills:",
+              "text": "External",
               "detail": [
-                "Entrepreneurs may have an aptitude or a passion for something which may inspire an idea for a business. “Joanne has always had an interest in skincare...”"
-              ]
-            },
-            {
-              "id": "e3",
-              "text": "Experiences:",
-              "detail": [
-                "Entrepreneurs may come up with ideas from a negative experience which they would like to improve or from a positive experience which they would like to copy. “..spent years trying to find suitable products for her sensitive skin.”"
-              ]
-            },
-            {
-              "id": "e4",
-              "text": "External"
-            },
-            {
-              "id": "e5",
-              "text": "State Agencies:",
-              "detail": [
-                "Local Enterprise Offices and Enterprise Ireland use market research they have collected to try to help entrepreneurs to develop a new business idea. “..., they contacted Enterprise Ireland for advice.”"
-              ]
-            },
-            {
-              "id": "e6",
-              "text": "Friends and Family:",
-              "detail": [
-                "An entrepreneur may come up with an idea from listening to the frustrations or positive experiences of friends and family. “Following conversations with friends who had encountered similar difficulties...”"
+                "State Agencies: Local Enterprise Offices and Enterprise Ireland use market research they have collected to try to help entrepreneurs to develop a new business idea. “..., they contacted Enterprise Ireland for advice.”",
+                "Friends and Family: An entrepreneur may come up with an idea from listening to the frustrations or positive experiences of friends and family. “Following conversations with friends who had encountered similar difficulties...”"
               ]
             }
           ],
-          "lifted": "slice"
+          "lifted": "slice",
+          "presentation": "reference"
         }
       }
     },
@@ -17463,7 +17358,8 @@
               ]
             }
           ],
-          "lifted": "slice"
+          "lifted": "slice",
+          "lastPage": 16
         }
       }
     },
@@ -17691,7 +17587,8 @@
               ]
             }
           ],
-          "lifted": "slice"
+          "lifted": "slice",
+          "lastPage": 17
         }
       }
     },
@@ -18038,53 +17935,24 @@
               "id": "e1",
               "text": "A co-operative relationship exists where both parties work towards a common goal.",
               "detail": [
-                "It is a win-win situation."
+                "It is a win-win situation.",
+                "An employer and employee could have a cooperative relationship when the employer invests in training for the employee. This up skills the employee, improves their motivation and increases productivity for the business. The employer agrees a pay rise for the employee in return for productivity. The employer gains productivity and the employee gains extra income.",
+                "The investor and the manager of a business might have a cooperative relationship when they are both trying to grow the business. The investor can provide capital and the manager works to achieve results for the business, so the investor can get a dividend."
               ]
             },
             {
               "id": "e2",
-              "text": "An employer and employee could have a cooperative relationship",
-              "detail": [
-                "when the employer invests in training for the employee. This up skills the employee, improves their motivation and increases productivity for the business. The employer agrees a pay rise for the employee in return for productivity. The employer gains productivity and the employee gains extra income."
-              ]
-            },
-            {
-              "id": "e3",
-              "text": "The investor and the manager of a business might have a cooperative relationship",
-              "detail": [
-                "when they are both trying to grow the business. The investor can provide capital and the manager works to achieve results for the business, so the investor can get a dividend."
-              ]
-            },
-            {
-              "id": "e4",
               "text": "A competitive relationship exists",
               "detail": [
-                "where both parties work towards a mutually exclusive goal. It is a win-lose situation"
-              ]
-            },
-            {
-              "id": "e5",
-              "text": "The employer and the employee might have a competitive relationship over pay increases.",
-              "detail": [
-                "The employer might want to decrease pay, in order to maximise the business profitability whereas the employee might want a pay increase."
-              ]
-            },
-            {
-              "id": "e6",
-              "text": "The employee and employer may have a competitive relationship over changes to working conditions.",
-              "detail": [
-                "The employer may want all employees to take a shared lunch break to keep the business open, whereas the employees want a common lunch break to spend time with their colleagues."
-              ]
-            },
-            {
-              "id": "e7",
-              "text": "The investor and manager may have a competitive relationship",
-              "detail": [
-                "when deciding on a dividend. The manager might want to reinvest the profits and minimise the dividend to be paid to investors whereas the investor might want to maximise the dividend paid to investors."
+                "where both parties work towards a mutually exclusive goal. It is a win-lose situation",
+                "The employer and the employee might have a competitive relationship over pay increases. The employer might want to decrease pay, in order to maximise the business profitability whereas the employee might want a pay increase.",
+                "The employee and employer may have a competitive relationship over changes to working conditions. The employer may want all employees to take a shared lunch break to keep the business open, whereas the employees want a common lunch break to spend time with their colleagues.",
+                "The investor and manager may have a competitive relationship when deciding on a dividend. The manager might want to reinvest the profits and minimise the dividend to be paid to investors whereas the investor might want to maximise the dividend paid to investors."
               ]
             }
           ],
-          "lifted": "slice"
+          "lifted": "slice",
+          "presentation": "reference"
         }
       }
     },
@@ -18430,7 +18298,8 @@
               ]
             }
           ],
-          "lifted": "slice"
+          "lifted": "slice",
+          "lastPage": 21
         }
       }
     },
@@ -18558,7 +18427,8 @@
               ]
             }
           ],
-          "lifted": "slice"
+          "lifted": "slice",
+          "lastPage": 22
         }
       }
     },
@@ -18946,7 +18816,8 @@
               ]
             }
           ],
-          "lifted": "slice"
+          "lifted": "slice",
+          "lastPage": 24
         }
       }
     },
@@ -19333,7 +19204,7 @@
       "sourceLabel": "QUESTION PAPER",
       "sourceTitle": "2023 Business deferred · Section 3 Question 3",
       "questionRef": "2023 HL Section 3 Q3(C) — Deferred sitting",
-      "questionText": "European Union (EU) leaders have formally granted Ukraine and Moldova candidate status to become a member of the bloc. Adapted from rte.ie\n\n(i) Illustrate, using an example the term Global Business.\n(ii) Describe how developments in technology have facilitated the growth of globalisation.",
+      "questionText": "(i) Illustrate, using an example the term Global Business.\n(ii) Describe how developments in technology have facilitated the growth of globalisation.",
       "totalMarks": 20,
       "topicId": "business-6-15",
       "conceptId": "global-business-and-technology",
@@ -19657,7 +19528,8 @@
               ]
             }
           ],
-          "lifted": "slice"
+          "lifted": "slice",
+          "lastPage": 27
         }
       }
     },
@@ -19832,7 +19704,8 @@
               ]
             }
           ],
-          "lifted": "slice"
+          "lifted": "slice",
+          "lastPage": 28
         }
       }
     },
@@ -19987,7 +19860,8 @@
               ]
             }
           ],
-          "lifted": "slice"
+          "lifted": "slice",
+          "lastPage": 29
         }
       }
     },
@@ -20302,70 +20176,28 @@
           "items": [
             {
               "id": "e1",
-              "text": "Benefits"
+              "text": "Benefits",
+              "detail": [
+                "Coordination: It is a team-based structure with expertise drawn from different departments, e.g. marketing, finance, information technology, production. This greater interaction across departments will lead to greater understanding of individual departments by team members.",
+                "Improved Decision-making: All team members have input into decision making and problem solving, which allows for greater output and productivity (synergy). New ideas will evolve and better decisions will be made.",
+                "Product Development: A matrix structure is generally set up in business to carry out specific projects such as product development within an R&D context. This would be congruent with the development products by Apple.",
+                "Improved Moral: Employees should experience greater job satisfaction as all members’ efforts are taken into account. They are better motivated as participation in teams satisfies the social needs of employees (Maslow’s Theory on Motivation). Staff morale improves."
+              ]
             },
             {
               "id": "e2",
-              "text": "Coordination:",
+              "text": "Challenges",
               "detail": [
-                "It is a team-based structure with expertise drawn from different departments, e.g. marketing, finance, information technology, production. This greater interaction across departments will lead to greater understanding of individual departments by team members."
-              ]
-            },
-            {
-              "id": "e3",
-              "text": "Improved Decision-making:",
-              "detail": [
-                "All team members have input into decision making and problem solving, which allows for greater output and productivity (synergy). New ideas will evolve and better decisions will be made."
-              ]
-            },
-            {
-              "id": "e4",
-              "text": "Product Development:",
-              "detail": [
-                "A matrix structure is generally set up in business to carry out specific projects such as product development within an R&D context. This would be congruent with the development products by Apple."
-              ]
-            },
-            {
-              "id": "e5",
-              "text": "Improved Moral:",
-              "detail": [
-                "Employees should experience greater job satisfaction as all members’ efforts are taken into account. They are better motivated as participation in teams satisfies the social needs of employees (Maslow’s Theory on Motivation). Staff morale improves."
-              ]
-            },
-            {
-              "id": "e6",
-              "text": "Challenges"
-            },
-            {
-              "id": "e7",
-              "text": "Two Bosses:",
-              "detail": [
-                "Each employee can have two managers, the project manager and the functional manager, which could lead to confusion and conflict."
-              ]
-            },
-            {
-              "id": "e8",
-              "text": "Training:",
-              "detail": [
-                "Employee’s communications skills and interpersonal skills will need to improve as they are working in a group and dealing with different personalities."
-              ]
-            },
-            {
-              "id": "e9",
-              "text": "Conflict:",
-              "detail": [
-                "Successful teams progress through the team development stages of forming, storming, norming and performing. During the storming stage, conflict and personality clashes may occur which could lead to industrial relations problems."
-              ]
-            },
-            {
-              "id": "e10",
-              "text": "Decision making:",
-              "detail": [
-                "Decision making may be slow because getting the agreement of the team during the consultation stage may take some time. This matrix organisational structure may not be appropriate in a crisis or emergency situation where tough decisions may have to be made quickly, e.g. turning around a business which is facing insolvency."
+                "Two Bosses: Each employee can have two managers, the project manager and the functional manager, which could lead to confusion and conflict.",
+                "Training: Employee’s communications skills and interpersonal skills will need to improve as they are working in a group and dealing with different personalities.",
+                "Conflict: Successful teams progress through the team development stages of forming, storming, norming and performing. During the storming stage, conflict and personality clashes may occur which could lead to industrial relations problems.",
+                "Decision making: Decision making may be slow because getting the agreement of the team during the consultation stage may take some time. This matrix organisational structure may not be appropriate in a crisis or emergency situation where tough decisions may have to be made quickly, e.g. turning around a business which is facing insolvency."
               ]
             }
           ],
-          "lifted": "slice"
+          "lifted": "slice",
+          "lastPage": 31,
+          "presentation": "reference"
         }
       }
     },
@@ -20381,7 +20213,7 @@
       "sourceLabel": "QUESTION PAPER",
       "sourceTitle": "2023 Business deferred · Section 3 Question 5",
       "questionRef": "2023 HL Section 3 Q5(C) — Deferred sitting",
-      "questionText": "Tayto was established by Joe Murphy in 1954. The company believes that cross-functional teamwork is essential to its success. Management at Tayto value a supportive environment where open communication help people to grow and learn. Adapted from taytosnacks.ie\n\nOutline the implications for a business of a manager adopting McGregor’s Theory X approach to managing.",
+      "questionText": "Outline the implications for a business of a manager adopting McGregor’s Theory X approach to managing.",
       "totalMarks": 20,
       "topicId": "business-2-11",
       "conceptId": "theory-x-implications",
@@ -20934,7 +20766,8 @@
               ]
             }
           ],
-          "lifted": "slice"
+          "lifted": "slice",
+          "lastPage": 34
         }
       }
     },
@@ -21062,7 +20895,8 @@
               ]
             }
           ],
-          "lifted": "slice"
+          "lifted": "slice",
+          "lastPage": 35
         }
       }
     },
@@ -21153,7 +20987,8 @@
               "text": "C 5,500"
             }
           ],
-          "lifted": "slice"
+          "lifted": "slice",
+          "presentation": "reference"
         }
       }
     },
@@ -21935,7 +21770,8 @@
               ]
             }
           ],
-          "lifted": "slice"
+          "lifted": "slice",
+          "lastPage": 39
         }
       }
     },
@@ -22184,7 +22020,8 @@
               ]
             }
           ],
-          "lifted": "slice"
+          "lifted": "slice",
+          "lastPage": 41
         }
       }
     },
@@ -22200,7 +22037,7 @@
       "sourceLabel": "QUESTION PAPER",
       "sourceTitle": "2023 Business deferred · Section 3 Question 8",
       "questionRef": "2023 HL Section 3 Q8(B) — Deferred sitting",
-      "questionText": "Gym+Coffee to add four new outlets as expansion continues The Cork-based Gym+Coffee clothing retail business is enjoying significant growth in 2022 on the back of new store openings. The athleisure brand, which provides a range of activewear, currently operates 13 outlets and is aiming to open a further four in 2023. Adapted from irishexaminer.ie\n\nDescribe the first four stages involved in the development process of a new product.",
+      "questionText": "Describe the first four stages involved in the development process of a new product.",
       "totalMarks": 20,
       "topicId": "business-4-14",
       "conceptId": "new-product-development-first-stages",
@@ -22359,7 +22196,8 @@
               ]
             }
           ],
-          "lifted": "slice"
+          "lifted": "slice",
+          "lastPage": 42
         }
       }
     },
@@ -22521,7 +22359,8 @@
               ]
             }
           ],
-          "lifted": "slice"
+          "lifted": "slice",
+          "lastPage": 43
         }
       }
     }

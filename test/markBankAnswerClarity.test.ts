@@ -65,6 +65,7 @@ import { CARDS as BUSINESS_ORDINARY } from '../components/MarkBank/cards/busines
 import { businessExpectedLayout } from '../components/MarkBank/businessRubric';
 import printedResponses from '../scripts/markbank/authored/business-printed-responses.json';
 import businessPrintedKeys from '../scripts/markbank/authored/business-printed-keys.json';
+import businessPrintReview from '../scripts/markbank/authored/business-print-review.json';
 import businessReleaseReview from '../scripts/markbank/audit-20261130/business-release-review-cases-20261203.json';
 import businessCalculationProvenance from '../scripts/markbank/audit-20261130/business-reviewed-calculation-provenance-20261203.json';
 import { isPointCard, isRubricCard, rowPartsReconcile, type ArtRubric, type BusinessRubric, type GeographyAllocation, type IrishAllocation, type SecRubricCard } from '../types/markBank';
@@ -1068,7 +1069,9 @@ describe('answer clarity: priced answers are rows, not prose', () => {
     // 26 Dec 2026: four true or false tables read down their own columns (text to slice), and 2021 Higher Q6(C)(ii), whose
     // scheme prints only "Accept relevant reward", no longer lists that as a response.
     expect(lifted).toHaveLength(1960 + 55 + 68 + 49 + 3); // the three 2013 option pairs
-    expect(lifted.filter(card => card.rubric.expected!.lifted === 'geometry')).toHaveLength(190 - 4 - 22);
+    // Twenty numbered keys and the equity/debt comparison follow the position of each printed cell.
+    expect(lifted.filter(card => card.rubric.expected!.lifted === 'geometry')).toHaveLength(190 - 4 - 22 + 21);
+    expect(lifted.find(c => c.id === 'bus-2011-hl-s3-q6b')!.rubric.expected!.lifted).toBe('geometry');
     expect(lifted.filter(card => card.rubric.expected!.lifted === 'slice')).toHaveLength(222 + 55 + 68 + 49 + keyIds.length + 103);
     expect(lifted.find(card => card.id === 'bus-2013-hl-s1-q4')!.rubric.expected!.lifted).toBe('slice');
     // Five reviewed calculation summaries join original table cells or replace
@@ -1103,7 +1106,7 @@ describe('answer clarity: priced answers are rows, not prose', () => {
       for (const note of expected.notes ?? []) for (const word of note.split(/\s+/)) expect(corpus.includes(normalise(word)), `${card.id}: note "${word}"`).toBe(true);
       for (const item of expected.items) {
         expect(item.text.trim().length, `${card.id}/${item.id}`).toBeGreaterThan(0);
-        for (const piece of [item.text, ...(item.detail ?? [])]) {
+        for (const piece of [item.text, ...(item.detail ?? []), ...(item.heading ? [item.heading] : [])]) {
           if (businessCalculationProvenance.records.some(record => record.cardId === card.id && record.itemId === item.id && record.pieces.includes(piece))) continue;
           if (expected.lifted === 'geometry' || expected.lifted === 'slice') {
             // A row rebuilt from word positions (or cut from a hand-checked slice of them): the text layer may hold its words in another order, but it holds every one.
@@ -1119,22 +1122,20 @@ describe('answer clarity: priced answers are rows, not prose', () => {
         }
       }
     }
-    // The source-reviewed examples and fixed keys use the published controls.
-    // The wider cumulative-example heuristic is outside this release.
+    // Closed answers use the printed controls. Headings and intermediate calculations earn no separate marks.
+    const closedIds = Object.entries(businessPrintReview).filter(([, repair]) =>
+      ('reference' in repair && repair.reference) ||
+      ('expected' in repair && 'presentation' in repair.expected && repair.expected.presentation === 'reference')
+    ).map(([id]) => id);
+    expect(closedIds).toHaveLength(486);
     expect(lifted.filter(card => businessExpectedLayout(card.rubric)?.kind === 'reference').map(card => card.id).sort())
-      .toEqual([...keyIds, ...responseIds, ...businessReleaseReview.explicitReferenceIds,
+      .toEqual([...keyIds, ...responseIds, ...businessReleaseReview.explicitReferenceIds, ...closedIds,
         // The numbered true or false answers, listed in order; the marks are placed on the scheme's own scale beside them.
         'bus-2011-hl-s1-q8', 'bus-2018-hl-s1-q9', 'bus-2024-hl-s1-q7', 'bus-2026-ol-s1-q2'].sort());
-    // Four per-response and fourteen pool layouts become references; two other
-    // reviewed cards move from per-response to a pool. Every other layout is preserved.
-    // Each fixed key previously drew marks from the pool, including four from geometry.
+    // 485 pools and one named response were closed in the 27 December pass.
     const layouts = lifted.map(card => businessExpectedLayout(card.rubric)!.kind);
-    // 24 Dec 2026: eleven answers whose headings now read cleanly name their responses (pool to per response), and the
-    // two break-even chart parts and one typeset fraction and five drawings show the printed answer instead of rows.
-    // 25 Dec 2026: ten more drawings, tables and fractions show the printed answer (one per response, nine pooled).
-    // 26 Dec 2026: the four numbered true or false tables become references, and 2021 Higher Q6(C)(ii) prints no response.
-    // Deferred: per response 8 + 4 + 3, pooled 47 + 64 + 46 (2022 Higher, 2022 Ordinary, 2023 Higher).
-    expect([layouts.filter(kind => kind === 'per-response').length, layouts.filter(kind => kind === 'pool').length]).toEqual([258 + 15 - 4 - 2 + 11 - 1 - 1 - 13, 1721 + 157 - 14 + 2 - 11 - 3 - 5 - 9 - 4 - keyIds.length - 116]);
+    expect(layouts.filter(kind => kind === 'per-response')).toHaveLength(263 - 1);
+    expect(layouts.filter(kind => kind === 'pool')).toHaveLength(1639 - 485);
     // What bus_expected.py could not lift — the text-layer reason, then the slice's — each with the pages it looked at.
     // Every entry is a recorded exclusion whose slice reason carries the page evidence; a new shape here needs its own evidence.
     const review = JSON.parse(readFileSync(resolve(__dirname, '..', 'scripts', 'markbank', 'authored', 'business-expected-review.json'), 'utf8')) as Array<{ id: string; reason: string; schemePages: number[] }>;

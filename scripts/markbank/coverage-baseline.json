@@ -1,7 +1,7 @@
 {
   "accounting": {
     "cards": 1442,
-    "contentHash": "25d53c72050fc686",
+    "contentHash": "eb758a54ec1492af",
     "coveragePct": 100.0,
     "covered": 1442,
     "excluded": 0,
@@ -124,7 +124,7 @@
   },
   "business": {
     "cards": 2163,
-    "contentHash": "917a9c8bf82fdc32",
+    "contentHash": "6dfb82d384935cec",
     "coveragePct": 100.0,
     "covered": 2366,
     "excluded": 0,
@@ -154,7 +154,7 @@
   },
   "classical-studies": {
     "cards": 1032,
-    "contentHash": "6a43de5fc4ed3659",
+    "contentHash": "5d9613bdbcb9ed9d",
     "coveragePct": 41.4,
     "covered": 1066,
     "excluded": 9,
@@ -274,7 +274,7 @@
   },
   "economics": {
     "cards": 2297,
-    "contentHash": "677d4abb0da0791f",
+    "contentHash": "8920e59884031a86",
     "coveragePct": 100.0,
     "covered": 2268,
     "excluded": 0,
@@ -904,7 +904,7 @@
   },
   "maths": {
     "cards": 5188,
-    "contentHash": "a0fc5c9e82151ca2",
+    "contentHash": "37a1b447691769cf",
     "coveragePct": 100.0,
     "covered": 5702,
     "excluded": 0,
@@ -964,7 +964,7 @@
   },
   "physics": {
     "cards": 4059,
-    "contentHash": "c4d62e46be529c42",
+    "contentHash": "f767ea98e12d966c",
     "coveragePct": 100.0,
     "covered": 3250,
     "excluded": 0,
@@ -979,7 +979,7 @@
   },
   "physics-and-chemistry": {
     "cards": 4209,
-    "contentHash": "cb570abd6706727a",
+    "contentHash": "4537e4c4efaa7c73",
     "coveragePct": 91.5,
     "covered": 3316,
     "excluded": 0,

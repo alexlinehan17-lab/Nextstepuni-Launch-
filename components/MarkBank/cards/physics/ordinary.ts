@@ -38,7 +38,7 @@ export const CARDS: SecCard[] = [
     questionText: "How did the student measure the distance s?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "metre stick / ruler / measuring tape", marks: 6, contextNote: "Partial credit (3): partial answer e.g. from the bottom of the ball to the trapdoor" },
+    { id: "r1", kind: "criterion", verbatim: "metre stick / ruler / measuring tape", marks: 6, contextNote: "Partial credit (3): partial answer e.g. from the bottom of the ball to the trapdoor", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -52,7 +52,7 @@ export const CARDS: SecCard[] = [
     questionText: "How did the student measure the time t for the object to fall?",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r1", kind: "point", verbatim: "timer", marks: 5, contextNote: "Partial credit (3): partial e.g. from when ball starts falling to when it hits trapdoor" },
+    { id: "r1", kind: "criterion", verbatim: "timer", marks: 5, contextNote: "Partial credit (3): partial e.g. from when ball starts falling to when it hits trapdoor", permittedMarks: [0,3,5] },
     ],
   } as SecCard,
   {
@@ -80,7 +80,7 @@ export const CARDS: SecCard[] = [
     questionText: "From the table, when the distance s is 0.4 m the time t is 0.29 s. Use this data and the formula",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(g= 2s/t² = 2(0.4)/(0.29)² = 0.8/0.0841 =)9.5 m s⁻²", marks: 6, contextNote: "The scheme gives (3) for a partial answer." },
+    { id: "r1", kind: "criterion", verbatim: "(g= 2s/t² = 2(0.4)/(0.29)² = 0.8/0.0841 =)9.5 m s⁻²", marks: 6, contextNote: "The scheme gives (3) for a partial answer.", permittedMarks: [0,3,6] },
     ],
     questionFigure: {
           "candId": "physics-2021-ol-q1v-question",
@@ -191,7 +191,7 @@ export const CARDS: SecCard[] = [
     questionText: "State the formula used to calculate f.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "1/u + 1/v = 1/f", marks: 6, contextNote: "The scheme gives (3) for \"one error\"." },
+    { id: "r1", kind: "criterion", verbatim: "1/u + 1/v = 1/f", marks: 6, contextNote: "The scheme gives (3) for \"one error\".", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -204,7 +204,7 @@ export const CARDS: SecCard[] = [
     questionText: "The student placed an object 16 cm in front of the converging lens. It produced an image at a distance of 48 cm from the lens. Calculate the focal length of this lens.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "( 1/16 + 1/48 = 1/12 ⇒ f =) 12 cm", marks: 6, contextNote: "Partial credit (3): partial answer e.g. correct substitution" },
+    { id: "r1", kind: "criterion", verbatim: "( 1/16 + 1/48 = 1/12 ⇒ f =) 12 cm", marks: 6, contextNote: "Partial credit (3): partial answer e.g. correct substitution", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -218,7 +218,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why will this experiment not work if the object is placed very close to the lens?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "virtual image (formed when u< f ), cannot form image on screen", marks: 4, contextNote: "The scheme gives (2) for a partial answer." },
+    { id: "r1", kind: "criterion", verbatim: "virtual image (formed when u< f ), cannot form image on screen", marks: 4, contextNote: "The scheme gives (2) for a partial answer.", permittedMarks: [0,2,4] },
     ],
   } as SecCard,
   {
@@ -288,7 +288,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name the instrument used to measure voltage.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "voltmeter", marks: 6, contextNote: "Partial credit (3): partial answer e.g. multimeter" },
+    { id: "r1", kind: "criterion", verbatim: "voltmeter", marks: 6, contextNote: "Partial credit (3): partial answer e.g. multimeter", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -302,7 +302,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name the instrument used to measure current.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "ammeter", marks: 6, contextNote: "Partial credit (3): partial answer e.g. multimeter" },
+    { id: "r1", kind: "criterion", verbatim: "ammeter", marks: 6, contextNote: "Partial credit (3): partial answer e.g. multimeter", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -316,7 +316,7 @@ export const CARDS: SecCard[] = [
     questionText: "How did the student change the voltage across the conductor?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "adjust variable voltage / adjust the variable resistor", marks: null, contextNote: "The scheme gives (3) for a partial answer.", group: {"claimMax":1,"perOption":6,"options":["adjust variable voltage","adjust the variable resistor"]} },
+    { id: "r1", kind: "criterion", verbatim: "adjust variable voltage / adjust the variable resistor", marks: 6, contextNote: "The scheme gives (3) for a partial answer.", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -330,7 +330,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe the relationship between current and voltage for this conductor.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "V ∝ I / proportional", marks: null, contextNote: "Partial credit (3): partial answer e.g. linear", group: {"claimMax":1,"perOption":6,"options":["V ∝ I","proportional"]} },
+    { id: "r1", kind: "criterion", verbatim: "V ∝ I / proportional", marks: 6, contextNote: "Partial credit (3): partial answer e.g. linear", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -344,7 +344,7 @@ export const CARDS: SecCard[] = [
     questionText: "What would you notice if the experiment was repeated using a filament bulb instead of a metallic conductor?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "bulb would get hot / not proportional/curved graph", marks: null, contextNote: "The scheme gives (2) for a partial answer.", group: {"claimMax":1,"perOption":4,"options":["bulb would get hot","not proportional/curved graph"]} },
+    { id: "r1", kind: "criterion", verbatim: "bulb would get hot / not proportional/curved graph", marks: 4, contextNote: "The scheme gives (2) for a partial answer.", permittedMarks: [0,2,4] },
     ],
   } as SecCard,
   {
@@ -357,7 +357,7 @@ export const CARDS: SecCard[] = [
     questionText: "A student arranges a metre stick so that it is in equilibrium. Explain the underlined term.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "no movement / no acceleration / nett force zero / balanced", marks: 7, contextNote: "Partial credit (4): partial answer e.g. no force acts" },
+    { id: "r1", kind: "criterion", verbatim: "no movement / no acceleration / nett force zero / balanced", marks: 7, contextNote: "Partial credit (4): partial answer e.g. no force acts", permittedMarks: [0,4,7] },
     ],
     questionFigure: {
           "candId": "physics-2021-ol-q6a-question",
@@ -378,7 +378,7 @@ export const CARDS: SecCard[] = [
     questionText: "A car starts from rest and has an acceleration of 6 m s⁻². Calculate the distance it travels in 12 s.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(s= ut+ ½ at² = 0 + ½ (6)(12)² =)432 m", marks: 7, contextNote: "Partial credit (4): partial answer e.g. states equation of motion" },
+    { id: "r1", kind: "criterion", verbatim: "(s= ut+ ½ at² = 0 + ½ (6)(12)² =)432 m", marks: 7, contextNote: "Partial credit (4): partial answer e.g. states equation of motion", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -391,7 +391,7 @@ export const CARDS: SecCard[] = [
     questionText: "Water has a density of 997 kg m⁻³. Calculate the pressure due to water at a depth of 214 m.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(P= ℎρg= (214)(997)(9.8) =) 2.1 × 10⁶ Pa", marks: 7, contextNote: "The scheme gives (4) for a partial answer." },
+    { id: "r1", kind: "criterion", verbatim: "(P= ℎρg= (214)(997)(9.8) =) 2.1 × 10⁶ Pa", marks: 7, contextNote: "The scheme gives (4) for a partial answer.", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -417,7 +417,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the Doppler effect?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(apparent) change in (wave) frequency /wavelength due to moving source/observer", marks: 7, contextNote: "The scheme gives (4) for a partial answer." },
+    { id: "r1", kind: "criterion", verbatim: "(apparent) change in (wave) frequency /wavelength due to moving source/observer", marks: 7, contextNote: "The scheme gives (4) for a partial answer.", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -430,7 +430,7 @@ export const CARDS: SecCard[] = [
     questionText: "Coulomb’s law may be written as What do the letters F, q, and d stand for in this expression?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "force, charge and distance (between charges) three correct", marks: 7, contextNote: "Partial credit (4): any one correct" },
+    { id: "r1", kind: "criterion", verbatim: "force, charge and distance (between charges) three correct", marks: 7, contextNote: "Partial credit (4): any one correct", permittedMarks: [0,4,7] },
     ],
     questionFigure: {
           "candId": "physics-2021-ol-q6g-question",
@@ -451,7 +451,7 @@ export const CARDS: SecCard[] = [
     questionText: "State the SI unit of (i) magnetic flux density, (ii) capacitance.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(i) tesla/T (ii) farad/F", marks: 7, contextNote: "Partial credit (4): partial answer e.g. one correct" },
+    { id: "r1", kind: "criterion", verbatim: "(i) tesla/T (ii) farad/F", marks: 7, contextNote: "Partial credit (4): partial answer e.g. one correct", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -464,7 +464,7 @@ export const CARDS: SecCard[] = [
     questionText: "Silicon is an example of a semiconductor. What is a semiconductor?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "substance whose resistivity/conductivity is between that of a conductor and insulator", marks: 7, contextNote: "The scheme gives (4) for a partial answer." },
+    { id: "r1", kind: "criterion", verbatim: "substance whose resistivity/conductivity is between that of a conductor and insulator", marks: 7, contextNote: "The scheme gives (4) for a partial answer.", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -477,7 +477,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the photoelectric effect?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "emission of electrons (from a metal surface) by (incident) light", marks: 7, contextNote: "The scheme gives (4) for a partial answer." },
+    { id: "r1", kind: "criterion", verbatim: "emission of electrons (from a metal surface) by (incident) light", marks: 7, contextNote: "The scheme gives (4) for a partial answer.", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -490,7 +490,7 @@ export const CARDS: SecCard[] = [
     questionText: "Bagger 293 has a large momentum. What is meant by momentum?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "mass multiplied by velocity / mv", marks: 6, contextNote: "The scheme gives (3) for a partial answer." },
+    { id: "r1", kind: "criterion", verbatim: "mass multiplied by velocity / mv", marks: 6, contextNote: "The scheme gives (3) for a partial answer.", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -503,8 +503,8 @@ export const CARDS: SecCard[] = [
     questionText: "State the principle of conservation of momentum.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(in a closed system the total) momentum before (interaction) = (the total)momentum after", marks: 6, contextNote: "Answers that are separated by a double solidus, //, are answers which are mutually exclusive. A partial answer from one side of the // may not be taken in conjunction with a partial answer from the other side.", route: "side-a" },
-    { id: "r2", kind: "point", verbatim: "m₁u₁ + m₂u₂ =m₁v₁ + m₂v₂", marks: 6, contextNote: "The scheme gives (3) for a partial answer.", route: "side-b" },
+    { id: "r1", kind: "criterion", verbatim: "(in a closed system the total) momentum before (interaction) = (the total)momentum after", marks: 6, contextNote: "Answers that are separated by a double solidus, //, are answers which are mutually exclusive. A partial answer from one side of the // may not be taken in conjunction with a partial answer from the other side.", permittedMarks: [0,3,6], route: "side-a" },
+    { id: "r2", kind: "criterion", verbatim: "m₁u₁ + m₂u₂ =m₁v₁ + m₂v₂", marks: 6, contextNote: "The scheme gives (3) for a partial answer.", permittedMarks: [0,3,6], route: "side-b" },
     ],
   } as SecCard,
   {
@@ -517,7 +517,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain why Newton’s second law of motion is consistent with the principle of conservation of momentum.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "no force acting implies no change in momentum / states Newton’s second law of motion", marks: null, contextNote: "The scheme gives (2) for a partial answer.", group: {"claimMax":1,"perOption":4,"options":["no force acting implies no change in momentum","states Newton’s second law of motion"]} },
+    { id: "r1", kind: "criterion", verbatim: "no force acting implies no change in momentum / states Newton’s second law of motion", marks: 4, contextNote: "The scheme gives (2) for a partial answer.", permittedMarks: [0,2,4] },
     ],
   } as SecCard,
   {
@@ -531,7 +531,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the momentum of Bagger 293 when it is moving at its maximum speed.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(mv = (14200 × 10³)(0.17) = ) 2.4 × 10⁶ kg m s⁻¹", marks: 6, contextNote: "The scheme gives (3) for a partial answer." },
+    { id: "r1", kind: "criterion", verbatim: "(mv = (14200 × 10³)(0.17) = ) 2.4 × 10⁶ kg m s⁻¹", marks: 6, contextNote: "The scheme gives (3) for a partial answer.", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -545,7 +545,7 @@ export const CARDS: SecCard[] = [
     questionText: "Bagger 293 is moving when it picks up a stationary load of 2700 tonnes. Would this cause its speed to increase or to decrease? Explain your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "decrease due to extra mass", marks: 6, contextNote: "The scheme gives (3) for a partial answer." },
+    { id: "r1", kind: "criterion", verbatim: "decrease due to extra mass", marks: 6, contextNote: "The scheme gives (3) for a partial answer.", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -559,7 +559,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the initial momentum of train X.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(mv = (0.133)(0.05) = ) 6.65 × 10⁻³ kg m s⁻¹", marks: 6, contextNote: "The scheme gives (3) for a partial answer." },
+    { id: "r1", kind: "criterion", verbatim: "(mv = (0.133)(0.05) = ) 6.65 × 10⁻³ kg m s⁻¹", marks: 6, contextNote: "The scheme gives (3) for a partial answer.", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -573,7 +573,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the speed of the two trains immediately after the collision.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(6.65 × 10⁻³ = (0.179)v ⇒ v =) 0.037 m s⁻¹", marks: 6, contextNote: "Partial credit (3): partial answer e.g. addition of masses" },
+    { id: "r1", kind: "criterion", verbatim: "(6.65 × 10⁻³ = (0.179)v ⇒ v =) 0.037 m s⁻¹", marks: 6, contextNote: "Partial credit (3): partial answer e.g. addition of masses", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -603,7 +603,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r1", kind: "point", verbatim: "KE before = ½ (0.133)(0.05)² = 1.66 × 10⁻⁴ J", marks: 3 },
     { id: "r2", kind: "point", verbatim: "KE after = ½ (0.179)(0.037)² = 1.22 × 10⁻⁴ J", marks: 3 },
-    { id: "r3", kind: "point", verbatim: "kinetic energy lost = 0.44 × 10⁻⁴ J", marks: 3, contextNote: "The scheme gives (3) for a partial answer." },
+    { id: "r3", kind: "point", verbatim: "kinetic energy lost = 0.44 × 10⁻⁴ J", marks: 3, contextNote: "The scheme gives (3) for a partial answer.\npartial answer e.g. ½mv²" },
     ],
   } as SecCard,
   {
@@ -672,7 +672,7 @@ export const CARDS: SecCard[] = [
     questionText: "The frequency of a certain radio station is 107 MHz. It broadcasts waves of length 2.804 m. Calculate the speed of the radio waves.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(v = f λ = (107 × 10⁶ )(2.804) = ) 3 × 10⁸ m s⁻¹", marks: 6, contextNote: "The scheme gives (3) for a partial answer." },
+    { id: "r1", kind: "criterion", verbatim: "(v = f λ = (107 × 10⁶ )(2.804) = ) 3 × 10⁸ m s⁻¹", marks: 6, contextNote: "The scheme gives (3) for a partial answer.", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -698,7 +698,7 @@ export const CARDS: SecCard[] = [
     questionText: "Light strikes a glass block with an angle of incidence of 23°. The light undergoes refraction as it travels from the air into the glass. The angle of refraction is 15°. Calculate the refractive index of the glass.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(n= sini/(sinr) = 0.3907/0.2588 = ) 1.51", marks: 6, contextNote: "The scheme gives (3) for a partial answer." },
+    { id: "r1", kind: "criterion", verbatim: "(n= sini/(sinr) = 0.3907/0.2588 = ) 1.51", marks: 6, contextNote: "The scheme gives (3) for a partial answer.", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -725,7 +725,7 @@ export const CARDS: SecCard[] = [
     questionText: "Define resistance.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "R = V/I", marks: 6, contextNote: "The scheme gives (3) for a partial answer." },
+    { id: "r1", kind: "criterion", verbatim: "R = V/I", marks: 6, contextNote: "The scheme gives (3) for a partial answer.", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -738,7 +738,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name the instrument used to measure resistance.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "ohmmeter", marks: 6, contextNote: "Partial credit (3): partial answer e.g. multimeter" },
+    { id: "r1", kind: "criterion", verbatim: "ohmmeter", marks: 6, contextNote: "Partial credit (3): partial answer e.g. multimeter", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -752,7 +752,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the circular cross‐sectional area of the wire.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(A= πr² = π(0.2 × 10⁻³)² =) 1.26 × 10⁻⁷ m²", marks: 6, contextNote: "The scheme gives (3) for a partial answer." },
+    { id: "r1", kind: "criterion", verbatim: "(A= πr² = π(0.2 × 10⁻³)² =) 1.26 × 10⁻⁷ m²", marks: 6, contextNote: "The scheme gives (3) for a partial answer.", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -766,7 +766,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the resistance of the wire.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(R= ρl/A = ((1.1 ×10⁻⁶)(4.8))/(1.2566×10⁻⁷) = ) 42 Ω", marks: 6, contextNote: "The scheme gives (3) for a partial answer." },
+    { id: "r1", kind: "criterion", verbatim: "(R= ρl/A = ((1.1 ×10⁻⁶)(4.8))/(1.2566×10⁻⁷) = ) 42 Ω", marks: 6, contextNote: "The scheme gives (3) for a partial answer.", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -780,7 +780,7 @@ export const CARDS: SecCard[] = [
     questionText: "Show that the combined resistance of the three resistors in parallel (i.e. resistors R₁, R₂ and R₃) is 1.05 Ω.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "( 1/R = ⅕ + ½ + ¼ = 19/20 ⇒) R= 1.05 Ω", marks: 6, contextNote: "Partial credit (3): partial answer e.g. correct equation" },
+    { id: "r1", kind: "criterion", verbatim: "( 1/R = ⅕ + ½ + ¼ = 19/20 ⇒) R= 1.05 Ω", marks: 6, contextNote: "Partial credit (3): partial answer e.g. correct equation", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2021-ol-q9-circuit",
@@ -802,7 +802,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the total resistance in the circuit.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "RT = 3 + 1.05 = 4.05 Ω", marks: 6, contextNote: "The scheme gives (3) for a partial answer." },
+    { id: "r1", kind: "criterion", verbatim: "RT = 3 + 1.05 = 4.05 Ω", marks: 6, contextNote: "The scheme gives (3) for a partial answer.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2021-ol-q9-circuit",
@@ -824,7 +824,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the current flowing through the ammeter, A.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(I= V/R = 12/4.05 =) 2.96 A", marks: 6, contextNote: "The scheme gives (3) for a partial answer." },
+    { id: "r1", kind: "criterion", verbatim: "(I= V/R = 12/4.05 =) 2.96 A", marks: 6, contextNote: "The scheme gives (3) for a partial answer.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2021-ol-q9-circuit",
@@ -899,7 +899,7 @@ export const CARDS: SecCard[] = [
     questionText: "Copy the ray diagram below into your answerbook and complete it to show how a real image is formed in a concave mirror.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "r1", kind: "point", verbatim: "correct diagram showing two correct rays and an inverted image", marks: 10, contextNote: "The scheme gives (7) for \"one error\" and (4) for a partial answer." },
+    { id: "r1", kind: "criterion", verbatim: "correct diagram showing two correct rays and an inverted image", marks: 10, contextNote: "The scheme gives (7) for \"one error\" and (4) for a partial answer.", permittedMarks: [0,4,7,10] },
     ],
     questionFigure: {
           "candId": "physics-2021-ol-q10iv-question",
@@ -968,7 +968,7 @@ export const CARDS: SecCard[] = [
     questionText: "Distinguish between heat and temperature.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "heat is a measure of the energy in a body while temperature is a degree of hotness", marks: 6, contextNote: "The scheme gives (3) for a partial answer." },
+    { id: "r1", kind: "criterion", verbatim: "heat is a measure of the energy in a body while temperature is a degree of hotness", marks: 6, contextNote: "The scheme gives (3) for a partial answer.", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -982,7 +982,7 @@ export const CARDS: SecCard[] = [
     questionText: "Convert the normal human body temperature from degrees Celcius (°C) into kelvin (K).",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(37 °C = 37 + 273 = ) 310 K", marks: 6, contextNote: "Partial credit (3): partial answer e.g. 37-273" },
+    { id: "r1", kind: "criterion", verbatim: "(37 °C = 37 + 273 = ) 310 K", marks: 6, contextNote: "Partial credit (3): partial answer e.g. 37-273", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -995,7 +995,7 @@ export const CARDS: SecCard[] = [
     questionText: "Thermometers are designed to make use of thermometric properties. What is a thermometric property?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(measurable) property which changes with temperature change", marks: 6, contextNote: "The scheme gives (3) for a partial answer." },
+    { id: "r1", kind: "criterion", verbatim: "(measurable) property which changes with temperature change", marks: 6, contextNote: "The scheme gives (3) for a partial answer.", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -1021,7 +1021,7 @@ export const CARDS: SecCard[] = [
     questionText: "Two thermometers may not give the same reading for a person’s temperature, even though both thermometers are working correctly. Explain why this is the case.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "different thermometric properties behave differently with changing temperature", marks: 4, contextNote: "The scheme gives (2) for a partial answer." },
+    { id: "r1", kind: "criterion", verbatim: "different thermometric properties behave differently with changing temperature", marks: 4, contextNote: "The scheme gives (2) for a partial answer.", permittedMarks: [0,2,4] },
     ],
   } as SecCard,
   {
@@ -1034,7 +1034,7 @@ export const CARDS: SecCard[] = [
     questionText: "U−value is a measure of the rate of heat loss through walls and windows. Describe two ways of reducing heat loss from a building.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "Insulation and double glazing", marks: 6, contextNote: "The scheme gives (3) for a partial answer." },
+    { id: "r1", kind: "criterion", verbatim: "Insulation and double glazing", marks: 6, contextNote: "The scheme gives (3) for a partial answer.", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -1047,7 +1047,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is nuclear fission?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "splitting up of a nucleus ( into two parts) with the emission of particles /energy", marks: 6, contextNote: "The scheme gives (3) for a partial answer." },
+    { id: "r1", kind: "criterion", verbatim: "splitting up of a nucleus ( into two parts) with the emission of particles /energy", marks: 6, contextNote: "The scheme gives (3) for a partial answer.", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -1060,7 +1060,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the function of the control rods in a fission reactor?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "absorb neutrons / slow down the rate of fission/reaction", marks: null, contextNote: "The scheme gives (3) for a partial answer.", group: {"claimMax":1,"perOption":6,"options":["absorb neutrons","slow down the rate of fission/reaction"]} },
+    { id: "r1", kind: "criterion", verbatim: "absorb neutrons / slow down the rate of fission/reaction", marks: 6, contextNote: "The scheme gives (3) for a partial answer.", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -1087,7 +1087,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one disadvantage of nuclear fission.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "radioactive waste/ explosions/nuclear accidents", marks: 6, contextNote: "The scheme gives (3) for a partial answer." },
+    { id: "r1", kind: "criterion", verbatim: "radioactive waste/ explosions/nuclear accidents", marks: 6, contextNote: "The scheme gives (3) for a partial answer.", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -1101,7 +1101,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is meant by radioactivity?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(spontaneous) emission of (alpha and beta particles and gamma) rays from unstable nuclei", marks: 6, contextNote: "The scheme gives (3) for a partial answer." },
+    { id: "r1", kind: "criterion", verbatim: "(spontaneous) emission of (alpha and beta particles and gamma) rays from unstable nuclei", marks: 6, contextNote: "The scheme gives (3) for a partial answer.", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -1144,7 +1144,7 @@ export const CARDS: SecCard[] = [
     questionText: "What are isotopes?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "atoms of the same element with different numbers of neutrons", marks: 6, contextNote: "Partial credit (3): partial answer e.g. named isotope" },
+    { id: "r1", kind: "criterion", verbatim: "atoms of the same element with different numbers of neutrons", marks: 6, contextNote: "Partial credit (3): partial answer e.g. named isotope", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -1204,7 +1204,7 @@ export const CARDS: SecCard[] = [
     questionText: "X‐rays are made by accelerating electrons across an X‐ray tube. How are the electrons produced in an X‐ray tube?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "thermionic emission / hot cathode", marks: null, contextNote: "The scheme gives (4) for a partial answer.", group: {"claimMax":1,"perOption":7,"options":["thermionic emission","hot cathode"]} },
+    { id: "r1", kind: "criterion", verbatim: "thermionic emission / hot cathode", marks: 7, contextNote: "The scheme gives (4) for a partial answer.", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -1217,7 +1217,7 @@ export const CARDS: SecCard[] = [
     questionText: "A drop has a volume of 2.03 × 10⁻¹⁷ m³ and a density of 886 kg m⁻³. Calculate the mass of the drop.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(M = ρV = (886)(2.03 × 10⁻¹⁷) = ) 1.8 × 10⁻¹⁴ kg", marks: 7, contextNote: "The scheme gives (4) for a partial answer." },
+    { id: "r1", kind: "criterion", verbatim: "(M = ρV = (886)(2.03 × 10⁻¹⁷) = ) 1.8 × 10⁻¹⁴ kg", marks: 7, contextNote: "The scheme gives (4) for a partial answer.", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -1230,7 +1230,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw the circuit symbol for a battery.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "Draw the circuit symbol for a battery.", marks: 7, contextNote: "The scheme draws the symbol (shown at the reveal) and prices it 7; it prints no words for it. It gives (4) for \"partial answer e.g. capacitor //supply symbol\".", ask: true },
+    { id: "r1", kind: "criterion", verbatim: "Draw the circuit symbol for a battery.", marks: 7, contextNote: "The scheme draws the symbol (shown at the reveal) and prices it 7; it prints no words for it. It gives (4) for \"partial answer e.g. capacitor //supply symbol\".", permittedMarks: [0,4,7], ask: true },
     ],
     figure: {
           "candId": "physics-2021-ol-q13e-scheme",
@@ -1252,7 +1252,7 @@ export const CARDS: SecCard[] = [
     questionText: "In the oil drop experiment, Millikan applied an electric field between the plates until the drop no longer moved up or down. What is an electric field?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "region/space around a charge in which another charged particle will experience a force", marks: 7, contextNote: "The scheme gives (4) for a partial answer." },
+    { id: "r1", kind: "criterion", verbatim: "region/space around a charge in which another charged particle will experience a force", marks: 7, contextNote: "The scheme gives (4) for a partial answer.", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -1265,7 +1265,7 @@ export const CARDS: SecCard[] = [
     questionText: "Sketch the electric field that is formed between two oppositely charged parallel plates.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "correct diagram", marks: 7, contextNote: "The scheme prints no answer here, only what earns the marks. The scheme gives (4) for a partial answer." },
+    { id: "r1", kind: "criterion", verbatim: "correct diagram", marks: 7, contextNote: "The scheme prints no answer here, only what earns the marks. The scheme gives (4) for a partial answer.", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2021-ol-q13g-scheme",
@@ -1288,7 +1288,7 @@ export const CARDS: SecCard[] = [
     questionText: "The rocket was visible in Irish skies 15 minutes after take‐off. At that time it had travelled a distance of 6484 km. Calculate the rocket’s average speed during this part of the journey.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(v= s/t = (6484 ×10³)/((15)(60)) =) 7.2 km s⁻¹", marks: 6, contextNote: "The scheme gives (3) for a partial answer." },
+    { id: "r1", kind: "criterion", verbatim: "(v= s/t = (6484 ×10³)/((15)(60)) =) 7.2 km s⁻¹", marks: 6, contextNote: "The scheme gives (3) for a partial answer.", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -1302,7 +1302,7 @@ export const CARDS: SecCard[] = [
     questionText: "The rocket later docked on the ISS. The ISS orbits the Earth every 93 minutes. How many full orbits of the Earth does the ISS complete each day?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(number of orbits = (24)(60)/93 = 15.48 = ) 15", marks: 6, contextNote: "The scheme gives (3) for a partial answer." },
+    { id: "r1", kind: "criterion", verbatim: "(number of orbits = (24)(60)/93 = 15.48 = ) 15", marks: 6, contextNote: "The scheme gives (3) for a partial answer.", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -1315,9 +1315,9 @@ export const CARDS: SecCard[] = [
     questionText: "Newton’s law of universal gravitation describes the force of attraction between the ISS and the Earth. State Newton’s law of universal gravitation.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "Force of attraction between two point masses is proportional to the product of the masses and inversely proportional to the square of the distance between them", marks: 6, contextNote: "Answers that are separated by a double solidus, //, are answers which are mutually exclusive. A partial answer from one side of the // may not be taken in conjunction with a partial answer from the other side.", route: "side-a" },
-    { id: "r2", kind: "point", verbatim: "// F∝ m₁m₂/d²", marks: 6, route: "side-b" },
-    { id: "r3", kind: "point", verbatim: "//F= G m₁m₂/d²", marks: 6, contextNote: "The scheme gives (3) for a partial answer.", route: "side-c" },
+    { id: "r1", kind: "criterion", verbatim: "Force of attraction between two point masses is proportional to the product of the masses and inversely proportional to the square of the distance between them", marks: 6, contextNote: "Answers that are separated by a double solidus, //, are answers which are mutually exclusive. A partial answer from one side of the // may not be taken in conjunction with a partial answer from the other side.", permittedMarks: [0,3,6], route: "side-a" },
+    { id: "r2", kind: "criterion", verbatim: "// F∝ m₁m₂/d²", marks: 6, permittedMarks: [0,3,6], route: "side-b" },
+    { id: "r3", kind: "criterion", verbatim: "//F= G m₁m₂/d²", marks: 6, contextNote: "The scheme gives (3) for a partial answer.", permittedMarks: [0,3,6], route: "side-c" },
     ],
   } as SecCard,
   {
@@ -1331,7 +1331,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the astronaut’s weight on Earth.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(weight = mg = (85)(9.8) = ) 833 N", marks: 4, contextNote: "The scheme gives (2) for a partial answer." },
+    { id: "r1", kind: "criterion", verbatim: "(weight = mg = (85)(9.8) = ) 833 N", marks: 4, contextNote: "The scheme gives (2) for a partial answer.", permittedMarks: [0,2,4] },
     ],
   } as SecCard,
   {
@@ -1373,7 +1373,7 @@ export const CARDS: SecCard[] = [
     questionText: "As charge builds up on a cloud, the cloud induces a charge on objects on Earth. Explain how objects can be charged by induction. (A labelled diagram may help your answer.)",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "r1", kind: "point", verbatim: "a charged object A is brought near to but not touching a neutral conducting object B object B is then earthed.", marks: 10, contextNote: "The scheme gives 10 for \"three lines correct\", (7) for \"two lines correct\" and (4) for a partial answer; marks may be obtained from a diagram." },
+    { id: "r1", kind: "criterion", verbatim: "a charged object A is brought near to but not touching a neutral conducting object B object B is then earthed.", marks: 10, contextNote: "The scheme gives 10 for \"three lines correct\", (7) for \"two lines correct\" and (4) for a partial answer; marks may be obtained from a diagram.", permittedMarks: [0,4,7,10] },
     ],
     figure: {
           "candId": "physics-2021-ol-q14bi-scheme",
@@ -1396,7 +1396,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the power generated when lightning discharges.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(P= E/t = (0.9 ×10⁹)/(3 × 10⁻⁴) =) 3× 10¹² W", marks: 6, contextNote: "The scheme gives (3) for a partial answer." },
+    { id: "r1", kind: "criterion", verbatim: "(P= E/t = (0.9 ×10⁹)/(3 × 10⁻⁴) =) 3× 10¹² W", marks: 6, contextNote: "The scheme gives (3) for a partial answer.", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -1425,7 +1425,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is a magnetic field?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "region/space around a magnet where magnetic forces act", marks: 6, contextNote: "The scheme gives (3) for a partial answer." },
+    { id: "r1", kind: "criterion", verbatim: "region/space around a magnet where magnetic forces act", marks: 6, contextNote: "The scheme gives (3) for a partial answer.", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -1453,7 +1453,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a diagram to show the magnetic field around a current‐carrying conductor.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "correct diagram", marks: 6, contextNote: "The scheme prints no answer here, only what earns the marks. The scheme gives (3) for a partial answer." },
+    { id: "r1", kind: "criterion", verbatim: "correct diagram", marks: 6, contextNote: "The scheme prints no answer here, only what earns the marks. The scheme gives (3) for a partial answer.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2021-ol-q14ciii-scheme",
@@ -1490,7 +1490,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one use of magnets.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "in compass for direction / to seal fridge door", marks: null, contextNote: "Partial credit (2): general use e.g. in radio, cars, etc The scheme prints them as \"specific use e.g. ...\".", openList: true, group: {"claimMax":1,"perOption":4,"options":["in compass for direction","to seal fridge door"]} },
+    { id: "r1", kind: "criterion", verbatim: "in compass for direction / to seal fridge door", marks: 4, contextNote: "Partial credit (2): general use e.g. in radio, cars, etc The scheme prints them as \"specific use e.g. ...\".", permittedMarks: [0,2,4], openList: true },
     ],
   } as SecCard,
   {
@@ -1532,7 +1532,7 @@ export const CARDS: SecCard[] = [
     questionText: "A sonometer, shown above, can be used to investigate the relationship between the frequency of a stretched string and its length. State this relationship.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "frequency is inversely proportional to the length / fl = k / f∝ 1/l", marks: null, contextNote: "The scheme gives (3) for a partial answer.", group: {"claimMax":1,"perOption":6,"options":["frequency is inversely proportional to the length","fl = k","f∝ 1/l"]} },
+    { id: "r1", kind: "criterion", verbatim: "frequency is inversely proportional to the length / fl = k / f∝ 1/l", marks: 6, contextNote: "The scheme gives (3) for a partial answer.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2021-ol-q14d-sonometer",
@@ -1566,7 +1566,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is meant by nuclear fission?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "splitting a nucleus [by a neutron, releasing energy]", marks: 7, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "splitting a nucleus [by a neutron, releasing energy]", marks: 7, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -1579,7 +1579,7 @@ export const CARDS: SecCard[] = [
     questionText: "A fuse is a safety device used in an electrical plug. Describe how a fuse works.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "melts/breaks when current is too high", marks: 7, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "melts/breaks when current is too high", marks: 7, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -1592,7 +1592,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain what is meant by the half‐life of a radioactive sample.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "the time for half the sample to decay / the time for its activity to halve", marks: 7, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "the time for half the sample to decay / the time for its activity to halve", marks: 7, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -1606,7 +1606,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is meant by velocity?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "rate of change of displacement / speed in a given direction / s ÷ t", marks: 6, contextNote: "[–1 if “distance” used instead of “displacement”] [accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "rate of change of displacement / speed in a given direction / s ÷ t", marks: 6, contextNote: "[–1 if “distance” used instead of “displacement”] [accept partial answer for 3]", permittedMarks: [0,3,5,6] },
     ],
   } as SecCard,
   {
@@ -1620,7 +1620,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the acceleration of the train. Include units in your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "25 ÷ 360 = 0.069", marks: 4, contextNote: "[accept partial answer for 2, e.g. a = (v-u)/t]" },
+    { id: "r1", kind: "criterion", verbatim: "25 ÷ 360 = 0.069", marks: 4, contextNote: "[accept partial answer for 2, e.g. a = (v-u)/t]", permittedMarks: [0,2,4] },
     { id: "r2", kind: "point", verbatim: "m s⁻²", marks: 2 },
     ],
   } as SecCard,
@@ -1635,7 +1635,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the force required to accelerate the train.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "420000 × 0.069 = 29166.7 N", marks: 6, contextNote: "[accept partial answer for 3, e.g. F = ma]" },
+    { id: "r1", kind: "criterion", verbatim: "420000 × 0.069 = 29166.7 N", marks: 6, contextNote: "[accept partial answer for 3, e.g. F = ma]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -1649,7 +1649,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the distance the train travelled in 6 minutes.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "4500 m", marks: 6, contextNote: "[accept partial answer for 3, e.g. s = ut + ½at²]" },
+    { id: "r1", kind: "criterion", verbatim: "4500 m", marks: 6, contextNote: "[accept partial answer for 3, e.g. s = ut + ½at²]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -1663,7 +1663,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the distance the train travelled during this 15 minute interval.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "25 × 15 × 60 = 22500 m", marks: 6, contextNote: "[accept partial answer for 3, e.g. formula for distance]" },
+    { id: "r1", kind: "criterion", verbatim: "25 × 15 × 60 = 22500 m", marks: 6, contextNote: "[accept partial answer for 3, e.g. formula for distance]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -1712,7 +1712,7 @@ export const CARDS: SecCard[] = [
     questionText: "Ice has a latent heat of 330000 J kg⁻¹. Calculate how much energy is required to change 0.2 kg of ice to water.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "330000 × 0.2 = 66000 J", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "330000 × 0.2 = 66000 J", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -1725,7 +1725,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain why a steam burn is more dangerous than a burn from boiling water.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "steam has more energy / steam may have higher temperature", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "steam has more energy / steam may have higher temperature", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -1739,7 +1739,7 @@ export const CARDS: SecCard[] = [
     questionText: "A thermometer uses a particular thermometric property to measure temperature. What is meant by a thermometric property?",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r1", kind: "point", verbatim: "one that changes [measurably] with heat/temperature", marks: 5, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "one that changes [measurably] with heat/temperature", marks: 5, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,5] },
     ],
   } as SecCard,
   {
@@ -1780,7 +1780,7 @@ export const CARDS: SecCard[] = [
     questionText: "The image formed is real. Explain what is meant by a real image.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "one formed by the intersection of rays / one formed on a screen", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "one formed by the intersection of rays / one formed on a screen", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2022-ol-q9-diagram",
@@ -1824,7 +1824,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one use for a concave mirror.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "shaving / dentistry / headlights / searchlights / satellite dishes", marks: null, contextNote: "[accept partial answer for 2]", openList: true, group: {"claimMax":1,"perOption":4,"options":["shaving","dentistry","headlights","searchlights","satellite dishes"]} },
+    { id: "r1", kind: "criterion", verbatim: "shaving / dentistry / headlights / searchlights / satellite dishes", marks: 4, contextNote: "[accept partial answer for 2]", permittedMarks: [0,2,4], openList: true },
     ],
   } as SecCard,
   {
@@ -1838,7 +1838,7 @@ export const CARDS: SecCard[] = [
     questionText: "The image produced in a convex mirror is always virtual. Explain what is meant by a virtual image.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "one formed by the apparent intersection of rays / one not formed on a screen", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "one formed by the apparent intersection of rays / one not formed on a screen", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -1862,7 +1862,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one use for a convex mirror.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "cars / shops / roads", marks: null, contextNote: "[accept partial answer for 2]", openList: true, group: {"claimMax":1,"perOption":4,"options":["cars","shops","roads"]} },
+    { id: "r1", kind: "criterion", verbatim: "cars / shops / roads", marks: 4, contextNote: "[accept partial answer for 2]", permittedMarks: [0,2,4], openList: true },
     ],
   } as SecCard,
   {
@@ -1875,7 +1875,7 @@ export const CARDS: SecCard[] = [
     questionText: "Sound is also an example of a longitudinal wave. What is a longitudinal wave?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "wave displacement is parallel to direction of wave", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "wave displacement is parallel to direction of wave", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -1889,7 +1889,7 @@ export const CARDS: SecCard[] = [
     questionText: "A doorway may cause a sound wave to diffract but it will not cause a light wave to do so. Explain why.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "appropriate reference to width of doorway and wavelength of sound/light", marks: 6, contextNote: "[accept partial answer for 3] The scheme prints no answer here, only what earns the marks." },
+    { id: "r1", kind: "criterion", verbatim: "appropriate reference to width of doorway and wavelength of sound/light", marks: 6, contextNote: "[accept partial answer for 3] The scheme prints no answer here, only what earns the marks.", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -1902,7 +1902,7 @@ export const CARDS: SecCard[] = [
     questionText: "Sound waves do not undergo polarisation but light waves do. What is meant by polarisation?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "wave vibrations restricted to one plane", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "wave vibrations restricted to one plane", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -1916,7 +1916,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is meant by resonance?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "transfer of energy between two objects of similar natural frequency", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "transfer of energy between two objects of similar natural frequency", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -1929,7 +1929,7 @@ export const CARDS: SecCard[] = [
     questionText: "The frequency of a sound wave is 2800 Hz and it has a wavelength of 0.12 m. Calculate the speed of the wave.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r1", kind: "point", verbatim: "2800 × 0.12 = 336 m s⁻¹", marks: 5, contextNote: "[accept partial answer for 3, e.g. c = fλ]" },
+    { id: "r1", kind: "criterion", verbatim: "2800 × 0.12 = 336 m s⁻¹", marks: 5, contextNote: "[accept partial answer for 3, e.g. c = fλ]", permittedMarks: [0,3,5] },
     ],
   } as SecCard,
   {
@@ -1943,7 +1943,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is electric current?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "flow of charge", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "flow of charge", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -1956,7 +1956,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name an instrument used to measure electric current.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "ammeter /galvanometer / multimeter", marks: 6, contextNote: "[accept partial answer for 3, e.g. voltmeter, ohmmeter]" },
+    { id: "r1", kind: "criterion", verbatim: "ammeter /galvanometer / multimeter", marks: 6, contextNote: "[accept partial answer for 3, e.g. voltmeter, ohmmeter]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -1982,7 +1982,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name the subatomic particle that is the charge carrier in a metal.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "electron", marks: 6, contextNote: "[accept partial answer for 3, e.g. proton, neutron]" },
+    { id: "r1", kind: "criterion", verbatim: "electron", marks: 6, contextNote: "[accept partial answer for 3, e.g. proton, neutron]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -1995,7 +1995,7 @@ export const CARDS: SecCard[] = [
     questionText: "A charge of 30 C passes through a wire in a time of 6 s. Calculate the current flowing in the wire.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "30 ÷ 6 = 5 A", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "30 ÷ 6 = 5 A", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -2009,7 +2009,7 @@ export const CARDS: SecCard[] = [
     questionText: "The wire has a resistance of 3 Ω. Calculate the potential difference (voltage) across the wire.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "5 × 3 = 15 V", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "5 × 3 = 15 V", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -2023,7 +2023,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the resistance of a 3 m piece of the same wire?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "24 Ω / double", marks: 4, contextNote: "[accept partial answer for 2]" },
+    { id: "r1", kind: "criterion", verbatim: "24 Ω / double", marks: 4, contextNote: "[accept partial answer for 2]", permittedMarks: [0,2,4] },
     ],
   } as SecCard,
   {
@@ -2037,7 +2037,7 @@ export const CARDS: SecCard[] = [
     questionText: "State the relationship between the resistance of a wire and its cross‐sectional area.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "inversely proportional", marks: 4, contextNote: "[accept partial answer for 2]" },
+    { id: "r1", kind: "criterion", verbatim: "inversely proportional", marks: 4, contextNote: "[accept partial answer for 2]", permittedMarks: [0,2,4] },
     ],
   } as SecCard,
   {
@@ -2079,7 +2079,7 @@ export const CARDS: SecCard[] = [
     questionText: "How are electrons produced in an X–ray tube?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "thermionic emission / hot cathode", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "thermionic emission / hot cathode", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -2093,7 +2093,7 @@ export const CARDS: SecCard[] = [
     questionText: "How are electrons accelerated in an X–ray tube?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "[high] voltage", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "[high] voltage", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -2107,7 +2107,7 @@ export const CARDS: SecCard[] = [
     questionText: "Tungsten is often used as the target in an X–ray tube. State one property of tungsten that makes it suitable to use as the target.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "high melting point / high specific heat capacity", marks: null, contextNote: "[accept partial answer for 3]", openList: true, group: {"claimMax":1,"perOption":6,"options":["high melting point","high specific heat capacity"]} },
+    { id: "r1", kind: "criterion", verbatim: "high melting point / high specific heat capacity", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6], openList: true },
     ],
   } as SecCard,
   {
@@ -2121,7 +2121,7 @@ export const CARDS: SecCard[] = [
     questionText: "What material could be used to ensure that the X–rays do not escape from the X–ray tube?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "lead", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "lead", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -2149,7 +2149,7 @@ export const CARDS: SecCard[] = [
     questionText: "State the formula used to calculate the velocity.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "s ÷ t", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "s ÷ t", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -2191,7 +2191,7 @@ export const CARDS: SecCard[] = [
     questionText: "How did the student use these measurements to calculate acceleration?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "alt", verbatim: "(v – u) ÷ t or (v² – u²) ÷ 2s", marks: 4, contextNote: "[accept partial answer for 2]" },
+    { id: "r1", kind: "criterion", verbatim: "(v – u) ÷ t or (v² – u²) ÷ 2s", marks: 4, contextNote: "[accept partial answer for 2]", permittedMarks: [0,2,4] },
     ],
   } as SecCard,
   {
@@ -2233,7 +2233,7 @@ export const CARDS: SecCard[] = [
     questionText: "State the formula used to calculate n.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "sin i ÷ sin r", marks: 4, contextNote: "[accept partial answer for 2]" },
+    { id: "r1", kind: "criterion", verbatim: "sin i ÷ sin r", marks: 4, contextNote: "[accept partial answer for 2]", permittedMarks: [0,2,4] },
     ],
   } as SecCard,
   {
@@ -2303,7 +2303,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe how the student knew that resonance had occurred.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "paper rider jumps / loud sound", marks: 4, contextNote: "[accept partial answer for 2]" },
+    { id: "r1", kind: "criterion", verbatim: "paper rider jumps / loud sound", marks: 4, contextNote: "[accept partial answer for 2]", permittedMarks: [0,2,4] },
     ],
   } as SecCard,
   {
@@ -2331,7 +2331,7 @@ export const CARDS: SecCard[] = [
     questionText: "State the formula used to calculate the heat gained by a material as it changes temperature.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "mcΔθ", marks: 4, contextNote: "[accept partial answer for 2, e.g. CΔθ]" },
+    { id: "r1", kind: "criterion", verbatim: "mcΔθ", marks: 4, contextNote: "[accept partial answer for 2, e.g. CΔθ]", permittedMarks: [0,2,4] },
     ],
   } as SecCard,
   {
@@ -2359,7 +2359,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain how your graph verifies Joule’s law.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "I² proportional to Δθ", marks: 4, contextNote: "[accept partial answer for 2]" },
+    { id: "r1", kind: "criterion", verbatim: "I² proportional to Δθ", marks: 4, contextNote: "[accept partial answer for 2]", permittedMarks: [0,2,4] },
     ],
   } as SecCard,
   {
@@ -2372,7 +2372,7 @@ export const CARDS: SecCard[] = [
     questionText: "State Newton’s first law of motion.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "a body remains at rest [or moving at constant velocity] unless an [unbalanced, external] force acts on it", marks: 7, contextNote: "[accept partial answer for 4, e.g Newton’s second law of motion]" },
+    { id: "r1", kind: "criterion", verbatim: "a body remains at rest [or moving at constant velocity] unless an [unbalanced, external] force acts on it", marks: 7, contextNote: "[accept partial answer for 4, e.g Newton’s second law of motion]", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -2385,7 +2385,7 @@ export const CARDS: SecCard[] = [
     questionText: "A boy applies a force of 20 N to pull his sleigh for 150 m. Calculate the work done by the boy.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "20 × 150 = 3000 J", marks: 7, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "20 × 150 = 3000 J", marks: 7, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -2398,7 +2398,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the difference between heat and temperature?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "alt", verbatim: "heat is a form of energy / temperature is a measure of hotness [state or imply]", marks: 7, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "heat is a form of energy / temperature is a measure of hotness [state or imply]", marks: 7, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -2411,7 +2411,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe how to charge an electroscope.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "touch with charged object / bring charged object close and earth electroscope", marks: 7, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "touch with charged object / bring charged object close and earth electroscope", marks: 7, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -2424,7 +2424,7 @@ export const CARDS: SecCard[] = [
     questionText: "Two resistors of resistance 4 Ω and 7 Ω are connected in series. Calculate the combined resistance of the two resistors.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "4 + 7 = 11 Ω", marks: 7, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "4 + 7 = 11 Ω", marks: 7, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -2437,7 +2437,7 @@ export const CARDS: SecCard[] = [
     questionText: "When the frequency of a sound wave increases, its pitch also increases. What is observed to happen to a sound when its amplitude increases?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "it gets louder", marks: 7, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "it gets louder", marks: 7, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -2450,7 +2450,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe how to show the magnetic field of a bar magnet.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "distribute iron filings / move compass", marks: 7, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "distribute iron filings / move compass", marks: 7, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -2478,7 +2478,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one precaution the student took to ensure an accurate result.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "avoid error of parallax / smooth runway", marks: null, contextNote: "[accept partial answer for 2]", openList: true, group: {"claimMax":1,"perOption":4,"options":["avoid error of parallax","smooth runway"]} },
+    { id: "r1", kind: "criterion", verbatim: "avoid error of parallax / smooth runway", marks: 4, contextNote: "[accept partial answer for 2]", permittedMarks: [0,2,4], openList: true },
     ],
   } as SecCard,
   {
@@ -2492,7 +2492,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain how your graph shows that acceleration is proportional to force.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "straight line (through the origin)", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "straight line (through the origin)", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -2506,7 +2506,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe how the student found the position of the image.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "move screen/mirror/object / sharpest image is formed", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "move screen/mirror/object / sharpest image is formed", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -2530,7 +2530,7 @@ export const CARDS: SecCard[] = [
     questionText: "State the formula used to calculate the focal length f.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "1/u + 1/v = 1/f", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "1/u + 1/v = 1/f", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -2554,7 +2554,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate f.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "f = 15.1 cm", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "f = 15.1 cm", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -2578,7 +2578,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe how the student could have improved the experiment.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "e.g. repeat and average", marks: 4, contextNote: "[accept partial answer for 2]" },
+    { id: "r1", kind: "criterion", verbatim: "e.g. repeat and average", marks: 4, contextNote: "[accept partial answer for 2]", permittedMarks: [0,2,4] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -2652,7 +2652,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why did the student crush the ice before adding it to the calorimeter?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "melts faster / increase surface area / all at the same temperature/0 °C", marks: 4, contextNote: "[accept partial answer for 2]" },
+    { id: "r1", kind: "criterion", verbatim: "melts faster / increase surface area / all at the same temperature/0 °C", marks: 4, contextNote: "[accept partial answer for 2]", permittedMarks: [0,2,4] },
     ],
   } as SecCard,
   {
@@ -2666,7 +2666,7 @@ export const CARDS: SecCard[] = [
     questionText: "What was the cloth used for in this experiment?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "to dry the ice", marks: 4, contextNote: "[accept partial answer for 2]" },
+    { id: "r1", kind: "criterion", verbatim: "to dry the ice", marks: 4, contextNote: "[accept partial answer for 2]", permittedMarks: [0,2,4] },
     ],
     figure: {
           "candId": "physics-2023-ol-q3-diagram",
@@ -2688,7 +2688,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the fall in temperature of the calorimeter and water.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "23 – 16 = 7 °C", marks: 4, contextNote: "[accept partial answer for 2]" },
+    { id: "r1", kind: "criterion", verbatim: "23 – 16 = 7 °C", marks: 4, contextNote: "[accept partial answer for 2]", permittedMarks: [0,2,4] },
     ],
   } as SecCard,
   {
@@ -2702,7 +2702,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the mass of the water.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "0.181 – 0.083 = 0.098 kg", marks: 4, contextNote: "[accept partial answer for 2]" },
+    { id: "r1", kind: "criterion", verbatim: "0.181 – 0.083 = 0.098 kg", marks: 4, contextNote: "[accept partial answer for 2]", permittedMarks: [0,2,4] },
     ],
   } as SecCard,
   {
@@ -2746,7 +2746,7 @@ export const CARDS: SecCard[] = [
     questionText: "How did the student find the frequency values?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "from tuning fork", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "from tuning fork", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -2760,7 +2760,7 @@ export const CARDS: SecCard[] = [
     questionText: "The student knew that the column of air was vibrating at its fundamental frequency because resonance had occurred. How did the student know that resonance had occurred?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "loud sound", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "loud sound", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -2874,7 +2874,7 @@ export const CARDS: SecCard[] = [
     questionText: "How did the student check that the wire had the same diameter throughout its length?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "checked the diameter at various points", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "checked the diameter at various points", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -2888,7 +2888,7 @@ export const CARDS: SecCard[] = [
     questionText: "State the relationship between l and R.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "proportional", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "proportional", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -2902,7 +2902,7 @@ export const CARDS: SecCard[] = [
     questionText: "State the formula used to calculate ρ, the resistivity of the wire.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "ρ = RA/l", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "ρ = RA/l", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -2915,7 +2915,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is meant by the moment of a force?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "force × distance (to fulcrum) / the turning effect of the force", marks: 7, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "force × distance (to fulcrum) / the turning effect of the force", marks: 7, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -2928,7 +2928,7 @@ export const CARDS: SecCard[] = [
     questionText: "A car accelerates from a speed of 17 m s⁻¹ to a speed of 28 m s⁻¹ in a time of 8 s. Calculate the acceleration of the car.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(28 – 17)/8 = 1.375 m s⁻²", marks: 7, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "(28 – 17)/8 = 1.375 m s⁻²", marks: 7, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -2942,7 +2942,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe what happens during a solar eclipse.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "light from the Sun is blocked by the Moon", marks: 7, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "light from the Sun is blocked by the Moon", marks: 7, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -2956,7 +2956,7 @@ export const CARDS: SecCard[] = [
     questionText: "Lunar eclipses are more common than solar eclipses. Explain why.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "the Earth’s shadow is bigger than the Moon’s shadow", marks: 7, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "the Earth’s shadow is bigger than the Moon’s shadow", marks: 7, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -2969,7 +2969,7 @@ export const CARDS: SecCard[] = [
     questionText: "The light from the Sun is refracted as it passes through the Earth’s atmosphere. Explain what is meant by refraction.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "bending of a wave as it travels from one medium to another", marks: 7, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "bending of a wave as it travels from one medium to another", marks: 7, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -2996,7 +2996,7 @@ export const CARDS: SecCard[] = [
     questionText: "An astronaut weighs less on the Moon than she does on Earth. Distinguish between mass and weight.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "mass is how much matter is in something / weight is force of gravity", marks: 7, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "mass is how much matter is in something / weight is force of gravity", marks: 7, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -3009,7 +3009,7 @@ export const CARDS: SecCard[] = [
     questionText: "Infrared radiation lies just beyond red light in the electromagnetic spectrum, with a slightly longer wavelength. How can infrared radiation be detected?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "blackened thermometer / [digital] camera", marks: null, contextNote: "[accept partial answer for 4]", openList: true, group: {"claimMax":1,"perOption":7,"options":["blackened thermometer","[digital] camera"]} },
+    { id: "r1", kind: "criterion", verbatim: "blackened thermometer / [digital] camera", marks: 7, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,7], openList: true },
     ],
   } as SecCard,
   {
@@ -3022,7 +3022,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name the type of electromagnetic radiation that has a slightly shorter wavelength than visible light.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "ultraviolet / uv", marks: 7, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "ultraviolet / uv", marks: 7, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -3049,7 +3049,7 @@ export const CARDS: SecCard[] = [
     questionText: "State the principle of conservation of energy.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "alt", verbatim: "energy cannot be created or destroyed", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "energy cannot be created or destroyed", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -3063,7 +3063,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the main type of energy that the stone’s kinetic energy is being converted into as it travels upwards?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "potential energy", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "potential energy", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -3107,7 +3107,7 @@ export const CARDS: SecCard[] = [
     questionText: "If the light from a distant object comes to focus in front of the retina, the person will see a blurred image. This person is said to be short sighted. What type of lens is used to correct short sightedness?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "concave / diverging", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "concave / diverging", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -3121,7 +3121,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the power of the combination of the eye and the lens.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r1", kind: "point", verbatim: "P = 62 + (–2) = 60 m⁻¹", marks: 5, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "P = 62 + (–2) = 60 m⁻¹", marks: 5, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,5] },
     ],
   } as SecCard,
   {
@@ -3135,7 +3135,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the focal length of the lens in the glasses.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r1", kind: "point", verbatim: "f = 1 ÷ 2 = 0.5 m", marks: 5, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "f = 1 ÷ 2 = 0.5 m", marks: 5, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,5] },
     ],
   } as SecCard,
   {
@@ -3149,7 +3149,7 @@ export const CARDS: SecCard[] = [
     questionText: "A moment is a turning effect caused by a force. The 2 N force and the 4 N force result in clockwise moments about the midpoint of the metre stick. Calculate the total clockwise moment about the midpoint of the metre stick.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(2 × 0.1) + (4 × 0.3) = 1.4 N m", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "(2 × 0.1) + (4 × 0.3) = 1.4 N m", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2022-ol-q14c-diagram",
@@ -3171,7 +3171,7 @@ export const CARDS: SecCard[] = [
     questionText: "The 7 N force results in an anticlockwise moment about the midpoint of the metre stick. Calculate the total anticlockwise moment about the midpoint of the metre stick.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "7 × 0.2 = 1.4 N m", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "7 × 0.2 = 1.4 N m", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2022-ol-q14c-diagram",
@@ -3193,7 +3193,7 @@ export const CARDS: SecCard[] = [
     questionText: "State the law of equilibrium verified by the calculations in (i) and (ii).",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "clockwise moments = anti-clockwise moments", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "clockwise moments = anti-clockwise moments", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2022-ol-q14c-diagram",
@@ -3215,7 +3215,7 @@ export const CARDS: SecCard[] = [
     questionText: "The upward force on the metre stick is 15 N. Calculate the weight of the metre stick.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "15 – (7 + 2 + 4) = 2 N", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "15 – (7 + 2 + 4) = 2 N", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2022-ol-q14c-diagram",
@@ -3237,7 +3237,7 @@ export const CARDS: SecCard[] = [
     questionText: "Your calculations assume that the centre of gravity of the metre stick acts at the mid‐point of the metre stick. What might cause this assumption to be invalid?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "e.g. chipped metre stick etc.", marks: 4, contextNote: "[accept partial answer for 2]" },
+    { id: "r1", kind: "criterion", verbatim: "e.g. chipped metre stick etc.", marks: 4, contextNote: "[accept partial answer for 2]", permittedMarks: [0,2,4] },
     ],
     figure: {
           "candId": "physics-2022-ol-q14c-diagram",
@@ -3274,7 +3274,7 @@ export const CARDS: SecCard[] = [
     questionText: "How many neutrons are there in an atom of Ra₈₈ ²²⁶?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "226 – 88 = 138", marks: 6, contextNote: "[accept partial answer for 3, e.g. number of protons]" },
+    { id: "r1", kind: "criterion", verbatim: "226 – 88 = 138", marks: 6, contextNote: "[accept partial answer for 3, e.g. number of protons]", permittedMarks: [0,3,6] },
     ],
     questionFigure: {
           "candId": "physics-2022-ol-q14diii-question",
@@ -3296,7 +3296,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the daughter nucleus when an atom of Ra₈₈ ²²⁶ emits two alpha particles?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "Po²¹⁸₈₄", marks: 4, contextNote: "The scheme prices the nuclide [2 + 1 + 1]. [accept partial answer for 2]" },
+    { id: "r1", kind: "criterion", verbatim: "Po²¹⁸₈₄", marks: 4, contextNote: "The scheme prices the nuclide [2 + 1 + 1]. [accept partial answer for 2]", permittedMarks: [0,1,2,3,4] },
     ],
     questionFigure: {
           "candId": "physics-2022-ol-q14div-question",
@@ -3317,7 +3317,7 @@ export const CARDS: SecCard[] = [
     questionText: "Convert 30 °C into kelvin (K).",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "30 + 273 = 303 K", marks: 7, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "30 + 273 = 303 K", marks: 7, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -3330,7 +3330,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name an instrument used to measure voltage.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "voltmeter", marks: 7, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "voltmeter", marks: 7, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -3343,7 +3343,7 @@ export const CARDS: SecCard[] = [
     questionText: "An object has a height of 2 cm. Its image in a mirror has a height of 5 cm. Calculate the object’s magnification.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "5 ÷ 2 = 2.5", marks: 7, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "5 ÷ 2 = 2.5", marks: 7, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -3356,7 +3356,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain the difference between heat and temperature.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "heat is a form of energy / temperature is a measure of hotness", marks: 7, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "heat is a form of energy / temperature is a measure of hotness", marks: 7, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -3369,7 +3369,7 @@ export const CARDS: SecCard[] = [
     questionText: "What are complementary colours of light?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "a primary and a secondary colour / colours that combine to give white light", marks: 7, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "a primary and a secondary colour / colours that combine to give white light", marks: 7, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -3382,7 +3382,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe how infrared radiation can be detected.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "heating effect, etc.", marks: 7, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "heating effect, etc.", marks: 7, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -3395,7 +3395,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is meant by capacitance?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "ratio of charge to voltage", marks: 7, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "ratio of charge to voltage", marks: 7, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -3408,7 +3408,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe how white light can be separated into its constituent colours.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "prism / diffraction grating / etc.", marks: 7, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "prism / diffraction grating / etc.", marks: 7, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -3437,7 +3437,7 @@ export const CARDS: SecCard[] = [
     questionText: "As the carriage travels to the top, the carriage is gaining potential energy. What is meant by potential energy?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "energy due to position in a force field", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "energy due to position in a force field", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -3467,7 +3467,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the main energy conversion that takes place as the carriage falls?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "potential energy to kinetic energy", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "potential energy to kinetic energy", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -3481,7 +3481,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the time it takes the carriage to fall 37 m.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "26.9 ÷ 9.8 = 2.75 s", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "26.9 ÷ 9.8 = 2.75 s", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -3494,7 +3494,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is meant by refraction of light?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "the bending of light (as it travels from one medium to another)", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "the bending of light (as it travels from one medium to another)", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -3532,7 +3532,7 @@ export const CARDS: SecCard[] = [
     questionText: "Copy the diagram into your answerbook and label the angle of incidence i and the angle of refraction r.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "angles labelled", marks: 6, contextNote: "[accept partial answer for 3] The scheme prints no answer here, only what earns the marks." },
+    { id: "r1", kind: "criterion", verbatim: "angles labelled", marks: 6, contextNote: "[accept partial answer for 3] The scheme prints no answer here, only what earns the marks.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2023-ol-q8-diagram",
@@ -3554,7 +3554,7 @@ export const CARDS: SecCard[] = [
     questionText: "Converging lenses can be used in glasses to correct a sight defect. Which sight defect is corrected using a converging lens?",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r1", kind: "point", verbatim: "long-sightedness / hypermetropia / hyperopia", marks: 5, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "long-sightedness / hypermetropia / hyperopia", marks: 5, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,5] },
     ],
   } as SecCard,
   {
@@ -3583,7 +3583,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is meant by the U-value of a material?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "measure of the conducting/insulating property / the rate of transfer of energy (through unit area of a material when there is a temperature difference of 1 K between the two sides)", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "measure of the conducting/insulating property / the rate of transfer of energy (through unit area of a material when there is a temperature difference of 1 K between the two sides)", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -3612,7 +3612,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the volume of the brick in cm³.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "20 × 9 × 6 = 1080 cm³", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "20 × 9 × 6 = 1080 cm³", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2023-ol-q9-brick",
@@ -3634,8 +3634,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the density of the brick in g cm⁻³.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "conversion to grams", marks: 4, contextNote: "The scheme prints no answer here, only what earns the marks." },
-    { id: "r2", kind: "point", verbatim: "2000 ÷ 1080 = 1.85 g cm⁻³", marks: 2, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "conversion to grams", marks: 6, contextNote: "(4)\n2000 ÷ 1080 = 1.85 g cm⁻³ (2)\nThe scheme prints no answer here, only what earns the marks.\n[accept partial answer for 3]", permittedMarks: [0,2,3,4,6] },
     ],
     figure: {
           "candId": "physics-2023-ol-q9-brick",
@@ -3657,7 +3656,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is meant by non-renewable energy?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "energy that is not replaced as it is used", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "energy that is not replaced as it is used", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -3699,7 +3698,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is meant by reflection?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "bouncing of a wave off a surface", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "bouncing of a wave off a surface", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -3713,7 +3712,7 @@ export const CARDS: SecCard[] = [
     questionText: "What causes sound to refract as it moves from one medium to another?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "change in speed / change in (optical) density", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "change in speed / change in (optical) density", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -3727,9 +3726,9 @@ export const CARDS: SecCard[] = [
     questionText: "Describe a laboratory experiment to show that sound waves undergo interference.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "apparatus", marks: 4, contextNote: "The scheme prints no answer here, only what earns the marks." },
-    { id: "r2", kind: "criterion", verbatim: "method", marks: 4, contextNote: "The scheme prints no answer here, only what earns the marks." },
-    { id: "r3", kind: "criterion", verbatim: "observation", marks: 4, contextNote: "[accept partial answers for 2 in each case] The scheme prints no answer here, only what earns the marks." },
+    { id: "r1", kind: "criterion", verbatim: "apparatus", marks: 4, contextNote: "The scheme prints no answer here, only what earns the marks.", permittedMarks: [0,2,4] },
+    { id: "r2", kind: "criterion", verbatim: "method", marks: 4, contextNote: "The scheme prints no answer here, only what earns the marks.", permittedMarks: [0,2,4] },
+    { id: "r3", kind: "criterion", verbatim: "observation", marks: 4, contextNote: "[accept partial answers for 2 in each case] The scheme prints no answer here, only what earns the marks.", permittedMarks: [0,2,4] },
     ],
   } as SecCard,
   {
@@ -3743,7 +3742,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is meant by diffraction?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "spreading of a wave as it passes through a gap/around an object", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "spreading of a wave as it passes through a gap/around an object", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -3757,7 +3756,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why do sound waves not undergo polarisation?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "sound waves are longitudinal", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "sound waves are longitudinal", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -3785,7 +3784,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name an instrument used to measure electric current.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "ammeter", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "ammeter", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -3799,7 +3798,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the total current flowing in this circuit if the battery had a voltage of 12 V.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "12 ÷ 2.22 = 5.4 A", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "12 ÷ 2.22 = 5.4 A", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -3822,7 +3821,7 @@ export const CARDS: SecCard[] = [
     questionText: "The charged particles that carry current through a metallic conductor are electrons. Name the charged particles that carry current through an ionic solution such as copper sulfate solution?",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r1", kind: "point", verbatim: "ions", marks: 5, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "ions", marks: 5, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,5] },
     ],
   } as SecCard,
   {
@@ -3864,7 +3863,7 @@ export const CARDS: SecCard[] = [
     questionText: "How are the electrons produced in a cathode ray tube?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "thermionic emission", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "thermionic emission", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2023-ol-q12-crt",
@@ -3886,7 +3885,7 @@ export const CARDS: SecCard[] = [
     questionText: "How can the beam of electrons be deflected in a cathode ray tube?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "electric/magnetic field", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "electric/magnetic field", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2023-ol-q12-crt",
@@ -3908,7 +3907,7 @@ export const CARDS: SecCard[] = [
     questionText: "How is the beam of electrons detected in a cathode ray tube?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "light on a screen", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "light on a screen", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2023-ol-q12-crt",
@@ -3930,7 +3929,7 @@ export const CARDS: SecCard[] = [
     questionText: "How are the electrons accelerated to high speeds in an X-ray tube?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(high) voltage", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "(high) voltage", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2023-ol-q12-xray",
@@ -3952,7 +3951,7 @@ export const CARDS: SecCard[] = [
     questionText: "Tungsten is often used as the target in an X-ray tube because it has a high melting point. Why does the target in an X-ray tube need to have a high melting point?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "heat is produced", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "heat is produced", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2023-ol-q12-xray",
@@ -3974,7 +3973,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name one other type of electromagnetic radiation.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r1", kind: "point", verbatim: "e.g. gamma", marks: 5, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "e.g. gamma", marks: 5, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,5] },
     ],
   } as SecCard,
   {
@@ -3988,7 +3987,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is meant by nuclear fusion?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "joining of two nuclei", marks: 7, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "joining of two nuclei", marks: 7, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -4002,7 +4001,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why is there a huge force of electrostatic repulsion between two nuclei that are brought close to each other?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "they are both positively charged", marks: 7, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "they are both positively charged", marks: 7, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -4016,7 +4015,7 @@ export const CARDS: SecCard[] = [
     questionText: "The scientists used isotopes of hydrogen in this experiment. What are isotopes?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "atoms of the same atomic number but with different mass numbers", marks: 7, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "atoms of the same atomic number but with different mass numbers", marks: 7, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -4030,7 +4029,7 @@ export const CARDS: SecCard[] = [
     questionText: "In this experiment, 59 MJ of energy was produced during 5 s. Calculate the power generated.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "59 ÷ 5 = 11.8 MW", marks: 7, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "59 ÷ 5 = 11.8 MW", marks: 7, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -4044,7 +4043,7 @@ export const CARDS: SecCard[] = [
     questionText: "Nuclear power plants currently use nuclear fission, not nuclear fusion. What is meant by nuclear fission?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "the splitting of a nucleus", marks: 7, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "the splitting of a nucleus", marks: 7, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -4058,7 +4057,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the momentum of the train. Include units in your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "point", verbatim: "720 000", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "720 000", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     { id: "r2", kind: "point", verbatim: "kg m s⁻¹", marks: 3 },
     ],
   } as SecCard,
@@ -4088,7 +4087,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the initial velocity of the train after it joins with the carriage.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "720 000 ÷ 265 000 = 2.72 m s⁻¹", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "720 000 ÷ 265 000 = 2.72 m s⁻¹", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -4102,7 +4101,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the distance travelled by the train over the 8 minutes.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "22 × 8 × 60 = 10560 m", marks: 7, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "22 × 8 × 60 = 10560 m", marks: 7, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -4115,7 +4114,7 @@ export const CARDS: SecCard[] = [
     questionText: "The critical angle of the glass in an optical fibre is 43.6°. Calculate n, the refractive index of the glass.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "1/sin 43.6° = 1.45", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "1/sin 43.6° = 1.45", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -4128,7 +4127,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one use of an optical fibre.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "e.g. microsurgery", marks: 4, contextNote: "[accept partial answer for 2]" },
+    { id: "r1", kind: "criterion", verbatim: "e.g. microsurgery", marks: 4, contextNote: "[accept partial answer for 2]", permittedMarks: [0,2,4] },
     ],
   } as SecCard,
   {
@@ -4142,7 +4141,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe what is meant by an inverse square law.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "e.g. as one quantity doubles, the other quantity decreases by a factor of 4", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "e.g. as one quantity doubles, the other quantity decreases by a factor of 4", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -4156,9 +4155,9 @@ export const CARDS: SecCard[] = [
     questionText: "Describe a laboratory experiment that uses a Van de Graaff generator to show that charge resides on the outside of a hollow metal conductor.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "apparatus", marks: 4, contextNote: "The scheme prints no answer here, only what earns the marks." },
-    { id: "r2", kind: "criterion", verbatim: "method", marks: 4, contextNote: "The scheme prints no answer here, only what earns the marks." },
-    { id: "r3", kind: "criterion", verbatim: "observation", marks: 4, contextNote: "[accept partial answers for 2 in each case] The scheme prints no answer here, only what earns the marks." },
+    { id: "r1", kind: "criterion", verbatim: "apparatus", marks: 4, contextNote: "The scheme prints no answer here, only what earns the marks.", permittedMarks: [0,2,4] },
+    { id: "r2", kind: "criterion", verbatim: "method", marks: 4, contextNote: "The scheme prints no answer here, only what earns the marks.", permittedMarks: [0,2,4] },
+    { id: "r3", kind: "criterion", verbatim: "observation", marks: 4, contextNote: "[accept partial answers for 2 in each case] The scheme prints no answer here, only what earns the marks.", permittedMarks: [0,2,4] },
     ],
   } as SecCard,
   {
@@ -4172,7 +4171,7 @@ export const CARDS: SecCard[] = [
     questionText: "The picture on the right shows a student touching a Van de Graaff generator. Explain why her hair is standing up.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "hair is charged (and like charges repel)", marks: 4, contextNote: "[accept partial answer for 2]" },
+    { id: "r1", kind: "criterion", verbatim: "hair is charged (and like charges repel)", marks: 4, contextNote: "[accept partial answer for 2]", permittedMarks: [0,2,4] },
     ],
     figure: {
           "candId": "physics-2023-ol-q14c-vdg",
@@ -4194,7 +4193,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is a magnetic field?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "region where magnetic forces can be felt", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "region where magnetic forces can be felt", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -4208,8 +4207,8 @@ export const CARDS: SecCard[] = [
     questionText: "Describe a laboratory experiment to plot the magnetic field around a current-carrying conductor.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "apparatus", marks: 6, contextNote: "The scheme prints no answer here, only what earns the marks." },
-    { id: "r2", kind: "criterion", verbatim: "method", marks: 6, contextNote: "[accept partial answers for 3 in each case] The scheme prints no answer here, only what earns the marks." },
+    { id: "r1", kind: "criterion", verbatim: "apparatus", marks: 6, contextNote: "The scheme prints no answer here, only what earns the marks.", permittedMarks: [0,3,6] },
+    { id: "r2", kind: "criterion", verbatim: "method", marks: 6, contextNote: "[accept partial answers for 3 in each case] The scheme prints no answer here, only what earns the marks.", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -4223,7 +4222,7 @@ export const CARDS: SecCard[] = [
     questionText: "A straight piece of wire of length 1.8 m carrying a current of 3 A experiences a maximum force of 11 N when it is placed in a uniform magnetic field. Calculate the magnetic flux density.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "11 ÷ (3 × 1.8) = 2.04 T", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "11 ÷ (3 × 1.8) = 2.04 T", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -4250,7 +4249,7 @@ export const CARDS: SecCard[] = [
     questionText: "How did the student measure the weight of the metre stick?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "using a Newton balance / using a mass balance (and multiplying by g)", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "using a Newton balance / using a mass balance (and multiplying by g)", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2024-ol-q1-tables",
@@ -4272,7 +4271,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe how he found the centre of gravity of the metre stick.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "balance on a pivot", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "balance on a pivot", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2024-ol-q1-tables",
@@ -4294,7 +4293,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain why the student had to place the object outside the focal length of the lens.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "to get an image on the screen / to get a real image", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "to get an image on the screen / to get a real image", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -4308,7 +4307,7 @@ export const CARDS: SecCard[] = [
     questionText: "How did the student know that the correct image distance had been found?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "focussed image", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "focussed image", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -4322,7 +4321,7 @@ export const CARDS: SecCard[] = [
     questionText: "Using the Formulae and Tables booklet, write the lens formula used to calculate f.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "1/f = 1/u + 1/v", marks: 4, contextNote: "[accept partial answer for 2]" },
+    { id: "r1", kind: "criterion", verbatim: "1/f = 1/u + 1/v", marks: 4, contextNote: "[accept partial answer for 2]", permittedMarks: [0,2,4] },
     ],
   } as SecCard,
   {
@@ -4336,7 +4335,7 @@ export const CARDS: SecCard[] = [
     questionText: "Use the formula and the data in the table to calculate f.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "calculation of f", marks: 6, contextNote: "[accept partial answer for 3] The scheme prints no answer here, only what earns the marks." },
+    { id: "r1", kind: "criterion", verbatim: "calculation of f", marks: 6, contextNote: "[accept partial answer for 3] The scheme prints no answer here, only what earns the marks.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2024-ol-q2-table",
@@ -4358,7 +4357,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate A, the mass of the water mwater.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "0.262 – 0.106 = 0.156 kg", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "0.262 – 0.106 = 0.156 kg", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -4372,7 +4371,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate B, the increase in temperature of the calorimeter and the cold water.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "23 – 18 = 5 ℃", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "23 – 18 = 5 ℃", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -4386,7 +4385,7 @@ export const CARDS: SecCard[] = [
     questionText: "How did the student set the string vibrating?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "using a tuning fork / using a frequency generator / pluck the string", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "using a tuning fork / using a frequency generator / pluck the string", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2024-ol-q4-sonometer",
@@ -4408,7 +4407,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe what length l of string the student should measure.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "distance between the bridges", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "distance between the bridges", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2024-ol-q4-sonometer",
@@ -4430,7 +4429,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain why the tension of the string was kept constant.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "frequency depends on tension [state or imply] / fair test", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "frequency depends on tension [state or imply] / fair test", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2024-ol-q4-sonometer",
@@ -4452,7 +4451,7 @@ export const CARDS: SecCard[] = [
     questionText: "What was the function of the paper rider?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "indicates that resonance has occurred [state or imply]", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "indicates that resonance has occurred [state or imply]", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2024-ol-q4-sonometer",
@@ -4495,7 +4494,7 @@ export const CARDS: SecCard[] = [
     questionText: "State the principle of conservation of momentum.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(in a closed system, the total) momentum before (interaction) = (the total) momentum after / m₁u₁ + m₂u₂ = m₁v₁ + m₂v₂", marks: 7, contextNote: "[accept partial answer for 4 e.g. p=mv]" },
+    { id: "r1", kind: "criterion", verbatim: "(in a closed system, the total) momentum before (interaction) = (the total) momentum after / m₁u₁ + m₂u₂ = m₁v₁ + m₂v₂", marks: 7, contextNote: "[accept partial answer for 4 e.g. p=mv]", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -4508,7 +4507,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the difference between a scalar quantity and a vector quantity?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "a scalar quantity has magnitude only / a vector quantity has magnitude and direction", marks: 7, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "a scalar quantity has magnitude only / a vector quantity has magnitude and direction", marks: 7, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -4521,7 +4520,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one difference between light waves and sound waves.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "e.g. light waves do not need a medium to travel through / sound waves need a medium to travel through, etc.", marks: 7, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "e.g. light waves do not need a medium to travel through / sound waves need a medium to travel through, etc.", marks: 7, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -4534,7 +4533,7 @@ export const CARDS: SecCard[] = [
     questionText: "The Doppler effect is used in a radar system to detect the speed of cars. What is the Doppler effect? A labelled diagram may help you answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(apparent) change in frequency due to the movement of the source/observer", marks: 7, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "(apparent) change in frequency due to the movement of the source/observer", marks: 7, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -4547,7 +4546,7 @@ export const CARDS: SecCard[] = [
     questionText: "The solar constant (solar irradiance) is a measure of how much radiation from the Sun falls on each square metre of the Earth’s atmosphere in one second. It has a value of 1.36 kW m⁻². Calculate the amount of energy falling per second on an area of 72 m².",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "1360 × 72 = 97920 W", marks: 7, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "1360 × 72 = 97920 W", marks: 7, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -4560,7 +4559,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is meant by capacitance?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "C= Q/V", marks: 7, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "C= Q/V", marks: 7, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -4573,7 +4572,7 @@ export const CARDS: SecCard[] = [
     questionText: "State a safety precaution that should be taken when working with radioactive materials.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "e.g. use appropriate shielding for the type of radiation, distance yourself appropriately from source of radiation, wear protective clothing, etc.", marks: 7, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "e.g. use appropriate shielding for the type of radiation, distance yourself appropriately from source of radiation, wear protective clothing, etc.", marks: 7, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -4586,7 +4585,7 @@ export const CARDS: SecCard[] = [
     questionText: "The critical angle of diamond is 24.4°. Calculate n, the refractive index of the diamond.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "n = 2.42", marks: 7, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "n = 2.42", marks: 7, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -4628,7 +4627,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain the difference between mass and weight.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "e.g. mass is measure in kg / weight is measure in N, etc.", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "e.g. mass is measure in kg / weight is measure in N, etc.", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -4642,7 +4641,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the weight of a 537.5 kg mass.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "F = 537.5 × 9.8 = 5267.5 N", marks: 6, contextNote: "[accept partial answer for 3, e.g. F = ma]" },
+    { id: "r1", kind: "criterion", verbatim: "F = 537.5 × 9.8 = 5267.5 N", marks: 6, contextNote: "[accept partial answer for 3, e.g. F = ma]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -4656,7 +4655,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the work done in lifting this weight from the ground to a height of 46 cm.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "W = 5267.5 × 0.46 = 2423.05 J", marks: 6, contextNote: "[accept partial answer for 3, e.g. W = Fs]" },
+    { id: "r1", kind: "criterion", verbatim: "W = 5267.5 × 0.46 = 2423.05 J", marks: 6, contextNote: "[accept partial answer for 3, e.g. W = Fs]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -4670,7 +4669,7 @@ export const CARDS: SecCard[] = [
     questionText: "Momentum is important when moving the bus. What is meant by momentum?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "mass × velocity / mv", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "mass × velocity / mv", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -4684,7 +4683,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the momentum of the bus when its speed is 0.6 m s⁻¹. Include units in your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "19000 × 0.6 = 11 400", marks: 4, contextNote: "[accept partial answer for 2]" },
+    { id: "r1", kind: "criterion", verbatim: "19000 × 0.6 = 11 400", marks: 4, contextNote: "[accept partial answer for 2]", permittedMarks: [0,2,4] },
     { id: "r2", kind: "point", verbatim: "kg ms⁻¹", marks: 2 },
     ],
   } as SecCard,
@@ -4699,7 +4698,7 @@ export const CARDS: SecCard[] = [
     questionText: "Suggest a reason that the bus rolled to a stop.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r1", kind: "point", verbatim: "friction", marks: 5, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "friction", marks: 5, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,5] },
     ],
   } as SecCard,
   {
@@ -4713,7 +4712,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain what is meant by an image.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "intersection of rays", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "intersection of rays", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2024-ol-q8-plane-mirror",
@@ -4735,7 +4734,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one property of the image produced by a plane mirror.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "e.g. same size, lateral inversion, etc.", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "e.g. same size, lateral inversion, etc.", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2024-ol-q8-plane-mirror",
@@ -4779,9 +4778,9 @@ export const CARDS: SecCard[] = [
     questionText: "Describe an experiment to demonstrate this law of reflection.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "apparatus", marks: 4, contextNote: "The scheme prints no answer here, only what earns the marks." },
-    { id: "r2", kind: "criterion", verbatim: "method", marks: 4, contextNote: "The scheme prints no answer here, only what earns the marks." },
-    { id: "r3", kind: "criterion", verbatim: "observation", marks: 4, contextNote: "[accept partial answers for 2 in each case] The scheme prints no answer here, only what earns the marks." },
+    { id: "r1", kind: "criterion", verbatim: "apparatus", marks: 4, contextNote: "The scheme prints no answer here, only what earns the marks.", permittedMarks: [0,2,4] },
+    { id: "r2", kind: "criterion", verbatim: "method", marks: 4, contextNote: "The scheme prints no answer here, only what earns the marks.", permittedMarks: [0,2,4] },
+    { id: "r3", kind: "criterion", verbatim: "observation", marks: 4, contextNote: "[accept partial answers for 2 in each case] The scheme prints no answer here, only what earns the marks.", permittedMarks: [0,2,4] },
     ],
   } as SecCard,
   {
@@ -4795,7 +4794,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is meant by latent heat?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "heat energy needed to change state", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "heat energy needed to change state", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -4809,7 +4808,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain why the graph flattens out at A.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "changing state / no temperature change", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "changing state / no temperature change", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2024-ol-q9-graph",
@@ -4831,7 +4830,7 @@ export const CARDS: SecCard[] = [
     questionText: "The specific latent heat of vaporisation of the refrigerant is 141 100 J kg⁻¹. Calculate the heat energy needed to change 0.3 kg of refrigerant from liquid to gas.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "∆E= 0.3 × 141 100 = 42 330 J", marks: 6, contextNote: "[accept partial answer for 3 e.g. ∆E=ml]" },
+    { id: "r1", kind: "criterion", verbatim: "∆E= 0.3 × 141 100 = 42 330 J", marks: 6, contextNote: "[accept partial answer for 3 e.g. ∆E=ml]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -4881,7 +4880,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the process called when a gas changes into a liquid?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "condensation", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "condensation", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -4895,7 +4894,7 @@ export const CARDS: SecCard[] = [
     questionText: "Different thermometers are based on different thermometric properties. What is meant by a thermometric property?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "property that changes (measurably) with temperature", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "property that changes (measurably) with temperature", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -4908,7 +4907,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the thermometric property of an alcohol-in-glass thermometer?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "length", marks: 4, contextNote: "[accept partial answer for 2]" },
+    { id: "r1", kind: "criterion", verbatim: "length", marks: 4, contextNote: "[accept partial answer for 2]", permittedMarks: [0,2,4] },
     ],
   } as SecCard,
   {
@@ -4921,7 +4920,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one everyday use of a thermometer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "e.g. body temperature, cooking, etc.", marks: 4, contextNote: "[accept partial answer for 2]" },
+    { id: "r1", kind: "criterion", verbatim: "e.g. body temperature, cooking, etc.", marks: 4, contextNote: "[accept partial answer for 2]", permittedMarks: [0,2,4] },
     ],
   } as SecCard,
   {
@@ -4935,7 +4934,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is meant by resonance?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "transfer of energy between bodies at the same frequency", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "transfer of energy between bodies at the same frequency", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -4949,9 +4948,9 @@ export const CARDS: SecCard[] = [
     questionText: "Describe a laboratory experiment to demonstrate resonance.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "apparatus", marks: 4, contextNote: "The scheme prints no answer here, only what earns the marks." },
-    { id: "r2", kind: "criterion", verbatim: "method", marks: 4, contextNote: "The scheme prints no answer here, only what earns the marks." },
-    { id: "r3", kind: "criterion", verbatim: "observation", marks: 4, contextNote: "[accept partial answers for 2 in each case] The scheme prints no answer here, only what earns the marks." },
+    { id: "r1", kind: "criterion", verbatim: "apparatus", marks: 4, contextNote: "The scheme prints no answer here, only what earns the marks.", permittedMarks: [0,2,4] },
+    { id: "r2", kind: "criterion", verbatim: "method", marks: 4, contextNote: "The scheme prints no answer here, only what earns the marks.", permittedMarks: [0,2,4] },
+    { id: "r3", kind: "criterion", verbatim: "observation", marks: 4, contextNote: "[accept partial answers for 2 in each case] The scheme prints no answer here, only what earns the marks.", permittedMarks: [0,2,4] },
     ],
   } as SecCard,
   {
@@ -4992,7 +4991,7 @@ export const CARDS: SecCard[] = [
     questionText: "The speed of sound in air c is 336 m s⁻¹ and the frequency f of the wave is 320 Hz. Calculate the wavelength λ of the sound wave.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "λ= 336/320 =1.05 m", marks: 6, contextNote: "[accept partial answer for 3 e.g. c =fλ]" },
+    { id: "r1", kind: "criterion", verbatim: "λ= 336/320 =1.05 m", marks: 6, contextNote: "[accept partial answer for 3 e.g. c =fλ]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -5036,7 +5035,7 @@ export const CARDS: SecCard[] = [
     questionText: "What property of the wave needs to change to affect the pitch of the note?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "frequency", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "frequency", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -5050,7 +5049,7 @@ export const CARDS: SecCard[] = [
     questionText: "A sound wave vibrates at its fundamental frequency in a pipe of length 60 cm which is open at both ends. Calculate the wavelength of the sound wave.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r1", kind: "point", verbatim: "λ= 1.2 m", marks: 5, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "λ= 1.2 m", marks: 5, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,5] },
     ],
   } as SecCard,
   {
@@ -5064,7 +5063,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name an instrument used to measure electric current.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "ammeter/galvanometer", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "ammeter/galvanometer", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -5078,7 +5077,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe how a fuse works.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "melts/breaks if current is too high", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "melts/breaks if current is too high", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -5092,7 +5091,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is an advantage of using a MCB instead of a fuse in a domestic circuit?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "e.g. more sensitive to current than a fuse, can be reset rather than replaced, etc.", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "e.g. more sensitive to current than a fuse, can be reset rather than replaced, etc.", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -5120,7 +5119,7 @@ export const CARDS: SecCard[] = [
     questionText: "Which of the devices, X or Y is a voltmeter? Explain your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "X as it is wired in parallel", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "X as it is wired in parallel", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2024-ol-q11-circuit",
@@ -5164,7 +5163,7 @@ export const CARDS: SecCard[] = [
     questionText: "Verify that the resistance is 2.5 Ω by calculating the resistance R when the voltage V is 2 V and the current I is 0.8 A.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "R= 2/0.8 = 2.5 Ω", marks: 6, contextNote: "[accept partial answer for 3 e.g. V=IR]" },
+    { id: "r1", kind: "criterion", verbatim: "R= 2/0.8 = 2.5 Ω", marks: 6, contextNote: "[accept partial answer for 3 e.g. V=IR]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -5200,7 +5199,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is meant by nuclear fission?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "the splitting of a nucleus", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "the splitting of a nucleus", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -5242,7 +5241,7 @@ export const CARDS: SecCard[] = [
     questionText: "What are isotopes?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "atoms of the same element with different number of neutrons", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "atoms of the same element with different number of neutrons", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -5256,7 +5255,7 @@ export const CARDS: SecCard[] = [
     questionText: "What fraction of the isotope will remain after 72 330 years?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "⅛", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "⅛", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -5270,7 +5269,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name another sub-atomic particle.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "e.g. proton, electron, etc.", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "e.g. proton, electron, etc.", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -5284,7 +5283,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is meant by nuclear fusion?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "joining of two nuclei", marks: 4, contextNote: "[accept partial answer for 2]" },
+    { id: "r1", kind: "criterion", verbatim: "joining of two nuclei", marks: 4, contextNote: "[accept partial answer for 2]", permittedMarks: [0,2,4] },
     ],
   } as SecCard,
   {
@@ -5298,7 +5297,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one advantage of a nuclear fusion reactor over a nuclear fission reactor.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "e.g. less radioactive waste, etc.", marks: 4, contextNote: "[accept partial answer for 2]" },
+    { id: "r1", kind: "criterion", verbatim: "e.g. less radioactive waste, etc.", marks: 4, contextNote: "[accept partial answer for 2]", permittedMarks: [0,2,4] },
     ],
   } as SecCard,
   {
@@ -5312,7 +5311,7 @@ export const CARDS: SecCard[] = [
     questionText: "How many full orbits of the Earth does the ISS make in 24 hours?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "16 full orbits", marks: 7, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "16 full orbits", marks: 7, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -5338,7 +5337,7 @@ export const CARDS: SecCard[] = [
     questionText: "A CT scanner uses X-rays to produce images of the inside of the body. What are X-rays?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "high energy waves / electromagnetic radiation", marks: 7, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "high energy waves / electromagnetic radiation", marks: 7, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -5351,7 +5350,7 @@ export const CARDS: SecCard[] = [
     questionText: "The bone density of an astronaut was 1.39 g cm⁻³ before leaving Earth. The total volume of her bones is 7140 cm³. Calculate the total mass of her bones at that time.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "m = 1.39 × 7140 = 9924.6 g", marks: 7, contextNote: "[accept partial answer for 4" },
+    { id: "r1", kind: "criterion", verbatim: "m = 1.39 × 7140 = 9924.6 g", marks: 7, contextNote: "[accept partial answer for 4 e.g. ρ = m/V]", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -5364,7 +5363,7 @@ export const CARDS: SecCard[] = [
     questionText: "The temperature outside the ISS is 116 K. Convert this temperature to Celsius (°C).",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "116 – 273.15 = –157.15 ℃", marks: 7, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "116 – 273.15 = –157.15 ℃", marks: 7, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -5378,7 +5377,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why do astronauts spend a lot of their time doing exercise while on the ISS?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "to reduce loss in bone mass / due to spending time in microgravity", marks: 7, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "to reduce loss in bone mass / due to spending time in microgravity", marks: 7, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -5392,7 +5391,7 @@ export const CARDS: SecCard[] = [
     questionText: "State Newton’s first law of motion.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r1", kind: "point", verbatim: "a body remains at rest (or moving at a constant velocity) unless an (unbalanced external) force acts on it", marks: 5, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "a body remains at rest (or moving at a constant velocity) unless an (unbalanced external) force acts on it", marks: 5, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,5] },
     ],
   } as SecCard,
   {
@@ -5406,7 +5405,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name an instrument used to measure resistance.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "ohmmeter", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "ohmmeter", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -5420,7 +5419,7 @@ export const CARDS: SecCard[] = [
     questionText: "A thermistor is a semiconductor. What is meant by a semiconductor?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "material with resistivity between an insulator and a conductor", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "material with resistivity between an insulator and a conductor", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -5465,7 +5464,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is meant by diffraction?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "spreading of a wave as it passes through a gap/around an object", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "spreading of a wave as it passes through a gap/around an object", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2024-ol-q14c-grating",
@@ -5487,7 +5486,7 @@ export const CARDS: SecCard[] = [
     questionText: "Constructive and destructive interference occurs to produce the interference pattern on the screen. Distinguish between constructive and destructive interference.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "e.g. constructive interference: bright spots / destructive interference: dark spots, etc.", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "e.g. constructive interference: bright spots / destructive interference: dark spots, etc.", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2024-ol-q14c-grating",
@@ -5509,7 +5508,7 @@ export const CARDS: SecCard[] = [
     questionText: "Using the formula n λ = d sin θ, calculate the wavelength λ of the laser light.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "λ=(2.5×10⁻⁶)(sin 14.6°)= 6.3×10⁻⁷m", marks: 6, contextNote: "[accept partial answer for 3] The scheme's line is shown in the figure." },
+    { id: "r1", kind: "criterion", verbatim: "λ=(2.5×10⁻⁶)(sin 14.6°)= 6.3×10⁻⁷m", marks: 6, contextNote: "[accept partial answer for 3] The scheme's line is shown in the figure.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2024-ol-q14ciii-scheme",
@@ -5548,7 +5547,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name a pair of complementary colours of light.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "red and cyan / green and magenta / blue and yellow", marks: 4, contextNote: "The scheme prices the pair [2+2]." },
+    { id: "r1", kind: "criterion", verbatim: "red and cyan / green and magenta / blue and yellow", marks: 4, contextNote: "The scheme prices the pair [2+2].", permittedMarks: [0,2,4] },
     ],
   } as SecCard,
   {
@@ -5562,7 +5561,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe how an object can become charged by contact.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(when two materials are brought into contact) electrons can transfer from one to the other", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "(when two materials are brought into contact) electrons can transfer from one to the other", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -5576,9 +5575,9 @@ export const CARDS: SecCard[] = [
     questionText: "Describe an experiment to show that opposite charges attract and like charges repel.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "apparatus", marks: 4, contextNote: "The scheme prints no answer here, only what earns the marks." },
-    { id: "r2", kind: "criterion", verbatim: "method", marks: 4, contextNote: "The scheme prints no answer here, only what earns the marks." },
-    { id: "r3", kind: "criterion", verbatim: "observation", marks: 4, contextNote: "[accept partial answers for 2 in each case] The scheme prints no answer here, only what earns the marks." },
+    { id: "r1", kind: "criterion", verbatim: "apparatus", marks: 4, contextNote: "The scheme prints no answer here, only what earns the marks.", permittedMarks: [0,2,4] },
+    { id: "r2", kind: "criterion", verbatim: "method", marks: 4, contextNote: "The scheme prints no answer here, only what earns the marks.", permittedMarks: [0,2,4] },
+    { id: "r3", kind: "criterion", verbatim: "observation", marks: 4, contextNote: "[accept partial answers for 2 in each case] The scheme prints no answer here, only what earns the marks.", permittedMarks: [0,2,4] },
     ],
   } as SecCard,
   {
@@ -5620,7 +5619,7 @@ export const CARDS: SecCard[] = [
     questionText: "Using the formula, ρ = slope × A, calculate the resistivity ρ of the wire.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "ρ ≈ 1.6 × 10⁻⁶ Ω m", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "ρ ≈ 1.6 × 10⁻⁶ Ω m", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2025-ol-q5-graph",
@@ -5641,7 +5640,7 @@ export const CARDS: SecCard[] = [
     questionText: "The diagram shows a force of 50 N applied to a wrench. Calculate the moment of the force about the fulcrum at the centre of the nut.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "moment = 7.5 N m", marks: 7, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "moment = 7.5 N m", marks: 7, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2025-ol-q6a-wrench",
@@ -5662,7 +5661,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one condition necessary for equilibrium.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "alt", verbatim: "forces up = forces down or clockwise moments = anticlockwise moments", marks: 7, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "forces up = forces down or clockwise moments = anticlockwise moments", marks: 7, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -5704,7 +5703,7 @@ export const CARDS: SecCard[] = [
     questionText: "Two resistors, 5 Ω and 10 Ω, are connected in parallel. Calculate the total resistance of the two resistors.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "R = 3.3 Ω", marks: 7, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "R = 3.3 Ω", marks: 7, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -5730,7 +5729,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why does the north pole of a magnet, that is free to rotate, point north?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "due to Earth’s magnetic field", marks: 7, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "due to Earth’s magnetic field", marks: 7, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -5757,7 +5756,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain what is meant by a semiconductor.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "material whose resistivity lies between that of a good insulator or conductor", marks: 7, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "material whose resistivity lies between that of a good insulator or conductor", marks: 7, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -5770,7 +5769,7 @@ export const CARDS: SecCard[] = [
     questionText: "The insulated conductor shown below is positively charged. Copy the diagram into your answer book and show the distribution of charge on it.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "(charge throughout with) concentration at pointed end", marks: 7, contextNote: "[accept partial answer for 4] The scheme prints no drawing; this line names what the diagram must show." },
+    { id: "r1", kind: "criterion", verbatim: "(charge throughout with) concentration at pointed end", marks: 7, contextNote: "[accept partial answer for 4] The scheme prints no drawing; this line names what the diagram must show.", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2025-ol-q6j-conductor",
@@ -5791,7 +5790,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain what is meant by the photoelectric effect.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "emission of electrons from the surface of a metal when light of a suitable frequency shines on it", marks: 7, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "emission of electrons from the surface of a metal when light of a suitable frequency shines on it", marks: 7, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -5805,7 +5804,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain what is meant by force.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(force) causes acceleration", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "(force) causes acceleration", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -5832,7 +5831,7 @@ export const CARDS: SecCard[] = [
     questionText: "Force is a vector quantity. Explain what is meant by a vector quantity.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(magnitude and) direction", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "(magnitude and) direction", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -5846,7 +5845,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the horizontal acceleration of the airplane.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "a = 3 m s⁻²", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "a = 3 m s⁻²", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -5860,7 +5859,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the total weight of the skydiver.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "F = 686 N", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "F = 686 N", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -5902,7 +5901,7 @@ export const CARDS: SecCard[] = [
     questionText: "State the formula used to calculate velocity.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "v = s/t", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "v = s/t", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -5916,7 +5915,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate (a) the total momentum before the collision,",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "momentum before = 0.63 kg m s⁻¹", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "momentum before = 0.63 kg m s⁻¹", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2025-ol-q1-table",
@@ -5938,7 +5937,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate (b) the total momentum after the collision.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "momentum after = 0.63 kg m s⁻¹", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "momentum after = 0.63 kg m s⁻¹", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2025-ol-q1-table",
@@ -5974,7 +5973,7 @@ export const CARDS: SecCard[] = [
     questionText: "How could the student have minimised the effect of friction?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "using an air track, aerodynamic trolleys, etc.", marks: 4, contextNote: "[accept partial answer for 2]" },
+    { id: "r1", kind: "criterion", verbatim: "using an air track, aerodynamic trolleys, etc.", marks: 4, contextNote: "[accept partial answer for 2]", permittedMarks: [0,2,4] },
     ],
   } as SecCard,
   {
@@ -6017,7 +6016,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain how your graph verifies Boyle’s law.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "straight line graph through the origin / P is inversely proportional to V", marks: 4, contextNote: "[accept partial answer for 2]" },
+    { id: "r1", kind: "criterion", verbatim: "straight line graph through the origin / P is inversely proportional to V", marks: 4, contextNote: "[accept partial answer for 2]", permittedMarks: [0,2,4] },
     ],
   } as SecCard,
   {
@@ -6045,7 +6044,7 @@ export const CARDS: SecCard[] = [
     questionText: "Use the data to calculate an average value for the refractive index n of the glass.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "average calculation, n ≈ 1.5", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "average calculation, n ≈ 1.5", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2025-ol-q3-table",
@@ -6067,7 +6066,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one precaution the student should take when carrying out the experiment.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "any valid precaution: use large angle values, etc.", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "any valid precaution: use large angle values, etc.", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -6081,7 +6080,7 @@ export const CARDS: SecCard[] = [
     questionText: "The initial temperature of the steam was 100 °C. Calculate the change in temperature of the steam.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r1", kind: "point", verbatim: "100 – 42 = 58 °C", marks: 5, contextNote: "[accept partial answer for 2]" },
+    { id: "r1", kind: "criterion", verbatim: "100 – 42 = 58 °C", marks: 5, contextNote: "[accept partial answer for 2]", permittedMarks: [0,2,5] },
     ],
     figure: {
           "candId": "physics-2025-ol-q4-table",
@@ -6103,7 +6102,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the mass m of the steam added.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r1", kind: "point", verbatim: "0.198 – 0.196 = 0.002 kg", marks: 5, contextNote: "[accept partial answer for 2]" },
+    { id: "r1", kind: "criterion", verbatim: "0.198 – 0.196 = 0.002 kg", marks: 5, contextNote: "[accept partial answer for 2]", permittedMarks: [0,2,5] },
     ],
     figure: {
           "candId": "physics-2025-ol-q4-table",
@@ -6125,7 +6124,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate, l, the specific latent heat of vaporisation of the water.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "l = 2.3 × 10⁶ J kg⁻¹", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "l = 2.3 × 10⁶ J kg⁻¹", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2025-ol-q4-table",
@@ -6147,7 +6146,7 @@ export const CARDS: SecCard[] = [
     questionText: "Suggest a reason why the student used cold water at the start of the experiment.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "alt", verbatim: "so that the energy gained = energy lost or steam condenses quicker", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "so that the energy gained = energy lost or steam condenses quicker", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -6161,7 +6160,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one safety precaution the student should take when carrying out the experiment.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "wear heat proof gloves, safety glasses, etc.", marks: 4, contextNote: "[accept partial answer for 2]" },
+    { id: "r1", kind: "criterion", verbatim: "wear heat proof gloves, safety glasses, etc.", marks: 4, contextNote: "[accept partial answer for 2]", permittedMarks: [0,2,4] },
     ],
   } as SecCard,
   {
@@ -6175,7 +6174,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe how the student measured (a) the length l of the wire,",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "metre stick", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "metre stick", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -6189,7 +6188,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe how the student measured (b) the resistance R of the wire.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "ohmmeter", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "ohmmeter", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -6203,7 +6202,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe the steps the student used to find the diameter of the wire.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "measure diameter at several points along the wire using a micrometer/digital callipers", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "measure diameter at several points along the wire using a micrometer/digital callipers", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -6217,7 +6216,7 @@ export const CARDS: SecCard[] = [
     questionText: "The radius of the wire is 0.00124 m. Calculate the circular cross‐sectional area A of the wire.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "A = 4.83 × 10⁻⁶ m²", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "A = 4.83 × 10⁻⁶ m²", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -6230,7 +6229,7 @@ export const CARDS: SecCard[] = [
     questionText: "An electric kettle has a power rating of 2300 W. Identify, from the list below, which is the most appropriate fuse that should be used.\n3 Amp 5 Amp 13 Amp",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "13 A", marks: 7, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "13 A", marks: 7, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -6257,7 +6256,7 @@ export const CARDS: SecCard[] = [
     questionText: "The cost of electricity is calculated using the following equation. units (kW h) = power (kW) × time (h) The price of a unit is 30 cent. Calculate the cost of using a 1.2 kW electric heater for 3 hours.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "€1.08", marks: 7, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "€1.08", marks: 7, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -6270,7 +6269,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain why appliances in the home are connected in parallel.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "each appliance has 230 V across it / even if one appliance is off the rest of the appliances can still work", marks: 7, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "each appliance has 230 V across it / even if one appliance is off the rest of the appliances can still work", marks: 7, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -6283,7 +6282,7 @@ export const CARDS: SecCard[] = [
     questionText: "Another device used in domestic circuits is a residual current device (RCD). Explain the function of an RCD.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "detects a current difference between the outgoing and incoming current / safety device / circuit breaker", marks: 7, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "detects a current difference between the outgoing and incoming current / safety device / circuit breaker", marks: 7, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -6297,7 +6296,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain what is meant by energy.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "the ability to do work", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "the ability to do work", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -6311,7 +6310,7 @@ export const CARDS: SecCard[] = [
     questionText: "State the principle of conservation of energy.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "energy cannot be created or destroyed", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "energy cannot be created or destroyed", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -6325,7 +6324,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the work done in lifting a weight of 12 000 N to a height of 3.5 m.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "W = 42 000 J", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "W = 42 000 J", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -6339,7 +6338,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the power output required by the crane to raise the weight to this height in a time of 12 seconds.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "P = 3500 W", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "P = 3500 W", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -6353,7 +6352,7 @@ export const CARDS: SecCard[] = [
     questionText: "The input power of the crane is 5000 W. Calculate the percentage efficiency of the crane.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "% efficiency = 70 %", marks: 4, contextNote: "[accept partial answer for 2]" },
+    { id: "r1", kind: "criterion", verbatim: "% efficiency = 70 %", marks: 4, contextNote: "[accept partial answer for 2]", permittedMarks: [0,2,4] },
     ],
   } as SecCard,
   {
@@ -6367,7 +6366,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain what is meant by the Doppler effect.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(apparent) change in frequency due to the change in motion between the source producing it and the observer", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "(apparent) change in frequency due to the change in motion between the source producing it and the observer", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -6381,9 +6380,9 @@ export const CARDS: SecCard[] = [
     questionText: "Describe a laboratory experiment to demonstrate the Doppler effect.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "apparatus", marks: 4, contextNote: "The scheme prints no answer here, only what earns the marks." },
-    { id: "r2", kind: "criterion", verbatim: "method", marks: 4, contextNote: "The scheme prints no answer here, only what earns the marks." },
-    { id: "r3", kind: "criterion", verbatim: "observation", marks: 4, contextNote: "[accept partial answers for 2 in each case] The scheme prints no answer here, only what earns the marks." },
+    { id: "r1", kind: "criterion", verbatim: "apparatus", marks: 4, contextNote: "The scheme prints no answer here, only what earns the marks.", permittedMarks: [0,2,4] },
+    { id: "r2", kind: "criterion", verbatim: "method", marks: 4, contextNote: "The scheme prints no answer here, only what earns the marks.", permittedMarks: [0,2,4] },
+    { id: "r3", kind: "criterion", verbatim: "observation", marks: 4, contextNote: "[accept partial answers for 2 in each case] The scheme prints no answer here, only what earns the marks.", permittedMarks: [0,2,4] },
     ],
   } as SecCard,
   {
@@ -6425,7 +6424,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one application of the Doppler effect.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "speed gun, measuring red shift, ultrasonic scanners, weather forecasting, used to study heartbeat, blood flow, etc.", marks: 4, contextNote: "[accept partial answer for 2]" },
+    { id: "r1", kind: "criterion", verbatim: "speed gun, measuring red shift, ultrasonic scanners, weather forecasting, used to study heartbeat, blood flow, etc.", marks: 4, contextNote: "[accept partial answer for 2]", permittedMarks: [0,2,4] },
     ],
   } as SecCard,
   {
@@ -6464,7 +6463,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe how to charge an electroscope negatively.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "contact with negative conductor / brought close to positive charge and earthed", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "contact with negative conductor / brought close to positive charge and earthed", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2025-ol-q14c-electroscope",
@@ -6486,7 +6485,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one use of an electroscope.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "detecting or measuring charge / potential difference / capacitance", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "detecting or measuring charge / potential difference / capacitance", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -6514,7 +6513,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe a method used to remove the charge from an electroscope.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "connect metal cap of an electroscope to an earth", marks: 4, contextNote: "[accept partial answer for 2]" },
+    { id: "r1", kind: "criterion", verbatim: "connect metal cap of an electroscope to an earth", marks: 4, contextNote: "[accept partial answer for 2]", permittedMarks: [0,2,4] },
     ],
     figure: {
           "candId": "physics-2025-ol-q14c-electroscope",
@@ -6536,7 +6535,7 @@ export const CARDS: SecCard[] = [
     questionText: "What are X‐rays?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "high energy rays / electromagnetic radiation", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "high energy rays / electromagnetic radiation", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2025-ol-q14d-xray",
@@ -6558,7 +6557,7 @@ export const CARDS: SecCard[] = [
     questionText: "Identify a suitable material that could be used for the target.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "material with a high melting point", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "material with a high melting point", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2025-ol-q14d-xray",
@@ -6580,7 +6579,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe how electrons are produced in the X‐ray tube.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "thermionic emission", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "thermionic emission", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2025-ol-q14d-xray",
@@ -6602,7 +6601,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why is a lead casing put around an X‐ray tube?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "for safety / to prevent radiation being released to surroundings", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "for safety / to prevent radiation being released to surroundings", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2025-ol-q14d-xray",
@@ -6624,7 +6623,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one use of X‐rays.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "check for broken bones, check for defects in parts, food irradiation, etc.", marks: 4, contextNote: "[accept partial answer for 2]" },
+    { id: "r1", kind: "criterion", verbatim: "check for broken bones, check for defects in parts, food irradiation, etc.", marks: 4, contextNote: "[accept partial answer for 2]", permittedMarks: [0,2,4] },
     ],
     figure: {
           "candId": "physics-2025-ol-q14d-xray",
@@ -6645,7 +6644,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain what is meant by the frequency of a wave.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "number of waves passing a point per second", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "number of waves passing a point per second", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -6672,7 +6671,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the speed of the sound wave produced.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "c = 330 m s⁻¹", marks: 7, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "c = 330 m s⁻¹", marks: 7, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -6699,7 +6698,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain what is meant by diffraction.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "the (sideways) spreading out of a wave through a narrow gap/around an obstacle.", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "the (sideways) spreading out of a wave through a narrow gap/around an obstacle.", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -6713,7 +6712,7 @@ export const CARDS: SecCard[] = [
     questionText: "Distinguish between a real image and a virtual image.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "real image is formed by the actual intersection of light rays / virtual image is formed by the apparent intersection of light rays", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "real image is formed by the actual intersection of light rays / virtual image is formed by the apparent intersection of light rays", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -6727,7 +6726,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the magnification of the image produced.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "magnification = 0.67", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "magnification = 0.67", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -6740,7 +6739,7 @@ export const CARDS: SecCard[] = [
     questionText: "The concave mirror in the ray diagram is replaced with a convex lens. Describe one difference between the ray diagram for the lens and the ray diagram for the concave mirror.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "refraction will occur / ray will pass through lens", marks: 4, contextNote: "[accept partial answer for 2]" },
+    { id: "r1", kind: "criterion", verbatim: "refraction will occur / ray will pass through lens", marks: 4, contextNote: "[accept partial answer for 2]", permittedMarks: [0,2,4] },
     ],
     figure: {
           "candId": "physics-2025-ol-q9-ray",
@@ -6762,7 +6761,7 @@ export const CARDS: SecCard[] = [
     questionText: "The critical angle C of the glass in a fibre optic cable is 42.8°. Calculate the refractive index n of the glass.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "n = 1.47", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "n = 1.47", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -6803,7 +6802,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain what is meant by a magnetic field.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "a region in space in which a magnetic force can be felt", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "a region in space in which a magnetic force can be felt", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -6816,7 +6815,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain what is meant by an electric current.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "flow of electrons", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "flow of electrons", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -6856,7 +6855,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain what is meant by electromagnetic induction.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "the production of an (induced) e.m.f. due to a changing magnetic field", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "the production of an (induced) e.m.f. due to a changing magnetic field", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2025-ol-q10-coil",
@@ -6878,7 +6877,7 @@ export const CARDS: SecCard[] = [
     questionText: "The primary coil of a transformer has 200 turns of wire and the secondary coil has 50 turns. The input voltage is 230 V a.c. Calculate the output voltage across the secondary coil.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "voltage output = 57.5 V", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "voltage output = 57.5 V", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2025-ol-q10-transformer",
@@ -6899,7 +6898,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a sketch of a graph to show how an a.c. voltage V changes with time t.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "labelled axis and curve shown", marks: 6, contextNote: "[accept partial answer for 3] The scheme prints no drawing; this line names what the diagram must show." },
+    { id: "r1", kind: "criterion", verbatim: "labelled axis and curve shown", marks: 6, contextNote: "[accept partial answer for 3] The scheme prints no drawing; this line names what the diagram must show.", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -6927,7 +6926,7 @@ export const CARDS: SecCard[] = [
     questionText: "Distinguish between heat and temperature.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "heat is a form of energy / temperature is a measure of the hotness (of a body)", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "heat is a form of energy / temperature is a measure of the hotness (of a body)", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -6955,7 +6954,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the temperature of the living room in degrees celsius (°C).",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "292 – 273 = 19 °C", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "292 – 273 = 19 °C", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -6969,7 +6968,7 @@ export const CARDS: SecCard[] = [
     questionText: "State two ways in which the U‐value of a house can be reduced.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "any two of: glazing, insulation, etc.", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "any two of: glazing, insulation, etc.", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -6983,7 +6982,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain what is meant by the term renewable energy source.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(an energy source) that doesn’t run out", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "(an energy source) that doesn’t run out", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -6997,7 +6996,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one advantage and one disadvantage of using solar energy.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "one advantage and one disadvantage", marks: 7, contextNote: "[accept partial answer for 4] The scheme prints no answer here, only what earns the marks." },
+    { id: "r1", kind: "criterion", verbatim: "one advantage and one disadvantage", marks: 7, contextNote: "[accept partial answer for 4] The scheme prints no answer here, only what earns the marks.", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -7011,7 +7010,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one other renewable source of energy.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "wind, geothermal, biomass, etc.", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "wind, geothermal, biomass, etc.", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -7024,7 +7023,7 @@ export const CARDS: SecCard[] = [
     questionText: "A solar cell can be used to charge a mobile phone. The power output from the solar cell is 3 W. The mobile phone requires 3.6 kJ of energy to charge. Calculate the time taken for the mobile phone to charge.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "time = 1200 s", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "time = 1200 s", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -7038,7 +7037,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain what is meant by radioactivity.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "decay of a nucleus / nucleus emitting alpha, beta or gamma radiation", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "decay of a nucleus / nucleus emitting alpha, beta or gamma radiation", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -7108,7 +7107,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain what is meant by nuclear fission.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "splitting of a (large) nucleus", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "splitting of a (large) nucleus", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -7122,7 +7121,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain what is meant by a chain reaction.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "the products of the reaction continue the reaction", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "the products of the reaction continue the reaction", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -7178,7 +7177,7 @@ export const CARDS: SecCard[] = [
     questionText: "Identify what the letters m and c stand for.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "m = mass of object & c = speed of light", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "m = mass of object & c = speed of light", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -7192,7 +7191,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain what is meant by nuclear fusion.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "joining of two (small) nuclei", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "joining of two (small) nuclei", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -7206,7 +7205,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name a common material used to conduct electricity in an electrical cable.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "copper", marks: 7, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "copper", marks: 7, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -7219,7 +7218,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain the function of an earth wire.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "provides a (low resistance) path to earth / safety feature", marks: 7, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "provides a (low resistance) path to earth / safety feature", marks: 7, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -7232,7 +7231,7 @@ export const CARDS: SecCard[] = [
     questionText: "A fuse is a type of circuit breaker. Explain how a fuse works.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "melts / breaks if current is too high", marks: 7, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "melts / breaks if current is too high", marks: 7, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -7245,7 +7244,7 @@ export const CARDS: SecCard[] = [
     questionText: "The picture on the right is an X‐ray tube. The target in an X‐ray tube is usually made of tungsten. What property of tungsten makes it suitable for this use?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "high melting point / high atomic number / high density", marks: null, contextNote: "The scheme gives (4) for a partial answer.", group: {"claimMax":1,"perOption":7,"options":["high melting point","high atomic number","high density"]} },
+    { id: "r1", kind: "criterion", verbatim: "high melting point / high atomic number / high density", marks: 7, contextNote: "The scheme gives (4) for a partial answer.", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2021-ol-q6i-xray",
@@ -7267,7 +7266,7 @@ export const CARDS: SecCard[] = [
     questionText: "State the relationship between resistance and length.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "R ∝ l / proportional", marks: 6, contextNote: "The scheme gives (3) for a partial answer." },
+    { id: "r1", kind: "criterion", verbatim: "R ∝ l / proportional", marks: 6, contextNote: "The scheme gives (3) for a partial answer.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2021-ol-q9-rheostat",
@@ -7289,7 +7288,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name the wire labelled Q.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "live", marks: 4, contextNote: "Partial credit (2): partial answer e.g. brown" },
+    { id: "r1", kind: "criterion", verbatim: "live", marks: 4, contextNote: "Partial credit (2): partial answer e.g. brown", permittedMarks: [0,2,4] },
     ],
     figure: {
           "candId": "physics-2021-ol-paper-p008-i1",
@@ -7313,7 +7312,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a diagram to show the distribution of charge on a pear shaped conductor.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "diagram showing more concentration at point", marks: 6, contextNote: "The scheme gives (3) for a partial answer." },
+    { id: "r1", kind: "criterion", verbatim: "diagram showing more concentration at point", marks: 6, contextNote: "The scheme gives (3) for a partial answer.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2021-ol-q14biii-scheme",
@@ -7336,7 +7335,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the wavelength of the wave.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(λ = 2(0.4) = ) 0.8 m", marks: 6, contextNote: "The scheme gives (3) for a partial answer." },
+    { id: "r1", kind: "criterion", verbatim: "(λ = 2(0.4) = ) 0.8 m", marks: 6, contextNote: "The scheme gives (3) for a partial answer.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2021-ol-q14d-wave",
@@ -7358,7 +7357,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the frequency of the wave.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(f= v/λ = 380/0.8 =) 475 Hz", marks: 4, contextNote: "The scheme gives (2) for a partial answer." },
+    { id: "r1", kind: "criterion", verbatim: "(f= v/λ = 380/0.8 =) 475 Hz", marks: 4, contextNote: "The scheme gives (2) for a partial answer.", permittedMarks: [0,2,4] },
     ],
     figure: {
           "candId": "physics-2021-ol-q14d-wave",
@@ -7481,7 +7480,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain Archimedes’ principle. The diagram on the right may help your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "upthrust = weight of the fluid displaced / upthrust 5 – 3 = 2 N, weight of fluid = 2 N", marks: 7, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "upthrust = weight of the fluid displaced / upthrust 5 – 3 = 2 N, weight of fluid = 2 N", marks: 7, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2024-ol-q6c-diagram",
@@ -7518,7 +7517,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain why the image of person A in the picture on the right is upright but the image of person B is upside down.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "person A is upright because they are inside the focal point of the mirror / person B is inverted because they are outside the focal point of the mirror", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "person A is upright because they are inside the focal point of the mirror / person B is inverted because they are outside the focal point of the mirror", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2024-ol-q8-concave-photo",
@@ -7566,7 +7565,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is observed on the meter when the magnet is moved in and out of the coil?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "non-zero reading on meter", marks: 4, contextNote: "[accept partial answer for 2]" },
+    { id: "r1", kind: "criterion", verbatim: "non-zero reading on meter", marks: 4, contextNote: "[accept partial answer for 2]", permittedMarks: [0,2,4] },
     ],
     figure: {
           "candId": "physics-2025-ol-q10-coil",
@@ -7588,7 +7587,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is observed on the meter when the magnet is stationary within the coil?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "constant 0 A reading", marks: 4, contextNote: "[accept partial answer for 2]" },
+    { id: "r1", kind: "criterion", verbatim: "constant 0 A reading", marks: 4, contextNote: "[accept partial answer for 2]", permittedMarks: [0,2,4] },
     ],
     figure: {
           "candId": "physics-2025-ol-q10-coil",
@@ -7609,7 +7608,7 @@ export const CARDS: SecCard[] = [
     questionText: "The wave fronts shown below diffract as they pass through the gap. Copy and complete the diagram to show this wave undergoing diffraction.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "diagram to show: waves spreading out from the slit", marks: 6, contextNote: "The scheme gives (3) for a partial answer." },
+    { id: "r1", kind: "criterion", verbatim: "diagram to show: waves spreading out from the slit", marks: 6, contextNote: "The scheme gives (3) for a partial answer.", permittedMarks: [0,3,6] },
     ],
     questionFigure: {
           "candId": "physics-2021-ol-q8vii-question",
@@ -7640,10 +7639,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a labelled diagram of the apparatus used in this experiment.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "point", verbatim: "falling object e.g. (metal) ball", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "starting mechanism e.g. release mechanism", marks: 3 },
-    { id: "r3", kind: "point", verbatim: "stopping mechanism e.g. trapdoor", marks: 3 },
-    { id: "r4", kind: "point", verbatim: "means of measuring time e.g. timing circuit/ (electronic) timer", marks: 3, contextNote: "NOTE: no labels deduct 2 The scheme gives (3) for a partial answer." },
+    { id: "r1", kind: "criterion", verbatim: "falling object e.g. (metal) ball (3)\nstarting mechanism e.g. release mechanism (3)\nstopping mechanism e.g. trapdoor (3)\nmeans of measuring time e.g. timing circuit/ (electronic) timer (3)", marks: 12, contextNote: "NOTE: no labels deduct 2 The scheme gives (3) for a partial answer.\nincorrect experiment, maximum mark 2 × 3\naccept valid alternatives", permittedMarks: [0,1,3,4,6,7,9,10,12] },
     ],
   } as SecCard,
   {
@@ -7771,10 +7767,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a labelled diagram of the apparatus used in this experiment.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "point", verbatim: "object e.g. crosswire, raybox", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "(converging) lens", marks: 3 },
-    { id: "r3", kind: "point", verbatim: "screen", marks: 3 },
-    { id: "r4", kind: "point", verbatim: "detail e.g. correct arrangement, optical bench, metre stick, etc.", marks: 3, contextNote: "NOTE: no labels deduct 2, accept valid alternatives" },
+    { id: "r1", kind: "criterion", verbatim: "object e.g. crosswire, raybox (3)\n(converging) lens (3)\nscreen (3)\ndetail e.g. correct arrangement, optical bench, metre stick, etc. (3)", marks: 12, contextNote: "NOTE: no labels deduct 2, accept valid alternatives", permittedMarks: [0,1,3,4,6,7,9,10,12] },
     ],
   } as SecCard,
   {
@@ -7788,7 +7781,7 @@ export const CARDS: SecCard[] = [
     questionText: "On your diagram, indicate and label the object distance u and the image distance v.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "correctly marked u and v distances", marks: 6, contextNote: "Partial credit (3): partial answer e.g. one correct The scheme prints no answer here, only what earns the marks." },
+    { id: "r1", kind: "criterion", verbatim: "correctly marked u and v distances", marks: 6, contextNote: "Partial credit (3): partial answer e.g. one correct The scheme prints no answer here, only what earns the marks.", permittedMarks: [0,3,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -7876,7 +7869,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a diagram to show how light is transmitted along an optical fibre.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "diagram showing fibre and multiple internal reflections", marks: 7, contextNote: "The scheme gives (4) for a partial answer." },
+    { id: "r1", kind: "criterion", verbatim: "diagram showing fibre and multiple internal reflections", marks: 7, contextNote: "The scheme gives (4) for a partial answer.", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2021-ol-q6f-scheme",
@@ -7898,7 +7891,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a diagram to outline the Bohr model of the atom.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "diagram showing nucleus, electron shell, another electron shell any two", marks: 7, contextNote: "The scheme gives (4) for a partial answer." },
+    { id: "r1", kind: "criterion", verbatim: "diagram showing nucleus, electron shell, another electron shell any two", marks: 7, contextNote: "The scheme gives (4) for a partial answer.", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2021-ol-q6k-scheme",
@@ -7920,7 +7913,7 @@ export const CARDS: SecCard[] = [
     questionText: "Light waves undergo polarisation but sound waves do not. Explain with the aid of a labelled diagram what is meant by polarisation.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "labelled diagram to show the restriction of (transverse) wave vibrations to a single plane", marks: 6, contextNote: "NOTE: no labels deduct 2 The scheme gives (3) for a partial answer." },
+    { id: "r1", kind: "criterion", verbatim: "labelled diagram to show the restriction of (transverse) wave vibrations to a single plane", marks: 6, contextNote: "NOTE: no labels deduct 2 The scheme gives (3) for a partial answer.", permittedMarks: [0,3,4,6] },
     ],
   } as SecCard,
   {
@@ -7934,7 +7927,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe how a periscope works. Your answer should include a labelled diagram showing the path of a ray of light through the periscope.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "r1", kind: "point", verbatim: "diagram showing incident ray, two reflections and emerging ray", marks: 10, contextNote: "Note: no labels deduct 2, no diagram maximum mark 7 The scheme gives (7) for \"one error\" and (4) for a partial answer." },
+    { id: "r1", kind: "criterion", verbatim: "diagram showing incident ray, two reflections and emerging ray", marks: 10, contextNote: "Note: no labels deduct 2, no diagram maximum mark 7 The scheme gives (7) for \"one error\" and (4) for a partial answer.", permittedMarks: [0,4,7,8,10] },
     ],
   } as SecCard,
   {
@@ -7947,7 +7940,7 @@ export const CARDS: SecCard[] = [
     questionText: "Show the forces acting on the drop when it is not moving up or down.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "labelled diagram to show electric force acting up and gravity down", marks: 7, contextNote: "The scheme gives (4) for a partial answer." },
+    { id: "r1", kind: "criterion", verbatim: "labelled diagram to show electric force acting up and gravity down", marks: 7, contextNote: "The scheme gives (4) for a partial answer.", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -7961,7 +7954,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the magnification.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(M = v/u =) 3/2", marks: 6, contextNote: "The scheme gives (3) for a partial answer." },
+    { id: "r1", kind: "criterion", verbatim: "(M = v/u =) 3/2", marks: 6, contextNote: "The scheme gives (3) for a partial answer.", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -7974,7 +7967,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the image distance.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "( v/u = 3/2 ⟹v= 1.5u= (1.5)(17) = ) 25.5 cm", marks: 6, contextNote: "The scheme gives (3) for a partial answer." },
+    { id: "r1", kind: "criterion", verbatim: "( v/u = 3/2 ⟹v= 1.5u= (1.5)(17) = ) 25.5 cm", marks: 6, contextNote: "The scheme gives (3) for a partial answer.", permittedMarks: [0,3,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -8033,7 +8026,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate how much energy will fall on the garden in the 12 hours.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "E=(1.36 × 10³)(43200)(54) = 3.17 × 10⁹ J", marks: 6, contextNote: "The scheme gives (3) for a partial answer." },
+    { id: "r1", kind: "criterion", verbatim: "E=(1.36 × 10³)(43200)(54) = 3.17 × 10⁹ J", marks: 6, contextNote: "The scheme gives (3) for a partial answer.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2021-ol-q11-garden",
@@ -8124,7 +8117,7 @@ export const CARDS: SecCard[] = [
     questionText: "Convert 6 minutes into seconds.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "6 × 60 = 360 s", marks: 6, contextNote: "[accept partial answer for 3, e.g. reference to 60 s in a minute]" },
+    { id: "r1", kind: "criterion", verbatim: "6 × 60 = 360 s", marks: 6, contextNote: "[accept partial answer for 3, e.g. reference to 60 s in a minute]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -8162,7 +8155,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the kinetic energy of the stone when it is thrown.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r1", kind: "point", verbatim: "½ × 0.005 × 15² = 0.5625 J", marks: 5, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "½ × 0.005 × 15² = 0.5625 J", marks: 5, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,5] },
     ],
   } as SecCard,
   {
@@ -8176,8 +8169,8 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the maximum height reached by the stone.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r1", kind: "point", verbatim: "0.5625 ÷ (0.005 × 9.8) = 11.5 m", marks: 5, contextNote: "[accept partial answer for 3]", route: "side-a" },
-    { id: "r2", kind: "point", verbatim: "15² ÷ (2 × 9.8) = 11.5 m", marks: 5, route: "side-b" },
+    { id: "r1", kind: "criterion", verbatim: "0.5625 ÷ (0.005 × 9.8) = 11.5 m", marks: 5, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,5], route: "side-a" },
+    { id: "r2", kind: "criterion", verbatim: "15² ÷ (2 × 9.8) = 11.5 m", marks: 5, permittedMarks: [0,3,5], route: "side-b" },
     ],
   } as SecCard,
   {
@@ -8381,7 +8374,7 @@ export const CARDS: SecCard[] = [
     questionText: "On your diagram, label the angles measured by the student.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "both angles labelled", marks: 6, contextNote: "[accept partial answer for 3] The scheme prints no answer here, only what earns the marks." },
+    { id: "r1", kind: "criterion", verbatim: "both angles labelled", marks: 6, contextNote: "[accept partial answer for 3] The scheme prints no answer here, only what earns the marks.", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -8395,8 +8388,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a labelled diagram of the apparatus used in this experiment.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "sonometer / stretched string", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "detail, e.g. metre stick, tuning fork, bridge, paper rider, etc.", marks: 3, contextNote: "[–1 if no label present on diagram]" },
+    { id: "r1", kind: "criterion", verbatim: "sonometer / stretched string (3)\ndetail, e.g. metre stick, tuning fork, bridge, paper rider, etc. (3)", marks: 6, contextNote: "[–1 if no label present on diagram]", permittedMarks: [0,2,3,5,6] },
     ],
   } as SecCard,
   {
@@ -8451,7 +8443,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the mass of the water.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "0.1498 – 0.0745 = 0.0753 kg", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "0.1498 – 0.0745 = 0.0753 kg", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -8465,7 +8457,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the increase in temperature of the calorimeter and cold water.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "23 – 18 = 5 °C", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "23 – 18 = 5 °C", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -8479,7 +8471,7 @@ export const CARDS: SecCard[] = [
     questionText: "Use your answers for (iii), (iv) and (v) to calculate c, the specific heat capacity of water. Note: Heat energy added = Heat energy gained by water + calorimeter.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "point", verbatim: "1703 = (0.0745 × 390 × 5) + (0.0753 × c × 5)", marks: 10, contextNote: "The scheme prices this line [6 + 2 + 2] and prints no split of it." },
+    { id: "r1", kind: "criterion", verbatim: "1703 = (0.0745 × 390 × 5) + (0.0753 × c × 5)", marks: 10, contextNote: "The scheme prices this line [6 + 2 + 2] and prints no split of it.", permittedMarks: [0,2,4,6,8,10] },
     { id: "r2", kind: "point", verbatim: "c = 4137.4 [J kg⁻¹ K⁻¹]", marks: 2 },
     ],
   } as SecCard,
@@ -8534,7 +8526,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a labelled diagram to show how light travels through an optical fibre.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "total internal refraction shown", marks: 7, contextNote: "[–1 if no label present on diagram] [accept partial answer for 4] The scheme prints no answer here, only what earns the marks." },
+    { id: "r1", kind: "criterion", verbatim: "total internal refraction shown", marks: 7, contextNote: "[–1 if no label present on diagram] [accept partial answer for 4] The scheme prints no answer here, only what earns the marks.", permittedMarks: [0,3,4,6,7] },
     ],
   } as SecCard,
   {
@@ -8549,7 +8541,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
     { id: "r1", kind: "criterion", verbatim: "labelled axis", marks: 2, contextNote: "The scheme prints no answer here, only what earns the marks." },
-    { id: "r2", kind: "criterion", verbatim: "correct shape", marks: 6, contextNote: "[for shape, accept partial answer for 3] The scheme prints no answer here, only what earns the marks." },
+    { id: "r2", kind: "criterion", verbatim: "correct shape", marks: 6, contextNote: "[for shape, accept partial answer for 3] The scheme prints no answer here, only what earns the marks.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2022-ol-q7ix-scheme",
@@ -8572,7 +8564,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain the shape of the graph at part X.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "increase in temperature / no change of state", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "increase in temperature / no change of state", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2022-ol-q8-graph",
@@ -8594,7 +8586,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain the shape of the graph at part Y.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "change of state / evaporation / no change in temperature", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "change of state / evaporation / no change in temperature", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2022-ol-q8-graph",
@@ -8666,7 +8658,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a labelled diagram to show the first position of resonance for a sound wave in a pipe open at one end.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "alt", verbatim: "node at closed end, anti-node at open end, no other nodes or antinodes", marks: 6, contextNote: "[–1 if no label present on diagram] [accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "node at closed end, anti-node at open end, no other nodes or antinodes", marks: 6, contextNote: "[–1 if no label present on diagram] [accept partial answer for 3]", permittedMarks: [0,3,5,6] },
     ],
   } as SecCard,
   {
@@ -8735,7 +8727,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the wavelength of light of this frequency.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(3 × 10⁸) ÷ (6.5 × 10¹⁴) = 4.6 × 10⁻⁷ m", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "(3 × 10⁸) ÷ (6.5 × 10¹⁴) = 4.6 × 10⁻⁷ m", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -8749,7 +8741,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the energy of a photon of this frequency.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(6.6 × 10⁻³⁴) × (6.5 × 10¹⁴) = 4.3 × 10⁻¹⁹ J", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "(6.6 × 10⁻³⁴) × (6.5 × 10¹⁴) = 4.3 × 10⁻¹⁹ J", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -8762,7 +8754,7 @@ export const CARDS: SecCard[] = [
     questionText: "The Moon has a mass of 7.3 × 10²² kg and a radius of 1.7 × 10⁶ m. Calculate g, the acceleration due to gravity on the Moon.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(6.7 × 10⁻¹¹) × (7.3 × 10²²) ÷ (1.7 × 10⁶)² = 1.7 m s⁻²", marks: 7, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "(6.7 × 10⁻¹¹) × (7.3 × 10²²) ÷ (1.7 × 10⁶)² = 1.7 m s⁻²", marks: 7, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -8792,7 +8784,7 @@ export const CARDS: SecCard[] = [
     questionText: "Tritium decays by beta emission. What is the daughter nucleus when an atom of H₁ ³ emits a beta particle?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "He³₂", marks: 7, contextNote: "[3 + 2 + 2]: the scheme prices the nuclide's symbol and its two numbers." },
+    { id: "r1", kind: "criterion", verbatim: "He³₂", marks: 7, contextNote: "[3 + 2 + 2]: the scheme prices the nuclide's symbol and its two numbers.", permittedMarks: [0,2,3,4,5,7] },
     ],
     questionFigure: {
           "candId": "physics-2023-ol-q13v-question",
@@ -8823,7 +8815,7 @@ export const CARDS: SecCard[] = [
     questionText: "What name is given to points A and B?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "nodes", marks: 4, contextNote: "[accept partial answer for 2]" },
+    { id: "r1", kind: "criterion", verbatim: "nodes", marks: 4, contextNote: "[accept partial answer for 2]", permittedMarks: [0,2,4] },
     ],
     figure: {
           "candId": "physics-2023-ol-q10-wave",
@@ -8845,7 +8837,7 @@ export const CARDS: SecCard[] = [
     questionText: "What name is given to height h?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "amplitude", marks: 4, contextNote: "[accept partial answer for 2]" },
+    { id: "r1", kind: "criterion", verbatim: "amplitude", marks: 4, contextNote: "[accept partial answer for 2]", permittedMarks: [0,2,4] },
     ],
     figure: {
           "candId": "physics-2023-ol-q10-wave",
@@ -8867,7 +8859,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the wavelength of the wave.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "2 × 45 = 90 cm", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "2 × 45 = 90 cm", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2023-ol-q10-wave",
@@ -8889,7 +8881,7 @@ export const CARDS: SecCard[] = [
     questionText: "Large amounts of money are being invested into nuclear fusion research. Why is there such interest in replacing nuclear fission with nuclear fusion?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "any valid reference to fuel/products/etc.", marks: 7, contextNote: "[accept partial answer for 4] The scheme prints no answer here, only what earns the marks." },
+    { id: "r1", kind: "criterion", verbatim: "any valid reference to fuel/products/etc.", marks: 7, contextNote: "[accept partial answer for 4] The scheme prints no answer here, only what earns the marks.", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -8903,7 +8895,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain the shape of the graph.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "the resistance is greater at high current / due to the heating effect / as voltage increases, the current increases", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "the resistance is greater at high current / due to the heating effect / as voltage increases, the current increases", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2023-ol-q11-graph",
@@ -9162,7 +9154,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the value for l, the specific latent heat of fusion of ice.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "0.008l + (0.008 × 4180 ×16) = 3094.07 so l = 319880 J kg⁻¹", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "0.008l + (0.008 × 4180 ×16) = 3094.07 so l = 319880 J kg⁻¹", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     questionFigure: {
           "candId": "physics-2023-ol-q3ix-question",
@@ -9265,7 +9257,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a diagram of the forces acting on the carriage as it falls.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "arrow down", marks: 6, contextNote: "[accept partial answer for 3] The scheme prints no answer here, only what earns the marks." },
+    { id: "r1", kind: "criterion", verbatim: "arrow down", marks: 6, contextNote: "[accept partial answer for 3] The scheme prints no answer here, only what earns the marks.", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -9312,7 +9304,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the frequency of the wave.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "400 ÷ 0.9 = 444.4 Hz", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "400 ÷ 0.9 = 444.4 Hz", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2023-ol-q10-wave",
@@ -9373,7 +9365,7 @@ export const CARDS: SecCard[] = [
     questionText: "X-rays are a type of electromagnetic radiation. They travel at a speed of 3 × 10⁸ m s⁻¹. Calculate the wavelength of an X-ray that has a frequency of 5.5 × 10¹⁷ Hz.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(3 × 10⁸) ÷ (5.5 × 10¹⁷) = 5.45 × 10⁻¹⁰ m", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "(3 × 10⁸) ÷ (5.5 × 10¹⁷) = 5.45 × 10⁻¹⁰ m", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -9409,7 +9401,7 @@ export const CARDS: SecCard[] = [
     questionText: "Sketch the path of a ray of light through an optical fibre.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "internal reflection shown in path of ray in fibre", marks: 6, contextNote: "[accept partial answer for 3] The scheme prints no answer here, only what earns the marks." },
+    { id: "r1", kind: "criterion", verbatim: "internal reflection shown in path of ray in fibre", marks: 6, contextNote: "[accept partial answer for 3] The scheme prints no answer here, only what earns the marks.", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -9423,9 +9415,9 @@ export const CARDS: SecCard[] = [
     questionText: "Describe a laboratory experiment to demonstrate total internal reflection.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "apparatus", marks: 4, contextNote: "The scheme prints no answer here, only what earns the marks." },
-    { id: "r2", kind: "criterion", verbatim: "method", marks: 4, contextNote: "The scheme prints no answer here, only what earns the marks." },
-    { id: "r3", kind: "criterion", verbatim: "observation", marks: 4, contextNote: "[accept partial answers for 2 in each case] The scheme prints no answer here, only what earns the marks." },
+    { id: "r1", kind: "criterion", verbatim: "apparatus", marks: 4, contextNote: "The scheme prints no answer here, only what earns the marks.", permittedMarks: [0,2,4] },
+    { id: "r2", kind: "criterion", verbatim: "method", marks: 4, contextNote: "The scheme prints no answer here, only what earns the marks.", permittedMarks: [0,2,4] },
+    { id: "r3", kind: "criterion", verbatim: "observation", marks: 4, contextNote: "[accept partial answers for 2 in each case] The scheme prints no answer here, only what earns the marks.", permittedMarks: [0,2,4] },
     ],
   } as SecCard,
   {
@@ -9511,7 +9503,7 @@ export const CARDS: SecCard[] = [
     questionText: "How did the student supply the heat energy needed to increase the temperature of the water and the calorimeter?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "any heat source", marks: 6, contextNote: "[accept partial answer for 3] The scheme prints no answer here, only what earns the marks." },
+    { id: "r1", kind: "criterion", verbatim: "any heat source", marks: 6, contextNote: "[accept partial answer for 3] The scheme prints no answer here, only what earns the marks.", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -9525,7 +9517,7 @@ export const CARDS: SecCard[] = [
     questionText: "How did the student vary the temperature of the metallic conductor?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "any appropriate heat source", marks: 6, contextNote: "[accept partial answer for 3] The scheme prints no answer here, only what earns the marks." },
+    { id: "r1", kind: "criterion", verbatim: "any appropriate heat source", marks: 6, contextNote: "[accept partial answer for 3] The scheme prints no answer here, only what earns the marks.", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -9539,7 +9531,7 @@ export const CARDS: SecCard[] = [
     questionText: "Use the data to calculate the clockwise moments on the metre stick about the 0 cm mark.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(5 × 26) + (3 × 50) + (2 × 60) = 400 N cm", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "(5 × 26) + (3 × 50) + (2 × 60) = 400 N cm", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2024-ol-q1-tables",
@@ -9561,7 +9553,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the net horizontal force acting on the car.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "520 – 520 = 0 N", marks: 4, contextNote: "[accept partial answer for 2]" },
+    { id: "r1", kind: "criterion", verbatim: "520 – 520 = 0 N", marks: 4, contextNote: "[accept partial answer for 2]", permittedMarks: [0,2,4] },
     ],
     figure: {
           "candId": "physics-2024-ol-q14a-balanced",
@@ -9583,7 +9575,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the net horizontal force acting on the car.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r1", kind: "point", verbatim: "680 – 520 = 160 N (right)", marks: 5, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "680 – 520 = 160 N (right)", marks: 5, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,5] },
     ],
     figure: {
           "candId": "physics-2024-ol-q14a-unbalanced",
@@ -9605,7 +9597,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the velocity of the car after 12 s when the unbalanced forces are acting on the car.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r1", kind: "point", verbatim: "v = 20 + (0.084)(12) = 21 m s⁻¹", marks: 5, contextNote: "[accept partial answer for 3 e.g. v=u+at]" },
+    { id: "r1", kind: "criterion", verbatim: "v = 20 + (0.084)(12) = 21 m s⁻¹", marks: 5, contextNote: "[accept partial answer for 3 e.g. v=u+at]", permittedMarks: [0,3,5] },
     ],
     figure: {
           "candId": "physics-2024-ol-q14a-unbalanced",
@@ -9752,7 +9744,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a diagram of an atom and indicate where the neutrons are located.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "diagram of atom indicating neutrons in the nucleus", marks: 6, contextNote: "[accept partial answer for 3] The scheme prints no drawing; this line names what the diagram must show." },
+    { id: "r1", kind: "criterion", verbatim: "diagram of atom indicating neutrons in the nucleus", marks: 6, contextNote: "[accept partial answer for 3] The scheme prints no drawing; this line names what the diagram must show.", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -9796,7 +9788,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a diagram to show how charge is distributed on a pear-shaped conductor.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "charges accumulated at the pointed end", marks: 4, contextNote: "[accept partial answer for 2] The scheme prints no drawing; this line names what the diagram must show." },
+    { id: "r1", kind: "criterion", verbatim: "charges accumulated at the pointed end", marks: 4, contextNote: "[accept partial answer for 2] The scheme prints no drawing; this line names what the diagram must show.", permittedMarks: [0,2,4] },
     ],
     figure: {
           "candId": "physics-2024-ol-q14d-pear",
@@ -9850,7 +9842,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a diagram, in your answerbook, to show the next harmonic for a sound wave in the same pipe.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "node at closed end and two antinodes", marks: 6, contextNote: "[accept partial answer for 3] The scheme prints no drawing; this line names what the diagram must show." },
+    { id: "r1", kind: "criterion", verbatim: "node at closed end and two antinodes", marks: 6, contextNote: "[accept partial answer for 3] The scheme prints no drawing; this line names what the diagram must show.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2024-ol-q10-pipe",
@@ -9872,7 +9864,7 @@ export const CARDS: SecCard[] = [
     questionText: "Use the data to show that the first law of equilibrium is verified in this experiment.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "upward forces = 6 + 4 = 10 N / downward forces = 5 + 2 + 3 = 10 N", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "upward forces = 6 + 4 = 10 N / downward forces = 5 + 2 + 3 = 10 N", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2024-ol-q1-tables",
@@ -9894,7 +9886,7 @@ export const CARDS: SecCard[] = [
     questionText: "Use the data to calculate the anticlockwise moments on the metre stick about the 0 cm mark.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(6 × 20) + (4 × 70) = 400 N cm", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "(6 × 20) + (4 × 70) = 400 N cm", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2024-ol-q1-tables",
@@ -9916,7 +9908,7 @@ export const CARDS: SecCard[] = [
     questionText: "Use your calculations to show that the second law of equilibrium is verified in this experiment.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(the sum of) clockwise moments are equal to anticlockwise moments", marks: 4, contextNote: "[accept partial answer for 2]" },
+    { id: "r1", kind: "criterion", verbatim: "(the sum of) clockwise moments are equal to anticlockwise moments", marks: 4, contextNote: "[accept partial answer for 2]", permittedMarks: [0,2,4] },
     ],
   } as SecCard,
   {
@@ -9930,7 +9922,7 @@ export const CARDS: SecCard[] = [
     questionText: "On your diagram, indicate and label the object distance u and the image distance v.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "both distances indicated correctly", marks: 6, contextNote: "[accept partial answer for 3] The scheme prints no answer here, only what earns the marks. It prices the line [4+2]." },
+    { id: "r1", kind: "criterion", verbatim: "both distances indicated correctly", marks: 6, contextNote: "[accept partial answer for 3] The scheme prints no answer here, only what earns the marks. It prices the line [4+2].", permittedMarks: [0,3,4,6] },
     ],
   } as SecCard,
   {
@@ -10015,7 +10007,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one safety precaution that the student should have taken.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "any safety precaution", marks: 4, contextNote: "[accept partial answer for 2] The scheme prints no answer here, only what earns the marks." },
+    { id: "r1", kind: "criterion", verbatim: "any safety precaution", marks: 4, contextNote: "[accept partial answer for 2] The scheme prints no answer here, only what earns the marks.", permittedMarks: [0,2,4] },
     ],
   } as SecCard,
   {
@@ -10051,7 +10043,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the magnification m of this image.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "m = 40/20 = 2 cm", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "m = 40/20 = 2 cm", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -10065,7 +10057,7 @@ export const CARDS: SecCard[] = [
     questionText: "If the object is 5 cm high, calculate the height of the image.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "5 × 2 = 10 cm", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "5 × 2 = 10 cm", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -10095,7 +10087,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a diagram to show a sound wave vibrating at its fundamental frequency in a pipe open at both ends.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "antinode at both ends with one node at the centre", marks: 6, contextNote: "[accept partial answer for 3] The scheme prints no drawing; this line names what the diagram must show." },
+    { id: "r1", kind: "criterion", verbatim: "antinode at both ends with one node at the centre", marks: 6, contextNote: "[accept partial answer for 3] The scheme prints no drawing; this line names what the diagram must show.", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -10109,7 +10101,7 @@ export const CARDS: SecCard[] = [
     questionText: "When Pu–239 decays, it emits alpha particles α₂ ⁴. What is the daughter nucleus X in the nuclear reaction below when an atom of Pu₉₄ ²³⁹ emits α₂ ⁴?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "U²³⁵₉₂", marks: 6, contextNote: "[3 × 2]: the scheme prices the nucleus in three items, 2 each." },
+    { id: "r1", kind: "criterion", verbatim: "U²³⁵₉₂", marks: 6, contextNote: "[3 × 2]: the scheme prices the nucleus in three items, 2 each.", permittedMarks: [0,2,4,6] },
     ],
     questionFigure: {
           "candId": "physics-2024-ol-q12vi-question",
@@ -10140,7 +10132,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the acceleration of the car.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r1", kind: "point", verbatim: "a= 160/1900 = 0.084 m s⁻²", marks: 5, contextNote: "[accept partial answer for 3 e.g. F=ma]" },
+    { id: "r1", kind: "criterion", verbatim: "a= 160/1900 = 0.084 m s⁻²", marks: 5, contextNote: "[accept partial answer for 3 e.g. F=ma]", permittedMarks: [0,3,5] },
     ],
     figure: {
           "candId": "physics-2024-ol-q14a-unbalanced",
@@ -10176,7 +10168,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain why a sound wave diffracts after passing through a doorway but a light wave does not.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "reference to wavelength", marks: 4, contextNote: "[accept partial answer for 2] The scheme prints no answer here, only what earns the marks." },
+    { id: "r1", kind: "criterion", verbatim: "reference to wavelength", marks: 4, contextNote: "[accept partial answer for 2] The scheme prints no answer here, only what earns the marks.", permittedMarks: [0,2,4] },
     ],
   } as SecCard,
   {
@@ -10190,9 +10182,9 @@ export const CARDS: SecCard[] = [
     questionText: "Describe an experiment to show that sound is a wave by showing that it can undergo interference.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "apparatus", marks: 4, contextNote: "The scheme prints no answer here, only what earns the marks." },
-    { id: "r2", kind: "criterion", verbatim: "method", marks: 4, contextNote: "The scheme prints no answer here, only what earns the marks." },
-    { id: "r3", kind: "criterion", verbatim: "observation", marks: 4, contextNote: "[accept partial answers for 2 in each case] The scheme prints no answer here, only what earns the marks." },
+    { id: "r1", kind: "criterion", verbatim: "apparatus", marks: 4, contextNote: "The scheme prints no answer here, only what earns the marks.", permittedMarks: [0,2,4] },
+    { id: "r2", kind: "criterion", verbatim: "method", marks: 4, contextNote: "The scheme prints no answer here, only what earns the marks.", permittedMarks: [0,2,4] },
+    { id: "r3", kind: "criterion", verbatim: "observation", marks: 4, contextNote: "[accept partial answers for 2 in each case] The scheme prints no answer here, only what earns the marks.", permittedMarks: [0,2,4] },
     ],
   } as SecCard,
   {
@@ -10252,7 +10244,7 @@ export const CARDS: SecCard[] = [
     questionText: "How can we tell from the graph that the skydiver is accelerating between A and B?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "positive slope", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "positive slope", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2025-ol-q7-graph",
@@ -10340,9 +10332,9 @@ export const CARDS: SecCard[] = [
     questionText: "Describe an experiment to show that sound requires a medium to travel through.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "apparatus", marks: 4, contextNote: "The scheme prints no answer here, only what earns the marks." },
-    { id: "r2", kind: "criterion", verbatim: "method", marks: 4, contextNote: "The scheme prints no answer here, only what earns the marks." },
-    { id: "r3", kind: "criterion", verbatim: "observation", marks: 4, contextNote: "[accept partial answers for 2 in each case] The scheme prints no answer here, only what earns the marks." },
+    { id: "r1", kind: "criterion", verbatim: "apparatus", marks: 4, contextNote: "The scheme prints no answer here, only what earns the marks.", permittedMarks: [0,2,4] },
+    { id: "r2", kind: "criterion", verbatim: "method", marks: 4, contextNote: "The scheme prints no answer here, only what earns the marks.", permittedMarks: [0,2,4] },
+    { id: "r3", kind: "criterion", verbatim: "observation", marks: 4, contextNote: "[accept partial answers for 2 in each case] The scheme prints no answer here, only what earns the marks.", permittedMarks: [0,2,4] },
     ],
   } as SecCard,
   {
@@ -10434,9 +10426,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a labelled diagram of the arrangement of the apparatus used in this experiment.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "point", verbatim: "block", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "ray box / laser / pins", marks: 3 },
-    { id: "r3", kind: "point", verbatim: "detail: ruler, protractor, paper, etc.", marks: 3, contextNote: "[-1 if no label is present on diagram]" },
+    { id: "r1", kind: "criterion", verbatim: "block (3)\nray box / laser / pins (3)\ndetail: ruler, protractor, paper, etc. (3)", marks: 9, contextNote: "[-1 if no label is present on diagram]", permittedMarks: [0,2,3,5,6,8,9] },
     ],
   } as SecCard,
   {
@@ -10517,7 +10507,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r1", kind: "point", verbatim: "calculations of sin i values — 0.72 0.87", marks: 2 },
     { id: "r2", kind: "point", verbatim: "calculations of sin r values — 0.47 0.57", marks: 2 },
-    { id: "r3", kind: "point", verbatim: "1.52 1.53 1.52", marks: 3, contextNote: "The last column of the scheme's completed table, priced [3 x 1]." },
+    { id: "r3", kind: "criterion", verbatim: "1.52 1.53 1.52", marks: 3, contextNote: "The last column of the scheme's completed table, priced [3 x 1].", permittedMarks: [0,1,2,3] },
     ],
     figure: {
           "candId": "physics-2025-ol-q3-table",
@@ -10539,7 +10529,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe the relationship between l and R shown in the graph.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(directly) proportional", marks: 4, contextNote: "[accept partial answer for 2]" },
+    { id: "r1", kind: "criterion", verbatim: "(directly) proportional", marks: 4, contextNote: "[accept partial answer for 2]", permittedMarks: [0,2,4] },
     ],
     figure: {
           "candId": "physics-2025-ol-q5-graph",
@@ -10561,7 +10551,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the slope of the graph.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "m ≈ 0.33 Ω m⁻¹", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "m ≈ 0.33 Ω m⁻¹", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2025-ol-q5-graph",
@@ -10582,7 +10572,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a labelled diagram of an atom. Include in your diagram the names and locations of the subatomic particles of the atom.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "diagram of nucleus containing protons and neutrons with electrons orbiting in shells", marks: 7, contextNote: "[accept partial answer for 4] The scheme prints no drawing; this line names what the diagram must show." },
+    { id: "r1", kind: "criterion", verbatim: "diagram of nucleus containing protons and neutrons with electrons orbiting in shells", marks: 7, contextNote: "[accept partial answer for 4] The scheme prints no drawing; this line names what the diagram must show.", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -10640,7 +10630,7 @@ export const CARDS: SecCard[] = [
     questionText: "The internal temperature monitors are based on a thermometric property. State one example of a thermometric property.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "any valid named thermometric property", marks: 7, contextNote: "[accept partial answer for 4] The scheme prints no answer here, only what earns the marks." },
+    { id: "r1", kind: "criterion", verbatim: "any valid named thermometric property", marks: 7, contextNote: "[accept partial answer for 4] The scheme prints no answer here, only what earns the marks.", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -10857,7 +10847,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the slope of the graph to get a value for g.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r1", kind: "point", verbatim: "g = 9.63 m s⁻²", marks: 5, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "g = 9.63 m s⁻²", marks: 5, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,5] },
     ],
     figure: {
           "candId": "physics-2026-ol-q1-scheme-tables",
@@ -10983,7 +10973,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe one precaution that the student could have taken to improve the experiment.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "e.g. repeat", marks: 4, contextNote: "[accept partial answer for 2]" },
+    { id: "r1", kind: "criterion", verbatim: "e.g. repeat", marks: 4, contextNote: "[accept partial answer for 2]", permittedMarks: [0,2,4] },
     ],
   } as SecCard,
   {
@@ -11101,10 +11091,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a labelled diagram of the apparatus used in the experiment.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "point", verbatim: "calorimeter", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "water", marks: 3 },
-    { id: "r3", kind: "point", verbatim: "ice", marks: 3 },
-    { id: "r4", kind: "point", verbatim: "detail e.g. thermometer, mass balance, etc", marks: 3, contextNote: "[–1 if no label is present on diagram]" },
+    { id: "r1", kind: "criterion", verbatim: "calorimeter (3)\nwater (3)\nice (3)\ndetail e.g. thermometer, mass balance, etc (3)", marks: 12, contextNote: "[–1 if no label is present on diagram]", permittedMarks: [0,2,3,5,6,8,9,11,12] },
     ],
   } as SecCard,
   {
@@ -11146,7 +11133,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the energy needed to change the temperature of the melted ice from 0 °C to 20 °C.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "Q = m c Δθ = 2006.4 J", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "Q = m c Δθ = 2006.4 J", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2026-ol-q4-equation",
@@ -11168,7 +11155,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate l, the specific latent heat of fusion of the ice.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "l = 315 775 J kg⁻¹", marks: 6, contextNote: "The scheme's working: 9585 = (0.024)(l) + 2006.4 The scheme accepts a partial answer for 3." },
+    { id: "r1", kind: "criterion", verbatim: "l = 315 775 J kg⁻¹", marks: 6, contextNote: "The scheme's working: 9585 = (0.024)(l) + 2006.4 The scheme accepts a partial answer for 3.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2026-ol-q4-equation",
@@ -11190,7 +11177,7 @@ export const CARDS: SecCard[] = [
     questionText: "Suggest a reason why the student used warm water at the start of the experiment.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "so that the energy gained = energy lost / ice melts quicker", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "so that the energy gained = energy lost / ice melts quicker", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -11204,7 +11191,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one precaution the student should take to improve the accuracy of the experiment.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "insulate the calorimeter, etc.", marks: 4, contextNote: "[accept partial answer for 2]" },
+    { id: "r1", kind: "criterion", verbatim: "insulate the calorimeter, etc.", marks: 4, contextNote: "[accept partial answer for 2]", permittedMarks: [0,2,4] },
     ],
   } as SecCard,
   {
@@ -11235,7 +11222,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name the piece of apparatus used to measure the resistance.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "ohmmeter", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "ohmmeter", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -11249,7 +11236,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe how the student varied the temperature of the metallic conductor.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "any appropriate heat source", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "any appropriate heat source", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -11263,7 +11250,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe the relationship between T and R.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "R increases linearly with increasing T", marks: 4, contextNote: "[accept partial answer for 2]" },
+    { id: "r1", kind: "criterion", verbatim: "R increases linearly with increasing T", marks: 4, contextNote: "[accept partial answer for 2]", permittedMarks: [0,2,4] },
     ],
     figure: {
           "candId": "physics-2026-ol-q5-graph",
@@ -11285,7 +11272,7 @@ export const CARDS: SecCard[] = [
     questionText: "Use the graph to find the resistance of the metallic conductor when it was placed into melting ice.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "4.5 Ω", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "4.5 Ω", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2026-ol-q5-graph",
@@ -11307,7 +11294,7 @@ export const CARDS: SecCard[] = [
     questionText: "Use the graph to estimate the temperature of the unknown liquid.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "46 °C", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "46 °C", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2026-ol-q5-graph",
@@ -11328,7 +11315,7 @@ export const CARDS: SecCard[] = [
     questionText: "State the difference between a vector and a scalar quantity.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "a scalar quantity has magnitude only / a vector quantity has magnitude and direction", marks: 7, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "a scalar quantity has magnitude only / a vector quantity has magnitude and direction", marks: 7, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -11355,7 +11342,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the work done in giving an 11 kg mass potential energy by raising it through a height of 0.5 m.\nacceleration due to gravity g = 9.8 m s⁻²",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "53.9 J", marks: 7, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "53.9 J", marks: 7, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -11382,7 +11369,7 @@ export const CARDS: SecCard[] = [
     questionText: "State Boyle’s law.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "the pressure is inversely proportional to the volume (for a fixed mass of gas at constant temperature}", marks: 7, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "the pressure is inversely proportional to the volume (for a fixed mass of gas at constant temperature}", marks: 7, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -11409,7 +11396,7 @@ export const CARDS: SecCard[] = [
     questionText: "Two resistors are connected in parallel as in the diagram on the right. Calculate the total resistance in the circuit.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "R = 4.17 Ω", marks: 7, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "R = 4.17 Ω", marks: 7, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2026-ol-q6g-resistors",
@@ -11443,7 +11430,7 @@ export const CARDS: SecCard[] = [
     questionText: "Infrared radiation is electromagnetic radiation with a wavelength longer than visible red light. Describe how infrared radiation can be detected.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "thermometer", marks: 7, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "thermometer", marks: 7, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -11456,7 +11443,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain the difference between an electrical insulator and an electrical conductor.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "electrical insulator does not allow current to flow through it / an electrical conductor does allow current to flow through it", marks: 7, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "electrical insulator does not allow current to flow through it / an electrical conductor does allow current to flow through it", marks: 7, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -11469,7 +11456,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain what is meant by doping a semiconductor.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "adding impurities / improving the conductivity of the material", marks: 7, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "adding impurities / improving the conductivity of the material", marks: 7, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -11482,7 +11469,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain what is meant by the photoelectric effect.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "emission of electrons from the surface of a metal when light {of a suitable frequency} shines on it", marks: 7, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "emission of electrons from the surface of a metal when light {of a suitable frequency} shines on it", marks: 7, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -11496,7 +11483,7 @@ export const CARDS: SecCard[] = [
     questionText: "State Newton’s 3rd law of motion.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "every action has an equal and opposite reaction", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "every action has an equal and opposite reaction", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -11525,7 +11512,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain what is meant by a force.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(force) causes acceleration", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "(force) causes acceleration", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -11539,7 +11526,7 @@ export const CARDS: SecCard[] = [
     questionText: "State the unit of force.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "newton", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "newton", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -11626,7 +11613,7 @@ export const CARDS: SecCard[] = [
     questionText: "Buzz Aldrin, the second person on the Moon left a footprint. That footprint has remained on the Moon as the Moon has no atmosphere. Explain why there is no atmosphere on the Moon.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r1", kind: "point", verbatim: "force of gravity is too low", marks: 5, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "force of gravity is too low", marks: 5, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,5] },
     ],
   } as SecCard,
   {
@@ -11640,7 +11627,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain what is meant by U‐value.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "the rate of transfer of heat through a material", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "the rate of transfer of heat through a material", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -11654,7 +11641,7 @@ export const CARDS: SecCard[] = [
     questionText: "The temperature inside a house is maintained at 20 °C. Calculate this temperature in kelvin.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "293(.15) K", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "293(.15) K", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -11667,7 +11654,7 @@ export const CARDS: SecCard[] = [
     questionText: "All thermometers are based on a thermometric property. Explain what is meant by a thermometric property.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "property that changes (measurably) with temperature", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "property that changes (measurably) with temperature", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -11680,7 +11667,7 @@ export const CARDS: SecCard[] = [
     questionText: "State an example of a thermometric property.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "e.g. length, etc.", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "e.g. length, etc.", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -11694,7 +11681,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain the difference between heat and temperature.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "heat is a form of energy / temperature is a measure of hotness", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "heat is a form of energy / temperature is a measure of hotness", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -11724,7 +11711,7 @@ export const CARDS: SecCard[] = [
     questionText: "Radiation is one type of heat transfer. Name another way in which heat can be transferred.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r1", kind: "point", verbatim: "conduction / convection", marks: 5, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "conduction / convection", marks: 5, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,5] },
     ],
   } as SecCard,
   {
@@ -11737,9 +11724,9 @@ export const CARDS: SecCard[] = [
     questionText: "Describe an experiment to show how heat can be transferred.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "apparatus", marks: 4, contextNote: "The scheme prints no answer here, only what earns the marks." },
-    { id: "r2", kind: "criterion", verbatim: "method", marks: 4, contextNote: "The scheme prints no answer here, only what earns the marks." },
-    { id: "r3", kind: "criterion", verbatim: "observation", marks: 4, contextNote: "[accept partial answers for 2 in each case] The scheme prints no answer here, only what earns the marks." },
+    { id: "r1", kind: "criterion", verbatim: "apparatus", marks: 4, contextNote: "The scheme prints no answer here, only what earns the marks.", permittedMarks: [0,2,4] },
+    { id: "r2", kind: "criterion", verbatim: "method", marks: 4, contextNote: "The scheme prints no answer here, only what earns the marks.", permittedMarks: [0,2,4] },
+    { id: "r3", kind: "criterion", verbatim: "observation", marks: 4, contextNote: "[accept partial answers for 2 in each case] The scheme prints no answer here, only what earns the marks.", permittedMarks: [0,2,4] },
     ],
   } as SecCard,
   {
@@ -11753,7 +11740,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain what is meant by refraction.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "the bending of light (as it travels from one medium to another)", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "the bending of light (as it travels from one medium to another)", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -11766,9 +11753,9 @@ export const CARDS: SecCard[] = [
     questionText: "Describe an experiment to show that light undergoes refraction.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "apparatus", marks: 4, contextNote: "The scheme prints no answer here, only what earns the marks." },
-    { id: "r2", kind: "criterion", verbatim: "method", marks: 4, contextNote: "The scheme prints no answer here, only what earns the marks." },
-    { id: "r3", kind: "criterion", verbatim: "observation", marks: 4, contextNote: "[accept partial answers for 2 in each case] The scheme prints no answer here, only what earns the marks." },
+    { id: "r1", kind: "criterion", verbatim: "apparatus", marks: 4, contextNote: "The scheme prints no answer here, only what earns the marks.", permittedMarks: [0,2,4] },
+    { id: "r2", kind: "criterion", verbatim: "method", marks: 4, contextNote: "The scheme prints no answer here, only what earns the marks.", permittedMarks: [0,2,4] },
+    { id: "r3", kind: "criterion", verbatim: "observation", marks: 4, contextNote: "[accept partial answers for 2 in each case] The scheme prints no answer here, only what earns the marks.", permittedMarks: [0,2,4] },
     ],
   } as SecCard,
   {
@@ -11782,7 +11769,7 @@ export const CARDS: SecCard[] = [
     questionText: "A fish is at a depth of 2 m below the surface of the water. The refractive index of the water is 1.33. Calculate the apparent depth of the fish.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "apparent depth = 1.5 m", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "apparent depth = 1.5 m", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2026-ol-q9iii-note",
@@ -11876,8 +11863,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a labelled diagram to show how a ray of light is transmitted through a fibre optic cable by total internal reflection.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "ray of light in material", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "multiple internal reflections", marks: 3, contextNote: "[–1 if no label is present on diagram]" },
+    { id: "r1", kind: "criterion", verbatim: "ray of light in material (3)\nmultiple internal reflections (3)", marks: 6, contextNote: "[–1 if no label is present on diagram]", permittedMarks: [0,2,3,5,6] },
     ],
   } as SecCard,
   {
@@ -11891,7 +11877,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one use of fibre optic cables.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "endoscopy / broadband / Christmas decorations", marks: null, contextNote: "[accept partial answer for 3]", openList: true, group: {"claimMax":1,"perOption":5,"options":["endoscopy","broadband","Christmas decorations"]} },
+    { id: "r1", kind: "criterion", verbatim: "endoscopy / broadband / Christmas decorations", marks: 5, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,5], openList: true },
     ],
   } as SecCard,
   {
@@ -11905,7 +11891,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain what is meant by electric current.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "flow of charge", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "flow of charge", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2026-ol-q10-series",
@@ -12041,7 +12027,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one advantage of connecting bulbs in parallel.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "e.g. if bulbs break, the others will keep lighting, etc.", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "e.g. if bulbs break, the others will keep lighting, etc.", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2026-ol-q10-parallel",
@@ -12085,7 +12071,7 @@ export const CARDS: SecCard[] = [
     questionText: "Instrument Y now reads 2 A. Calculate the current now flowing through B₁.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "1 A", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "1 A", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2026-ol-q10-parallel",
@@ -12129,7 +12115,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain what is meant by the Doppler effect.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(apparent) change in frequency due to the movement of the source/observer", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "(apparent) change in frequency due to the movement of the source/observer", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -12143,7 +12129,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one of the laws of reflection.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "angle of incidence equals angle of reflection / incident ray, reflected ray and normal all lie on same plane", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "angle of incidence equals angle of reflection / incident ray, reflected ray and normal all lie on same plane", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -12156,9 +12142,9 @@ export const CARDS: SecCard[] = [
     questionText: "Describe an experiment to show that a wave can undergo reflection.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "apparatus", marks: 4, contextNote: "The scheme prints no answer here, only what earns the marks." },
-    { id: "r2", kind: "criterion", verbatim: "method", marks: 4, contextNote: "The scheme prints no answer here, only what earns the marks." },
-    { id: "r3", kind: "criterion", verbatim: "observation", marks: 4, contextNote: "[accept partial answers for 2 in each case] The scheme prints no answer here, only what earns the marks." },
+    { id: "r1", kind: "criterion", verbatim: "apparatus", marks: 4, contextNote: "The scheme prints no answer here, only what earns the marks.", permittedMarks: [0,2,4] },
+    { id: "r2", kind: "criterion", verbatim: "method", marks: 4, contextNote: "The scheme prints no answer here, only what earns the marks.", permittedMarks: [0,2,4] },
+    { id: "r3", kind: "criterion", verbatim: "observation", marks: 4, contextNote: "[accept partial answers for 2 in each case] The scheme prints no answer here, only what earns the marks.", permittedMarks: [0,2,4] },
     ],
   } as SecCard,
   {
@@ -12196,7 +12182,7 @@ export const CARDS: SecCard[] = [
     questionText: "The diagrams on the right show a sound wave and a light wave as they pass through a doorway. Explain why the sound wave diffracts as it passes through the door but the light wave does not.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "wavelength of sound is similar to the width of the gap / wavelength of a light wave is not similar to the width of the gap", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "wavelength of sound is similar to the width of the gap / wavelength of a light wave is not similar to the width of the gap", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2026-ol-q11v-waves",
@@ -12217,9 +12203,9 @@ export const CARDS: SecCard[] = [
     questionText: "Describe an experiment to show that light undergoes diffraction and interference.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "apparatus", marks: 4, contextNote: "The scheme prints no answer here, only what earns the marks." },
-    { id: "r2", kind: "criterion", verbatim: "method", marks: 4, contextNote: "The scheme prints no answer here, only what earns the marks." },
-    { id: "r3", kind: "criterion", verbatim: "observation", marks: 4, contextNote: "[accept partial answers for 2 in each case] The scheme prints no answer here, only what earns the marks." },
+    { id: "r1", kind: "criterion", verbatim: "apparatus", marks: 4, contextNote: "The scheme prints no answer here, only what earns the marks.", permittedMarks: [0,2,4] },
+    { id: "r2", kind: "criterion", verbatim: "method", marks: 4, contextNote: "The scheme prints no answer here, only what earns the marks.", permittedMarks: [0,2,4] },
+    { id: "r3", kind: "criterion", verbatim: "observation", marks: 4, contextNote: "[accept partial answers for 2 in each case] The scheme prints no answer here, only what earns the marks.", permittedMarks: [0,2,4] },
     ],
   } as SecCard,
   {
@@ -12245,7 +12231,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain why light waves can be polarised but sound waves cannot.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "light waves are transverse waves / sound waves are longitudinal waves", marks: 4, contextNote: "[accept partial answer for 2]" },
+    { id: "r1", kind: "criterion", verbatim: "light waves are transverse waves / sound waves are longitudinal waves", marks: 4, contextNote: "[accept partial answer for 2]", permittedMarks: [0,2,4] },
     ],
   } as SecCard,
   {
@@ -12273,7 +12259,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a labelled diagram of an atom showing the position of the protons, neutrons and electrons.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "diagram of nucleus containing protons and neutrons with electrons orbiting", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "diagram of nucleus containing protons and neutrons with electrons orbiting", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -12287,7 +12273,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain what is meant by the atomic number of an element.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "atomic number is the number of protons in an atom", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "atomic number is the number of protons in an atom", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -12300,7 +12286,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the number of neutrons that are in an atom of",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "197−79 = 118 neutrons", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "197−79 = 118 neutrons", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     questionFigure: {
           "candId": "physics-2026-ol-q12iv-ask",
@@ -12322,7 +12308,7 @@ export const CARDS: SecCard[] = [
     questionText: "How are the electrons produced in a cathode ray tube?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "thermionic emission", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "thermionic emission", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -12336,7 +12322,7 @@ export const CARDS: SecCard[] = [
     questionText: "How are the electrons accelerated in the tube?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "high voltage", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "high voltage", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -12350,7 +12336,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe how the direction of a beam of electrons can be controlled in a cathode ray tube.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "electric field / magnetic field", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "electric field / magnetic field", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -12378,7 +12364,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one use for a cathode ray tube.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "old TV monitor / ECG", marks: null, contextNote: "[accept partial answer for 3]", openList: true, group: {"claimMax":1,"perOption":6,"options":["old TV monitor","ECG"]} },
+    { id: "r1", kind: "criterion", verbatim: "old TV monitor / ECG", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6], openList: true },
     ],
   } as SecCard,
   {
@@ -12392,7 +12378,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain how sound is produced.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "sound is produced by vibrations", marks: 7, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "sound is produced by vibrations", marks: 7, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -12420,9 +12406,9 @@ export const CARDS: SecCard[] = [
     questionText: "Describe a laboratory experiment to show that sound cannot travel through a vacuum.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "apparatus", marks: 4, contextNote: "The scheme prints no answer here, only what earns the marks." },
-    { id: "r2", kind: "criterion", verbatim: "method", marks: 4, contextNote: "The scheme prints no answer here, only what earns the marks." },
-    { id: "r3", kind: "criterion", verbatim: "observation", marks: 4, contextNote: "[accept partial answers for 2 in each case] The scheme prints no answer here, only what earns the marks." },
+    { id: "r1", kind: "criterion", verbatim: "apparatus", marks: 4, contextNote: "The scheme prints no answer here, only what earns the marks.", permittedMarks: [0,2,4] },
+    { id: "r2", kind: "criterion", verbatim: "method", marks: 4, contextNote: "The scheme prints no answer here, only what earns the marks.", permittedMarks: [0,2,4] },
+    { id: "r3", kind: "criterion", verbatim: "observation", marks: 4, contextNote: "[accept partial answers for 2 in each case] The scheme prints no answer here, only what earns the marks.", permittedMarks: [0,2,4] },
     ],
   } as SecCard,
   {
@@ -12435,7 +12421,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain why sound travels faster in solids than in gases.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "molecules are more tightly packed in a solid", marks: 7, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "molecules are more tightly packed in a solid", marks: 7, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -12448,7 +12434,7 @@ export const CARDS: SecCard[] = [
     questionText: "Sources can vibrate at different frequencies. Explain what is meant by the frequency of a wave.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "number of waves passing a point each second", marks: 7, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "number of waves passing a point each second", marks: 7, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -12476,7 +12462,7 @@ export const CARDS: SecCard[] = [
     questionText: "Another sound has a frequency of 200 Hz. Identify if changing the frequency affects the loudness, the pitch or the quality of the sound.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "pitch", marks: 7, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "pitch", marks: 7, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -12489,7 +12475,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain what is meant by the moment of a force.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "the turning effect of a force about a pivot / force x perpendicular distance", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "the turning effect of a force about a pivot / force x perpendicular distance", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -12503,7 +12489,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the distance between the pivot and the centre of gravity of the beam.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "1 − 0.8 = 0.2 m", marks: 4, contextNote: "[accept partial answer for 2]" },
+    { id: "r1", kind: "criterion", verbatim: "1 − 0.8 = 0.2 m", marks: 4, contextNote: "[accept partial answer for 2]", permittedMarks: [0,2,4] },
     ],
     figure: {
           "candId": "physics-2026-ol-q14a-beam1",
@@ -12571,7 +12557,7 @@ export const CARDS: SecCard[] = [
     questionText: "Show by calculation that the beam is in equilibrium.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "alt", verbatim: "150 N = 30 N + 120 N or (120)(0.2) N m = (30)(0.8) N m", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "150 N = 30 N + 120 N or (120)(0.2) N m = (30)(0.8) N m", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2026-ol-q14a-beam2",
@@ -12593,7 +12579,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain what is meant by harmonics.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "frequencies which are multiples of the fundamental", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "frequencies which are multiples of the fundamental", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -12630,7 +12616,7 @@ export const CARDS: SecCard[] = [
     questionText: "Label a node and an antinode on your diagram.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "correct labels", marks: 4, contextNote: "[accept partial answer for 2] The scheme prints no answer here, only what earns the marks." },
+    { id: "r1", kind: "criterion", verbatim: "correct labels", marks: 4, contextNote: "[accept partial answer for 2] The scheme prints no answer here, only what earns the marks.", permittedMarks: [0,2,4] },
     ],
     figure: {
           "candId": "physics-2026-ol-q14b-closed-pipe",
@@ -12675,7 +12661,7 @@ export const CARDS: SecCard[] = [
     questionText: "The length of the string is 0.6 m. Calculate the wavelength of the wave.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "1.2 m", marks: 4, contextNote: "[accept partial answer for 2]" },
+    { id: "r1", kind: "criterion", verbatim: "1.2 m", marks: 4, contextNote: "[accept partial answer for 2]", permittedMarks: [0,2,4] },
     ],
   } as SecCard,
   {
@@ -12689,7 +12675,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain what is meant by capacitance.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "charge per unit volt / Q/V", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "charge per unit volt / Q/V", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -12725,9 +12711,9 @@ export const CARDS: SecCard[] = [
     questionText: "Describe an experiment to show the electric field between two parallel plates.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "apparatus", marks: 4, contextNote: "The scheme prints no answer here, only what earns the marks." },
-    { id: "r2", kind: "criterion", verbatim: "method", marks: 4, contextNote: "The scheme prints no answer here, only what earns the marks." },
-    { id: "r3", kind: "criterion", verbatim: "observation", marks: 4, contextNote: "[accept partial answers for 2 in each case] The scheme prints no answer here, only what earns the marks." },
+    { id: "r1", kind: "criterion", verbatim: "apparatus", marks: 4, contextNote: "The scheme prints no answer here, only what earns the marks.", permittedMarks: [0,2,4] },
+    { id: "r2", kind: "criterion", verbatim: "method", marks: 4, contextNote: "The scheme prints no answer here, only what earns the marks.", permittedMarks: [0,2,4] },
+    { id: "r3", kind: "criterion", verbatim: "observation", marks: 4, contextNote: "[accept partial answers for 2 in each case] The scheme prints no answer here, only what earns the marks.", permittedMarks: [0,2,4] },
     ],
   } as SecCard,
   {
@@ -12741,7 +12727,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe what happens when the switch is moved to B.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "bulb flashes", marks: 4, contextNote: "[accept partial answer for 2]" },
+    { id: "r1", kind: "criterion", verbatim: "bulb flashes", marks: 4, contextNote: "[accept partial answer for 2]", permittedMarks: [0,2,4] },
     ],
     figure: {
           "candId": "physics-2026-ol-q14c-circuit-b",
@@ -12807,7 +12793,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the magnetic flux Φ through a coil with an area A of 0.3 m² when placed at right angles to a magnetic flux density B of 2 T.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "0.6 Wb", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "0.6 Wb", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -12887,11 +12873,8 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a labelled diagram of the apparatus used in this experiment.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "point", verbatim: "runway", marks: 3, contextNote: "The scheme's \"//\" (page 3): the answers either side are mutually exclusive; a partial answer from one side may not be taken with one from the other.", route: "side-a" },
-    { id: "r2", kind: "point", verbatim: "two trolleys", marks: 3, route: "side-a" },
-    { id: "r3", kind: "point", verbatim: "air track", marks: 3, route: "side-b" },
-    { id: "r4", kind: "point", verbatim: "two gliders/riders", marks: 3, route: "side-b" },
-    { id: "r5", kind: "point", verbatim: "detail e.g. timer, sticking mechanism", marks: 3, contextNote: "NOTE: no labels deduct 2 accept valid alternatives e.g. data logging methods" },
+    { id: "r1", kind: "criterion", verbatim: "runway", marks: 9, contextNote: "(3)\ntwo trolleys (3)\ndetail e.g. timer, sticking mechanism (3)\nNOTE: no labels deduct 2 accept valid alternatives e.g. data logging methods", permittedMarks: [0,1,3,4,6,7,9], route: "side-a" },
+    { id: "r3", kind: "criterion", verbatim: "air track", marks: 9, contextNote: "(3)\ntwo gliders/riders (3)\ndetail e.g. timer, sticking mechanism (3)\nNOTE: no labels deduct 2 accept valid alternatives e.g. data logging methods", permittedMarks: [0,1,3,4,6,7,9], route: "side-b" },
     ],
   } as SecCard,
   {
@@ -12950,8 +12933,8 @@ export const CARDS: SecCard[] = [
     questionText: "How did the student use the distance and the time to calculate the velocity?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "v= s/t", marks: 6, contextNote: "The scheme prices this \"6 or 3\": partial answer (3). The scheme's \"//\" (page 3): the answers either side are mutually exclusive; a partial answer from one side may not be taken with one from the other.", route: "side-a" },
-    { id: "r2", kind: "point", verbatim: "slope of distance versus time graph", marks: 6, contextNote: "The scheme prices this \"6 or 3\": partial answer (3).", route: "side-b" },
+    { id: "r1", kind: "criterion", verbatim: "v= s/t", marks: 6, contextNote: "The scheme prices this \"6 or 3\": partial answer (3). The scheme's \"//\" (page 3): the answers either side are mutually exclusive; a partial answer from one side may not be taken with one from the other.", permittedMarks: [0,3,6], route: "side-a" },
+    { id: "r2", kind: "criterion", verbatim: "slope of distance versus time graph", marks: 6, contextNote: "The scheme prices this \"6 or 3\": partial answer (3).", permittedMarks: [0,3,6], route: "side-b" },
     ],
   } as SecCard,
   {
@@ -12979,7 +12962,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the combined momentum of trolleys A and B after the collision. (Show your work.)",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(0.38 + 0.35)(0.78) = 0.569 kg m s⁻¹", marks: 6, contextNote: "The scheme prices this \"6 or 3\": partial answer (3)." },
+    { id: "r1", kind: "criterion", verbatim: "(0.38 + 0.35)(0.78) = 0.569 kg m s⁻¹", marks: 6, contextNote: "The scheme prices this \"6 or 3\": partial answer (3).", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -13022,7 +13005,7 @@ export const CARDS: SecCard[] = [
     questionText: "State the formula used to calculate the focal length.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "1/u + 1/v = 1/f", marks: 6, contextNote: "The scheme prices this \"6 or 3\": partial answer (3)." },
+    { id: "r1", kind: "criterion", verbatim: "1/u + 1/v = 1/f", marks: 6, contextNote: "The scheme prices this \"6 or 3\": partial answer (3).", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -13036,7 +13019,7 @@ export const CARDS: SecCard[] = [
     questionText: "On your diagram, indicate and label the measurements taken by the student.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "correctly marked u and v distances", marks: 6, contextNote: "The scheme prices this \"6 or 3\": partial answer (3)." },
+    { id: "r1", kind: "criterion", verbatim: "correctly marked u and v distances", marks: 6, contextNote: "The scheme prices this \"6 or 3\": partial answer (3).", permittedMarks: [0,3,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -13074,7 +13057,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why did the student measure the approximate focal length at the start of the experiment?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "to ensure the object is placed outside the focal point / for a real image", marks: null, contextNote: "The scheme prices this \"6 or 3\": partial answer (3).", group: {"claimMax":1,"perOption":6,"options":["to ensure the object is placed outside the focal point","for a real image"]} },
+    { id: "r1", kind: "criterion", verbatim: "to ensure the object is placed outside the focal point / for a real image", marks: 6, contextNote: "The scheme prices this \"6 or 3\": partial answer (3).", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -13150,7 +13133,7 @@ export const CARDS: SecCard[] = [
     questionText: "How did the student measure the frequency values?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "noted it from tuning forks / read it from signal generator", marks: null, contextNote: "The scheme prices this \"6 or 3\": partial answer (3).", group: {"claimMax":1,"perOption":6,"options":["noted it from tuning forks","read it from signal generator"]} },
+    { id: "r1", kind: "criterion", verbatim: "noted it from tuning forks / read it from signal generator", marks: 6, contextNote: "The scheme prices this \"6 or 3\": partial answer (3).", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -13164,7 +13147,7 @@ export const CARDS: SecCard[] = [
     questionText: "How did the student set the string vibrating?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "placed a vibrating tuning fork on bridge / varied the frequency of the signal generator", marks: null, contextNote: "The scheme prices this \"6 or 3\": partial answer (3).", group: {"claimMax":1,"perOption":6,"options":["placed a vibrating tuning fork on bridge","varied the frequency of the signal generator"]} },
+    { id: "r1", kind: "criterion", verbatim: "placed a vibrating tuning fork on bridge / varied the frequency of the signal generator", marks: 6, contextNote: "The scheme prices this \"6 or 3\": partial answer (3).", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -13178,7 +13161,7 @@ export const CARDS: SecCard[] = [
     questionText: "The length between the bridges is adjusted until resonance occurs. Describe how the student knew that resonance had occurred.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "paper rider falls off / loudest sound", marks: null, contextNote: "The scheme prices this \"6 or 3\": partial answer (3).", group: {"claimMax":1,"perOption":6,"options":["paper rider falls off","loudest sound"]} },
+    { id: "r1", kind: "criterion", verbatim: "paper rider falls off / loudest sound", marks: 6, contextNote: "The scheme prices this \"6 or 3\": partial answer (3).", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -13192,7 +13175,7 @@ export const CARDS: SecCard[] = [
     questionText: "State the relationship between the resonance frequency and the length.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "f ∝ 1/l / frequency is inversely proportional to the length / fl = constant", marks: null, contextNote: "The scheme prices this \"6 or 3\": partial answer (3).", group: {"claimMax":1,"perOption":6,"options":["f ∝ 1/l","frequency is inversely proportional to the length","fl = constant"]} },
+    { id: "r1", kind: "criterion", verbatim: "f ∝ 1/l / frequency is inversely proportional to the length / fl = constant", marks: 6, contextNote: "The scheme prices this \"6 or 3\": partial answer (3).", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2020-ol-q3-graph",
@@ -13214,7 +13197,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name the instrument used to measure resistance.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "ohmmeter", marks: 6, contextNote: "The scheme prices this \"6 or 3\": partial e.g. multimeter (3)." },
+    { id: "r1", kind: "criterion", verbatim: "ohmmeter", marks: 6, contextNote: "The scheme prices this \"6 or 3\": partial e.g. multimeter (3).", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -13282,7 +13265,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe the relationship between resistance and temperature.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "resistance increases with temperature / linear", marks: null, contextNote: "The scheme prices this \"6 or 3\": partial answer (3).", group: {"claimMax":1,"perOption":6,"options":["resistance increases with temperature","linear"]} },
+    { id: "r1", kind: "criterion", verbatim: "resistance increases with temperature / linear", marks: 6, contextNote: "The scheme prices this \"6 or 3\": partial answer (3).", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -13296,7 +13279,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one safety precaution that the student should have taken.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "use a tongs / avoid being burnt, etc.", marks: 4, contextNote: "The scheme prices this \"4 or 2\": partial answer (2)." },
+    { id: "r1", kind: "criterion", verbatim: "use a tongs / avoid being burnt, etc.", marks: 4, contextNote: "The scheme prices this \"4 or 2\": partial answer (2).", permittedMarks: [0,2,4] },
     ],
   } as SecCard,
   {
@@ -13330,7 +13313,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is meant by latent heat?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "heat/energy needed to change state", marks: 7, contextNote: "The scheme prices this \"7 or 4\": partial answer (4)." },
+    { id: "r1", kind: "criterion", verbatim: "heat/energy needed to change state", marks: 7, contextNote: "The scheme prices this \"7 or 4\": partial answer (4).", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -13356,7 +13339,7 @@ export const CARDS: SecCard[] = [
     questionText: "State Boyle’s law.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "pressure and volume are inversely proportional / PV = k / P∝ 1/V", marks: null, contextNote: "The scheme prices this \"7 or 4\": partial answer (4).", group: {"claimMax":1,"perOption":7,"options":["pressure and volume are inversely proportional","PV = k","P∝ 1/V"]} },
+    { id: "r1", kind: "criterion", verbatim: "pressure and volume are inversely proportional / PV = k / P∝ 1/V", marks: 7, contextNote: "The scheme prices this \"7 or 4\": partial answer (4).", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -13408,7 +13391,7 @@ export const CARDS: SecCard[] = [
     questionText: "A pair of complementary colours consists of a primary colour and a secondary colour that mix to give white light. Name a pair of complementary colours.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "blue and yellow / red and turquoise/cyan / green and magenta", marks: null, contextNote: "The scheme prices this \"7 or 4\": partial answer (4).", group: {"claimMax":1,"perOption":7,"options":["blue and yellow","red and turquoise/cyan","green and magenta"]} },
+    { id: "r1", kind: "criterion", verbatim: "blue and yellow / red and turquoise/cyan / green and magenta", marks: 7, contextNote: "The scheme prices this \"7 or 4\": partial answer (4).", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -13421,7 +13404,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name the piece of equipment on the right.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "spectrometer", marks: 7, contextNote: "The scheme prices this \"7 or 4\": partial answer e.g. collimator, turntable, telescope (4)." },
+    { id: "r1", kind: "criterion", verbatim: "spectrometer", marks: 7, contextNote: "The scheme prices this \"7 or 4\": partial answer e.g. collimator, turntable, telescope (4).", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2020-ol-q5i-spectrometer",
@@ -13442,7 +13425,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is nuclear fusion?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "joining of two nuclei with the release of energy", marks: 7, contextNote: "The scheme prices this \"7 or 4\": partial answer (4)." },
+    { id: "r1", kind: "criterion", verbatim: "joining of two nuclei with the release of energy", marks: 7, contextNote: "The scheme prices this \"7 or 4\": partial answer (4).", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -13456,7 +13439,7 @@ export const CARDS: SecCard[] = [
     questionText: "A block weighs 400 N. A crane lifts the block so that it moves upwards with constant velocity. Use Newton’s first law of motion to find the force that the crane puts on the block.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(crane force up = weight of block down = )400 N", marks: 6, contextNote: "The scheme prices this \"6 or 3\": partial answer e.g. zero acceleration (3)." },
+    { id: "r1", kind: "criterion", verbatim: "(crane force up = weight of block down = )400 N", marks: 6, contextNote: "The scheme prices this \"6 or 3\": partial answer e.g. zero acceleration (3).", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -13470,7 +13453,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the resultant (net) force on the 9 kg object in the diagram above. In what direction does it act?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "2 N to the right", marks: 6, contextNote: "The scheme prices this \"6 or 3\": partial answer (3)." },
+    { id: "r1", kind: "criterion", verbatim: "2 N to the right", marks: 6, contextNote: "The scheme prices this \"6 or 3\": partial answer (3).", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2020-ol-q6-forces",
@@ -13492,7 +13475,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the acceleration of the 9 kg object.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(a= F/m = 2/9 =) 0.22 m s⁻²", marks: 9, contextNote: "The scheme prices this \"9 or 6 or 3\": one error (6), partial answer (3)." },
+    { id: "r1", kind: "criterion", verbatim: "(a= F/m = 2/9 =) 0.22 m s⁻²", marks: 9, contextNote: "The scheme prices this \"9 or 6 or 3\": one error (6), partial answer (3).", permittedMarks: [0,3,6,9] },
     ],
     figure: {
           "candId": "physics-2020-ol-q6-forces",
@@ -13513,7 +13496,7 @@ export const CARDS: SecCard[] = [
     questionText: "State Newton’s third law of motion.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "to every action there is an equal but opposite reaction", marks: 6, contextNote: "The scheme prices this \"6 or 3\": partial answer (3)." },
+    { id: "r1", kind: "criterion", verbatim: "to every action there is an equal but opposite reaction", marks: 6, contextNote: "The scheme prices this \"6 or 3\": partial answer (3).", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -13540,7 +13523,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the kinetic energy of the car when it is travelling at 18 m s⁻¹.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(E = ½mv² = ½(700)(18)² = ) 113400 J", marks: 6, contextNote: "The scheme prices this \"6 or 3\": partial answer (3)." },
+    { id: "r1", kind: "criterion", verbatim: "(E = ½mv² = ½(700)(18)² = ) 113400 J", marks: 6, contextNote: "The scheme prices this \"6 or 3\": partial answer (3).", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -13554,7 +13537,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the acceleration of the car.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(a= (v−u)/t = (18−0)/6 =) 3 m s⁻²", marks: 6, contextNote: "The scheme prices this \"6 or 3\": partial answer (3)." },
+    { id: "r1", kind: "criterion", verbatim: "(a= (v−u)/t = (18−0)/6 =) 3 m s⁻²", marks: 6, contextNote: "The scheme prices this \"6 or 3\": partial answer (3).", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -13568,7 +13551,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the net force on the car as it accelerates.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(F = ma = (700)(3)=) 2100 N", marks: 6, contextNote: "The scheme prices this \"6 or 3\": partial answer (3)." },
+    { id: "r1", kind: "criterion", verbatim: "(F = ma = (700)(3)=) 2100 N", marks: 6, contextNote: "The scheme prices this \"6 or 3\": partial answer (3).", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -13609,7 +13592,7 @@ export const CARDS: SecCard[] = [
     questionText: "State Snell’s law of refraction.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "sine of the angle of incidence is proportional to sine of the angle of refraction / sini/(sinr) = constant / sin i ∝ sin r", marks: null, contextNote: "The scheme prices this \"6 or 3\": partial answer (3).", group: {"claimMax":1,"perOption":6,"options":["sine of the angle of incidence is proportional to sine of the angle of refraction","sini/(sinr) = constant","sin i ∝ sin r"]} },
+    { id: "r1", kind: "criterion", verbatim: "sine of the angle of incidence is proportional to sine of the angle of refraction / sini/(sinr) = constant / sin i ∝ sin r", marks: 6, contextNote: "The scheme prices this \"6 or 3\": partial answer (3).", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -13640,7 +13623,7 @@ export const CARDS: SecCard[] = [
     questionText: "A beam of light travelling from air strikes the surface of water. The angle of incidence is 36° and the angle of refraction is 26°. Use Snell’s law to calculate the refractive index of water.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(n = sin36/(sin26) = 0.588/0.438 =) 1.34", marks: 6, contextNote: "The scheme prices this \"6 or 3\": partial answer (3)." },
+    { id: "r1", kind: "criterion", verbatim: "(n = sin36/(sin26) = 0.588/0.438 =) 1.34", marks: 6, contextNote: "The scheme prices this \"6 or 3\": partial answer (3).", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -13653,7 +13636,7 @@ export const CARDS: SecCard[] = [
     questionText: "What does C stand for in the formula written above?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "critical angle", marks: 6, contextNote: "The scheme prices this \"6 or 3\": partial answer (3)." },
+    { id: "r1", kind: "criterion", verbatim: "critical angle", marks: 6, contextNote: "The scheme prices this \"6 or 3\": partial answer (3).", permittedMarks: [0,3,6] },
     ],
     questionFigure: {
           "candId": "physics-2020-ol-q7iv-question",
@@ -13675,7 +13658,7 @@ export const CARDS: SecCard[] = [
     questionText: "Copy and complete the diagram below to show the paths of the rays of light after they strike the converging lens.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "correct diagram", marks: 6, contextNote: "The scheme prints no answer here, only what earns the marks. The scheme prices this \"6 or 3\": partial answer (3)." },
+    { id: "r1", kind: "criterion", verbatim: "correct diagram", marks: 6, contextNote: "The scheme prints no answer here, only what earns the marks. The scheme prices this \"6 or 3\": partial answer (3).", permittedMarks: [0,3,6] },
     ],
     questionFigure: {
           "candId": "physics-2020-ol-q7v-question",
@@ -13728,7 +13711,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the image distance, v.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "( 1/v = 1/f − 1/u = 1/15 − 1/20 = 1/60 ) v = 60 cm", marks: 6, contextNote: "The scheme prices this \"6 or 3\": partial answer (3)." },
+    { id: "r1", kind: "criterion", verbatim: "( 1/v = 1/f − 1/u = 1/15 − 1/20 = 1/60 ) v = 60 cm", marks: 6, contextNote: "The scheme prices this \"6 or 3\": partial answer (3).", permittedMarks: [0,3,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -13752,7 +13735,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the magnification, m.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(m = v/u = 60/20 =) 3", marks: 6, contextNote: "The scheme prices this \"6 or 3\": partial answer (3)." },
+    { id: "r1", kind: "criterion", verbatim: "(m = v/u = 60/20 =) 3", marks: 6, contextNote: "The scheme prices this \"6 or 3\": partial answer (3).", permittedMarks: [0,3,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -13818,7 +13801,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe how a student would charge a plastic rod.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "rub with a (dry) cloth / fur", marks: 6, contextNote: "The scheme prices this \"6 or 3\": partial answer (3)." },
+    { id: "r1", kind: "criterion", verbatim: "rub with a (dry) cloth / fur", marks: 6, contextNote: "The scheme prices this \"6 or 3\": partial answer (3).", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -13858,8 +13841,8 @@ export const CARDS: SecCard[] = [
     questionText: "The photograph above shows a charged plastic rod attracting small pieces of paper to it. Explain how this happens.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "point", verbatim: "charged rod induces opposite charge on the paper", marks: 6, contextNote: "The scheme prices this \"6 or 3\": partial answer (3)." },
-    { id: "r2", kind: "point", verbatim: "opposite charges attract", marks: 6, contextNote: "The scheme prices this \"6 or 3\": partial answer (3)." },
+    { id: "r1", kind: "criterion", verbatim: "charged rod induces opposite charge on the paper", marks: 6, contextNote: "The scheme prices this \"6 or 3\": partial answer (3).", permittedMarks: [0,3,6] },
+    { id: "r2", kind: "criterion", verbatim: "opposite charges attract", marks: 6, contextNote: "The scheme prices this \"6 or 3\": partial answer (3).", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2020-ol-q8v-photo",
@@ -13906,7 +13889,7 @@ export const CARDS: SecCard[] = [
     questionText: "Coulomb’s law describes the force between static charges. It is an example of an inverse square law. State another example of an inverse square law.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "Newton’s law of universal gravitation / F∝ Mm/d²", marks: null, contextNote: "The scheme prices this \"5 or 3\": partial answer (3).", group: {"claimMax":1,"perOption":5,"options":["Newton’s law of universal gravitation","F∝ Mm/d²"]} },
+    { id: "r1", kind: "criterion", verbatim: "Newton’s law of universal gravitation / F∝ Mm/d²", marks: 5, contextNote: "The scheme prices this \"5 or 3\": partial answer (3).", permittedMarks: [0,3,5] },
     ],
   } as SecCard,
   {
@@ -13920,7 +13903,7 @@ export const CARDS: SecCard[] = [
     questionText: "Light is an example of a transverse wave. Explain what is meant by a transverse wave.\n(A labelled diagram may help your answer.)",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "disturbance is perpendicular to direction of propagation of the wave", marks: 6, contextNote: "The scheme prices this \"6 or 3\": partial answer (3)." },
+    { id: "r1", kind: "criterion", verbatim: "disturbance is perpendicular to direction of propagation of the wave", marks: 6, contextNote: "The scheme prices this \"6 or 3\": partial answer (3).", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -13934,7 +13917,7 @@ export const CARDS: SecCard[] = [
     questionText: "Orange light has a frequency of 5 × 10¹⁴ Hz. The speed of light is 3 × 10⁸ m s⁻¹. Calculate the wavelength of the orange light.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(λ= c/f = (3 ×10⁸)/(5 ×10¹⁴) =) 6 × 10⁻⁷ m", marks: 6, contextNote: "The scheme prices this \"6 or 3\": partial answer (3)." },
+    { id: "r1", kind: "criterion", verbatim: "(λ= c/f = (3 ×10⁸)/(5 ×10¹⁴) =) 6 × 10⁻⁷ m", marks: 6, contextNote: "The scheme prices this \"6 or 3\": partial answer (3).", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -13964,7 +13947,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is meant by reflection?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "waves rebounding /bouncing off a surface", marks: 6, contextNote: "The scheme prices this \"6 or 3\": partial answer (3)." },
+    { id: "r1", kind: "criterion", verbatim: "waves rebounding /bouncing off a surface", marks: 6, contextNote: "The scheme prices this \"6 or 3\": partial answer (3).", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -14023,7 +14006,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one use of the Doppler effect.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "measuring speed / speed gun / (measuring) red shift / ultrasonic scanners / imaging used to study blood flow / used to study heartbeat / weather forecasting", marks: null, contextNote: "The list ends \"etc.\" (open; \"any one 5\"); the scheme prices this \"5 or 3\": partial answer e.g. general use such as medicine, radar, sonar (3).", openList: true, group: {"claimMax":1,"perOption":5,"options":["measuring speed / speed gun","(measuring) red shift","ultrasonic scanners","imaging used to study blood flow","used to study heartbeat","weather forecasting"]} },
+    { id: "r1", kind: "criterion", verbatim: "measuring speed / speed gun / (measuring) red shift / ultrasonic scanners / imaging used to study blood flow / used to study heartbeat / weather forecasting", marks: 5, contextNote: "The list ends \"etc.\" (open; \"any one 5\"); the scheme prices this \"5 or 3\": partial answer e.g. general use such as medicine, radar, sonar (3).", permittedMarks: [0,3,5], openList: true },
     ],
   } as SecCard,
   {
@@ -14065,7 +14048,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is meant by thermionic emission?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "release of electrons from the surface of a hot metal", marks: 6, contextNote: "The scheme prices this \"6 or 3\": partial answer (3)." },
+    { id: "r1", kind: "criterion", verbatim: "release of electrons from the surface of a hot metal", marks: 6, contextNote: "The scheme prices this \"6 or 3\": partial answer (3).", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -14145,7 +14128,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is an X‐ray?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "high energy/frequency electromagnetic radiation", marks: 6, contextNote: "The scheme prices this \"6 or 3\": partial answer (3)." },
+    { id: "r1", kind: "criterion", verbatim: "high energy/frequency electromagnetic radiation", marks: 6, contextNote: "The scheme prices this \"6 or 3\": partial answer (3).", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2020-ol-q10viii-xray",
@@ -14166,7 +14149,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain why the production of X‐rays can be considered to be the opposite of the photoelectric effect.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "fast electrons produce X‐radiation while high frequency radiation produces electrons", marks: 4, contextNote: "The scheme prices this \"4 or 2\": partial answer (2)." },
+    { id: "r1", kind: "criterion", verbatim: "fast electrons produce X‐radiation while high frequency radiation produces electrons", marks: 4, contextNote: "The scheme prices this \"4 or 2\": partial answer (2).", permittedMarks: [0,2,4] },
     ],
   } as SecCard,
   {
@@ -14179,7 +14162,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one danger associated with X‐rays.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "can cause skin burns / cancer / ionise cells / death", marks: null, contextNote: "The list ends \"etc.\" (open; \"any one 4\"); the scheme prices this \"4 or 2\": partial answer (2).", openList: true, group: {"claimMax":1,"perOption":4,"options":["can cause skin burns","cancer","ionise cells","death"]} },
+    { id: "r1", kind: "criterion", verbatim: "can cause skin burns / cancer / ionise cells / death", marks: 4, contextNote: "The list ends \"etc.\" (open; \"any one 4\"); the scheme prices this \"4 or 2\": partial answer (2).", permittedMarks: [0,2,4], openList: true },
     ],
   } as SecCard,
   {
@@ -14220,7 +14203,7 @@ export const CARDS: SecCard[] = [
     questionText: "An electric car uses a battery to make the car move. What energy conversion takes place when this happens?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "chemical to kinetic / chemical to electric / electric to kinetic", marks: null, contextNote: "\"any one\"; the scheme prices this \"7 or 4\": partial answer (4).", group: {"claimMax":1,"perOption":7,"options":["chemical to kinetic","chemical to electric","electric to kinetic"]} },
+    { id: "r1", kind: "criterion", verbatim: "chemical to kinetic / chemical to electric / electric to kinetic", marks: 7, contextNote: "\"any one\"; the scheme prices this \"7 or 4\": partial answer (4).", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -14261,7 +14244,7 @@ export const CARDS: SecCard[] = [
     questionText: "The BER rating of a home is dependent on the U‐value of the materials used. What is meant by U‐value?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "energy passing through a material per m² per K per s", marks: 7, contextNote: "The scheme prices this \"7 or 4\": partial answer (4)." },
+    { id: "r1", kind: "criterion", verbatim: "energy passing through a material per m² per K per s", marks: 7, contextNote: "The scheme prices this \"7 or 4\": partial answer (4).", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -14274,7 +14257,7 @@ export const CARDS: SecCard[] = [
     questionText: "Wind energy is a significant source of renewable power in Ireland. A wind turbine generates 90 MJ of energy in 60 seconds. Calculate the power of the turbine.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(P= E/t = (90 ×10⁶)/60 =) 1.5 × 10⁶ W", marks: 7, contextNote: "The scheme prices this \"7 or 4\": partial answer (4)." },
+    { id: "r1", kind: "criterion", verbatim: "(P= E/t = (90 ×10⁶)/60 =) 1.5 × 10⁶ W", marks: 7, contextNote: "The scheme prices this \"7 or 4\": partial answer (4).", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -14329,7 +14312,7 @@ export const CARDS: SecCard[] = [
     questionText: "Use your answers to (i) and (ii) to calculate the speed of the bus in m s⁻¹.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(v= s/t = (30 000)/1680 =) 17.86 m s⁻¹", marks: 6, contextNote: "The scheme prices this \"6 or 3\": partial answer (3)." },
+    { id: "r1", kind: "criterion", verbatim: "(v= s/t = (30 000)/1680 =) 17.86 m s⁻¹", marks: 6, contextNote: "The scheme prices this \"6 or 3\": partial answer (3).", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -14381,7 +14364,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is meant by temperature?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "degree of hotness / measure of how hot or cold a body is", marks: null, contextNote: "The scheme prices this \"6 or 3\": partial answer e.g. the heat in a body (3).", group: {"claimMax":1,"perOption":6,"options":["degree of hotness","measure of how hot or cold a body is"]} },
+    { id: "r1", kind: "criterion", verbatim: "degree of hotness / measure of how hot or cold a body is", marks: 6, contextNote: "The scheme prices this \"6 or 3\": partial answer e.g. the heat in a body (3).", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -14409,7 +14392,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is a thermometric property?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "one that changes measurably with (changing) temperature", marks: 6, contextNote: "The scheme prices this \"6 or 3\": partial answer (3)." },
+    { id: "r1", kind: "criterion", verbatim: "one that changes measurably with (changing) temperature", marks: 6, contextNote: "The scheme prices this \"6 or 3\": partial answer (3).", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -14517,7 +14500,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the current flowing in the circuit.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(I= V/R = 12/14 =) 0.86 A", marks: 7, contextNote: "The scheme prices this \"7 or 4\": partial answer (4)." },
+    { id: "r1", kind: "criterion", verbatim: "(I= V/R = 12/14 =) 0.86 A", marks: 7, contextNote: "The scheme prices this \"7 or 4\": partial answer (4).", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2020-ol-q12c-circuit",
@@ -14634,7 +14617,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one use of nuclear radiation.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "sterilise food / sterilise medical equipment / cancer therapy / energy source", marks: null, contextNote: "The list ends \"etc.\" (open; \"any one\"); the scheme prices this \"4 or 2\": partial answer (2).", openList: true, group: {"claimMax":1,"perOption":4,"options":["sterilise food","sterilise medical equipment","cancer therapy","energy source"]} },
+    { id: "r1", kind: "criterion", verbatim: "sterilise food / sterilise medical equipment / cancer therapy / energy source", marks: 4, contextNote: "The list ends \"etc.\" (open; \"any one\"); the scheme prices this \"4 or 2\": partial answer (2).", permittedMarks: [0,2,4], openList: true },
     ],
   } as SecCard,
   {
@@ -14648,7 +14631,7 @@ export const CARDS: SecCard[] = [
     questionText: "How did the student measure the weight of the metre stick?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "Newton balance / weighed it and multiplied by g", marks: null, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. electric balance (3). ", group: {"claimMax":1,"perOption":6,"options":["Newton balance","weighed it and multiplied by g"]} },
+    { id: "r1", kind: "criterion", verbatim: "Newton balance / weighed it and multiplied by g", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. electric balance (3). ", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2019-ol-q1-forces",
@@ -14670,7 +14653,7 @@ export const CARDS: SecCard[] = [
     questionText: "How did she find the centre of gravity of the metre stick?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "suspended from string/thread and moved the string until it balanced", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). " },
+    { id: "r1", kind: "criterion", verbatim: "suspended from string/thread and moved the string until it balanced", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2019-ol-q1-forces",
@@ -14747,8 +14730,7 @@ export const CARDS: SecCard[] = [
     questionText: "Using appropriate calculations, show that the first law of equilibrium is verified in this experiment.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(Force up =) 8 + 4 = 12", marks: 6, contextNote: "The scheme prices the whole response 12, 6 or 3: partial answer e.g. any adding of given forces Partial answer: 3; do not add it to the two force sums." },
-    { id: "r2", kind: "point", verbatim: "(Force down =) 3 + 2 + 7 = 12", marks: 6 },
+    { id: "r1", kind: "criterion", verbatim: "(Force up =) 8 + 4 = 12 (6)\n(Force down =) 3 + 2 + 7 = 12 (6)", marks: 12, contextNote: "The scheme prices the whole response 12, 6 or 3: partial answer e.g. any adding of given forces Partial answer: 3; do not add it to the two force sums.", permittedMarks: [0,3,6,12] },
     ],
     figure: {
           "candId": "physics-2019-ol-q1-forces",
@@ -14801,10 +14783,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a labelled diagram of the apparatus used in this experiment.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "point", verbatim: "calorimeter (with water)", marks: 3, contextNote: "incorrect experiment, maximum mark 3 × 3 Note: no labels, deduct 1" },
-    { id: "r2", kind: "point", verbatim: "thermometer", marks: 3 },
-    { id: "r3", kind: "point", verbatim: "ice", marks: 3 },
-    { id: "r4", kind: "point", verbatim: "(electronic) balance", marks: 3 },
+    { id: "r1", kind: "criterion", verbatim: "calorimeter (with water) (3)\nthermometer (3)\nice (3)\n(electronic) balance (3)", marks: 12, contextNote: "incorrect experiment, maximum mark 3 × 3 Note: no labels, deduct 1", permittedMarks: [0,2,3,5,6,8,9,11,12] },
     ],
   } as SecCard,
   {
@@ -14888,12 +14867,8 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a labelled diagram of the apparatus used in this experiment.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "point", verbatim: "glass/(perspex) plastic block", marks: 6, contextNote: "The scheme’s // separates complete alternative answers; do not mix partial answers from different routes.", route: "block" },
-    { id: "r2", kind: "point", verbatim: "raybox / laser / (optical) pins", marks: 3, route: "block" },
-    { id: "r3", kind: "point", verbatim: "detail e.g. protractor, sheet of paper, normal, critical angle", marks: 3, contextNote: "other valid methods acceptable incorrect experiment, maximum mark 6 + 3 Note: no labels, deduct 1", route: "block" },
-    { id: "r4", kind: "point", verbatim: "container of liquid", marks: 6, route: "liquid" },
-    { id: "r5", kind: "point", verbatim: "(optical) pins", marks: 3, route: "liquid" },
-    { id: "r6", kind: "point", verbatim: "mirror, ruler", marks: 3, route: "liquid" },
+    { id: "r1", kind: "criterion", verbatim: "glass/(perspex) plastic block", marks: 12, contextNote: "(6)\nraybox / laser / (optical) pins (3)\ndetail e.g. protractor, sheet of paper, normal, critical angle (3)\nother valid methods acceptable incorrect experiment, maximum mark 6 + 3 Note: no labels, deduct 1", permittedMarks: [0,2,3,5,6,8,9,11,12], route: "block" },
+    { id: "r4", kind: "criterion", verbatim: "container of liquid", marks: 12, contextNote: "(6)\n(optical) pins (3)\nmirror, ruler (3)\nother valid methods acceptable incorrect experiment, maximum mark 6 + 3 Note: no labels, deduct 1", permittedMarks: [0,2,3,5,6,8,9,11,12], route: "liquid" },
     ],
   } as SecCard,
   {
@@ -15030,7 +15005,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name the instrument used to measure the diameter d of the wire.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "micrometer (screw gauge) / digital/ Vernier callipers", marks: null, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. callipers (3). ", group: {"claimMax":1,"perOption":6,"options":["micrometer (screw gauge)","digital/ Vernier callipers"]} },
+    { id: "r1", kind: "criterion", verbatim: "micrometer (screw gauge) / digital/ Vernier callipers", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. callipers (3). ", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2019-ol-q4-data",
@@ -15052,7 +15027,7 @@ export const CARDS: SecCard[] = [
     questionText: "Use the data to calculate the average diameter of the wire.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "d= ( 0.00024 + 0.00028 + 0.00023) ÷ 3 = 0.00025 m", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. one error (3). " },
+    { id: "r1", kind: "criterion", verbatim: "d= ( 0.00024 + 0.00028 + 0.00023) ÷ 3 = 0.00025 m", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. one error (3). ", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2019-ol-q4-data",
@@ -15074,7 +15049,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the cross‐sectional area A of the wire.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "πd²/4 = (19.6×10⁻⁸)/4 =4.9 ×10⁻⁸ m²", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. one error (3). Answer consistent with (iv) above is accepted." },
+    { id: "r1", kind: "criterion", verbatim: "πd²/4 = (19.6×10⁻⁸)/4 =4.9 ×10⁻⁸ m²", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. one error (3). Answer consistent with (iv) above is accepted.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2019-ol-q4-data",
@@ -15096,7 +15071,7 @@ export const CARDS: SecCard[] = [
     questionText: "Use the formula ρ= RA ₗ to calculate the resistivity of the wire.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "r1", kind: "point", verbatim: "ρ= RA/l = ((22.8)(4.9×10⁻⁸))/0.98 =1.14 ×10⁻⁶ Ω m", marks: 10, contextNote: "Correct substitution of two quantities: 7 marks; partial answer: 3. An answer consistent with (v) is accepted." },
+    { id: "r1", kind: "criterion", verbatim: "ρ= RA/l = ((22.8)(4.9×10⁻⁸))/0.98 =1.14 ×10⁻⁶ Ω m", marks: 10, contextNote: "Correct substitution of two quantities: 7 marks; partial answer: 3. An answer consistent with (v) is accepted.", permittedMarks: [0,3,7,10] },
     ],
     questionFigure: {
           "candId": "physics-2019-ol-q4vi-question",
@@ -15117,7 +15092,7 @@ export const CARDS: SecCard[] = [
     questionText: "State the principle of conservation of momentum.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "(in a closed system the total) momentum before (interaction) = (the total )momentum after / m₁u₁ + m₂u₂ =m₁v₁ + m₂v₂", marks: null, contextNote: "The scheme prices this “7 or 4”: partial answer (4). ", group: {"claimMax":1,"perOption":7,"options":["(in a closed system the total) momentum before (interaction) = (the total )momentum after","m₁u₁ + m₂u₂ =m₁v₁ + m₂v₂"]} },
+    { id: "r1", kind: "criterion", verbatim: "(in a closed system the total) momentum before (interaction) = (the total )momentum after / m₁u₁ + m₂u₂ =m₁v₁ + m₂v₂", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer (4). ", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -15130,7 +15105,7 @@ export const CARDS: SecCard[] = [
     questionText: "A force of 2500 N acts on a car of mass 1000 kg. Calculate the acceleration of the car.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "a= F/m = 2500/(10³) = 2.5 m s⁻²", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer (4). " },
+    { id: "r1", kind: "criterion", verbatim: "a= F/m = 2500/(10³) = 2.5 m s⁻²", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer (4). ", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -15156,7 +15131,7 @@ export const CARDS: SecCard[] = [
     questionText: "State Boyle’s law.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "( for fixed mass at constant temperature) PV = k // P∝ 1/V", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer (4). " },
+    { id: "r1", kind: "criterion", verbatim: "( for fixed mass at constant temperature) PV = k // P∝ 1/V", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer (4). ", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -15169,7 +15144,7 @@ export const CARDS: SecCard[] = [
     questionText: "A crane moves a load of weight 7000 N to the top of a roof which is 4 m high. The crane takes 20 seconds to do this work. Calculate the power output of the crane.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "P= work/(time) = Fs/t = (7000)(4)/20 = 1400 W", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer (4). " },
+    { id: "r1", kind: "criterion", verbatim: "P= work/(time) = Fs/t = (7000)(4)/20 = 1400 W", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer (4). ", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -15182,7 +15157,7 @@ export const CARDS: SecCard[] = [
     questionText: "The boiling point of water is 100 °C. Convert this temperature to kelvin (K).",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "373(.15) K", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer e.g. reference to 273 (4). " },
+    { id: "r1", kind: "criterion", verbatim: "373(.15) K", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer e.g. reference to 273 (4). ", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -15195,7 +15170,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain why it is possible to hear around corners but not to see around corners.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "sound diffracts more / sound has a bigger wavelength", marks: null, contextNote: "The scheme prices this “7 or 4”: partial answer (4). ", group: {"claimMax":1,"perOption":7,"options":["sound diffracts more","sound has a bigger wavelength"]} },
+    { id: "r1", kind: "criterion", verbatim: "sound diffracts more / sound has a bigger wavelength", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer (4). ", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -15221,7 +15196,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is a semiconductor?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "material whose resistivity lies between that of an insulator and a conductor", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer e.g. Si / Ge / diode (4). " },
+    { id: "r1", kind: "criterion", verbatim: "material whose resistivity lies between that of an insulator and a conductor", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer e.g. Si / Ge / diode (4). ", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -15247,7 +15222,7 @@ export const CARDS: SecCard[] = [
     questionText: "A jet starts from rest and accelerates along a runway to a top speed of 28 m s⁻¹ in 7 seconds. What is the acceleration of the jet?",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "point", verbatim: "v= u + at ⟹ 28 = 0 + a(7) i.e. a = 4 m s⁻²", marks: 9, contextNote: "One error: 6 marks; partial answer: 3." },
+    { id: "r1", kind: "criterion", verbatim: "v= u + at ⟹ 28 = 0 + a(7) i.e. a = 4 m s⁻²", marks: 9, contextNote: "One error: 6 marks; partial answer: 3.", permittedMarks: [0,3,6,9] },
     ],
   } as SecCard,
   {
@@ -15260,7 +15235,7 @@ export const CARDS: SecCard[] = [
     questionText: "Acceleration is a vector quantity, while time is a scalar quantity. Distinguish between a vector quantity and a scalar quantity.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "vector quantities have a direction (scalar quantities don’t)", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. gives a valid example for both (3). " },
+    { id: "r1", kind: "criterion", verbatim: "vector quantities have a direction (scalar quantities don’t)", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. gives a valid example for both (3). ", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -15273,7 +15248,7 @@ export const CARDS: SecCard[] = [
     questionText: "The moon is constantly in motion, orbiting the Earth. Explain why an astronaut standing on the moon has a constant speed but a changing velocity.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "when the moon orbits it changes its direction of motion so its velocity changes", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). " },
+    { id: "r1", kind: "criterion", verbatim: "when the moon orbits it changes its direction of motion so its velocity changes", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -15287,7 +15262,7 @@ export const CARDS: SecCard[] = [
     questionText: "Armstrong had a mass of 90 kg. Calculate his weight on Earth. Include units in your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "point", verbatim: "weight = m g = (90)(9.8) = 882 N", marks: 9, contextNote: "One error, e.g. incorrect unit: 6 marks. Partial answer, e.g. correct unit N: 3." },
+    { id: "r1", kind: "criterion", verbatim: "weight = m g = (90)(9.8) = 882 N", marks: 9, contextNote: "One error, e.g. incorrect unit: 6 marks. Partial answer, e.g. correct unit N: 3.", permittedMarks: [0,3,6,9] },
     ],
   } as SecCard,
   {
@@ -15314,7 +15289,7 @@ export const CARDS: SecCard[] = [
     questionText: "Armstrong’s weight on the moon was only 17% of his weight on Earth. Explain why.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "smaller mass of moon / less gravitational force", marks: null, contextNote: "The scheme prices this “5 or 3”: partial answer (3). ", group: {"claimMax":1,"perOption":5,"options":["smaller mass of moon","less gravitational force"]} },
+    { id: "r1", kind: "criterion", verbatim: "smaller mass of moon / less gravitational force", marks: 5, contextNote: "The scheme prices this “5 or 3”: partial answer (3). ", permittedMarks: [0,3,5] },
     ],
   } as SecCard,
   {
@@ -15328,7 +15303,7 @@ export const CARDS: SecCard[] = [
     questionText: "Define pressure.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "P= F/A // pressure is the force per unit area", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). " },
+    { id: "r1", kind: "criterion", verbatim: "P= F/A // pressure is the force per unit area", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -15342,7 +15317,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the pressure Armstrong exerted on the surface of the moon.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "point", verbatim: "P= (882)(0.17)/0.03 = 4998 Pa", marks: 9, contextNote: "One error: 6 marks; partial answer: 3." },
+    { id: "r1", kind: "criterion", verbatim: "P= (882)(0.17)/0.03 = 4998 Pa", marks: 9, contextNote: "One error: 6 marks; partial answer: 3.", permittedMarks: [0,3,6,9] },
     ],
   } as SecCard,
   {
@@ -15370,7 +15345,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name the property of a wave that affects its loudness.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "amplitude", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. pitch (3). " },
+    { id: "r1", kind: "criterion", verbatim: "amplitude", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. pitch (3). ", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -15383,7 +15358,7 @@ export const CARDS: SecCard[] = [
     questionText: "When the musician plays the A string on his guitar, the frequency of the note is 110 Hz. The speed of sound in air is 340 m s⁻¹. What is the wavelength of the note?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "v=fλ ⟹ λ= 340/110 =3.09 m", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). " },
+    { id: "r1", kind: "criterion", verbatim: "v=fλ ⟹ λ= 340/110 =3.09 m", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -15430,7 +15405,7 @@ export const CARDS: SecCard[] = [
     questionText: "Distinguish between a longitudinal wave and a transverse wave. A labelled diagram may help your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "the disturbance is parallel to the direction of motion for longitudinal waves / the disturbance is perpendicular to the direction of motion for transverse waves", marks: null, contextNote: "Two correct lines: 9 marks; one correct line: 6. “Transverse waves may be polarised” earns 6. Partial answer, e.g. longitudinal waves need a medium: 3. A labelled diagram may merit full marks.", group: {"claimMax":2,"perOption":6,"options":["the disturbance is parallel to the direction of motion for longitudinal waves","the disturbance is perpendicular to the direction of motion for transverse waves"],"perOptionSteps":[6,3]} },
+    { id: "r1", kind: "criterion", verbatim: "the disturbance is parallel to the direction of motion for longitudinal waves\nthe disturbance is perpendicular to the direction of motion for transverse waves", marks: 9, contextNote: "(6 + 3)\nTwo correct lines: 9 marks; one correct line: 6. “Transverse waves may be polarised” earns 6. Partial answer, e.g. longitudinal waves need a medium: 3. A labelled diagram may merit full marks.", permittedMarks: [0,3,6,9] },
     ],
   } as SecCard,
   {
@@ -15444,7 +15419,7 @@ export const CARDS: SecCard[] = [
     questionText: "Which one of these phenomena do sound waves not undergo? Explain why.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "polarisation as they are not transverse /e.m. waves / polarisation as they are longitudinal waves", marks: null, contextNote: "The scheme prices this “5 or 3”: partial answer (3). ", group: {"claimMax":1,"perOption":5,"options":["polarisation as they are not transverse /e.m. waves","polarisation as they are longitudinal waves"]} },
+    { id: "r1", kind: "criterion", verbatim: "polarisation as they are not transverse /e.m. waves / polarisation as they are longitudinal waves", marks: 5, contextNote: "The scheme prices this “5 or 3”: partial answer (3). ", permittedMarks: [0,3,5] },
     ],
   } as SecCard,
   {
@@ -15458,7 +15433,7 @@ export const CARDS: SecCard[] = [
     questionText: "Is the student’s statement correct? Explain your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "no, (the bath has) more water/mass", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). " },
+    { id: "r1", kind: "criterion", verbatim: "no, (the bath has) more water/mass", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -15472,7 +15447,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is meant by a thermometric property?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "property which changes (continually) with changing temperature", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). " },
+    { id: "r1", kind: "criterion", verbatim: "property which changes (continually) with changing temperature", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -15486,7 +15461,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name another example of a thermometric property.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "colour / resistance / pressure / volume / emf / voltage", marks: null, contextNote: "The reprinted question prices this 6 or 3; the scheme supplies examples but no separate partial-answer wording here.", openList: true, group: {"claimMax":1,"perOption":6,"options":["colour","resistance","pressure","volume","emf","voltage"]} },
+    { id: "r1", kind: "criterion", verbatim: "colour / resistance / pressure / volume / emf / voltage", marks: 6, contextNote: "The reprinted question prices this 6 or 3; the scheme supplies examples but no separate partial-answer wording here.", permittedMarks: [0,3,6], openList: true },
     ],
   } as SecCard,
   {
@@ -15500,7 +15475,7 @@ export const CARDS: SecCard[] = [
     questionText: "Define specific heat capacity.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "point", verbatim: "energy required to raise the temperature of 1 kg by 1 K / 1 ⁰C", marks: 9, contextNote: "One error: 6 marks; partial answer: 3." },
+    { id: "r1", kind: "criterion", verbatim: "energy required to raise the temperature of 1 kg by 1 K / 1 ⁰C", marks: 9, contextNote: "One error: 6 marks; partial answer: 3.", permittedMarks: [0,3,6,9] },
     ],
   } as SecCard,
   {
@@ -15514,7 +15489,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why does the material in the bricks need to have a high specific heat capacity?",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r1", kind: "point", verbatim: "so that they can store a lot of heat energy", marks: 5, contextNote: "The scheme prices this “5 or 3”: partial answer (3). " },
+    { id: "r1", kind: "criterion", verbatim: "so that they can store a lot of heat energy", marks: 5, contextNote: "The scheme prices this “5 or 3”: partial answer (3). ", permittedMarks: [0,3,5] },
     ],
   } as SecCard,
   {
@@ -15528,7 +15503,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the heat energy gained by the water in the kettle.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "point", verbatim: "E = m c dθ = (1.5)(4200)(88‐15) = 4.599 × 10⁵ J", marks: 12, contextNote: "One error: 9 marks; at least two quantities correctly substituted: 6; partial answer: 3." },
+    { id: "r1", kind: "criterion", verbatim: "E = m c dθ = (1.5)(4200)(88‐15) = 4.599 × 10⁵ J", marks: 12, contextNote: "One error: 9 marks; at least two quantities correctly substituted: 6; partial answer: 3.", permittedMarks: [0,3,6,9,12] },
     ],
   } as SecCard,
   {
@@ -15542,7 +15517,7 @@ export const CARDS: SecCard[] = [
     questionText: "Apart from boiling, name one other change of state that can happen to water.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "freezing / condensing / melting", marks: null, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", group: {"claimMax":1,"perOption":6,"options":["freezing","condensing","melting"]} },
+    { id: "r1", kind: "criterion", verbatim: "freezing / condensing / melting", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -15556,7 +15531,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is meant by latent heat?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "latent heat is the heat required to change the state of a substance without a change in temperature", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). " },
+    { id: "r1", kind: "criterion", verbatim: "latent heat is the heat required to change the state of a substance without a change in temperature", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -15570,7 +15545,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is meter A?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "ammeter", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. multimeter (3). " },
+    { id: "r1", kind: "criterion", verbatim: "ammeter", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. multimeter (3). ", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2019-ol-q9a-circuit",
@@ -15595,7 +15570,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is meter V?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "voltmeter", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. multimeter (3). " },
+    { id: "r1", kind: "criterion", verbatim: "voltmeter", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. multimeter (3). ", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2019-ol-q9a-circuit",
@@ -15620,7 +15595,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
     { id: "r1", kind: "point", verbatim: "Graph 1", marks: 6 },
-    { id: "r2", kind: "anyN", verbatim: "the straight line through the origin / I ∝ V / answer consistent with graph", marks: null, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. line (3). ", group: {"claimMax":1,"perOption":6,"options":["the straight line through the origin","I ∝ V","answer consistent with graph"]} },
+    { id: "r2", kind: "criterion", verbatim: "the straight line through the origin / I ∝ V / answer consistent with graph", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. line (3). ", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2019-ol-q9a-graphs",
@@ -15642,7 +15617,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the total resistance in the circuit.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "1/R = ⅕ + ¼ = (4+5)/20 ⟹R= 20/9 =2.2 Ω", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. a correct equation (3). " },
+    { id: "r1", kind: "criterion", verbatim: "1/R = ⅕ + ¼ = (4+5)/20 ⟹R= 20/9 =2.2 Ω", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. a correct equation (3). ", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2019-ol-q9b-parallel",
@@ -15664,7 +15639,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the current flowing through the circuit.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "I= V/R =12 ÷ 2.2 =5.4 A", marks: 6, contextNote: "Answer consistent with (i): 6 marks. Partial answer, e.g. correct equation: 3." },
+    { id: "r1", kind: "criterion", verbatim: "I= V/R =12 ÷ 2.2 =5.4 A", marks: 6, contextNote: "Answer consistent with (i): 6 marks. Partial answer, e.g. correct equation: 3.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2019-ol-q9b-parallel",
@@ -15686,7 +15661,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name the wire labelled A.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "earth", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial e.g. green/yellow, live (3). " },
+    { id: "r1", kind: "criterion", verbatim: "earth", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial e.g. green/yellow, live (3). ", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2019-ol-q9c-plug",
@@ -15711,7 +15686,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name the wire labelled B.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "live", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial e. g. brown, earth (3). " },
+    { id: "r1", kind: "criterion", verbatim: "live", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial e. g. brown, earth (3). ", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2019-ol-q9c-plug",
@@ -15736,7 +15711,7 @@ export const CARDS: SecCard[] = [
     questionText: "State the function of the fuse.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "break the circuit when current too big / safety device / prevent overheating / fire /damage", marks: null, contextNote: "The scheme prices this “6 or 3”: partial (3). ", group: {"claimMax":1,"perOption":6,"options":["break the circuit when current too big","safety device","prevent overheating / fire /damage"]} },
+    { id: "r1", kind: "criterion", verbatim: "break the circuit when current too big / safety device / prevent overheating / fire /damage", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial (3). ", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2019-ol-q9c-plug",
@@ -15794,7 +15769,7 @@ export const CARDS: SecCard[] = [
     questionText: "How are the electrons produced in a cathode ray tube?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "thermionic emission", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. heating (3). " },
+    { id: "r1", kind: "criterion", verbatim: "thermionic emission", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. heating (3). ", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -15808,7 +15783,7 @@ export const CARDS: SecCard[] = [
     questionText: "How could the beam of electrons be deflected?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "by electric / XY plates / magnetic fields", marks: null, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", group: {"claimMax":1,"perOption":6,"options":["by electric / XY plates","magnetic fields"]} },
+    { id: "r1", kind: "criterion", verbatim: "by electric / XY plates / magnetic fields", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -15822,7 +15797,7 @@ export const CARDS: SecCard[] = [
     questionText: "What happens when the beam of electrons strikes the screen?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "lose energy / fluorescence / KE converted to light energy", marks: null, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", group: {"claimMax":1,"perOption":6,"options":["lose energy","fluorescence","KE converted to light energy"]} },
+    { id: "r1", kind: "criterion", verbatim: "lose energy / fluorescence / KE converted to light energy", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -15836,7 +15811,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one use of a cathode ray tube.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "CRO / old TV monitors / ECG screens", marks: null, contextNote: "partial answer (3). ", openList: true, group: {"claimMax":1,"perOption":6,"options":["CRO","old TV monitors","ECG screens"]} },
+    { id: "r1", kind: "criterion", verbatim: "CRO / old TV monitors / ECG screens", marks: 6, contextNote: "partial answer (3). ", permittedMarks: [0,3,6], openList: true },
     ],
   } as SecCard,
   {
@@ -15850,7 +15825,7 @@ export const CARDS: SecCard[] = [
     questionText: "What are X‐rays?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "high energy electromagnetic radiation / electromagnetic radiation of short wavelength", marks: null, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. gives X‐ray property such as no mass/ no charge (3). ", group: {"claimMax":1,"perOption":6,"options":["high energy electromagnetic radiation","electromagnetic radiation of short wavelength"]} },
+    { id: "r1", kind: "criterion", verbatim: "high energy electromagnetic radiation / electromagnetic radiation of short wavelength", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. gives X‐ray property such as no mass/ no charge (3). ", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -15864,7 +15839,7 @@ export const CARDS: SecCard[] = [
     questionText: "The photograph shows an X‐ray tube. When the electrons strike the target, a large amount of their kinetic energy is converted into heat energy. State one way in which an X‐ray tube is designed to take account of this large amount of heat energy.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "its large metal target absorbs most of this heat energy / coolant / heat sink", marks: null, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", group: {"claimMax":1,"perOption":6,"options":["its large metal target absorbs most of this heat energy","coolant / heat sink"]} },
+    { id: "r1", kind: "criterion", verbatim: "its large metal target absorbs most of this heat energy / coolant / heat sink", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2019-ol-q10-xray",
@@ -15886,7 +15861,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why might an X‐ray tube be surrounded by lead shielding?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "for protection from ( ionising) radiation", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). " },
+    { id: "r1", kind: "criterion", verbatim: "for protection from ( ionising) radiation", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -15928,7 +15903,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name the part of the eye where an image is formed.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "retina", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer e.g. back of the eye (4). " },
+    { id: "r1", kind: "criterion", verbatim: "retina", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer e.g. back of the eye (4). ", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -15942,7 +15917,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the function of the pupil?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "allows light enter the eye", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer (4). " },
+    { id: "r1", kind: "criterion", verbatim: "allows light enter the eye", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer (4). ", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -15956,7 +15931,7 @@ export const CARDS: SecCard[] = [
     questionText: "The eye can focus light from both nearby and distant objects. Describe how the eye changes to allow this to happen.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "the lens has a different power for near and far objects / lens changes shape", marks: null, contextNote: "The scheme prices this “7 or 4”: partial answer, e.g. the lens, the ciliary muscles and the cornea work together to focus the image onto the retina (4). ", group: {"claimMax":1,"perOption":7,"options":["the lens has a different power for near and far objects","lens changes shape"]} },
+    { id: "r1", kind: "criterion", verbatim: "the lens has a different power for near and far objects / lens changes shape", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer, e.g. the lens, the ciliary muscles and the cornea work together to focus the image onto the retina (4). ", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -15984,7 +15959,7 @@ export const CARDS: SecCard[] = [
     questionText: "What type of lens corrects short sightedness? Draw a sketch of this lens.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "diverging/ concave lens named and sketched", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer (4). " },
+    { id: "r1", kind: "criterion", verbatim: "diverging/ concave lens named and sketched", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer (4). ", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2019-ol-q11e-solution",
@@ -16006,7 +15981,7 @@ export const CARDS: SecCard[] = [
     questionText: "Copy the diagram below into your answerbook and complete the ray diagram to form a real image.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "alt", verbatim: "image formed from 2 or more correct rays", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer (4). " },
+    { id: "r1", kind: "criterion", verbatim: "image formed from 2 or more correct rays", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer (4). ", permittedMarks: [0,4,7] },
     ],
     questionFigure: {
           "candId": "physics-2019-ol-q11f-question",
@@ -16037,7 +16012,7 @@ export const CARDS: SecCard[] = [
     questionText: "The power required to clearly view a nearby object is 38 m⁻¹. A person with an eye defect has a maximum power of 32 m⁻¹. Calculate the power of the lens required to correct this defect? What is the focal length of this lens?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "P = 38 – 32 = 6 m⁻¹ f = 1/P = 1/6 m / 16.7 cm", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer e.g. P = 6 m⁻¹// correct equation (4). " },
+    { id: "r1", kind: "criterion", verbatim: "P = 38 – 32 = 6 m⁻¹ f = 1/P = 1/6 m / 16.7 cm", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer e.g. P = 6 m⁻¹// correct equation (4). ", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -16051,7 +16026,7 @@ export const CARDS: SecCard[] = [
     questionText: "Light undergoes refraction as it passes through a lens. What is meant by refraction?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "the bending of light when it goes from one medium to another", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer (4). " },
+    { id: "r1", kind: "criterion", verbatim: "the bending of light when it goes from one medium to another", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer (4). ", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -16065,7 +16040,7 @@ export const CARDS: SecCard[] = [
     questionText: "State the principle of conservation of energy.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "alt", verbatim: "energy cannot be created or destroyed but can be converted from one form to another", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). " },
+    { id: "r1", kind: "criterion", verbatim: "energy cannot be created or destroyed but can be converted from one form to another", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -16079,7 +16054,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the cannonball’s kinetic energy as it is fired.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "KE = ½ m v² = ½ (7)(50)² = 8750 J", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). " },
+    { id: "r1", kind: "criterion", verbatim: "KE = ½ m v² = ½ (7)(50)² = 8750 J", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -16107,7 +16082,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the greatest height reached by the cannonball.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "KE = 8750 = mgh =(7)(9.8) h // v²=u²+ 2as = (50)²+2(‐9.8)s ⟹s/h=127.55 m", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). " },
+    { id: "r1", kind: "criterion", verbatim: "KE = 8750 = mgh =(7)(9.8) h // v²=u²+ 2as = (50)²+2(‐9.8)s ⟹s/h=127.55 m", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -16121,7 +16096,7 @@ export const CARDS: SecCard[] = [
     questionText: "The cannonball has a volume of 0.0009 m³. Calculate the density of the cannonball.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "ρ= M/V = 7/0.0009 = 7777.8 kg m⁻³", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). " },
+    { id: "r1", kind: "criterion", verbatim: "ρ= M/V = 7/0.0009 = 7777.8 kg m⁻³", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -16135,7 +16110,7 @@ export const CARDS: SecCard[] = [
     questionText: "Define capacitance.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "C = Q/V", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). " },
+    { id: "r1", kind: "criterion", verbatim: "C = Q/V", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -16163,7 +16138,7 @@ export const CARDS: SecCard[] = [
     questionText: "The light energy emitted by a flash is supplied by a capacitor. The charge on the capacitor is 0.025 C and the potential difference across it is 250 V. Calculate the capacitance.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "C = Q/V = 0.025/250 = 10⁻⁴ F", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). " },
+    { id: "r1", kind: "criterion", verbatim: "C = Q/V = 0.025/250 = 10⁻⁴ F", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -16177,7 +16152,7 @@ export const CARDS: SecCard[] = [
     questionText: "The circuit shown can be used to demonstrate that a capacitor stores energy. Explain how the circuit is used.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "throw the switch to close the bottom circuit and observe / the bulb lights briefly due to the energy from the capacitor.", marks: null, contextNote: "Two lines: 9 marks; one line: 6. Partial answer, e.g. charge the capacitor: 3.", group: {"claimMax":2,"perOption":6,"options":["throw the switch to close the bottom circuit and observe","the bulb lights briefly due to the energy from the capacitor."],"perOptionSteps":[6,3]} },
+    { id: "r1", kind: "criterion", verbatim: "throw the switch to close the bottom circuit and observe\nthe bulb lights briefly due to the energy from the capacitor.", marks: 9, contextNote: "Two lines: 9 marks; one line: 6. Partial answer, e.g. charge the capacitor: 3.", permittedMarks: [0,3,6,9] },
     ],
     figure: {
           "candId": "physics-2019-ol-q12b-capacitor",
@@ -16213,7 +16188,7 @@ export const CARDS: SecCard[] = [
     questionText: "Like poles repel, and this is the property of magnets that is used in maglev trains. State one other property of magnets.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "unlike poles attract / magnets attract certain metals / magnets are strongest at the poles", marks: null, contextNote: "Partial answer: 3 marks.", openList: true, group: {"claimMax":1,"perOption":6,"options":["unlike poles attract","magnets attract certain metals","magnets are strongest at the poles"]} },
+    { id: "r1", kind: "criterion", verbatim: "unlike poles attract / magnets attract certain metals / magnets are strongest at the poles", marks: 6, contextNote: "Partial answer: 3 marks.", permittedMarks: [0,3,6], openList: true },
     ],
   } as SecCard,
   {
@@ -16227,7 +16202,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is meant by a magnetic field?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "region/space (around a magnet) within which a magnetic force is experienced", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. draws magnetic field (3). " },
+    { id: "r1", kind: "criterion", verbatim: "region/space (around a magnet) within which a magnetic force is experienced", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. draws magnetic field (3). ", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -16257,7 +16232,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one other use of magnets.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "compass / to keep a fridge door closed / electric bell / electric motor / transformer / electromagnet / electromagnetic induction / moving coil meters", marks: null, contextNote: "Partial answer: 2 marks.", openList: true, group: {"claimMax":1,"perOption":4,"options":["compass","to keep a fridge door closed","electric bell","electric motor","transformer","electromagnet","electromagnetic induction","moving coil meters"]} },
+    { id: "r1", kind: "criterion", verbatim: "compass / to keep a fridge door closed / electric bell / electric motor / transformer / electromagnet / electromagnetic induction / moving coil meters", marks: 4, contextNote: "Partial answer: 2 marks.", permittedMarks: [0,2,4], openList: true },
     ],
   } as SecCard,
   {
@@ -16314,7 +16289,7 @@ export const CARDS: SecCard[] = [
     questionText: "U 92 ²³⁵ is another isotope of uranium. What are isotopes?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "atoms with the same atomic number and with different mass numbers", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). " },
+    { id: "r1", kind: "criterion", verbatim: "atoms with the same atomic number and with different mass numbers", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", permittedMarks: [0,3,6] },
     ],
     questionFigure: {
           "candId": "physics-2019-ol-q12dii-question",
@@ -16380,7 +16355,7 @@ export const CARDS: SecCard[] = [
     questionText: "How were the pressure and volume measured?",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "measure the pressure from the pressure gauge / measure the volume of trapped air from the scale on the tube", marks: null, contextNote: "partial answer Both correct: 9; one: 6; partial: 3.", group: {"claimMax":2,"perOption":6,"options":["measure the pressure from the pressure gauge","measure the volume of trapped air from the scale on the tube"],"perOptionSteps":[6,3]} },
+    { id: "r1", kind: "criterion", verbatim: "measure the pressure from the pressure gauge\nmeasure the volume of trapped air from the scale on the tube", marks: 9, contextNote: "partial answer Both correct: 9; one: 6; partial: 3.", permittedMarks: [0,3,6,9] },
     ],
     figure: {
           "candId": "physics-2018-ol-q1-data",
@@ -16486,7 +16461,7 @@ export const CARDS: SecCard[] = [
     questionText: "What measurements were taken during this experiment?",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "thermometric property / temperature", marks: null, contextNote: "partial answer e.g. using ohmmeter / multimeter / metre stick, etc. Both correct: 9; one: 6; partial: 3.", group: {"claimMax":2,"perOption":6,"options":["thermometric property","temperature"],"perOptionSteps":[6,3]} },
+    { id: "r1", kind: "criterion", verbatim: "thermometric property\ntemperature", marks: 9, contextNote: "partial answer e.g. using ohmmeter / multimeter / metre stick, etc. Both correct: 9; one: 6; partial: 3.", permittedMarks: [0,3,6,9] },
     ],
   } as SecCard,
   {
@@ -16534,7 +16509,7 @@ export const CARDS: SecCard[] = [
     questionText: "Use your graph to determine the temperature when the value of the thermometric property is 75.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "answer consistent with graph e.g. 48( °C )", marks: 7, contextNote: "partial e.g. evidence of using the graph (at thermometric property 75) Partial credit: 4." },
+    { id: "r1", kind: "criterion", verbatim: "answer consistent with graph e.g. 48( °C )", marks: 7, contextNote: "partial e.g. evidence of using the graph (at thermometric property 75) Partial credit: 4.", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2018-ol-q2-data",
@@ -16570,7 +16545,7 @@ export const CARDS: SecCard[] = [
     questionText: "Indicate on your diagram the length of the string that was measured.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "distance between bridges", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. reference to bridge (3). " },
+    { id: "r1", kind: "criterion", verbatim: "distance between bridges", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. reference to bridge (3). ", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -16584,7 +16559,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe how the string was set vibrating.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "placed a vibrating tuning fork on the bridge / turned on frequency generator", marks: null, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. pluck it / using a tuning fork (3). ", group: {"claimMax":1,"perOption":6,"options":["placed a vibrating tuning fork on the bridge","turned on frequency generator"]} },
+    { id: "r1", kind: "criterion", verbatim: "placed a vibrating tuning fork on the bridge / turned on frequency generator", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. pluck it / using a tuning fork (3). ", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -16598,7 +16573,7 @@ export const CARDS: SecCard[] = [
     questionText: "How was the frequency of the string determined?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(read the value) from the tuning fork/ frequency generator", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer (4). " },
+    { id: "r1", kind: "criterion", verbatim: "(read the value) from the tuning fork/ frequency generator", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer (4). ", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -16612,7 +16587,7 @@ export const CARDS: SecCard[] = [
     questionText: "Sketch a graph to show the relationship between l and f that you would expect to obtain.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "f versus 1/l / f versus l", marks: null, contextNote: "graph with one error partial answer e.g. graph with one axis correctly labelled Either correctly shaped and labelled graph: 9; one error: 6; partial: 3.", group: {"claimMax":1,"perOption":9,"options":["f versus 1/l","f versus l"]} },
+    { id: "r1", kind: "criterion", verbatim: "f versus 1/l / f versus l", marks: 9, contextNote: "graph with one error partial answer e.g. graph with one axis correctly labelled Either correctly shaped and labelled graph: 9; one error: 6; partial: 3.", permittedMarks: [0,3,6,9] },
     ],
     figure: {
           "candId": "physics-2018-ol-q3-graphs",
@@ -16635,9 +16610,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a labelled diagram of the apparatus used in this experiment.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "point", verbatim: "length of wire", marks: 6 },
-    { id: "r2", kind: "point", verbatim: "means of measuring resistance", marks: 3 },
-    { id: "r3", kind: "point", verbatim: "means of measuring length/diameter/cross‐sectional area", marks: 3, contextNote: "NOTE: no labels, deduct 2, incorrect experiment maximum mark 3× 3" },
+    { id: "r1", kind: "criterion", verbatim: "length of wire (6)\nmeans of measuring resistance (3)\nmeans of measuring length/diameter/cross‐sectional area (3)", marks: 12, contextNote: "NOTE: no labels, deduct 2, incorrect experiment maximum mark 3× 3", permittedMarks: [0,1,3,4,6,7,9,10,12] },
     ],
   } as SecCard,
   {
@@ -16651,7 +16624,7 @@ export const CARDS: SecCard[] = [
     questionText: "What measurements were taken during this experiment?",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "length / resistance / diameter /cross‐sectional area", marks: null, contextNote: "partial answer e.g. ohmmeter / micrometer Three correct: 12; two: 9; one: 6; partial: 3.", group: {"claimMax":3,"perOption":6,"options":["length","resistance","diameter /cross‐sectional area"],"perOptionSteps":[6,3,3]} },
+    { id: "r1", kind: "criterion", verbatim: "length\nresistance\ndiameter /cross‐sectional area", marks: 12, contextNote: "partial answer e.g. ohmmeter / micrometer Three correct: 12; two: 9; one: 6; partial: 3.", permittedMarks: [0,3,6,9,12] },
     ],
   } as SecCard,
   {
@@ -16665,7 +16638,7 @@ export const CARDS: SecCard[] = [
     questionText: "How were these measurements used to calculate the resistivity?",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "point", verbatim: "RA/l", marks: 9, contextNote: "one error in formula partial answer e.g. substitute the measurements into the formula Correct formula: 9; one error: 6; partial: 3." },
+    { id: "r1", kind: "criterion", verbatim: "RA/l", marks: 9, contextNote: "one error in formula partial answer e.g. substitute the measurements into the formula Correct formula: 9; one error: 6; partial: 3.", permittedMarks: [0,3,6,9] },
     ],
     figure: {
           "candId": "physics-2018-ol-q4-formula",
@@ -16701,7 +16674,7 @@ export const CARDS: SecCard[] = [
     questionText: "State Newton’s first law of motion.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "a body will remain at rest or moving at a constant velocity unless an external force acts on it.", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer (4). " },
+    { id: "r1", kind: "criterion", verbatim: "a body will remain at rest or moving at a constant velocity unless an external force acts on it.", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer (4). ", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -16714,7 +16687,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the refractive index of the glass block shown in the diagram.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "1.52", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer (4). " },
+    { id: "r1", kind: "criterion", verbatim: "1.52", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer (4). ", permittedMarks: [0,4,7] },
     ],
     questionFigure: {
           "candId": "physics-2018-ol-q5b-question",
@@ -16757,7 +16730,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one use for a semiconductor diode.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "allows current flow in one direction / rectifier / LED / switches / p.s.u.", marks: null, contextNote: "The scheme prices this “7 or 4”: partial answer (4). ", openList: true, group: {"claimMax":1,"perOption":7,"options":["allows current flow in one direction","rectifier","LED","switches","p.s.u."]} },
+    { id: "r1", kind: "criterion", verbatim: "allows current flow in one direction / rectifier / LED / switches / p.s.u.", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer (4). ", permittedMarks: [0,4,7], openList: true },
     ],
   } as SecCard,
   {
@@ -16770,7 +16743,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one use for the instrument shown.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "measure angles / measure wavelength of light / demonstrate interference / demonstrate diffraction / demonstrate spectra / demonstrate monochromatic light , etc.", marks: null, contextNote: "The scheme prices this “7 or 4”: partial answer (4). ", openList: true, group: {"claimMax":1,"perOption":7,"options":["measure angles","measure wavelength of light","demonstrate interference","demonstrate diffraction","demonstrate spectra","demonstrate monochromatic light , etc."]} },
+    { id: "r1", kind: "criterion", verbatim: "measure angles / measure wavelength of light / demonstrate interference / demonstrate diffraction / demonstrate spectra / demonstrate monochromatic light , etc.", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer (4). ", permittedMarks: [0,4,7], openList: true },
     ],
     figure: {
           "candId": "physics-2018-ol-q5e-spectrometer",
@@ -16791,7 +16764,7 @@ export const CARDS: SecCard[] = [
     questionText: "Define capacitance.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "C= q/V", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer (4). " },
+    { id: "r1", kind: "criterion", verbatim: "C= q/V", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer (4). ", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2018-ol-q5f-capacitance",
@@ -16826,7 +16799,7 @@ export const CARDS: SecCard[] = [
     questionText: "Sketch the magnetic field around a bar magnet.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "magnet, two field lines, correct direction on lines", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer e.g. incomplete diagram The scheme prints this marking criterion rather than a model answer. (4). " },
+    { id: "r1", kind: "criterion", verbatim: "magnet, two field lines, correct direction on lines", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer e.g. incomplete diagram The scheme prints this marking criterion rather than a model answer. (4). ", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2018-ol-q5h-field",
@@ -16861,7 +16834,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one application of the photoelectric effect.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "solar panels / burglar alarms / automatic doors / control of burners in central heating / soundtrack in films", marks: null, contextNote: "The scheme prices this “7 or 4”: partial answer e.g. definition (4). ", openList: true, group: {"claimMax":1,"perOption":7,"options":["solar panels","burglar alarms","automatic doors","control of burners in central heating","soundtrack in films"]} },
+    { id: "r1", kind: "criterion", verbatim: "solar panels / burglar alarms / automatic doors / control of burners in central heating / soundtrack in films", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer e.g. definition (4). ", permittedMarks: [0,4,7], openList: true },
     ],
   } as SecCard,
   {
@@ -16874,7 +16847,7 @@ export const CARDS: SecCard[] = [
     questionText: "Define (i) momentum",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "mass(multiplied) by velocity / p = mv", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). " },
+    { id: "r1", kind: "criterion", verbatim: "mass(multiplied) by velocity / p = mv", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -16887,7 +16860,7 @@ export const CARDS: SecCard[] = [
     questionText: "Define (ii) kinetic energy.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "kinetic energy: energy due to motion //½mv²", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). " },
+    { id: "r1", kind: "criterion", verbatim: "kinetic energy: energy due to motion //½mv²", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -16901,7 +16874,7 @@ export const CARDS: SecCard[] = [
     questionText: "Use the principle of conservation of momentum to explain why the cannon recoils.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "cannon recoils to ensure the momentum after is zero / to conserve momentum /momentum before collision = momentum after collision", marks: null, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", group: {"claimMax":1,"perOption":6,"options":["cannon recoils to ensure the momentum after is zero","to conserve momentum /momentum before collision = momentum after collision"]} },
+    { id: "r1", kind: "criterion", verbatim: "cannon recoils to ensure the momentum after is zero / to conserve momentum /momentum before collision = momentum after collision", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2018-ol-q6-cannon",
@@ -16923,7 +16896,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the momentum of each car before the collision.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "pA= mAvA= (500)(6) = 3000 kg m s⁻¹ / pB= mBvB= (300)(0) = 0 kg m s⁻¹", marks: null, contextNote: "The scheme also allows partial credit: partial answer (3). Either complete car calculation earns 6; both earn 9.", group: {"claimMax":2,"perOption":6,"options":["pA= mAvA= (500)(6) = 3000 kg m s⁻¹","pB= mBvB= (300)(0) = 0 kg m s⁻¹"],"perOptionSteps":[6,3]} },
+    { id: "r1", kind: "criterion", verbatim: "pA= mAvA= (500)(6) = 3000 kg m s⁻¹\npB= mBvB= (300)(0) = 0 kg m s⁻¹", marks: 9, contextNote: "The scheme also allows partial credit: partial answer (3). Either complete car calculation earns 6; both earn 9.", permittedMarks: [0,3,6,9] },
     ],
     figure: {
           "candId": "physics-2018-ol-q6i-solution",
@@ -16946,7 +16919,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the momentum of the combined cars after the collision?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(mA + mB)V = mAvA + mBvB = 3000 kg m s⁻¹", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. momentum before = momentum after (3). " },
+    { id: "r1", kind: "criterion", verbatim: "(mA + mB)V = mAvA + mBvB = 3000 kg m s⁻¹", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. momentum before = momentum after (3). ", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2018-ol-q6ii-solution",
@@ -16969,7 +16942,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the speed of the two cars after the collision.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(mA + mB)V = mAvA + mBvB = 3000 kg m s⁻¹ (500+300) V = 3000 ⇒ V = 3.75 m s⁻¹", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). " },
+    { id: "r1", kind: "criterion", verbatim: "(mA + mB)V = mAvA + mBvB = 3000 kg m s⁻¹ (500+300) V = 3000 ⇒ V = 3.75 m s⁻¹", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2018-ol-q6iii-solution",
@@ -16992,7 +16965,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the kinetic energy of each car before the collision.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "9000 J / 0 J", marks: null, contextNote: "The scheme also allows partial credit: partial answer (3). Either complete car calculation earns 6; both earn 9.", group: {"claimMax":2,"perOption":6,"options":["9000 J","0 J"],"perOptionSteps":[6,3]} },
+    { id: "r1", kind: "criterion", verbatim: "9000 J", marks: 9, contextNote: "0 J\nThe scheme also allows partial credit: partial answer (3). Either complete car calculation earns 6; both earn 9.", permittedMarks: [0,3,6,9] },
     ],
     figure: {
           "candId": "physics-2018-ol-q6iv-solutions",
@@ -17015,7 +16988,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the kinetic energy of the cars after the collision.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r1", kind: "point", verbatim: "½ MV² = ½ (500+300)(3.75)² = 5625 J", marks: 5, contextNote: "The scheme prices this “5 or 3”: partial answer e.g. 3516 J, 2109 J (3). " },
+    { id: "r1", kind: "criterion", verbatim: "½ MV² = ½ (500+300)(3.75)² = 5625 J", marks: 5, contextNote: "The scheme prices this “5 or 3”: partial answer e.g. 3516 J, 2109 J (3). ", permittedMarks: [0,3,5] },
     ],
     figure: {
           "candId": "physics-2018-ol-q6v-solution",
@@ -17060,7 +17033,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is heat?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(a form of) energy / mcΔθ /ml", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. it is measured in joules (3). " },
+    { id: "r1", kind: "criterion", verbatim: "(a form of) energy / mcΔθ /ml", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. it is measured in joules (3). ", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -17074,7 +17047,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is meant by the temperature of an object?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "degree of hotness // measurement of hotness/coldness", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. it is measured in °C (3). " },
+    { id: "r1", kind: "criterion", verbatim: "degree of hotness // measurement of hotness/coldness", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. it is measured in °C (3). ", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -17088,7 +17061,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the unit of temperature on the SI scale?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "kelvin / K", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. °C / F (3). " },
+    { id: "r1", kind: "criterion", verbatim: "kelvin / K", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. °C / F (3). ", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -17102,7 +17075,7 @@ export const CARDS: SecCard[] = [
     questionText: "Express 20 °C in the units you have named in part (iii).",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "273+20 = 293 K", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. refers to 273 (3). " },
+    { id: "r1", kind: "criterion", verbatim: "273+20 = 293 K", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. refers to 273 (3). ", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -17116,7 +17089,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name the method by which heat is transferred in metals.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "conduction // vibrating atoms (transfer energy)", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. example (3). " },
+    { id: "r1", kind: "criterion", verbatim: "conduction // vibrating atoms (transfer energy)", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. example (3). ", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2018-ol-q7-rods",
@@ -17161,7 +17134,7 @@ export const CARDS: SecCard[] = [
     questionText: "How can this experiment be used to find out which metal is the best at allowing heat transfer?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "the pin which falls first indicates the best conductor", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. incomplete answer (3). " },
+    { id: "r1", kind: "criterion", verbatim: "the pin which falls first indicates the best conductor", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. incomplete answer (3). ", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2018-ol-q7-rods",
@@ -17205,7 +17178,7 @@ export const CARDS: SecCard[] = [
     questionText: "Metals are good conductors. Name a good insulator.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "any named insulator e.g. paper, plastic, wood, etc.", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. non metal (3). " },
+    { id: "r1", kind: "criterion", verbatim: "any named insulator e.g. paper, plastic, wood, etc.", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. non metal (3). ", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2018-ol-q7-rods",
@@ -17227,8 +17200,8 @@ export const CARDS: SecCard[] = [
     questionText: "Explain the underlined terms.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "point", verbatim: "diffraction is the bending/spreading out of waves around a barrier / the edges of an opening // correct diagram", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. light spreads out, bending (3). " },
-    { id: "r2", kind: "point", verbatim: "interference occurs when two waves meet and add // correct diagram", marks: 6, contextNote: "reversed explanations Reversed explanations: 6 for this task." },
+    { id: "r1", kind: "criterion", verbatim: "diffraction is the bending/spreading out of waves around a barrier / the edges of an opening // correct diagram", marks: 6, contextNote: "partial answer e.g. light spreads out, bending (3)", permittedMarks: [0,3,6] },
+    { id: "r2", kind: "criterion", verbatim: "interference occurs when two waves meet and add // correct diagram", marks: 6, contextNote: "partial answer (3)\nreversed explanations (6)", permittedMarks: [0,3,6] },
     ],
     questionFigure: {
           "candId": "physics-2018-ol-q8i-question",
@@ -17266,7 +17239,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is meant by polarisation?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "polarisation is the restriction of (vibrating electromagnetic) waves to a single plane", marks: 6, contextNote: "marks may be obtained from a diagram partial answer Partial credit: 3." },
+    { id: "r1", kind: "criterion", verbatim: "polarisation is the restriction of (vibrating electromagnetic) waves to a single plane", marks: 6, contextNote: "marks may be obtained from a diagram partial answer Partial credit: 3.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2018-ol-q8-monitor",
@@ -17335,7 +17308,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe how these colours can be used to create any image.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r1", kind: "point", verbatim: "these colours may be mixed (to give white light/ other colours)", marks: 5, contextNote: "The scheme prices this “5 or 3”: partial answer (3). " },
+    { id: "r1", kind: "criterion", verbatim: "these colours may be mixed (to give white light/ other colours)", marks: 5, contextNote: "The scheme prices this “5 or 3”: partial answer (3). ", permittedMarks: [0,3,5] },
     ],
     figure: {
           "candId": "physics-2018-ol-q8-monitor",
@@ -17402,7 +17375,7 @@ export const CARDS: SecCard[] = [
     questionText: "How can an electroscope be given a positive charge?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "touch the cap with a positively charged conductor / bring the( negatively) charged rod close to the cap and earth remove the earth before removing the rod", marks: null, contextNote: "accept valid alternatives e.g. Van De Graaff labelled diagrams may merit full marks partial answer Partial credit: 3.", group: {"claimMax":1,"perOption":6,"options":["touch the cap with a positively charged conductor","bring the( negatively) charged rod close to the cap and earth remove the earth before removing the rod"]} },
+    { id: "r1", kind: "criterion", verbatim: "touch the cap with a positively charged conductor / bring the( negatively) charged rod close to the cap and earth remove the earth before removing the rod", marks: 6, contextNote: "accept valid alternatives e.g. Van De Graaff labelled diagrams may merit full marks partial answer Partial credit: 3.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2018-ol-q9a-electroscope",
@@ -17446,7 +17419,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain this observation.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "charges move ( between the earth and the cap) // no (excess) charge", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). " },
+    { id: "r1", kind: "criterion", verbatim: "charges move ( between the earth and the cap) // no (excess) charge", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2018-ol-q9a-electroscope",
@@ -17490,7 +17463,7 @@ export const CARDS: SecCard[] = [
     questionText: "State Ohm’s law.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "the current through a conductor is directly proportional to the voltage / V=IR", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). " },
+    { id: "r1", kind: "criterion", verbatim: "the current through a conductor is directly proportional to the voltage / V=IR", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2018-ol-q9b-circuit",
@@ -17512,7 +17485,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the total resistance of the circuit.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(6 + 12 = ) 18 Ω", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). " },
+    { id: "r1", kind: "criterion", verbatim: "(6 + 12 = ) 18 Ω", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2018-ol-q9b-circuit",
@@ -17534,7 +17507,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the current in the circuit.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "I = V/R = 0.166 A", marks: 6, contextNote: "The printed scheme gives 6 for the complete calculation and 3 for the partial formula I = V/R." },
+    { id: "r1", kind: "criterion", verbatim: "I = V/R = 0.166 A", marks: 6, contextNote: "The printed scheme gives 6 for the complete calculation and 3 for the partial formula I = V/R.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2018-ol-q9b-circuit",
@@ -17556,7 +17529,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the potential difference across the 6 Ω resistor.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "( V = IR = (0.166)(6) = ) 1 V", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. V = IR (3). " },
+    { id: "r1", kind: "criterion", verbatim: "( V = IR = (0.166)(6) = ) 1 V", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. V = IR (3). ", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2018-ol-q9b-circuit",
@@ -17578,7 +17551,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name an instrument used to measure potential difference.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "voltmeter /multimeter", marks: 4, contextNote: "The scheme prices this “4 or 2”: partial answer (2). " },
+    { id: "r1", kind: "criterion", verbatim: "voltmeter /multimeter", marks: 4, contextNote: "The scheme prices this “4 or 2”: partial answer (2). ", permittedMarks: [0,2,4] },
     ],
     figure: {
           "candId": "physics-2018-ol-q9b-circuit",
@@ -17600,7 +17573,7 @@ export const CARDS: SecCard[] = [
     questionText: "What are X‐rays?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "electromagnetic waves // high energy radiation", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. stated property such as ionisation / radiation (3). " },
+    { id: "r1", kind: "criterion", verbatim: "electromagnetic waves // high energy radiation", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. stated property such as ionisation / radiation (3). ", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2018-ol-q10-tube",
@@ -17644,7 +17617,7 @@ export const CARDS: SecCard[] = [
     questionText: "What process occurs at part A?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "thermionic emission / release of electrons / heating", marks: null, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", openList: true, group: {"claimMax":1,"perOption":6,"options":["thermionic emission","release of electrons","heating"]} },
+    { id: "r1", kind: "criterion", verbatim: "thermionic emission / release of electrons / heating", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", permittedMarks: [0,3,6], openList: true },
     ],
     figure: {
           "candId": "physics-2018-ol-q10-tube",
@@ -17666,7 +17639,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name a substance used in part B.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "tungsten / molybydenium / named metal", marks: null, contextNote: "The scheme prices this “4 or 2”: partial answer (2). ", openList: true, group: {"claimMax":1,"perOption":4,"options":["tungsten","molybydenium","named metal"]} },
+    { id: "r1", kind: "criterion", verbatim: "tungsten / molybydenium / named metal", marks: 4, contextNote: "The scheme prices this “4 or 2”: partial answer (2). ", permittedMarks: [0,2,4], openList: true },
     ],
     figure: {
           "candId": "physics-2018-ol-q10-tube",
@@ -17688,7 +17661,7 @@ export const CARDS: SecCard[] = [
     questionText: "State the function of part C.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "prevent escape of X‐rays / shielding / protect (from X‐rays)", marks: null, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. maintain a vacuum (3). ", openList: true, group: {"claimMax":1,"perOption":6,"options":["prevent escape of X‐rays","shielding","protect (from X‐rays)"]} },
+    { id: "r1", kind: "criterion", verbatim: "prevent escape of X‐rays / shielding / protect (from X‐rays)", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. maintain a vacuum (3). ", permittedMarks: [0,3,6], openList: true },
     ],
     figure: {
           "candId": "physics-2018-ol-q10-tube",
@@ -17710,7 +17683,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one use of X‐rays.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "to photograph bones/ internal organs / to treat cancer / to detect flaws in materials / to determine the thickness of materials", marks: null, contextNote: "The scheme prices this “4 or 2”: partial answer e.g. reference to photograph / medicine / industry, etc. (2). ", openList: true, group: {"claimMax":1,"perOption":4,"options":["to photograph bones/ internal organs","to treat cancer","to detect flaws in materials","to determine the thickness of materials"]} },
+    { id: "r1", kind: "criterion", verbatim: "to photograph bones/ internal organs / to treat cancer / to detect flaws in materials / to determine the thickness of materials", marks: 4, contextNote: "The scheme prices this “4 or 2”: partial answer e.g. reference to photograph / medicine / industry, etc. (2). ", permittedMarks: [0,2,4], openList: true },
     ],
     figure: {
           "candId": "physics-2018-ol-q10-tube",
@@ -17732,7 +17705,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why is a vacuum needed inside an X‐ray tube?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "so the electrons won’t collide and lose energy / allow electrons to speed up more efficiently", marks: null, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", openList: true, group: {"claimMax":1,"perOption":6,"options":["so the electrons won’t collide and lose energy","allow electrons to speed up more efficiently"]} },
+    { id: "r1", kind: "criterion", verbatim: "so the electrons won’t collide and lose energy / allow electrons to speed up more efficiently", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", permittedMarks: [0,3,6], openList: true },
     ],
     figure: {
           "candId": "physics-2018-ol-q10-tube",
@@ -17754,7 +17727,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name another device that uses a beam of high speed electrons.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "cathode ray tube / fluorescent light", marks: null, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", openList: true, group: {"claimMax":1,"perOption":6,"options":["cathode ray tube","fluorescent light"]} },
+    { id: "r1", kind: "criterion", verbatim: "cathode ray tube / fluorescent light", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", permittedMarks: [0,3,6], openList: true },
     ],
     figure: {
           "candId": "physics-2018-ol-q10-tube",
@@ -17776,7 +17749,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one use for the device you have named in part (vii).",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "CRO / medical devices / (old) TVs/screens", marks: null, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", openList: true, group: {"claimMax":1,"perOption":6,"options":["CRO","medical devices","(old) TVs/screens"]} },
+    { id: "r1", kind: "criterion", verbatim: "CRO / medical devices / (old) TVs/screens", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", permittedMarks: [0,3,6], openList: true },
     ],
     figure: {
           "candId": "physics-2018-ol-q10-tube",
@@ -17798,7 +17771,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one difference between X‐rays and gamma‐rays.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "different ways of production, different energy / wavelength /frequency / penetration / ionising/ etc.", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). " },
+    { id: "r1", kind: "criterion", verbatim: "different ways of production, different energy / wavelength /frequency / penetration / ionising/ etc.", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2018-ol-q10-tube",
@@ -17820,7 +17793,7 @@ export const CARDS: SecCard[] = [
     questionText: "What physical quantity is transmitted in a wave?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "energy", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer (4). " },
+    { id: "r1", kind: "criterion", verbatim: "energy", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer (4). ", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2018-ol-q11-surfer",
@@ -17842,7 +17815,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why do waves break close to the shore?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "the wavelength decreases and the wave height (amplitude) increases // waves move into shallow water until the wave becomes unstable and breaks", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer e.g. as waves move into shallow water they slow down (4). " },
+    { id: "r1", kind: "criterion", verbatim: "the wavelength decreases and the wave height (amplitude) increases // waves move into shallow water until the wave becomes unstable and breaks", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer e.g. as waves move into shallow water they slow down (4). ", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2018-ol-q11-surfer",
@@ -17864,7 +17837,7 @@ export const CARDS: SecCard[] = [
     questionText: "State Archimedes' principle.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "when a body is immersed in a fluid , the upthrust it experiences is equal to the weight of the fluid displaced //when a body is floating in a fluid it displaces its own weight of the fluid", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer (4). " },
+    { id: "r1", kind: "criterion", verbatim: "when a body is immersed in a fluid , the upthrust it experiences is equal to the weight of the fluid displaced //when a body is floating in a fluid it displaces its own weight of the fluid", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer (4). ", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2018-ol-q11-surfer",
@@ -17886,7 +17859,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is meant by the term buoyancy (upthrust)?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "an upward force exerted by a fluid", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer (4). " },
+    { id: "r1", kind: "criterion", verbatim: "an upward force exerted by a fluid", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer (4). ", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2018-ol-q11-surfer",
@@ -17908,7 +17881,7 @@ export const CARDS: SecCard[] = [
     questionText: "How does buoyancy help the surfer to stay afloat?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "counterbalances the weight", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer (4). " },
+    { id: "r1", kind: "criterion", verbatim: "counterbalances the weight", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer (4). ", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2018-ol-q11-surfer",
@@ -17930,7 +17903,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain how the stance of the surfer shown helps her to balance.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "low centre of gravity // wide stance", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer (4). " },
+    { id: "r1", kind: "criterion", verbatim: "low centre of gravity // wide stance", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer (4). ", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2018-ol-q11-surfer",
@@ -17952,7 +17925,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a diagram to show the main features of a wave.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "diagram to include wave shape wavelength /amplitude /crest /trough etc.", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer The scheme prints this marking criterion rather than a model answer. (4). " },
+    { id: "r1", kind: "criterion", verbatim: "diagram to include wave shape wavelength /amplitude /crest /trough etc.", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer The scheme prints this marking criterion rather than a model answer. (4). ", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2018-ol-q11c-wave",
@@ -17996,7 +17969,7 @@ export const CARDS: SecCard[] = [
     questionText: "Define (i) velocity",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r1", kind: "point", verbatim: "displacement per second / v = s/t", marks: 5, contextNote: "The scheme prices this “5 or 3”: partial answer (3). " },
+    { id: "r1", kind: "criterion", verbatim: "displacement per second / v = s/t", marks: 5, contextNote: "The scheme prices this “5 or 3”: partial answer (3). ", permittedMarks: [0,3,5] },
     ],
   } as SecCard,
   {
@@ -18009,7 +17982,7 @@ export const CARDS: SecCard[] = [
     questionText: "Define (ii) acceleration.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r1", kind: "point", verbatim: "change in velocity per unit time /a = (v−u)/t", marks: 5, contextNote: "The scheme prices this “5 or 3”: partial answer (3). " },
+    { id: "r1", kind: "criterion", verbatim: "change in velocity per unit time /a = (v−u)/t", marks: 5, contextNote: "The scheme prices this “5 or 3”: partial answer (3). ", permittedMarks: [0,3,5] },
     ],
   } as SecCard,
   {
@@ -18023,7 +17996,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate how long it took the train to reach its top speed.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "( t = (v−u)/a = (55−0)/0.4 = ) 137.5 s", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. v = u + at (3). " },
+    { id: "r1", kind: "criterion", verbatim: "( t = (v−u)/a = (55−0)/0.4 = ) 137.5 s", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. v = u + at (3). ", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2018-ol-q12aiii-solution",
@@ -18046,7 +18019,7 @@ export const CARDS: SecCard[] = [
     questionText: "How far did the train travel while at its top speed?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "[ s=vt =(300)(55) =] 16500 m", marks: 6, contextNote: "partial mark e.g. s= vt Partial credit: 3." },
+    { id: "r1", kind: "criterion", verbatim: "[ s=vt =(300)(55) =] 16500 m", marks: 6, contextNote: "partial mark e.g. s= vt Partial credit: 3.", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -18060,7 +18033,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a velocity‐time graph of the train’s journey.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "correct shape with axes", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer The scheme prints this marking criterion rather than a model answer. (3). " },
+    { id: "r1", kind: "criterion", verbatim: "correct shape with axes", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer The scheme prints this marking criterion rather than a model answer. (3). ", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2018-ol-q12av-graph",
@@ -18098,7 +18071,7 @@ export const CARDS: SecCard[] = [
     questionText: "UV radiation is also present in sunlight. What do the letters U and V stand for?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "ultraviolet", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). " },
+    { id: "r1", kind: "criterion", verbatim: "ultraviolet", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -18126,7 +18099,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe how to detect UV radiation.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "florescent material will fluoresce/glow", marks: 6, contextNote: "partial answer accept valid alternatives a labelled diagram may merit full marks Partial credit: 3." },
+    { id: "r1", kind: "criterion", verbatim: "florescent material will fluoresce/glow", marks: 6, contextNote: "partial answer accept valid alternatives a labelled diagram may merit full marks Partial credit: 3.", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -18140,7 +18113,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one use of UV radiation.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "detect forged currency / disco lights / used in insect removal device / sterilisation / suntan / forensics", marks: null, contextNote: "The scheme prices this “4 or 2”: partial answer (2). ", openList: true, group: {"claimMax":1,"perOption":4,"options":["detect forged currency","disco lights","used in insect removal device","sterilisation","suntan","forensics"]} },
+    { id: "r1", kind: "criterion", verbatim: "detect forged currency / disco lights / used in insect removal device / sterilisation / suntan / forensics", marks: 4, contextNote: "The scheme prices this “4 or 2”: partial answer (2). ", permittedMarks: [0,2,4], openList: true },
     ],
   } as SecCard,
   {
@@ -18154,7 +18127,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the energy needed to raise the temperature of the water from 20 °C to 90 °C.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "point", verbatim: "E = mcΔθ = (0.7)(4200)(90‐20) = 205800 J", marks: 12, contextNote: "one error two errors partial answer e.g. correct formula One error: 9; two errors: 6; partial: 3." },
+    { id: "r1", kind: "criterion", verbatim: "E = mcΔθ = (0.7)(4200)(90‐20) = 205800 J", marks: 12, contextNote: "one error two errors partial answer e.g. correct formula One error: 9; two errors: 6; partial: 3.", permittedMarks: [0,3,6,9,12] },
     ],
     figure: {
           "candId": "physics-2018-ol-q12c-boiler",
@@ -18176,7 +18149,7 @@ export const CARDS: SecCard[] = [
     questionText: "How many joules of energy are supplied per second by the boiler?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "3000", marks: 4, contextNote: "The scheme prices this “4 or 2”: partial answer e.g. 3 (2). " },
+    { id: "r1", kind: "criterion", verbatim: "3000", marks: 4, contextNote: "The scheme prices this “4 or 2”: partial answer e.g. 3 (2). ", permittedMarks: [0,2,4] },
     ],
     figure: {
           "candId": "physics-2018-ol-q12c-boiler",
@@ -18198,7 +18171,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate how long it will take the boiler to heat the water to 90 °C.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "E = Pt ⇒ t = E/P = 205800/3000 = 68.6 s", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). " },
+    { id: "r1", kind: "criterion", verbatim: "E = Pt ⇒ t = E/P = 205800/3000 = 68.6 s", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", permittedMarks: [0,3,6] },
     ],
     questionFigure: {
           "candId": "physics-2018-ol-q12ciii-question",
@@ -18265,7 +18238,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain how you would use a magnet and a coil, as shown above, to produce electricity.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "move the magnet into/out of the coil", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). " },
+    { id: "r1", kind: "criterion", verbatim: "move the magnet into/out of the coil", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2018-ol-q12d-coil",
@@ -18287,7 +18260,7 @@ export const CARDS: SecCard[] = [
     questionText: "How would you know that electricity is being produced?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "deflection /pointer moves / from the meter", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). " },
+    { id: "r1", kind: "criterion", verbatim: "deflection /pointer moves / from the meter", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2018-ol-q12d-coil",
@@ -18309,7 +18282,7 @@ export const CARDS: SecCard[] = [
     questionText: "How could you increase the magnitude of the electricity produced?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "move faster / use a stronger magnet / use more coils", marks: null, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", group: {"claimMax":1,"perOption":6,"options":["move faster","use a stronger magnet","use more coils"]} },
+    { id: "r1", kind: "criterion", verbatim: "move faster / use a stronger magnet / use more coils", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2018-ol-q12d-coil",
@@ -18330,7 +18303,7 @@ export const CARDS: SecCard[] = [
     questionText: "The apparatus in the diagram can be used to produce a.c. electricity. What is meant by a.c.?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "alternating current", marks: 4, contextNote: "The scheme prices this “4 or 2”: partial answer (2). " },
+    { id: "r1", kind: "criterion", verbatim: "alternating current", marks: 4, contextNote: "The scheme prices this “4 or 2”: partial answer (2). ", permittedMarks: [0,2,4] },
     ],
     figure: {
           "candId": "physics-2018-ol-q12d-coil",
@@ -18409,7 +18382,7 @@ export const CARDS: SecCard[] = [
     questionText: "How were these measurements used to calculate g?",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "substitute (for t and s) into the equation", marks: 9, contextNote: "Use the complete equation shown for the apparatus chosen. The scheme allows 6 for one error and 3 for a partial substitution or detail." },
+    { id: "r1", kind: "criterion", verbatim: "substitute (for t and s) into the equation", marks: 9, contextNote: "Use the complete equation shown for the apparatus chosen. The scheme allows 6 for one error and 3 for a partial substitution or detail.\npartial answer e.g. substitute into the equation, gives a detail", permittedMarks: [0,3,6,9] },
     ],
     figure: {
           "candId": "physics-2017-ol-q1-equations",
@@ -18432,8 +18405,8 @@ export const CARDS: SecCard[] = [
     questionText: "State two precautions which the student might have taken to get an accurate result.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "avoid parallax error, etc. / use the smallest time value recorded for t, etc.", marks: null, contextNote: "Both full precautions: 7; one full and one partial: 6; one full: 4; a partial: 2.", route: "falling-object", group: {"claimMax":2,"perOption":4,"options":["avoid parallax error, etc.","use the smallest time value recorded for t, etc."],"perOptionSteps":[4,3]} },
-    { id: "r2", kind: "anyN", verbatim: "swing through small angle, etc. / use accurate digital timer, etc.", marks: null, contextNote: "The scheme’s // separates complete alternative methods; do not mix partial answers across methods. Both full: 7; one full and one partial: 6; one full: 4; a partial: 2.", route: "pendulum", group: {"claimMax":2,"perOption":4,"options":["swing through small angle, etc.","use accurate digital timer, etc."],"perOptionSteps":[4,3]} },
+    { id: "r1", kind: "criterion", verbatim: "avoid parallax error, etc.", marks: 7, contextNote: "use the smallest time value recorded for t, etc.\nBoth full precautions: 7; one full and one partial: 6; one full: 4; a partial: 2.", permittedMarks: [0,2,4,6,7], route: "falling-object" },
+    { id: "r2", kind: "criterion", verbatim: "swing through small angle, etc.", marks: 7, contextNote: "use accurate digital timer, etc.\nThe scheme’s // separates complete alternative methods; do not mix partial answers across methods. Both full: 7; one full and one partial: 6; one full: 4; a partial: 2.", permittedMarks: [0,2,4,6,7], route: "pendulum" },
     ],
   } as SecCard,
   {
@@ -18478,7 +18451,7 @@ export const CARDS: SecCard[] = [
     questionText: "How was the mass of the substance determined?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "mass of calorimeter and water - mass of calorimeter // (using an electronic) balance plus detail e.g. tare", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. weigh it, by subtraction (3). " },
+    { id: "r1", kind: "criterion", verbatim: "mass of calorimeter and water - mass of calorimeter // (using an electronic) balance plus detail e.g. tare", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. weigh it, by subtraction (3). ", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -18515,7 +18488,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one precaution which the student might have taken to get an accurate result.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "lagging / use sensitive thermometer / use a thermometer graduated to 0.1°C / ensure that heating coil is completely immersed in the liquid / stir the liquid / large temperature change / no parallax when reading the thermometer etc", marks: null, contextNote: "the precaution can be implied from the diagram if it has not already been awarded marks above partial answer e.g. repeat / average / no parallax Partial credit: 2. Do not award the same precaution twice.", openList: true, group: {"claimMax":1,"perOption":4,"options":["lagging","use sensitive thermometer / use a thermometer graduated to 0.1°C","ensure that heating coil is completely immersed in the liquid","stir the liquid","large temperature change","no parallax when reading the thermometer etc"]} },
+    { id: "r1", kind: "criterion", verbatim: "lagging / use sensitive thermometer / use a thermometer graduated to 0.1°C / ensure that heating coil is completely immersed in the liquid / stir the liquid / large temperature change / no parallax when reading the thermometer etc", marks: 4, contextNote: "the precaution can be implied from the diagram if it has not already been awarded marks above partial answer e.g. repeat / average / no parallax Partial credit: 2. Do not award the same precaution twice.", permittedMarks: [0,2,4], openList: true },
     ],
   } as SecCard,
   {
@@ -18551,7 +18524,7 @@ export const CARDS: SecCard[] = [
     questionText: "How did the observer know that the apparatus was correctly arranged to record the data?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "the (inverted) image was in (sharp) focus (on the screen) // inverted image", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. mentions screen (3). " },
+    { id: "r1", kind: "criterion", verbatim: "the (inverted) image was in (sharp) focus (on the screen) // inverted image", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. mentions screen (3). ", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2017-ol-q3-data",
@@ -18596,7 +18569,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the value of the focal length f of the mirror, using the data above.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "point", verbatim: "10.07cm", marks: 12, contextNote: "Complete calculation and average: 12. Formula: 6; first calculation: 8; each further calculation adds 1; inversion adds 1; average adds 1. Partial answer: 3. Full printed working is shown below." },
+    { id: "r1", kind: "criterion", verbatim: "10.07cm", marks: 12, contextNote: "Complete calculation and average: 12. Formula: 6; first calculation: 8; each further calculation adds 1; inversion adds 1; average adds 1. Partial answer: 3. Full printed working is shown below.", permittedMarks: [0,3,6,8,9,10,11,12] },
     ],
     questionFigure: {
           "candId": "physics-2017-ol-q3iv-question",
@@ -18627,7 +18600,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why might it be an advantage to use a darkened room when carrying out this experiment?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "greater accuracy / more reliable result / minimise errors / the image might be clearer / helps to get a sharp image etc", marks: null, contextNote: "The scheme prices this “4 or 2”: partial answer (2). ", openList: true, group: {"claimMax":1,"perOption":4,"options":["greater accuracy","more reliable result","minimise errors","the image might be clearer","helps to get a sharp image etc"]} },
+    { id: "r1", kind: "criterion", verbatim: "greater accuracy / more reliable result / minimise errors / the image might be clearer / helps to get a sharp image etc", marks: 4, contextNote: "The scheme prices this “4 or 2”: partial answer (2). ", permittedMarks: [0,2,4], openList: true },
     ],
     figure: {
           "candId": "physics-2017-ol-q3-data",
@@ -18649,10 +18622,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a labelled diagram of the apparatus used in this experiment.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "point", verbatim: "ohmmeter/multimeter", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "heating-source", marks: 3 },
-    { id: "r3", kind: "point", verbatim: "conductor/resistor", marks: 3 },
-    { id: "r4", kind: "point", verbatim: "detail e.g. insulation, container, thermometer", marks: 3, contextNote: "NOTE: no labels deduct 2 accept valid alternatives methods" },
+    { id: "r1", kind: "criterion", verbatim: "ohmmeter/multimeter", marks: 12, contextNote: "(3)\nheating-source (3)\nconductor/resistor (3)\ndetail e.g. insulation, container, thermometer (3)\nNOTE: no labels deduct 2 accept valid alternatives methods", permittedMarks: [0,1,3,4,6,7,9,10,12] },
     ],
   } as SecCard,
   {
@@ -18666,7 +18636,7 @@ export const CARDS: SecCard[] = [
     questionText: "How was the value of the resistance of the metallic conductor measured?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "ohmmeter / multimeter (set to read ohms)", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. reference to measuring voltage or current / resistance meter (3). " },
+    { id: "r1", kind: "criterion", verbatim: "ohmmeter / multimeter (set to read ohms)", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. reference to measuring voltage or current / resistance meter (3). ", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -18713,7 +18683,7 @@ export const CARDS: SecCard[] = [
     questionText: "What does the graph tell you about the relationship between the resistance of a metallic conductor and its temperature?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "resistance increases with temperature // linear // ∝ (on kelvin scale)", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial (3). " },
+    { id: "r1", kind: "criterion", verbatim: "resistance increases with temperature // linear // ∝ (on kelvin scale)", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial (3). ", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2017-ol-q4-data",
@@ -18735,7 +18705,7 @@ export const CARDS: SecCard[] = [
     questionText: "Use your graph to find the temperature of the metallic conductor when it has a resistance of 22.8 Ω.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "47 – 50 (°C) // answer consistent with graph", marks: 4, contextNote: "evidence of using the graph at 22.8 Ω Partial credit: 2." },
+    { id: "r1", kind: "criterion", verbatim: "47 – 50 (°C) // answer consistent with graph", marks: 4, contextNote: "evidence of using the graph at 22.8 Ω Partial credit: 2.", permittedMarks: [0,2,4] },
     ],
     figure: {
           "candId": "physics-2017-ol-q4-data",
@@ -18756,7 +18726,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name an example of (i) a vector quantity and (ii) a scalar quantity.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "correct examples of each", marks: 7, contextNote: "partial answer e.g. examples in reverse order, definitions given Both required examples earn 7; the printed partial-credit score is 4." },
+    { id: "r1", kind: "criterion", verbatim: "correct examples of each", marks: 7, contextNote: "partial answer e.g. examples in reverse order, definitions given Both required examples earn 7; the printed partial-credit score is 4.", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -18769,7 +18739,7 @@ export const CARDS: SecCard[] = [
     questionText: "A door handle is used to open a door. Calculate the moment of the force applied in the diagram.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "( M = Fd = 40 ×0.12 = 40 × 0.12 =) 4.8 N m", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer (4). " },
+    { id: "r1", kind: "criterion", verbatim: "( M = Fd = 40 ×0.12 = 40 × 0.12 =) 4.8 N m", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer (4). ", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2017-ol-q5b-handle",
@@ -18816,7 +18786,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name the instrument shown.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "micrometer /screw gauge", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer (4). " },
+    { id: "r1", kind: "criterion", verbatim: "micrometer /screw gauge", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer (4). ", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2017-ol-q5e-micrometer",
@@ -18837,7 +18807,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one common use for a convex lens.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "magnification / (eye) glasses / binoculars / contact lenses / camera", marks: null, contextNote: "The scheme prices this “7 or 4”: partial answer e.g. use of convex mirror (4). ", openList: true, group: {"claimMax":1,"perOption":7,"options":["magnification","(eye) glasses","binoculars","contact lenses","camera"]} },
+    { id: "r1", kind: "criterion", verbatim: "magnification / (eye) glasses / binoculars / contact lenses / camera", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer e.g. use of convex mirror (4). ", permittedMarks: [0,4,7], openList: true },
     ],
   } as SecCard,
   {
@@ -18863,7 +18833,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name one source of voltage.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "cell / battery / power supply / (charged) capacitor", marks: null, contextNote: "The scheme prices this “7 or 4”: partial answer (4). ", openList: true, group: {"claimMax":1,"perOption":7,"options":["cell","battery","power supply","(charged) capacitor"]} },
+    { id: "r1", kind: "criterion", verbatim: "cell / battery / power supply / (charged) capacitor", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer (4). ", permittedMarks: [0,4,7], openList: true },
     ],
   } as SecCard,
   {
@@ -18876,7 +18846,7 @@ export const CARDS: SecCard[] = [
     questionText: "What sub-atomic particle is released by the photoelectric effect?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "electron", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer (4). " },
+    { id: "r1", kind: "criterion", verbatim: "electron", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer (4). ", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -18889,7 +18859,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name one method of detecting radiation.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "Geiger-Muller tube / Geiger counter / solid state detector / cloud chamber / bubble chamber / GLE / photographic film / radiometer / radiation sensor", marks: null, contextNote: "The scheme prices this “7 or 4”: partial answer (4). ", openList: true, group: {"claimMax":1,"perOption":7,"options":["Geiger-Muller tube","Geiger counter","solid state detector","cloud chamber","bubble chamber","GLE","photographic film","radiometer","radiation sensor"]} },
+    { id: "r1", kind: "criterion", verbatim: "Geiger-Muller tube / Geiger counter / solid state detector / cloud chamber / bubble chamber / GLE / photographic film / radiometer / radiation sensor", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer (4). ", permittedMarks: [0,4,7], openList: true },
     ],
   } as SecCard,
   {
@@ -18903,9 +18873,9 @@ export const CARDS: SecCard[] = [
     questionText: "Explain the underlined terms.",
     tariffModel: {"kind":"fixed"}, totalMarks: 18,
     rows: [
-    { id: "r1", kind: "point", verbatim: "force: causes an object to accelerate", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3).  The complete alternative equation is shown in the official solution." },
-    { id: "r2", kind: "point", verbatim: "acceleration: rate of change of velocity", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3).  The complete alternative equation is shown in the official solution." },
-    { id: "r3", kind: "point", verbatim: "gravity: force of attraction between masses", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3).  The complete alternative equation is shown in the official solution." },
+    { id: "r1", kind: "criterion", verbatim: "force: causes an object to accelerate", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3).  The complete alternative equation is shown in the official solution.", permittedMarks: [0,3,6] },
+    { id: "r2", kind: "criterion", verbatim: "acceleration: rate of change of velocity", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3).  The complete alternative equation is shown in the official solution.", permittedMarks: [0,3,6] },
+    { id: "r3", kind: "criterion", verbatim: "gravity: force of attraction between masses", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3).  The complete alternative equation is shown in the official solution.", permittedMarks: [0,3,6] },
     ],
     questionFigure: {
           "candId": "physics-2017-ol-q6i-question",
@@ -18936,7 +18906,7 @@ export const CARDS: SecCard[] = [
     questionText: "What form of energy does the pod have due to its motion?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "kinetic (energy)", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). " },
+    { id: "r1", kind: "criterion", verbatim: "kinetic (energy)", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2017-ol-q6-sling",
@@ -18958,7 +18928,7 @@ export const CARDS: SecCard[] = [
     questionText: "What form of energy does the pod have at its highest point?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "potential (energy)", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). " },
+    { id: "r1", kind: "criterion", verbatim: "potential (energy)", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2017-ol-q6-sling",
@@ -19002,7 +18972,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the potential energy stored in the springs before the pod is released.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(PE = mgh = 400 × 9.8 × 50 = ) 196 000 J", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. correct equation (3). " },
+    { id: "r1", kind: "criterion", verbatim: "(PE = mgh = 400 × 9.8 × 50 = ) 196 000 J", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. correct equation (3). ", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2017-ol-q6-sling",
@@ -19024,7 +18994,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a diagram to show the forces acting on the pod when it is released.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "downward force/ weight, upward force / tension", marks: 6, contextNote: "partial answer e.g. any one Both forces: 6; either one: 3." },
+    { id: "r1", kind: "criterion", verbatim: "downward force/ weight, upward force / tension", marks: 6, contextNote: "partial answer e.g. any one Both forces: 6; either one: 3.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2017-ol-q6-sling",
@@ -19046,7 +19016,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the momentum of the pod when it has a speed of 8 m s⁻¹.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "( p = mv = 400 × 8 = ) 3200 kg m s⁻¹", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. correct equation (3). " },
+    { id: "r1", kind: "criterion", verbatim: "( p = mv = 400 × 8 = ) 3200 kg m s⁻¹", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. correct equation (3). ", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2017-ol-q6-sling",
@@ -19068,7 +19038,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one energy loss that might prevent the pod from reaching its maximum height.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r1", kind: "point", verbatim: "friction / air resistance", marks: 5, contextNote: "The scheme prices this “5 or 3”: partial answer (3). " },
+    { id: "r1", kind: "criterion", verbatim: "friction / air resistance", marks: 5, contextNote: "The scheme prices this “5 or 3”: partial answer (3). ", permittedMarks: [0,3,5] },
     ],
     figure: {
           "candId": "physics-2017-ol-q6-sling",
@@ -19089,7 +19059,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is meant by reflection of light?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "rebounding / bouncing of light from a surface", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). " },
+    { id: "r1", kind: "criterion", verbatim: "rebounding / bouncing of light from a surface", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -19102,7 +19072,7 @@ export const CARDS: SecCard[] = [
     questionText: "State the laws of reflection.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "angle of incidence is equal to the angle of reflection / incident ray, the normal, and the reflected ray are coplanar", marks: null, contextNote: "partial answer Both laws: 9; either one: 6; partial: 3.", group: {"claimMax":2,"perOption":6,"options":["angle of incidence is equal to the angle of reflection","incident ray, the normal, and the reflected ray are coplanar"],"perOptionSteps":[6,3]} },
+    { id: "r1", kind: "criterion", verbatim: "angle of incidence is equal to the angle of reflection\nincident ray, the normal, and the reflected ray are coplanar", marks: 9, contextNote: "partial answer Both laws: 9; either one: 6; partial: 3.", permittedMarks: [0,3,6,9] },
     ],
   } as SecCard,
   {
@@ -19147,7 +19117,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain why the driver can read the word correctly in the mirror.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(the mirror causes an apparent) left to right reversal // lateral inversion", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). " },
+    { id: "r1", kind: "criterion", verbatim: "(the mirror causes an apparent) left to right reversal // lateral inversion", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2017-ol-q7-ambulance",
@@ -19169,7 +19139,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a labelled diagram to show how total internal reflection occurs.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "diagram showing indication of 2 media, i > C / i = r, internal reflection", marks: 9, contextNote: "diagram with one omission partial answer Note: no labels deduct 2 Complete: 9; one omission: 6; partial: 3; deduct 2 for no labels." },
+    { id: "r1", kind: "criterion", verbatim: "diagram showing indication of 2 media, i > C / i = r, internal reflection", marks: 9, contextNote: "diagram with one omission partial answer Note: no labels deduct 2 Complete: 9; one omission: 6; partial: 3; deduct 2 for no labels.", permittedMarks: [0,1,3,4,6,7,9] },
     ],
     figure: {
           "candId": "physics-2017-ol-q7v-solution",
@@ -19192,7 +19162,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a labelled diagram to show how an optical fibre transmits light along its length.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "diagram showing fibre, multiple internal reflections", marks: 9, contextNote: "diagram with one omission partial answer Note: no labels deduct 2 Complete: 9; one omission: 6; partial: 3; deduct 2 for no labels." },
+    { id: "r1", kind: "criterion", verbatim: "diagram showing fibre, multiple internal reflections", marks: 9, contextNote: "diagram with one omission partial answer Note: no labels deduct 2 Complete: 9; one omission: 6; partial: 3; deduct 2 for no labels.", permittedMarks: [0,1,3,4,6,7,9] },
     ],
     figure: {
           "candId": "physics-2017-ol-q7vi-solution",
@@ -19214,7 +19184,7 @@ export const CARDS: SecCard[] = [
     questionText: "An optical fibre cable has a refractive index of 1.5. Calculate the angle at which total internal reflection occurs.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "r1", kind: "point", verbatim: "C=41.8°", marks: 8, contextNote: "Full calculation: 8; one error: 6; correct equation: 4. The full working is shown below." },
+    { id: "r1", kind: "criterion", verbatim: "C=41.8°", marks: 8, contextNote: "Full calculation: 8; one error: 6; correct equation: 4. The full working is shown below.", permittedMarks: [0,4,6,8] },
     ],
     figure: {
           "candId": "physics-2017-ol-q7vii-solution",
@@ -19236,7 +19206,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is meant by the frequency of a wave?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "number of waves passing per second", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). " },
+    { id: "r1", kind: "criterion", verbatim: "number of waves passing per second", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -19249,7 +19219,7 @@ export const CARDS: SecCard[] = [
     questionText: "State the relationship between the frequency of a wave and its wavelength.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "c = fλ", marks: 6, contextNote: "Either of the three equivalent printed equations is accepted. Partial credit: 3." },
+    { id: "r1", kind: "criterion", verbatim: "c = fλ", marks: 6, contextNote: "Either of the three equivalent printed equations is accepted. Partial credit: 3.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2017-ol-q8ii-equations",
@@ -19272,7 +19242,7 @@ export const CARDS: SecCard[] = [
     questionText: "What name is given to this effect?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "Doppler", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. example (3). " },
+    { id: "r1", kind: "criterion", verbatim: "Doppler", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. example (3). ", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2017-ol-q8-ambulance",
@@ -19294,11 +19264,8 @@ export const CARDS: SecCard[] = [
     questionText: "Explain, with the aid of a labelled diagram, how this phenomenon occurs.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "moving wave source", marks: 3, contextNote: "The scheme prints this marking criterion rather than a worked answer." },
-    { id: "r2", kind: "criterion", verbatim: "wave fronts", marks: 3, contextNote: "The scheme prints this marking criterion rather than a worked answer." },
-    { id: "r3", kind: "point", verbatim: "as the moving wave source approaches", marks: 3, route: "approaching" },
-    { id: "r4", kind: "point", verbatim: "the waves get closer together", marks: 3, route: "approaching" },
-    { id: "r5", kind: "point", verbatim: "conversely as the wave source moves away the waves are further apart", marks: 6, contextNote: "accept valid alternatives a labelled diagram may merit full marks partial answer e.g. the Doppler wave equation Note: no labels deduct 2, no diagram maximum mark 3 × 3 Use either approaching or receding explanation, together with both diagram criteria.", route: "receding" },
+    { id: "r3", kind: "criterion", verbatim: "moving wave source (3)\nwave fronts (3)\nas the moving wave source approaches (3)\nthe waves get closer together (3)", marks: 12, contextNote: "accept valid alternatives a labelled diagram may merit full marks partial answer e.g. the Doppler wave equation (3)\nNote: no labels deduct 2, no diagram maximum mark 3 × 3", permittedMarks: [0,1,3,4,6,7,9,10,12], route: "approaching" },
+    { id: "r5", kind: "criterion", verbatim: "moving wave source", marks: 12, contextNote: "(3)\nwave fronts (3)\nconversely as the wave source moves away the waves are further apart (6)\naccept valid alternatives a labelled diagram may merit full marks partial answer e.g. the Doppler wave equation (3)\nNote: no labels deduct 2, no diagram maximum mark 3 × 3", permittedMarks: [0,1,3,4,6,7,9,10,12], route: "receding" },
     ],
     questionFigure: {
           "candId": "physics-2017-ol-q8iv-question",
@@ -19329,7 +19296,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name one practical application of this phenomenon.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "speed gun / (measuring) red shift / ultrasonic scanners / imaging used to study blood flow / used to study heart beat / weather forecasting", marks: null, contextNote: "The scheme prices this “5 or 3”: partial answer e.g. general application such as medicine, radar, sonar (3). ", openList: true, group: {"claimMax":1,"perOption":5,"options":["speed gun","(measuring) red shift","ultrasonic scanners","imaging used to study blood flow","used to study heart beat","weather forecasting"]} },
+    { id: "r1", kind: "criterion", verbatim: "speed gun / (measuring) red shift / ultrasonic scanners / imaging used to study blood flow / used to study heart beat / weather forecasting", marks: 5, contextNote: "The scheme prices this “5 or 3”: partial answer e.g. general application such as medicine, radar, sonar (3). ", permittedMarks: [0,3,5], openList: true },
     ],
     figure: {
           "candId": "physics-2017-ol-q8-ambulance",
@@ -19350,7 +19317,7 @@ export const CARDS: SecCard[] = [
     questionText: "An electrical storm is seen before it is heard. What does this indicate about the difference between sound waves and light waves?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "light travels faster than sound", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. reversed (3). " },
+    { id: "r1", kind: "criterion", verbatim: "light travels faster than sound", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. reversed (3). ", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -19364,7 +19331,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one other difference between sound waves and light waves.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "sound waves are longitudinal / light waves are transverse / sound waves need a medium / light waves may be polarised", marks: null, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", group: {"claimMax":1,"perOption":6,"options":["sound waves are longitudinal","light waves are transverse","sound waves need a medium","light waves may be polarised"]} },
+    { id: "r1", kind: "criterion", verbatim: "sound waves are longitudinal / light waves are transverse / sound waves need a medium / light waves may be polarised", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -19378,7 +19345,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the difference in time the runner would receive if the stopwatch was started at exactly the same time as the starting gun was fired, i.e. without any delay caused by the time taken for the sound to travel 100 m.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "point", verbatim: "0.3s", marks: 9, contextNote: "Complete: 9; one error: 6; partial: 3. The exact fractional calculation is shown below." },
+    { id: "r1", kind: "criterion", verbatim: "0.3s", marks: 9, contextNote: "Complete: 9; one error: 6; partial: 3. The exact fractional calculation is shown below.", permittedMarks: [0,3,6,9] },
     ],
     figure: {
           "candId": "physics-2017-ol-q8viii-solution",
@@ -19400,7 +19367,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is a magnetic field?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "a region/space where a magnetic force is felt / it effects a compass", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. draws magnetic field (3). " },
+    { id: "r1", kind: "criterion", verbatim: "a region/space where a magnetic force is felt / it effects a compass", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. draws magnetic field (3). ", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -19427,7 +19394,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name the unit of voltage.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "volt / V", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). " },
+    { id: "r1", kind: "criterion", verbatim: "volt / V", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -19441,7 +19408,7 @@ export const CARDS: SecCard[] = [
     questionText: "What happens to the wire when current flows through it?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "it moves // it experiences a force // gets hot", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). " },
+    { id: "r1", kind: "criterion", verbatim: "it moves // it experiences a force // gets hot", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2017-ol-q9-battery",
@@ -19463,7 +19430,7 @@ export const CARDS: SecCard[] = [
     questionText: "What happens when the direction of the current is reversed?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "wire moves in the other direction", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. wire moves (3). " },
+    { id: "r1", kind: "criterion", verbatim: "wire moves in the other direction", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. wire moves (3). ", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2017-ol-q9-battery",
@@ -19485,7 +19452,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name one device based on this effect.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "electric motor / speaker / (moving coil) galvanometer", marks: null, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", openList: true, group: {"claimMax":1,"perOption":6,"options":["electric motor","speaker","(moving coil) galvanometer"]} },
+    { id: "r1", kind: "criterion", verbatim: "electric motor / speaker / (moving coil) galvanometer", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", permittedMarks: [0,3,6], openList: true },
     ],
     figure: {
           "candId": "physics-2017-ol-q9-battery",
@@ -19551,7 +19518,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name a scientist whose law is associated with this phenomenon?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "Faraday / Lenz", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). " },
+    { id: "r1", kind: "criterion", verbatim: "Faraday / Lenz", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2017-ol-q9-voltmeter",
@@ -19572,7 +19539,7 @@ export const CARDS: SecCard[] = [
     questionText: "Magnetism is one effect associated with an electric current. Name one other effect.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "heating // chemical", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). " },
+    { id: "r1", kind: "criterion", verbatim: "heating // chemical", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -19638,7 +19605,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one danger associated with nuclear radiation.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "leukaemia / cancer / skin burns / hair loss / kills cells / damage DNA", marks: null, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", openList: true, group: {"claimMax":1,"perOption":6,"options":["leukaemia","cancer","skin burns","hair loss","kills cells","damage DNA"]} },
+    { id: "r1", kind: "criterion", verbatim: "leukaemia / cancer / skin burns / hair loss / kills cells / damage DNA", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", permittedMarks: [0,3,6], openList: true },
     ],
   } as SecCard,
   {
@@ -19688,7 +19655,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name a fuel used in nuclear reactors.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "plutonium / Pu / (enriched) uranium / U / thorium / Th", marks: null, contextNote: "The scheme prices this “5 or 3”: partial answer (3). ", group: {"claimMax":1,"perOption":5,"options":["plutonium / Pu","(enriched) uranium / U","thorium / Th"]} },
+    { id: "r1", kind: "criterion", verbatim: "plutonium / Pu / (enriched) uranium / U / thorium / Th", marks: 5, contextNote: "The scheme prices this “5 or 3”: partial answer (3). ", permittedMarks: [0,3,5] },
     ],
     figure: {
           "candId": "physics-2017-ol-q10-reactor",
@@ -19710,7 +19677,7 @@ export const CARDS: SecCard[] = [
     questionText: "State the function of the control rods",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "control rate of reaction // absorbs neutrons", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. refers to boron rods (3). " },
+    { id: "r1", kind: "criterion", verbatim: "control rate of reaction // absorbs neutrons", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. refers to boron rods (3). ", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2017-ol-q10-reactor",
@@ -19732,7 +19699,7 @@ export const CARDS: SecCard[] = [
     questionText: "State the function of the shielding in a reactor.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "prevents escape of radiation", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. protection / safety (3). " },
+    { id: "r1", kind: "criterion", verbatim: "prevents escape of radiation", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. protection / safety (3). ", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2017-ol-q10-reactor",
@@ -19754,7 +19721,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the purpose of the heat exchanger?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "converts (kinetic energy) energy to heat // brings energy to the generator", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). " },
+    { id: "r1", kind: "criterion", verbatim: "converts (kinetic energy) energy to heat // brings energy to the generator", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2017-ol-q10-reactor",
@@ -19776,7 +19743,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the function of the electricity meter?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "to measure the (electrical) energy used", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer (4). " },
+    { id: "r1", kind: "criterion", verbatim: "to measure the (electrical) energy used", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer (4). ", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2017-ol-q11-plug",
@@ -19798,7 +19765,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is meant by the term a.c.?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "alternating current", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer (4). " },
+    { id: "r1", kind: "criterion", verbatim: "alternating current", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer (4). ", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2017-ol-q11-plug",
@@ -19820,7 +19787,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name three safety devices found in domestic circuits.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "fuse, earth, miniature circuit breaker/ (trip) switch, residual current device", marks: 7, contextNote: "Name any three of these devices for seven marks. The scheme gives four marks for a partial answer; it does not allocate marks to individual devices." },
+    { id: "r1", kind: "criterion", verbatim: "fuse, earth, miniature circuit breaker/ (trip) switch, residual current device", marks: 7, contextNote: "Name any three of these devices for seven marks. The scheme gives four marks for a partial answer; it does not allocate marks to individual devices.", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2017-ol-q11-plug",
@@ -19842,7 +19809,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the cause of most accidents associated with electrical appliances?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "damaged flexes // wrongly-wired plugs", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer (4). " },
+    { id: "r1", kind: "criterion", verbatim: "damaged flexes // wrongly-wired plugs", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer (4). ", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2017-ol-q11-plug",
@@ -19864,7 +19831,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the function of the test button on an RCD?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "to check that the mechanism is working properly", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer (4). " },
+    { id: "r1", kind: "criterion", verbatim: "to check that the mechanism is working properly", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer (4). ", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2017-ol-q11-plug",
@@ -19913,7 +19880,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one precaution that should be taken when wiring a plug.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "no loose strands of wire are exposed / all the screw connections are tightened / leave a little extra slack on the green/yellow wire within the plug.", marks: null, contextNote: "The scheme prices this “7 or 4”: partial answer (4). ", group: {"claimMax":1,"perOption":7,"options":["no loose strands of wire are exposed","all the screw connections are tightened","leave a little extra slack on the green/yellow wire within the plug."]} },
+    { id: "r1", kind: "criterion", verbatim: "no loose strands of wire are exposed / all the screw connections are tightened / leave a little extra slack on the green/yellow wire within the plug.", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer (4). ", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2017-ol-q11-plug",
@@ -20014,7 +19981,7 @@ export const CARDS: SecCard[] = [
     questionText: "Define (i) velocity and (ii) friction.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "rate of change of displacement // distance over time (in a given direction) / force (between 2 bodies in contact) which opposes motion", marks: null, contextNote: "partial Both required definitions: 9; either one: 6; partial: 3.", group: {"claimMax":2,"perOption":6,"options":["rate of change of displacement // distance over time (in a given direction)","force (between 2 bodies in contact) which opposes motion"],"perOptionSteps":[6,3]} },
+    { id: "r1", kind: "criterion", verbatim: "rate of change of displacement // distance over time (in a given direction)\nforce (between 2 bodies in contact) which opposes motion", marks: 9, contextNote: "partial Both required definitions: 9; either one: 6; partial: 3.", permittedMarks: [0,3,6,9] },
     ],
   } as SecCard,
   {
@@ -20051,7 +20018,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate how long it took the car to reach its top speed.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "70 s", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. v = u + at (3). " },
+    { id: "r1", kind: "criterion", verbatim: "70 s", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. v = u + at (3). ", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2017-ol-q12a-time",
@@ -20074,7 +20041,7 @@ export const CARDS: SecCard[] = [
     questionText: "Sketch the velocity-time graph for the journey.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "correct velocity-time graph", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial (4). " },
+    { id: "r1", kind: "criterion", verbatim: "correct velocity-time graph", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial (4). ", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2017-ol-q12a-graph",
@@ -20097,8 +20064,8 @@ export const CARDS: SecCard[] = [
     questionText: "Explain the underlined terms.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "point", verbatim: "heat pump: means of transferring heat from a cold region to a warm region", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. device to transfer heat (3). " },
-    { id: "r2", kind: "point", verbatim: "specific latent heat : heat needed to change the state of 1 kg of a substance", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. refers to no change in temperature (3). " },
+    { id: "r1", kind: "criterion", verbatim: "heat pump: means of transferring heat from a cold region to a warm region", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. device to transfer heat (3). ", permittedMarks: [0,3,6] },
+    { id: "r2", kind: "criterion", verbatim: "specific latent heat : heat needed to change the state of 1 kg of a substance", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. refers to no change in temperature (3). ", permittedMarks: [0,3,6] },
     ],
     questionFigure: {
           "candId": "physics-2017-ol-q12bi-question",
@@ -20120,7 +20087,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the energy removed from the water",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(E = mcΔθ = 2 × 4200 × 25 = ) 210 000 J", marks: 12, contextNote: "one error two errors partial answer e.g. incomplete formula Full calculation: 12; one error: 9; two errors: 6; incomplete formula: 3." },
+    { id: "r1", kind: "criterion", verbatim: "(E = mcΔθ = 2 × 4200 × 25 = ) 210 000 J", marks: 12, contextNote: "one error two errors partial answer e.g. incomplete formula Full calculation: 12; one error: 9; two errors: 6; incomplete formula: 3.", permittedMarks: [0,3,6,9,12] },
     ],
   } as SecCard,
   {
@@ -20134,7 +20101,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the power of the fridge.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "250 W // answer consistent with (ii)", marks: 4, contextNote: "The scheme prices this “4 or 2”: partial answer e.g. correct formula (2). " },
+    { id: "r1", kind: "criterion", verbatim: "250 W // answer consistent with (ii)", marks: 4, contextNote: "The scheme prices this “4 or 2”: partial answer e.g. correct formula (2). ", permittedMarks: [0,2,4] },
     ],
     figure: {
           "candId": "physics-2017-ol-q12b-power",
@@ -20187,7 +20154,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the volume of the balloon when it reaches the height of Mount Everest.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "point", verbatim: "6.7 L", marks: 9, contextNote: "one error partial answer e.g. P₁V₁ = P₂V₂ / PV=k / Boyle’s law Full calculation: 9; one error: 6; correct equation: 3. Full substituted working is shown below." },
+    { id: "r1", kind: "criterion", verbatim: "6.7 L", marks: 9, contextNote: "one error partial answer e.g. P₁V₁ = P₂V₂ / PV=k / Boyle’s law Full calculation: 9; one error: 6; correct equation: 3. Full substituted working is shown below.", permittedMarks: [0,3,6,9] },
     ],
     figure: {
           "candId": "physics-2017-ol-q12c-volume",
@@ -20233,7 +20200,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is observed when the switch is closed?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "bulb flashes", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial e.g. bulb lights, current flows, etc. (3). " },
+    { id: "r1", kind: "criterion", verbatim: "bulb flashes", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial e.g. bulb lights, current flows, etc. (3). ", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2017-ol-q12d-circuit",
@@ -20255,7 +20222,7 @@ export const CARDS: SecCard[] = [
     questionText: "What would be observed if a 12 V a.c. power supply had been used instead?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "bulb lights (continuously)", marks: 4, contextNote: "The scheme prices this “4 or 2”: partial e.g. bulb flashes (2). " },
+    { id: "r1", kind: "criterion", verbatim: "bulb lights (continuously)", marks: 4, contextNote: "The scheme prices this “4 or 2”: partial e.g. bulb flashes (2). ", permittedMarks: [0,2,4] },
     ],
     figure: {
           "candId": "physics-2017-ol-q12d-circuit",
@@ -20277,7 +20244,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the charge stored on the capacitor when it is connected to the 12 V d.c. power supply.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "point", verbatim: "0.72 C", marks: 9, contextNote: "one error partial answer Complete calculation: 9; one error: 6; partial: 3." },
+    { id: "r1", kind: "criterion", verbatim: "0.72 C", marks: 9, contextNote: "one error partial answer Complete calculation: 9; one error: 6; partial: 3.", permittedMarks: [0,3,6,9] },
     ],
     questionFigure: {
           "candId": "physics-2017-ol-q12div-question",
@@ -20335,7 +20302,7 @@ export const CARDS: SecCard[] = [
     questionText: "How was mass measured?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "used (electronic) balance / used weighing scales / weighed them", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. mentions spiral spring (3). " },
+    { id: "r1", kind: "criterion", verbatim: "used (electronic) balance / used weighing scales / weighed them", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. mentions spiral spring (3). ", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -20387,7 +20354,7 @@ export const CARDS: SecCard[] = [
     questionText: "How did the student determine the momentum?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "mv", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. using the equation / m / v (3). " },
+    { id: "r1", kind: "criterion", verbatim: "mv", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. using the equation / m / v (3). ", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -20401,7 +20368,7 @@ export const CARDS: SecCard[] = [
     questionText: "How did the student verify the principle of conservation of momentum?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "momentum before = momentum after / m₁u = (m₁ + m₂ )v / m₁u₁ + m₂u₂ = m₁v₁ + m₂v₂", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer (4). " },
+    { id: "r1", kind: "criterion", verbatim: "momentum before = momentum after / m₁u = (m₁ + m₂ )v / m₁u₁ + m₂u₂ = m₁v₁ + m₂v₂", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer (4). ", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -20415,12 +20382,8 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a labelled diagram of the arrangement of the apparatus used in this experiment.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "point", verbatim: "glass/plastic block", marks: 6, contextNote: "The scheme’s // separates complete alternative methods; use one complete method.", route: "block" },
-    { id: "r2", kind: "point", verbatim: "ray box / laser / optical pins", marks: 3, route: "block" },
-    { id: "r3", kind: "point", verbatim: "detail e.g. protractor", marks: 3, contextNote: "other valid methods acceptable incorrect experiment, maximum mark 6 + 3 NOTE: no labels, deduct 2 incorrect arrangement, deduct 2 accept valid alternatives", route: "block" },
-    { id: "r4", kind: "point", verbatim: "container of liquid", marks: 6, contextNote: "The scheme’s // separates complete alternative methods; use one complete method.", route: "liquid" },
-    { id: "r5", kind: "point", verbatim: "optical pins", marks: 3, route: "liquid" },
-    { id: "r6", kind: "point", verbatim: "metre stick / mirror", marks: 3, contextNote: "other valid methods acceptable incorrect experiment, maximum mark 6 + 3 NOTE: no labels, deduct 2 incorrect arrangement, deduct 2 accept valid alternatives", route: "liquid" },
+    { id: "r1", kind: "criterion", verbatim: "glass/plastic block", marks: 12, contextNote: "(6)\nray box / laser / optical pins (3)\ndetail e.g. protractor (3)\nother valid methods acceptable incorrect experiment, maximum mark 6 + 3 NOTE: no labels, deduct 2 incorrect arrangement, deduct 2 accept valid alternatives", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,12], route: "block" },
+    { id: "r4", kind: "criterion", verbatim: "container of liquid", marks: 12, contextNote: "(6)\noptical pins (3)\nmetre stick / mirror (3)\nother valid methods acceptable incorrect experiment, maximum mark 6 + 3 NOTE: no labels, deduct 2 incorrect arrangement, deduct 2 accept valid alternatives", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,12], route: "liquid" },
     ],
   } as SecCard,
   {
@@ -20434,8 +20397,8 @@ export const CARDS: SecCard[] = [
     questionText: "Indicate on your diagram the measurements that were taken.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "angle of incidence / i / angle of refraction / r", marks: null, contextNote: "The scheme’s // separates complete alternative methods; use one complete method. Both: 9; one: 6; partial: 3.", route: "angles", group: {"claimMax":2,"perOption":6,"options":["angle of incidence / i","angle of refraction / r"],"perOptionSteps":[6,3]} },
-    { id: "r2", kind: "anyN", verbatim: "real depth / apparent depth", marks: null, contextNote: "The scheme’s // separates complete alternative methods; use one complete method. Both: 9; one: 6; partial: 3.", route: "depth", group: {"claimMax":2,"perOption":6,"options":["real depth","apparent depth"],"perOptionSteps":[6,3]} },
+    { id: "r1", kind: "criterion", verbatim: "angle of incidence / i\nangle of refraction / r", marks: 9, contextNote: "Both (6 + 3)\npartial answer e.g. angles / height (3)", permittedMarks: [0,3,6,9], route: "angles" },
+    { id: "r2", kind: "criterion", verbatim: "real depth\napparent depth", marks: 9, contextNote: "Both (6 + 3)\npartial answer e.g. angles / height (3)", permittedMarks: [0,3,6,9], route: "depth" },
     { id: "r3", kind: "point", verbatim: "critical angle", marks: 9, contextNote: "The scheme also accepts measuring the critical angle for the full 9 marks.", route: "critical-angle" },
     ],
   } as SecCard,
@@ -20450,7 +20413,7 @@ export const CARDS: SecCard[] = [
     questionText: "What instrument was used to take these measurements?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "protractor // metre stick / ruler", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. describes how to measure (3). " },
+    { id: "r1", kind: "criterion", verbatim: "protractor // metre stick / ruler", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. describes how to measure (3). ", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -20464,7 +20427,7 @@ export const CARDS: SecCard[] = [
     questionText: "How was the refractive index calculated?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(n=) sini/(sinr) //(n=) (real depth)/(apparent depth) // (n=) 1/(sinc)", marks: 7, contextNote: "Use the formula for the experimental method chosen. Complete: 7; one error or the listed partial expression: 4. All three complete routes appear below." },
+    { id: "r1", kind: "criterion", verbatim: "(n=) sini/(sinr) //(n=) (real depth)/(apparent depth) // (n=) 1/(sinc)", marks: 7, contextNote: "Use the formula for the experimental method chosen. Complete: 7; one error or the listed partial expression: 4. All three complete routes appear below.", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2016-ol-q2-formulae",
@@ -20487,7 +20450,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why should the experiment be repeated?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "for increased accuracy / to get average / to draw a graph", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). " },
+    { id: "r1", kind: "criterion", verbatim: "for increased accuracy / to get average / to draw a graph", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -20501,10 +20464,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a labelled diagram of the arrangement of the apparatus used in this experiment.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(resonance) tube", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "tuning fork / signal generator", marks: 3 },
-    { id: "r3", kind: "point", verbatim: "means of measuring length e.g. ruler / metre stick / means of changing length", marks: 3 },
-    { id: "r4", kind: "point", verbatim: "detail e.g. fork over the mouth of tube", marks: 3, contextNote: "NOTE: no labels, deduct 2 incorrect arrangement, deduct 2 accept valid alternatives e.g. data logging methods" },
+    { id: "r1", kind: "criterion", verbatim: "(resonance) tube (3)\ntuning fork / signal generator (3)\nmeans of measuring length e.g. ruler / metre stick / means of changing length (3)\ndetail e.g. fork over the mouth of tube (3)", marks: 12, contextNote: "NOTE: no labels, deduct 2 incorrect arrangement, deduct 2 accept valid alternatives e.g. data logging methods", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,12] },
     ],
   } as SecCard,
   {
@@ -20518,7 +20478,7 @@ export const CARDS: SecCard[] = [
     questionText: "How did the student find the frequency of the sound wave used?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(read it) from the tuning fork / signal generator // used tuning forks of known frequency", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). " },
+    { id: "r1", kind: "criterion", verbatim: "(read it) from the tuning fork / signal generator // used tuning forks of known frequency", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -20532,7 +20492,7 @@ export const CARDS: SecCard[] = [
     questionText: "What other measurements did the student take?",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "measure length of vibrating air / measure diameter of tube // measure length for next resonance / detail e.g. equation λ = 4(l + 0.3d) // λ = 2(l₂ – l₁) // end-correction", marks: null, contextNote: "Two lines: 9; one: 6; partial e.g. using a ruler: 3. Marks may be obtained from a diagram. Keep the diameter/end-correction method or the two-resonance method internally consistent.", group: {"claimMax":2,"perOption":6,"options":["measure length of vibrating air","measure diameter of tube // measure length for next resonance","detail e.g. equation λ = 4(l + 0.3d) // λ = 2(l₂ – l₁) // end-correction"],"perOptionSteps":[6,3]} },
+    { id: "r1", kind: "criterion", verbatim: "measure length of vibrating air / measure diameter of tube // measure length for next resonance / detail e.g. equation λ = 4(l + 0.3d) // λ = 2(l₂ – l₁) // end-correction", marks: 9, contextNote: "Two lines: 9; one: 6; partial e.g. using a ruler: 3. Marks may be obtained from a diagram. Keep the diameter/end-correction method or the two-resonance method internally consistent.", permittedMarks: [0,3,6,9] },
     ],
   } as SecCard,
   {
@@ -20546,7 +20506,7 @@ export const CARDS: SecCard[] = [
     questionText: "How did the student calculate the speed of sound in air?",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "point", verbatim: "c = 4f (l+0.3d) / c =f λ", marks: 9, contextNote: "one error partial answer e.g. λ = 2(l₂ – l₁) / substituted measurements into the formula Complete: 9; one error: 6; partial: 3." },
+    { id: "r1", kind: "criterion", verbatim: "c = 4f (l+0.3d) / c =f λ", marks: 9, contextNote: "one error partial answer e.g. λ = 2(l₂ – l₁) / substituted measurements into the formula Complete: 9; one error: 6; partial: 3.", permittedMarks: [0,3,6,9] },
     ],
   } as SecCard,
   {
@@ -20560,7 +20520,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one precaution which the student might have taken to get an accurate result.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "use a vernier callipers to find the diameter of the tube / quiet background / use a tuning fork of high frequency as it is easier to hear / avoid no parallax / get the second resonance position to eliminate the end-correction", marks: null, contextNote: "partial answer e.g. use more sensitive instruments, repeat the experiment to get a more accurate result Partial: 2. The printed phrase “avoid no parallax” means avoid parallax error.", openList: true, group: {"claimMax":1,"perOption":4,"options":["use a vernier callipers to find the diameter of the tube","quiet background","use a tuning fork of high frequency as it is easier to hear","avoid no parallax","get the second resonance position to eliminate the end-correction"]} },
+    { id: "r1", kind: "criterion", verbatim: "use a vernier callipers to find the diameter of the tube / quiet background / use a tuning fork of high frequency as it is easier to hear / avoid no parallax / get the second resonance position to eliminate the end-correction", marks: 4, contextNote: "partial answer e.g. use more sensitive instruments, repeat the experiment to get a more accurate result Partial: 2. The printed phrase “avoid no parallax” means avoid parallax error.", permittedMarks: [0,2,4], openList: true },
     ],
   } as SecCard,
   {
@@ -20574,9 +20534,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a labelled diagram of the arrangement of the apparatus used in this experiment.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "ammeter / multimeter, heating coil, calorimeter", marks: 6, contextNote: "All three: 6; any one: 3. The scheme gives one combined apparatus criterion, not 3 marks for each of the three items." },
-    { id: "r2", kind: "point", verbatim: "(variable) power supply", marks: 3 },
-    { id: "r3", kind: "point", verbatim: "detail e.g. closed circuit, stop watch, insulation, variable resistance, thermometer", marks: 3, contextNote: "NOTE: no labels, deduct 2 incorrect arrangement, deduct 2 accept valid alternatives methods" },
+    { id: "r1", kind: "criterion", verbatim: "ammeter / multimeter, heating coil, calorimeter", marks: 12, contextNote: "(6)\n(variable) power supply (3)\ndetail e.g. closed circuit, stop watch, insulation, variable resistance, thermometer (3)\nAll three: 6; any one: 3. The scheme gives one combined apparatus criterion, not 3 marks for each of the three items.\nNOTE: no labels, deduct 2 incorrect arrangement, deduct 2 accept valid alternatives methods", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,12] },
     ],
     figure: {
           "candId": "physics-2016-ol-q4-data",
@@ -20690,7 +20648,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain how your graph verifies Joule’s law.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(straight) line through origin // Δθ α I ² / P α I ²", marks: 6, contextNote: "Complete: 6; partial proportionality statement: 3. Answer must be consistent with the graph drawn." },
+    { id: "r1", kind: "criterion", verbatim: "(straight) line through origin // Δθ α I ² / P α I ²", marks: 6, contextNote: "Complete: 6; partial proportionality statement: 3. Answer must be consistent with the graph drawn.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2016-ol-q4-data",
@@ -20711,7 +20669,7 @@ export const CARDS: SecCard[] = [
     questionText: "State the principle of Archimedes.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(when a body is immersed in a liquid) the upthrust is equal to the weight of the displaced liquid", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer e.g. upthrust (4). " },
+    { id: "r1", kind: "criterion", verbatim: "(when a body is immersed in a liquid) the upthrust is equal to the weight of the displaced liquid", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer e.g. upthrust (4). ", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -20724,7 +20682,7 @@ export const CARDS: SecCard[] = [
     questionText: "A tractor applies a force of 500 N to pull a trailer a distance of 3 km. Calculate the work done by the tractor.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(W = Fs = 500 ×3000 =) 1.5 × 10⁶ (J)", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer (4). " },
+    { id: "r1", kind: "criterion", verbatim: "(W = Fs = 500 ×3000 =) 1.5 × 10⁶ (J)", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer (4). ", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2016-ol-q5-tractor",
@@ -20784,7 +20742,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the function of a lightning conductor?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "to earth / protect building / safety / point discharge", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer e.g. metal rod (4). " },
+    { id: "r1", kind: "criterion", verbatim: "to earth / protect building / safety / point discharge", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer e.g. metal rod (4). ", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -20797,7 +20755,7 @@ export const CARDS: SecCard[] = [
     questionText: "There are 150 turns in the primary coil of a transformer and 3000 turns in the secondary coil. Calculate the output voltage when 12 V a.c. is connected across the primary coil.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "240 (V)", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer e.g. correct equation (4). " },
+    { id: "r1", kind: "criterion", verbatim: "240 (V)", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer e.g. correct equation (4). ", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2016-ol-q5-transformer-solution",
@@ -20819,7 +20777,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one common use of the electroscope.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "test for charge / identify charge / measure potential etc", marks: null, contextNote: "The scheme prices this “7 or 4”: partial answer (4). ", openList: true, group: {"claimMax":1,"perOption":7,"options":["test for charge","identify charge","measure potential etc"]} },
+    { id: "r1", kind: "criterion", verbatim: "test for charge / identify charge / measure potential etc", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer (4). ", permittedMarks: [0,4,7], openList: true },
     ],
     figure: {
           "candId": "physics-2016-ol-q5-electroscope",
@@ -20840,7 +20798,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the photoelectric effect?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "emission of electrons when light (radiation) is incident", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer e.g. emission of electrons (4). " },
+    { id: "r1", kind: "criterion", verbatim: "emission of electrons when light (radiation) is incident", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer e.g. emission of electrons (4). ", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -20853,7 +20811,7 @@ export const CARDS: SecCard[] = [
     questionText: "What are alpha-particles?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "helium nucleus / He⁺⁺ / two protons and two neutrons", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer e.g. helium, protons and neutrons, (nuclear) radiation (4). " },
+    { id: "r1", kind: "criterion", verbatim: "helium nucleus / He⁺⁺ / two protons and two neutrons", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer e.g. helium, protons and neutrons, (nuclear) radiation (4). ", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -20866,7 +20824,7 @@ export const CARDS: SecCard[] = [
     questionText: "Define the term force and state the unit of force.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "point", verbatim: "force is anything that causes a body to accelerate // F=ma", marks: 6, contextNote: "partial e.g. relevant force equation Definition: 6; partial force equation: 3." },
+    { id: "r1", kind: "criterion", verbatim: "force is anything that causes a body to accelerate // F=ma", marks: 6, contextNote: "partial e.g. relevant force equation Definition: 6; partial force equation: 3.", permittedMarks: [0,3,6] },
     { id: "r2", kind: "point", verbatim: "newton / N", marks: 3 },
     ],
   } as SecCard,
@@ -20880,7 +20838,7 @@ export const CARDS: SecCard[] = [
     questionText: "Force is a vector quantity. Name another example of a vector quantity.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "displacement / velocity / acceleration", marks: null, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", openList: true, group: {"claimMax":1,"perOption":6,"options":["displacement","velocity","acceleration"]} },
+    { id: "r1", kind: "criterion", verbatim: "displacement / velocity / acceleration", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", permittedMarks: [0,3,6], openList: true },
     ],
   } as SecCard,
   {
@@ -20916,7 +20874,7 @@ export const CARDS: SecCard[] = [
     questionText: "Pluto has a mass of 1.3 × 10²² kg and a radius of 1186 km. Use the equation below, which is taken from page 56 of the Formulae and Tables booklet, to calculate g, the acceleration due to gravity on the surface of Pluto.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "point", verbatim: "0.62 (m s⁻²)", marks: 12, contextNote: "Full calculation: 12; one error: 9; two errors: 6; partial: 3. Complete official substitution and working are shown below." },
+    { id: "r1", kind: "criterion", verbatim: "0.62 (m s⁻²)", marks: 12, contextNote: "Full calculation: 12; one error: 9; two errors: 6; partial: 3. Complete official substitution and working are shown below.", permittedMarks: [0,3,6,9,12] },
     ],
     questionFigure: {
           "candId": "physics-2016-ol-q6-gravity-question",
@@ -20947,7 +20905,7 @@ export const CARDS: SecCard[] = [
     questionText: "The mass of the New Horizons spacecraft is 450 kg. Calculate the weight it would have on the surface of Pluto.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(weight = mg = 450 × 0.62 =) 279 (N) // answer consistent with g above", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). " },
+    { id: "r1", kind: "criterion", verbatim: "(weight = mg = 450 × 0.62 =) 279 (N) // answer consistent with g above", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2016-ol-q6-gravity-data",
@@ -21014,7 +20972,7 @@ export const CARDS: SecCard[] = [
     questionText: "Suggest a reason why solar panels were unsuitable in this case.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r1", kind: "point", verbatim: "Pluto is too far from the sun, they wouldn’t generate much energy", marks: 5, contextNote: "The scheme prices this “5 or 3”: partial answer (3). " },
+    { id: "r1", kind: "criterion", verbatim: "Pluto is too far from the sun, they wouldn’t generate much energy", marks: 5, contextNote: "The scheme prices this “5 or 3”: partial answer (3). ", permittedMarks: [0,3,5] },
     ],
     figure: {
           "candId": "physics-2016-ol-q6-orbits",
@@ -21036,8 +20994,8 @@ export const CARDS: SecCard[] = [
     questionText: "Explain the underlined terms.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "r1", kind: "point", verbatim: "longitudinal waves: the vibration (of the medium) is in the same direction of motion of the wave", marks: 4, contextNote: "The scheme prices this “4 or 2”: partial answer (2). " },
-    { id: "r2", kind: "point", verbatim: "transverse waves: the vibration (of the medium) is perpendicular to the direction of motion of the wave", marks: 4, contextNote: "The scheme prices this “4 or 2”: partial answer (2). " },
+    { id: "r1", kind: "criterion", verbatim: "longitudinal waves: the vibration (of the medium) is in the same direction of motion of the wave", marks: 4, contextNote: "The scheme prices this “4 or 2”: partial answer (2). ", permittedMarks: [0,2,4] },
+    { id: "r2", kind: "criterion", verbatim: "transverse waves: the vibration (of the medium) is perpendicular to the direction of motion of the wave", marks: 4, contextNote: "The scheme prices this “4 or 2”: partial answer (2). ", permittedMarks: [0,2,4] },
     ],
     questionFigure: {
           "candId": "physics-2016-ol-q7-waves-question",
@@ -21075,7 +21033,7 @@ export const CARDS: SecCard[] = [
     questionText: "With the aid of a labelled diagram, explain how total internal reflection occurs.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "diagram with explanation of TIR", marks: 9, contextNote: "diagram / explanation partial answer NOTE: no labels, deduct 2 Diagram and explanation: 9; either alone: 6; partial: 3; deduct 2 for no labels." },
+    { id: "r1", kind: "criterion", verbatim: "diagram with explanation of TIR", marks: 9, contextNote: "diagram / explanation partial answer NOTE: no labels, deduct 2 Diagram and explanation: 9; either alone: 6; partial: 3; deduct 2 for no labels.", permittedMarks: [0,1,3,4,6,7,9] },
     ],
     figure: {
           "candId": "physics-2016-ol-q7-tir-solution",
@@ -21112,7 +21070,7 @@ export const CARDS: SecCard[] = [
     questionText: "The refractive index of a material in an optical fibre is 1.44. Calculate the minimum angle at which light can strike the sides of the fibre and still be transmitted through the fibre.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "point", verbatim: "C =43.98°", marks: 9, contextNote: "Full calculation: 9; one error: 6; correct equation: 3. Full working is shown below." },
+    { id: "r1", kind: "criterion", verbatim: "C =43.98°", marks: 9, contextNote: "Full calculation: 9; one error: 6; correct equation: 3. Full working is shown below.", permittedMarks: [0,3,6,9] },
     ],
     figure: {
           "candId": "physics-2016-ol-q7-angle-solution",
@@ -21135,7 +21093,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the unit of sound intensity level?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "Bel / B // decibel / dB", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. defines sound intensity level (3). " },
+    { id: "r1", kind: "criterion", verbatim: "Bel / B // decibel / dB", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. defines sound intensity level (3). ", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2016-ol-q7-meter",
@@ -21157,7 +21115,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why might a sound-level meter be used in a workplace?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "to ensure the sound level is below (permitted) limit, to protect hearing", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. to measure the sound level, to measure loudness (3). " },
+    { id: "r1", kind: "criterion", verbatim: "to ensure the sound level is below (permitted) limit, to protect hearing", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. to measure the sound level, to measure loudness (3). ", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2016-ol-q7-meter",
@@ -21178,7 +21136,7 @@ export const CARDS: SecCard[] = [
     questionText: "Define voltage and resistance.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "potential energy between two points on a circuit / potential difference / W/Q / electromotive force / the ratio of the potential difference to the current / V/I", marks: null, contextNote: "Both definitions: 9; one correct: 6; partial answer: 3.", group: {"claimMax":2,"perOption":6,"options":["potential energy between two points on a circuit / potential difference / W/Q / electromotive force","the ratio of the potential difference to the current / V/I"],"perOptionSteps":[6,3]} },
+    { id: "r1", kind: "criterion", verbatim: "potential energy between two points on a circuit / potential difference / W/Q / electromotive force\nthe ratio of the potential difference to the current / V/I", marks: 9, contextNote: "Both definitions: 9; one correct: 6; partial answer: 3.", permittedMarks: [0,3,6,9] },
     ],
   } as SecCard,
   {
@@ -21206,7 +21164,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name a source of voltage.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "battery / cell /power supply /generator / thermocouple / solar panel", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. wall socket (3). " },
+    { id: "r1", kind: "criterion", verbatim: "battery / cell /power supply /generator / thermocouple / solar panel", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. wall socket (3). ", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -21220,7 +21178,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the total resistance of the circuit",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "point", verbatim: "⇒ R = 2 (Ω)", marks: 9, contextNote: "Full working is shown below. One error: 6; correct equation: 3." },
+    { id: "r1", kind: "criterion", verbatim: "⇒ R = 2 (Ω)", marks: 9, contextNote: "Full working is shown below. One error: 6; correct equation: 3.", permittedMarks: [0,3,6,9] },
     ],
     questionFigure: {
           "candId": "physics-2016-ol-q8-resistance-question",
@@ -21342,7 +21300,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is meant by latent heat?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "heat required to change state (without changing its temperature)", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). " },
+    { id: "r1", kind: "criterion", verbatim: "heat required to change state (without changing its temperature)", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -21369,7 +21327,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the energy removed from the water to reduce its temperature to 0 °C",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(E = mcΔθ = 0.75 × 4200 × 20 =) 63000 (J)", marks: 9, contextNote: "Complete: 9; one error: 6; correct equation: 3." },
+    { id: "r1", kind: "criterion", verbatim: "(E = mcΔθ = 0.75 × 4200 × 20 =) 63000 (J)", marks: 9, contextNote: "Complete: 9; one error: 6; correct equation: 3.", permittedMarks: [0,3,6,9] },
     ],
     figure: {
           "candId": "physics-2016-ol-q9-bottle",
@@ -21391,7 +21349,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the energy removed from the water to convert the water at 0 °C to ice at 0 °C",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(E = ml = 0.75 × 3.3 × 10⁵ =) 247500 (J)", marks: 9, contextNote: "Complete: 9; one error: 6; correct equation: 3." },
+    { id: "r1", kind: "criterion", verbatim: "(E = ml = 0.75 × 3.3 × 10⁵ =) 247500 (J)", marks: 9, contextNote: "Complete: 9; one error: 6; correct equation: 3.", permittedMarks: [0,3,6,9] },
     ],
     figure: {
           "candId": "physics-2016-ol-q9-bottle",
@@ -21413,7 +21371,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the energy removed from the water to cool the ice at 0 °C to ice at −15 °C.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(E = mcΔθ = 0.75 × 2200 × 15 =) 24750 (J)", marks: 6, contextNote: "Complete: 6; one error or correct equation: 3." },
+    { id: "r1", kind: "criterion", verbatim: "(E = mcΔθ = 0.75 × 2200 × 15 =) 24750 (J)", marks: 6, contextNote: "Complete: 6; one error or correct equation: 3.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2016-ol-q9-bottle",
@@ -21435,7 +21393,7 @@ export const CARDS: SecCard[] = [
     questionText: "The power rating of the freezer is 300 W. How long will it take for the freezer to remove 9000 J of energy from the water?",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(t = W ÷ P = 9000 ÷ 300 =) 30 s", marks: 5, contextNote: "The scheme prices this “5 or 3”: partial answer e.g. correct equation (3). " },
+    { id: "r1", kind: "criterion", verbatim: "(t = W ÷ P = 9000 ÷ 300 =) 30 s", marks: 5, contextNote: "The scheme prices this “5 or 3”: partial answer e.g. correct equation (3). ", permittedMarks: [0,3,5] },
     ],
     figure: {
           "candId": "physics-2016-ol-q9-bottle",
@@ -21457,7 +21415,7 @@ export const CARDS: SecCard[] = [
     questionText: "As the water freezes, the glass bottle cracks and shatters. Explain why this occurs.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "water expands / glass contracts", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). " },
+    { id: "r1", kind: "criterion", verbatim: "water expands / glass contracts", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2016-ol-q9-bottle",
@@ -21478,7 +21436,7 @@ export const CARDS: SecCard[] = [
     questionText: "The freezer is an example of a heat pump. Outline the operation of a heat pump.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "liquid evaporates / liquid needs heat to evaporate // takes heat from fridge contents / releases heat (at back) / gas condenses / reference to latent heat", marks: null, contextNote: "Three lines: 12; two: 9; one: 6; partial: 3.", group: {"claimMax":3,"perOption":6,"options":["liquid evaporates","liquid needs heat to evaporate // takes heat from fridge contents","releases heat (at back)","gas condenses","reference to latent heat"],"perOptionSteps":[6,3,3]} },
+    { id: "r1", kind: "criterion", verbatim: "liquid evaporates / liquid needs heat to evaporate // takes heat from fridge contents / releases heat (at back) / gas condenses / reference to latent heat", marks: 12, contextNote: "Three lines: 12; two: 9; one: 6; partial: 3.", permittedMarks: [0,3,6,9,12] },
     ],
   } as SecCard,
   {
@@ -21565,7 +21523,7 @@ export const CARDS: SecCard[] = [
     questionText: "State the function of any two of these parts.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "cathode emits electrons / particles / anode attracts / focuses /accelerates (electrons) / screen lights up / shows presence (of electrons)", marks: null, contextNote: "Two correct functions: 9; one: 6; partial: 3.", group: {"claimMax":2,"perOption":6,"options":["cathode emits electrons / particles","anode attracts / focuses /accelerates (electrons)","screen lights up / shows presence (of electrons)"],"perOptionSteps":[6,3]} },
+    { id: "r1", kind: "criterion", verbatim: "cathode emits electrons / particles / anode attracts / focuses /accelerates (electrons) / screen lights up / shows presence (of electrons)", marks: 9, contextNote: "Two correct functions: 9; one: 6; partial: 3.", permittedMarks: [0,3,6,9] },
     ],
     figure: {
           "candId": "physics-2016-ol-q10-crt",
@@ -21587,7 +21545,7 @@ export const CARDS: SecCard[] = [
     questionText: "How could the beam of electrons be deflected?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "electric field / electrode / magnetic field / magnet / X-Y plates", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). " },
+    { id: "r1", kind: "criterion", verbatim: "electric field / electrode / magnetic field / magnet / X-Y plates", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2016-ol-q10-crt",
@@ -21609,7 +21567,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why is it important to have a vacuum inside a cathode ray tube?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "electrons not blocked / easier to pass through / electrons not absorbed", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). " },
+    { id: "r1", kind: "criterion", verbatim: "electrons not blocked / easier to pass through / electrons not absorbed", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2016-ol-q10-crt",
@@ -21690,7 +21648,7 @@ export const CARDS: SecCard[] = [
     questionText: "What word is used to describe the bending of light by a prism?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "refraction", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer (4). " },
+    { id: "r1", kind: "criterion", verbatim: "refraction", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer (4). ", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2016-ol-q11-passage",
@@ -21712,7 +21670,7 @@ export const CARDS: SecCard[] = [
     questionText: "What does the spectrum of light consist of?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "range of colours, seven colours", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer (4). " },
+    { id: "r1", kind: "criterion", verbatim: "range of colours, seven colours", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer (4). ", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2016-ol-q11-passage",
@@ -21756,7 +21714,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a diagram to show how a spectrum can be produced using a prism.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "diagram to include white light source, prism and screen/spectrum", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer (4). " },
+    { id: "r1", kind: "criterion", verbatim: "diagram to include white light source, prism and screen/spectrum", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer (4). ", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2016-ol-q11-passage",
@@ -21778,7 +21736,7 @@ export const CARDS: SecCard[] = [
     questionText: "What was the significance of Newton’s experiment?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "light is made up of colours", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer e.g wave theory (4). " },
+    { id: "r1", kind: "criterion", verbatim: "light is made up of colours", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer e.g wave theory (4). ", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2016-ol-q11-passage",
@@ -21800,7 +21758,7 @@ export const CARDS: SecCard[] = [
     questionText: "Without using a prism, how else can a spectrum be produced?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(diffraction) grating, CD, etc.", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer (4). " },
+    { id: "r1", kind: "criterion", verbatim: "(diffraction) grating, CD, etc.", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer (4). ", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2016-ol-q11-passage",
@@ -21822,7 +21780,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why is a spectrum not produced by an ordinary block of glass?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "because it splits (on entering) and recombines (on leaving) // faces not triangular / sides parallel", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer (4). " },
+    { id: "r1", kind: "criterion", verbatim: "because it splits (on entering) and recombines (on leaving) // faces not triangular / sides parallel", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer (4). ", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2016-ol-q11-passage",
@@ -21844,7 +21802,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name another field of physics for which Newton is famous.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "mechanics / gravitation / heat", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer (4). " },
+    { id: "r1", kind: "criterion", verbatim: "mechanics / gravitation / heat", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer (4). ", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2016-ol-q11-passage",
@@ -21880,7 +21838,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the potential energy of the egg before it was dropped.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(PE = mgh = 0.052 × 9.8 × 2 =) 1.02 (J)", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. correct equation (3). " },
+    { id: "r1", kind: "criterion", verbatim: "(PE = mgh = 0.052 × 9.8 × 2 =) 1.02 (J)", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. correct equation (3). ", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2016-ol-q12-egg",
@@ -21902,7 +21860,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the velocity of the egg as it hit the ground.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(½mv² = mgh ⇒ v² = 2gh = 2 × 9.8 × 2 = 39.2 ⇒ v =) 6.26 (m s⁻¹)", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. correct equation (3). " },
+    { id: "r1", kind: "criterion", verbatim: "(½mv² = mgh ⇒ v² = 2gh = 2 × 9.8 × 2 = 39.2 ⇒ v =) 6.26 (m s⁻¹)", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. correct equation (3). ", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2016-ol-q12-egg",
@@ -21924,7 +21882,7 @@ export const CARDS: SecCard[] = [
     questionText: "Suggest how the egg could be protected from breaking when it hits the ground.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "place balls of paper on the ground under it to give it a soft landing, etc.", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). " },
+    { id: "r1", kind: "criterion", verbatim: "place balls of paper on the ground under it to give it a soft landing, etc.", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2016-ol-q12-egg",
@@ -21946,7 +21904,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one everyday application of the principal behind the protection of the egg.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "air bags in cars / lunar landing / on the ground for safety when workers are up on a height", marks: null, contextNote: "The scheme prices this “4 or 2”: partial answer (2). ", openList: true, group: {"claimMax":1,"perOption":4,"options":["air bags in cars","lunar landing","on the ground for safety when workers are up on a height"]} },
+    { id: "r1", kind: "criterion", verbatim: "air bags in cars / lunar landing / on the ground for safety when workers are up on a height", marks: 4, contextNote: "The scheme prices this “4 or 2”: partial answer (2). ", permittedMarks: [0,2,4], openList: true },
     ],
     figure: {
           "candId": "physics-2016-ol-q12-egg",
@@ -21968,7 +21926,7 @@ export const CARDS: SecCard[] = [
     questionText: "Copy the diagram and show on it the magnetic field lines around the magnet.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "diagram to show: magnet, two field lines, correct direction on lines", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. incomplete diagram (3). " },
+    { id: "r1", kind: "criterion", verbatim: "diagram to show: magnet, two field lines, correct direction on lines", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. incomplete diagram (3). ", permittedMarks: [0,3,6] },
     ],
     questionFigure: {
           "candId": "physics-2016-ol-q12-field-question",
@@ -22024,7 +21982,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name a metal that is attracted to a magnet.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "nickel / iron / cobalt / steel / alnico / named magnetic alloy", marks: null, contextNote: "The scheme prices this “4 or 2”: partial answer e.g. alloy (2). ", openList: true, group: {"claimMax":1,"perOption":4,"options":["nickel","iron","cobalt","steel","alnico","named magnetic alloy"]} },
+    { id: "r1", kind: "criterion", verbatim: "nickel / iron / cobalt / steel / alnico / named magnetic alloy", marks: 4, contextNote: "The scheme prices this “4 or 2”: partial answer e.g. alloy (2). ", permittedMarks: [0,2,4], openList: true },
     ],
     figure: {
           "candId": "physics-2016-ol-q12-magnet",
@@ -22068,7 +22026,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one advantage of using of a ring circuit when wiring a house.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "fewer sockets / fewer safety devices / cables carry less current", marks: null, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", openList: true, group: {"claimMax":1,"perOption":6,"options":["fewer sockets","fewer safety devices","cables carry less current"]} },
+    { id: "r1", kind: "criterion", verbatim: "fewer sockets / fewer safety devices / cables carry less current", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", permittedMarks: [0,3,6], openList: true },
     ],
   } as SecCard,
   {
@@ -22096,7 +22054,7 @@ export const CARDS: SecCard[] = [
     questionText: "How does earthing contribute to safety?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "in the event of a fault occurring the current will flow to earth", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). " },
+    { id: "r1", kind: "criterion", verbatim: "in the event of a fault occurring the current will flow to earth", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -22139,7 +22097,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is meant by nuclear fusion?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "combining of two nuclei with the release of energy / radiation", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). " },
+    { id: "r1", kind: "criterion", verbatim: "combining of two nuclei with the release of energy / radiation", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2016-ol-q12-sun",
@@ -22161,7 +22119,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name the other type of nuclear reaction used in nuclear power stations.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "fission", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). " },
+    { id: "r1", kind: "criterion", verbatim: "fission", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2016-ol-q12-sun",
@@ -22208,7 +22166,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name the scientist whose equation E = mc² explained why a large amount of energy is available from a small mass of fuel in nuclear reactions.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "Einstein", marks: 4, contextNote: "The scheme prices this “4 or 2”: partial answer e.g. named nuclear scientist (2). " },
+    { id: "r1", kind: "criterion", verbatim: "Einstein", marks: 4, contextNote: "The scheme prices this “4 or 2”: partial answer e.g. named nuclear scientist (2). ", permittedMarks: [0,2,4] },
     ],
     figure: {
           "candId": "physics-2016-ol-q12-sun",
@@ -22230,9 +22188,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a labelled diagram of the apparatus used in the experiment.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "point", verbatim: "trolley and runway // air track and rider", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "means of applying force correctly", marks: 3 },
-    { id: "r3", kind: "point", verbatim: "timer e.g. ticker timer / photogate(s) / motion sensor", marks: 3, contextNote: "NOTE: no labels, deduct 2 accept valid alternatives, e.g. data logging methods, which fit the scheme" },
+    { id: "r1", kind: "criterion", verbatim: "trolley and runway // air track and rider (3)\nmeans of applying force correctly (3)\ntimer e.g. ticker timer / photogate(s) / motion sensor (3)", marks: 9, contextNote: "NOTE: no labels, deduct 2 accept valid alternatives, e.g. data logging methods, which fit the scheme", permittedMarks: [0,1,3,4,6,7,9] },
     ],
     figure: {
           "candId": "physics-2015-ol-q1-data",
@@ -22276,7 +22232,7 @@ export const CARDS: SecCard[] = [
     questionText: "How were the effects of friction reduced in this experiment?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "slant/clean the runway / oil (the trolley) wheels / frictionless wheels", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). May be inferred from the apparatus diagram." },
+    { id: "r1", kind: "criterion", verbatim: "slant/clean the runway / oil (the trolley) wheels / frictionless wheels", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). May be inferred from the apparatus diagram.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2015-ol-q1-data",
@@ -22332,7 +22288,7 @@ export const CARDS: SecCard[] = [
     questionText: "What does your graph tell you about the relationship between the acceleration of the body and the force applied to it?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(they are ) proportional / / straight line through the origin", marks: 4, contextNote: "The scheme prices this “4 or 2”: partial answer e.g. inversely proportional (2). " },
+    { id: "r1", kind: "criterion", verbatim: "(they are ) proportional / / straight line through the origin", marks: 4, contextNote: "The scheme prices this “4 or 2”: partial answer e.g. inversely proportional (2). ", permittedMarks: [0,2,4] },
     ],
     figure: {
           "candId": "physics-2015-ol-q1-data",
@@ -22376,7 +22332,7 @@ export const CARDS: SecCard[] = [
     questionText: "How was the steam dried?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "steam trap", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). " },
+    { id: "r1", kind: "criterion", verbatim: "steam trap", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2015-ol-q2-data",
@@ -22398,7 +22354,7 @@ export const CARDS: SecCard[] = [
     questionText: "What other measurements should be taken during this experiment?",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "mass of calorimeter / initial temperature / final temperature / mass of steam / mass of water", marks: null, contextNote: "rise in temperature partial answer e.g. temperature Any two: 9; one: 6; temperature rise: 6; unspecified temperature: 3.", group: {"claimMax":2,"perOption":6,"options":["mass of calorimeter","initial temperature","final temperature","mass of steam","mass of water"],"perOptionSteps":[6,3]} },
+    { id: "r1", kind: "criterion", verbatim: "mass of calorimeter / initial temperature / final temperature / mass of steam / mass of water", marks: 9, contextNote: "rise in temperature partial answer e.g. temperature Any two: 9; one: 6; temperature rise: 6; unspecified temperature: 3.", permittedMarks: [0,3,6,9] },
     ],
     figure: {
           "candId": "physics-2015-ol-q2-data",
@@ -22442,7 +22398,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the latent heat released when the steam condensed.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "point", verbatim: "3680 (J )", marks: 9, contextNote: "Complete: 9; both quantities correctly substituted: 8; one quantity: 6; a relevant heat equation: 3. Use the steam mass in kilograms. The original working and partial-credit rules are shown below." },
+    { id: "r1", kind: "criterion", verbatim: "3680 (J )", marks: 9, contextNote: "Complete: 9; both quantities correctly substituted: 8; one quantity: 6; a relevant heat equation: 3. Use the steam mass in kilograms. The original working and partial-credit rules are shown below.", permittedMarks: [0,3,6,8,9] },
     ],
     questionFigure: {
           "candId": "physics-2015-ol-q2-heat-question",
@@ -22473,7 +22429,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one safety precaution required for this experiment.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "gloves / tongs / safety glasses / etc.", marks: 4, contextNote: "The scheme prices this “4 or 2”: partial answer (2). May be inferred from the apparatus diagram." },
+    { id: "r1", kind: "criterion", verbatim: "gloves / tongs / safety glasses / etc.", marks: 4, contextNote: "The scheme prices this “4 or 2”: partial answer (2). May be inferred from the apparatus diagram.", permittedMarks: [0,2,4] },
     ],
     figure: {
           "candId": "physics-2015-ol-q2-data",
@@ -22518,7 +22474,7 @@ export const CARDS: SecCard[] = [
     questionText: "How was the position of the image located?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "move screen / object / mirror /pin // sharpest image formed // there is no parallax", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). " },
+    { id: "r1", kind: "criterion", verbatim: "move screen / object / mirror /pin // sharpest image formed // there is no parallax", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2015-ol-q3-data",
@@ -22594,7 +22550,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why did the student repeat the experiment?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "greater accuracy / more reliable result / minimise errors, to get an average etc.", marks: 4, contextNote: "The scheme prices this “4 or 2”: partial answer (2). " },
+    { id: "r1", kind: "criterion", verbatim: "greater accuracy / more reliable result / minimise errors, to get an average etc.", marks: 4, contextNote: "The scheme prices this “4 or 2”: partial answer (2). ", permittedMarks: [0,2,4] },
     ],
     figure: {
           "candId": "physics-2015-ol-q3-data",
@@ -22616,7 +22572,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe how the student found the resistance of the wire.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "ohmmeter / (digital) multimeter / measure V and I and hence determine R", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. measure I / ammeter / meter (3). For the voltage/current method, use R = V/I." },
+    { id: "r1", kind: "criterion", verbatim: "ohmmeter / (digital) multimeter / measure V and I and hence determine R", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. measure I / ammeter / meter (3). For the voltage/current method, use R = V/I.", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -22630,7 +22586,7 @@ export const CARDS: SecCard[] = [
     questionText: "What instrument did the student use to measure the diameter of the wire?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "micrometer // digital/vernier callipers", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. callipers (3). " },
+    { id: "r1", kind: "criterion", verbatim: "micrometer // digital/vernier callipers", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. callipers (3). ", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -22719,7 +22675,7 @@ export const CARDS: SecCard[] = [
     questionText: "State Newton’s law of universal gravitation.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "force is proportional to product of masses and is inversely proportional to square of distance between them //", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer e.g. any other of Newton’s laws (4). " },
+    { id: "r1", kind: "criterion", verbatim: "force is proportional to product of masses and is inversely proportional to square of distance between them //", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer e.g. any other of Newton’s laws (4). ", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2015-ol-q5-gravity-solution",
@@ -22742,7 +22698,7 @@ export const CARDS: SecCard[] = [
     questionText: "A small stone is thrown straight up from the ground with an initial speed of 20 m s⁻¹. Calculate the height it has reached after two seconds.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "s = 20.4 (m)", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer e.g s = ut + ½ at². / any valid equation (4). " },
+    { id: "r1", kind: "criterion", verbatim: "s = 20.4 (m)", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer e.g s = ut + ½ at². / any valid equation (4). ", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -22820,7 +22776,7 @@ export const CARDS: SecCard[] = [
     questionText: "State Boyle’s law.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(for a fixed mass of gas kept at a constant temperature) the pressure is inversely proportional to the volume // PV = k (when T and m are fixed)", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer e.g. incomplete statement (4). " },
+    { id: "r1", kind: "criterion", verbatim: "(for a fixed mass of gas kept at a constant temperature) the pressure is inversely proportional to the volume // PV = k (when T and m are fixed)", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer e.g. incomplete statement (4). ", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -22833,7 +22789,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one use of the device shown on the right.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "investigating static electricity // create high voltage // stores charge", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer e.g. Van de Graaff (4). " },
+    { id: "r1", kind: "criterion", verbatim: "investigating static electricity // create high voltage // stores charge", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer e.g. Van de Graaff (4). ", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2015-ol-q5-generator",
@@ -22854,7 +22810,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name an electronic component that has a p-n junction.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "diode // transistor // LED etc.", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer e.g. TV/computer/equipment containing a p-n junction/symbol (4). " },
+    { id: "r1", kind: "criterion", verbatim: "diode // transistor // LED etc.", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer e.g. TV/computer/equipment containing a p-n junction/symbol (4). ", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -22867,7 +22823,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the purpose of a transformer in a mobile phone charger?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "changes voltage", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer e.g. reference to voltage (4). " },
+    { id: "r1", kind: "criterion", verbatim: "changes voltage", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer e.g. reference to voltage (4). ", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -22880,7 +22836,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is meant by the half-life of a radioactive substance?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "time taken for the radioactivity to reduce by half //", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer (4). " },
+    { id: "r1", kind: "criterion", verbatim: "time taken for the radioactivity to reduce by half //", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer (4). ", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2015-ol-q5-half-life-solution",
@@ -22902,7 +22858,7 @@ export const CARDS: SecCard[] = [
     questionText: "Define (i) potential energy and (ii) kinetic energy.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "(i) energy due to position/ energy due to state / mgh / (ii) energy due to motion / ½mv²", marks: null, contextNote: "Both definitions: 9; one: 6; partial definition of energy: 3.", group: {"claimMax":2,"perOption":6,"options":["(i) energy due to position/ energy due to state / mgh","(ii) energy due to motion / ½mv²"],"perOptionSteps":[6,3]} },
+    { id: "r1", kind: "criterion", verbatim: "(i) energy due to position/ energy due to state / mgh\n(ii) energy due to motion / ½mv²", marks: 9, contextNote: "Both definitions: 9; one: 6; partial definition of energy: 3.", permittedMarks: [0,3,6,9] },
     ],
   } as SecCard,
   {
@@ -22952,7 +22908,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the difference in height between point A and point B.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r1", kind: "point", verbatim: "75 (m)", marks: 5, contextNote: "The scheme prices this “5 or 3”: partial answer e.g. one relevant step (3). " },
+    { id: "r1", kind: "criterion", verbatim: "75 (m)", marks: 5, contextNote: "The scheme prices this “5 or 3”: partial answer e.g. one relevant step (3). ", permittedMarks: [0,3,5] },
     ],
     figure: {
           "candId": "physics-2015-ol-q6-track",
@@ -22974,7 +22930,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the change in the potential energy of the car between A and B.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "624750 (J) // answer consistent with part (i)", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. mgh / any valid equation (3). " },
+    { id: "r1", kind: "criterion", verbatim: "624750 (J) // answer consistent with part (i)", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. mgh / any valid equation (3). ", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2015-ol-q6-track",
@@ -23062,7 +23018,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the average force required to bring the car to a stop.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "F = 6576 (N)", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. correct equation /F = ma (3). " },
+    { id: "r1", kind: "criterion", verbatim: "F = 6576 (N)", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. correct equation /F = ma (3). ", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2015-ol-q6-track",
@@ -23083,7 +23039,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain the term resonance.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "transfer of energy between objects of similar natural frequency", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. example (3). " },
+    { id: "r1", kind: "criterion", verbatim: "transfer of energy between objects of similar natural frequency", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. example (3). ", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -23166,7 +23122,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is meant by the frequency of a wave?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "number (of waves) per second", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). " },
+    { id: "r1", kind: "criterion", verbatim: "number (of waves) per second", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -23192,7 +23148,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is meant by the term natural frequency of an object?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "frequency at which it tends to vibrate (if free to do so) // frequency at which resonance occurs", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. reference to resonance (3). " },
+    { id: "r1", kind: "criterion", verbatim: "frequency at which it tends to vibrate (if free to do so) // frequency at which resonance occurs", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. reference to resonance (3). ", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -23228,7 +23184,7 @@ export const CARDS: SecCard[] = [
     questionText: "Define capacitance",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "charge per volt", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). " },
+    { id: "r1", kind: "criterion", verbatim: "charge per volt", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -23255,7 +23211,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is observed when the switch is closed?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "bulb lights // bulb goes on and off", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. bulb goes out (3). " },
+    { id: "r1", kind: "criterion", verbatim: "bulb lights // bulb goes on and off", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. bulb goes out (3). ", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2015-ol-q8-circuit",
@@ -23277,7 +23233,7 @@ export const CARDS: SecCard[] = [
     questionText: "What would be observed if a 12 V d.c. supply were used instead of the a.c. supply?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "bulb would not light", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. bulb flashes (3). " },
+    { id: "r1", kind: "criterion", verbatim: "bulb would not light", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. bulb flashes (3). ", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2015-ol-q8-circuit",
@@ -23299,7 +23255,7 @@ export const CARDS: SecCard[] = [
     questionText: "What do these observations tell us about capacitors?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "capacitors allow a.c. to flow but not d.c. // capacitors store charge", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). " },
+    { id: "r1", kind: "criterion", verbatim: "capacitors allow a.c. to flow but not d.c. // capacitors store charge", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2015-ol-q8-circuit",
@@ -23369,7 +23325,7 @@ export const CARDS: SecCard[] = [
     questionText: "The photographs show a radio and a camera flash. Each of these devices makes use of a property of capacitors. Name the property used in each case.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "radio: tuning // smoothing", marks: 4, contextNote: "The scheme prices this “4 or 2”: partial answer (2). " },
+    { id: "r1", kind: "criterion", verbatim: "radio: tuning // smoothing", marks: 4, contextNote: "The scheme prices this “4 or 2”: partial answer (2). ", permittedMarks: [0,2,4] },
     ],
     figure: {
           "candId": "physics-2015-ol-q8-devices",
@@ -23390,7 +23346,7 @@ export const CARDS: SecCard[] = [
     questionText: "The photographs show a radio and a camera flash. Each of these devices makes use of a property of capacitors. Name the property used in each case.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "camera flash: storage of energy", marks: 4, contextNote: "The scheme prices this “4 or 2”: partial answer (2). " },
+    { id: "r1", kind: "criterion", verbatim: "camera flash: storage of energy", marks: 4, contextNote: "The scheme prices this “4 or 2”: partial answer (2). ", permittedMarks: [0,2,4] },
     ],
     figure: {
           "candId": "physics-2015-ol-q8-devices",
@@ -23411,7 +23367,7 @@ export const CARDS: SecCard[] = [
     questionText: "Distinguish between heat and temperature.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "heat is a form of energy / heat is measured in joules / temperature is a measure of hotness / temperature is measured in °C /K", marks: null, contextNote: "Both lines: 9; one correct or definitions reversed: 6; partial: 3.", group: {"claimMax":2,"perOption":6,"options":["heat is a form of energy / heat is measured in joules","temperature is a measure of hotness / temperature is measured in °C /K"],"perOptionSteps":[6,3]} },
+    { id: "r1", kind: "criterion", verbatim: "heat is a form of energy / heat is measured in joules\ntemperature is a measure of hotness / temperature is measured in °C /K", marks: 9, contextNote: "Both lines: 9; one correct or definitions reversed: 6; partial: 3.", permittedMarks: [0,3,6,9] },
     ],
   } as SecCard,
   {
@@ -23456,7 +23412,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the energy supplied by the element per second?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "800 ( J s⁻¹)", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. any valid equation (3). " },
+    { id: "r1", kind: "criterion", verbatim: "800 ( J s⁻¹)", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. any valid equation (3). ", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2015-ol-q9-kettle",
@@ -23509,7 +23465,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why are handles of kettles often made of plastic?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "plastic is a good insulator of heat // prevent burning", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). " },
+    { id: "r1", kind: "criterion", verbatim: "plastic is a good insulator of heat // prevent burning", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2015-ol-q9-kettle",
@@ -23531,7 +23487,7 @@ export const CARDS: SecCard[] = [
     questionText: "How is the heat transferred throughout the liquid in the kettle?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "convection", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. conduction // radiation (3). " },
+    { id: "r1", kind: "criterion", verbatim: "convection", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. conduction // radiation (3). ", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2015-ol-q9-kettle",
@@ -23553,7 +23509,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why is the heating element of a kettle made of metal?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "good conductor (of heat / electricity)", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). " },
+    { id: "r1", kind: "criterion", verbatim: "good conductor (of heat / electricity)", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2015-ol-q9-kettle",
@@ -23575,7 +23531,7 @@ export const CARDS: SecCard[] = [
     questionText: "The heat source for a kettle is placed at the bottom. Suggest why this is the case.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r1", kind: "point", verbatim: "hot water rises (because it is less dense than cold water) / convection", marks: 5, contextNote: "The scheme prices this “5 or 3”: partial answer (3). " },
+    { id: "r1", kind: "criterion", verbatim: "hot water rises (because it is less dense than cold water) / convection", marks: 5, contextNote: "The scheme prices this “5 or 3”: partial answer (3). ", permittedMarks: [0,3,5] },
     ],
     figure: {
           "candId": "physics-2015-ol-q9-kettle",
@@ -23597,7 +23553,7 @@ export const CARDS: SecCard[] = [
     questionText: "What are X-rays?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "electromagnetic rays/waves (of high energy/frequency)", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). " },
+    { id: "r1", kind: "criterion", verbatim: "electromagnetic rays/waves (of high energy/frequency)", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2015-ol-q10-tube",
@@ -23647,7 +23603,7 @@ export const CARDS: SecCard[] = [
     questionText: "What process occurs at the cathode?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "thermionic emission // emission of electrons", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). " },
+    { id: "r1", kind: "criterion", verbatim: "thermionic emission // emission of electrons", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2015-ol-q10-tube",
@@ -23672,7 +23628,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name a substance commonly used as the target.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "tungsten / any suitable metal", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. metal (3). " },
+    { id: "r1", kind: "criterion", verbatim: "tungsten / any suitable metal", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. metal (3). ", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2015-ol-q10-tube",
@@ -23697,7 +23653,7 @@ export const CARDS: SecCard[] = [
     questionText: "State the function of the part marked A.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "shielding / protection", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. housing / lead (3). " },
+    { id: "r1", kind: "criterion", verbatim: "shielding / protection", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. housing / lead (3). ", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2015-ol-q10-tube",
@@ -23722,7 +23678,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one use of X-rays.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r1", kind: "point", verbatim: "specific medical/ industrial use e.g. check for broken bones, etc.", marks: 5, contextNote: "The scheme prices this “5 or 3”: partial answer e.g. property // general use such as medicine (3). " },
+    { id: "r1", kind: "criterion", verbatim: "specific medical/ industrial use e.g. check for broken bones, etc.", marks: 5, contextNote: "The scheme prices this “5 or 3”: partial answer e.g. property // general use such as medicine (3). ", permittedMarks: [0,3,5] },
     ],
     figure: {
           "candId": "physics-2015-ol-q10-tube",
@@ -23764,7 +23720,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why is a vacuum needed in both the X-ray tube and the cathode ray tube?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "so the electrons do not hit gas particles / electrons are not stopped", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). " },
+    { id: "r1", kind: "criterion", verbatim: "so the electrons do not hit gas particles / electrons are not stopped", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2015-ol-q10-tube",
@@ -23803,7 +23759,7 @@ export const CARDS: SecCard[] = [
     questionText: "What are alpha-particles?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "positively charged helium ions // two protons and two neutrons", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer e.g. property of alpha particles (4). " },
+    { id: "r1", kind: "criterion", verbatim: "positively charged helium ions // two protons and two neutrons", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer e.g. property of alpha particles (4). ", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2015-ol-q11-passage",
@@ -23825,7 +23781,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name a source of alpha-particles.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "radium bromide, uranium, thorium, actinium, radium, etc.", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer e.g. other named radioactive substance (4). " },
+    { id: "r1", kind: "criterion", verbatim: "radium bromide, uranium, thorium, actinium, radium, etc.", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer e.g. other named radioactive substance (4). ", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2015-ol-q11-passage",
@@ -23847,7 +23803,7 @@ export const CARDS: SecCard[] = [
     questionText: "What material was used as the target in the experiment?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "gold", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer e.g. named metal (4). " },
+    { id: "r1", kind: "criterion", verbatim: "gold", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer e.g. named metal (4). ", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2015-ol-q11-passage",
@@ -23869,7 +23825,7 @@ export const CARDS: SecCard[] = [
     questionText: "How did Geiger and Marsden detect the alpha-particles?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "flashes of light / scintillations", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer e.g. charge detector (4). " },
+    { id: "r1", kind: "criterion", verbatim: "flashes of light / scintillations", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer e.g. charge detector (4). ", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2015-ol-q11-passage",
@@ -23891,7 +23847,7 @@ export const CARDS: SecCard[] = [
     questionText: "What was the surprising result they observed?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "some alpha-particles were bouncing back", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer (4). " },
+    { id: "r1", kind: "criterion", verbatim: "some alpha-particles were bouncing back", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer (4). ", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2015-ol-q11-passage",
@@ -23913,7 +23869,7 @@ export const CARDS: SecCard[] = [
     questionText: "What force caused the deflection of the alpha-particles?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "electric // magnetic", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer (4).  The force in this gold-foil experiment is electric repulsion between the positive alpha particle and the nucleus. The 2015 scheme also prints magnetic as an accepted alternative; that is retained here as a historical marking allowance." },
+    { id: "r1", kind: "criterion", verbatim: "electric // magnetic", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer (4).  The force in this gold-foil experiment is electric repulsion between the positive alpha particle and the nucleus. The 2015 scheme also prints magnetic as an accepted alternative; that is retained here as a historical marking allowance.", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2015-ol-q11-passage",
@@ -23935,7 +23891,7 @@ export const CARDS: SecCard[] = [
     questionText: "For what invention is Hans Geiger most famous?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "Geiger-Muller tube /G-M tube /Geiger counter", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer (4). " },
+    { id: "r1", kind: "criterion", verbatim: "Geiger-Muller tube /G-M tube /Geiger counter", marks: 7, contextNote: "The scheme prices this “7 or 4”: partial answer (4). ", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2015-ol-q11-passage",
@@ -23994,7 +23950,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the name given to the turning effect of a force?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "moment//torque", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. reference to perpendicular distance (3). " },
+    { id: "r1", kind: "criterion", verbatim: "moment//torque", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. reference to perpendicular distance (3). ", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -24008,7 +23964,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the name given to a pair of equal but opposite forces?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "couple", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). " },
+    { id: "r1", kind: "criterion", verbatim: "couple", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -24035,7 +23991,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is meant by dispersion of light?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "separation of light into different colours/frequencies/wavelengths", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). " },
+    { id: "r1", kind: "criterion", verbatim: "separation of light into different colours/frequencies/wavelengths", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -24048,7 +24004,7 @@ export const CARDS: SecCard[] = [
     questionText: "What does dispersion of light indicate about the nature of white light?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "it is made of different colours/frequencies/wavelengths // spectrum", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. wave nature (3). " },
+    { id: "r1", kind: "criterion", verbatim: "it is made of different colours/frequencies/wavelengths // spectrum", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. wave nature (3). ", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -24089,7 +24045,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain why this is so.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "all other coloured lights can be made from combinations of these lights // these are the three primary colours", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3) A diagram may merit full marks." },
+    { id: "r1", kind: "criterion", verbatim: "all other coloured lights can be made from combinations of these lights // these are the three primary colours", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3) A diagram may merit full marks.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2015-ol-q12-stage",
@@ -24110,7 +24066,7 @@ export const CARDS: SecCard[] = [
     questionText: "Define resistance",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "R= V/I", marks: 6, contextNote: "The scheme adds “when temperature is constant”; any relevant equation is allowed 3 marks." },
+    { id: "r1", kind: "criterion", verbatim: "R= V/I", marks: 6, contextNote: "The scheme adds “when temperature is constant”; any relevant equation is allowed 3 marks.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2015-ol-q12-resistance-solution",
@@ -24175,7 +24131,7 @@ export const CARDS: SecCard[] = [
     questionText: "Copy the diagram into your answer book and draw the magnetic field in and around the solenoid.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "correct shape of field", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). " },
+    { id: "r1", kind: "criterion", verbatim: "correct shape of field", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer (3). ", permittedMarks: [0,3,6] },
     ],
     questionFigure: {
           "candId": "physics-2015-ol-q12-field-question",
@@ -24205,7 +24161,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain the term electromagnetic induction.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "voltage/emf/current induced due to changing magnetic flux/field", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. voltage created (3). " },
+    { id: "r1", kind: "criterion", verbatim: "voltage/emf/current induced due to changing magnetic flux/field", marks: 6, contextNote: "The scheme prices this “6 or 3”: partial answer e.g. voltage created (3). ", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -24235,7 +24191,7 @@ export const CARDS: SecCard[] = [
     questionText: "How did the student measure the upward forces?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "newton balance", marks: 4, contextNote: "A partial answer such as “balance” earns 2 marks." },
+    { id: "r1", kind: "criterion", verbatim: "newton balance", marks: 4, contextNote: "partial answer e.g. balance, written on weights (2)", permittedMarks: [0,2,4] },
     ],
     figure: {
           "candId": "physics-2014-ol-q1-forces",
@@ -24289,7 +24245,7 @@ export const CARDS: SecCard[] = [
     questionText: "Find the total upward force acting on the metre stick.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "( 9 + 12.5 = ) 21.5 (N)", marks: 6, contextNote: "Partial answer: 3 marks." },
+    { id: "r1", kind: "criterion", verbatim: "( 9 + 12.5 = ) 21.5 (N)", marks: 6, contextNote: "Partial answer: 3 marks.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2014-ol-q1-forces",
@@ -24311,7 +24267,7 @@ export const CARDS: SecCard[] = [
     questionText: "Find the total downward force acting on the metre stick.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(5 + 15 + 1.5 =) 21.5 (N)", marks: 6, contextNote: "Partial answer, such as omitting the metre stick’s weight: 3 marks." },
+    { id: "r1", kind: "criterion", verbatim: "(5 + 15 + 1.5 =) 21.5 (N)", marks: 6, contextNote: "partial answer e.g. 5 + 15 (3)", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2014-ol-q1-forces",
@@ -24355,7 +24311,7 @@ export const CARDS: SecCard[] = [
     questionText: "Find the sum of the anticlockwise moments of the upward forces about the 0 mark.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "((9)(0.2) + (12.5)(0.9) = 1.8 + 11.25 =) 13.05 (N m)", marks: 6, contextNote: "Partial answer such as one correct moment or F × d: 3 marks." },
+    { id: "r1", kind: "criterion", verbatim: "((9)(0.2) + (12.5)(0.9) = 1.8 + 11.25 =) 13.05 (N m)", marks: 6, contextNote: "partial answer e.g. one moment correct, F× d, recognises the forces involved (3)", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2014-ol-q1-forces",
@@ -24377,7 +24333,7 @@ export const CARDS: SecCard[] = [
     questionText: "Find the sum of the clockwise moments of the downward forces about the 0 mark.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "((5)(0.36) + (1.5)(0.5) + (0.7)(15) = 1.8 + 0.75 + 10.5 =) 13.05 (N m )", marks: 6, contextNote: "Read the 5 N force at the 36 cm tick on the original scale. Partial answer: 3 marks." },
+    { id: "r1", kind: "criterion", verbatim: "((5)(0.36) + (1.5)(0.5) + (0.7)(15) = 1.8 + 0.75 + 10.5 =) 13.05 (N m )", marks: 6, contextNote: "Read the 5 N force at the 36 cm tick on the original scale. partial answer e.g. one moment correct, F× d, recognises the forces involved (3)", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2014-ol-q1-forces",
@@ -24421,10 +24377,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a labelled diagram of the apparatus used in this experiment.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "point", verbatim: "calorimeter (with water)", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "thermometer // temperature sensor", marks: 3 },
-    { id: "r3", kind: "point", verbatim: "ice", marks: 3 },
-    { id: "r4", kind: "point", verbatim: "other detail e.g. insulation/(electronic) balance/stirrer, etc.", marks: 3, contextNote: "Deduct one mark if no labels. An incorrect experiment is capped at 9 marks." },
+    { id: "r1", kind: "criterion", verbatim: "calorimeter (with water) (3)\nthermometer // temperature sensor (3)\nice (3)\nother detail e.g. insulation/(electronic) balance/stirrer, etc. (3)", marks: 12, contextNote: "Deduct one mark if no labels. An incorrect experiment is capped at 9 marks.", permittedMarks: [0,2,3,5,6,8,9,11,12] },
     ],
   } as SecCard,
   {
@@ -24438,7 +24391,7 @@ export const CARDS: SecCard[] = [
     questionText: "What measurements would the student have taken for this experiment?",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "mass of empty calorimeter / mass of calorimeter and water // mass of water / mass of calorimeter with water and ice // mass of (dried) ice / initial temperature of water / final temperature of water (and melted ice) // temperature difference", marks: null, contextNote: "Any three measurement lines; 6+3+3. Measurements may be inferred from the diagram. General reference to masses and temperatures earns 6; partial answer earns 3.", group: {"claimMax":3,"perOption":3,"options":["mass of empty calorimeter","mass of calorimeter and water // mass of water","mass of calorimeter with water and ice // mass of (dried) ice","initial temperature of water","final temperature of water (and melted ice) // temperature difference"],"perOptionSteps":[6,3,3]} },
+    { id: "r1", kind: "criterion", verbatim: "mass of empty calorimeter / mass of calorimeter and water // mass of water / mass of calorimeter with water and ice // mass of (dried) ice / initial temperature of water / final temperature of water (and melted ice) // temperature difference", marks: 12, contextNote: "Any three measurement lines; 6+3+3. Measurements may be inferred from the diagram. General reference to masses and temperatures earns 6; partial answer earns 3.", permittedMarks: [0,3,6,9,12] },
     ],
   } as SecCard,
   {
@@ -24452,7 +24405,7 @@ export const CARDS: SecCard[] = [
     questionText: "How was the ice crushed?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "any valid method e.g. (place in a plastic bag/towel and hit) with a hammer // blended", marks: 4, contextNote: "A diagram may merit full marks; partial answer earns 2." },
+    { id: "r1", kind: "criterion", verbatim: "any valid method e.g. (place in a plastic bag/towel and hit) with a hammer // blended", marks: 4, contextNote: "A diagram may merit full marks; partial answer earns 2.", permittedMarks: [0,2,4] },
     ],
   } as SecCard,
   {
@@ -24466,7 +24419,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why was the ice crushed?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "crushed ice melts faster // reference to larger surface area // to ensure all the ice is 0 °C", marks: 6, contextNote: "Partial answer such as less heat loss: 3 marks." },
+    { id: "r1", kind: "criterion", verbatim: "crushed ice melts faster // reference to larger surface area // to ensure all the ice is 0 °C", marks: 6, contextNote: "partial answer e.g. more accurate, less heat loss (3)", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -24480,7 +24433,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why was the experiment repeated?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "increase accuracy // to get average", marks: 6, contextNote: "Partial answer: 3 marks." },
+    { id: "r1", kind: "criterion", verbatim: "increase accuracy // to get average", marks: 6, contextNote: "Partial answer: 3 marks.", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -24494,11 +24447,8 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a labelled diagram of the apparatus used in the experiment.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "point", verbatim: "sonometer and string", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "tuning fork(s)", marks: 3, route: "tuning-fork" },
-    { id: "r3", kind: "point", verbatim: "bridge(s) and metre stick / detail", marks: 3, contextNote: "Use the apparatus for the same method. Deduct one mark for no labels.", route: "tuning-fork" },
-    { id: "r4", kind: "point", verbatim: "signal generator", marks: 3, route: "signal-generator" },
-    { id: "r5", kind: "point", verbatim: "bridges and magnet / detail", marks: 3, contextNote: "Use the apparatus for the same method. Deduct one mark for no labels.", route: "signal-generator" },
+    { id: "r2", kind: "criterion", verbatim: "sonometer and string", marks: 9, contextNote: "(3)\ntuning fork(s) (3)\nbridge(s) and metre stick / detail (3)\nUse the apparatus for the same method. Deduct one mark for no labels.", permittedMarks: [0,2,3,5,6,8,9], route: "tuning-fork" },
+    { id: "r4", kind: "criterion", verbatim: "sonometer and string", marks: 9, contextNote: "(3)\nsignal generator (3)\nbridges and magnet / detail (3)\nUse the apparatus for the same method. Deduct one mark for no labels.", permittedMarks: [0,2,3,5,6,8,9], route: "signal-generator" },
     ],
     figure: {
           "candId": "physics-2014-ol-q3-data",
@@ -24520,7 +24470,7 @@ export const CARDS: SecCard[] = [
     questionText: "Indicate on your diagram the length of the string that was measured.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "distance between bridges indicated", marks: 6, contextNote: "Partial answer: 3 marks." },
+    { id: "r1", kind: "criterion", verbatim: "distance between bridges indicated", marks: 6, contextNote: "Partial answer: 3 marks.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2014-ol-q3-data",
@@ -24564,7 +24514,7 @@ export const CARDS: SecCard[] = [
     questionText: "How was the frequency determined?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "read off the tuning fork // read off the signal generator", marks: 6, contextNote: "Use the frequency source for your chosen method. Partial answer: 3 marks." },
+    { id: "r1", kind: "criterion", verbatim: "read off the tuning fork // read off the signal generator", marks: 6, contextNote: "Use the frequency source for your chosen method. Partial answer: 3 marks.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2014-ol-q3-data",
@@ -24586,7 +24536,7 @@ export const CARDS: SecCard[] = [
     questionText: "Copy and complete the table into your answer book. Draw a graph on graph paper of f on the X-axis against 1/l on the Y-axis. What conclusion can be drawn from your graph?",
     tariffModel: {"kind":"fixed"}, totalMarks: 16,
     rows: [
-    { id: "r1", kind: "point", verbatim: "1/l (m⁻¹) 1.25 1.41 1.56 1.67 1.89 2.33", marks: 5, contextNote: "Five missing reciprocals, 1 mark each; 1.41 was already supplied. Keep all six data pairs." },
+    { id: "r1", kind: "criterion", verbatim: "1/l (m⁻¹) 1.25 1.41 1.56 1.67 1.89 2.33", marks: 5, contextNote: "Five missing reciprocals, 1 mark each; 1.41 was already supplied. Keep all six data pairs.", permittedMarks: [0,1,2,3,4,5] },
     { id: "r2", kind: "criterion", verbatim: "labelled axes – names/ symbol / unit acceptable", marks: 3, contextNote: "The scheme prints this marking criterion rather than a worked answer." },
     { id: "r3", kind: "criterion", verbatim: "plot five points correctly", marks: 3, contextNote: "The scheme prints this marking criterion rather than a worked answer." },
     { id: "r4", kind: "criterion", verbatim: "straight line graph", marks: 3, contextNote: "Without graph paper, or with f on the Y-axis, the graph is capped at 6 marks." },
@@ -24621,7 +24571,7 @@ export const CARDS: SecCard[] = [
     questionText: "How was the voltage changed in this experiment?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "using the potential divider // by varying the resistance/the battery/power supply", marks: 6, contextNote: "Partial answer: 3 marks." },
+    { id: "r1", kind: "criterion", verbatim: "using the potential divider // by varying the resistance/the battery/power supply", marks: 6, contextNote: "Partial answer: 3 marks.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2014-ol-q4-circuit-graph",
@@ -24643,7 +24593,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the function of part X?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "measure current", marks: 6, contextNote: "Naming the ammeter without its function earns 3 marks." },
+    { id: "r1", kind: "criterion", verbatim: "measure current", marks: 6, contextNote: "Naming the ammeter without its function earns 3 marks.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2014-ol-q4-circuit-graph",
@@ -24668,7 +24618,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the function of part Y?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "measure voltage", marks: 6, contextNote: "Naming the voltmeter without its function earns 3 marks." },
+    { id: "r1", kind: "criterion", verbatim: "measure voltage", marks: 6, contextNote: "Naming the voltmeter without its function earns 3 marks.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2014-ol-q4-circuit-graph",
@@ -24693,8 +24643,8 @@ export const CARDS: SecCard[] = [
     questionText: "What does the graph tell you about conduction in a diode?",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "point", verbatim: "current varies linearly with voltage until 0.6 V // little current is conducted below 0.6 V, etc", marks: 6, contextNote: "The plotted curve shows very little current below 0.6 V; the source accepts that description. Partial description earns 3." },
-    { id: "r2", kind: "point", verbatim: "after 0.6 V the current increases (rapidly) with voltage, etc", marks: 6, contextNote: "Partial description earns 3. An incomplete description of the whole graph may earn 9." },
+    { id: "r1", kind: "criterion", verbatim: "current varies linearly with voltage until 0.6 V // little current is conducted below 0.6 V, etc", marks: 6, contextNote: "The plotted curve shows very little current below 0.6 V; the source accepts that description. Partial description earns 3.", permittedMarks: [0,3,6] },
+    { id: "r2", kind: "criterion", verbatim: "after 0.6 V the current increases (rapidly) with voltage, etc", marks: 6, contextNote: "Partial description earns 3. An incomplete description of the whole graph may earn 9.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2014-ol-q4-circuit-graph",
@@ -24716,7 +24666,7 @@ export const CARDS: SecCard[] = [
     questionText: "How would a student connect the diode in reverse bias?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "switch the polarity of battery / diode", marks: 6, contextNote: "Partial answer: 3 marks." },
+    { id: "r1", kind: "criterion", verbatim: "switch the polarity of battery / diode", marks: 6, contextNote: "Partial answer: 3 marks.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2014-ol-q4-circuit-graph",
@@ -24738,7 +24688,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the function of the 330 Ω resistor?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "protection / limit the current", marks: 4, contextNote: "Partial answer: 2 marks." },
+    { id: "r1", kind: "criterion", verbatim: "protection / limit the current", marks: 4, contextNote: "Partial answer: 2 marks.", permittedMarks: [0,2,4] },
     ],
     figure: {
           "candId": "physics-2014-ol-q4-circuit-graph",
@@ -24840,7 +24790,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is meant by the U-value of a material?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "measure of the heat flow through 1 m² of material each second (perpendicular to the direction of flow) when a temperature difference of one degree exists between the two sides", marks: 7, contextNote: "Partial answer: 4 marks." },
+    { id: "r1", kind: "criterion", verbatim: "measure of the heat flow through 1 m² of material each second (perpendicular to the direction of flow) when a temperature difference of one degree exists between the two sides", marks: 7, contextNote: "Partial answer: 4 marks.", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -24959,7 +24909,7 @@ export const CARDS: SecCard[] = [
     questionText: "Use the equation below, which is from page 56 of the Formulae and Tables booklet, to calculate, to one decimal place, the acceleration due to gravity on Mars. The radius of Mars is 3.4 × 10⁶ m and the mass of Mars is 6.4 × 10²³ kg.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(g= GM/d² = ((6.67 ×10⁻¹¹)(6.4 ×10²³))/(3.4 ×10⁶)² =)3.7 (ms⁻²)", marks: 10, contextNote: "One error earns 7; a correct constant or substitution earns 4. Answer to one decimal place." },
+    { id: "r1", kind: "criterion", verbatim: "(g= GM/d² = ((6.67 ×10⁻¹¹)(6.4 ×10²³))/(3.4 ×10⁶)² =)3.7 (ms⁻²)", marks: 10, contextNote: "One error earns 7; a correct constant or substitution earns 4. Answer to one decimal place.", permittedMarks: [0,4,7,10] },
     ],
     questionFigure: {
           "candId": "physics-2014-ol-q6-gravity-question",
@@ -24990,7 +24940,7 @@ export const CARDS: SecCard[] = [
     questionText: "Give a reason for this.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "weighs less on Mars // gravity is less on Mars // the mass of Mars is smaller than mass of Earth", marks: 6, contextNote: "Partial answer: 3 marks." },
+    { id: "r1", kind: "criterion", verbatim: "weighs less on Mars // gravity is less on Mars // the mass of Mars is smaller than mass of Earth", marks: 6, contextNote: "partial answer e.g. Mars is smaller, less friction (3)", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2014-ol-q6-rover",
@@ -25012,7 +24962,7 @@ export const CARDS: SecCard[] = [
     questionText: "Find the weight of Curiosity on Earth",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "W = mg = (899)(9.8) = 8.8 × 10³ (N)", marks: 6, contextNote: "Partial answer: 3 marks." },
+    { id: "r1", kind: "criterion", verbatim: "W = mg = (899)(9.8) = 8.8 × 10³ (N)", marks: 6, contextNote: "Partial answer: 3 marks.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2014-ol-q6-rover",
@@ -25034,7 +24984,7 @@ export const CARDS: SecCard[] = [
     questionText: "Find the mass of Curiosity on Mars",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "899 (kg) // the same as on Earth", marks: 6, contextNote: "Partial answer: 3 marks." },
+    { id: "r1", kind: "criterion", verbatim: "899 (kg) // the same as on Earth", marks: 6, contextNote: "Partial answer: 3 marks.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2014-ol-q6-rover",
@@ -25056,7 +25006,7 @@ export const CARDS: SecCard[] = [
     questionText: "Find the weight of Curiosity on Mars.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "W = mg = (899)(3.7) = 3.3 × 10³ (N)", marks: 4, contextNote: "The scheme accepts a value consistent with your calculated Martian g or mass. Partial answer: 2 marks." },
+    { id: "r1", kind: "criterion", verbatim: "W = mg = (899)(3.7) = 3.3 × 10³ (N)", marks: 4, contextNote: "The scheme accepts a value consistent with your calculated Martian g or mass. Partial answer: 2 marks.", permittedMarks: [0,2,4] },
     ],
     figure: {
           "candId": "physics-2014-ol-q6-gravity-question",
@@ -25078,7 +25028,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name one other part of the electromagnetic spectrum.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "microwaves / infra-red / visible light / ultra-violet / X-rays / gamma rays", marks: null, contextNote: "One part other than radio waves. Partial answer: 3 marks.", group: {"claimMax":1,"perOption":6,"options":["microwaves","infra-red","visible light","ultra-violet","X-rays","gamma rays"]} },
+    { id: "r1", kind: "criterion", verbatim: "microwaves / infra-red / visible light / ultra-violet / X-rays / gamma rays", marks: 6, contextNote: "One part other than radio waves.\npartial answer e.g. phone waves (3)", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -25092,7 +25042,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is heat?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(a form of) energy / mcΔθ /ml", marks: 6, contextNote: "Partial answer: 3 marks." },
+    { id: "r1", kind: "criterion", verbatim: "(a form of) energy / mcΔθ /ml", marks: 6, contextNote: "partial answer e.g. it is measured in joules (3)", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2014-ol-q7-thermometer",
@@ -25114,7 +25064,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is meant by temperature?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "degree of hotness // measurement of hotness/coldness", marks: 6, contextNote: "Partial answer: 3 marks." },
+    { id: "r1", kind: "criterion", verbatim: "degree of hotness // measurement of hotness/coldness", marks: 6, contextNote: "partial answer e.g. it is measured in °C (3)", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2014-ol-q7-thermometer",
@@ -25136,7 +25086,7 @@ export const CARDS: SecCard[] = [
     questionText: "Give an example of a thermometric property.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "length (of a liquid column), resistance (of a thermistor / conductor), emf / voltage (generated by a thermocouple), colour (of certain crystals), volume (of a gas at constant pressure), pressure (of a constant volume of gas), etc", marks: 6, contextNote: "Give one of these properties. A definition alone earns 3 marks." },
+    { id: "r1", kind: "criterion", verbatim: "length (of a liquid column), resistance (of a thermistor / conductor), emf / voltage (generated by a thermocouple), colour (of certain crystals), volume (of a gas at constant pressure), pressure (of a constant volume of gas), etc", marks: 6, contextNote: "Give one of these properties. A definition alone earns 3 marks.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2014-ol-q7-thermometer",
@@ -25158,7 +25108,7 @@ export const CARDS: SecCard[] = [
     questionText: "The SI unit of temperature is the kelvin. Give another temperature scale.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "Celsius /°C // Fahrenheit /°F", marks: 6, contextNote: "Partial answer: 3 marks." },
+    { id: "r1", kind: "criterion", verbatim: "Celsius /°C // Fahrenheit /°F", marks: 6, contextNote: "partial answer e.g. degrees (3)", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2014-ol-q7-thermometer",
@@ -25180,7 +25130,7 @@ export const CARDS: SecCard[] = [
     questionText: "Express 310 K in the units of the scale you have named in part (iv).",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "310 – 273 = 37± 0.2 (°C)", marks: 6, contextNote: "The scheme illustrates Celsius. If you chose Fahrenheit, 310 K is 98.33 °F (about 98.6 °F using 273 in the Celsius conversion). Partial answer: 3 marks." },
+    { id: "r1", kind: "criterion", verbatim: "310 – 273 = 37± 0.2 (°C)", marks: 6, contextNote: "The scheme illustrates Celsius. If you chose Fahrenheit, 310 K is 98.33 °F (about 98.6 °F using 273 in the Celsius conversion). partial answer e.g. refers to 273 (3)", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2014-ol-q7-thermometer",
@@ -25202,7 +25152,7 @@ export const CARDS: SecCard[] = [
     questionText: "How is heat transferred in metals?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "conduction // vibrating atoms (transfer energy)", marks: 6, contextNote: "Partial answer: 3 marks." },
+    { id: "r1", kind: "criterion", verbatim: "conduction // vibrating atoms (transfer energy)", marks: 6, contextNote: "Partial answer: 3 marks.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2014-ol-q7-metals",
@@ -25247,7 +25197,7 @@ export const CARDS: SecCard[] = [
     questionText: "How can this experiment be used to find out which of the metals is best at allowing heat transfer?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(heat under the centre) the piece of wood which falls first indicates the best conductor", marks: 6, contextNote: "Partial answer: 3 marks." },
+    { id: "r1", kind: "criterion", verbatim: "(heat under the centre) the piece of wood which falls first indicates the best conductor", marks: 6, contextNote: "partial answer e.g. incomplete answer (3)", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2014-ol-q7-metals",
@@ -25269,7 +25219,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one way to make sure that this is a fair test.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "ensure that there is only one (independent) variable // heat in the centre /ensure there is an equal amount of heat for each metal // ensure that the metal strips are the same length // ensure to have the same amount of wax, etc", marks: 6, contextNote: "One valid control; partial answer: 3 marks." },
+    { id: "r1", kind: "criterion", verbatim: "ensure that there is only one (independent) variable // heat in the centre /ensure there is an equal amount of heat for each metal // ensure that the metal strips are the same length // ensure to have the same amount of wax, etc", marks: 6, contextNote: "One valid control; partial answer e.g. repeat (3)", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2014-ol-q7-metals",
@@ -25306,7 +25256,7 @@ export const CARDS: SecCard[] = [
     questionText: "State the laws of reflection of light.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "the incident ray, (the normal) and the reflected ray are all in the same plane / the angle of incidence is equal to the angle of reflection // i = r", marks: null, contextNote: "Both laws: 9 marks. Either correct law alone: 6. Partial answer: 3.", group: {"claimMax":2,"perOption":3,"options":["the incident ray, (the normal) and the reflected ray are all in the same plane","the angle of incidence is equal to the angle of reflection // i = r"],"perOptionSteps":[6,3]} },
+    { id: "r1", kind: "criterion", verbatim: "the incident ray, (the normal) and the reflected ray are all in the same plane\nthe angle of incidence is equal to the angle of reflection // i = r", marks: 9, contextNote: "Both laws (6 + 3)\npartial answer e.g. they are all in the same plane (3)", permittedMarks: [0,3,6,9] },
     ],
   } as SecCard,
   {
@@ -25320,7 +25270,7 @@ export const CARDS: SecCard[] = [
     questionText: "Give an application of reflection of light.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "mirror images / optic fibres / binoculars / endoscope / specific toys", marks: null, contextNote: "Partial answer: 3 marks.", openList: true, group: {"claimMax":1,"perOption":5,"options":["mirror images","optic fibres","binoculars","endoscope","specific toys"]} },
+    { id: "r1", kind: "criterion", verbatim: "mirror images / optic fibres / binoculars / endoscope / specific toys", marks: 5, contextNote: "partial answer  e.g. toys, etc (3)", permittedMarks: [0,3,5], openList: true },
     ],
   } as SecCard,
   {
@@ -25353,7 +25303,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain what is meant by refraction of light.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "bending of light at the boundary when going from one medium to another", marks: 6, contextNote: "A labelled diagram may earn full marks; partial answer earns 3." },
+    { id: "r1", kind: "criterion", verbatim: "bending of light at the boundary when going from one medium to another", marks: 6, contextNote: "A labelled diagram may earn full marks; partial answer e.g. bending, example (3)", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2014-ol-q8-refraction",
@@ -25375,7 +25325,7 @@ export const CARDS: SecCard[] = [
     questionText: "What special name is given to the angle of incidence, i, when the effect shown in the diagram occurs?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "critical angle / C", marks: 6, contextNote: "Partial answer: 3 marks." },
+    { id: "r1", kind: "criterion", verbatim: "critical angle / C", marks: 6, contextNote: "partial answer e.g. total internal reflection (3)", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2014-ol-q8-refraction",
@@ -25397,7 +25347,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the value of the refractive index of the glass.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "n= 1/(sinC) = 1/(sin38) =1.62", marks: 6, contextNote: "Use degrees. A correct equation or intermediate step earns 3. The scheme deducts one for a radians/gradians-mode result." },
+    { id: "r1", kind: "criterion", verbatim: "n= 1/(sinC) = 1/(sin38) =1.62", marks: 6, contextNote: "Use degrees. A correct equation or intermediate step earns 3. The scheme deducts one for a radians/gradians-mode result.", permittedMarks: [0,3,5,6] },
     ],
     questionFigure: {
           "candId": "physics-2014-ol-q8-index-question",
@@ -25428,7 +25378,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a diagram to show what happens to the ray of light when the angle of incidence is increased to 40°.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "reflection at boundary", marks: 6, contextNote: "At 40°, beyond the 38° critical angle, show total internal reflection. Partial answer: 3 marks." },
+    { id: "r1", kind: "criterion", verbatim: "reflection at boundary", marks: 6, contextNote: "At 40°, beyond the 38° critical angle, show total internal reflection. partial answer e.g. shows refraction (3)", permittedMarks: [0,3,6] },
     ],
     questionFigure: {
           "candId": "physics-2014-ol-q8-reflection-question",
@@ -25474,7 +25424,7 @@ export const CARDS: SecCard[] = [
     questionText: "How does a compass indicate the direction of a magnetic field?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(experiences a force in a magnetic field and) points in the direction of the field lines", marks: 6, contextNote: "Partial answer: 3 marks." },
+    { id: "r1", kind: "criterion", verbatim: "(experiences a force in a magnetic field and) points in the direction of the field lines", marks: 6, contextNote: "Partial answer: 3 marks.", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -25513,7 +25463,7 @@ export const CARDS: SecCard[] = [
     questionText: "Sketch the magnetic field around a bar magnet.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "magnet, field lines and correct direction", marks: 6, contextNote: "Partial diagram: 3 marks." },
+    { id: "r1", kind: "criterion", verbatim: "magnet, field lines and correct direction", marks: 6, contextNote: "Partial diagram: 3 marks.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2014-ol-q9-magnet-solution",
@@ -25561,7 +25511,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is observed when the magnet is stationary?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "needle / pointer / galvanometer does not deflect // no current, etc", marks: 6, contextNote: "Partial answer: 3 marks." },
+    { id: "r1", kind: "criterion", verbatim: "needle / pointer / galvanometer does not deflect // no current, etc", marks: 6, contextNote: "Partial answer: 3 marks.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2014-ol-q9-coil",
@@ -25606,7 +25556,7 @@ export const CARDS: SecCard[] = [
     questionText: "How would increasing the speed of movement of the magnet alter the observations?",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r1", kind: "point", verbatim: "greater deflection/ emf // current is greater", marks: 5, contextNote: "Partial answer: 3 marks." },
+    { id: "r1", kind: "criterion", verbatim: "greater deflection/ emf // current is greater", marks: 5, contextNote: "Partial answer: 3 marks.", permittedMarks: [0,3,5] },
     ],
     figure: {
           "candId": "physics-2014-ol-q9-coil",
@@ -25642,7 +25592,7 @@ export const CARDS: SecCard[] = [
     questionText: "What does this experiment indicate about radiation?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "there are three different types // there is positive, negative and neutral radiation", marks: 6, contextNote: "Partial answer: 3 marks." },
+    { id: "r1", kind: "criterion", verbatim: "there are three different types // there is positive, negative and neutral radiation", marks: 6, contextNote: "partial answer e.g. reference to charge (3)", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2014-ol-q10-radiation",
@@ -25752,7 +25702,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name a suitable fuel for nuclear fission.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "(enriched) uranium/ U / plutonium / Pu / thorium / Th", marks: null, contextNote: "Partial answer naming a reactor part: 3 marks.", group: {"claimMax":1,"perOption":6,"options":["(enriched) uranium/ U","plutonium / Pu","thorium / Th"]} },
+    { id: "r1", kind: "criterion", verbatim: "(enriched) uranium/ U / plutonium / Pu / thorium / Th", marks: 6, contextNote: "partial answer e.g. named reactor part such as (boron) steel, graphite (3)", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2014-ol-q10-station",
@@ -25774,7 +25724,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain the role of neutrons in nuclear fission.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "hit nucleus, are absorbed, cause fission / chain reaction", marks: 6, contextNote: "Partial answer: 3 marks." },
+    { id: "r1", kind: "criterion", verbatim: "hit nucleus, are absorbed, cause fission / chain reaction", marks: 6, contextNote: "Partial answer: 3 marks.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2014-ol-q10-station",
@@ -25796,7 +25746,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain how the control rods can control the rate of fission, or stop the reaction completely.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "absorb neutrons // raise to increase // lower to decrease/stop", marks: 6, contextNote: "Partial answer: 3 marks." },
+    { id: "r1", kind: "criterion", verbatim: "absorb neutrons // raise to increase // lower to decrease/stop", marks: 6, contextNote: "partial answer e.g. slow the neutrons, reference to movement (3)", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2014-ol-q10-station",
@@ -25817,7 +25767,7 @@ export const CARDS: SecCard[] = [
     questionText: "Iodine–131 is a product of nuclear fission. The half-life of iodine–131 is 8 days. What fraction of iodine–131 remains after 24 days?",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "r1", kind: "point", verbatim: "⅛", marks: 8, contextNote: "24 ÷ 8 = 3 half-lives; remaining fraction = (1/2)³. A partial answer earns 4 marks." },
+    { id: "r1", kind: "criterion", verbatim: "⅛", marks: 8, contextNote: "24 ÷ 8 = 3 half-lives; remaining fraction = (1/2)³. partial answer e.g. indication of three half lives, 7/8 (4)", permittedMarks: [0,4,8] },
     ],
     figure: {
           "candId": "physics-2014-ol-q10-half-life-solution",
@@ -25840,7 +25790,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain the term evaporation.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "process by which a liquid absorbs heat and changes to a gas", marks: 7, contextNote: "Partial answer: 4 marks." },
+    { id: "r1", kind: "criterion", verbatim: "process by which a liquid absorbs heat and changes to a gas", marks: 7, contextNote: "partial answer e.g. changing from a liquid to a gas, water to steam (4)", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2014-ol-q11-passage",
@@ -25862,7 +25812,7 @@ export const CARDS: SecCard[] = [
     questionText: "What effect does the addition of heat have on the molecules of a liquid?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "they move around faster", marks: 7, contextNote: "Partial answer: 4 marks." },
+    { id: "r1", kind: "criterion", verbatim: "they move around faster", marks: 7, contextNote: "Partial answer: 4 marks.", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2014-ol-q11-passage",
@@ -25884,7 +25834,7 @@ export const CARDS: SecCard[] = [
     questionText: "What happens to the temperature of a gas rising through the atmosphere?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "it drops", marks: 7, contextNote: "Partial answer: 4 marks." },
+    { id: "r1", kind: "criterion", verbatim: "it drops", marks: 7, contextNote: "Partial answer: 4 marks.", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2014-ol-q11-passage",
@@ -25906,7 +25856,7 @@ export const CARDS: SecCard[] = [
     questionText: "What part does gravity play in the water cycle?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "causes the liquid to fall back down to the earth", marks: 7, contextNote: "Partial answer: 4 marks." },
+    { id: "r1", kind: "criterion", verbatim: "causes the liquid to fall back down to the earth", marks: 7, contextNote: "partial answer e.g. incomplete answer (4)", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2014-ol-q11-passage",
@@ -25928,7 +25878,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain the term convection.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "transfer of heat/energy by the movement of atoms/molecules / currents", marks: 7, contextNote: "Partial answer: 4 marks." },
+    { id: "r1", kind: "criterion", verbatim: "transfer of heat/energy by the movement of atoms/molecules / currents", marks: 7, contextNote: "Partial answer: 4 marks.", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2014-ol-q11-passage",
@@ -25950,7 +25900,7 @@ export const CARDS: SecCard[] = [
     questionText: "What helps create the conductive path needed for lightning to occur?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "cloud’s (strong) electric field", marks: 7, contextNote: "Partial answer: 4 marks." },
+    { id: "r1", kind: "criterion", verbatim: "cloud’s (strong) electric field", marks: 7, contextNote: "partial answer e.g. transfer of heat / gas rising (4)", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2014-ol-q11-passage",
@@ -25972,7 +25922,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name an instrument used in the laboratory to study static electricity.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "electroscope / GLE // Van De Graaff generator // capacitor, etc", marks: 7, contextNote: "Partial answer: 4 marks." },
+    { id: "r1", kind: "criterion", verbatim: "electroscope / GLE // Van De Graaff generator // capacitor, etc", marks: 7, contextNote: "partial answer e.g. refers to gold leaf, generator (4)", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2014-ol-q11-passage",
@@ -25994,7 +25944,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why do we see the flash of lightning before we hear the thunder?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "sound travels (much) slower than light", marks: 7, contextNote: "Partial answer: 4 marks." },
+    { id: "r1", kind: "criterion", verbatim: "sound travels (much) slower than light", marks: 7, contextNote: "Partial answer: 4 marks.", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2014-ol-q11-passage",
@@ -26029,7 +25979,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the time it took the bus to reach its top speed",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r1", kind: "point", verbatim: "( t = (v-u)/a = (15 – 0 ) / 0.5 = ) 30 (s)", marks: 5, contextNote: "A valid equation or partial answer earns 3 marks." },
+    { id: "r1", kind: "criterion", verbatim: "( t = (v-u)/a = (15 – 0 ) / 0.5 = ) 30 (s)", marks: 5, contextNote: "A valid equation or partial answer earns 3 marks.", permittedMarks: [0,3,5] },
     ],
     figure: {
           "candId": "physics-2014-ol-q12-bus",
@@ -26051,7 +26001,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the distance it travelled while at its top speed",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r1", kind: "point", verbatim: "( s = vt = (15)(100)= ) 1500 (m)", marks: 5, contextNote: "A valid equation or partial answer earns 3 marks." },
+    { id: "r1", kind: "criterion", verbatim: "( s = vt = (15)(100)= ) 1500 (m)", marks: 5, contextNote: "A valid equation or partial answer earns 3 marks.", permittedMarks: [0,3,5] },
     ],
     figure: {
           "candId": "physics-2014-ol-q12-bus",
@@ -26073,7 +26023,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the acceleration required to bring the bus to a stop.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(a= (v – u ) / t = (0– 15 ) / 20 = ) (–) 0.75 (m s ⁻²)", marks: 5, contextNote: "A valid equation or partial answer earns 3 marks." },
+    { id: "r1", kind: "criterion", verbatim: "(a= (v – u ) / t = (0– 15 ) / 20 = ) (–) 0.75 (m s ⁻²)", marks: 5, contextNote: "A valid equation or partial answer earns 3 marks.", permittedMarks: [0,3,5] },
     ],
     figure: {
           "candId": "physics-2014-ol-q12-bus",
@@ -26095,7 +26045,7 @@ export const CARDS: SecCard[] = [
     questionText: "Sketch a velocity-time graph of the bus journey.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "v increasing, v constant, v decreasing", marks: 7, contextNote: "Show 0–30 s acceleration to 15 m s⁻¹, 30–130 s constant velocity, and 130–150 s deceleration to rest. Partial answer: 4 marks." },
+    { id: "r1", kind: "criterion", verbatim: "v increasing, v constant, v decreasing", marks: 7, contextNote: "Show 0–30 s acceleration to 15 m s⁻¹, 30–130 s constant velocity, and 130–150 s deceleration to rest. Partial answer: 4 marks.", permittedMarks: [0,4,7] },
     ],
     questionFigure: {
           "candId": "physics-2014-ol-q12-bus-graph-question",
@@ -26125,7 +26075,7 @@ export const CARDS: SecCard[] = [
     questionText: "State the unit of pressure.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r1", kind: "point", verbatim: "Pa / N m⁻² / bar", marks: 5, contextNote: "Partial answer: 3 marks." },
+    { id: "r1", kind: "criterion", verbatim: "Pa / N m⁻² / bar", marks: 5, contextNote: "partial answer e.g. N m2 (3)", permittedMarks: [0,3,5] },
     ],
   } as SecCard,
   {
@@ -26156,7 +26106,7 @@ export const CARDS: SecCard[] = [
     questionText: "State Archimedes’ principle.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "The upthrust (on a body immersed in a liquid) is equal to the weight of the liquid displaced", marks: 6, contextNote: "Partial answer: 3 marks." },
+    { id: "r1", kind: "criterion", verbatim: "The upthrust (on a body immersed in a liquid) is equal to the weight of the liquid displaced", marks: 6, contextNote: "partial answer e.g. incomplete answer (3)", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -26170,7 +26120,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the upthrust (buoyancy force) on the object caused by the liquid?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "3 (N)", marks: 4, contextNote: "Partial answer: 2 marks." },
+    { id: "r1", kind: "criterion", verbatim: "3 (N)", marks: 4, contextNote: "partial answer e.g. the upward force exerted by the liquid (2)", permittedMarks: [0,2,4] },
     ],
     figure: {
           "candId": "physics-2014-ol-q12-buoyancy",
@@ -26215,8 +26165,8 @@ export const CARDS: SecCard[] = [
     questionText: "Name the distances labelled A and B.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "r1", kind: "point", verbatim: "A = wavelength / λ", marks: 5, contextNote: "Partial answer: 3 marks." },
-    { id: "r2", kind: "point", verbatim: "B = amplitude / height of wave", marks: 5, contextNote: "Partial answer: 3 marks." },
+    { id: "r1", kind: "criterion", verbatim: "A = wavelength / λ", marks: 5, contextNote: "partial answer e.g. refers to distance between crests, wave/length (3)", permittedMarks: [0,3,5] },
+    { id: "r2", kind: "criterion", verbatim: "B = amplitude / height of wave", marks: 5, contextNote: "partial answer e.g. loudness (3)", permittedMarks: [0,3,5] },
     ],
     figure: {
           "candId": "physics-2014-ol-q12-wave",
@@ -26242,7 +26192,7 @@ export const CARDS: SecCard[] = [
     questionText: "20 waves pass a fixed point every second. What is the frequency of the wave?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "20 (Hz)", marks: 6, contextNote: "Partial answer: 3 marks." },
+    { id: "r1", kind: "criterion", verbatim: "20 (Hz)", marks: 6, contextNote: "partial answer e.g. definition of frequency (3)", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2014-ol-q12-wave",
@@ -26264,7 +26214,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the velocity of the wave if distance A = 1.5 m.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(v = f λ = (20)(1.5) = ) 30 ( m s⁻¹)", marks: 6, contextNote: "A correct equation earns 3 marks." },
+    { id: "r1", kind: "criterion", verbatim: "(v = f λ = (20)(1.5) = ) 30 ( m s⁻¹)", marks: 6, contextNote: "A correct equation earns 3 marks.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2014-ol-q12-wave",
@@ -26285,7 +26235,7 @@ export const CARDS: SecCard[] = [
     questionText: "Transverse waves can be polarised. Name a type of wave that cannot be polarised.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "longitudinal // sound // pressure", marks: 6, contextNote: "Partial answer: 3 marks." },
+    { id: "r1", kind: "criterion", verbatim: "longitudinal // sound // pressure", marks: 6, contextNote: "partial answer e.g. stationary/mechanical/standing (3)", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -26299,7 +26249,7 @@ export const CARDS: SecCard[] = [
     questionText: "State Ohm’s law.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "Vα I // V = IR", marks: 6, contextNote: "At constant temperature, voltage is proportional to current. The source uses α for the proportionality sign. Partial answer: 3 marks." },
+    { id: "r1", kind: "criterion", verbatim: "Vα I // V = IR", marks: 6, contextNote: "At constant temperature, voltage is proportional to current. The source uses α for the proportionality sign. partial answer e.g. V / I / R / α / at constant temperature (3)", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2014-ol-q12-circuit",
@@ -26321,7 +26271,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the total resistance of the circuit?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "500 (Ω)", marks: 4, contextNote: "The series resistance is 50 + 450 = 500 Ω. Partial answer: 2 marks." },
+    { id: "r1", kind: "criterion", verbatim: "500 (Ω)", marks: 4, contextNote: "The series resistance is 50 + 450 = 500 Ω. Partial answer: 2 marks.", permittedMarks: [0,2,4] },
     ],
     figure: {
           "candId": "physics-2014-ol-q12-circuit",
@@ -26405,7 +26355,7 @@ export const CARDS: SecCard[] = [
     questionText: "What would happen to the resistance of the circuit if the temperature were increased?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "it would decrease // depends on the thermistor", marks: 6, contextNote: "For the usual negative-temperature-coefficient thermistor, resistance decreases. The scheme also accepts a response qualified by thermistor type. Partial answer: 3 marks." },
+    { id: "r1", kind: "criterion", verbatim: "it would decrease // depends on the thermistor", marks: 6, contextNote: "For the usual negative-temperature-coefficient thermistor, resistance decreases. The scheme also accepts a response qualified by thermistor type. partial answer e.g. it would change (3)", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2014-ol-q12-circuit",
@@ -26477,8 +26427,8 @@ export const CARDS: SecCard[] = [
     questionText: "How did you calculate a value for g from your measurements?",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "point", verbatim: "g= 2s/t² /s= ½ gt²", marks: 9, contextNote: "Substitute your measured distance and time. One equation error: 6; partial substitution: 3. Other valid methods fitting the scheme are accepted.", route: "free-fall" },
-    { id: "r2", kind: "point", verbatim: "g= 4π²l/T²", marks: 9, contextNote: "Substitute the pendulum length and period. The equivalent T = 2π√(l/g) is accepted. One equation error: 6; partial substitution or a T²-versus-l graph: 3.", route: "pendulum" },
+    { id: "r1", kind: "criterion", verbatim: "g= 2s/t² /s= ½ gt²", marks: 9, contextNote: "Substitute your measured distance and time. One equation error: 6; partial substitution: 3. Other valid methods fitting the scheme are accepted.", permittedMarks: [0,3,6,9], route: "free-fall" },
+    { id: "r2", kind: "criterion", verbatim: "g= 4π²l/T²", marks: 9, contextNote: "Substitute the pendulum length and period. The equivalent T = 2π√(l/g) is accepted. One equation error: 6; partial substitution or a T²-versus-l graph: 3.", permittedMarks: [0,3,6,9], route: "pendulum" },
     ],
     figure: {
           "candId": "physics-2013-ol-q1-g-solution",
@@ -26515,10 +26465,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a labelled diagram of the apparatus used in the experiment.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "point", verbatim: "calorimeter (with water)", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "thermometer // temperature sensor", marks: 3 },
-    { id: "r3", kind: "point", verbatim: "ice", marks: 3 },
-    { id: "r4", kind: "point", verbatim: "other detail e.g. insulation/(electronic) balance/stirrer, etc.", marks: 3, contextNote: "No labels: deduct 1; incorrect experiment is capped at 9." },
+    { id: "r1", kind: "criterion", verbatim: "calorimeter (with water) (3)\nthermometer // temperature sensor (3)\nice (3)\nother detail e.g. insulation/(electronic) balance/stirrer, etc. (3)", marks: 12, contextNote: "No labels: deduct 1; incorrect experiment is capped at 9.", permittedMarks: [0,2,3,5,6,8,9,11,12] },
     ],
   } as SecCard,
   {
@@ -26532,7 +26479,7 @@ export const CARDS: SecCard[] = [
     questionText: "How did the student prepare the ice for the experiment?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "crushed / dried / melting ice used", marks: null, contextNote: "Any one preparation; it may be inferred from the diagram. A partial answer such as “in the fridge” earns 3.", group: {"claimMax":1,"perOption":6,"options":["crushed","dried","melting ice used"]} },
+    { id: "r1", kind: "criterion", verbatim: "crushed / dried / melting ice used", marks: 6, contextNote: "Any one preparation; it may be inferred from the diagram. A partial answer such as “in the fridge” earns 3.", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -26576,7 +26523,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why did the student use warm water in the experiment?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "increase accuracy //ice melts faster // less heat loss // heat lost = heat gained", marks: 6, contextNote: "Partial answer: 3 marks." },
+    { id: "r1", kind: "criterion", verbatim: "increase accuracy //ice melts faster // less heat loss // heat lost = heat gained", marks: 6, contextNote: "partial answer e.g. so that the ice would melt (3)", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -26590,7 +26537,7 @@ export const CARDS: SecCard[] = [
     questionText: "What precaution did the student take when adding the ice to the water?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "avoid splashing//did it quickly//ensured the ice was dry//added lots of ice//stir, etc.", marks: 4, contextNote: "Partial answer such as wearing gloves: 2 marks." },
+    { id: "r1", kind: "criterion", verbatim: "avoid splashing//did it quickly//ensured the ice was dry//added lots of ice//stir, etc.", marks: 4, contextNote: "Partial answer such as wearing gloves: 2 marks.", permittedMarks: [0,2,4] },
     ],
   } as SecCard,
   {
@@ -26604,12 +26551,8 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a labelled diagram of the apparatus that the student used in the experiment.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "point", verbatim: "glass/plastic block", marks: 6, route: "block" },
-    { id: "r2", kind: "point", verbatim: "ray box / laser / optical pins", marks: 3, route: "block" },
-    { id: "r3", kind: "point", verbatim: "protractor // mirror", marks: 3, contextNote: "A protractor or mirror for the chosen block method. No labels: deduct 1; incorrect experiment: maximum 9.", route: "block" },
-    { id: "r4", kind: "point", verbatim: "container of liquid", marks: 6, route: "liquid-depth" },
-    { id: "r5", kind: "point", verbatim: "optical pins", marks: 3, route: "liquid-depth" },
-    { id: "r6", kind: "point", verbatim: "metre stick", marks: 3, contextNote: "No labels: deduct 1; incorrect experiment: maximum 9.", route: "liquid-depth" },
+    { id: "r1", kind: "criterion", verbatim: "glass/plastic block", marks: 12, contextNote: "(6)\nray box / laser / optical pins (3)\nprotractor // mirror (3)\nA protractor or mirror for the chosen block method. No labels: deduct 1; incorrect experiment: maximum 9.", permittedMarks: [0,2,3,5,6,8,9,11,12], route: "block" },
+    { id: "r4", kind: "criterion", verbatim: "container of liquid", marks: 12, contextNote: "(6)\noptical pins (3)\nmetre stick (3)\nNo labels: deduct 1; incorrect experiment: maximum 9.", permittedMarks: [0,2,3,5,6,8,9,11,12], route: "liquid-depth" },
     ],
   } as SecCard,
   {
@@ -26700,7 +26643,7 @@ export const CARDS: SecCard[] = [
     questionText: "How were these measurements used to calculate the refractive index of the substance?",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(n=) sini/(sinr) //(n=) (real depth)/(apparent depth) // (n=) 1/(sinc)", marks: 10, contextNote: "Choose the formula matching your experiment. One equation error: 7; partial substitution: 4." },
+    { id: "r1", kind: "criterion", verbatim: "(n=) sini/(sinr) //(n=) (real depth)/(apparent depth) // (n=) 1/(sinc)", marks: 10, contextNote: "Choose the formula matching your experiment. One equation error: 7; partial substitution: 4.", permittedMarks: [0,4,7,10] },
     ],
     figure: {
           "candId": "physics-2013-ol-q3-index-solution",
@@ -26723,7 +26666,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why did the student repeat the experiment?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "for increased accuracy / to get average / to draw a graph", marks: 6, contextNote: "Partial answer: 3 marks." },
+    { id: "r1", kind: "criterion", verbatim: "for increased accuracy / to get average / to draw a graph", marks: 6, contextNote: "Partial answer: 3 marks.", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -26737,10 +26680,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a labelled diagram of the apparatus used in the experiment.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "point", verbatim: "thermistor (in waterbath)", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "thermometer // temperature sensor", marks: 3 },
-    { id: "r3", kind: "point", verbatim: "ohmmeter // datalogger", marks: 3 },
-    { id: "r4", kind: "point", verbatim: "detail e.g. heat source, used hot water, test tube containing glycerol, etc.", marks: 3, contextNote: "No labels: deduct 1." },
+    { id: "r1", kind: "criterion", verbatim: "thermistor (in waterbath) (3)\nthermometer // temperature sensor (3)\nohmmeter // datalogger (3)\ndetail e.g. heat source, used hot water, test tube containing glycerol, etc. (3)", marks: 12, contextNote: "No labels: deduct 1.", permittedMarks: [0,2,3,5,6,8,9,11,12] },
     ],
     figure: {
           "candId": "physics-2013-ol-q4-data",
@@ -26762,7 +26702,7 @@ export const CARDS: SecCard[] = [
     questionText: "How did the student measure the resistance of the thermistor?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "ohmmeter/(digital) multimeter (set to ohms)//measure V and I and hence determine R", marks: 6, contextNote: "Partial answer such as “meter”: 3 marks." },
+    { id: "r1", kind: "criterion", verbatim: "ohmmeter/(digital) multimeter (set to ohms)//measure V and I and hence determine R", marks: 6, contextNote: "Partial answer such as “meter”: 3 marks.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2013-ol-q4-data",
@@ -26818,7 +26758,7 @@ export const CARDS: SecCard[] = [
     questionText: "Use the graph to estimate the temperature of the thermistor when its resistance is 500 Ω.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "34 °C to 37 °C // value consistent with the graph", marks: 4, contextNote: "Evidence of using the graph at R = 500 Ω: 2 marks." },
+    { id: "r1", kind: "criterion", verbatim: "34 °C to 37 °C // value consistent with the graph", marks: 4, contextNote: "Evidence of using the graph at R = 500 Ω: 2 marks.", permittedMarks: [0,2,4] },
     ],
     figure: {
           "candId": "physics-2013-ol-q4-data",
@@ -26840,7 +26780,7 @@ export const CARDS: SecCard[] = [
     questionText: "What can you tell from the graph about the relationship between the resistance of a thermistor and its temperature?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "resistance goes down with increased temperature // non linear // not proportional", marks: 6, contextNote: "Partial answer: 3 marks." },
+    { id: "r1", kind: "criterion", verbatim: "resistance goes down with increased temperature // non linear // not proportional", marks: 6, contextNote: "partial answer e.g. mention of proportional (3)", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2013-ol-q4-data",
@@ -26874,7 +26814,7 @@ export const CARDS: SecCard[] = [
     questionText: "The spanner shown in the diagram is used to turn a nut. Calculate the moment of the force applied by the spanner to the nut.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "5 (N m)", marks: 7, contextNote: "Moment = force × perpendicular distance = 50 × 0.10. Partial method: 4 marks." },
+    { id: "r1", kind: "criterion", verbatim: "5 (N m)", marks: 7, contextNote: "Moment = force × perpendicular distance = 50 × 0.10. Partial method: 4 marks.", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2013-ol-q5-spanner",
@@ -26908,7 +26848,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is meant by the threshold of hearing?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "minimum sound (intensity) audible // quietest sound that can be heard", marks: 7, contextNote: "Partial answer: 4 marks." },
+    { id: "r1", kind: "criterion", verbatim: "minimum sound (intensity) audible // quietest sound that can be heard", marks: 7, contextNote: "Partial answer: 4 marks.", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -26921,7 +26861,7 @@ export const CARDS: SecCard[] = [
     questionText: "How does light travel through an optical fibre?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "alt", verbatim: "(by) total internal reflection stated or shown by diagram", marks: 7, contextNote: "Reflection alone: 4 marks." },
+    { id: "r1", kind: "criterion", verbatim: "(by) total internal reflection stated or shown by diagram", marks: 7, contextNote: "Reflection alone: 4 marks.", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -26934,7 +26874,7 @@ export const CARDS: SecCard[] = [
     questionText: "Give a common use for a convex lens.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "magnification, (eye) glasses, binoculars, contact lenses, camera, etc.", marks: 7, contextNote: "Partial answer: 4 marks." },
+    { id: "r1", kind: "criterion", verbatim: "magnification, (eye) glasses, binoculars, contact lenses, camera, etc.", marks: 7, contextNote: "partial answer e.g. use of convex mirror (4)", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -26947,7 +26887,7 @@ export const CARDS: SecCard[] = [
     questionText: "What colour is the wire that is connected to the fuse in a standard three-pin plug?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "brown (red-brown)", marks: 7, contextNote: "The historical scheme awards 4 for blue or green-yellow, but those are not the live-wire colour." },
+    { id: "r1", kind: "criterion", verbatim: "brown (red-brown)", marks: 7, contextNote: "The historical scheme awards 4 for blue or green-yellow, but those are not the live-wire colour.", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -26960,7 +26900,7 @@ export const CARDS: SecCard[] = [
     questionText: "Give a common use for a capacitor.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "store charge / conducts a.c. /(radio) tuning / filtering / smoothing / timing / store energy / flash camera / phone charger, etc.", marks: 7, contextNote: "Partial answer such as “radio”: 4 marks." },
+    { id: "r1", kind: "criterion", verbatim: "store charge / conducts a.c. /(radio) tuning / filtering / smoothing / timing / store energy / flash camera / phone charger, etc.", marks: 7, contextNote: "Partial answer such as “radio”: 4 marks.", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -26973,7 +26913,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the photoelectric effect?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "emission of electrons when light (radiation) is incident", marks: 7, contextNote: "Emission of electrons alone: 4 marks." },
+    { id: "r1", kind: "criterion", verbatim: "emission of electrons when light (radiation) is incident", marks: 7, contextNote: "Emission of electrons alone: 4 marks.", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -26986,7 +26926,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name one method for detecting radioactive particles.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "Geiger-Muller tube, Geiger counter, solid state detector, cloud chamber, bubble chamber, GLE, photographic film, radioactive sensor, etc.", marks: 7, contextNote: "Partial answer: 4 marks." },
+    { id: "r1", kind: "criterion", verbatim: "Geiger-Muller tube, Geiger counter, solid state detector, cloud chamber, bubble chamber, GLE, photographic film, radioactive sensor, etc.", marks: 7, contextNote: "partial answer e.g. (radiation/film) badge (4)", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -26999,7 +26939,7 @@ export const CARDS: SecCard[] = [
     questionText: "Define momentum",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "mass (multiplied by) velocity // mv", marks: 6, contextNote: "Partial answer: 3 marks." },
+    { id: "r1", kind: "criterion", verbatim: "mass (multiplied by) velocity // mv", marks: 6, contextNote: "partial answer e.g. m, v (3)", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -27012,7 +26952,7 @@ export const CARDS: SecCard[] = [
     questionText: "Define force.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "mass (multiplied by) acceleration // ma // causes acceleration", marks: 6, contextNote: "Partial answer: 3 marks." },
+    { id: "r1", kind: "criterion", verbatim: "mass (multiplied by) acceleration // ma // causes acceleration", marks: 6, contextNote: "partial answer e.g. m, a (3)", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -27062,7 +27002,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the momentum of the truck and the car before the collision.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "50 000 (kg m s⁻¹)", marks: 6, contextNote: "The truck contributes 50,000 kg m s⁻¹ and the stationary car contributes zero. Partial method mv: 3 marks." },
+    { id: "r1", kind: "criterion", verbatim: "50 000 (kg m s⁻¹)", marks: 6, contextNote: "The truck contributes 50,000 kg m s⁻¹ and the stationary car contributes zero. Partial method mv: 3 marks.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2013-ol-q6-collision",
@@ -27084,7 +27024,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the momentum of the combined vehicles after the collision?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "50 000 (kg m s⁻¹) / 6000v // the same as the momentum before collision", marks: 4, contextNote: "An answer consistent with your before-collision momentum is accepted; partial answer: 2." },
+    { id: "r1", kind: "criterion", verbatim: "50 000 (kg m s⁻¹) / 6000v // the same as the momentum before collision", marks: 4, contextNote: "An answer consistent with your before-collision momentum is accepted; partial answer e.g. incomplete answer (2)", permittedMarks: [0,2,4] },
     ],
     figure: {
           "candId": "physics-2013-ol-q6-collision",
@@ -27106,7 +27046,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the velocity of the combined vehicles after the collision.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "( 50000/6000 =) 8.3 (m s⁻¹)", marks: 6, contextNote: "An answer consistent with the preceding momentum is accepted; partial answer: 3. Retain the unrounded 8⅓ m s⁻¹ for later calculations." },
+    { id: "r1", kind: "criterion", verbatim: "( 50000/6000 =) 8.3 (m s⁻¹)", marks: 6, contextNote: "An answer consistent with the preceding momentum is accepted; partial answer: 3. Retain the unrounded 8⅓ m s⁻¹ for later calculations.", permittedMarks: [0,3,6] },
     ],
     questionFigure: {
           "candId": "physics-2013-ol-q6-speed-question",
@@ -27137,7 +27077,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the momentum of the truck after the collision?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(8.3 × 5000 =) 41 500 (kg m s⁻¹)", marks: 4, contextNote: "The printed value uses rounded 8.3 m s⁻¹. The unrounded result is 41,666.7 kg m s⁻¹. An answer consistent with the preceding velocity is accepted; partial answer: 2." },
+    { id: "r1", kind: "criterion", verbatim: "(8.3 × 5000 =) 41 500 (kg m s⁻¹)", marks: 4, contextNote: "The printed value uses rounded 8.3 m s⁻¹. The unrounded result is 41,666.7 kg m s⁻¹. An answer consistent with the preceding velocity is accepted; partial answer: 2.", permittedMarks: [0,2,4] },
     ],
     figure: {
           "candId": "physics-2013-ol-q6-collision",
@@ -27190,7 +27130,7 @@ export const CARDS: SecCard[] = [
     questionText: "When the truck hits the back of the car the driver’s airbag inflates. The airbag deflates when it is hit by the driver’s head. Explain why the airbag reduces the risk of injury to the driver.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "longer time reduced force on driver’s head", marks: 6, contextNote: "Any relevant explanation is accepted; a partial reference to force earns 3." },
+    { id: "r1", kind: "criterion", verbatim: "longer time reduced force on driver’s head", marks: 6, contextNote: "Any relevant explanation is accepted; a partial reference to force earns 3.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2013-ol-q6-collision",
@@ -27211,7 +27151,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is meant by the frequency of a wave?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "number of waves per second", marks: 6, contextNote: "Number of waves alone: 3 marks." },
+    { id: "r1", kind: "criterion", verbatim: "number of waves per second", marks: 6, contextNote: "Number of waves alone: 3 marks.", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -27224,7 +27164,7 @@ export const CARDS: SecCard[] = [
     questionText: "Give the relationship between the frequency and the wavelength of a wave.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "c = fλ // f and λ inversely proportional", marks: 6, contextNote: "The inverse relationship applies for constant wave speed. Partial answer: 3 marks." },
+    { id: "r1", kind: "criterion", verbatim: "c = fλ // f and λ inversely proportional", marks: 6, contextNote: "The inverse relationship applies for constant wave speed. partial answer e.g. f λ (3)", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -27238,7 +27178,7 @@ export const CARDS: SecCard[] = [
     questionText: "What will the student notice as he moves from A to B?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "loudness varies // increasing and decreasing sound", marks: 6, contextNote: "The frequency remains 500 Hz. The historical scheme allows 3 for the incorrect suggestion that the frequency varies." },
+    { id: "r1", kind: "criterion", verbatim: "loudness varies // increasing and decreasing sound", marks: 6, contextNote: "The frequency remains 500 Hz. The historical scheme allows 3 for the incorrect suggestion that the frequency varies.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2013-ol-q7-speakers",
@@ -27260,7 +27200,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name this phenomenon.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "Interference", marks: 4, contextNote: "Partial answer: 2 marks." },
+    { id: "r1", kind: "criterion", verbatim: "Interference", marks: 4, contextNote: "Partial answer: 2 marks.", permittedMarks: [0,2,4] },
     ],
     figure: {
           "candId": "physics-2013-ol-q7-speakers",
@@ -27282,7 +27222,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain with the aid of a diagram how this phenomenon occurs.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "full marks may be obtained from a diagram", marks: 9, contextNote: "Show constructive interference when the waves reinforce and destructive interference when they cancel. The original scheme diagrams are shown. A correct explanation alone earns 6; a partial example earns 3." },
+    { id: "r1", kind: "criterion", verbatim: "correct explanation alone e.g. two waves (crests/troughs/curves) meet and add (6)\npartial answer e.g. example of interference (3)", marks: 9, contextNote: "full marks may be obtained from a diagram (6 + 3)", permittedMarks: [0,3,6,9] },
     ],
     questionFigure: {
           "candId": "physics-2013-ol-q7-interference-question",
@@ -27313,7 +27253,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why should this phenomenon be taken into account in the placing of speakers in theatres or auditoriums?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "to ensure that all areas have equal loudness", marks: 6, contextNote: "Partial answer: 3 marks." },
+    { id: "r1", kind: "criterion", verbatim: "to ensure that all areas have equal loudness", marks: 6, contextNote: "Partial answer: 3 marks.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2013-ol-q7-speakers",
@@ -27335,7 +27275,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain the underlined terms.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "fundamental frequency is the lowest / main frequency of an object / overtones are multiples of fundamental // higher frequencies produced // harmonics", marks: null, contextNote: "Both definitions are required: first correct definition 6, second 3. Overtones lie above the fundamental; for the ideal string they are higher harmonics. Partial answer: 3.", group: {"claimMax":2,"perOption":3,"options":["fundamental frequency is the lowest / main frequency of an object","overtones are multiples of fundamental // higher frequencies produced // harmonics"],"perOptionSteps":[6,3]} },
+    { id: "r1", kind: "criterion", verbatim: "fundamental frequency is the lowest / main frequency of an object\novertones are multiples of fundamental // higher frequencies produced // harmonics", marks: 9, contextNote: "Both definitions are required: first correct definition 6, second 3. Overtones lie above the fundamental; for the ideal string they are higher harmonics. Partial answer: 3.", permittedMarks: [0,3,6,9] },
     ],
     questionFigure: {
           "candId": "physics-2013-ol-q7-terms-question",
@@ -27365,7 +27305,7 @@ export const CARDS: SecCard[] = [
     questionText: "How can the note produced by a guitar string be changed?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "change tension / (effective) length / amplitude", marks: 4, contextNote: "Tension or effective length changes pitch; amplitude changes loudness. Partial answer: 2 marks." },
+    { id: "r1", kind: "criterion", verbatim: "change tension / (effective) length / amplitude", marks: 4, contextNote: "Tension or effective length changes pitch; amplitude changes loudness. Partial answer: 2 marks.", permittedMarks: [0,2,4] },
     ],
     figure: {
           "candId": "physics-2013-ol-q7-guitar",
@@ -27410,7 +27350,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name the unit of current.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "amp / A", marks: 6, contextNote: "Partial answer: 3 marks." },
+    { id: "r1", kind: "criterion", verbatim: "amp / A", marks: 6, contextNote: "Partial answer: 3 marks.", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -27438,7 +27378,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name a source of potential difference.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "cell / battery / power supply, etc.", marks: 6, contextNote: "Partial answer: 3 marks." },
+    { id: "r1", kind: "criterion", verbatim: "cell / battery / power supply, etc.", marks: 6, contextNote: "Partial answer: 3 marks.", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -27452,7 +27392,7 @@ export const CARDS: SecCard[] = [
     questionText: "What are the charge carriers in semiconductors?",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "electrons / holes", marks: null, contextNote: "Both charge carriers: 8; one: 6. A partial reference to semiconductor types or doping: 4.", group: {"claimMax":2,"perOption":2,"options":["electrons","holes"],"perOptionSteps":[6,2]} },
+    { id: "r1", kind: "criterion", verbatim: "electrons\nholes", marks: 8, contextNote: "Both (6 + 2)\npartial answer e.g. refers to doping /intrinsic/extrinsic/P type/ N type, etc (4)", permittedMarks: [0,4,6,8] },
     ],
   } as SecCard,
   {
@@ -27466,7 +27406,7 @@ export const CARDS: SecCard[] = [
     questionText: "What type of conductor does the I-V graph in the diagram represent?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "ohmic / metallic / wire", marks: 6, contextNote: "Partial answer: 3 marks." },
+    { id: "r1", kind: "criterion", verbatim: "ohmic / metallic / wire", marks: 6, contextNote: "Partial answer: 3 marks.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2013-ol-q8-iv",
@@ -27521,7 +27461,7 @@ export const CARDS: SecCard[] = [
     questionText: "Give an application of the magnetic field due to a current.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "electromagnet, speaker, motor, induction coil, transformer, etc", marks: 6, contextNote: "Partial answer: 3 marks." },
+    { id: "r1", kind: "criterion", verbatim: "electromagnet, speaker, motor, induction coil, transformer, etc", marks: 6, contextNote: "partial answer e.g. an appliance containing a motor, etc. (3)", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -27535,7 +27475,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is heat?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(a form of) energy / mcΔθ /ml", marks: 6, contextNote: "More precisely, heat is energy transferred because of a temperature difference. The paper’s opening statement assumes no change of state. Partial answer: 3." },
+    { id: "r1", kind: "criterion", verbatim: "(a form of) energy / mcΔθ /ml", marks: 6, contextNote: "More precisely, heat is energy transferred because of a temperature difference. The paper’s opening statement assumes no change of state. partial answer e.g. J (3)", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -27581,7 +27521,7 @@ export const CARDS: SecCard[] = [
     questionText: "How does the method of heat transfer in a liquid affect the positioning of the heating element in a kettle?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "heating element at the bottom of the kettle", marks: 6, contextNote: "Partial answer: 3 marks." },
+    { id: "r1", kind: "criterion", verbatim: "heating element at the bottom of the kettle", marks: 6, contextNote: "partial answer e.g. incomplete answer (3)", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2013-ol-q9-kettle",
@@ -27603,7 +27543,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why is the handle of a kettle made of an insulating material?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "insulator doesn’t conduct heat // safe to touch", marks: 4, contextNote: "Partial answer: 2 marks." },
+    { id: "r1", kind: "criterion", verbatim: "insulator doesn’t conduct heat // safe to touch", marks: 4, contextNote: "partial answer e.g. incomplete answer (2)", permittedMarks: [0,2,4] },
     ],
     figure: {
           "candId": "physics-2013-ol-q9-kettle",
@@ -27625,7 +27565,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name an insulator suitable for use in the handle of a kettle.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "plastic, wood, ceramic, etc.", marks: 4, contextNote: "Any suitable insulator is accepted; partial answer: 2 marks." },
+    { id: "r1", kind: "criterion", verbatim: "plastic, wood, ceramic, etc.", marks: 4, contextNote: "Any suitable insulator is accepted; partial answer e.g. incomplete answer (2)", permittedMarks: [0,2,4] },
     ],
     figure: {
           "candId": "physics-2013-ol-q9-kettle",
@@ -27716,7 +27656,7 @@ export const CARDS: SecCard[] = [
     questionText: "State a property of X-rays that makes them suitable for medical use.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "highly penetrating // selective absorbance", marks: 6, contextNote: "Partial answer, such as seeing broken bones: 3 marks." },
+    { id: "r1", kind: "criterion", verbatim: "highly penetrating // selective absorbance", marks: 6, contextNote: "Partial answer, such as seeing broken bones: 3 marks.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2013-ol-q10-hand",
@@ -27760,8 +27700,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a labelled diagram showing the main parts of an X-ray tube.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "heater / cathode / anode / target / high voltage", marks: null, contextNote: "Any three of the five named components, at 3 each.", group: {"claimMax":3,"perOption":3,"options":["heater","cathode","anode","target","high voltage"]} },
-    { id: "r2", kind: "point", verbatim: "detail e.g. correct arrangement / coolant / shielding/vacuum/extra item from previous line", marks: 3, contextNote: "An additional, unused component can count as the detail. No labels: deduct 1; partial answer: 3." },
+    { id: "r1", kind: "criterion", verbatim: "heater / cathode / anode / target / high voltage", marks: 12, contextNote: "(3 × 3)\ndetail e.g. correct arrangement / coolant / shielding/vacuum/extra item from previous line (3)\nAn additional, unused component can count as the detail. No labels: deduct 1; partial answer: 3.", permittedMarks: [0,2,3,5,6,8,9,11,12] },
     ],
     questionFigure: {
           "candId": "physics-2013-ol-q10-tube-question",
@@ -27817,7 +27756,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the purpose of the high voltage in an X-ray tube?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "accelerate electrons // give energy to electrons // give enough energy to produce X-rays", marks: 6, contextNote: "Partial answer: 3 marks." },
+    { id: "r1", kind: "criterion", verbatim: "accelerate electrons // give energy to electrons // give enough energy to produce X-rays", marks: 6, contextNote: "Partial answer: 3 marks.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2013-ol-q10-hand",
@@ -27839,7 +27778,7 @@ export const CARDS: SecCard[] = [
     questionText: "What happens when the electrons hit the target in an X-ray tube?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "X-rays produced // target heats", marks: 6, contextNote: "Partial answer: 3 marks." },
+    { id: "r1", kind: "criterion", verbatim: "X-rays produced // target heats", marks: 6, contextNote: "Partial answer: 3 marks.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2013-ol-q10-hand",
@@ -27861,7 +27800,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name a suitable material for use as the target.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "tungsten", marks: 4, contextNote: "Any other named metal is a partial answer for 2." },
+    { id: "r1", kind: "criterion", verbatim: "tungsten", marks: 4, contextNote: "Any other named metal is a partial answer for 2.", permittedMarks: [0,2,4] },
     ],
     figure: {
           "candId": "physics-2013-ol-q10-hand",
@@ -27883,7 +27822,7 @@ export const CARDS: SecCard[] = [
     questionText: "Give one safety precaution required when using X-rays.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "use a lead shield, protective clothing, lead glass, monitor dosage, reduce dosage, etc.", marks: 4, contextNote: "One suitable precaution; partial answer: 2 marks." },
+    { id: "r1", kind: "criterion", verbatim: "use a lead shield, protective clothing, lead glass, monitor dosage, reduce dosage, etc.", marks: 4, contextNote: "One suitable precaution; partial answer: 2 marks.", permittedMarks: [0,2,4] },
     ],
     figure: {
           "candId": "physics-2013-ol-q10-hand",
@@ -27905,7 +27844,7 @@ export const CARDS: SecCard[] = [
     questionText: "What are the key components of the national grid?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(network of high voltage) transmission stations and (high voltage) power lines", marks: 7, contextNote: "Partial answer such as cables, low-voltage lines or transformers: 4 marks." },
+    { id: "r1", kind: "criterion", verbatim: "(network of high voltage) transmission stations and (high voltage) power lines", marks: 7, contextNote: "Partial answer such as cables, low-voltage lines or transformers: 4 marks.", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2013-ol-q11-passage",
@@ -27927,7 +27866,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why are high voltages used to transmit power over the national grid?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "to avoid power/energy losses // cheaper", marks: 7, contextNote: "Partial answer: 4 marks." },
+    { id: "r1", kind: "criterion", verbatim: "to avoid power/energy losses // cheaper", marks: 7, contextNote: "partial answer e.g. (4)", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2013-ol-q11-passage",
@@ -27949,7 +27888,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why is the power supplied to domestic customers at lower voltages?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "safety // more suitable for home uses", marks: 7, contextNote: "Partial answer: 4 marks." },
+    { id: "r1", kind: "criterion", verbatim: "safety // more suitable for home uses", marks: 7, contextNote: "partial answer e.g. (4)", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2013-ol-q11-passage",
@@ -27971,7 +27910,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name two renewable and two non-renewable energy sources used to generate electricity.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "renewable — wind, solar, wave, hydroelectric, biomass, geothermal etc. / non-renewable — coal, oil, peat, gas, nuclear etc", marks: 7, contextNote: "Give two renewable sources from the first set and two non-renewable sources from the second. All four classifications form one 7-mark answer; incomplete answer: 4. Other valid examples are accepted." },
+    { id: "r1", kind: "criterion", verbatim: "renewable — wind, solar, wave, hydroelectric, biomass, geothermal etc. / non-renewable — coal, oil, peat, gas, nuclear etc", marks: 7, contextNote: "Give two renewable sources from the first set and two non-renewable sources from the second. All four classifications form one 7-mark answer; incomplete answer: 4. Other valid examples are accepted.", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2013-ol-q11-passage",
@@ -27993,7 +27932,7 @@ export const CARDS: SecCard[] = [
     questionText: "The national grid uses alternating current (a.c.) rather than direct current (d.c.). What is the difference between them?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "a.c. changes direction // d.c. flows in one direction // direction // frequency", marks: 7, contextNote: "Compare the two currents: a.c. reverses direction, while d.c. flows in one direction. Partial answer: 4 marks." },
+    { id: "r1", kind: "criterion", verbatim: "a.c. changes direction // d.c. flows in one direction // direction // frequency", marks: 7, contextNote: "Compare the two currents: a.c. reverses direction, while d.c. flows in one direction. partial answer e.g. come from different (power) supplies (4)", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2013-ol-q11-passage",
@@ -28015,7 +27954,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name the device used to convert high voltages to lower voltages.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(step down) transformer", marks: 7, contextNote: "A partial answer such as voltage converter: 4 marks." },
+    { id: "r1", kind: "criterion", verbatim: "(step down) transformer", marks: 7, contextNote: "A partial answer such as voltage converter: 4 marks.", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2013-ol-q11-passage",
@@ -28037,7 +27976,7 @@ export const CARDS: SecCard[] = [
     questionText: "Give the principle of operation of the device named in part (f).",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "electromagnetic induction // answer consistent with named device in (f)", marks: 7, contextNote: "Partial reference to the device’s use or magnetic field: 4 marks." },
+    { id: "r1", kind: "criterion", verbatim: "electromagnetic induction // answer consistent with named device in (f)", marks: 7, contextNote: "Partial reference to the device’s use or magnetic field: 4 marks.", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2013-ol-q11-passage",
@@ -28059,7 +27998,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name the unit of electrical energy that is used in the delivery of electricity to homes and businesses.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "kilowatt-hour / kWh", marks: 7, contextNote: "Joule alone is a partial answer for 4 marks." },
+    { id: "r1", kind: "criterion", verbatim: "kilowatt-hour / kWh", marks: 7, contextNote: "Joule alone is a partial answer for 4 marks.", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2013-ol-q11-passage",
@@ -28080,7 +28019,7 @@ export const CARDS: SecCard[] = [
     questionText: "Define pressure.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "pressure is the force per unit area", marks: 6, contextNote: "P = F/A is also accepted. Partial answer: 3 marks." },
+    { id: "r1", kind: "criterion", verbatim: "pressure is the force per unit area", marks: 6, contextNote: "P = F/A is also accepted. partial answer e.g. incomplete equation, refers to force, etc. (3)", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -28166,7 +28105,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is observed on the screen between X and Y?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "spectrum // different colours", marks: 6, contextNote: "Naming two colours alone earns 3 marks." },
+    { id: "r1", kind: "criterion", verbatim: "spectrum // different colours", marks: 6, contextNote: "Naming two colours alone earns 3 marks.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2013-ol-q12-prism",
@@ -28188,7 +28127,7 @@ export const CARDS: SecCard[] = [
     questionText: "What information does dispersion give about the nature of white light?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "it consists of different colours // that it is a wave", marks: 4, contextNote: "Partial answer: 2 marks." },
+    { id: "r1", kind: "criterion", verbatim: "it consists of different colours // that it is a wave", marks: 4, contextNote: "partial answer e.g. (2)", permittedMarks: [0,2,4] },
     ],
     figure: {
           "candId": "physics-2013-ol-q12-prism",
@@ -28210,7 +28149,7 @@ export const CARDS: SecCard[] = [
     questionText: "Give another method for the dispersion of light.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(shine light through a) diffraction grating // (reflection from a) CD/DVD/oil", marks: 6, contextNote: "The historical scheme accepts these colour-separation examples. CD/DVD colours arise from diffraction and interference; oil-film colours arise from thin-film interference. Partial answer: 3." },
+    { id: "r1", kind: "criterion", verbatim: "(shine light through a) diffraction grating // (reflection from a) CD/DVD/oil", marks: 6, contextNote: "The historical scheme accepts these colour-separation examples. CD/DVD colours arise from diffraction and interference; oil-film colours arise from thin-film interference. Partial answer: 3.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2013-ol-q12-prism",
@@ -28232,7 +28171,7 @@ export const CARDS: SecCard[] = [
     questionText: "Give an everyday example of the dispersion of light.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "rainbow, reflection of light from a CD/DVD/oil", marks: 6, contextNote: "A rainbow is a dispersion example. The scheme also accepts CD/DVD/oil colours, although their mechanisms include diffraction or thin-film interference. Partial answer: 3." },
+    { id: "r1", kind: "criterion", verbatim: "rainbow, reflection of light from a CD/DVD/oil", marks: 6, contextNote: "A rainbow is a dispersion example. The scheme also accepts CD/DVD/oil colours, although their mechanisms include diffraction or thin-film interference. Partial answer: 3.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2013-ol-q12-prism",
@@ -28268,7 +28207,7 @@ export const CARDS: SecCard[] = [
     questionText: "Give a use for an electroscope.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "detecting (measuring) charge / potential difference / capacitance", marks: 6, contextNote: "“Measures electricity” alone: 3 marks." },
+    { id: "r1", kind: "criterion", verbatim: "detecting (measuring) charge / potential difference / capacitance", marks: 6, contextNote: "“Measures electricity” alone: 3 marks.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2013-ol-q12-electroscope",
@@ -28315,7 +28254,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is observed if you touch the cap of the electroscope with your finger?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "leaves collapse", marks: 4, contextNote: "Partial answer: 2 marks." },
+    { id: "r1", kind: "criterion", verbatim: "leaves collapse", marks: 4, contextNote: "Partial answer: 2 marks.", permittedMarks: [0,2,4] },
     ],
     figure: {
           "candId": "physics-2013-ol-q12-electroscope",
@@ -28337,7 +28276,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain why this happens.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(negative) charge flows from earth // earthing", marks: 6, contextNote: "A partial reference to charge: 3 marks." },
+    { id: "r1", kind: "criterion", verbatim: "(negative) charge flows from earth // earthing", marks: 6, contextNote: "A partial reference to charge: 3 marks.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2013-ol-q12-electroscope",
@@ -28404,7 +28343,7 @@ export const CARDS: SecCard[] = [
     questionText: "How can the reaction in a nuclear reactor be controlled?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "correct reference to (control/boron) rods // refers to absorbing neutrons // vary (U) fuel", marks: 6, contextNote: "Partial answer: 3 marks." },
+    { id: "r1", kind: "criterion", verbatim: "correct reference to (control/boron) rods // refers to absorbing neutrons // vary (U) fuel", marks: 6, contextNote: "partial answer e.g. coolant (3)", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2013-ol-q12-nuclear",
@@ -28426,7 +28365,7 @@ export const CARDS: SecCard[] = [
     questionText: "How is the energy produced in a reactor used to generate electricity?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "heat exchanger // produces steam // turbine", marks: 6, contextNote: "The energy heats water to steam, which drives a turbine and generator. Generator alone is a partial answer for 3." },
+    { id: "r1", kind: "criterion", verbatim: "heat exchanger // produces steam // turbine", marks: 6, contextNote: "The energy heats water to steam, which drives a turbine and generator. Generator alone is a partial answer for 3.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2013-ol-q12-nuclear",
@@ -28448,7 +28387,7 @@ export const CARDS: SecCard[] = [
     questionText: "State a hazard of nuclear reactors.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "pollution /risk of nuclear contamination / fallout / difficulty of dealing with waste / health risk, dangerous, etc", marks: 4, contextNote: "Partial answer: 2 marks." },
+    { id: "r1", kind: "criterion", verbatim: "pollution /risk of nuclear contamination / fallout / difficulty of dealing with waste / health risk, dangerous, etc", marks: 4, contextNote: "partial answer e.g. war (2)", permittedMarks: [0,2,4] },
     ],
     figure: {
           "candId": "physics-2013-ol-q12-nuclear",
@@ -28511,7 +28450,7 @@ export const CARDS: SecCard[] = [
     questionText: "What other measurement did the student take?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "distance / time", marks: 6, contextNote: "Use the distance or time matching your acceleration method. A partial force/mass answer earns 3." },
+    { id: "r1", kind: "criterion", verbatim: "distance / time", marks: 6, contextNote: "Use the distance or time matching your acceleration method. A partial force/mass answer earns 3.", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -28525,7 +28464,7 @@ export const CARDS: SecCard[] = [
     questionText: "How did the student use the measurements to calculate the acceleration of the trolley?",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(acceleration=) (changein velocity)/(change in time) / (v₂−v₁)/(t₂−t₁) // v² = u² + 2as", marks: 10, contextNote: "Use the equation matching your measurements. One equation error: 7; partial answer: 4." },
+    { id: "r1", kind: "criterion", verbatim: "(acceleration=) (changein velocity)/(change in time) / (v₂−v₁)/(t₂−t₁) // v² = u² + 2as", marks: 10, contextNote: "Use the equation matching your measurements. One equation error: 7; partial answer: 4.", permittedMarks: [0,4,7,10] },
     ],
     figure: {
           "candId": "physics-2012-ol-q1-acceleration-solution",
@@ -28548,7 +28487,7 @@ export const CARDS: SecCard[] = [
     questionText: "Give a precaution the student took to ensure an accurate result.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "oil the wheels, clean the runway, ignore the initial tickertape dots, reduce the friction, etc.", marks: 6, contextNote: "One valid specific precaution earns 6. Repeating and averaging is the scheme’s example of a partial answer for 3." },
+    { id: "r1", kind: "criterion", verbatim: "oil the wheels, clean the runway, ignore the initial tickertape dots, reduce the friction, etc.", marks: 6, contextNote: "One valid specific precaution earns 6. Repeating and averaging is the scheme’s example of a partial answer for 3.", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -28658,9 +28597,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a labelled diagram of the apparatus used in the experiment.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "point", verbatim: "glass block", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "laser / ray box / pins", marks: 3 },
-    { id: "r3", kind: "point", verbatim: "protractor / ruler / sheet of paper", marks: 3, contextNote: "No labels: deduct 2. Other valid apparatus is accepted." },
+    { id: "r1", kind: "criterion", verbatim: "glass block (3)\nlaser / ray box / pins (3)\nprotractor / ruler / sheet of paper (3)", marks: 9, contextNote: "No labels: deduct 2. Other valid apparatus is accepted.", permittedMarks: [0,1,3,4,6,7,9] },
     ],
     figure: {
           "candId": "physics-2012-ol-q3-data",
@@ -28768,7 +28705,7 @@ export const CARDS: SecCard[] = [
     questionText: "How does the data in the completed table verify Snell’s law of refraction?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(sin i)/(sin r) is constant /1.536", marks: 7, contextNote: "The ratio is approximately constant for the four observations. Partial answer: 4." },
+    { id: "r1", kind: "criterion", verbatim: "(sin i)/(sin r) is constant /1.536", marks: 7, contextNote: "The ratio is approximately constant for the four observations. Partial answer: 4.", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2012-ol-q3-data",
@@ -28845,7 +28782,7 @@ export const CARDS: SecCard[] = [
     questionText: "How was the potential difference measured in the experiment?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "using a voltmeter/ with Z", marks: 6, contextNote: "Partial answer such as using a multimeter or V = IR: 3." },
+    { id: "r1", kind: "criterion", verbatim: "using a voltmeter/ with Z", marks: 6, contextNote: "Partial answer such as using a multimeter or V = IR: 3.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2012-ol-q4-apparatus",
@@ -28912,7 +28849,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
     { id: "r1", kind: "criterion", verbatim: "2.5 // answer consistent with graph e.g. 0.4", marks: 7, contextNote: "V plotted against I gives slope 2.5 V/A; I plotted against V gives 0.4 A/V." },
-    { id: "r2", kind: "point", verbatim: "= 2.5 Ω", marks: 3, contextNote: "Resistance is 2.5 Ω: use the slope for V against I, or its reciprocal for I against V. Partial method/evidence of graph use: 3." },
+    { id: "r2", kind: "point", verbatim: "= 2.5 Ω", marks: 3, contextNote: "Resistance is 2.5 Ω: use the slope for V against I, or its reciprocal for I against V. Partial method/evidence of graph use: 3.\npartial answer e.g. V = I R, evidence of using the graph" },
     ],
     questionFigure: {
           "candId": "physics-2012-ol-q4-resistance-question",
@@ -28947,7 +28884,7 @@ export const CARDS: SecCard[] = [
     questionText: "A tow-truck pulls a car with a net horizontal force of 500 N. Calculate the work done in towing the car a distance of 2 km to a garage.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(500)(2000) = 10⁶ J", marks: 7, contextNote: "W = Fs, with 2 km converted to 2000 m. Partial method: 4." },
+    { id: "r1", kind: "criterion", verbatim: "(500)(2000) = 10⁶ J", marks: 7, contextNote: "W = Fs, with 2 km converted to 2000 m. Partial method: 4.", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2012-ol-q5-tow",
@@ -28968,7 +28905,7 @@ export const CARDS: SecCard[] = [
     questionText: "Give one factor on which the potential energy of a body depends.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "m/g /h , etc.", marks: 7, contextNote: "Any one of mass, gravitational field strength or height for gravitational potential energy. Partial answer: 4." },
+    { id: "r1", kind: "criterion", verbatim: "m/g /h , etc.", marks: 7, contextNote: "Any one of mass, gravitational field strength or height for gravitational potential energy. Partial answer: 4.", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -28994,7 +28931,7 @@ export const CARDS: SecCard[] = [
     questionText: "The Tacoma Narrows Bridge collapsed, soon after construction, due to resonance. What is resonance?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(the tendency of a body to oscillate at a) greater amplitude at some (forced) frequencies // refers to energy transfer at certain frequencies", marks: 7, contextNote: "Large response when driven near a natural frequency. The Tacoma sentence is the historical paper’s framing; the definition is the marked task. Partial reference to natural frequency or a valid example: 4." },
+    { id: "r1", kind: "criterion", verbatim: "(the tendency of a body to oscillate at a) greater amplitude at some (forced) frequencies // refers to energy transfer at certain frequencies", marks: 7, contextNote: "Large response when driven near a natural frequency. The Tacoma sentence is the historical paper’s framing; the definition is the marked task. Partial reference to natural frequency or a valid example: 4.", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2012-ol-q5-bridge",
@@ -29015,7 +28952,7 @@ export const CARDS: SecCard[] = [
     questionText: "A building has a low U-value. What is the advantage of this?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "low energy loss, etc.", marks: 7, contextNote: "Partial answer: 4." },
+    { id: "r1", kind: "criterion", verbatim: "low energy loss, etc.", marks: 7, contextNote: "Partial answer: 4.", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -29028,7 +28965,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why is a lightning conductor made of copper?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "good conductor, doesn’t corrode, cheaper than silver, etc.", marks: 7, contextNote: "Any valid advantage; partial answer: 4." },
+    { id: "r1", kind: "criterion", verbatim: "good conductor, doesn’t corrode, cheaper than silver, etc.", marks: 7, contextNote: "Any valid advantage; partial answer: 4.", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -29041,7 +28978,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why does a magnet that is free to rotate point north?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "earth’s magnetic field", marks: 7, contextNote: "Partial answer: 4." },
+    { id: "r1", kind: "criterion", verbatim: "earth’s magnetic field", marks: 7, contextNote: "Partial answer: 4.", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -29054,7 +28991,7 @@ export const CARDS: SecCard[] = [
     questionText: "A transformer is used to change the voltage of an electrical supply. What is the principle of operation of a transformer?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "change in magnetic flux induces an emf // correct reference to coils // e.m. induction", marks: 7, contextNote: "Electromagnetic induction. Partial reference to Faraday, magnetic field or emf: 4." },
+    { id: "r1", kind: "criterion", verbatim: "change in magnetic flux induces an emf // correct reference to coils // e.m. induction", marks: 7, contextNote: "Electromagnetic induction. Partial reference to Faraday, magnetic field or emf: 4.", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -29067,7 +29004,7 @@ export const CARDS: SecCard[] = [
     questionText: "The photo shows an LDR. Draw the electrical circuit symbol for an LDR.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "The photo shows an LDR. Draw the electrical circuit symbol for an LDR.", marks: 7, contextNote: "Draw the LDR symbol shown in the original scheme: resistor inside a circle with two arrows pointing towards it. Partial answer: 4." },
+    { id: "r1", kind: "criterion", verbatim: "The photo shows an LDR. Draw the electrical circuit symbol for an LDR.", marks: 7, contextNote: "Draw the LDR symbol shown in the original scheme: resistor inside a circle with two arrows pointing towards it. Partial answer: 4.", permittedMarks: [0,4,7] },
     ],
     questionFigure: {
           "candId": "physics-2012-ol-q5-ldr-question",
@@ -29097,7 +29034,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the main source of energy in the sun?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "hydrogen /nuclear / fusion", marks: 7, contextNote: "Hydrogen nuclei fuse, releasing energy. The historical scheme gives 4 for fission; fission is not the Sun’s main energy source." },
+    { id: "r1", kind: "criterion", verbatim: "hydrogen /nuclear / fusion", marks: 7, contextNote: "Hydrogen nuclei fuse, releasing energy. The historical scheme gives 4 for fission; fission is not the Sun’s main energy source.", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -29110,7 +29047,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is meant by the term ‘acceleration due to gravity’?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(acceleration) caused by the (gravitational pull of the) earth /moon /planet", marks: 6, contextNote: "Partial reference to Earth, falling or 9.8: 3." },
+    { id: "r1", kind: "criterion", verbatim: "(acceleration) caused by the (gravitational pull of the) earth /moon /planet", marks: 6, contextNote: "Partial reference to Earth, falling or 9.8: 3.", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -29178,7 +29115,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the resultant force on the module?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "F – mgₘ = 2000 – (600)(1.6) = 1040 N", marks: 6, contextNote: "Resultant force is upwards. Partial answer: 3." },
+    { id: "r1", kind: "criterion", verbatim: "F – mgₘ = 2000 – (600)(1.6) = 1040 N", marks: 6, contextNote: "Resultant force is upwards. Partial answer: 3.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2012-ol-q6-module",
@@ -29245,7 +29182,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
     { id: "r1", kind: "point", verbatim: "no", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "force required to overcome the earth’s gravity (5880 N) is greater than the upward force (2000) // 5880 > 2000", marks: 6, contextNote: "Earth weight = 600 × 9.8 = 5880 N exceeds the 2000 N thrust. Partial explanation: 3." },
+    { id: "r2", kind: "criterion", verbatim: "force required to overcome the earth’s gravity (5880 N) is greater than the upward force (2000) // 5880 > 2000", marks: 6, contextNote: "Earth weight = 600 × 9.8 = 5880 N exceeds the 2000 N thrust. Partial explanation: 3.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2012-ol-q6-module",
@@ -29267,7 +29204,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why is the acceleration due to gravity on the moon less than the acceleration due to gravity on earth?",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r1", kind: "point", verbatim: "because the mass of the moon is less than the mass of the earth", marks: 5, contextNote: "The scheme accepts the smaller mass. More fully, surface gravity depends on M/R², so radius also matters. Partial mass/distance reference: 3." },
+    { id: "r1", kind: "criterion", verbatim: "because the mass of the moon is less than the mass of the earth", marks: 5, contextNote: "The scheme accepts the smaller mass. More fully, surface gravity depends on M/R², so radius also matters. Partial mass/distance reference: 3.", permittedMarks: [0,3,5] },
     ],
     figure: {
           "candId": "physics-2012-ol-q6-module",
@@ -29311,7 +29248,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain the underlined terms.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "diffraction is the spreading out of waves around a barrier / the edges of an opening // correct diagram", marks: 6, contextNote: "Answer the named definition. A correct diagram is accepted; partial answer: 3. Both definitions are separate 6-mark allocations in the scheme." },
+    { id: "r1", kind: "criterion", verbatim: "diffraction is the spreading out of waves around a barrier / the edges of an opening // correct diagram", marks: 6, contextNote: "Answer the named definition. A correct diagram is accepted; partial answer: 3. Both definitions are separate 6-mark allocations in the scheme.", permittedMarks: [0,3,6] },
     ],
     questionFigure: {
           "candId": "physics-2012-ol-q7-terms-question",
@@ -29333,7 +29270,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain the underlined terms.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "interference occurs when two waves meet and add // correct diagram", marks: 6, contextNote: "Answer the named definition. A correct diagram is accepted; partial answer: 3. Both definitions are separate 6-mark allocations in the scheme." },
+    { id: "r1", kind: "criterion", verbatim: "interference occurs when two waves meet and add // correct diagram", marks: 6, contextNote: "Answer the named definition. A correct diagram is accepted; partial answer: 3. Both definitions are separate 6-mark allocations in the scheme.", permittedMarks: [0,3,6] },
     ],
     questionFigure: {
           "candId": "physics-2012-ol-q7-terms-question",
@@ -29371,7 +29308,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain the term ‘polarisation’.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "polarisation is the restriction of (vibrating electromagnetic) waves to a single plane", marks: 6, contextNote: "A diagram is accepted. Partial answer: 3." },
+    { id: "r1", kind: "criterion", verbatim: "polarisation is the restriction of (vibrating electromagnetic) waves to a single plane", marks: 6, contextNote: "A diagram is accepted. Partial answer: 3.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2012-ol-q7-glasses",
@@ -29418,7 +29355,7 @@ export const CARDS: SecCard[] = [
     questionText: "What type of wave motion does light have as indicated by the experiment in part (iv)?",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "point", verbatim: "transverse", marks: 9, contextNote: "Polarisation shows transverse wave motion. “Electromagnetic” earns 6; a partial reference to longitudinal earns 3 in the historical scheme." },
+    { id: "r1", kind: "criterion", verbatim: "transverse", marks: 9, contextNote: "Polarisation shows transverse wave motion. “Electromagnetic” earns 6; a partial reference to longitudinal earns 3 in the historical scheme.", permittedMarks: [0,3,6,9] },
     ],
     figure: {
           "candId": "physics-2012-ol-q7-glasses",
@@ -29440,7 +29377,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why are Polaroid sunglasses more effective than non-Polaroid sunglasses at reducing glare?",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r1", kind: "point", verbatim: "polaroid sunglasses remove most of the polarised reflected light (which causes the glare) while ordinary sunglasses doesn’t // reflected light is polarised", marks: 5, contextNote: "Partial reduction-of-intensity answer: 3." },
+    { id: "r1", kind: "criterion", verbatim: "polaroid sunglasses remove most of the polarised reflected light (which causes the glare) while ordinary sunglasses doesn’t // reflected light is polarised", marks: 5, contextNote: "Partial reduction-of-intensity answer: 3.", permittedMarks: [0,3,5] },
     ],
     figure: {
           "candId": "physics-2012-ol-q7-glasses",
@@ -29462,7 +29399,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the colour of the wire that should be connected to the fuse in a plug?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "brown", marks: 6, contextNote: "Brown is the live wire. The historical scheme’s other-colour partial answers are not correct live-wire identifications." },
+    { id: "r1", kind: "criterion", verbatim: "brown", marks: 6, contextNote: "Brown is the live wire. The historical scheme’s other-colour partial answers are not correct live-wire identifications.", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -29476,7 +29413,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why is there a fuse in a plug?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "protection // to prevent current overload // prevent fire, etc.", marks: 6, contextNote: "Partial answer: 3." },
+    { id: "r1", kind: "criterion", verbatim: "protection // to prevent current overload // prevent fire, etc.", marks: 6, contextNote: "Partial answer: 3.", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -29490,7 +29427,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain how a fuse works.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "when the current exceeds a certain value / the wire breaks / fuse burns out / circuit breaks", marks: null, contextNote: "Both parts of the explanation: 9; one: 6; partial answer: 3.", group: {"claimMax":2,"perOption":3,"options":["when the current exceeds a certain value","the wire breaks / fuse burns out / circuit breaks"],"perOptionSteps":[6,3]} },
+    { id: "r1", kind: "criterion", verbatim: "when the current exceeds a certain value\nthe wire breaks / fuse burns out / circuit breaks", marks: 9, contextNote: "Both parts of the explanation: 9; one: 6; partial answer: 3.", permittedMarks: [0,3,6,9] },
     ],
   } as SecCard,
   {
@@ -29526,7 +29463,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why is a fuse of a lower rating unsuitable?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "it might melt/break /blow / current will be too big", marks: 6, contextNote: "The normal operating current would exceed the fuse rating. Partial “appliance won’t work” answer: 3." },
+    { id: "r1", kind: "criterion", verbatim: "it might melt/break /blow / current will be too big", marks: 6, contextNote: "The normal operating current would exceed the fuse rating. Partial “appliance won’t work” answer: 3.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2012-ol-q8-vacuum",
@@ -29584,7 +29521,7 @@ export const CARDS: SecCard[] = [
     questionText: "the cost of the energy used if the price of each unit of electricity is 22 cent.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "((1.35)( 22) =) 29.7 cent / 30 cent", marks: 6, contextNote: "Use the tariff printed in this 2012 problem. Accept follow-through from your energy answer; partial answer: 3." },
+    { id: "r1", kind: "criterion", verbatim: "((1.35)( 22) =) 29.7 cent / 30 cent", marks: 6, contextNote: "Use the tariff printed in this 2012 problem. Accept follow-through from your energy answer; partial answer e.g. (22)(900) (3)", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2012-ol-q8-vacuum",
@@ -29606,7 +29543,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the SI unit of temperature?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "K", marks: 6, contextNote: "Kelvin, symbol K. Partial answer: 3." },
+    { id: "r1", kind: "criterion", verbatim: "K", marks: 6, contextNote: "Kelvin, symbol K. Partial answer: 3.", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -29620,7 +29557,7 @@ export const CARDS: SecCard[] = [
     questionText: "The Celsius scale is the practical temperature scale. How is the degree Celsius (°C) related to the SI unit of temperature?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "θ/t = T – 273(.15)", marks: 6, contextNote: "Celsius temperature = kelvin temperature − 273.15; the scheme also accepts 273. The printed θ/t means alternative symbols for Celsius temperature, not division. Partial answer: 3." },
+    { id: "r1", kind: "criterion", verbatim: "θ/t = T – 273(.15)", marks: 6, contextNote: "Celsius temperature = kelvin temperature − 273.15; the scheme also accepts 273. The printed θ/t means alternative symbols for Celsius temperature, not division. partial answer e.g. θ/t = T + 273 (3)", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -29634,7 +29571,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is heat?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(a form of) energy / mcΔθ /ml", marks: 6, contextNote: "Heat is energy transferred because of a temperature difference. Partial answer: 3." },
+    { id: "r1", kind: "criterion", verbatim: "(a form of) energy / mcΔθ /ml", marks: 6, contextNote: "Heat is energy transferred because of a temperature difference. Partial answer: 3.", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -29648,7 +29585,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name the three methods of heat transfer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "conduction, convection, radiation", marks: 6, contextNote: "All three methods: 6; incomplete answer: 3. The scheme gives one collective tariff, not 2 marks per method." },
+    { id: "r1", kind: "criterion", verbatim: "conduction, convection, radiation", marks: 6, contextNote: "All three methods: 6; incomplete answer: 3. The scheme gives one collective tariff, not 2 marks per method.", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -29676,7 +29613,7 @@ export const CARDS: SecCard[] = [
     questionText: "Define specific latent heat.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(amount of )energy required to change 1 kg of the substance from one state to another (without a change in temperature)", marks: 6, contextNote: "Partial answer: 3." },
+    { id: "r1", kind: "criterion", verbatim: "(amount of )energy required to change 1 kg of the substance from one state to another (without a change in temperature)", marks: 6, contextNote: "partial answer e.g. incomplete answer (3)", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -29734,7 +29671,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why is it important to stir the mixture?",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r1", kind: "point", verbatim: "to ensure temperature equilibrium // to ensure the ice melts quickly", marks: 5, contextNote: "Partial answer: 3." },
+    { id: "r1", kind: "criterion", verbatim: "to ensure temperature equilibrium // to ensure the ice melts quickly", marks: 5, contextNote: "partial answer e.g. incomplete answer (3)", permittedMarks: [0,3,5] },
     ],
     figure: {
           "candId": "physics-2012-ol-q9-ice",
@@ -29809,7 +29746,7 @@ export const CARDS: SecCard[] = [
     questionText: "Give the function of any two of these labelled parts.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "cathode emits (electrons) / anode attracts/focuses /accelerates (electrons) / screen (lights up to) show presence (of electrons)", marks: null, contextNote: "Choose any two of A, B and C. First correct function: 6; second: 3. Partial answer: 3.", group: {"claimMax":2,"perOption":3,"options":["cathode emits (electrons)","anode attracts/focuses /accelerates (electrons)","screen (lights up to) show presence (of electrons)"],"perOptionSteps":[6,3]} },
+    { id: "r1", kind: "criterion", verbatim: "cathode emits (electrons) / anode attracts/focuses /accelerates (electrons) / screen (lights up to) show presence (of electrons)", marks: 9, contextNote: "Choose any two of A, B and C. First correct function: 6; second: 3. Partial answer: 3.", permittedMarks: [0,3,6,9] },
     ],
     figure: {
           "candId": "physics-2012-ol-q10-crt",
@@ -29836,7 +29773,7 @@ export const CARDS: SecCard[] = [
     questionText: "How can the beam of electrons be deflected?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "electric field/electrode/magnetic field/magnet/X-Y plates", marks: 6, contextNote: "Partial answer: 3." },
+    { id: "r1", kind: "criterion", verbatim: "electric field/electrode/magnetic field/magnet/X-Y plates", marks: 6, contextNote: "Partial answer: 3.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2012-ol-q10-crt",
@@ -29863,7 +29800,7 @@ export const CARDS: SecCard[] = [
     questionText: "What happens at C when the electrons hit it?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "lights up / fluorescence / spot", marks: 6, contextNote: "Partial answer: 3." },
+    { id: "r1", kind: "criterion", verbatim: "lights up / fluorescence / spot", marks: 6, contextNote: "Partial answer: 3.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2012-ol-q10-crt",
@@ -29954,7 +29891,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is meant by nuclear fission?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "splitting nuclei // splitting (large) atoms", marks: 7, contextNote: "Partial answer: 4. The full historical passage and source illustration remain available." },
+    { id: "r1", kind: "criterion", verbatim: "splitting nuclei // splitting (large) atoms", marks: 7, contextNote: "partial answer e.g. release of neutrons /energy / particles (4) The full historical passage and source illustration remain available.", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2012-ol-q11-passage",
@@ -29975,7 +29912,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is radioactivity?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "decay/splitting of a nucleus with the emission of particles/radiation", marks: 7, contextNote: "Partial answer: 4. The full historical passage and source illustration remain available." },
+    { id: "r1", kind: "criterion", verbatim: "decay/splitting of a nucleus with the emission of particles/radiation", marks: 7, contextNote: "partial answer e.g. alpha/ beta / gamma / activity (4) The full historical passage and source illustration remain available.", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2012-ol-q11-passage",
@@ -29996,7 +29933,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is a nuclear chain reaction?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "a chain reaction is when the neutrons released during fission go on to split more atoms / or produce more neutrons", marks: 7, contextNote: "Partial answer: 4. The full historical passage and source illustration remain available." },
+    { id: "r1", kind: "criterion", verbatim: "a chain reaction is when the neutrons released during fission go on to split more atoms / or produce more neutrons", marks: 7, contextNote: "partial answer e.g. ongoing reaction (4) The full historical passage and source illustration remain available.", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2012-ol-q11-passage",
@@ -30017,7 +29954,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the function of the control rods?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "adjust the power output // absorb neutrons, etc.", marks: 7, contextNote: "Partial answer: 4. The full historical passage and source illustration remain available." },
+    { id: "r1", kind: "criterion", verbatim: "adjust the power output // absorb neutrons, etc.", marks: 7, contextNote: "Partial answer: 4. The full historical passage and source illustration remain available.", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2012-ol-q11-passage",
@@ -30038,7 +29975,7 @@ export const CARDS: SecCard[] = [
     questionText: "What type of material are control rods made of?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "boron / steel / silver / indium / cadmium, etc. // neutron absorber", marks: 7, contextNote: "Partial answer: 4. The full historical passage and source illustration remain available." },
+    { id: "r1", kind: "criterion", verbatim: "boron / steel / silver / indium / cadmium, etc. // neutron absorber", marks: 7, contextNote: "partial answer e.g. other named metal (4) The full historical passage and source illustration remain available.", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2012-ol-q11-passage",
@@ -30059,7 +29996,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why did the reactor still generate heat even though the chain reaction had stopped?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "because of the radioactive decay of the isotopes created during nuclear fission", marks: 7, contextNote: "Partial answer: 4. The full historical passage and source illustration remain available." },
+    { id: "r1", kind: "criterion", verbatim: "because of the radioactive decay of the isotopes created during nuclear fission", marks: 7, contextNote: "Partial answer: 4. The full historical passage and source illustration remain available.", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2012-ol-q11-passage",
@@ -30080,7 +30017,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why is it important to remove the heat generated?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "to avoid over heating/ explosions / release of radiation", marks: 7, contextNote: "Partial answer: 4. The full historical passage and source illustration remain available." },
+    { id: "r1", kind: "criterion", verbatim: "to avoid over heating/ explosions / release of radiation", marks: 7, contextNote: "partial answer e.g. to protect the environment (4) The full historical passage and source illustration remain available.", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2012-ol-q11-passage",
@@ -30101,7 +30038,7 @@ export const CARDS: SecCard[] = [
     questionText: "Give one advantage of nuclear energy.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "use less fuel for energy produced // does not pollute the air // fuel can be produced (in a breeder reactor) //no greenhouse gases, etc.", marks: 7, contextNote: "Partial answer: 4. “No greenhouse gases” refers to electricity generation during operation; the full lifecycle is not emission-free. See IPCC: https://archive.ipcc.ch/publications_and_data/ar4/wg3/en/ch4-ens4-3-2.html" },
+    { id: "r1", kind: "criterion", verbatim: "use less fuel for energy produced // does not pollute the air // fuel can be produced (in a breeder reactor) //no greenhouse gases, etc.", marks: 7, contextNote: "Partial answer: 4. “No greenhouse gases” refers to electricity generation during operation; the full lifecycle is not emission-free. See IPCC: https://archive.ipcc.ch/publications_and_data/ar4/wg3/en/ch4-ens4-3-2.html", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2012-ol-q11-passage",
@@ -30122,7 +30059,7 @@ export const CARDS: SecCard[] = [
     questionText: "State the principle of conservation of momentum.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "momentum before = momentum after // m₁ u₁ + m₂ u₂ = m₁ v₁ + m₂ v₂", marks: 6, contextNote: "Total momentum is conserved in an isolated system with no net external force. Partial equation or closed-system reference: 3." },
+    { id: "r1", kind: "criterion", verbatim: "momentum before = momentum after // m₁ u₁ + m₂ u₂ = m₁ v₁ + m₂ v₂", marks: 6, contextNote: "Total momentum is conserved in an isolated system with no net external force. Partial equation or closed-system reference: 3.", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -30202,7 +30139,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why will the cannon come to a stop in a shorter distance that the cannonball?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "bigger mass / resistance of ground bigger than that of air / small recoil velocity", marks: 6, contextNote: "Ground resistance and the smaller recoil speed explain the shorter stopping distance in this scenario. Mass alone does not generally determine stopping distance. Partial answer: 3." },
+    { id: "r1", kind: "criterion", verbatim: "bigger mass / resistance of ground bigger than that of air / small recoil velocity", marks: 6, contextNote: "Ground resistance and the smaller recoil speed explain the shorter stopping distance in this scenario. Mass alone does not generally determine stopping distance. Partial answer: 3.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2012-ol-q12-cannon",
@@ -30239,7 +30176,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r1", kind: "point", verbatim: "(reflect image of ) distant object", marks: 3 },
     { id: "r2", kind: "point", verbatim: "(onto) screen (and adjust screen until the image is sharp)", marks: 3 },
-    { id: "r3", kind: "point", verbatim: "distance from screen to mirror is (approximate) focal length", marks: 3, contextNote: "A partial mirror-equation or centre-of-curvature reference earns 3." },
+    { id: "r3", kind: "point", verbatim: "distance from screen to mirror is (approximate) focal length", marks: 3, contextNote: "A partial mirror-equation or centre-of-curvature reference earns 3.\npartial answer e.g. 1/u + 1/v = 1/f // half way between the centre of curvature and pole" },
     ],
   } as SecCard,
   {
@@ -30253,7 +30190,7 @@ export const CARDS: SecCard[] = [
     questionText: "Copy and complete the diagram to show the formation of the image of the object O. (9)",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "2 complete rays and image correctly drawn", marks: 9, contextNote: "Draw two complete rays and the virtual, upright, enlarged image behind the mirror. At least one complete ray: 6; partial answer: 3. Original scheme diagram shown." },
+    { id: "r1", kind: "criterion", verbatim: "2 complete rays and image correctly drawn", marks: 9, contextNote: "Draw two complete rays and the virtual, upright, enlarged image behind the mirror. At least one complete ray: 6; partial answer: 3. Original scheme diagram shown.", permittedMarks: [0,3,6,9] },
     ],
     questionFigure: {
           "candId": "physics-2012-ol-q12-mirror-question",
@@ -30302,7 +30239,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name this phenomenon.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "Doppler effect", marks: 6, contextNote: "Partial answer: 3." },
+    { id: "r1", kind: "criterion", verbatim: "Doppler effect", marks: 6, contextNote: "Partial answer: 3.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2012-ol-q12-fire",
@@ -30402,7 +30339,7 @@ export const CARDS: SecCard[] = [
     questionText: "What happens to the capacitor when the switch is in position A?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "it charges / short-lived current flows / stores energy", marks: 6, contextNote: "Partial current-flow answer: 3." },
+    { id: "r1", kind: "criterion", verbatim: "it charges / short-lived current flows / stores energy", marks: 6, contextNote: "Partial current-flow answer: 3.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2012-ol-q12-capacitor",
@@ -30428,7 +30365,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why does the bulb light when the switch is in position B?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "capacitor discharges / current flows // (switch) closes the circuit", marks: 6, contextNote: "Partial answer: 3." },
+    { id: "r1", kind: "criterion", verbatim: "capacitor discharges / current flows // (switch) closes the circuit", marks: 6, contextNote: "Partial answer: 3.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2012-ol-q12-capacitor",
@@ -30454,7 +30391,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why does the bulb light only briefly?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "capacitor discharges quickly / p.d. fades / current transient / capacitor only holds small charge / capacitor only stores a small amount of energy", marks: 6, contextNote: "Partial answer: 3." },
+    { id: "r1", kind: "criterion", verbatim: "capacitor discharges quickly / p.d. fades / current transient / capacitor only holds small charge / capacitor only stores a small amount of energy", marks: 6, contextNote: "Partial answer: 3.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2012-ol-q12-capacitor",
@@ -30506,7 +30443,7 @@ export const CARDS: SecCard[] = [
     questionText: "Give a use for a capacitor.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "store charge / (radio) tuning / filtering / smoothing / timing / coupling / store energy / flash camera / phone charger, etc.", marks: 4, contextNote: "One valid use. A partial “storing electric current” answer earns 2 historically; a capacitor stores charge and energy." },
+    { id: "r1", kind: "criterion", verbatim: "store charge / (radio) tuning / filtering / smoothing / timing / coupling / store energy / flash camera / phone charger, etc.", marks: 4, contextNote: "One valid use. A partial “storing electric current” answer earns 2 historically; a capacitor stores charge and energy.", permittedMarks: [0,2,4] },
     ],
     figure: {
           "candId": "physics-2012-ol-q12-capacitor",
@@ -30555,7 +30492,7 @@ export const CARDS: SecCard[] = [
     questionText: "How did the student measure the mass of a trolley?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "used (electronic) balance / (weighing) scales / weighed them", marks: 6, contextNote: "Partial answer: 3." },
+    { id: "r1", kind: "criterion", verbatim: "used (electronic) balance / (weighing) scales / weighed them", marks: 6, contextNote: "partial answer e.g. mentions spiral spring, scales (3)", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -30569,7 +30506,7 @@ export const CARDS: SecCard[] = [
     questionText: "How did the student determine the velocity of a moving trolley?",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(velocity=) distance/(time) / s/t", marks: 12, contextNote: "Measure a distance and its corresponding elapsed time, then divide distance by time. The source gives 12 for the complete method, 6 for two method elements and 3 for a partial answer; a motion sensor/data logger reference earns at least 6." },
+    { id: "r1", kind: "criterion", verbatim: "(velocity=) distance/(time) / s/t", marks: 12, contextNote: "Measure a distance and its corresponding elapsed time, then divide distance by time. The source gives 12 for the complete method, 6 for two method elements and 3 for a partial answer; a motion sensor/data logger reference earns at least 6.", permittedMarks: [0,3,6,12] },
     ],
     figure: {
           "candId": "physics-2011-ol-q1-velocity-solution",
@@ -30592,7 +30529,7 @@ export const CARDS: SecCard[] = [
     questionText: "How was the momentum of a trolley determined?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "mv", marks: 6, contextNote: "Momentum = mass × velocity. Partial answer: 3." },
+    { id: "r1", kind: "criterion", verbatim: "mv", marks: 6, contextNote: "Momentum = mass × velocity. partial answer e.g. using the equation /m / v (3)", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -30606,7 +30543,7 @@ export const CARDS: SecCard[] = [
     questionText: "How did the student verify the principle of conservation of momentum?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(upon repeating the experiment a number of times) the value for momentum before and after was always the same (within the limits of the experimental error) // m₁ u₁ + m₂u₂ = m₁ v₁ + m₂v₂ / m₁ u = (m₁ + m₂)v", marks: 7, contextNote: "Compare total momentum before and after the collision; repeat to check agreement within experimental uncertainty. Partial answer: 4." },
+    { id: "r1", kind: "criterion", verbatim: "(upon repeating the experiment a number of times) the value for momentum before and after was always the same (within the limits of the experimental error) // m₁ u₁ + m₂u₂ = m₁ v₁ + m₂v₂ / m₁ u = (m₁ + m₂)v", marks: 7, contextNote: "Compare total momentum before and after the collision; repeat to check agreement within experimental uncertainty. Partial answer: 4.", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -30642,7 +30579,7 @@ export const CARDS: SecCard[] = [
     questionText: "What was the rise in temperature of the water in the experiment?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(19 −10 = ) 9 (°C)", marks: 6, contextNote: "Final minus initial temperature: 19 − 10 = 9 °C. Partial answer: 3." },
+    { id: "r1", kind: "criterion", verbatim: "(19 −10 = ) 9 (°C)", marks: 6, contextNote: "Final minus initial temperature: 19 − 10 = 9 °C. partial answer e.g. 29 (3)", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2011-ol-q2-data",
@@ -30664,7 +30601,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe how the mass of the cold water was found.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(mass of calorimeter and cold water) − (mass of calorimeter)", marks: 7, contextNote: "Weigh the filled and empty calorimeter and subtract. Partial answer: 4." },
+    { id: "r1", kind: "criterion", verbatim: "(mass of calorimeter and cold water) − (mass of calorimeter)", marks: 7, contextNote: "Weigh the filled and empty calorimeter and subtract. partial answer e.g. subtract (4)", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2011-ol-q2-data",
@@ -30686,7 +30623,7 @@ export const CARDS: SecCard[] = [
     questionText: "How was the steam dried?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "steam trap / delivery tube sloping up", marks: 6, contextNote: "Partial answer: 3." },
+    { id: "r1", kind: "criterion", verbatim: "steam trap / delivery tube sloping up", marks: 6, contextNote: "Partial answer: 3.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2011-ol-q2-data",
@@ -30708,7 +30645,7 @@ export const CARDS: SecCard[] = [
     questionText: "the heat gained by the water and the calorimeter",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "2797 (J)", marks: 6, contextNote: "Water: 0.0675 × 4180 × 9 = 2539.4 J; calorimeter: 0.0734 × 390 × 9 = 257.6 J; sum ≈2797 J. Each correct contribution earns 3." },
+    { id: "r1", kind: "criterion", verbatim: "2797 (J)", marks: 6, contextNote: "Water: 0.0675 × 4180 × 9 = 2539.4 J; calorimeter: 0.0734 × 390 × 9 = 257.6 J; sum ≈2797 J. Each correct contribution earns 3.", permittedMarks: [0,3,6] },
     ],
     questionFigure: {
           "candId": "physics-2011-ol-q2-a-question",
@@ -30801,9 +30738,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a labelled diagram of the apparatus that you used.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "point", verbatim: "frequency source e.g. tuning fork / signal generator", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "tube, resonance, interference", marks: 3 },
-    { id: "r3", kind: "point", verbatim: "detail e.g. means of altering length", marks: 3, contextNote: "Deduct 2 for no labels. Valid alternative apparatus accepted." },
+    { id: "r1", kind: "criterion", verbatim: "frequency source e.g. tuning fork / signal generator", marks: 9, contextNote: "(3)\ntube, resonance, interference (3)\ndetail e.g. means of altering length (3)\nDeduct 2 for no labels. Valid alternative apparatus accepted.", permittedMarks: [0,1,3,4,6,7,9] },
     ],
   } as SecCard,
   {
@@ -30817,7 +30752,7 @@ export const CARDS: SecCard[] = [
     questionText: "How did you find the frequency of the sound wave?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(read it) from the tuning fork / signal generator // used tuning forks of known frequency", marks: 6, contextNote: "Partial answer: 3." },
+    { id: "r1", kind: "criterion", verbatim: "(read it) from the tuning fork / signal generator // used tuning forks of known frequency", marks: 6, contextNote: "Partial answer: 3.", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -30831,7 +30766,7 @@ export const CARDS: SecCard[] = [
     questionText: "How was the wavelength of the sound wave measured?",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "point", verbatim: "equation λ = 4(l + (0.3d)) // λ = 2(l₂ − l₁)", marks: 9, contextNote: "Either measure resonant air-column length l and tube diameter d, then use the end correction; or measure two successive resonance lengths l₁ and l₂, then λ = 2(l₂ − l₁). Complete method: 9; two measurements/resonance: 6; partial: 3." },
+    { id: "r1", kind: "criterion", verbatim: "equation λ = 4(l + (0.3d)) // λ = 2(l₂ − l₁)", marks: 9, contextNote: "Either measure resonant air-column length l and tube diameter d, then use the end correction; or measure two successive resonance lengths l₁ and l₂, then λ = 2(l₂ − l₁). Complete method: 9; two measurements/resonance: 6; partial: 3.", permittedMarks: [0,3,6,9] },
     ],
     figure: {
           "candId": "physics-2011-ol-q3-iii-solution",
@@ -30854,7 +30789,7 @@ export const CARDS: SecCard[] = [
     questionText: "How did you use the measurements to calculate the speed of the sound wave?",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "point", verbatim: "c=f λ // c = 4f (l+(0.3d)) // c = 2f (l₂ − l₁)", marks: 12, contextNote: "Use the measured frequency and wavelength in c = fλ. Full calculation: 12; substituting both measured values: 9; partial answer: 3. These are alternative complete methods, not additive answers." },
+    { id: "r1", kind: "criterion", verbatim: "c=f λ // c = 4f (l+(0.3d)) // c = 2f (l₂ − l₁)", marks: 12, contextNote: "Use the measured frequency and wavelength in c = fλ. Full calculation: 12; substituting both measured values: 9; partial answer: 3. These are alternative complete methods, not additive answers.", permittedMarks: [0,3,9,12] },
     ],
     figure: {
           "candId": "physics-2011-ol-q3-iv-solution",
@@ -30877,7 +30812,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why should you repeat the experiment?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "greater accuracy", marks: 4, contextNote: "Averaging/reducing random variation supports the improvement. Partial answer: 2." },
+    { id: "r1", kind: "criterion", verbatim: "greater accuracy", marks: 4, contextNote: "Averaging/reducing random variation supports the improvement. partial answer e.g. get an average, to get a better answer (2)", permittedMarks: [0,2,4] },
     ],
   } as SecCard,
   {
@@ -30978,7 +30913,7 @@ export const CARDS: SecCard[] = [
     questionText: "What does your graph tell you about the variation of current with potential difference for a filament lamp?",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "point", verbatim: "current rises with voltage (rise) // non linear / not proportional // non ohmic", marks: 9, contextNote: "The current rises nonlinearly; it is not proportional to potential difference. Incomplete explanation consistent with the graph: 6; partial answer: 3." },
+    { id: "r1", kind: "criterion", verbatim: "current rises with voltage (rise) // non linear / not proportional // non ohmic", marks: 9, contextNote: "The current rises nonlinearly; it is not proportional to potential difference. Incomplete explanation consistent with the graph: 6; partial answer: 3.", permittedMarks: [0,3,6,9] },
     ],
     questionFigure: {
           "candId": "physics-2011-ol-q4-iv-question",
@@ -31009,7 +30944,7 @@ export const CARDS: SecCard[] = [
     questionText: "Using your graph, calculate the resistance of the lamp when the potential difference across the lamp is 5.5 V.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "point", verbatim: "( R = 5.5 ÷ 2.9 = ) 1.9 ± 0.2 (Ω)", marks: 9, contextNote: "Read I ≈2.9 A at V = 5.5 V; R = V/I ≈1.9 Ω (accepted ±0.2 Ω). Correct formula or current: 6; evidence of graph use/partial formula: 3. Do not use the sample graph’s misplaced red guides." },
+    { id: "r1", kind: "criterion", verbatim: "( R = 5.5 ÷ 2.9 = ) 1.9 ± 0.2 (Ω)", marks: 9, contextNote: "Read I ≈2.9 A at V = 5.5 V; R = V/I ≈1.9 Ω (accepted ±0.2 Ω). Correct formula or current: 6; evidence of graph use/partial formula: 3. Do not use the sample graph’s misplaced red guides.", permittedMarks: [0,3,6,9] },
     ],
     questionFigure: {
           "candId": "physics-2011-ol-q4-v-question",
@@ -31039,7 +30974,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is friction?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "force that resists motion // force between two bodies in contact // example", marks: 7, contextNote: "Friction opposes relative motion or its tendency between surfaces. Partial answer: 4." },
+    { id: "r1", kind: "criterion", verbatim: "force that resists motion // force between two bodies in contact // example", marks: 7, contextNote: "Friction opposes relative motion or its tendency between surfaces. Partial answer: 4.", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -31052,7 +30987,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the relationship between G, the gravitational constant and g, the acceleration due to gravity?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "g= GM/R²", marks: 7, contextNote: "M is the attracting body’s mass; R is distance from its centre. Partial answer: 4." },
+    { id: "r1", kind: "criterion", verbatim: "g= GM/R²", marks: 7, contextNote: "M is the attracting body’s mass; R is distance from its centre. Partial answer: 4.", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2011-ol-q5-gravity-solution",
@@ -31074,7 +31009,7 @@ export const CARDS: SecCard[] = [
     questionText: "A crowbar is an example of a lever. Give another example of a lever.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "any other lever e.g. door handle, scissors, wheelbarrow, tongs etc", marks: 7, contextNote: "One correct example other than the crowbar. Partial answer: 4." },
+    { id: "r1", kind: "criterion", verbatim: "any other lever e.g. door handle, scissors, wheelbarrow, tongs etc", marks: 7, contextNote: "One correct example other than the crowbar. partial answer e.g. metre stick (4)", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2011-ol-q5-crowbar",
@@ -31108,7 +31043,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name the three ways by which heat can travel from one place to another.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "conduction, convection, radiation", marks: 7, contextNote: "All three methods earn 7; the historical scheme gives 4 for one correct method/partial answer. This is one collective tariff, not three independent awards." },
+    { id: "r1", kind: "criterion", verbatim: "conduction, convection, radiation", marks: 7, contextNote: "All three methods earn 7; the historical scheme gives 4 for one correct method/partial answer. This is one collective tariff, not three independent awards.", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -31121,7 +31056,7 @@ export const CARDS: SecCard[] = [
     questionText: "Give two uses of a concave mirror.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "headlights / makeup / shaving mirrors", marks: null, contextNote: "First correct use: 6; second: 1. The historical scheme gives 4 for a partial answer.", openList: true, group: {"claimMax":2,"perOption":1,"options":["headlights","makeup","shaving mirrors"],"perOptionSteps":[6,1]} },
+    { id: "r1", kind: "criterion", verbatim: "headlights / makeup / shaving mirrors", marks: 7, contextNote: "First correct use: 6; second: 1. The historical scheme gives 4 for a partial answer.\npartial answer e.g. two uses for a lens", permittedMarks: [0,4,6,7], openList: true },
     ],
   } as SecCard,
   {
@@ -31134,7 +31069,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the colour of the earth cable in a standard 3-pin plug?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "yellow & green", marks: 7, contextNote: "Both colours are needed for full marks. Partial answer: 4." },
+    { id: "r1", kind: "criterion", verbatim: "yellow & green", marks: 7, contextNote: "Both colours are needed for full marks. partial answer e.g. yellow, green, correct colour of other cable (4)", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -31147,7 +31082,7 @@ export const CARDS: SecCard[] = [
     questionText: "How does a miniature circuit breaker (MCB) improve safety in a domestic circuit?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "prevent too high current flowing // turns off current", marks: 7, contextNote: "It interrupts the circuit when current is excessive. Partial answer: 4." },
+    { id: "r1", kind: "criterion", verbatim: "prevent too high current flowing // turns off current", marks: 7, contextNote: "It interrupts the circuit when current is excessive. partial answer e.g. incomplete answer (4)", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -31160,7 +31095,7 @@ export const CARDS: SecCard[] = [
     questionText: "Give a use for an electroscope.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "test for charge, identify charge, measure potential, etc", marks: 7, contextNote: "One correct use. Partial answer: 4." },
+    { id: "r1", kind: "criterion", verbatim: "test for charge, identify charge, measure potential, etc", marks: 7, contextNote: "One correct use. Partial answer: 4.", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2011-ol-q5-electroscope",
@@ -31194,7 +31129,7 @@ export const CARDS: SecCard[] = [
     questionText: "State Newton’s first law of motion.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "A body will remain at rest or moving at a constant velocity unless acted on by an (external) force", marks: 6, contextNote: "More precisely, a nonzero resultant external force changes the velocity. Partial answer: 3." },
+    { id: "r1", kind: "criterion", verbatim: "A body will remain at rest or moving at a constant velocity unless acted on by an (external) force", marks: 6, contextNote: "More precisely, a nonzero resultant external force changes the velocity. partial answer e.g. incomplete answer, Newton's 2nd or 3rd law (3)", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -31239,7 +31174,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the acceleration of the car during the collision.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(a= (v−u)/t = (0−15)/0.4 =−)37.5(ms⁻²)", marks: 9, contextNote: "a = (0 − 15)/0.4 = −37.5 m s⁻² when forward is positive. The deceleration magnitude is 37.5 m s⁻². Correct formula: 6; partial method: 3." },
+    { id: "r1", kind: "criterion", verbatim: "(a= (v−u)/t = (0−15)/0.4 =−)37.5(ms⁻²)", marks: 9, contextNote: "a = (0 − 15)/0.4 = −37.5 m s⁻² when forward is positive. The deceleration magnitude is 37.5 m s⁻². Correct formula: 6; partial method: 3.", permittedMarks: [0,3,6,9] },
     ],
     questionFigure: {
           "candId": "physics-2011-ol-q6-ii-question",
@@ -31270,7 +31205,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the net force acting on the car during the collision.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(F=1400 × 37.5 = ) 52500 (N) // answer consistent with (ii)", marks: 6, contextNote: "Magnitude 52500 N, opposite the original motion. Signed force is −52500 N for forward-positive coordinates. Correct formula or partial answer: 3; allow consistent follow-through." },
+    { id: "r1", kind: "criterion", verbatim: "(F=1400 × 37.5 = ) 52500 (N) // answer consistent with (ii)", marks: 6, contextNote: "Magnitude 52500 N, opposite the original motion. Signed force is −52500 N for forward-positive coordinates. Correct formula or partial answer: 3; allow consistent follow-through.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2011-ol-q6-car",
@@ -31314,7 +31249,7 @@ export const CARDS: SecCard[] = [
     questionText: "What happened to the kinetic energy of the moving car?",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "converted to heat / converted to sound / converted to potential energy / used to deform car / tree", marks: null, contextNote: "Two valid energy destinations, first 6 then 3. Partial answer: 3. Avoid counting deformation and its stored energy twice as the same destination.", group: {"claimMax":2,"perOption":3,"options":["converted to heat","converted to sound","converted to potential energy","used to deform car / tree"],"perOptionSteps":[6,3]} },
+    { id: "r1", kind: "criterion", verbatim: "converted to heat / converted to sound / converted to potential energy / used to deform car / tree", marks: 9, contextNote: "Two valid energy destinations, first 6 then 3. Partial answer: 3. Avoid counting deformation and its stored energy twice as the same destination.", permittedMarks: [0,3,6,9] },
     ],
     figure: {
           "candId": "physics-2011-ol-q6-car",
@@ -31336,7 +31271,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain, with reference to Newton’s laws of motion, how this could occur.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "states or implies use of Newton’s law(s) in explanation", marks: 4, contextNote: "When the car stops, an unrestrained passenger continues moving forward through inertia and can strike another occupant. Explain using Newton’s first law; partial explanation: 2." },
+    { id: "r1", kind: "criterion", verbatim: "states or implies use of Newton’s law(s) in explanation", marks: 4, contextNote: "When the car stops, an unrestrained passenger continues moving forward through inertia and can strike another occupant. Explain using Newton’s first law; partial explanation: 2.", permittedMarks: [0,2,4] },
     ],
     figure: {
           "candId": "physics-2011-ol-q6-car",
@@ -31380,7 +31315,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain the underlined terms.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "reflection is the bouncing of a wave off an obstacle / mirror // correct diagram", marks: 6, contextNote: "Explain the named term. A correct diagram is accepted; partial answer: 3. The scheme separately prices each definition at 6." },
+    { id: "r1", kind: "criterion", verbatim: "reflection is the bouncing of a wave off an obstacle / mirror // correct diagram", marks: 6, contextNote: "Explain the named term. A correct diagram is accepted; partial answer: 3. The scheme separately prices each definition at 6.", permittedMarks: [0,3,6] },
     ],
     questionFigure: {
           "candId": "physics-2011-ol-q7-terms-question",
@@ -31402,7 +31337,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain the underlined terms.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "refraction is the bending of a wave when it enters a different substance // correct diagram", marks: 6, contextNote: "Explain the named term. A correct diagram is accepted; partial answer: 3. The scheme separately prices each definition at 6." },
+    { id: "r1", kind: "criterion", verbatim: "refraction is the bending of a wave when it enters a different substance // correct diagram", marks: 6, contextNote: "Explain the named term. A correct diagram is accepted; partial answer: 3. The scheme separately prices each definition at 6.", permittedMarks: [0,3,6] },
     ],
     questionFigure: {
           "candId": "physics-2011-ol-q7-terms-question",
@@ -31438,7 +31373,7 @@ export const CARDS: SecCard[] = [
     questionText: "State the laws of reflection of light.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "angle of incidence is equal to the angle of reflection / incident ray, the normal, and the reflected ray are coplanar", marks: null, contextNote: "Both laws: 9; one: 6; partial answer: 3. This is a two-of-two checklist, not a choice to omit a required law.", group: {"claimMax":2,"perOption":3,"options":["angle of incidence is equal to the angle of reflection","incident ray, the normal, and the reflected ray are coplanar"],"perOptionSteps":[6,3]} },
+    { id: "r1", kind: "criterion", verbatim: "angle of incidence is equal to the angle of reflection\nincident ray, the normal, and the reflected ray are coplanar", marks: 9, contextNote: "Both laws: 9; one: 6; partial answer: 3. This is a two-of-two checklist, not a choice to omit a required law.", permittedMarks: [0,3,6,9] },
     ],
   } as SecCard,
   {
@@ -31452,7 +31387,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain, with the aid of a diagram, how total internal reflection can occur.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "correct diagram and explanation", marks: 9, contextNote: "Light travels from higher to lower refractive index with incidence above the critical angle; it is reflected back into the first medium. Complete explanation and diagram: 9; correct explanation without a diagram or the relevant single source diagram: 6; partial: 3." },
+    { id: "r1", kind: "criterion", verbatim: "correct diagram and explanation", marks: 9, contextNote: "Light travels from higher to lower refractive index with incidence above the critical angle; it is reflected back into the first medium. Complete explanation and diagram: 9; correct explanation without a diagram or the relevant single source diagram: 6; partial: 3.\npartial answer e.g. left hand diagram", permittedMarks: [0,3,6,9] },
     ],
     figure: {
           "candId": "physics-2011-ol-q7-tir-solution",
@@ -31475,7 +31410,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is meant by the ‘critical angle’ in total internal reflection?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "the angle of incidence above which total internal reflection occurs / the angle of incidence where the angle of refraction is 90°", marks: 6, contextNote: "Measured in the higher-refractive-index medium. Partial answer: 3." },
+    { id: "r1", kind: "criterion", verbatim: "the angle of incidence above which total internal reflection occurs / the angle of incidence where the angle of refraction is 90°", marks: 6, contextNote: "Measured in the higher-refractive-index medium. partial answer e.g. angle in the more dense medium (3)", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2011-ol-q7-tir-solution",
@@ -31498,7 +31433,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a diagram to show how light waves travel along an optical fibre.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "correct diagram to include fibre, indication of two media, multiple reflections", marks: 9, contextNote: "Show repeated total internal reflections at the core boundary. One omission: 6; partial answer: 3." },
+    { id: "r1", kind: "criterion", verbatim: "correct diagram to include fibre, indication of two media, multiple reflections", marks: 9, contextNote: "Show repeated total internal reflections at the core boundary. One omission: 6; partial answer: 3.", permittedMarks: [0,3,6,9] },
     ],
     questionFigure: {
           "candId": "physics-2011-ol-q7-fibre-question",
@@ -31572,7 +31507,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is meant by a thermometric property?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "a property that changes with temperature /heat (change)", marks: 6, contextNote: "A measurable property that varies with temperature. Partial answer: 3." },
+    { id: "r1", kind: "criterion", verbatim: "a property that changes with temperature /heat (change)", marks: 6, contextNote: "A measurable property that varies with temperature. Partial answer: 3.", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -31585,7 +31520,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name two different thermometric properties.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "length of mercury column / colour / E / V / R", marks: null, contextNote: "Any two properties: first 5, second 1. Examples include liquid-column length, colour, thermocouple e.m.f. E, volume V and resistance R. Partial answer: 3.", openList: true, group: {"claimMax":2,"perOption":1,"options":["length of mercury column","colour","E","V","R"],"perOptionSteps":[5,1]} },
+    { id: "r1", kind: "criterion", verbatim: "length of mercury column / colour / E / V / R", marks: 6, contextNote: "Any two properties: first 5, second 1. Examples include liquid-column length, colour, thermocouple e.m.f. E, volume V and resistance R. Partial answer: 3.\npartial answer e.g. mercury and alcohol", permittedMarks: [0,3,5,6], openList: true },
     ],
   } as SecCard,
   {
@@ -31611,7 +31546,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe how to calibrate a thermometer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "point", verbatim: "apparatus: container of water, heat source, un-calibrated thermometer calibrated thermometer, marker", marks: 6, contextNote: "Any three suitable apparatus pieces earn 6; one earns 3. The source does not assign 2 marks to each item." },
+    { id: "r1", kind: "criterion", verbatim: "apparatus: container of water, heat source, un-calibrated thermometer calibrated thermometer, marker", marks: 6, contextNote: "Any three suitable apparatus pieces earn 6; one earns 3. The source does not assign 2 marks to each item.", permittedMarks: [0,3,6] },
     { id: "r2", kind: "point", verbatim: "procedure: place the thermometers in water, heat to different temperatures", marks: 3 },
     { id: "r3", kind: "point", verbatim: "and mark / plot calibration curve", marks: 3, contextNote: "Compare the uncalibrated thermometer with the calibrated thermometer at several temperatures. Diagrams and valid alternative methods accepted." },
     ],
@@ -31626,7 +31561,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why is there a need for a standard thermometer?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "because different thermometric properties give different results // thermometers respond differently // to ensure a consistent measure // for calibration, etc.", marks: 6, contextNote: "A standard gives a consistent temperature reference because thermometric properties respond differently. Partial answer: 3." },
+    { id: "r1", kind: "criterion", verbatim: "because different thermometric properties give different results // thermometers respond differently // to ensure a consistent measure // for calibration, etc.", marks: 6, contextNote: "A standard gives a consistent temperature reference because thermometric properties respond differently. partial answer e.g. accuracy (3)", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -31640,7 +31575,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the energy required to raise the temperature of the water to 100 °C.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "point", verbatim: "1.78 × 10⁵(J)", marks: 9, contextNote: "Q = mcΔT = 0.500 × 4180 × (100 − 15) = 177650 J ≈1.78 ×10⁵ J. At least two quantities substituted correctly: 6; one: 3." },
+    { id: "r1", kind: "criterion", verbatim: "1.78 × 10⁵(J)", marks: 9, contextNote: "Q = mcΔT = 0.500 × 4180 × (100 − 15) = 177650 J ≈1.78 ×10⁵ J. At least two quantities substituted correctly: 6; one: 3.", permittedMarks: [0,3,6,9] },
     ],
     questionFigure: {
           "candId": "physics-2011-ol-q8-energy-question",
@@ -31692,7 +31627,7 @@ export const CARDS: SecCard[] = [
     questionText: "How long will it take the kettle to heat the water to 100 °C?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "89 (s) // answer consistent with (i) and (ii)", marks: 6, contextNote: "t = Q/P = 177650/2000 ≈88.8 s, assuming all the supplied heat warms the water. Formula/partial method: 3; allow consistent follow-through." },
+    { id: "r1", kind: "criterion", verbatim: "89 (s) // answer consistent with (i) and (ii)", marks: 6, contextNote: "t = Q/P = 177650/2000 ≈88.8 s, assuming all the supplied heat warms the water. Formula/partial method: 3; allow consistent follow-through.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2011-ol-q8-kettle",
@@ -31738,7 +31673,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r1", kind: "point", verbatim: "induced emf", marks: 3 },
     { id: "r2", kind: "point", verbatim: "is directly proportional to", marks: 3 },
-    { id: "r3", kind: "point", verbatim: "rate of change of magnetic flux", marks: 3, contextNote: "Induced e.m.f. is proportional to the rate of change of magnetic flux linkage. Partial answer: 3." },
+    { id: "r3", kind: "point", verbatim: "rate of change of magnetic flux", marks: 3, contextNote: "Induced e.m.f. is proportional to the rate of change of magnetic flux linkage. Partial answer: 3.\npartial answer e.g. Lenz’s law" },
     ],
   } as SecCard,
   {
@@ -31752,7 +31687,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is observed on the meter when the magnet is moved towards the coil?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "needle deflected / moves", marks: 6, contextNote: "Partial answer: 3." },
+    { id: "r1", kind: "criterion", verbatim: "needle deflected / moves", marks: 6, contextNote: "Partial answer: 3.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2011-ol-q9-coil",
@@ -31823,7 +31758,7 @@ export const CARDS: SecCard[] = [
     questionText: "How would changing the speed of the magnet affect the observations?",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r1", kind: "point", verbatim: "more deflection if faster / less deflection if slower", marks: 5, contextNote: "Faster motion changes flux more rapidly. Partial answer: 3." },
+    { id: "r1", kind: "criterion", verbatim: "more deflection if faster / less deflection if slower", marks: 5, contextNote: "Faster motion changes flux more rapidly. partial answer e.g. incomplete answer (3)", permittedMarks: [0,3,5] },
     ],
     figure: {
           "candId": "physics-2011-ol-q9-coil",
@@ -31860,9 +31795,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a labelled diagram showing the structure of a transformer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(primary) coil", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "(secondary) coil", marks: 3 },
-    { id: "r3", kind: "point", verbatim: "(soft iron) core", marks: 3, contextNote: "Three correctly positioned, labelled components. Deduct 2 for no labels." },
+    { id: "r1", kind: "criterion", verbatim: "(primary) coil (3)\n(secondary) coil (3)\n(soft iron) core (3)", marks: 9, contextNote: "Three correctly positioned, labelled components. Deduct 2 for no labels.", permittedMarks: [0,1,3,4,6,7,9] },
     ],
     figure: {
           "candId": "physics-2011-ol-q9-transformer-solution",
@@ -31885,7 +31818,7 @@ export const CARDS: SecCard[] = [
     questionText: "The input coil of a transformer has 200 turns of wire and is connected to a 230 V a.c. supply. What is the voltage across the output coil, when it has 600 turns?",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "point", verbatim: "690 (V)", marks: 9, contextNote: "Vs/Vp = Ns/Np, so Vs = 230 × 600/200 = 690 V. At least two correctly substituted quantities: 6; correct formula/partial method: 3." },
+    { id: "r1", kind: "criterion", verbatim: "690 (V)", marks: 9, contextNote: "Vs/Vp = Ns/Np, so Vs = 230 × 600/200 = 690 V. At least two correctly substituted quantities: 6; correct formula/partial method: 3.", permittedMarks: [0,3,6,9] },
     ],
     figure: {
           "candId": "physics-2011-ol-q9-voltage-solution",
@@ -31931,7 +31864,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name the other two types of radiation emitted by radioactive sources.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "beta / β / gamma / γ", marks: null, contextNote: "Both beta and gamma are required: first 5, second 1. Partial answer: 3.", group: {"claimMax":2,"perOption":1,"options":["beta / β","gamma / γ"],"perOptionSteps":[5,1]} },
+    { id: "r1", kind: "criterion", verbatim: "beta / β\ngamma / γ", marks: 6, contextNote: "Both (5 + 1)\npartial answer e.g. electrons, em radiation (3)", permittedMarks: [0,3,5,6] },
     ],
     figure: {
           "candId": "physics-2011-ol-q10-radon",
@@ -32023,7 +31956,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why is it important to prevent radon gas entering your home?",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r1", kind: "point", verbatim: "because it causes (lung) cancer / causes disease", marks: 5, contextNote: "The answer sought is the health risk stated in the passage. Partial answer: 3." },
+    { id: "r1", kind: "criterion", verbatim: "because it causes (lung) cancer / causes disease", marks: 5, contextNote: "The answer sought is the health risk stated in the passage. partial answer e.g. it is dangerous (3)", permittedMarks: [0,3,5] },
     ],
     figure: {
           "candId": "physics-2011-ol-q10-radon",
@@ -32045,7 +31978,7 @@ export const CARDS: SecCard[] = [
     questionText: "If no more radon gas entered your home, how long would it be until one eight of the radon gas was left?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "12 (days)", marks: 6, contextNote: "One eighth is (½)³: three half-lives ×4 days =12 days. Use the rounded half-life in this question. Partial method: 3." },
+    { id: "r1", kind: "criterion", verbatim: "12 (days)", marks: 6, contextNote: "One eighth is (½)³: three half-lives ×4 days =12 days. Use the rounded half-life in this question. Partial method: 3.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2011-ol-q10-radon",
@@ -32067,7 +32000,7 @@ export const CARDS: SecCard[] = [
     questionText: "Give two uses of radioisotopes.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "medical / industrial / agriculture / smoke detectors / energy source", marks: null, contextNote: "Two distinct uses, first 5 then 1. Partial answer: 3.", openList: true, group: {"claimMax":2,"perOption":1,"options":["medical","industrial","agriculture","smoke detectors","energy source"],"perOptionSteps":[5,1]} },
+    { id: "r1", kind: "criterion", verbatim: "medical / industrial / agriculture / smoke detectors / energy source", marks: 6, contextNote: "Two distinct uses, first 5 then 1. Partial answer: 3.", permittedMarks: [0,3,5,6], openList: true },
     ],
     figure: {
           "candId": "physics-2011-ol-q10-radon",
@@ -32111,7 +32044,7 @@ export const CARDS: SecCard[] = [
     questionText: "Who explained the photoelectric effect?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "Einstein", marks: 7, contextNote: "Partial answer: 4." },
+    { id: "r1", kind: "criterion", verbatim: "Einstein", marks: 7, contextNote: "Partial answer: 4.", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2011-ol-q11-passage",
@@ -32133,7 +32066,7 @@ export const CARDS: SecCard[] = [
     questionText: "What happens when light shines on certain metals?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "it transfers its energy to metal/ electrons // electrons are emitted", marks: 7, contextNote: "Partial answer: 4." },
+    { id: "r1", kind: "criterion", verbatim: "it transfers its energy to metal/ electrons // electrons are emitted", marks: 7, contextNote: "partial answer e.g. transfer of energy (4)", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2011-ol-q11-passage",
@@ -32155,7 +32088,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why is a metal a good conductor of electricity?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "electrons are only loosely bound", marks: 7, contextNote: "Partial answer: 4." },
+    { id: "r1", kind: "criterion", verbatim: "electrons are only loosely bound", marks: 7, contextNote: "Partial answer: 4.", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2011-ol-q11-passage",
@@ -32177,7 +32110,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why does your skin feel warm when light shines on it?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "energy transferred from the light/radiation", marks: 7, contextNote: "Partial answer: 4." },
+    { id: "r1", kind: "criterion", verbatim: "energy transferred from the light/radiation", marks: 7, contextNote: "Partial answer: 4.", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2011-ol-q11-passage",
@@ -32199,7 +32132,7 @@ export const CARDS: SecCard[] = [
     questionText: "In the photoelectric effect, what happens when the intensity of the light is increased?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "number of electrons released increases.", marks: 7, contextNote: "At a fixed frequency above the threshold, higher intensity releases more electrons; it does not increase their maximum kinetic energy. Partial answer: 4." },
+    { id: "r1", kind: "criterion", verbatim: "number of electrons released increases.", marks: 7, contextNote: "At a fixed frequency above the threshold, higher intensity releases more electrons; it does not increase their maximum kinetic energy. Partial answer: 4.", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2011-ol-q11-passage",
@@ -32221,7 +32154,7 @@ export const CARDS: SecCard[] = [
     questionText: "How can the speed of electrons emitted in the photoelectric effect be controlled?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "change the frequency of the radiation", marks: 7, contextNote: "Change frequency: a higher frequency gives greater maximum kinetic energy above threshold. Partial answer: 4." },
+    { id: "r1", kind: "criterion", verbatim: "change the frequency of the radiation", marks: 7, contextNote: "Change frequency: a higher frequency gives greater maximum kinetic energy above threshold. Partial answer: 4.", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2011-ol-q11-passage",
@@ -32243,7 +32176,7 @@ export const CARDS: SecCard[] = [
     questionText: "Give one application of the photoelectric effect.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "photocell, alarms, photocopiers, light meters, photodiodes, etc", marks: 7, contextNote: "Partial answer: 4." },
+    { id: "r1", kind: "criterion", verbatim: "photocell, alarms, photocopiers, light meters, photodiodes, etc", marks: 7, contextNote: "partial answer e.g. TV, solar cell, non specific use (4)", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2011-ol-q11-passage",
@@ -32264,7 +32197,7 @@ export const CARDS: SecCard[] = [
     questionText: "State Boyle’s law.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(for a fixed mass of gas kept at a constant temperature) the pressure is inversely proportional to the volume // PV = k (when T and m are fixed)", marks: 6, contextNote: "Include fixed mass and constant temperature. Partial answer: 3." },
+    { id: "r1", kind: "criterion", verbatim: "(for a fixed mass of gas kept at a constant temperature) the pressure is inversely proportional to the volume // PV = k (when T and m are fixed)", marks: 6, contextNote: "Include fixed mass and constant temperature. partial answer e.g. incomplete statement (3)", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -32302,7 +32235,7 @@ export const CARDS: SecCard[] = [
     questionText: "What volume of gas will be available at the top of Mount Everest, when the gas is released from the tank?",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(V=) 700 (litres)", marks: 10, contextNote: "At constant temperature, P₁V₁ = P₂V₂: V₂ = (4.2 ×10⁶ ×5.0)/(3.0 ×10⁴) =700 litres. At least two correctly substituted quantities: 7; correct law/partial method: 4." },
+    { id: "r1", kind: "criterion", verbatim: "(V=) 700 (litres)", marks: 10, contextNote: "At constant temperature, P₁V₁ = P₂V₂: V₂ = (4.2 ×10⁶ ×5.0)/(3.0 ×10⁴) =700 litres. At least two correctly substituted quantities: 7; correct law/partial method: 4.", permittedMarks: [0,4,7,10] },
     ],
     questionFigure: {
           "candId": "physics-2011-ol-q12-volume-question",
@@ -32346,7 +32279,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is meant by the frequency limits of audibility?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "are the lowest and highest frequencies which humans can hear // range of frequencies which we can hear // 20 − 20 000 Hz", marks: 6, contextNote: "The conventional range given here is about 20 Hz to 20 kHz; individual hearing ranges vary. Partial answer: 3." },
+    { id: "r1", kind: "criterion", verbatim: "are the lowest and highest frequencies which humans can hear // range of frequencies which we can hear // 20 − 20 000 Hz", marks: 6, contextNote: "The conventional range given here is about 20 Hz to 20 kHz; individual hearing ranges vary. partial answer e.g. incomplete statement / 20 Hz (3)", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -32360,7 +32293,7 @@ export const CARDS: SecCard[] = [
     questionText: "What name is given to a sound whose frequency is greater than our upper frequency limit of audibility?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "ultrasonic", marks: 4, contextNote: "“Supersonic” concerns speed and is not the correct term; the source gives 2 for a partial answer." },
+    { id: "r1", kind: "criterion", verbatim: "ultrasonic", marks: 4, contextNote: "“Supersonic” concerns speed and is not the correct term; the source gives 2 for a partial answer.", permittedMarks: [0,2,4] },
     ],
   } as SecCard,
   {
@@ -32374,7 +32307,7 @@ export const CARDS: SecCard[] = [
     questionText: "A bat emitted a sound wave and detected its reflection from a wall 0.02 s later. Calculate the distance of the bat from the wall.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "3.4 (m)", marks: 6, contextNote: "The 0.02 s is a round trip: distance = vt/2 =340 ×0.02/2 =3.4 m. Correct method/partial answer: 3." },
+    { id: "r1", kind: "criterion", verbatim: "3.4 (m)", marks: 6, contextNote: "The 0.02 s is a round trip: distance = vt/2 =340 ×0.02/2 =3.4 m. partial answer e.g. correct equation (3)", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2011-ol-q12-bat",
@@ -32440,7 +32373,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the current supplied by the battery when the screwdriver is turned on.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(120= I(24)) = 5 (A)", marks: 6, contextNote: "P = IV, so I =120/24 =5 A. Correct formula/partial method: 3." },
+    { id: "r1", kind: "criterion", verbatim: "(120= I(24)) = 5 (A)", marks: 6, contextNote: "P = IV, so I =120/24 =5 A. Correct formula/partial method: 3.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2011-ol-q12-screwdriver",
@@ -32462,7 +32395,7 @@ export const CARDS: SecCard[] = [
     questionText: "What are alpha-particles?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "consist of two protons and two neutrons // helium (nucleus)", marks: 6, contextNote: "An alpha particle is a helium-4 nucleus, not a neutral helium atom. Partial answer: 3." },
+    { id: "r1", kind: "criterion", verbatim: "consist of two protons and two neutrons // helium (nucleus)", marks: 6, contextNote: "An alpha particle is a helium-4 nucleus, not a neutral helium atom. partial answer e.g. radioactive particles, any alpha property (3)", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2011-ol-q12-gold",
@@ -32506,7 +32439,7 @@ export const CARDS: SecCard[] = [
     questionText: "What did the experiment reveal about the structure of the atom?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "mainly empty space // (positive) nucleus at centre", marks: 6, contextNote: "The atom is mostly empty space with a small, positively charged nucleus. Either printed conclusion is accepted for 6; partial answer: 3." },
+    { id: "r1", kind: "criterion", verbatim: "mainly empty space // (positive) nucleus at centre", marks: 6, contextNote: "The atom is mostly empty space with a small, positively charged nucleus. Either printed conclusion is accepted for 6; partial answer: 3.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2011-ol-q12-gold",
@@ -32528,7 +32461,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name the scientist who designed the experiment.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "Rutherford", marks: 6, contextNote: "The historical scheme names Rutherford. Partial answer: 3." },
+    { id: "r1", kind: "criterion", verbatim: "Rutherford", marks: 6, contextNote: "The historical scheme names Rutherford. partial answer e.g. other named nuclear scientist (3)", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2011-ol-q12-gold",
@@ -32550,7 +32483,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name a suitable detector of alpha-particles.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "GM tube, solid state detector, cloud chamber, ionisation tube, ZnS screen, gold leaf electroscope, photographic film, etc.", marks: 4, contextNote: "A detector must be suitable for alpha particles; a thin entrance window is required where applicable. Partial answer: 2." },
+    { id: "r1", kind: "criterion", verbatim: "GM tube, solid state detector, cloud chamber, ionisation tube, ZnS screen, gold leaf electroscope, photographic film, etc.", marks: 4, contextNote: "A detector must be suitable for alpha particles; a thin entrance window is required where applicable. partial answer e.g. (monitor) badge (2)", permittedMarks: [0,2,4] },
     ],
     figure: {
           "candId": "physics-2011-ol-q12-gold",
@@ -32594,7 +32527,7 @@ export const CARDS: SecCard[] = [
     questionText: "How did you measure the applied force?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "weighed the mass (and pan) / mg // from the (digital Newton) balance", marks: 6, contextNote: "Use weight mg for the hanging mass and pan, or read a calibrated force meter. Partial answer: 3." },
+    { id: "r1", kind: "criterion", verbatim: "weighed the mass (and pan) / mg // from the (digital Newton) balance", marks: 6, contextNote: "Use weight mg for the hanging mass and pan, or read a calibrated force meter. Partial answer: 3.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2010-ol-q1-data",
@@ -32616,7 +32549,7 @@ export const CARDS: SecCard[] = [
     questionText: "How did you minimise the effect of friction during the experiment?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "slant/clean the runway // oil (the trolley) wheels / frictionless wheels", marks: 6, contextNote: "A slight slope can compensate for friction; give a method consistent with your apparatus. Partial answer: 3." },
+    { id: "r1", kind: "criterion", verbatim: "slant/clean the runway // oil (the trolley) wheels / frictionless wheels", marks: 6, contextNote: "A slight slope can compensate for friction; give a method consistent with your apparatus. Partial answer: 3.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2010-ol-q1-data",
@@ -32672,7 +32605,7 @@ export const CARDS: SecCard[] = [
     questionText: "What does your graph tell you about the relationship between the acceleration of the body and the force applied to it?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(they are ) proportional", marks: 7, contextNote: "Acceleration is directly proportional to applied force for this fixed mass; the line passes through the origin. Partial answer: 4." },
+    { id: "r1", kind: "criterion", verbatim: "(they are ) proportional", marks: 7, contextNote: "Acceleration is directly proportional to applied force for this fixed mass; the line passes through the origin. partial answer e.g. any reference to proportional (4)", permittedMarks: [0,4,7] },
     ],
     questionFigure: {
           "candId": "physics-2010-ol-q1-relationship-question",
@@ -32694,10 +32627,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a labelled diagram of the apparatus used in the experiment.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "point", verbatim: "block of metal // calorimeter with liquid", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "means of heating e.g. coil (and power supply)", marks: 3 },
-    { id: "r3", kind: "point", verbatim: "means of measuring energy supplied e.g. joulemeter", marks: 3 },
-    { id: "r4", kind: "point", verbatim: "insulation / (electronic) balance / stirrer /thermometer /other detail", marks: 3, contextNote: "Draw and label one consistent experimental arrangement. No labels: deduct 2; incorrect experiment: maximum 9." },
+    { id: "r1", kind: "criterion", verbatim: "block of metal // calorimeter with liquid (3)\nmeans of heating e.g. coil (and power supply) (3)\nmeans of measuring energy supplied e.g. joulemeter (3)\ninsulation / (electronic) balance / stirrer /thermometer /other detail (3)", marks: 12, contextNote: "Draw and label one consistent experimental arrangement. No labels: deduct 2; incorrect experiment: maximum 9.", permittedMarks: [0,1,3,4,6,7,9,10,12] },
     ],
   } as SecCard,
   {
@@ -32711,7 +32641,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe how the mass of the substance was determined.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(mass of metal block obtained with an electronic) balance // mass of calorimeter and warm water - mass of calorimeter", marks: 6, contextNote: "For liquid subtract the empty calorimeter mass; for a metal block weigh the block. Partial answer: 3." },
+    { id: "r1", kind: "criterion", verbatim: "(mass of metal block obtained with an electronic) balance // mass of calorimeter and warm water - mass of calorimeter", marks: 6, contextNote: "For liquid subtract the empty calorimeter mass; for a metal block weigh the block. partial answer e.g. weigh it (3)", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -32725,7 +32655,7 @@ export const CARDS: SecCard[] = [
     questionText: "What other measurements did the student take during the experiment?",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "initial/minimum temperature / final/maximum temperature / joules supplied /VIt / mass of calorimeter", marks: null, contextNote: "Two valid measurements, first 6 then 3. A partial electrical measurement such as current, voltage or time earns 3. Use measurements consistent with your method.", group: {"claimMax":2,"perOption":3,"options":["initial/minimum temperature","final/maximum temperature","joules supplied /VIt","mass of calorimeter"],"perOptionSteps":[6,3]} },
+    { id: "r1", kind: "criterion", verbatim: "initial/minimum temperature / final/maximum temperature / joules supplied /VIt / mass of calorimeter", marks: 9, contextNote: "Two valid measurements, first 6 then 3. A partial electrical measurement such as current, voltage or time earns 3. Use measurements consistent with your method.\npartial answer e.g. current, voltage, time", permittedMarks: [0,3,6,9] },
     ],
   } as SecCard,
   {
@@ -32739,7 +32669,7 @@ export const CARDS: SecCard[] = [
     questionText: "Give the formula used to calculate the specific heat capacity of the substance.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "E=mcΔθ // VIt = mwcwΔθ + mcalccalΔθ // any valid formula", marks: 7, contextNote: "For a directly heated substance E = mcΔθ. Include the calorimeter term when needed, as in the original alternative. One correct part or a partial word formula: 4." },
+    { id: "r1", kind: "criterion", verbatim: "E=mcΔθ // VIt = mwcwΔθ + mcalccalΔθ // any valid formula", marks: 7, contextNote: "For a directly heated substance E = mcΔθ. Include the calorimeter term when needed, as in the original alternative. One correct part or a partial word formula: 4.", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2010-ol-q2-formula-solution",
@@ -32762,7 +32692,7 @@ export const CARDS: SecCard[] = [
     questionText: "Give a precaution that the student should have taken to get an accurate result.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "initial temperature below room temperature (to help compensate for heat loss), repeat and get an average, insulate, etc.", marks: 6, contextNote: "Give one complete precaution suitable for the chosen experiment. Partial answer: 3." },
+    { id: "r1", kind: "criterion", verbatim: "initial temperature below room temperature (to help compensate for heat loss), repeat and get an average, insulate, etc.", marks: 6, contextNote: "Give one complete precaution suitable for the chosen experiment. partial answer e.g. repeat (3)", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -32821,7 +32751,7 @@ export const CARDS: SecCard[] = [
     questionText: "How was the position of the real image located?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "move the screen/object until a clear (inverted) image (is obtained) // by focussing", marks: 6, contextNote: "Partial answer, such as mentioning the screen: 3." },
+    { id: "r1", kind: "criterion", verbatim: "move the screen/object until a clear (inverted) image (is obtained) // by focussing", marks: 6, contextNote: "Partial answer, such as mentioning the screen: 3.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2010-ol-q3-data",
@@ -32843,7 +32773,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the value for the focal length f of the mirror using the above data.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "point", verbatim: "f = 15.5 (cm)", marks: 12, contextNote: "Use 1/f = 1/u + 1/v for all three pairs, then average: 15.29, 15.48 and 15.75 cm give 15.5 cm. Two correct calculations: 9; one: 6; partial method: 3. All original workings are shown." },
+    { id: "r1", kind: "criterion", verbatim: "f = 15.5 (cm)", marks: 12, contextNote: "Use 1/f = 1/u + 1/v for all three pairs, then average: 15.29, 15.48 and 15.75 cm give 15.5 cm. Two correct calculations: 9; one: 6; partial method: 3. All original workings are shown.", permittedMarks: [0,3,6,9,12] },
     ],
     questionFigure: {
           "candId": "physics-2010-ol-q3-calculation-question",
@@ -32874,7 +32804,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why did the student repeat the experiment?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "greater accuracy / more reliable result / minimise errors", marks: 4, contextNote: "Partial answer, such as obtaining an average: 2." },
+    { id: "r1", kind: "criterion", verbatim: "greater accuracy / more reliable result / minimise errors", marks: 4, contextNote: "Partial answer, such as obtaining an average: 2.", permittedMarks: [0,2,4] },
     ],
     figure: {
           "candId": "physics-2010-ol-q3-data",
@@ -32896,7 +32826,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe how the student measured the resistance of the wire.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "ohmmeter / (digital) multimeter", marks: 6, contextNote: "Use an ohmmeter or digital multimeter. The alternative is to measure voltage and current and calculate R = V/I. Partial answer: 3." },
+    { id: "r1", kind: "criterion", verbatim: "ohmmeter / (digital) multimeter", marks: 6, contextNote: "Use an ohmmeter or digital multimeter. The alternative is to measure voltage and current and calculate R = V/I. partial answer e.g. measure I / ammeter (3)", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2010-ol-q4-data",
@@ -32918,7 +32848,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe how the length of the wire was measured.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(ensure the wire is taut and measure the length between the crocodile clips using a) metre-stick", marks: 4, contextNote: "Measure the length carrying the current between the connections. Partial detail: 2." },
+    { id: "r1", kind: "criterion", verbatim: "(ensure the wire is taut and measure the length between the crocodile clips using a) metre-stick", marks: 4, contextNote: "Measure the length carrying the current between the connections. Partial detail: 2.", permittedMarks: [0,2,4] },
     ],
     figure: {
           "candId": "physics-2010-ol-q4-data",
@@ -32940,7 +32870,7 @@ export const CARDS: SecCard[] = [
     questionText: "What instrument did the student use to measure the diameter of the wire?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "micrometer / digital callipers", marks: 6, contextNote: "Partial answer: 3." },
+    { id: "r1", kind: "criterion", verbatim: "micrometer / digital callipers", marks: 6, contextNote: "partial answer e.g. vernier (3)", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2010-ol-q4-data",
@@ -32962,7 +32892,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why did the student measure the diameter of the wire at different places?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "to get average (diameter) // as wire may not be uniform", marks: 6, contextNote: "Partial explanation: 3." },
+    { id: "r1", kind: "criterion", verbatim: "to get average (diameter) // as wire may not be uniform", marks: 6, contextNote: "Partial explanation: 3.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2010-ol-q4-data",
@@ -33015,7 +32945,7 @@ export const CARDS: SecCard[] = [
     questionText: "Find the resistivity of nichrome.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "point", verbatim: "1.25 - 1.29 × 10 ⁻⁶ (Ω m) // answer consistent with (iv)", marks: 9, contextNote: "Use ρ = RA/l with l = 0.488 m and the area found from the diameter readings. Correct substitution: 6; partial substitution: 3. Accept consistent follow-through." },
+    { id: "r1", kind: "criterion", verbatim: "1.25 - 1.29 × 10 ⁻⁶ (Ω m) // answer consistent with (iv)", marks: 9, contextNote: "Use ρ = RA/l with l = 0.488 m and the area found from the diameter readings. Correct substitution: 6; partial substitution: 3. Accept consistent follow-through.", permittedMarks: [0,3,6,9] },
     ],
     questionFigure: {
           "candId": "physics-2010-ol-q4-resistivity-question",
@@ -33045,7 +32975,7 @@ export const CARDS: SecCard[] = [
     questionText: "State Boyle’s law.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(for a fixed mass of gas kept at a constant temperature) the pressure is inversely proportional to the volume // PV = k (when T and m are fixed)", marks: 7, contextNote: "State both fixed mass and constant temperature. Partial answer: 4." },
+    { id: "r1", kind: "criterion", verbatim: "(for a fixed mass of gas kept at a constant temperature) the pressure is inversely proportional to the volume // PV = k (when T and m are fixed)", marks: 7, contextNote: "State both fixed mass and constant temperature. partial answer e.g. incomplete statement (4)", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -33079,7 +33009,7 @@ export const CARDS: SecCard[] = [
     questionText: "State Archimedes’ Principle.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(when a body is immersed in a fluid/liquid it experiences an) upthrust equal (in size) to the weight of the fluid displaced", marks: 7, contextNote: "Partial statement: 4." },
+    { id: "r1", kind: "criterion", verbatim: "(when a body is immersed in a fluid/liquid it experiences an) upthrust equal (in size) to the weight of the fluid displaced", marks: 7, contextNote: "Partial statement: 4.", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -33105,7 +33035,7 @@ export const CARDS: SecCard[] = [
     questionText: "If the temperature of an object is 28 °C, what is its temperature in Kelvin?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(273.15+28 = ) 301(.15 K)", marks: 7, contextNote: "Kelvin temperature = Celsius temperature + 273.15; 301 K is accepted. Partial answer: 4." },
+    { id: "r1", kind: "criterion", verbatim: "(273.15+28 = ) 301(.15 K)", marks: 7, contextNote: "Kelvin temperature = Celsius temperature + 273.15; 301 K is accepted. partial answer e.g. 273 / mention of adding // 245 (4)", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -33118,7 +33048,7 @@ export const CARDS: SecCard[] = [
     questionText: "Give one difference between a light wave and a sound wave.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(light waves) travel faster (than sound waves)// light travels in transverse waves // sound in longitudinal waves // etc.", marks: 7, contextNote: "Give one valid comparison, for example light is transverse and sound in air is longitudinal. Partial answer: 4." },
+    { id: "r1", kind: "criterion", verbatim: "(light waves) travel faster (than sound waves)// light travels in transverse waves // sound in longitudinal waves // etc.", marks: 7, contextNote: "Give one valid comparison, for example light is transverse and sound in air is longitudinal. partial answer e.g. difference stated but in reverse order (4)", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -33153,7 +33083,7 @@ export const CARDS: SecCard[] = [
     questionText: "Give a common use of a capacitor.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "store charge // tune radio // flash guns // smoothing // filtering // etc.", marks: 7, contextNote: "One valid specific use. Partial answer: 4." },
+    { id: "r1", kind: "criterion", verbatim: "store charge // tune radio // flash guns // smoothing // filtering // etc.", marks: 7, contextNote: "One valid specific use. partial answer e.g. used in radios/cars (4)", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -33166,7 +33096,7 @@ export const CARDS: SecCard[] = [
     questionText: "In semiconductors, what is meant by doping?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "adding impurity/atoms and a relevant detail e.g. to change conductivity", marks: 7, contextNote: "Add a controlled impurity to a semiconductor to change its conductivity. Partial answer: 4." },
+    { id: "r1", kind: "criterion", verbatim: "adding impurity/atoms and a relevant detail e.g. to change conductivity", marks: 7, contextNote: "Add a controlled impurity to a semiconductor to change its conductivity. partial answer e.g. adding impurities, adding a substance (4)", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -33192,7 +33122,7 @@ export const CARDS: SecCard[] = [
     questionText: "Define (a) momentum",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "momentum = (mass)(velocity) // p = mv", marks: 6, contextNote: "Partial answer: 3." },
+    { id: "r1", kind: "criterion", verbatim: "momentum = (mass)(velocity) // p = mv", marks: 6, contextNote: "Partial answer: 3.", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -33205,7 +33135,7 @@ export const CARDS: SecCard[] = [
     questionText: "Define kinetic energy.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "energy due to motion", marks: 6, contextNote: "Energy due to motion; Eₖ = ½mv² is also accepted. Partial answer: 3." },
+    { id: "r1", kind: "criterion", verbatim: "energy due to motion", marks: 6, contextNote: "Energy due to motion; Eₖ = ½mv² is also accepted. Partial answer: 3.", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -33218,7 +33148,7 @@ export const CARDS: SecCard[] = [
     questionText: "State the principle of conservation of momentum.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "point", verbatim: "momentum before = momentum after // m₁ u₁ + m₂ u₂ = m₁ v₁ + m₂ v₂", marks: 9, contextNote: "Total momentum of a closed system remains constant when no resultant external force acts. Deduct 3 per error; partial statement: 3." },
+    { id: "r1", kind: "criterion", verbatim: "momentum before = momentum after // m₁ u₁ + m₂ u₂ = m₁ v₁ + m₂ v₂", marks: 9, contextNote: "Total momentum of a closed system remains constant when no resultant external force acts. Deduct 3 per error; partial statement: 3.", permittedMarks: [0,3,6,9] },
     ],
   } as SecCard,
   {
@@ -33277,7 +33207,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the momentum of the two skaters after the collision?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "300 (kg m s⁻¹ )", marks: 6, contextNote: "Total momentum remains 300 kg m s⁻¹. Partial answer: 3." },
+    { id: "r1", kind: "criterion", verbatim: "300 (kg m s⁻¹ )", marks: 6, contextNote: "Total momentum remains 300 kg m s⁻¹. partial answer e.g. 0 (kg m s−1 ) (3)", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2010-ol-q6-skaters",
@@ -33299,7 +33229,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the speed of the two skaters after the collision.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "v = 2.5 (m s⁻¹ )", marks: 6, contextNote: "Use 300 = (50 + 70)v. Partial method: 3." },
+    { id: "r1", kind: "criterion", verbatim: "v = 2.5 (m s⁻¹ )", marks: 6, contextNote: "Use 300 = (50 + 70)v. Partial method: 3.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2010-ol-q6-skaters",
@@ -33367,7 +33297,7 @@ export const CARDS: SecCard[] = [
     questionText: "Comment on the total kinetic energy values before and after the collision.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "kinetic energy not conserved in collision // answer consistent with (iv) and (v)", marks: 4, contextNote: "Before: 900 J; after: 375 J. The difference transfers to other forms, such as deformation, heat and sound. Partial answer: 2." },
+    { id: "r1", kind: "criterion", verbatim: "kinetic energy not conserved in collision // answer consistent with (iv) and (v)", marks: 4, contextNote: "Before: 900 J; after: 375 J. The difference transfers to other forms, such as deformation, heat and sound. Partial answer: 2.", permittedMarks: [0,2,4] },
     ],
     figure: {
           "candId": "physics-2010-ol-q6-skaters",
@@ -33415,7 +33345,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is meant by the frequency of a wave?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "number of waves (passing a point) per second", marks: 6, contextNote: "Partial answer: 3." },
+    { id: "r1", kind: "criterion", verbatim: "number of waves (passing a point) per second", marks: 6, contextNote: "Partial answer: 3.", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -33428,7 +33358,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain the term natural frequency?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "frequency objects tends to vibrate at (when set in motion) // resonance frequency", marks: 6, contextNote: "The frequency of free oscillation after a disturbance. Partial answer: 3." },
+    { id: "r1", kind: "criterion", verbatim: "frequency objects tends to vibrate at (when set in motion) // resonance frequency", marks: 6, contextNote: "The frequency of free oscillation after a disturbance. partial answer e.g. lowest frequency (3)", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -33442,7 +33372,7 @@ export const CARDS: SecCard[] = [
     questionText: "If the natural frequency of a vibrating string is 250 Hz, calculate the wavelength of the sound produced.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "point", verbatim: "1.36 (m)", marks: 9, contextNote: "λ = c/f = 340/250 = 1.36 m. Correct substitution: 6; partial method: 3." },
+    { id: "r1", kind: "criterion", verbatim: "1.36 (m)", marks: 9, contextNote: "λ = c/f = 340/250 = 1.36 m. Correct substitution: 6; partial method: 3.", permittedMarks: [0,3,6,9] },
     ],
     figure: {
           "candId": "physics-2010-ol-q7-wavelength-solution",
@@ -33464,7 +33394,7 @@ export const CARDS: SecCard[] = [
     questionText: "State the wave property on which (c) the loudness, (d) the pitch, of a musical note depends.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "(c) (loudness depends on) amplitude / energy // frequency / (d) (pitch depends on ) frequency / wavelength", marks: null, contextNote: "Give both matches: loudness–amplitude (or energy/intensity), pitch–frequency. First correct match earns 6, second 3. Use amplitude for loudness when practising; the historical scheme also lists frequency. Other partial answer: 3.", group: {"claimMax":2,"perOption":3,"options":["(c) (loudness depends on) amplitude / energy // frequency","(d) (pitch depends on ) frequency / wavelength"],"perOptionSteps":[6,3]} },
+    { id: "r1", kind: "criterion", verbatim: "(c) (loudness depends on) amplitude / energy // frequency\n(d) (pitch depends on ) frequency / wavelength", marks: 9, contextNote: "Give both matches: loudness–amplitude (or energy/intensity), pitch–frequency. First correct match earns 6, second 3. Use amplitude for loudness when practising; the historical scheme also lists frequency. Other partial answer: 3.\npartial answer e.g. other property", permittedMarks: [0,3,6,9] },
     ],
   } as SecCard,
   {
@@ -33478,7 +33408,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain why.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "resonance // transfer of energy", marks: 6, contextNote: "The sound frequency matches the glass’s natural frequency, transferring energy into large oscillations. Partial answer: 3." },
+    { id: "r1", kind: "criterion", verbatim: "resonance // transfer of energy", marks: 6, contextNote: "The sound frequency matches the glass’s natural frequency, transferring energy into large oscillations. Partial answer: 3.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2010-ol-q7-glass",
@@ -33525,7 +33455,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is heat?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(heat is a form of) energy", marks: 6, contextNote: "Heat is energy transferred because of a temperature difference. Partial answer: 3." },
+    { id: "r1", kind: "criterion", verbatim: "(heat is a form of) energy", marks: 6, contextNote: "Heat is energy transferred because of a temperature difference. Partial answer: 3.", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -33569,7 +33499,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain the term U-value.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "measure of heat transmission / measure of insulation", marks: 6, contextNote: "Lower U-value means less heat transmitted for the same area and temperature difference. Partial answer: 3." },
+    { id: "r1", kind: "criterion", verbatim: "measure of heat transmission / measure of insulation", marks: 6, contextNote: "Lower U-value means less heat transmitted for the same area and temperature difference. partial answer e.g. insulation (3)", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -33582,7 +33512,7 @@ export const CARDS: SecCard[] = [
     questionText: "How can the U-value of the walls of a house be reduced?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "any valid example e.g. (thicker) insulation, double glazed windows, etc.", marks: 4, contextNote: "For the walls, use added or improved insulation. Partial answer: 2." },
+    { id: "r1", kind: "criterion", verbatim: "any valid example e.g. (thicker) insulation, double glazed windows, etc.", marks: 4, contextNote: "For the walls, use added or improved insulation. partial answer e.g. close windows (2)", permittedMarks: [0,2,4] },
     ],
   } as SecCard,
   {
@@ -33662,7 +33592,7 @@ export const CARDS: SecCard[] = [
     questionText: "The heating coil in the hot water tank is near the bottom. Explain why.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "water is heated by convection / hot water rises, etc.", marks: 4, contextNote: "Warm water rises and cooler water sinks, setting up convection through the tank. Partial answer: 2." },
+    { id: "r1", kind: "criterion", verbatim: "water is heated by convection / hot water rises, etc.", marks: 4, contextNote: "Warm water rises and cooler water sinks, setting up convection through the tank. Partial answer: 2.", permittedMarks: [0,2,4] },
     ],
     figure: {
           "candId": "physics-2010-ol-q8-solar",
@@ -33722,7 +33652,7 @@ export const CARDS: SecCard[] = [
     questionText: "How would you detect the presence of an electric field?",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "point", verbatim: "using an electroscope // electric field sensor // electric field meter", marks: 9, contextNote: "A named appropriate instrument earns 9. A general meter or suitable charged object: 6; partial answer: 3." },
+    { id: "r1", kind: "criterion", verbatim: "using an electroscope // electric field sensor // electric field meter", marks: 9, contextNote: "A named appropriate instrument earns 9. A general meter or suitable charged object: 6; partial answer e.g. mention of charge, detects magnetic field (3)", permittedMarks: [0,3,6,9] },
     ],
   } as SecCard,
   {
@@ -33750,7 +33680,7 @@ export const CARDS: SecCard[] = [
     questionText: "How does the lightning conductor prevent damage to the building?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "provides (safe) path for flow of current if struck // it earths the building // allows easy path for discharge //other suitable explanation", marks: 6, contextNote: "It provides a conducting path to earth. Partial answer: 3." },
+    { id: "r1", kind: "criterion", verbatim: "provides (safe) path for flow of current if struck // it earths the building // allows easy path for discharge //other suitable explanation", marks: 6, contextNote: "It provides a conducting path to earth. Partial answer: 3.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2010-ol-q9-lightning",
@@ -33772,7 +33702,7 @@ export const CARDS: SecCard[] = [
     questionText: "Suggest a suitable material for a lightning conductor.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "metal / named metal e.g. copper / aluminium", marks: 4, contextNote: "Partial answer: 2." },
+    { id: "r1", kind: "criterion", verbatim: "metal / named metal e.g. copper / aluminium", marks: 4, contextNote: "Partial answer: 2.", permittedMarks: [0,2,4] },
     ],
     figure: {
           "candId": "physics-2010-ol-q9-lightning",
@@ -33793,7 +33723,7 @@ export const CARDS: SecCard[] = [
     questionText: "State Ohm’s law.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "V ∝ I // V = I R (at a constant temperature)", marks: 6, contextNote: "Potential difference is proportional to current at constant temperature. Partial answer: 3." },
+    { id: "r1", kind: "criterion", verbatim: "V ∝ I // V = I R (at a constant temperature)", marks: 6, contextNote: "Potential difference is proportional to current at constant temperature. Partial answer: 3.", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -33807,7 +33737,7 @@ export const CARDS: SecCard[] = [
     questionText: "the combined resistance of the 15 Ω and 30 Ω resistors",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "10 (Ω)", marks: 6, contextNote: "1/R = 1/15 + 1/30, so R = 10 Ω. Partial substitution: 3." },
+    { id: "r1", kind: "criterion", verbatim: "10 (Ω)", marks: 6, contextNote: "1/R = 1/15 + 1/30, so R = 10 Ω. Partial substitution: 3.", permittedMarks: [0,3,6] },
     ],
     questionFigure: {
           "candId": "physics-2010-ol-q9-i-question",
@@ -33829,7 +33759,7 @@ export const CARDS: SecCard[] = [
     questionText: "the total resistance of the circuit",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "24 (Ω) // answer consistent with (i)", marks: 6, contextNote: "Add the 10 Ω series resistor, the 10 Ω parallel combination and the 4 Ω bulb: 24 Ω. Partial answer: 3; accept consistent follow-through." },
+    { id: "r1", kind: "criterion", verbatim: "24 (Ω) // answer consistent with (i)", marks: 6, contextNote: "Add the 10 Ω series resistor, the 10 Ω parallel combination and the 4 Ω bulb: 24 Ω. Partial answer: 3; accept consistent follow-through.", permittedMarks: [0,3,6] },
     ],
     questionFigure: {
           "candId": "physics-2010-ol-q9-ii-question",
@@ -33873,7 +33803,7 @@ export const CARDS: SecCard[] = [
     questionText: "What process occurs at the filament A?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "thermionic emission / release of electrons // heating", marks: 6, contextNote: "Electrons are emitted from the heated filament. Partial answer: 3." },
+    { id: "r1", kind: "criterion", verbatim: "thermionic emission / release of electrons // heating", marks: 6, contextNote: "Electrons are emitted from the heated filament. partial answer e.g. incomplete answer (3)", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2010-ol-q10-xray",
@@ -33895,7 +33825,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name a substance commonly used as the target B.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "tungsten / molybdenum", marks: 6, contextNote: "Partial answer: 3." },
+    { id: "r1", kind: "criterion", verbatim: "tungsten / molybdenum", marks: 6, contextNote: "partial answer e.g. metal / named metal (3)", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2010-ol-q10-xray",
@@ -33939,7 +33869,7 @@ export const CARDS: SecCard[] = [
     questionText: "Give two uses of X-rays.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "X-ray photo / photo organs / destroy cancerous cells / detect cracks in metals / determine thickness of materials", marks: null, contextNote: "Give two specific uses, 3 each; the medical and industrial lists are examples, not a requirement to choose one of each. Two distinct uses in one field are valid. A general use earns partial credit 3.", openList: true, group: {"claimMax":2,"perOption":3,"options":["X-ray photo","photo organs","destroy cancerous cells","detect cracks in metals","determine thickness of materials"]} },
+    { id: "r1", kind: "anyN", verbatim: "X-ray photo / photo organs / destroy cancerous cells / detect cracks in metals / determine thickness of materials", marks: null, contextNote: "Give two specific uses, 3 each; the medical and industrial lists are examples, not a requirement to choose one of each. Two distinct uses in one field are valid. A general use earns partial credit 3.\npartial answer e.g. general use such as medicine/industry/photos", openList: true, group: {"claimMax":2,"perOption":3,"options":["X-ray photo","photo organs","destroy cancerous cells","detect cracks in metals","determine thickness of materials"]} },
     ],
     figure: {
           "candId": "physics-2010-ol-q10-xray",
@@ -33961,7 +33891,7 @@ export const CARDS: SecCard[] = [
     questionText: "State the function of the part marked C.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r1", kind: "point", verbatim: "protection / shielding", marks: 5, contextNote: "C is the shielding, which absorbs unwanted X-rays. Partial answer: 3." },
+    { id: "r1", kind: "criterion", verbatim: "protection / shielding", marks: 5, contextNote: "C is the shielding, which absorbs unwanted X-rays. partial answer e.g. maintain a vacuum (3)", permittedMarks: [0,3,5] },
     ],
     figure: {
           "candId": "physics-2010-ol-q10-xray",
@@ -34051,7 +33981,7 @@ export const CARDS: SecCard[] = [
     questionText: "What did Arago discover?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "a wire carrying an electric current acted as a magnet / could attract iron filings", marks: 7, contextNote: "Partial answer: 4." },
+    { id: "r1", kind: "criterion", verbatim: "a wire carrying an electric current acted as a magnet / could attract iron filings", marks: 7, contextNote: "partial answer e.g. incomplete answer (4)", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2010-ol-q11-passage",
@@ -34073,7 +34003,7 @@ export const CARDS: SecCard[] = [
     questionText: "What happens when currents flow in the same direction in two parallel wires?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "the wires attract", marks: 7, contextNote: "Partial answer: 4." },
+    { id: "r1", kind: "criterion", verbatim: "the wires attract", marks: 7, contextNote: "partial answer e.g. the wires move (4)", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2010-ol-q11-passage",
@@ -34095,7 +34025,7 @@ export const CARDS: SecCard[] = [
     questionText: "How could two parallel wires be made to repel each other?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "reverse one of the currents / current in opposite directions", marks: 7, contextNote: "Partial answer: 4." },
+    { id: "r1", kind: "criterion", verbatim: "reverse one of the currents / current in opposite directions", marks: 7, contextNote: "Partial answer: 4.", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2010-ol-q11-passage",
@@ -34192,7 +34122,7 @@ export const CARDS: SecCard[] = [
     questionText: "How does Faraday’s experiment show that a changing magnetic field is required to generate electricity?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "current stopped whenever the magnet was motionless // electricity is only generated when the magnet or coil is moving", marks: 7, contextNote: "In this setup movement changes magnetic flux through the coil; no current when the magnet is stationary. Partial answer: 4." },
+    { id: "r1", kind: "criterion", verbatim: "current stopped whenever the magnet was motionless // electricity is only generated when the magnet or coil is moving", marks: 7, contextNote: "In this setup movement changes magnetic flux through the coil; no current when the magnet is stationary. partial answer e.g. incomplete answer (4)", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2010-ol-q11-passage",
@@ -34214,7 +34144,7 @@ export const CARDS: SecCard[] = [
     questionText: "the acceleration of the cyclist",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "0.5 (m s⁻²)", marks: 6, contextNote: "a = F/m = 60/120 = 0.5 m s⁻². Partial substitution: 3." },
+    { id: "r1", kind: "criterion", verbatim: "0.5 (m s⁻²)", marks: 6, contextNote: "a = F/m = 60/120 = 0.5 m s⁻². Partial substitution: 3.", permittedMarks: [0,3,6] },
     ],
     questionFigure: {
           "candId": "physics-2010-ol-q12-i-question",
@@ -34245,7 +34175,7 @@ export const CARDS: SecCard[] = [
     questionText: "the maximum velocity of the cyclist after 15 seconds",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "7.5 (m s⁻¹) // answer consistent with (i)", marks: 6, contextNote: "Use a = 0.5 m s⁻² from F/m, then v = 0 + 0.5 × 15 = 7.5 m s⁻¹. Partial substitution: 3; accept consistent follow-through." },
+    { id: "r1", kind: "criterion", verbatim: "7.5 (m s⁻¹) // answer consistent with (i)", marks: 6, contextNote: "Use a = 0.5 m s⁻² from F/m, then v = 0 + 0.5 × 15 = 7.5 m s⁻¹. Partial substitution: 3; accept consistent follow-through.", permittedMarks: [0,3,6] },
     ],
     questionFigure: {
           "candId": "physics-2010-ol-q12-ii-question",
@@ -34307,7 +34237,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why does the bicycle stop?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "due to friction / air resistance // no forward force", marks: 6, contextNote: "Explain the opposing friction and air resistance after pedalling stops. The absence of a driving force alone does not stop a moving body. Partial answer: 3." },
+    { id: "r1", kind: "criterion", verbatim: "due to friction / air resistance // no forward force", marks: 6, contextNote: "Explain the opposing friction and air resistance after pedalling stops. The absence of a driving force alone does not stop a moving body. partial answer e.g. cyclist stops peddling (3)", permittedMarks: [0,3,6] },
     ],
     questionFigure: {
           "candId": "physics-2010-ol-q12-iv-question",
@@ -34329,7 +34259,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the time taken for the cyclist to travel the final 80 m.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "21.33 (s)", marks: 7, contextNote: "Use the speed 7.5 m s⁻¹ after the first 15 s and final speed 0. Assuming uniform deceleration, average speed is 3.75 m s⁻¹ and t = 80/3.75 = 21.33 s. Partial substitution: 4; accept consistent follow-through." },
+    { id: "r1", kind: "criterion", verbatim: "21.33 (s)", marks: 7, contextNote: "Use the speed 7.5 m s⁻¹ after the first 15 s and final speed 0. Assuming uniform deceleration, average speed is 3.75 m s⁻¹ and t = 80/3.75 = 21.33 s. Partial substitution: 4; accept consistent follow-through.", permittedMarks: [0,4,7] },
     ],
     questionFigure: {
           "candId": "physics-2010-ol-q12-v-question",
@@ -34389,7 +34319,7 @@ export const CARDS: SecCard[] = [
     questionText: "Give an example of the dispersion of light occurring in nature.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "rainbow / oil film colours / soap bubble colours / CD colours", marks: 4, contextNote: "Use a rainbow as the clear example of dispersion in nature. The historical scheme lists other colour effects, but thin-film and CD colours arise mainly through interference/diffraction. Partial answer: 2." },
+    { id: "r1", kind: "criterion", verbatim: "rainbow / oil film colours / soap bubble colours / CD colours", marks: 4, contextNote: "Use a rainbow as the clear example of dispersion in nature. The historical scheme lists other colour effects, but thin-film and CD colours arise mainly through interference/diffraction. partial answer e.g. incomplete answer (2)", permittedMarks: [0,2,4] },
     ],
   } as SecCard,
   {
@@ -34403,7 +34333,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain why.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "all colours can be made by mixing red, green and blue // primary colours", marks: 6, contextNote: "Red, green and blue are the additive primary colours of light; varying their intensities creates many lighting colours. Partial answer: 3." },
+    { id: "r1", kind: "criterion", verbatim: "all colours can be made by mixing red, green and blue // primary colours", marks: 6, contextNote: "Red, green and blue are the additive primary colours of light; varying their intensities creates many lighting colours. partial answer e.g. incomplete answer (3)", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2010-ol-q12-stage",
@@ -34447,7 +34377,7 @@ export const CARDS: SecCard[] = [
     questionText: "How does the fuse improve safety?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "prevents too high a current flowing / reduce fire risk", marks: 4, contextNote: "The fuse interrupts an excessive current to reduce overheating and fire risk. Partial answer: 2." },
+    { id: "r1", kind: "criterion", verbatim: "prevents too high a current flowing / reduce fire risk", marks: 4, contextNote: "The fuse interrupts an excessive current to reduce overheating and fire risk. Partial answer: 2.", permittedMarks: [0,2,4] },
     ],
     figure: {
           "candId": "physics-2010-ol-q12-safety",
@@ -34491,7 +34421,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the function of an RCD?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "to protect against electrocution /shut off current in event of a fault /safety switch", marks: 6, contextNote: "An RCD interrupts the supply when it detects an imbalance between outgoing and returning current. Partial answer: 3." },
+    { id: "r1", kind: "criterion", verbatim: "to protect against electrocution /shut off current in event of a fault /safety switch", marks: 6, contextNote: "An RCD interrupts the supply when it detects an imbalance between outgoing and returning current. partial answer e.g. safety, residual-current device (3)", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2010-ol-q12-safety",
@@ -34513,7 +34443,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why should an appliance be earthed?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "provide path for current in event of a fault // to protect against electrocution", marks: 6, contextNote: "For an appliance requiring protective earthing, the earth provides a low-resistance fault-current path so protective devices can disconnect the supply. Partial answer: 3." },
+    { id: "r1", kind: "criterion", verbatim: "provide path for current in event of a fault // to protect against electrocution", marks: 6, contextNote: "For an appliance requiring protective earthing, the earth provides a low-resistance fault-current path so protective devices can disconnect the supply. partial answer e.g. safety (3)", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2010-ol-q12-safety",

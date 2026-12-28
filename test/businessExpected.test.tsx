@@ -200,7 +200,9 @@ describe('the responses a Business scheme prints', () => {
     const said = (id: string) => byId(id).rubric.expected!.items.map(item => [item.text, ...(item.detail ?? [])].join(' ')).join(' | ');
     expect(said('bus-2018-hl-s3-q2b')).toContain('will increase consumption spending/higher standard of living');
     expect(said('bus-2018-hl-s3-q2b')).not.toMatch(/Only one|point an improvement/);
-    expect(said('bus-2017-hl-s2-abq-a')).toContain('through its legislation/laws/taxation. Legislation can protect stakeholders such as consumers, employees, local communities, general public etc. |');
+    const sections = byId('bus-2017-hl-s2-abq-a').rubric.expected!.items;
+    expect(sections.map(item => item.text)).toEqual(['REGULATES', 'ENCOURAGES']);
+    expect(sections[0].detail?.join(' ')).toContain('through its legislation/laws/taxation. Legislation can protect stakeholders such as consumers, employees, local communities, general public etc.');
     expect(said('bus-2017-hl-s3-q2c-ii')).toContain('The revenue can be used to build infrastructure/repay the national debt.');
     expect(said('bus-2013-ol-s2-q6e')).toContain('More income in future if they expand | They can afford repayments');
     expect(said('bus-2023-hl-s3-q7cii')).toContain('Increased Motivation - Increased Staff Morale & Job Satisfaction: Employees will be empowered');
@@ -208,5 +210,47 @@ describe('the responses a Business scheme prints', () => {
     // The table of bonus marks for answering through Irish closes the scheme; it is no one's answer.
     const irish = [...BUSINESS_HIGHER, ...BUSINESS_ORDINARY].filter(card => isRubricCard(card) && /Marcanna Breise|Bunmharc/.test(JSON.stringify(card.rubric)));
     expect(irish.map(card => card.id)).toEqual([]);
+  });
+});
+
+describe('printed Business questions, response boundaries and instructions', () => {
+  test('keeps the common case with the specific instruction and cites the whole response', () => {
+    const insurance = byId('bus-2010-ol-s2-q8bii');
+    expect(insurance.stem).toContain('Jack Sullivan');
+    expect(insurance.questionText).toBe('(ii) Give one reason for having each type of insurance.');
+    const claims = byId('bus-2022-hl-s3-q4bi').rubric;
+    expect(claims.schemePages).toEqual(expect.arrayContaining([42, 43]));
+    expect(claims.expected).toMatchObject({ page: 42, lastPage: 43 });
+  });
+
+  test('keeps each column of the Kilronan comparison together and stops before the footer', () => {
+    const table = byId('bus-2011-hl-s3-q6b').rubric;
+    expect(businessExpectedLayout(table)?.kind).toBe('reference');
+    const items = table.expected!.items;
+    expect(items[1].detail).toEqual([
+      'Equity Capital — The issue of shares may dilute control of Kilronan Ltd.',
+      'Debt Capital — Debt capital/loan capital used to finance the business will not impact on control of the business.',
+    ]);
+    for (const comparison of items.slice(1, 6)) expect(comparison.detail).toHaveLength(2);
+    expect(JSON.stringify(items)).not.toContain('Typographical errors');
+  });
+
+  test('a heading, key cell or letter fragment cannot earn a whole response', () => {
+    for (const id of ['bus-2011-ol-s1-q3', 'bus-2025-ol-s2-q2a', 'bus-2025-ol-s2-q3b']) {
+      expect(businessExpectedLayout(byId(id).rubric)?.kind, id).toBe('reference');
+    }
+    const items = byId('bus-2025-ol-s2-q2a').rubric.expected!.items;
+    expect(items.map(item => [item.text, item.detail?.length])).toEqual([['Rewards:', 6], ['Risks:', 6]]);
+    expect(byId('bus-2018-ol-s2-q5d').rubric.expected!.items[0].text).toBe('Salary');
+  });
+
+  test('corrects the contradictory summary and retains the seven printed grounds', () => {
+    const note = byId('bus-2021-hl-s3-q7cii').rubric.guidance.join(' ');
+    expect(note).toContain('2@10 (5+5)');
+    expect(note).not.toContain('both total');
+    const grounds = byId('bus-2025-hl-s3-q1cii').rubric;
+    expect(grounds.expected!.items).toHaveLength(7);
+    expect(grounds.expected!.items.some(item => item.text.includes('Gender'))).toBe(true);
+    expect(grounds.guidance.join(' ')).toContain('page 7');
   });
 });

@@ -38,8 +38,8 @@ export const CARDS: SecCard[] = [
     questionText: "What economic institutions do the following initials stand for? (i) IMF (ii) WTO",
     tariffModel: {"kind":"fixed","notation":"(4 + 2 + 2) x 2","answer":null,"ofParts":null,"perPart":null}, totalMarks: 16,
     rows: [
-    { id: "r-imf", kind: "anyN", verbatim: "IMF — each word of its name", marks: 8, contextNote: "IMF in full: the scheme prints 4 + 2 + 2 beside the name without saying which word earns the 4, so the first correct word is claimed at 4 and the other two at 2.", openList: true, group: {"claimMax":3,"perOption":4,"options":["International","Monetary","Fund"],"perOptionSteps":[4,2,2]} },
-    { id: "r-wto", kind: "anyN", verbatim: "WTO — each word of its name", marks: 8, contextNote: "WTO in full: 4 + 2 + 2 beside the name, read the same way.", openList: true, group: {"claimMax":3,"perOption":4,"options":["World","Trade","Organisation"],"perOptionSteps":[4,2,2]} },
+    { id: "r-imf", kind: "anyN", verbatim: "IMF — each word of its name", marks: 8, contextNote: "IMF in full: the scheme prints 4 + 2 + 2 beside the name without saying which word earns the 4, so the first correct word is claimed at 4 and the other two at 2.", group: {"claimMax":3,"perOption":4,"options":["International","Monetary","Fund"],"perOptionSteps":[4,2,2]} },
+    { id: "r-wto", kind: "anyN", verbatim: "WTO — each word of its name", marks: 8, contextNote: "WTO in full: 4 + 2 + 2 beside the name, read the same way.", group: {"claimMax":3,"perOption":4,"options":["World","Trade","Organisation"],"perOptionSteps":[4,2,2]} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -86,7 +86,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name the market structure (Perfect Competition, Imperfect Competition or Monopoly) to which each statement below applies: (i) Product differentiation exists (ii) Products are homogeneous/identical (iii) Firm has complete control over price or output",
     tariffModel: {"kind":"fixed","notation":"8 + 4 + 4","answer":null,"ofParts":null,"perPart":null}, totalMarks: 16,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "Each statement named", marks: 16, contextNote: "All three: 1st correct answer: 8 marks. 2nd & 3rd: 2 at 4 marks each.", openList: true, group: {"claimMax":3,"perOption":8,"options":["Product differentiation exists — Imperfect Competition","Products are homogeneous/identical — Perfect Competition","Firm has complete control over price or output — Monopoly"],"perOptionSteps":[8,4,4]} },
+    { id: "r-1", kind: "anyN", verbatim: "Each statement named", marks: 16, contextNote: "All three: 1st correct answer: 8 marks. 2nd & 3rd: 2 at 4 marks each.", group: {"claimMax":3,"perOption":8,"options":["Product differentiation exists — Imperfect Competition","Products are homogeneous/identical — Perfect Competition","Firm has complete control over price or output — Monopoly"],"perOptionSteps":[8,4,4]} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -179,7 +179,7 @@ export const CARDS: SecCard[] = [
     questionText: "The following items are either substitutes or complements for Mobile Phones. From the list below, identify which of the items are substitutes and which of the items are complements. Write your answers in the spaces provided. Mobile Credit, e-mail, Landline Telephone, Mobile Ringtones & Apps",
     tariffModel: {"kind":"fixed","notation":"5 + 4 + 4 + 4","answer":null,"ofParts":null,"perPart":null}, totalMarks: 17,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "Each item placed", marks: 17, contextNote: "All four: 1st correct answer: 5 marks. 2nd, 3rd & 4th correct answer: 4 marks each.", openList: true, group: {"claimMax":4,"perOption":5,"options":["Substitutes for mobile phone — e-mail","Substitutes for mobile phone — Landline Telephone","Complements for mobile phone — Mobile Credit","Complements for mobile phone — Mobile Ringtones & Apps"],"perOptionSteps":[5,4,4,4]} },
+    { id: "r-1", kind: "anyN", verbatim: "Each item placed", marks: 17, contextNote: "All four: 1st correct answer: 5 marks. 2nd, 3rd & 4th correct answer: 4 marks each.", group: {"claimMax":4,"perOption":5,"options":["Substitutes for mobile phone — e-mail","Substitutes for mobile phone — Landline Telephone","Complements for mobile phone — Mobile Credit","Complements for mobile phone — Mobile Ringtones & Apps"],"perOptionSteps":[5,4,4,4]} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -258,9 +258,9 @@ export const CARDS: SecCard[] = [
     questionText: "Copy the diagram into your answerbook. Clearly label each of the lines numbered 1 to 3.",
     tariffModel: {"kind":"fixed","notation":"3 @ 4","answer":null,"ofParts":null,"perPart":null}, totalMarks: 12,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "1 — Marginal Cost", marks: 4, contextNote: "Line 1, 4 marks ( 2 + 2 ).", openList: true },
-    { id: "r-2", kind: "point", verbatim: "2 — Average Cost", marks: 4, contextNote: "Line 2, 4 marks ( 2 + 2 ).", openList: true },
-    { id: "r-3", kind: "point", verbatim: "3 — Marginal Revenue", marks: 4, contextNote: "Line 3, 4 marks ( 2 + 2 ).", openList: true },
+    { id: "r-1", kind: "point", verbatim: "1 — Marginal Cost", marks: 4, contextNote: "Line 1, 4 marks ( 2 + 2 )." },
+    { id: "r-2", kind: "point", verbatim: "2 — Average Cost", marks: 4, contextNote: "Line 2, 4 marks ( 2 + 2 )." },
+    { id: "r-3", kind: "point", verbatim: "3 — Marginal Revenue", marks: 4, contextNote: "Line 3, 4 marks ( 2 + 2 )." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -292,7 +292,7 @@ export const CARDS: SecCard[] = [
     questionText: "The above firm produces Q1. Show on your diagram: • the price the firm will charge for Q1. (use label P1) • the average cost of producing this output. (use label C1)",
     tariffModel: {"kind":"fixed","notation":"5 + 4","answer":null,"ofParts":null,"perPart":null}, totalMarks: 9,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "Each label shown", marks: 9, contextNote: "Both: 1st correct response: 5 marks. 2nd correct response: 4 marks. P1 is level with the point where the line up from Q1 meets the AR line, and C1 with the point where it meets the average cost curve, as the scheme’s diagram shows.", openList: true, group: {"claimMax":2,"perOption":5,"options":["P1 the price charged for this output","C1 the average cost of producing this output"],"perOptionSteps":[5,4]} },
+    { id: "r-1", kind: "anyN", verbatim: "Each label shown", marks: 9, contextNote: "Both: 1st correct response: 5 marks. 2nd correct response: 4 marks. P1 is level with the point where the line up from Q1 meets the AR line, and C1 with the point where it meets the average cost curve, as the scheme’s diagram shows.", group: {"claimMax":2,"perOption":5,"options":["P1 the price charged for this output","C1 the average cost of producing this output"],"perOptionSteps":[5,4]} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -487,9 +487,9 @@ export const CARDS: SecCard[] = [
     questionText: "Complete the following table in your answerbook. State at what point diminishing marginal utility sets in and explain your choice.",
     tariffModel: {"kind":"fixed","notation":"2 + 2 + 2 + 2 + 2","answer":null,"ofParts":null,"perPart":null}, totalMarks: 10,
     rows: [
-    { id: "r-4", kind: "point", verbatim: "4 — 20", marks: 2, contextNote: "The marginal utility of the 4th unit, 2 marks: 95 less 75.", openList: true },
-    { id: "r-5", kind: "point", verbatim: "5 — 15", marks: 2, contextNote: "The 5th unit, 2 marks: 110 less 95.", openList: true },
-    { id: "r-6", kind: "point", verbatim: "6 — 5", marks: 2, contextNote: "The 6th unit, 2 marks: 115 less 110. The scheme prints 2 marks 2 marks 2 marks beneath the three values.", openList: true },
+    { id: "r-4", kind: "point", verbatim: "4 — 20", marks: 2, contextNote: "The marginal utility of the 4th unit, 2 marks: 95 less 75." },
+    { id: "r-5", kind: "point", verbatim: "5 — 15", marks: 2, contextNote: "The 5th unit, 2 marks: 110 less 95." },
+    { id: "r-6", kind: "point", verbatim: "6 — 5", marks: 2, contextNote: "The 6th unit, 2 marks: 115 less 110. The scheme prints 2 marks 2 marks 2 marks beneath the three values." },
     { id: "r-point", kind: "point", verbatim: "After the 3rd unit is consumed / on the consumption of the 4th unit", marks: 2, contextNote: "Where diminishing marginal utility sets in, 2 marks.", openList: true },
     { id: "r-why", kind: "point", verbatim: "On the consumption of the 4th unit the consumer’s marginal utility has fallen from 40 units to 20 units.", marks: 2, contextNote: "The explanation, 2 marks. The completed table is shown with the answer.", openList: true },
     ],
@@ -723,8 +723,8 @@ export const CARDS: SecCard[] = [
     questionText: "Copy the diagram into your answerbook. Label each of the lines numbered 1 and 2.",
     tariffModel: {"kind":"fixed","notation":"2 @ 3","answer":null,"ofParts":null,"perPart":null}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "1 — SUPPLY", marks: 3, contextNote: "Line 1, 3 marks.", openList: true },
-    { id: "r-2", kind: "point", verbatim: "2 — DEMAND", marks: 3, contextNote: "Line 2, 3 marks.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "1 — SUPPLY", marks: 3, contextNote: "Line 1, 3 marks." },
+    { id: "r-2", kind: "point", verbatim: "2 — DEMAND", marks: 3, contextNote: "Line 2, 3 marks." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -801,7 +801,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r-curve", kind: "point", verbatim: "New Labelled Supply Curve.", marks: 6, contextNote: "The new supply curve, labelled, 6 marks ( 3 marks + 3 marks): drawn to the right of the old one, as the scheme’s diagram shows.", openList: true },
     { id: "r-why", kind: "point", verbatim: "This subsidy would lower the costs of production for suppliers and so increase supply", marks: 8, contextNote: "The explanation, 8 marks.", openList: true },
-    { id: "r-p2", kind: "point", verbatim: "New lower P2.", marks: 2, contextNote: "The new price, 2 marks.", openList: true },
+    { id: "r-p2", kind: "point", verbatim: "New lower P2.", marks: 2, contextNote: "The new price, 2 marks." },
     { id: "r-q2", kind: "point", verbatim: "New higher quantity supplied, Q2.", marks: 2, contextNote: "The new quantity, 2 marks.", openList: true },
     ],
     sourceMaterial: {
@@ -845,7 +845,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed","notation":"8 + 2 + 2","answer":null,"ofParts":null,"perPart":null}, totalMarks: 12,
     rows: [
     { id: "r-answer", kind: "point", verbatim: "iPhones will experience the biggest fall in quantity demanded.", marks: 8, contextNote: "The answer, 8 marks.", openList: true },
-    { id: "r-iphone", kind: "point", verbatim: "iPhone: Qd will fall by 3.8 x 10 = 38%", marks: 2, contextNote: "The iPhone’s fall, 2 marks: the scheme prints 2 marks beneath each half of its explanation.", openList: true },
+    { id: "r-iphone", kind: "point", verbatim: "iPhone: Qd will fall by 3.8 x 10 = 38%", marks: 2, contextNote: "The iPhone’s fall, 2 marks: the scheme prints 2 marks beneath each half of its explanation." },
     { id: "r-petrol", kind: "point", verbatim: "while the demand for petrol will only fall by 0.5 x 10 = 5%", marks: 2, contextNote: "Petrol’s fall, 2 marks.", openList: true },
     ],
     sourceMaterial: {
@@ -870,7 +870,7 @@ export const CARDS: SecCard[] = [
     questionText: "Which good would you consider a ‘luxury’ good and which would you consider a ‘necessity’? Explain your answers.",
     tariffModel: {"kind":"fixed","notation":"8 + 5","answer":null,"ofParts":null,"perPart":null}, totalMarks: 13,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "Each good classed, with why — the iPhone and petrol", marks: 13, contextNote: "One answer for each good, one per group: the iPhone (the first two options) and petrol (the last two). First correct answer: 8 marks. State 6 marks. Explain 2 marks. Second correct answer: 5 marks. State 3 marks. Explain 2 marks.", openList: true, group: {"claimMax":2,"perOption":8,"options":["iPhone — Luxury goods tend to be price elastic","iPhone — When people’s income increase they tend to buy more of this good.","Petrol — Necessities tend to be price inelastic","Petrol — When people’s income fall they still tend to buy the good."],"perOptionSteps":[8,5]} },
+    { id: "r-1", kind: "anyN", verbatim: "Each good classed, with why — the iPhone and petrol", marks: 13, contextNote: "One answer for each good, one per group: the iPhone (the first two options) and petrol (the last two). First correct answer: 8 marks. State 6 marks. Explain 2 marks. Second correct answer: 5 marks. State 3 marks. Explain 2 marks.", openList: true, group: {"claimMax":2,"perOption":8,"options":["iPhone — Luxury goods tend to be price elastic","iPhone — When people’s income increase they tend to buy more of this good.","Petrol — Necessities tend to be price inelastic","Petrol — When people’s income fall they still tend to buy the good."],"perOptionSteps":[8,5],"subsets":[{"label":"iPhone","options":[0,1],"claimMax":1},{"label":"Petrol","options":[2,3],"claimMax":1}],"otherBySubset":true} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -963,8 +963,8 @@ export const CARDS: SecCard[] = [
     questionText: "If National Income, without imports and exports, is €1,500m calculate national income if exports are €70m and imports are €100m. Show your workings.",
     tariffModel: {"kind":"fixed","notation":"10 + 2","answer":null,"ofParts":null,"perPart":null}, totalMarks: 12,
     rows: [
-    { id: "r-working", kind: "point", verbatim: "€1,500m + €70m - €100m", marks: 10, contextNote: "The working, 10 marks: Each correct underlined component 2 mark = 10 marks. The scheme underlines five: €1,500m, the plus, €70m, the minus and €100m. The working is shown with the answer.", openList: true },
-    { id: "r-answer", kind: "point", verbatim: "€1,470m", marks: 2, contextNote: "The answer, 2 marks.", openList: true },
+    { id: "r-working", kind: "point", verbatim: "€1,500m + €70m - €100m", marks: 10, contextNote: "The working, 10 marks: Each correct underlined component 2 mark = 10 marks. The scheme underlines five: €1,500m, the plus, €70m, the minus and €100m. The working is shown with the answer." },
+    { id: "r-answer", kind: "point", verbatim: "€1,470m", marks: 2, contextNote: "The answer, 2 marks." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -1095,7 +1095,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain the following terms: (i) Direct tax; (ii) Government Capital Spending; (iii) National debt.",
     tariffModel: {"kind":"fixed","notation":"7 + 7 + 6","answer":null,"ofParts":null,"perPart":null}, totalMarks: 20,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "Each term explained — one for each", marks: 20, contextNote: "One explanation for each term, one per term: the scheme prints (7 marks +7 marks +6 marks) beneath its table without saying which term earns which, claimed here as the first two correct answers 7 each and the 3rd 6. The scheme gives two explanations of a direct tax.", openList: true, group: {"claimMax":3,"perOption":7,"options":["Direct tax — a tax on incomes / property / wealth of people /of firms","Direct tax — a tax paid directly to the government","Government Capital Spending — any outlay by government that provides long-term benefits/infrastructure","National debt — this is the total amount of government borrowing not repaid to date"],"perOptionSteps":[7,7,6]} },
+    { id: "r-1", kind: "anyN", verbatim: "Each term explained — one for each", marks: 20, contextNote: "One explanation for each term, one per term: the scheme prints (7 marks +7 marks +6 marks) beneath its table without saying which term earns which, claimed here as the first two correct answers 7 each and the 3rd 6. The scheme gives two explanations of a direct tax.", openList: true, group: {"claimMax":3,"perOption":7,"options":["Direct tax — a tax on incomes / property / wealth of people /of firms","Direct tax — a tax paid directly to the government","Government Capital Spending — any outlay by government that provides long-term benefits/infrastructure","National debt — this is the total amount of government borrowing not repaid to date"],"perOptionSteps":[7,7,6],"subsets":[{"label":"Direct tax","options":[0,1],"claimMax":1},{"label":"Government Capital Spending","options":[2],"claimMax":1},{"label":"National debt","options":[3],"claimMax":1}],"otherBySubset":true} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -1238,7 +1238,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain the following terms: (i) Barter; (ii) Interest rate; (iii) Creditworthy customer.",
     tariffModel: {"kind":"fixed","notation":"7 + 7 + 6","answer":null,"ofParts":null,"perPart":null}, totalMarks: 20,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "Each term explained — one for each", marks: 20, contextNote: "One explanation for each term, one per term: the scheme prints (7 marks +7 marks + 6 marks) beneath its table without saying which term earns which, claimed here as the first two correct answers 7 each and the 3rd 6. The scheme gives two explanations of a creditworthy customer.", openList: true, group: {"claimMax":3,"perOption":7,"options":["Barter — Swapping of one item for another.","Interest rate — the price of money / the cost of borrowing / the return on savings","Creditworthy customer — able to repay loans /other debts on time","Creditworthy customer — showing that one can behave in a financially responsible way"],"perOptionSteps":[7,7,6]} },
+    { id: "r-1", kind: "anyN", verbatim: "Each term explained — one for each", marks: 20, contextNote: "One explanation for each term, one per term: the scheme prints (7 marks +7 marks + 6 marks) beneath its table without saying which term earns which, claimed here as the first two correct answers 7 each and the 3rd 6. The scheme gives two explanations of a creditworthy customer.", openList: true, group: {"claimMax":3,"perOption":7,"options":["Barter — Swapping of one item for another.","Interest rate — the price of money / the cost of borrowing / the return on savings","Creditworthy customer — able to repay loans /other debts on time","Creditworthy customer — showing that one can behave in a financially responsible way"],"perOptionSteps":[7,7,6],"subsets":[{"label":"Barter","options":[0],"claimMax":1},{"label":"Interest rate","options":[1],"claimMax":1},{"label":"Creditworthy customer","options":[2,3],"claimMax":1}],"otherBySubset":true} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -1331,7 +1331,7 @@ export const CARDS: SecCard[] = [
     questionText: "What do the initials ECB represent?",
     tariffModel: {"kind":"fixed","notation":"10","answer":null,"ofParts":null,"perPart":null}, totalMarks: 10,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "European Central Bank", marks: 10, contextNote: "The name, 10 marks.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "European Central Bank", marks: 10, contextNote: "The name, 10 marks." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -1405,7 +1405,7 @@ export const CARDS: SecCard[] = [
     questionText: "What do the initials CSO represent?",
     tariffModel: {"kind":"fixed","notation":"6","answer":null,"ofParts":null,"perPart":null}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Central Statistics Office", marks: 6, contextNote: "The name, 6 marks.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "Central Statistics Office", marks: 6, contextNote: "The name, 6 marks." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -1429,7 +1429,7 @@ export const CARDS: SecCard[] = [
     questionText: "State the economic term used for the situation underlined above.",
     tariffModel: {"kind":"fixed","notation":"4","answer":null,"ofParts":null,"perPart":null}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Deflation", marks: 4, contextNote: "The term, 4 marks.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "Deflation", marks: 4, contextNote: "The term, 4 marks." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -1744,7 +1744,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss the economic effects of the above development on each of the following: (i) Irish firms exporting to the UK; (ii) Irish imports from the UK; (iii) Employment within Ireland.",
     tariffModel: {"kind":"fixed","notation":"11 + 7 + 7","answer":null,"ofParts":null,"perPart":null}, totalMarks: 25,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "One effect for each — exporters, imports, employment", marks: 25, contextNote: "One effect for each of (i), (ii) and (iii), one per group: 1st correct answer: 11 marks. State: 6 marks. Explain: 5 marks. 2nd & 3rd correct answers: 2 x 7 marks each. State: 4 marks. Explain: 3 marks. The scheme lists four effects on Irish firms exporting to the UK, then four on Irish imports from the UK, then two on employment within Ireland, in that order here. Each statement is set beside the explanation that restates it; an explanation that restates none stands alone.", openList: true, group: {"claimMax":3,"perOption":11,"options":["Exports dearer — The prices of Irish exports in pound sterling have increased.","Reduced demand/sales — This may result in a reduced demand for Irish exports in the UK.","Reduced sales revenue — Sales revenue may decline resulting in possible job losses / closure of the some firms.","Irish firms may have to change markets to other EU countries.","Imports cheaper — The prices of UK imports in euro have decreased.","Increased imports — This may result in an increased demand for UK imports into Ireland.","Decreased inflation — Lower prices may lead to a fall in the inflation rate.","Cheaper raw materials may result in lower costs of production.","Decreases — With fewer exports to the UK, firms in this exporting sector will decline resulting in unemployment.","If imports are raw materials then the prices of the finished goods could fall leading to increased demand and job opportunities"],"perOptionSteps":[11,7,7]} },
+    { id: "r-1", kind: "anyN", verbatim: "One effect for each — exporters, imports, employment", marks: 25, contextNote: "One effect for each of (i), (ii) and (iii), one per group: 1st correct answer: 11 marks. State: 6 marks. Explain: 5 marks. 2nd & 3rd correct answers: 2 x 7 marks each. State: 4 marks. Explain: 3 marks. The scheme lists four effects on Irish firms exporting to the UK, then four on Irish imports from the UK, then two on employment within Ireland, in that order here. Each statement is set beside the explanation that restates it; an explanation that restates none stands alone.", openList: true, group: {"claimMax":3,"perOption":11,"options":["Exports dearer — The prices of Irish exports in pound sterling have increased.","Reduced demand/sales — This may result in a reduced demand for Irish exports in the UK.","Reduced sales revenue — Sales revenue may decline resulting in possible job losses / closure of the some firms.","Irish firms may have to change markets to other EU countries.","Imports cheaper — The prices of UK imports in euro have decreased.","Increased imports — This may result in an increased demand for UK imports into Ireland.","Decreased inflation — Lower prices may lead to a fall in the inflation rate.","Cheaper raw materials may result in lower costs of production.","Decreases — With fewer exports to the UK, firms in this exporting sector will decline resulting in unemployment.","If imports are raw materials then the prices of the finished goods could fall leading to increased demand and job opportunities"],"perOptionSteps":[11,7,7],"subsets":[{"label":"Irish firms exporting to the UK","options":[0,1,2,3],"claimMax":1},{"label":"Irish imports from the UK","options":[4,5,6,7],"claimMax":1},{"label":"Employment within Ireland","options":[8,9],"claimMax":1}],"otherBySubset":true} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -1767,12 +1767,12 @@ export const CARDS: SecCard[] = [
     questionText: "Fill in the missing words in the spaces below to complete the names of the organisations.",
     tariffModel: {"kind":"fixed","notation":"2 + 2 + 3 + 3 + 3 + 3","answer":null,"ofParts":null,"perPart":null}, totalMarks: 16,
     rows: [
-    { id: "r-national", kind: "point", verbatim: "NAMA — NATIONAL", marks: 2, contextNote: "(i) NAMA, its first missing word: 2 MARKS + 2 MARKS.", openList: true },
-    { id: "r-management", kind: "point", verbatim: "NAMA — MANAGEMENT", marks: 2, contextNote: "NAMA, its second missing word, 2 marks.", openList: true },
-    { id: "r-european", kind: "point", verbatim: "ECB — EUROPEAN", marks: 3, contextNote: "(ii) ECB, its first missing word: 3 MARKS + 3 MARKS.", openList: true },
-    { id: "r-bank", kind: "point", verbatim: "ECB — BANK.", marks: 3, contextNote: "ECB, its second missing word, 3 marks.", openList: true },
-    { id: "r-international", kind: "point", verbatim: "IMF — INTERNATIONAL", marks: 3, contextNote: "(iii) IMF, its first missing word, 3 marks.", openList: true },
-    { id: "r-monetary", kind: "point", verbatim: "IMF — MONETARY", marks: 3, contextNote: "IMF, its second missing word, 3 marks.", openList: true },
+    { id: "r-national", kind: "point", verbatim: "NAMA — NATIONAL", marks: 2, contextNote: "(i) NAMA, its first missing word: 2 MARKS + 2 MARKS." },
+    { id: "r-management", kind: "point", verbatim: "NAMA — MANAGEMENT", marks: 2, contextNote: "NAMA, its second missing word, 2 marks." },
+    { id: "r-european", kind: "point", verbatim: "ECB — EUROPEAN", marks: 3, contextNote: "(ii) ECB, its first missing word: 3 MARKS + 3 MARKS." },
+    { id: "r-bank", kind: "point", verbatim: "ECB — BANK.", marks: 3, contextNote: "ECB, its second missing word, 3 marks." },
+    { id: "r-international", kind: "point", verbatim: "IMF — INTERNATIONAL", marks: 3, contextNote: "(iii) IMF, its first missing word, 3 marks." },
+    { id: "r-monetary", kind: "point", verbatim: "IMF — MONETARY", marks: 3, contextNote: "IMF, its second missing word, 3 marks." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -1795,7 +1795,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name the economic system (Free Enterprise, Mixed Economy or Centrally Planned) to which each statement below best applies: (i) Major government involvement in the economy. (ii) The market system decides what to produce. (iii) Production is carried out by the public sector and the private sector.",
     tariffModel: {"kind":"fixed","notation":"8 + 4 + 4","answer":null,"ofParts":null,"perPart":null}, totalMarks: 16,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "Each statement named", marks: 16, contextNote: "All three: 1st correct answer: 8 marks. 2nd & 3rd: 2 x 4 marks each.", openList: true, group: {"claimMax":3,"perOption":8,"options":["Major government involvement in the economy — Centrally Planned","The market system decides what to produce — Free Enterprise","Production is carried out by the public sector and the private sector. — Mixed Economy"],"perOptionSteps":[8,4,4]} },
+    { id: "r-1", kind: "anyN", verbatim: "Each statement named", marks: 16, contextNote: "All three: 1st correct answer: 8 marks. 2nd & 3rd: 2 x 4 marks each.", group: {"claimMax":3,"perOption":8,"options":["Major government involvement in the economy — Centrally Planned","The market system decides what to produce — Free Enterprise","Production is carried out by the public sector and the private sector. — Mixed Economy"],"perOptionSteps":[8,4,4]} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -1818,7 +1818,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one economic advantage and one economic disadvantage of the possible introduction of third level college fees.",
     tariffModel: {"kind":"fixed","notation":"12 + 4","answer":null,"ofParts":null,"perPart":null}, totalMarks: 16,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "One advantage and one disadvantage", marks: 16, contextNote: "One of each, on one ladder: 1st correct response: 12 marks. 2nd correct response: 4 marks.", openList: true, group: {"claimMax":2,"perOption":12,"options":["One economic advantage — Increased revenue for colleges.","One economic advantage — Reduced strain on the government’s finances.","One economic advantage — Opportunity cost: government can use finances given to colleges for other uses.","One economic advantage — Colleges can appoint new staff / introduce new courses.","One economic disadvantage — May discourage people going to third level.","One economic disadvantage — The fees may fall more heavily on low income families and so may be inequitable.","One economic disadvantage — If less people attend, the workforce may be less educated / less skilled.","One economic disadvantage — Could damage Ireland’s ability to attract FDI / MNCs."],"perOptionSteps":[12,4]} },
+    { id: "r-1", kind: "anyN", verbatim: "One advantage and one disadvantage", marks: 16, contextNote: "One of each, on one ladder: 1st correct response: 12 marks. 2nd correct response: 4 marks.", openList: true, group: {"claimMax":2,"perOption":12,"options":["One economic advantage — Increased revenue for colleges.","One economic advantage — Reduced strain on the government’s finances.","One economic advantage — Opportunity cost: government can use finances given to colleges for other uses.","One economic advantage — Colleges can appoint new staff / introduce new courses.","One economic disadvantage — May discourage people going to third level.","One economic disadvantage — The fees may fall more heavily on low income families and so may be inequitable.","One economic disadvantage — If less people attend, the workforce may be less educated / less skilled.","One economic disadvantage — Could damage Ireland’s ability to attract FDI / MNCs."],"perOptionSteps":[12,4],"subsets":[{"label":"One economic advantage","options":[0,1,2,3],"claimMax":1},{"label":"One economic disadvantage","options":[4,5,6,7],"claimMax":1}],"otherBySubset":true} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -2013,9 +2013,9 @@ export const CARDS: SecCard[] = [
     questionText: "If National Income (Y) =C + I + G = €2,400m, calculate the National Income if exports (X) are €300m and imports (M) are €200m (show all your workings).",
     tariffModel: {"kind":"fixed","notation":"3 @ 3 + 2 @ 2 + 4","answer":null,"ofParts":null,"perPart":null}, totalMarks: 17,
     rows: [
-    { id: "r-figures", kind: "anyN", verbatim: "Each figure in the working", marks: 9, contextNote: "Each component: 3 figures x 3 marks each = 9 marks, in Y = €2,400m + €300m - €200m. The working is shown with the answer.", openList: true, group: {"claimMax":3,"perOption":3,"options":["€2,400m","€300m","€200m"]} },
-    { id: "r-signs", kind: "anyN", verbatim: "Each sign", marks: 4, contextNote: "2 signs x 2 marks each = 4 marks: exports added and imports taken away.", openList: true, group: {"claimMax":2,"perOption":2,"options":["+ €300m","- €200m"]} },
-    { id: "r-answer", kind: "point", verbatim: "€ 2,500 m", marks: 4, contextNote: "Correct answer = 4 marks.", openList: true },
+    { id: "r-figures", kind: "anyN", verbatim: "Each figure in the working", marks: 9, contextNote: "Each component: 3 figures x 3 marks each = 9 marks, in Y = €2,400m + €300m - €200m. The working is shown with the answer.", group: {"claimMax":3,"perOption":3,"options":["€2,400m","€300m","€200m"]} },
+    { id: "r-signs", kind: "anyN", verbatim: "Each sign", marks: 4, contextNote: "2 signs x 2 marks each = 4 marks: exports added and imports taken away.", group: {"claimMax":2,"perOption":2,"options":["+ €300m","- €200m"]} },
+    { id: "r-answer", kind: "point", verbatim: "€ 2,500 m", marks: 4, contextNote: "Correct answer = 4 marks." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -2048,12 +2048,12 @@ export const CARDS: SecCard[] = [
     questionText: "Copy the diagram into your answer book. Write out each of the six labels in full (other than Q1).",
     tariffModel: {"kind":"fixed","notation":"4 + 4 + 4 + 4 + 3 + 3","answer":null,"ofParts":null,"perPart":null}, totalMarks: 22,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Marginal Cost", marks: 4, contextNote: "MC, 4 marks (2 + 2).", openList: true },
-    { id: "r-2", kind: "point", verbatim: "Average Cost", marks: 4, contextNote: "AC, 4 marks (2 + 2).", openList: true },
-    { id: "r-3", kind: "point", verbatim: "Marginal Revenue", marks: 4, contextNote: "MR, 4 marks (2 + 2).", openList: true },
+    { id: "r-1", kind: "point", verbatim: "Marginal Cost", marks: 4, contextNote: "MC, 4 marks (2 + 2)." },
+    { id: "r-2", kind: "point", verbatim: "Average Cost", marks: 4, contextNote: "AC, 4 marks (2 + 2)." },
+    { id: "r-3", kind: "point", verbatim: "Marginal Revenue", marks: 4, contextNote: "MR, 4 marks (2 + 2)." },
     { id: "r-4", kind: "point", verbatim: "Average Revenue / Demand", marks: 4, contextNote: "AR, 4 marks (2 + 2).", openList: true },
-    { id: "r-5", kind: "point", verbatim: "Quantity", marks: 3, contextNote: "Q, 3 marks.", openList: true },
-    { id: "r-6", kind: "point", verbatim: "Price", marks: 3, contextNote: "P, 3 marks.", openList: true },
+    { id: "r-5", kind: "point", verbatim: "Quantity", marks: 3, contextNote: "Q, 3 marks." },
+    { id: "r-6", kind: "point", verbatim: "Price", marks: 3, contextNote: "P, 3 marks." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -2198,7 +2198,7 @@ export const CARDS: SecCard[] = [
     questionText: "State and explain one way any two of the following may be affected by the possible privatisation of the ESB: • consumers of the ESB; • employees of the ESB; • the Irish Government.",
     tariffModel: {"kind":"fixed","notation":"6 + 6","answer":null,"ofParts":null,"perPart":null}, totalMarks: 12,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "One way for each of any two groups", marks: 12, contextNote: "One way for each of two groups, positive or negative: Any 1 x 6 marks. State: 3m. Explain: 3m a group.", openList: true, group: {"claimMax":2,"perOption":6,"options":["CONSUMERS — Quality / Choice of services The privatised firm may improve the quality / efficiency / choice of the service provided.","CONSUMERS — More competitive prices The firm may offer consumers more competitive prices on its various services.","CONSUMERS — Continuity of supply The newly privatised company may have access to new sources of funds and because they are not subject to government interference their long term prospects for survival may improve – ensuring continuity of supply for consumers.","CONSUMERS — Loss of non-profit making services Non-profit making services may be discontinued by the company in an effort to reduce costs e.g. discontinue supply of service to people who are in arrears with their payments.","CONSUMERS — Standards of service The quality of services provided by the company may deteriorate in an effort to save costs.","CONSUMERS — Preference to meet shareholders demands Greater emphasis may be placed on meeting the expectations of shareholders rather than improving the quality of the service for consumers.","CONSUMERS — Increased prices / Charges for services In a drive to increase profits the new firm may increase prices for some services provided / charge for services which were considered ‘free’ e.g. free units of electricity to OAPs.","EMPLOYEES — Reward/Incentive for innovation. Employees may reap more rewards for their innovation i.e. higher bonuses etc.","EMPLOYEES — Employment opportunities If the firm increases its market share this may result in a growth in employment / additional job security.","EMPLOYEES — Voluntary redundancy Employees who wish to retire early may be offered additional financial benefits to enhance their pensions.","EMPLOYEES — Loss of job / reduced job security. The biggest risk is the loss of jobs through rationalisation of services.","EMPLOYEES — Changed working environment / Loss of benefits The firm may change employee conditions of employment resulting in a deterioration of these.","EMPLOYEES — Curtailment in Pay / Pensions increases The new owners may limit the pay / pension entitlements due to its employees.","GOVERNMENT — Revenue from Sale The revenue received from the sale may lead to a reduction in state borrowing / provide funds for other state activities.","GOVERNMENT — Opportunities of citizens to become shareholders The government may wish for citizens to become shareholders and thereby increase savings.","GOVERNMENT — Allows private sector to grow. By exiting from the market place the state now allows private entrepreneurs to enter the market place.","GOVERNMENT — Government retain part ownership Government can maintain control over strategic infrastructure e.g. electricity transmission lines.","GOVERNMENT — Loss of control Government loses direct control over the service / loss of a valuable state strategic asset.","GOVERNMENT — Control may go outside of state If the firm is bought by a company outside the state then the provision of the service is reliant on profitability and if not earned the service may be discontinued.","GOVERNMENT — Increased unemployment. If this occurs then it may result in increased social welfare expenditure which will result in a further drain on the state’s resources.","GOVERNMENT — Loss of future revenues The state will lose out on future revenues from profit making state bodies."]} },
+    { id: "r-1", kind: "anyN", verbatim: "One way for each of any two groups", marks: 12, contextNote: "One way for each of two groups, positive or negative: Any 1 x 6 marks. State: 3m. Explain: 3m a group.", openList: true, group: {"claimMax":2,"perOption":6,"options":["CONSUMERS — Quality / Choice of services The privatised firm may improve the quality / efficiency / choice of the service provided.","CONSUMERS — More competitive prices The firm may offer consumers more competitive prices on its various services.","CONSUMERS — Continuity of supply The newly privatised company may have access to new sources of funds and because they are not subject to government interference their long term prospects for survival may improve – ensuring continuity of supply for consumers.","CONSUMERS — Loss of non-profit making services Non-profit making services may be discontinued by the company in an effort to reduce costs e.g. discontinue supply of service to people who are in arrears with their payments.","CONSUMERS — Standards of service The quality of services provided by the company may deteriorate in an effort to save costs.","CONSUMERS — Preference to meet shareholders demands Greater emphasis may be placed on meeting the expectations of shareholders rather than improving the quality of the service for consumers.","CONSUMERS — Increased prices / Charges for services In a drive to increase profits the new firm may increase prices for some services provided / charge for services which were considered ‘free’ e.g. free units of electricity to OAPs.","EMPLOYEES — Reward/Incentive for innovation. Employees may reap more rewards for their innovation i.e. higher bonuses etc.","EMPLOYEES — Employment opportunities If the firm increases its market share this may result in a growth in employment / additional job security.","EMPLOYEES — Voluntary redundancy Employees who wish to retire early may be offered additional financial benefits to enhance their pensions.","EMPLOYEES — Loss of job / reduced job security. The biggest risk is the loss of jobs through rationalisation of services.","EMPLOYEES — Changed working environment / Loss of benefits The firm may change employee conditions of employment resulting in a deterioration of these.","EMPLOYEES — Curtailment in Pay / Pensions increases The new owners may limit the pay / pension entitlements due to its employees.","GOVERNMENT — Revenue from Sale The revenue received from the sale may lead to a reduction in state borrowing / provide funds for other state activities.","GOVERNMENT — Opportunities of citizens to become shareholders The government may wish for citizens to become shareholders and thereby increase savings.","GOVERNMENT — Allows private sector to grow. By exiting from the market place the state now allows private entrepreneurs to enter the market place.","GOVERNMENT — Government retain part ownership Government can maintain control over strategic infrastructure e.g. electricity transmission lines.","GOVERNMENT — Loss of control Government loses direct control over the service / loss of a valuable state strategic asset.","GOVERNMENT — Control may go outside of state If the firm is bought by a company outside the state then the provision of the service is reliant on profitability and if not earned the service may be discontinued.","GOVERNMENT — Increased unemployment. If this occurs then it may result in increased social welfare expenditure which will result in a further drain on the state’s resources.","GOVERNMENT — Loss of future revenues The state will lose out on future revenues from profit making state bodies."],"subsets":[{"label":"CONSUMERS","options":[0,1,2,3,4,5,6],"claimMax":1},{"label":"EMPLOYEES","options":[7,8,9,10,11,12],"claimMax":1},{"label":"GOVERNMENT","options":[13,14,15,16,17,18,19,20],"claimMax":1}],"otherBySubset":true} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -2224,8 +2224,8 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r-demand", kind: "point", verbatim: "D/C: 4 points x 2 marks each = 8 marks", marks: 8, contextNote: "(i) The demand curve, 8 marks: (exclude: €3 and 400 units), the point the curves share. The completed graph is shown with the answer.", openList: true },
     { id: "r-supply", kind: "point", verbatim: "S/C: 4 points x 2 marks each = 8 marks", marks: 8, contextNote: "(ii) The supply curve, 8 marks, the same way.", openList: true },
-    { id: "r-labels", kind: "point", verbatim: "Labels: P, Q, D/C and S/C", marks: 4, contextNote: "The four labels, 4 marks (4 x 1 marks each).", openList: true },
-    { id: "r-equilibrium", kind: "anyN", verbatim: "The equilibrium price and quantity — both", marks: 5, contextNote: "(iii) Pe and Qe : 1st correct response: 3 marks. 2nd correct response: 2 marks. (1 mark each if lines drawn but Pe and Qe are not labelled).", openList: true, group: {"claimMax":2,"perOption":3,"options":["PE","QE"],"perOptionSteps":[3,2]} },
+    { id: "r-labels", kind: "criterion", verbatim: "Labels: P, Q, D/C and S/C", marks: 4, contextNote: "The four labels, 4 marks (4 x 1 marks each).", permittedMarks: [0,1,2,3,4] },
+    { id: "r-equilibrium", kind: "anyN", verbatim: "The equilibrium price and quantity — both", marks: 5, contextNote: "(iii) Pe and Qe : 1st correct response: 3 marks. 2nd correct response: 2 marks. (1 mark each if lines drawn but Pe and Qe are not labelled).", group: {"claimMax":2,"perOption":3,"options":["PE","QE"],"perOptionSteps":[3,2]} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -2625,7 +2625,7 @@ export const CARDS: SecCard[] = [
     questionText: "If the level of visible imports above increased by €600m calculate the new Balance of Trade. (Show your workings.)",
     tariffModel: {"kind":"fixed","notation":"7","answer":null,"ofParts":null,"perPart":null}, totalMarks: 7,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "(€200m)", marks: 7, contextNote: "The new balance of trade, 7 marks: visible exports €24,000m less visible imports of €23,600m + €600m = €24,200m, a balance of minus €200m. The working is shown with the answer.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "(€200m)", marks: 7, contextNote: "The new balance of trade, 7 marks: visible exports €24,000m less visible imports of €23,600m + €600m = €24,200m, a balance of minus €200m. The working is shown with the answer." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -2939,9 +2939,9 @@ export const CARDS: SecCard[] = [
     questionText: "What do the initials GDP stand for?",
     tariffModel: {"kind":"fixed","notation":"2 + 2 + 2","answer":null,"ofParts":null,"perPart":null}, totalMarks: 6,
     rows: [
-    { id: "r-gross", kind: "point", verbatim: "GDP — Gross", marks: 2, contextNote: "Each word, 6 marks (2 + 2 + 2).", openList: true },
-    { id: "r-domestic", kind: "point", verbatim: "GDP — Domestic", marks: 2, contextNote: "Domestic, 2 marks.", openList: true },
-    { id: "r-product", kind: "point", verbatim: "GDP — Product", marks: 2, contextNote: "Product, 2 marks.", openList: true },
+    { id: "r-gross", kind: "point", verbatim: "GDP — Gross", marks: 2, contextNote: "Each word, 6 marks (2 + 2 + 2)." },
+    { id: "r-domestic", kind: "point", verbatim: "GDP — Domestic", marks: 2, contextNote: "Domestic, 2 marks." },
+    { id: "r-product", kind: "point", verbatim: "GDP — Product", marks: 2, contextNote: "Product, 2 marks." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -3060,11 +3060,11 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the new level of National Income. (Show your workings.)",
     tariffModel: {"kind":"fixed","notation":"1 + 1 + 1 + 1 + 3","answer":null,"ofParts":null,"perPart":null}, totalMarks: 7,
     rows: [
-    { id: "r-injection", kind: "point", verbatim: "€20m", marks: 1, contextNote: "The working €20m x 2 = €40m + €600m = €640m: the injection, 1 mark.", openList: true },
+    { id: "r-injection", kind: "point", verbatim: "€20m", marks: 1, contextNote: "The working €20m x 2 = €40m + €600m = €640m: the injection, 1 mark." },
     { id: "r-multiplier", kind: "point", verbatim: "x 2", marks: 1, contextNote: "Times the multiplier, 1 mark.", openList: true },
-    { id: "r-increase", kind: "point", verbatim: "€40m", marks: 1, contextNote: "The increase, 1 mark.", openList: true },
-    { id: "r-old", kind: "point", verbatim: "+ €600m", marks: 1, contextNote: "Added to the old national income, 1 mark.", openList: true },
-    { id: "r-answer", kind: "point", verbatim: "€640m", marks: 3, contextNote: "The new national income, 3 marks.", openList: true },
+    { id: "r-increase", kind: "point", verbatim: "€40m", marks: 1, contextNote: "The increase, 1 mark." },
+    { id: "r-old", kind: "point", verbatim: "+ €600m", marks: 1, contextNote: "Added to the old national income, 1 mark." },
+    { id: "r-answer", kind: "point", verbatim: "€640m", marks: 3, contextNote: "The new national income, 3 marks." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -3306,7 +3306,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed","notation":"5 + 2","answer":null,"ofParts":null,"perPart":null}, totalMarks: 7,
     rows: [
     { id: "r-nationalised", kind: "point", verbatim: "Nationalised — Taking of banks into public / government ownership.", marks: 5, contextNote: "Nationalised, 5 marks.", openList: true },
-    { id: "r-bank", kind: "point", verbatim: "Anglo Irish Bank", marks: 2, contextNote: "A nationalised bank, 2 marks.", openList: true },
+    { id: "r-bank", kind: "point", verbatim: "Anglo Irish Bank", marks: 2, contextNote: "A nationalised bank, 2 marks." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -3382,7 +3382,7 @@ export const CARDS: SecCard[] = [
     questionText: "Keynes favoured Government involvement/participation in an economy. Do you agree with Keynes? Outline one reason for your answer. Justify the choice: YES.",
     tariffModel: {"kind":"fixed","notation":"1 + 6","answer":null,"ofParts":null,"perPart":null}, totalMarks: 7,
     rows: [
-    { id: "r-answer", kind: "point", verbatim: "Yes", marks: 1, contextNote: "The answer: Yes / No. 1 mark. The scheme credits agreeing and disagreeing, each with its own column.", openList: true },
+    { id: "r-answer", kind: "point", verbatim: "Yes", marks: 1, contextNote: "The answer: Yes / No. 1 mark. The scheme credits agreeing and disagreeing, each with its own column." },
     { id: "r-reason", kind: "anyN", verbatim: "Reasons for agreeing — any one", marks: 6, contextNote: "One reason, 6 marks. State: 3 marks. Explain: 3 marks.", openList: true, group: {"claimMax":1,"perOption":6,"options":["Redistribute wealth Government can raise taxation and re-distribute this to people who need it.","Essential services Services essential to citizens can be provided e.g. policing, sanitation etc.","Economic growth Government can use its policies to achieve an increase in the standard of living.","Create employment By targeting its economic policies it may help create jobs in the state directly.","Protection of consumers Legislation and regulation may help protect consumers from exploitation by business.","Prevent growth of private monopolies Legislation may prevent the growth of private monopolies which could exploit consumers."]} },
     ],
     sourceMaterial: {
@@ -3407,7 +3407,7 @@ export const CARDS: SecCard[] = [
     questionText: "Keynes favoured Government involvement/participation in an economy. Do you agree with Keynes? Outline one reason for your answer. Justify the choice: NO.",
     tariffModel: {"kind":"fixed","notation":"1 + 6","answer":null,"ofParts":null,"perPart":null}, totalMarks: 7,
     rows: [
-    { id: "r-answer", kind: "point", verbatim: "No", marks: 1, contextNote: "The answer: Yes / No. 1 mark. The scheme credits agreeing and disagreeing, each with its own column.", openList: true },
+    { id: "r-answer", kind: "point", verbatim: "No", marks: 1, contextNote: "The answer: Yes / No. 1 mark. The scheme credits agreeing and disagreeing, each with its own column." },
     { id: "r-reason", kind: "anyN", verbatim: "Reasons for disagreeing — any one", marks: 6, contextNote: "One reason, 6 marks. State: 3 marks. Explain: 3 marks.", openList: true, group: {"claimMax":1,"perOption":6,"options":["Decreased taxation Less government interference may result in reduced taxation for taxpayers and an increased standard of living.","Costly / inefficient services The state services may be provided at higher prices due to a lack of competition in the market.","Discourage enterprise Costs for business may increase due to taxes / administration charges. Increased regulation – this may discourage enterprise.","Stifle economic growth Excessive state intervention/interference may lead to a ‘nanny state’ and, with less private economic activity may stifle economic growth.","Borrowing by government Government intervention has led to an increase in government borrowing and a rise in a country’s national debt."]} },
     ],
     sourceMaterial: {
@@ -3432,9 +3432,9 @@ export const CARDS: SecCard[] = [
     questionText: "What do the initials CSO stand for?",
     tariffModel: {"kind":"fixed","notation":"3 + 3 + 3","answer":null,"ofParts":null,"perPart":null}, totalMarks: 9,
     rows: [
-    { id: "r-central", kind: "point", verbatim: "CSO — Central", marks: 3, contextNote: "Central, 3 marks: 9 marks (3 + 3 + 3).", openList: true },
-    { id: "r-statistics", kind: "point", verbatim: "CSO — Statistics", marks: 3, contextNote: "Statistics, 3 marks.", openList: true },
-    { id: "r-office", kind: "point", verbatim: "CSO — Office", marks: 3, contextNote: "Office, 3 marks.", openList: true },
+    { id: "r-central", kind: "point", verbatim: "CSO — Central", marks: 3, contextNote: "Central, 3 marks: 9 marks (3 + 3 + 3)." },
+    { id: "r-statistics", kind: "point", verbatim: "CSO — Statistics", marks: 3, contextNote: "Statistics, 3 marks." },
+    { id: "r-office", kind: "point", verbatim: "CSO — Office", marks: 3, contextNote: "Office, 3 marks." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -3704,7 +3704,7 @@ export const CARDS: SecCard[] = [
     questionText: "Complete the following statement: Labour, as a factor of production, is defined as the … effort involved in the production of … and services. The payment for labour is called … .",
     tariffModel: {"kind":"fixed","notation":"8 + 4 + 4","answer":null,"ofParts":null,"perPart":null}, totalMarks: 16,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "Each word placed", marks: 16, contextNote: "The three words, as the scheme completes the statement: Labour, as a factor of production, is defined as the human effort involved in the production of goods and services. The payment for labour is called wages / salary. The 1st correct response 8 marks, the 2nd and 3rd 4 each.", openList: true, group: {"claimMax":3,"perOption":8,"options":["human","goods","wages / salary"],"perOptionSteps":[8,4,4]} },
+    { id: "r-1", kind: "anyN", verbatim: "Each word placed", marks: 16, contextNote: "The three words, as the scheme completes the statement: Labour, as a factor of production, is defined as the human effort involved in the production of goods and services. The payment for labour is called wages / salary. The 1st correct response 8 marks, the 2nd and 3rd 4 each.", group: {"claimMax":3,"perOption":8,"options":["human","goods","wages / salary"],"perOptionSteps":[8,4,4]} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -3751,7 +3751,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed","notation":"6 + 5 @ 2","answer":null,"ofParts":null,"perPart":null}, totalMarks: 16,
     rows: [
     { id: "r-explanation", kind: "point", verbatim: "This is the sale of a state / government company to private owners.", marks: 6, contextNote: "Privatisation explained, 6 marks.", openList: true },
-    { id: "r-eu", kind: "point", verbatim: "EU: European Union", marks: 4, contextNote: "EU in full, 4 marks: the scheme prints 5 at 2 marks each beneath the five words of the two names, read here as 2 a word.", openList: true },
+    { id: "r-eu", kind: "point", verbatim: "EU: European Union", marks: 4, contextNote: "EU in full, 4 marks: the scheme prints 5 at 2 marks each beneath the five words of the two names, read here as 2 a word." },
     { id: "r-imf", kind: "point", verbatim: "IMF: International Monetary Fund.", marks: 6, contextNote: "IMF in full, 6 marks: 2 a word.", openList: true },
     ],
     sourceMaterial: {
@@ -3775,7 +3775,7 @@ export const CARDS: SecCard[] = [
     questionText: "The formula for measuring Price Elasticity of Demand is as follows: Complete the following table to indicate what each of the above symbols stands for:",
     tariffModel: {"kind":"fixed","notation":"8 + 3 + 3 + 3","answer":null,"ofParts":null,"perPart":null}, totalMarks: 17,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "Each symbol", marks: 17, contextNote: "The four blank rows: the 1st correct response 8 marks, the 2nd, 3rd and 4th 3 each. The table prints ∆Q and Q1 already filled in.", openList: true, group: {"claimMax":4,"perOption":8,"options":["∆P — Change in price.","P1 — Original price.","P2 — New / Current Price.","Q2 — New / current quantity of the good."],"perOptionSteps":[8,3,3,3]} },
+    { id: "r-1", kind: "anyN", verbatim: "Each symbol", marks: 17, contextNote: "The four blank rows: the 1st correct response 8 marks, the 2nd, 3rd and 4th 3 each. The table prints ∆Q and Q1 already filled in.", group: {"claimMax":4,"perOption":8,"options":["∆P — Change in price.","P1 — Original price.","P2 — New / Current Price.","Q2 — New / current quantity of the good."],"perOptionSteps":[8,3,3,3]} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -3806,7 +3806,7 @@ export const CARDS: SecCard[] = [
     questionText: "The Minister of State in the Department of Health is concerned with the low price of alcohol in supermarkets in Ireland. Outline one economic action the Minister could take to encourage a decrease in alcohol consumption and one advantage of a reduction in alcohol consumption for society.",
     tariffModel: {"kind":"fixed","notation":"12 + 5","answer":null,"ofParts":null,"perPart":null}, totalMarks: 17,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "One action and one advantage", marks: 17, contextNote: "One action and one advantage, one of each: the 1st correct response 12 marks, the 2nd 5.", openList: true, group: {"claimMax":2,"perOption":12,"options":["One economic action — Taxes: increase taxes (excise duty/VAT) on alcohol.","One economic action — Opening hours: restrict opening hours in supermarkets.","One economic action — Introduce limits on the amount that can be purchased similar to purchases of paracetemol.","One economic action — Age restrictions: raise the legal age for the consumption of alcohol.","One economic action — Sales points: restrict the number of places selling alcohol.","One economic action — Sponsorship: ban the Drinks’ Industry advertising / sponsoring of events.","One economic action — Café licences: revisit the idea of allowing licences for café style bars.","One economic action — Awareness: use advertising campaigns to raise awareness of the dangers of excessive alcohol consumption.","One economic action — Price: introduce a minimum price per gram at which alcohol can be sold.","One Advantage — Reduction in absenteeism levels: workers may be absent less frequently.","One Advantage — Reduced pressure on hospitals: fewer people being admitted to A&E departments.","One Advantage — Increased productivity: reduced absenteeism may lead to greater productivity.","One Advantage — Reduction in alcohol related deaths / reduction in crime levels.","One Advantage — Health /well being: population healthier."],"perOptionSteps":[12,5]} },
+    { id: "r-1", kind: "anyN", verbatim: "One action and one advantage", marks: 17, contextNote: "One action and one advantage, one of each: the 1st correct response 12 marks, the 2nd 5.", openList: true, group: {"claimMax":2,"perOption":12,"options":["One economic action — Taxes: increase taxes (excise duty/VAT) on alcohol.","One economic action — Opening hours: restrict opening hours in supermarkets.","One economic action — Introduce limits on the amount that can be purchased similar to purchases of paracetemol.","One economic action — Age restrictions: raise the legal age for the consumption of alcohol.","One economic action — Sales points: restrict the number of places selling alcohol.","One economic action — Sponsorship: ban the Drinks’ Industry advertising / sponsoring of events.","One economic action — Café licences: revisit the idea of allowing licences for café style bars.","One economic action — Awareness: use advertising campaigns to raise awareness of the dangers of excessive alcohol consumption.","One economic action — Price: introduce a minimum price per gram at which alcohol can be sold.","One Advantage — Reduction in absenteeism levels: workers may be absent less frequently.","One Advantage — Reduced pressure on hospitals: fewer people being admitted to A&E departments.","One Advantage — Increased productivity: reduced absenteeism may lead to greater productivity.","One Advantage — Reduction in alcohol related deaths / reduction in crime levels.","One Advantage — Health /well being: population healthier."],"perOptionSteps":[12,5],"subsets":[{"label":"One economic action","options":[0,1,2,3,4,5,6,7,8],"claimMax":1},{"label":"One Advantage","options":[9,10,11,12,13],"claimMax":1}],"otherBySubset":true} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -3830,7 +3830,7 @@ export const CARDS: SecCard[] = [
     questionText: "This is one of the effects of the current emigration of Irish citizens. Explain the underlined term and state one other economic effect of emigration on the Irish economy.",
     tariffModel: {"kind":"fixed","notation":"11 + 6","answer":null,"ofParts":null,"perPart":null}, totalMarks: 17,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "The explanation and one other effect", marks: 17, contextNote: "The explanation and one other effect, one of each: the 1st correct response 11 marks, the 2nd 6.", openList: true, group: {"claimMax":2,"perOption":11,"options":["Explanation — Movement of Irish nationals to reside elsewhere / to other countries.","One economic Effect — Loss of skills to the Irish economy e.g. skilled tradesmen.","One economic Effect — Reduction in domestic demand in the Irish economy.","One economic Effect — Reduction in unemployment levels, resulting in reduced social welfare expenditure.","One economic Effect — Loss of confidence in the economy may deter investment/entrepreneurs.","One economic Effect — Reduced pressure on state services.","One economic Effect — Loss of revenue to state (VAT, PAYE etc) if emigrants had been employed.","One economic Effect — No return on the state’s investment in emigrant’s education.","One economic Effect — Dependency ratio: will probably increase requiring increased tax levels."],"perOptionSteps":[11,6]} },
+    { id: "r-1", kind: "anyN", verbatim: "The explanation and one other effect", marks: 17, contextNote: "The explanation and one other effect, one of each: the 1st correct response 11 marks, the 2nd 6.", openList: true, group: {"claimMax":2,"perOption":11,"options":["Explanation — Movement of Irish nationals to reside elsewhere / to other countries.","One economic Effect — Loss of skills to the Irish economy e.g. skilled tradesmen.","One economic Effect — Reduction in domestic demand in the Irish economy.","One economic Effect — Reduction in unemployment levels, resulting in reduced social welfare expenditure.","One economic Effect — Loss of confidence in the economy may deter investment/entrepreneurs.","One economic Effect — Reduced pressure on state services.","One economic Effect — Loss of revenue to state (VAT, PAYE etc) if emigrants had been employed.","One economic Effect — No return on the state’s investment in emigrant’s education.","One economic Effect — Dependency ratio: will probably increase requiring increased tax levels."],"perOptionSteps":[11,6],"subsets":[{"label":"Explanation","options":[0],"claimMax":1},{"label":"One economic Effect","options":[1,2,3,4,5,6,7,8],"claimMax":1}],"otherBySubset":true} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -3853,7 +3853,7 @@ export const CARDS: SecCard[] = [
     questionText: "Outline the possible economic effect which the increase in the VAT rate from 21% to 23% may have for each of the following:",
     tariffModel: {"kind":"fixed","notation":"9 + 4 + 4","answer":null,"ofParts":null,"perPart":null}, totalMarks: 17,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "One effect for each — cross-border shopping, employment, the budget deficit", marks: 17, contextNote: "One effect for each of cross-border shopping, Irish employment levels and the government budget deficit, one per group: the 1st correct response 9 marks, the 2nd and 3rd 4 each. The scheme gives two effects on the budget deficit.", openList: true, group: {"claimMax":3,"perOption":9,"options":["Cross-border shopping — May encourage people to go to Northern Ireland and shop resulting in a reduction in VAT revenue collected by government.","Irish employment levels — If consumer demand falls it will result in a reduction in employment levels.","Government Budget Deficit — Spending falls resulting in a reduction in VAT revenues collected so the budget deficit will increase.","Government Budget Deficit — Increased unemployment may lead to increased social welfare, so the budget deficit will increase."],"perOptionSteps":[9,4,4]} },
+    { id: "r-1", kind: "anyN", verbatim: "One effect for each — cross-border shopping, employment, the budget deficit", marks: 17, contextNote: "One effect for each of cross-border shopping, Irish employment levels and the government budget deficit, one per group: the 1st correct response 9 marks, the 2nd and 3rd 4 each. The scheme gives two effects on the budget deficit.", openList: true, group: {"claimMax":3,"perOption":9,"options":["Cross-border shopping — May encourage people to go to Northern Ireland and shop resulting in a reduction in VAT revenue collected by government.","Irish employment levels — If consumer demand falls it will result in a reduction in employment levels.","Government Budget Deficit — Spending falls resulting in a reduction in VAT revenues collected so the budget deficit will increase.","Government Budget Deficit — Increased unemployment may lead to increased social welfare, so the budget deficit will increase."],"perOptionSteps":[9,4,4],"subsets":[{"label":"Cross-border shopping","options":[0],"claimMax":1},{"label":"Irish employment levels","options":[1],"claimMax":1},{"label":"Government Budget Deficit","options":[2,3],"claimMax":1}],"otherBySubset":true} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -3877,11 +3877,11 @@ export const CARDS: SecCard[] = [
     questionText: "Copy the diagram into your answer book. Clearly label each of the lines numbered 1 to 5.",
     tariffModel: {"kind":"fixed","notation":"5 @ 4","answer":null,"ofParts":null,"perPart":null}, totalMarks: 20,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "1 — Price", marks: 4, contextNote: "Line 1, 4 marks.", openList: true },
-    { id: "r-2", kind: "point", verbatim: "2 — Marginal Cost", marks: 4, contextNote: "Line 2, 4 marks (2 + 2).", openList: true },
-    { id: "r-3", kind: "point", verbatim: "3 — Average Cost", marks: 4, contextNote: "Line 3, 4 marks (2 + 2).", openList: true },
-    { id: "r-4", kind: "point", verbatim: "4 — Average Revenue / Demand", marks: 4, contextNote: "Line 4, 4 marks (2 + 2).", openList: true },
-    { id: "r-5", kind: "point", verbatim: "5 — Quantity", marks: 4, contextNote: "Line 5, 4 marks.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "1 — Price", marks: 4, contextNote: "Line 1, 4 marks." },
+    { id: "r-2", kind: "point", verbatim: "2 — Marginal Cost", marks: 4, contextNote: "Line 2, 4 marks (2 + 2)." },
+    { id: "r-3", kind: "point", verbatim: "3 — Average Cost", marks: 4, contextNote: "Line 3, 4 marks (2 + 2)." },
+    { id: "r-4", kind: "point", verbatim: "4 — Average Revenue / Demand", marks: 4, contextNote: "Line 4, 4 marks (2 + 2)." },
+    { id: "r-5", kind: "point", verbatim: "5 — Quantity", marks: 4, contextNote: "Line 5, 4 marks." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -3913,7 +3913,7 @@ export const CARDS: SecCard[] = [
     questionText: "Equilibrium occurs at point E on the diagram. Show on your diagram: • The quantity the firm will produce in equilibrium (use label Q1) • The price the firm will charge for Q1 (use label P1) • The average cost of producing this output (use label C1)",
     tariffModel: {"kind":"fixed","notation":"4 + 4 + 2","answer":null,"ofParts":null,"perPart":null}, totalMarks: 10,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "Each label shown", marks: 10, contextNote: "All three: the 1st and 2nd correct responses 4 marks each, the 3rd 2. P1 and C1 share one point on the price axis, level with the point above E where the demand curve touches the average cost curve, as the scheme’s diagram shows.", openList: true, group: {"claimMax":3,"perOption":4,"options":["Q1 the quantity the firm will produce","P1 the price charged for this output","C1 the average cost of producing this output"],"perOptionSteps":[4,4,2]} },
+    { id: "r-1", kind: "anyN", verbatim: "Each label shown", marks: 10, contextNote: "All three: the 1st and 2nd correct responses 4 marks each, the 3rd 2. P1 and C1 share one point on the price axis, level with the point above E where the demand curve touches the average cost curve, as the scheme’s diagram shows.", group: {"claimMax":3,"perOption":4,"options":["Q1 the quantity the firm will produce","P1 the price charged for this output","C1 the average cost of producing this output"],"perOptionSteps":[4,4,2]} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -4026,7 +4026,7 @@ export const CARDS: SecCard[] = [
     questionText: "State and explain one economic effect of this increase in electricity prices for each of the following: • Consumers of Bord Gáis; • Other suppliers of electricity in the market; • The Irish economy.",
     tariffModel: {"kind":"fixed","notation":"8 + 4 + 4","answer":null,"ofParts":null,"perPart":null}, totalMarks: 16,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "One effect for each — consumers, other suppliers, the Irish economy", marks: 16, contextNote: "One effect for each group, one per group: the 1st correct response 8 marks (4 to state it, 4 to explain it), the 2nd and 3rd 4 each (2 + 2). The scheme lists three effects for consumers of Bord Gáis, then three for other suppliers of electricity, then four for the Irish economy, in that order here.", openList: true, group: {"claimMax":3,"perOption":8,"options":["Decreased standard of living due to higher prices — Resulting from lower disposable income.","Economies in usage — Higher prices may result in economy in usage of electricity.","Switching by consumers — Consumers may choose a cheaper/low cost competitor.","Price advantage — Other suppliers may use their price advantage to increase their share of market.","Employment — If market share increased they may create additional employment.","Potential price increase — Other suppliers may increase their prices and so their profits may increase.","Inflation — Due to higher energy prices.","Higher business costs — Leading to job losses / reduction in spending may lead to job losses in economy.","Export prices increased. — Leading to a reduction in demand.","Renewable energies — Move away from oil generated electricity towards alternatives so less reliance on imported oil."],"perOptionSteps":[8,4,4]} },
+    { id: "r-1", kind: "anyN", verbatim: "One effect for each — consumers, other suppliers, the Irish economy", marks: 16, contextNote: "One effect for each group, one per group: the 1st correct response 8 marks (4 to state it, 4 to explain it), the 2nd and 3rd 4 each (2 + 2). The scheme lists three effects for consumers of Bord Gáis, then three for other suppliers of electricity, then four for the Irish economy, in that order here.", openList: true, group: {"claimMax":3,"perOption":8,"options":["Decreased standard of living due to higher prices — Resulting from lower disposable income.","Economies in usage — Higher prices may result in economy in usage of electricity.","Switching by consumers — Consumers may choose a cheaper/low cost competitor.","Price advantage — Other suppliers may use their price advantage to increase their share of market.","Employment — If market share increased they may create additional employment.","Potential price increase — Other suppliers may increase their prices and so their profits may increase.","Inflation — Due to higher energy prices.","Higher business costs — Leading to job losses / reduction in spending may lead to job losses in economy.","Export prices increased. — Leading to a reduction in demand.","Renewable energies — Move away from oil generated electricity towards alternatives so less reliance on imported oil."],"perOptionSteps":[8,4,4],"subsets":[{"label":"Consumers of Bord Gáis","options":[0,1,2],"claimMax":1},{"label":"Other suppliers of electricity in the market","options":[3,4,5],"claimMax":1},{"label":"The Irish economy","options":[6,7,8,9],"claimMax":1}],"otherBySubset":true} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -4050,9 +4050,9 @@ export const CARDS: SecCard[] = [
     questionText: "Copy the diagram into your answer book. Label each of the lines 1 to 3.",
     tariffModel: {"kind":"fixed","notation":"3 @ 3","answer":null,"ofParts":null,"perPart":null}, totalMarks: 9,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "1 — Price", marks: 3, contextNote: "Line 1, 3 marks.", openList: true },
-    { id: "r-2", kind: "point", verbatim: "2 — Quantity", marks: 3, contextNote: "Line 2, 3 marks.", openList: true },
-    { id: "r-3", kind: "point", verbatim: "3 — Supply", marks: 3, contextNote: "Line 3, 3 marks.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "1 — Price", marks: 3, contextNote: "Line 1, 3 marks." },
+    { id: "r-2", kind: "point", verbatim: "2 — Quantity", marks: 3, contextNote: "Line 2, 3 marks." },
+    { id: "r-3", kind: "point", verbatim: "3 — Supply", marks: 3, contextNote: "Line 3, 3 marks." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -4084,8 +4084,8 @@ export const CARDS: SecCard[] = [
     questionText: "Show on your diagram: • equilibrium price (use label P1) • equilibrium quantity (use label Q1)",
     tariffModel: {"kind":"fixed","notation":"3 + 3","answer":null,"ofParts":null,"perPart":null}, totalMarks: 6,
     rows: [
-    { id: "r-price", kind: "point", verbatim: "Equilibrium price — P1", marks: 3, contextNote: "The equilibrium price, 3 marks.", openList: true },
-    { id: "r-quantity", kind: "point", verbatim: "Equilibrium quantity — Q1", marks: 3, contextNote: "The equilibrium quantity, 3 marks: P1 and Q1 read off where the demand curve crosses the vertical supply line, as the scheme’s diagram shows.", openList: true },
+    { id: "r-price", kind: "point", verbatim: "Equilibrium price — P1", marks: 3, contextNote: "The equilibrium price, 3 marks." },
+    { id: "r-quantity", kind: "point", verbatim: "Equilibrium quantity — Q1", marks: 3, contextNote: "The equilibrium quantity, 3 marks: P1 and Q1 read off where the demand curve crosses the vertical supply line, as the scheme’s diagram shows." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -4224,7 +4224,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed","notation":"4 + 2 + 2","answer":null,"ofParts":null,"perPart":null}, totalMarks: 8,
     rows: [
     { id: "r-good", kind: "anyN", verbatim: "A complementary good — any one", marks: 4, contextNote: "The complementary good, 4 marks.", openList: true, group: {"claimMax":1,"perOption":4,"options":["Accommodation","Travel Fares","Jerseys"]} },
-    { id: "r-effect", kind: "point", verbatim: "Will increase", marks: 2, contextNote: "The effect on its demand, 2 marks.", openList: true },
+    { id: "r-effect", kind: "point", verbatim: "Will increase", marks: 2, contextNote: "The effect on its demand, 2 marks." },
     { id: "r-reason", kind: "point", verbatim: "If demand for tickets continues to increase there will be an increased demand for any goods which complement them, so demand for accommodation / transport will increase.", marks: 2, contextNote: "The reason, 2 marks.", openList: true },
     ],
     sourceMaterial: {
@@ -4375,9 +4375,9 @@ export const CARDS: SecCard[] = [
     questionText: "Name the other factors of production referred to above.",
     tariffModel: {"kind":"fixed","notation":"4 + 4 + 4","answer":null,"ofParts":null,"perPart":null}, totalMarks: 12,
     rows: [
-    { id: "r-land", kind: "point", verbatim: "Land", marks: 4, contextNote: "Land, 4 marks.", openList: true },
-    { id: "r-labour", kind: "point", verbatim: "Labour", marks: 4, contextNote: "Labour, 4 marks.", openList: true },
-    { id: "r-capital", kind: "point", verbatim: "Capital", marks: 4, contextNote: "Capital, 4 marks.", openList: true },
+    { id: "r-land", kind: "point", verbatim: "Land", marks: 4, contextNote: "Land, 4 marks." },
+    { id: "r-labour", kind: "point", verbatim: "Labour", marks: 4, contextNote: "Labour, 4 marks." },
+    { id: "r-capital", kind: "point", verbatim: "Capital", marks: 4, contextNote: "Capital, 4 marks." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -4593,7 +4593,7 @@ export const CARDS: SecCard[] = [
     questionText: "What do the initials ECB stand for?",
     tariffModel: {"kind":"fixed","notation":"7","answer":null,"ofParts":null,"perPart":null}, totalMarks: 7,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "European Central Bank", marks: 7, contextNote: "The name, 7 marks.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "European Central Bank", marks: 7, contextNote: "The name, 7 marks." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -4664,7 +4664,7 @@ export const CARDS: SecCard[] = [
     questionText: "What do the initials CPI stand for?",
     tariffModel: {"kind":"fixed","notation":"6","answer":null,"ofParts":null,"perPart":null}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Consumer Price Index", marks: 6, contextNote: "The name, 6 marks.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "Consumer Price Index", marks: 6, contextNote: "The name, 6 marks." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -4688,7 +4688,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain how a fall in the rate of price inflation may affect each of the following: • Employees; • People in receipt of social welfare; • Business.",
     tariffModel: {"kind":"fixed","notation":"7 + 4 + 4","answer":null,"ofParts":null,"perPart":null}, totalMarks: 15,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "One effect for each — employees, people on social welfare, business", marks: 15, contextNote: "One effect for each group, one per group: the 1st correct response 7 marks (4 to state it, 3 to explain it), the 2nd and 3rd 4 each (2 + 2). The scheme lists four effects for employees (its first statement carries two explanations), then three for people in receipt of social welfare (its last explanation sits beside no statement), then four for business, in that order here, each statement beside the explanation printed level with it.", openList: true, group: {"claimMax":3,"perOption":7,"options":["Increased disposable income/ higher standard of living — Employees may increase spending and this may lead to increased demand and increased employment.","Increased disposable income/ higher standard of living — With more disposable income the employees’ standard of living may rise.","Reduced wage demands — Employees may now moderate their demands for wage increases / reduce industrial action.","Discourage spending — Deflation may discourage spending which reduces demand and may result in job losses","Lower cost of living — The cost of living would decrease with lower prices.","Improved standard of living — Purchasing power would increase so the standard of living will rise.","Government may reduce rates of social welfare in an effort to save money.","Lower costs of production — Business may be able to increase its profits.","Continuity of production — A business may be able to continue production and continue supply and not close down.","Expand / Innovate — With lower costs the business can expand its production and/or innovate with new products / methods of production.","Increase employment/pay — The business can employ more workers / increase existing workers level of pay."],"perOptionSteps":[7,4,4]} },
+    { id: "r-1", kind: "anyN", verbatim: "One effect for each — employees, people on social welfare, business", marks: 15, contextNote: "One effect for each group, one per group: the 1st correct response 7 marks (4 to state it, 3 to explain it), the 2nd and 3rd 4 each (2 + 2). The scheme lists four effects for employees (its first statement carries two explanations), then three for people in receipt of social welfare (its last explanation sits beside no statement), then four for business, in that order here, each statement beside the explanation printed level with it.", openList: true, group: {"claimMax":3,"perOption":7,"options":["Increased disposable income/ higher standard of living — Employees may increase spending and this may lead to increased demand and increased employment.","Increased disposable income/ higher standard of living — With more disposable income the employees’ standard of living may rise.","Reduced wage demands — Employees may now moderate their demands for wage increases / reduce industrial action.","Discourage spending — Deflation may discourage spending which reduces demand and may result in job losses","Lower cost of living — The cost of living would decrease with lower prices.","Improved standard of living — Purchasing power would increase so the standard of living will rise.","Government may reduce rates of social welfare in an effort to save money.","Lower costs of production — Business may be able to increase its profits.","Continuity of production — A business may be able to continue production and continue supply and not close down.","Expand / Innovate — With lower costs the business can expand its production and/or innovate with new products / methods of production.","Increase employment/pay — The business can employ more workers / increase existing workers level of pay."],"perOptionSteps":[7,4,4],"subsets":[{"label":"Employees","options":[0,1,2,3],"claimMax":1},{"label":"People in receipt of social welfare","options":[4,5,6],"claimMax":1},{"label":"Business","options":[7,8,9,10],"claimMax":1}],"otherBySubset":true} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -4816,7 +4816,7 @@ export const CARDS: SecCard[] = [
     questionText: "Assume that MPM is 0.2 and MPS is 0.3. Calculate, using the above formula, the size of the Multiplier. (Show all your workings.)",
     tariffModel: {"kind":"fixed","notation":"8","answer":null,"ofParts":null,"perPart":null}, totalMarks: 8,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "The multiplier — 2", marks: 8, contextNote: "The multiplier, 8 marks: 1 over (0.3 + 0.2) = 2. The working is shown with the answer.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "The multiplier — 2", marks: 8, contextNote: "The multiplier, 8 marks: 1 over (0.3 + 0.2) = 2. The working is shown with the answer." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -5162,9 +5162,9 @@ export const CARDS: SecCard[] = [
     questionText: "If each country specialises in the good you have selected, calculate the resulting total output. (Show your workings.)",
     tariffModel: {"kind":"fixed","notation":"3 + 3 + 2","answer":null,"ofParts":null,"perPart":null}, totalMarks: 8,
     rows: [
-    { id: "r-germany", kind: "point", verbatim: "Germany — Cars — 1200* x 2* = 2400*", marks: 3, contextNote: "Germany’s cars, 3 figures x 1 mark each: the scheme stars each figure that earns a mark. Germany makes no wine.", openList: true },
-    { id: "r-france", kind: "point", verbatim: "France — Wine — 800* x 2* = 1600*", marks: 3, contextNote: "France’s wine, 3 figures at 1 mark each. France makes no cars.", openList: true },
-    { id: "r-total", kind: "point", verbatim: "Total Output — 1600* — 2400*", marks: 2, contextNote: "The total output, 1600 litres of wine and 2400 units of cars, 2 figures x 1 marks each (8 marks: 8 workings at 1 mark each). The working is shown with the answer.", openList: true },
+    { id: "r-germany", kind: "point", verbatim: "Germany — Cars — 1200* x 2* = 2400*", marks: 3, contextNote: "Germany’s cars, 3 figures x 1 mark each: the scheme stars each figure that earns a mark. Germany makes no wine." },
+    { id: "r-france", kind: "point", verbatim: "France — Wine — 800* x 2* = 1600*", marks: 3, contextNote: "France’s wine, 3 figures at 1 mark each. France makes no cars." },
+    { id: "r-total", kind: "point", verbatim: "Total Output — 1600* — 2400*", marks: 2, contextNote: "The total output, 1600 litres of wine and 2400 units of cars, 2 figures x 1 marks each (8 marks: 8 workings at 1 mark each). The working is shown with the answer." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -5402,7 +5402,7 @@ export const CARDS: SecCard[] = [
     questionText: "What do the initials NTMA stand for?",
     tariffModel: {"kind":"fixed","notation":"8","answer":null,"ofParts":null,"perPart":null}, totalMarks: 8,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "National Treasury Management Agency", marks: 8, contextNote: "The name, 8 marks.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "National Treasury Management Agency", marks: 8, contextNote: "The name, 8 marks." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -5472,7 +5472,7 @@ export const CARDS: SecCard[] = [
     questionText: "Write, in the blank spaces below, which factor of production each of the following represents:",
     tariffModel: {"kind":"fixed","notation":"6 + 6 + 2 + 2","answer":null,"ofParts":null,"perPart":null}, totalMarks: 16,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "Each factor’s example", marks: 16, contextNote: "All four: 2 at 6 marks + 2 at 2 marks, the first two correct 6 each.", openList: true, group: {"claimMax":4,"perOption":6,"options":["LAND — Natural Gas","LABOUR — Carpenter","CAPITAL — Buildings","ENTERPRISE — Business Owner"],"perOptionSteps":[6,6,2,2]} },
+    { id: "r-1", kind: "anyN", verbatim: "Each factor’s example", marks: 16, contextNote: "All four: 2 at 6 marks + 2 at 2 marks, the first two correct 6 each.", group: {"claimMax":4,"perOption":6,"options":["LAND — Natural Gas","LABOUR — Carpenter","CAPITAL — Buildings","ENTERPRISE — Business Owner"],"perOptionSteps":[6,6,2,2]} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -5599,7 +5599,7 @@ export const CARDS: SecCard[] = [
     questionText: "Write, in the spaces below, which two are fixed costs and which two are variable costs.",
     tariffModel: {"kind":"fixed","notation":"3 + 2 + 2 + 2","answer":null,"ofParts":null,"perPart":null}, totalMarks: 9,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "Each cost placed", marks: 9, contextNote: "1 at 3 marks + 3 at 2 marks each, the first correct 3.", openList: true, group: {"claimMax":4,"perOption":3,"options":["Fixed Costs — Insurance","Fixed Costs — Rent","Variable Costs — Raw Materials","Variable Costs — Wages"],"perOptionSteps":[3,2,2,2]} },
+    { id: "r-1", kind: "anyN", verbatim: "Each cost placed", marks: 9, contextNote: "1 at 3 marks + 3 at 2 marks each, the first correct 3.", group: {"claimMax":4,"perOption":3,"options":["Fixed Costs — Insurance","Fixed Costs — Rent","Variable Costs — Raw Materials","Variable Costs — Wages"],"perOptionSteps":[3,2,2,2]} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -5623,7 +5623,7 @@ export const CARDS: SecCard[] = [
     questionText: "The total cost of producing all 5 sofas:",
     tariffModel: {"kind":"fixed","notation":"5","answer":null,"ofParts":null,"perPart":null}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "€400 + €100 + €500 + €300 = €1,300", marks: 5, contextNote: "The total cost with its working, 5 marks.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "€400 + €100 + €500 + €300 = €1,300", marks: 5, contextNote: "The total cost with its working, 5 marks." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -5647,7 +5647,7 @@ export const CARDS: SecCard[] = [
     questionText: "The profit made on total sales:",
     tariffModel: {"kind":"fixed","notation":"3","answer":null,"ofParts":null,"perPart":null}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "€1,500 - €1,300 = €200.", marks: 3, contextNote: "The profit with its working, 3 marks.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "€1,500 - €1,300 = €200.", marks: 3, contextNote: "The profit with its working, 3 marks." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -5730,7 +5730,7 @@ export const CARDS: SecCard[] = [
     questionText: "Show on the diagram the price the firm will sell at and its average cost of production.",
     tariffModel: {"kind":"fixed","notation":"1 + 1","answer":null,"ofParts":null,"perPart":null}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "Each shown", marks: 2, contextNote: "2 marks (1+1): P1 and C1 marked on the price axis, as the scheme’s diagram shows.", openList: true, group: {"claimMax":2,"perOption":1,"options":["P1","C1"]} },
+    { id: "r-1", kind: "anyN", verbatim: "Each shown", marks: 2, contextNote: "2 marks (1+1): P1 and C1 marked on the price axis, as the scheme’s diagram shows.", group: {"claimMax":2,"perOption":1,"options":["P1","C1"]} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -5796,11 +5796,11 @@ export const CARDS: SecCard[] = [
     questionText: "Copy the diagram into your answer book. Complete / write each of the six underlined labels in full.",
     tariffModel: {"kind":"fixed","notation":"6 @ 4","answer":null,"ofParts":null,"perPart":null}, totalMarks: 24,
     rows: [
-    { id: "r-p", kind: "point", verbatim: "P — Price", marks: 4, contextNote: "P, 4 marks.", openList: true },
-    { id: "r-q", kind: "point", verbatim: "Q — Quantity", marks: 4, contextNote: "Q, 4 marks.", openList: true },
-    { id: "r-ac", kind: "point", verbatim: "AC — Average Cost", marks: 4, contextNote: "AC, 4 marks (2 + 2).", openList: true },
-    { id: "r-mc", kind: "point", verbatim: "MC — Marginal Cost", marks: 4, contextNote: "MC, 4 marks (2 + 2).", openList: true },
-    { id: "r-ar", kind: "point", verbatim: "AR — Average Revenue", marks: 4, contextNote: "AR, 4 marks (2 + 2).", openList: true },
+    { id: "r-p", kind: "point", verbatim: "P — Price", marks: 4, contextNote: "P, 4 marks." },
+    { id: "r-q", kind: "point", verbatim: "Q — Quantity", marks: 4, contextNote: "Q, 4 marks." },
+    { id: "r-ac", kind: "point", verbatim: "AC — Average Cost", marks: 4, contextNote: "AC, 4 marks (2 + 2)." },
+    { id: "r-mc", kind: "point", verbatim: "MC — Marginal Cost", marks: 4, contextNote: "MC, 4 marks (2 + 2)." },
+    { id: "r-ar", kind: "point", verbatim: "AR — Average Revenue", marks: 4, contextNote: "AR, 4 marks (2 + 2)." },
     { id: "r-mr", kind: "point", verbatim: "MR — Marginal Revenue", marks: 4, contextNote: "MR, 4 marks (2 + 2).", openList: true },
     ],
     sourceMaterial: {
@@ -5833,9 +5833,9 @@ export const CARDS: SecCard[] = [
     questionText: "Equilibrium occurs at point E on the diagram. Show on your diagram: • the output the firm will produce in equilibrium; (use label Q1) • the average cost of producing this output; (use label C1) • the price it will charge for this output. (use label P1)",
     tariffModel: {"kind":"fixed","notation":"3 @ 2","answer":null,"ofParts":null,"perPart":null}, totalMarks: 6,
     rows: [
-    { id: "r-q", kind: "point", verbatim: "Q1 the output the company will produce", marks: 2, contextNote: "Q1, 2 marks.", openList: true },
-    { id: "r-c", kind: "point", verbatim: "C1 the average cost of producing this output", marks: 2, contextNote: "C1, 2 marks.", openList: true },
-    { id: "r-p", kind: "point", verbatim: "P1 the price charged for this output", marks: 2, contextNote: "P1, 2 marks.", openList: true },
+    { id: "r-q", kind: "point", verbatim: "Q1 the output the company will produce", marks: 2, contextNote: "Q1, 2 marks." },
+    { id: "r-c", kind: "point", verbatim: "C1 the average cost of producing this output", marks: 2, contextNote: "C1, 2 marks." },
+    { id: "r-p", kind: "point", verbatim: "P1 the price charged for this output", marks: 2, contextNote: "P1, 2 marks." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -5999,7 +5999,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r-demand", kind: "point", verbatim: "D/C: 5 points at 2 marks each", marks: 10, contextNote: "The demand curve, 10 marks: its five points at 2 each.", openList: true },
     { id: "r-supply", kind: "point", verbatim: "S/C: 5 points at 2 marks each", marks: 10, contextNote: "The supply curve, 10 marks: its five points at 2 each.", openList: true },
-    { id: "r-labels", kind: "anyN", verbatim: "Each label", marks: 4, contextNote: "(4 x 1 marks each).", openList: true, group: {"claimMax":4,"perOption":1,"options":["P","Q","D/C","S/C"]} },
+    { id: "r-labels", kind: "anyN", verbatim: "Each label", marks: 4, contextNote: "(4 x 1 marks each).", group: {"claimMax":4,"perOption":1,"options":["P","Q","D/C","S/C"]} },
     { id: "r-pe", kind: "point", verbatim: "Pe — 500", marks: 3, contextNote: "Pe and Qe : 2 at 3 marks each: the equilibrium price, read off the scheme’s graph.", openList: true },
     { id: "r-qe", kind: "point", verbatim: "Qe — 600", marks: 3, contextNote: "The equilibrium quantity, 3 marks. The completed graph is shown with the answer.", openList: true },
     ],
@@ -6309,7 +6309,7 @@ export const CARDS: SecCard[] = [
     questionText: "Outline one action which any two of the following could take to reduce this skills shortage: • the IT companies; • Colleges / Universities; • the Irish Government.",
     tariffModel: {"kind":"bestNofParts","notation":"2 @ 6","answer":2,"ofParts":9,"perPart":6}, totalMarks: 12,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "An action — any two, from two of the groups", marks: 12, contextNote: "ANY 2 actions at 6 marks (3+3) each, one for each of two groups. The scheme lists four actions for the IT companies, then two for colleges and universities, then three for the government, in that order here.", openList: true, group: {"claimMax":2,"perOption":6,"options":["Increase wage rates — This may attract workers into the IT sector.","Internships — Offer work placements/internships for people who may be interested in this sector and entice them to work in this sector.","Information campaign — Inform people that vacancies exist and promote the advantages of a career in the IT sector.","Offer scholarships — To third level students. After qualifying they agree to work for a certain amount of time.","Offer IT courses — Develop courses in conjunction with the IT sector to meet the IT Companies' requirements.","Bonus points for students — Bonus points may attract LC students interested in this area to take a course in IT.","Work permits / Visas — WPs will ease restrictions so that foreign workers can travel to and work in Ireland.","Subsidies/grants for IT courses — Subsidies may make the IT courses more affordable providing an opportunity for the long term unemployed to up-skill.","IT in schools — Make IT apart of the core curriculum and increase funding to schools to update technology and encourage student uptake."]} },
+    { id: "r-1", kind: "anyN", verbatim: "An action — any two, from two of the groups", marks: 12, contextNote: "ANY 2 actions at 6 marks (3+3) each, one for each of two groups. The scheme lists four actions for the IT companies, then two for colleges and universities, then three for the government, in that order here.", openList: true, group: {"claimMax":2,"perOption":6,"options":["Increase wage rates — This may attract workers into the IT sector.","Internships — Offer work placements/internships for people who may be interested in this sector and entice them to work in this sector.","Information campaign — Inform people that vacancies exist and promote the advantages of a career in the IT sector.","Offer scholarships — To third level students. After qualifying they agree to work for a certain amount of time.","Offer IT courses — Develop courses in conjunction with the IT sector to meet the IT Companies' requirements.","Bonus points for students — Bonus points may attract LC students interested in this area to take a course in IT.","Work permits / Visas — WPs will ease restrictions so that foreign workers can travel to and work in Ireland.","Subsidies/grants for IT courses — Subsidies may make the IT courses more affordable providing an opportunity for the long term unemployed to up-skill.","IT in schools — Make IT apart of the core curriculum and increase funding to schools to update technology and encourage student uptake."],"subsets":[{"label":"the IT companies","options":[0,1,2,3],"claimMax":1},{"label":"Colleges / Universities","options":[4,5],"claimMax":1},{"label":"the Irish Government","options":[6,7,8],"claimMax":1}],"otherBySubset":true} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -6505,11 +6505,11 @@ export const CARDS: SecCard[] = [
     questionText: "State what each of the lines numbered 1 to 5 represents.",
     tariffModel: {"kind":"fixed","notation":"5 @ 4","answer":null,"ofParts":null,"perPart":null}, totalMarks: 20,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "1 — Payment / for factors of production", marks: 4, contextNote: "Line 1, 4 marks: 2 marks + 2 marks (wages).", openList: true },
-    { id: "r-2", kind: "point", verbatim: "2 — Spending /on (domestic) goods & services", marks: 4, contextNote: "Line 2, 4 marks: 2 + 2.", openList: true },
-    { id: "r-3", kind: "point", verbatim: "3 — Savings", marks: 4, contextNote: "Line 3, 4 marks.", openList: true },
-    { id: "r-4", kind: "point", verbatim: "4 — Imports", marks: 4, contextNote: "Line 4, 4 marks.", openList: true },
-    { id: "r-5", kind: "point", verbatim: "5 — Exports", marks: 4, contextNote: "Line 5, 4 marks.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "1 — Payment / for factors of production", marks: 4, contextNote: "Line 1, 4 marks: 2 marks + 2 marks (wages)." },
+    { id: "r-2", kind: "point", verbatim: "2 — Spending /on (domestic) goods & services", marks: 4, contextNote: "Line 2, 4 marks: 2 + 2." },
+    { id: "r-3", kind: "point", verbatim: "3 — Savings", marks: 4, contextNote: "Line 3, 4 marks." },
+    { id: "r-4", kind: "point", verbatim: "4 — Imports", marks: 4, contextNote: "Line 4, 4 marks." },
+    { id: "r-5", kind: "point", verbatim: "5 — Exports", marks: 4, contextNote: "Line 5, 4 marks." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -6862,7 +6862,7 @@ export const CARDS: SecCard[] = [
     questionText: "Suggest one measure each of the following could take to reduce Ireland’s unemployment rate: • Irish consumers; • the Irish Government.",
     tariffModel: {"kind":"fixed","notation":"8 + 4","answer":null,"ofParts":null,"perPart":null}, totalMarks: 12,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "One measure for each — consumers and the government", marks: 12, contextNote: "One measure for each: the 1st measure at 8 marks ( 6 + 2), the 2nd at 4 (2 + 2).", openList: true, group: {"claimMax":2,"perOption":8,"options":["Irish Consumers — Increase spending By increasing demand for goods & services, more labour will be required.","Irish Consumers — \"Buying Irish\" By buying goods produced in Ireland, the demand for these goods will increase resulting in job opportunities.","Irish Consumers — Avoid the black economy / Spend only in the legitimate economy Jobs will be created/maintained in the legitimate economy.","Irish Consumers — Holiday in Ireland This will help create jobs in the hotel and catering industry.","Irish Government — Reduce VAT rates This would help lower prices, boost demand and hence increase employment.","Irish Government — Reduce direct taxes This would boost incomes helping to increase spending and thus employment should increase.","Irish Government — Give subsidies to employers Subsidies for the hiring of additional new workers. Reduce employers PRSI for new employees. Reduce CPT so as to encourage entrepreneurs.","Irish Government — Training opportunities Up-skill the workforce so that they can avail of potential new job opportunities."],"perOptionSteps":[8,4]} },
+    { id: "r-1", kind: "anyN", verbatim: "One measure for each — consumers and the government", marks: 12, contextNote: "One measure for each: the 1st measure at 8 marks ( 6 + 2), the 2nd at 4 (2 + 2).", openList: true, group: {"claimMax":2,"perOption":8,"options":["Irish Consumers — Increase spending By increasing demand for goods & services, more labour will be required.","Irish Consumers — \"Buying Irish\" By buying goods produced in Ireland, the demand for these goods will increase resulting in job opportunities.","Irish Consumers — Avoid the black economy / Spend only in the legitimate economy Jobs will be created/maintained in the legitimate economy.","Irish Consumers — Holiday in Ireland This will help create jobs in the hotel and catering industry.","Irish Government — Reduce VAT rates This would help lower prices, boost demand and hence increase employment.","Irish Government — Reduce direct taxes This would boost incomes helping to increase spending and thus employment should increase.","Irish Government — Give subsidies to employers Subsidies for the hiring of additional new workers. Reduce employers PRSI for new employees. Reduce CPT so as to encourage entrepreneurs.","Irish Government — Training opportunities Up-skill the workforce so that they can avail of potential new job opportunities."],"perOptionSteps":[8,4],"subsets":[{"label":"Irish consumers","options":[0,1,2,3],"claimMax":1},{"label":"The Irish Government","options":[4,5,6,7],"claimMax":1}],"otherBySubset":true} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -7078,7 +7078,7 @@ export const CARDS: SecCard[] = [
     questionText: "What do the initials DIRT stand for?",
     tariffModel: {"kind":"fixed","notation":"7","answer":null,"ofParts":null,"perPart":null}, totalMarks: 7,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Deposit Interest Retention Tax", marks: 7, contextNote: "DIRT in full, 7 marks.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "Deposit Interest Retention Tax", marks: 7, contextNote: "DIRT in full, 7 marks." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -7201,7 +7201,7 @@ export const CARDS: SecCard[] = [
     questionText: "What do the initials ECB stand for?",
     tariffModel: {"kind":"fixed","notation":"6","answer":null,"ofParts":null,"perPart":null}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "European Central Bank.", marks: 6, contextNote: "The name, 6 marks.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "European Central Bank.", marks: 6, contextNote: "The name, 6 marks." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -7274,7 +7274,7 @@ export const CARDS: SecCard[] = [
     questionText: "Complete the following statement: Economics is a … science. It examines how scarce … are used to satisfy our infinite … .",
     tariffModel: {"kind":"fixed","notation":"8 + 4 + 4","answer":null,"ofParts":null,"perPart":null}, totalMarks: 16,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "Each word placed", marks: 16, contextNote: "The three words, as the scheme completes the statement: Economics is a SOCIAL science. It examines how scarce RESOURCES / FACTORS OF PRODUCTION / INPUTS are used to satisfy our infinite WANTS. The first correct response 8 marks, the 2nd and 3rd 4 each.", openList: true, group: {"claimMax":3,"perOption":8,"options":["SOCIAL","RESOURCES / FACTORS OF PRODUCTION / INPUTS","WANTS"],"perOptionSteps":[8,4,4]} },
+    { id: "r-1", kind: "anyN", verbatim: "Each word placed", marks: 16, contextNote: "The three words, as the scheme completes the statement: Economics is a SOCIAL science. It examines how scarce RESOURCES / FACTORS OF PRODUCTION / INPUTS are used to satisfy our infinite WANTS. The first correct response 8 marks, the 2nd and 3rd 4 each.", group: {"claimMax":3,"perOption":8,"options":["SOCIAL","RESOURCES / FACTORS OF PRODUCTION / INPUTS","WANTS"],"perOptionSteps":[8,4,4]} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -7320,7 +7320,7 @@ export const CARDS: SecCard[] = [
     questionText: "Choose the correct word from the bracketed words to complete the following statement: As (increasing / decreasing) … quantities of a good are consumed, the marginal utility gained from consuming each extra unit of the good will eventually (rise / fall) … .",
     tariffModel: {"kind":"fixed","notation":"12 + 4","answer":null,"ofParts":null,"perPart":null}, totalMarks: 16,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "Each word chosen", marks: 16, contextNote: "Both words, as the scheme completes the statement: As INCREASING (increasing / decreasing) quantities of a good are consumed, the marginal utility gained from consuming each extra unit of the good will eventually FALL (rise / fall). The first correct response 12 marks, the 2nd 4.", openList: true, group: {"claimMax":2,"perOption":12,"options":["INCREASING","FALL"],"perOptionSteps":[12,4]} },
+    { id: "r-1", kind: "anyN", verbatim: "Each word chosen", marks: 16, contextNote: "Both words, as the scheme completes the statement: As INCREASING (increasing / decreasing) quantities of a good are consumed, the marginal utility gained from consuming each extra unit of the good will eventually FALL (rise / fall). The first correct response 12 marks, the 2nd 4.", group: {"claimMax":2,"perOption":12,"options":["INCREASING","FALL"],"perOptionSteps":[12,4]} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -7343,7 +7343,7 @@ export const CARDS: SecCard[] = [
     questionText: "Outline one economic effect which a decrease in public sector pay may have for each of the following:",
     tariffModel: {"kind":"fixed","notation":"10 + 6","answer":null,"ofParts":null,"perPart":null}, totalMarks: 16,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "One effect for each — retailers and the government’s finances", marks: 16, contextNote: "One effect for retailers and one for the government’s finances: the 1st correct response 10 marks, the 2nd 6.", openList: true, group: {"claimMax":2,"perOption":10,"options":["Retailers in Ireland — Reduced demand / fewer sales / lower profits With falling wage levels disposable income falls, leading to reduced demand for the retailers' goods/services resulting in reduced sales. With lower sales, profits for retailers will decline.","Retailers in Ireland — Reduction in employment If sales / profits decline then these retailers may reduce their workforce and/or put some employees on reduced hours.","Retailers in Ireland — Closure of some retailers: Some retailers may be forced to close down.","Government Finances — Reduced current expenditure / government borrowing The pay bill for public sector workers will fall reducing the current expenditure of the government / may help the government reduce its borrowings.","Government Finances — Reduced tax revenue. With lower incomes direct tax revenues will fall e.g. income taxes. Also, if business activity declines then the amount of CPT may decline. Reduced disposable income will lower spending, lowering indirect taxes. This will result in a reduction in tax revenues.","Government Finances — Increased social welfare payments Falling demand for goods and services may lead to business redundancies. Public sector workers at low grades may have to receive supplementary income payments / medical cards."],"perOptionSteps":[10,6]} },
+    { id: "r-1", kind: "anyN", verbatim: "One effect for each — retailers and the government’s finances", marks: 16, contextNote: "One effect for retailers and one for the government’s finances: the 1st correct response 10 marks, the 2nd 6.", openList: true, group: {"claimMax":2,"perOption":10,"options":["Retailers in Ireland — Reduced demand / fewer sales / lower profits With falling wage levels disposable income falls, leading to reduced demand for the retailers' goods/services resulting in reduced sales. With lower sales, profits for retailers will decline.","Retailers in Ireland — Reduction in employment If sales / profits decline then these retailers may reduce their workforce and/or put some employees on reduced hours.","Retailers in Ireland — Closure of some retailers: Some retailers may be forced to close down.","Government Finances — Reduced current expenditure / government borrowing The pay bill for public sector workers will fall reducing the current expenditure of the government / may help the government reduce its borrowings.","Government Finances — Reduced tax revenue. With lower incomes direct tax revenues will fall e.g. income taxes. Also, if business activity declines then the amount of CPT may decline. Reduced disposable income will lower spending, lowering indirect taxes. This will result in a reduction in tax revenues.","Government Finances — Increased social welfare payments Falling demand for goods and services may lead to business redundancies. Public sector workers at low grades may have to receive supplementary income payments / medical cards."],"perOptionSteps":[10,6],"subsets":[{"label":"Retailers in Ireland","options":[0,1,2],"claimMax":1},{"label":"Government Finances","options":[3,4,5],"claimMax":1}],"otherBySubset":true} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -7366,8 +7366,8 @@ export const CARDS: SecCard[] = [
     questionText: "Suppose C + I + G = €3,200m, calculate the National Income (Y) if exports (X) are €500m and imports (M) are €400m. (Show all your workings).",
     tariffModel: {"kind":"fixed","notation":"15 + 1","answer":null,"ofParts":null,"perPart":null}, totalMarks: 16,
     rows: [
-    { id: "r-working", kind: "point", verbatim: "Y = C + I + G + X – M; Y = €3,200m + €500m - €400m", marks: 15, contextNote: "5 correct components: 3 marks each. The figure shows the working as printed.", openList: true },
-    { id: "r-answer", kind: "point", verbatim: "€ 3,300m", marks: 1, contextNote: "The answer, 1 mark.", openList: true },
+    { id: "r-working", kind: "point", verbatim: "Y = C + I + G + X – M; Y = €3,200m + €500m - €400m", marks: 15, contextNote: "5 correct components: 3 marks each. The figure shows the working as printed." },
+    { id: "r-answer", kind: "point", verbatim: "€ 3,300m", marks: 1, contextNote: "The answer, 1 mark." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -7432,7 +7432,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one economic effect which this scheme may have for each of the following:",
     tariffModel: {"kind":"fixed","notation":"11 + 6","answer":null,"ofParts":null,"perPart":null}, totalMarks: 17,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "One effect for each — Irish businesses and homeowners", marks: 17, contextNote: "One effect for businesses and one for homeowners: the 1st correct response 11 marks, the 2nd 6.", openList: true, group: {"claimMax":2,"perOption":11,"options":["Irish businesses — Demand for products Increased demand will result in increased sales and profits in the domestic economy.","Irish businesses — Employment / Reduction in unemployment rates for people in building trade If sales increase more workers will be required / existing employment maybe more secure.","Irish businesses — Opportunities for expansion. Businesses in the home improvement sector may be able to expand and benefit from cost efficiencies.","Irish businesses — ‘Legitimate’ businesses may develop. Demand for services from those engaged in the black economy may decline allowing ‘legitimate’ businesses to grow.","Homeowners — Improved standard of living / increased disposable incomes An improved home will improve the quality of their lives.","Homeowners — Value of property may increase With the renovation the value of the property may increase.","Homeowners — More affordable / net cost of home improvement falls The tax relief makes it cheaper and so more affordable for more people to improve their homes.","Homeowners — Speedier repayment of borrowings The tax relief, when received, may be offset against borrowings and so loans may be repaid quickly.","Homeowners — Future energy bills reduced Improvements in building standards and energy conservation leading to reduced energy bills."],"perOptionSteps":[11,6]} },
+    { id: "r-1", kind: "anyN", verbatim: "One effect for each — Irish businesses and homeowners", marks: 17, contextNote: "One effect for businesses and one for homeowners: the 1st correct response 11 marks, the 2nd 6.", openList: true, group: {"claimMax":2,"perOption":11,"options":["Irish businesses — Demand for products Increased demand will result in increased sales and profits in the domestic economy.","Irish businesses — Employment / Reduction in unemployment rates for people in building trade If sales increase more workers will be required / existing employment maybe more secure.","Irish businesses — Opportunities for expansion. Businesses in the home improvement sector may be able to expand and benefit from cost efficiencies.","Irish businesses — ‘Legitimate’ businesses may develop. Demand for services from those engaged in the black economy may decline allowing ‘legitimate’ businesses to grow.","Homeowners — Improved standard of living / increased disposable incomes An improved home will improve the quality of their lives.","Homeowners — Value of property may increase With the renovation the value of the property may increase.","Homeowners — More affordable / net cost of home improvement falls The tax relief makes it cheaper and so more affordable for more people to improve their homes.","Homeowners — Speedier repayment of borrowings The tax relief, when received, may be offset against borrowings and so loans may be repaid quickly.","Homeowners — Future energy bills reduced Improvements in building standards and energy conservation leading to reduced energy bills."],"perOptionSteps":[11,6],"subsets":[{"label":"Irish businesses","options":[0,1,2,3],"claimMax":1},{"label":"Homeowners","options":[4,5,6,7,8],"claimMax":1}],"otherBySubset":true} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -7479,7 +7479,7 @@ export const CARDS: SecCard[] = [
     questionText: "Complete the following table to indicate what each of the above symbols stands for:",
     tariffModel: {"kind":"fixed","notation":"8 + 3 + 3 + 3","answer":null,"ofParts":null,"perPart":null}, totalMarks: 17,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "Each blank symbol", marks: 17, contextNote: "The four symbols the table leaves blank, in its order: ΔQ, P1, P2 and Q2 (ΔP and Q1 are printed). The 1st correct response 8 marks, the 2nd, 3rd and 4th 3 each.", openList: true, group: {"claimMax":4,"perOption":8,"options":["Change in the quantity demanded of the good","Original price of the good.","New / current price of the good","New / current quantity demanded of the good"],"perOptionSteps":[8,3,3,3]} },
+    { id: "r-1", kind: "anyN", verbatim: "Each blank symbol", marks: 17, contextNote: "The four symbols the table leaves blank, in its order: ΔQ, P1, P2 and Q2 (ΔP and Q1 are printed). The 1st correct response 8 marks, the 2nd, 3rd and 4th 3 each.", group: {"claimMax":4,"perOption":8,"options":["Change in the quantity demanded of the good","Original price of the good.","New / current price of the good","New / current quantity demanded of the good"],"perOptionSteps":[8,3,3,3]} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -7547,7 +7547,7 @@ export const CARDS: SecCard[] = [
     questionText: "The firm is in equilibrium at point E and produces output Q1. Show on your diagram: • The price the firm will charge for Q1. (use label P1) • The average cost of producing this output. (use label C1)",
     tariffModel: {"kind":"fixed","notation":"6 + 4","answer":null,"ofParts":null,"perPart":null}, totalMarks: 10,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "Each label shown", marks: 10, contextNote: "C1 and P1: the 1st correct response 6 marks, the 2nd 4. The completed diagram is shown with the answer.", openList: true, group: {"claimMax":2,"perOption":6,"options":["C1 the average cost of producing this output","P1 the price charged for this output"],"perOptionSteps":[6,4]} },
+    { id: "r-1", kind: "anyN", verbatim: "Each label shown", marks: 10, contextNote: "C1 and P1: the 1st correct response 6 marks, the 2nd 4. The completed diagram is shown with the answer.", group: {"claimMax":2,"perOption":6,"options":["C1 the average cost of producing this output","P1 the price charged for this output"],"perOptionSteps":[6,4]} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -8199,7 +8199,7 @@ export const CARDS: SecCard[] = [
     questionText: "Outline one economic argument in favour of and one economic argument against ANY TWO of the following government measures announced in Budget 2014: Answer for: A reduction in Jobseekers Allowance (i.e. dole payment) to €100 for unemployed people under 25 years.",
     tariffModel: {"kind":"fixed","notation":"8 + 4","answer":null,"ofParts":null,"perPart":null}, totalMarks: 12,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "One argument in favour and one against", marks: 12, contextNote: "One argument in favour of this measure and one against: the 1st correct response 8 marks, the 2nd 4 (Two measures: 1st correct response: 8 marks / 2nd correct response: 4 marks). Any two of the three measures are answered.", openList: true, group: {"claimMax":2,"perOption":8,"options":["Economic argument in favour — Decreased expenditure / borrowing The government will spend less and so will require less borrowing to fund expenditure.","Economic argument in favour — Opportunity cost Money saved can be used to fund youth employment initiatives: work, education and training initiatives.","Economic argument in favour — Incentive to education / training The reduced payment may act as an incentive to return to education.","Economic argument against — Inequitable The lower payment penalises those who are unable to find work /suitable training.","Economic argument against — Emigration Younger people may feel that there is no alternative other than emigrate from Ireland.","Economic argument against — Burden on families Families may have to support family members and this puts additional strain on household finances. May be forced to seek help from voluntary organisation."],"perOptionSteps":[8,4]} },
+    { id: "r-1", kind: "anyN", verbatim: "One argument in favour and one against", marks: 12, contextNote: "One argument in favour of this measure and one against: the 1st correct response 8 marks, the 2nd 4 (Two measures: 1st correct response: 8 marks / 2nd correct response: 4 marks). Any two of the three measures are answered.", openList: true, group: {"claimMax":2,"perOption":8,"options":["Economic argument in favour — Decreased expenditure / borrowing The government will spend less and so will require less borrowing to fund expenditure.","Economic argument in favour — Opportunity cost Money saved can be used to fund youth employment initiatives: work, education and training initiatives.","Economic argument in favour — Incentive to education / training The reduced payment may act as an incentive to return to education.","Economic argument against — Inequitable The lower payment penalises those who are unable to find work /suitable training.","Economic argument against — Emigration Younger people may feel that there is no alternative other than emigrate from Ireland.","Economic argument against — Burden on families Families may have to support family members and this puts additional strain on household finances. May be forced to seek help from voluntary organisation."],"perOptionSteps":[8,4],"subsets":[{"label":"Economic argument in favour","options":[0,1,2],"claimMax":1},{"label":"Economic argument against","options":[3,4,5],"claimMax":1}],"otherBySubset":true} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -8222,7 +8222,7 @@ export const CARDS: SecCard[] = [
     questionText: "Outline one economic argument in favour of and one economic argument against ANY TWO of the following government measures announced in Budget 2014: Answer for: Increase in rate of Deposit Interest Retention Tax (DIRT) from 33% to 41%.",
     tariffModel: {"kind":"fixed","notation":"8 + 4","answer":null,"ofParts":null,"perPart":null}, totalMarks: 12,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "One argument in favour and one against", marks: 12, contextNote: "One argument in favour of this measure and one against: the 1st correct response 8 marks, the 2nd 4 (Two measures: 1st correct response: 8 marks / 2nd correct response: 4 marks). Any two of the three measures are answered.", openList: true, group: {"claimMax":2,"perOption":8,"options":["Economic argument in favour — Government revenue This increase may raise tax revenues for the state.","Economic argument in favour — Less need to raise direct taxes / not act as a disincentive to work With revenue earned from this it may reduce the need for the government to increase direct taxation. As income taxes are not raised then this tax will not act as a disincentive to work.","Economic argument in favour — Economic The cost of collection for the state should be low as each financial institution will collect the tax.","Economic argument in favour — Progressive Only those who can save will pay this higher tax and so it may be considered progressive.","Economic argument in favour — Encourage spending People may save less and spend more boosting domestic spending, aiding economic growth and job growth.","Economic argument against — Discourage savings The increased tax may discourage people from saving resulting in greater indebtedness.","Economic argument against — Reduced availability of loans Financial institutions may reduce the amount of loans created, due to fall in savings."],"perOptionSteps":[8,4]} },
+    { id: "r-1", kind: "anyN", verbatim: "One argument in favour and one against", marks: 12, contextNote: "One argument in favour of this measure and one against: the 1st correct response 8 marks, the 2nd 4 (Two measures: 1st correct response: 8 marks / 2nd correct response: 4 marks). Any two of the three measures are answered.", openList: true, group: {"claimMax":2,"perOption":8,"options":["Economic argument in favour — Government revenue This increase may raise tax revenues for the state.","Economic argument in favour — Less need to raise direct taxes / not act as a disincentive to work With revenue earned from this it may reduce the need for the government to increase direct taxation. As income taxes are not raised then this tax will not act as a disincentive to work.","Economic argument in favour — Economic The cost of collection for the state should be low as each financial institution will collect the tax.","Economic argument in favour — Progressive Only those who can save will pay this higher tax and so it may be considered progressive.","Economic argument in favour — Encourage spending People may save less and spend more boosting domestic spending, aiding economic growth and job growth.","Economic argument against — Discourage savings The increased tax may discourage people from saving resulting in greater indebtedness.","Economic argument against — Reduced availability of loans Financial institutions may reduce the amount of loans created, due to fall in savings."],"perOptionSteps":[8,4],"subsets":[{"label":"Economic argument in favour","options":[0,1,2,3,4],"claimMax":1},{"label":"Economic argument against","options":[5,6],"claimMax":1}],"otherBySubset":true} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -8245,7 +8245,7 @@ export const CARDS: SecCard[] = [
     questionText: "Outline one economic argument in favour of and one economic argument against ANY TWO of the following government measures announced in Budget 2014: Answer for: Increase in excise duty on tobacco (e.g. 10c increase on a packet of 20 cigarettes).",
     tariffModel: {"kind":"fixed","notation":"8 + 4","answer":null,"ofParts":null,"perPart":null}, totalMarks: 12,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "One argument in favour and one against", marks: 12, contextNote: "One argument in favour of this measure and one against: the 1st correct response 8 marks, the 2nd 4 (Two measures: 1st correct response: 8 marks / 2nd correct response: 4 marks). Any two of the three measures are answered.", openList: true, group: {"claimMax":2,"perOption":8,"options":["Economic argument in favour — Government revenue This increase will help raise tax revenues for the state.","Economic argument in favour — Reduce consumption / personal health Consumption of tobacco products may fall and so the health of consumers should improve. It may discourage younger people from smoking.","Economic argument in favour — Reduced healthcare costs As less people may become ill the costs of healthcare to society should fall.","Economic argument in favour — Opportunity cost The money saved on healthcare can be put to some other use by the government.","Economic argument against — Standard of living Disposable incomes will fall for smokers and this will lead to a lower standard of living.","Economic argument against — Inflation Prices of tobacco related products rise and this is included in the Consumer Price Index.","Economic argument against — Smuggling/black economy may increase As cigarettes become more expensive more consumers may switch to smuggled cigarettes.","Economic argument against — Tax revenue If consumption falls and/or smuggling increases then the tax revenue collected by the government may fall."],"perOptionSteps":[8,4]} },
+    { id: "r-1", kind: "anyN", verbatim: "One argument in favour and one against", marks: 12, contextNote: "One argument in favour of this measure and one against: the 1st correct response 8 marks, the 2nd 4 (Two measures: 1st correct response: 8 marks / 2nd correct response: 4 marks). Any two of the three measures are answered.", openList: true, group: {"claimMax":2,"perOption":8,"options":["Economic argument in favour — Government revenue This increase will help raise tax revenues for the state.","Economic argument in favour — Reduce consumption / personal health Consumption of tobacco products may fall and so the health of consumers should improve. It may discourage younger people from smoking.","Economic argument in favour — Reduced healthcare costs As less people may become ill the costs of healthcare to society should fall.","Economic argument in favour — Opportunity cost The money saved on healthcare can be put to some other use by the government.","Economic argument against — Standard of living Disposable incomes will fall for smokers and this will lead to a lower standard of living.","Economic argument against — Inflation Prices of tobacco related products rise and this is included in the Consumer Price Index.","Economic argument against — Smuggling/black economy may increase As cigarettes become more expensive more consumers may switch to smuggled cigarettes.","Economic argument against — Tax revenue If consumption falls and/or smuggling increases then the tax revenue collected by the government may fall."],"perOptionSteps":[8,4],"subsets":[{"label":"Economic argument in favour","options":[0,1,2,3],"claimMax":1},{"label":"Economic argument against","options":[4,5,6,7],"claimMax":1}],"otherBySubset":true} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -8296,7 +8296,7 @@ export const CARDS: SecCard[] = [
     questionText: "State and explain two reasons why it is important for a business to control its costs.",
     tariffModel: {"kind":"fixed","notation":"8 + 4","answer":null,"ofParts":null,"perPart":null}, totalMarks: 12,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "A reason — any two", marks: 12, contextNote: "Two reasons: the 1st correct response 8 marks, the 2nd 4.", openList: true, group: {"claimMax":2,"perOption":8,"options":["Lower prices / increased demand / profits increase A business may be able to lower its prices and this may entice consumers to purchase more goods/ services. Increased demand will result in increased sales and profits and a more secure future for the business.","Increased employment With rising demand businesses may increase their demand for labour / maintain existing labour.","Increased competitiveness With lower costs, prices may fall for these goods. Businesses exporting goods may find that the demand for their exports will increase as they are more competitive.","Better use of scarce resources / reduced waste All businesses will want to control their costs so that they are not wasting scarce resources.","Survival of business The firm must have enough money to pay its bills as they fall due. If costs are greater than revenue, the firm will be forced out of business in the long run. The firm must earn profit if it is to survive in business. \u0003"],"perOptionSteps":[8,4]} },
+    { id: "r-1", kind: "anyN", verbatim: "A reason — any two", marks: 12, contextNote: "Two reasons: the 1st correct response 8 marks, the 2nd 4.", openList: true, group: {"claimMax":2,"perOption":8,"options":["Lower prices / increased demand / profits increase A business may be able to lower its prices and this may entice consumers to purchase more goods/ services. Increased demand will result in increased sales and profits and a more secure future for the business.","Increased employment With rising demand businesses may increase their demand for labour / maintain existing labour.","Increased competitiveness With lower costs, prices may fall for these goods. Businesses exporting goods may find that the demand for their exports will increase as they are more competitive.","Better use of scarce resources / reduced waste All businesses will want to control their costs so that they are not wasting scarce resources.","Survival of business The firm must have enough money to pay its bills as they fall due. If costs are greater than revenue, the firm will be forced out of business in the long run. The firm must earn profit if it is to survive in business."],"perOptionSteps":[8,4]} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -8510,7 +8510,7 @@ export const CARDS: SecCard[] = [
     questionText: "What do the initials ECB represent?",
     tariffModel: {"kind":"fixed","notation":"9","answer":null,"ofParts":null,"perPart":null}, totalMarks: 9,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "European Central Bank", marks: 9, contextNote: "The name, 9 marks.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "European Central Bank", marks: 9, contextNote: "The name, 9 marks." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -8653,7 +8653,7 @@ export const CARDS: SecCard[] = [
     questionText: "What do the initials WTO stand for?",
     tariffModel: {"kind":"fixed","notation":"7","answer":null,"ofParts":null,"perPart":null}, totalMarks: 7,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "World Trade Organisation", marks: 7, contextNote: "The name, 7 marks.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "World Trade Organisation", marks: 7, contextNote: "The name, 7 marks." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -8795,7 +8795,7 @@ export const CARDS: SecCard[] = [
     questionText: "What do the initials EU stand for?",
     tariffModel: {"kind":"fixed","notation":"5","answer":null,"ofParts":null,"perPart":null}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "European Union", marks: 5, contextNote: "The name, 5 marks.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "European Union", marks: 5, contextNote: "The name, 5 marks." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -8916,7 +8916,7 @@ export const CARDS: SecCard[] = [
     questionText: "What do the initials CSO stand for?",
     tariffModel: {"kind":"fixed","notation":"10","answer":null,"ofParts":null,"perPart":null}, totalMarks: 10,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Central Statistics Office", marks: 10, contextNote: "The name, 10 marks.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "Central Statistics Office", marks: 10, contextNote: "The name, 10 marks." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -8940,7 +8940,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss one economic effect which a fall in unemployment may have on each of the following: • Retailers in Ireland; • Government finances; • Ireland’s Balance of Trade (i.e. Visible exports less Visible imports).",
     tariffModel: {"kind":"fixed","notation":"7 + 4 + 4","answer":null,"ofParts":null,"perPart":null}, totalMarks: 15,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "One effect on each — retailers, the government’s finances and the Balance of Trade", marks: 15, contextNote: "One effect for each area: the 1st correct response 7 marks, the 2nd and 3rd 4 each. The scheme’s effects by area: retailers, increased profits or expansion; the government’s finances, tax revenues, social welfare spending, reduced state borrowing or fewer social problems; the Balance of Trade, increased imports, imports of raw materials or increased exports.", openList: true, group: {"claimMax":3,"perOption":7,"options":["Increased Profits — More employment leading to increased spending power. Sales increase and so too will profits.","Expansion — Retailers may be able to expand / continue in production.","Tax revenues — Increased employment will result in increased income tax revenues. CPT will increase if profits rise. VAT/ Excise duties should increase with increased spending","Social welfare spending — Expenditure on social welfare should fall if employment rises","Reduced state borrowing — The improvement in the state’s finances may mean that the level of state borrowing will fall.","Less social problems — Fewer resources required to combat anti-social behaviour due to boredom and poverty / less health issues like depression etc as people happier in work.","Increased imports — Spending power increases and thus imports of consumer goods may rise.","Imports of raw materials — Businesses may expand and require increased imports of raw materials.","Increased exports — If unemployment is falling this may suggest that businesses are expanding and so they may be exporting more."],"perOptionSteps":[7,4,4]} },
+    { id: "r-1", kind: "anyN", verbatim: "One effect on each — retailers, the government’s finances and the Balance of Trade", marks: 15, contextNote: "One effect for each area: the 1st correct response 7 marks, the 2nd and 3rd 4 each. The scheme’s effects by area: retailers, increased profits or expansion; the government’s finances, tax revenues, social welfare spending, reduced state borrowing or fewer social problems; the Balance of Trade, increased imports, imports of raw materials or increased exports.", openList: true, group: {"claimMax":3,"perOption":7,"options":["Increased Profits — More employment leading to increased spending power. Sales increase and so too will profits.","Expansion — Retailers may be able to expand / continue in production.","Tax revenues — Increased employment will result in increased income tax revenues. CPT will increase if profits rise. VAT/ Excise duties should increase with increased spending","Social welfare spending — Expenditure on social welfare should fall if employment rises","Reduced state borrowing — The improvement in the state’s finances may mean that the level of state borrowing will fall.","Less social problems — Fewer resources required to combat anti-social behaviour due to boredom and poverty / less health issues like depression etc as people happier in work.","Increased imports — Spending power increases and thus imports of consumer goods may rise.","Imports of raw materials — Businesses may expand and require increased imports of raw materials.","Increased exports — If unemployment is falling this may suggest that businesses are expanding and so they may be exporting more."],"perOptionSteps":[7,4,4],"subsets":[{"label":"Retailers in Ireland","options":[0,1],"claimMax":1},{"label":"Government finances","options":[2,3,4,5],"claimMax":1},{"label":"Ireland’s Balance of Trade","options":[6,7,8],"claimMax":1}],"otherBySubset":true} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -8984,7 +8984,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Economics 2014 Ordinary Level — © State Examinations Commission.",
     id: "econ-2014-ol-sb-q8-c-ii", topicId: "economics-3-1", conceptId: "measures-for-the-aims",
     section: "B", questionRef: "2014 OL Section B Q8(c)(ii)",
-    stem: "Increasing employment is one of the economic aims of the Irish government.",
+    stem: "Increasing employment is one of the economic aims of the Irish government.\n(i) State and explain two other economic aims of the government.",
     questionText: "Explain one measure the government could take to achieve each economic aim you have stated in (i) above.",
     tariffModel: {"kind":"bestNofParts","notation":"2 @ 4","answer":2,"ofParts":4,"perPart":4}, totalMarks: 8,
     rows: [
@@ -9011,7 +9011,7 @@ export const CARDS: SecCard[] = [
     questionText: "Insert the factor of production or an appropriate example of the factor of production into the four spaces provided below.",
     tariffModel: {"kind":"fixed","notation":"8 + 4 + 2 + 2","answer":null,"ofParts":null,"perPart":null}, totalMarks: 16,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "Each space filled", marks: 16, contextNote: "All four spaces: the first correct response 8 marks, the 2nd 4, the 3rd and 4th 2 each. The spaces sit in the paper’s table: (i) the example of land, (ii) the factor of a teacher, (iii) the example of capital, (iv) the factor of a business owner.", openList: true, group: {"claimMax":4,"perOption":8,"options":["(i) AGRICULTURAL LAND oil & gas deposits etc.","(ii) LABOUR","(iii) MACHINERY, infrastructure etc.","(iv) ENTERPRISE"],"perOptionSteps":[8,4,2,2]} },
+    { id: "r-1", kind: "anyN", verbatim: "Each space filled", marks: 16, contextNote: "All four spaces: the first correct response 8 marks, the 2nd 4, the 3rd and 4th 2 each. The spaces sit in the paper’s table: (i) the example of land, (ii) the factor of a teacher, (iii) the example of capital, (iv) the factor of a business owner.", group: {"claimMax":4,"perOption":8,"options":["(i) AGRICULTURAL LAND oil & gas deposits etc.","(ii) LABOUR","(iii) MACHINERY, infrastructure etc.","(iv) ENTERPRISE"],"perOptionSteps":[8,4,2,2]} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -9089,7 +9089,7 @@ export const CARDS: SecCard[] = [
     questionText: "Choose the correct words from the list below to complete the following two statements: Sale Purchase Goods Services Statement A: Visible exports are defined as the … of Irish … to foreign countries. Statement B: Invisible imports are defined as the … of foreign … by Irish people.",
     tariffModel: {"kind":"fixed","notation":"6 + 6 + 2 + 2","answer":null,"ofParts":null,"perPart":null}, totalMarks: 16,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "Each word placed", marks: 16, contextNote: "The four words, as the scheme completes the statements: Visible exports are defined as the Sale of Irish Goods to foreign countries. Invisible imports are defined as the Purchase of foreign Services by Irish people. The first 2 correct responses 6 marks each, the 3rd and 4th 2 each.", openList: true, group: {"claimMax":4,"perOption":6,"options":["Statement A — Sale","Statement A — Goods","Statement B — Purchase","Statement B — Services"],"perOptionSteps":[6,6,2,2]} },
+    { id: "r-1", kind: "anyN", verbatim: "Each word placed", marks: 16, contextNote: "The four words, as the scheme completes the statements: Visible exports are defined as the Sale of Irish Goods to foreign countries. Invisible imports are defined as the Purchase of foreign Services by Irish people. The first 2 correct responses 6 marks each, the 3rd and 4th 2 each.", group: {"claimMax":4,"perOption":6,"options":["Statement A — Sale","Statement A — Goods","Statement B — Purchase","Statement B — Services"],"perOptionSteps":[6,6,2,2]} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -9135,7 +9135,7 @@ export const CARDS: SecCard[] = [
     questionText: "What do the following letters stand for? (Write each answer in the space provided.) ECB CPI WTO",
     tariffModel: {"kind":"fixed","notation":"6 + 6 + 5","answer":null,"ofParts":null,"perPart":null}, totalMarks: 17,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "Each name in full", marks: 17, contextNote: "All three: the first 2 correct responses 6 marks each (2 + 2 + 2), the 3rd 5 (2 + 2 + 1).", openList: true, group: {"claimMax":3,"perOption":6,"options":["ECB — European Central Bank","CPI — Consumer Price Index","WTO — World Trade Organisation"],"perOptionSteps":[6,6,5]} },
+    { id: "r-1", kind: "anyN", verbatim: "Each name in full", marks: 17, contextNote: "All three: the first 2 correct responses 6 marks each (2 + 2 + 2), the 3rd 5 (2 + 2 + 1).", group: {"claimMax":3,"perOption":6,"options":["ECB — European Central Bank","CPI — Consumer Price Index","WTO — World Trade Organisation"],"perOptionSteps":[6,6,5]} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -9315,7 +9315,7 @@ export const CARDS: SecCard[] = [
     questionText: "The firm is in equilibrium at point S. Show on your diagram: • The quantity the firm will produce in equilibrium (use label Q1) • The price the firm will charge for Q1. (use label P1)",
     tariffModel: {"kind":"fixed","notation":"3 + 2","answer":null,"ofParts":null,"perPart":null}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "Each label shown", marks: 5, contextNote: "Q1 and P1: the 1st correct response 3 marks, the 2nd 2. The completed diagram is shown with the answer.", openList: true, group: {"claimMax":2,"perOption":3,"options":["Q1 the quantity the firm will produce","P1 the price charged for this output"],"perOptionSteps":[3,2]} },
+    { id: "r-1", kind: "anyN", verbatim: "Each label shown", marks: 5, contextNote: "Q1 and P1: the 1st correct response 3 marks, the 2nd 2. The completed diagram is shown with the answer.", group: {"claimMax":2,"perOption":3,"options":["Q1 the quantity the firm will produce","P1 the price charged for this output"],"perOptionSteps":[3,2]} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -9481,7 +9481,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r-demand", kind: "point", verbatim: "D/C: 5 points at 2 marks each", marks: 10, contextNote: "The demand curve, 10 marks: its five points at 2 each.", openList: true },
     { id: "r-supply", kind: "point", verbatim: "S/C: 5 points at 2 marks each", marks: 10, contextNote: "The supply curve, 10 marks: its five points at 2 each.", openList: true },
-    { id: "r-labels", kind: "anyN", verbatim: "Each label", marks: 4, contextNote: "The four labels, (4 at 1 mark each): the scheme prices them on one line, which spans (i) and (ii).", openList: true, group: {"claimMax":4,"perOption":1,"options":["P","Q","D/C","S/C"]} },
+    { id: "r-labels", kind: "anyN", verbatim: "Each label", marks: 4, contextNote: "The four labels, (4 at 1 mark each): the scheme prices them on one line, which spans (i) and (ii).", group: {"claimMax":4,"perOption":1,"options":["P","Q","D/C","S/C"]} },
     { id: "r-p1", kind: "point", verbatim: "P1 — 300", marks: 3, contextNote: "The equilibrium price P1, 3 marks (the scheme’s P1 and Q1 : 2 x 3 marks each). (1 mark each if lines drawn but P1 and Q1 are not labelled).", openList: true },
     { id: "r-q1", kind: "point", verbatim: "Q1 — 30,000", marks: 3, contextNote: "The equilibrium quantity Q1, 3 marks. The completed graph is shown with the answer.", openList: true },
     ],
@@ -9673,10 +9673,10 @@ export const CARDS: SecCard[] = [
     questionText: "Using the table calculate the total costs at A and B (show your workings in your answer book) and the total profit at C and D (show your workings in your answer book).",
     tariffModel: {"kind":"fixed","notation":"4 x 4 (1 + 1 + 2)","answer":null,"ofParts":null,"perPart":null}, totalMarks: 16,
     rows: [
-    { id: "r-a", kind: "point", verbatim: "A. €2,000 + €3,300 = €5,300", marks: 4, contextNote: "A, 4 marks (1 + 1 + 2).", openList: true },
-    { id: "r-b", kind: "point", verbatim: "B. €2,000 + €5,000 = €7,000", marks: 4, contextNote: "B, 4 marks (1 + 1 + 2).", openList: true },
-    { id: "r-c", kind: "point", verbatim: "C. €6,500 – €5,300 = €1,200", marks: 4, contextNote: "C, 4 marks (1 + 1 + 2).", openList: true },
-    { id: "r-d", kind: "point", verbatim: "D. €8,800 – €7,000 = €1,800", marks: 4, contextNote: "D, 4 marks (1 + 1 + 2).", openList: true },
+    { id: "r-a", kind: "point", verbatim: "A. €2,000 + €3,300 = €5,300", marks: 4, contextNote: "A, 4 marks (1 + 1 + 2)." },
+    { id: "r-b", kind: "point", verbatim: "B. €2,000 + €5,000 = €7,000", marks: 4, contextNote: "B, 4 marks (1 + 1 + 2)." },
+    { id: "r-c", kind: "point", verbatim: "C. €6,500 – €5,300 = €1,200", marks: 4, contextNote: "C, 4 marks (1 + 1 + 2)." },
+    { id: "r-d", kind: "point", verbatim: "D. €8,800 – €7,000 = €1,800", marks: 4, contextNote: "D, 4 marks (1 + 1 + 2)." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -9708,7 +9708,7 @@ export const CARDS: SecCard[] = [
     questionText: "The following are examples of costs incurred by a garden designer: Lawnmower Plants/shrubs Truck Fertiliser Identify which of the above are fixed costs and which are variable costs. Explain your answer in each case.",
     tariffModel: {"kind":"fixed","notation":"4 x 1 + 2 x 2","answer":null,"ofParts":null,"perPart":null}, totalMarks: 8,
     rows: [
-    { id: "r-identify", kind: "anyN", verbatim: "Each cost placed", marks: 4, contextNote: "Identify 4 costs: 4 at 1 marks = 4 marks.", openList: true, group: {"claimMax":4,"perOption":1,"options":["Fixed costs — Lawnmower","Fixed costs — Truck","Variable costs — Plants/Shrubs","Variable costs — Fertiliser"]} },
+    { id: "r-identify", kind: "anyN", verbatim: "Each cost placed", marks: 4, contextNote: "Identify 4 costs: 4 at 1 marks = 4 marks.", group: {"claimMax":4,"perOption":1,"options":["Fixed costs — Lawnmower","Fixed costs — Truck","Variable costs — Plants/Shrubs","Variable costs — Fertiliser"]} },
     { id: "r-fixed", kind: "point", verbatim: "Fixed costs — These remain the same irrespective of the number of gardens created/ not determined by the quantity of output produced.", marks: 2, contextNote: "Why they are fixed, 2 marks.", openList: true },
     { id: "r-variable", kind: "point", verbatim: "Variable costs — These will increase as more gardens are created/ change in line with the output produced.", marks: 2, contextNote: "Why they are variable, 2 marks: 2 explanations: 2 at 2 marks = 4 marks.", openList: true },
     ],
@@ -9805,7 +9805,7 @@ export const CARDS: SecCard[] = [
     questionText: "Outline one action which each of the following could take to encourage entrepreneurship: • the Irish Government • Irish consumers.",
     tariffModel: {"kind":"fixed","notation":"6 + 3","answer":null,"ofParts":null,"perPart":null}, totalMarks: 9,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "One action for each — the government and consumers", marks: 9, contextNote: "One action for the government and one for consumers: the 1st correct response 6 marks (3 + 3), the 2nd 3 (2 + 1).", openList: true, group: {"claimMax":2,"perOption":6,"options":["The Irish Government — Enterprise education Greater emphasis on enterprise education in schools and colleges could be encouraged and more individuals may be willing to undertake the risks involved.","The Irish Government — Government policies If government reduced corporation tax then individuals may see the possibility of greater profitability. A reduction in VAT rates may increase demand for goods and provide greater investment opportunities. Reduction in regulations involved in setting up a business may encourage more people to become entrepreneurs. Government grants and other incentives for establishing a business /create a favourable business environment.","The Irish Government — Labour market skills/training If the government improved worker skills through increased training / education then this increasingly skilled workforce may become entrepreneurs.","The Irish Government — Develop the country’s infrastructure Investment in communications technology through broadband access makes it easier for people to start a business. Road transport/ power etc.","The Irish Government — Promoting/maintaining stability in the banking sector By stabilising the banks the government may make it possible for the banks to provide credit and so encourage people to borrow and establish a business.","Irish consumers — Increase spending in domestic market An increase in consumer spending will increase demand leading to increased business activity.","Irish consumers — Buy Irish If Irish consumers buy products manufactured in Ireland this may encourage more people to set up businesses in Ireland.","Irish consumers — Shop local If Irish consumers shop in their local towns this will generate increased demand, which may lead to people setting up more businesses.","Irish consumers — Change in attitude towards business failure If failure is accepted as part of business it may encourage a more positive attitude towards entrepreneurship and encourage risk taking."],"perOptionSteps":[6,3]} },
+    { id: "r-1", kind: "anyN", verbatim: "One action for each — the government and consumers", marks: 9, contextNote: "One action for the government and one for consumers: the 1st correct response 6 marks (3 + 3), the 2nd 3 (2 + 1).", openList: true, group: {"claimMax":2,"perOption":6,"options":["The Irish Government — Enterprise education Greater emphasis on enterprise education in schools and colleges could be encouraged and more individuals may be willing to undertake the risks involved.","The Irish Government — Government policies If government reduced corporation tax then individuals may see the possibility of greater profitability. A reduction in VAT rates may increase demand for goods and provide greater investment opportunities. Reduction in regulations involved in setting up a business may encourage more people to become entrepreneurs. Government grants and other incentives for establishing a business /create a favourable business environment.","The Irish Government — Labour market skills/training If the government improved worker skills through increased training / education then this increasingly skilled workforce may become entrepreneurs.","The Irish Government — Develop the country’s infrastructure Investment in communications technology through broadband access makes it easier for people to start a business. Road transport/ power etc.","The Irish Government — Promoting/maintaining stability in the banking sector By stabilising the banks the government may make it possible for the banks to provide credit and so encourage people to borrow and establish a business.","Irish consumers — Increase spending in domestic market An increase in consumer spending will increase demand leading to increased business activity.","Irish consumers — Buy Irish If Irish consumers buy products manufactured in Ireland this may encourage more people to set up businesses in Ireland.","Irish consumers — Shop local If Irish consumers shop in their local towns this will generate increased demand, which may lead to people setting up more businesses.","Irish consumers — Change in attitude towards business failure If failure is accepted as part of business it may encourage a more positive attitude towards entrepreneurship and encourage risk taking."],"perOptionSteps":[6,3],"subsets":[{"label":"The Irish Government","options":[0,1,2,3,4],"claimMax":1},{"label":"Irish consumers","options":[5,6,7,8],"claimMax":1}],"otherBySubset":true} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -9854,7 +9854,7 @@ export const CARDS: SecCard[] = [
     questionText: "What do the initials DIRT stand for?",
     tariffModel: {"kind":"fixed","notation":"8","answer":null,"ofParts":null,"perPart":null}, totalMarks: 8,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Deposit Interest Retention Tax", marks: 8, contextNote: "DIRT in full, 8 marks.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "Deposit Interest Retention Tax", marks: 8, contextNote: "DIRT in full, 8 marks." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -9947,7 +9947,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name one other economist who contributed to economic thought and outline one of this person’s contributions. Answer for: Karl Marx.",
     tariffModel: {"kind":"fixed","notation":"2 + 3 + 3","answer":null,"ofParts":null,"perPart":null}, totalMarks: 8,
     rows: [
-    { id: "r-name", kind: "point", verbatim: "Karl Marx", marks: 2, contextNote: "The economist named, 2 marks.", openList: true },
+    { id: "r-name", kind: "point", verbatim: "Karl Marx", marks: 2, contextNote: "The economist named, 2 marks." },
     { id: "r-statement", kind: "point", verbatim: "Labour Theory of Value", marks: 3, contextNote: "The contribution stated, 3 marks.", openList: true },
     { id: "r-explanation", kind: "point", verbatim: "The value of an item equals the amount of labour that went into producing that item.", marks: 3, contextNote: "The contribution explained, 3 marks.", openList: true },
     ],
@@ -9972,7 +9972,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name one other economist who contributed to economic thought and outline one of this person’s contributions. Answer for: Adam Smith.",
     tariffModel: {"kind":"fixed","notation":"2 + 3 + 3","answer":null,"ofParts":null,"perPart":null}, totalMarks: 8,
     rows: [
-    { id: "r-name", kind: "point", verbatim: "Adam Smith", marks: 2, contextNote: "The economist named, 2 marks.", openList: true },
+    { id: "r-name", kind: "point", verbatim: "Adam Smith", marks: 2, contextNote: "The economist named, 2 marks." },
     { id: "r-statement", kind: "anyN", verbatim: "A contribution stated — any one", marks: 3, contextNote: "The contribution stated, 3 marks: the scheme lists three for Adam Smith.", openList: true, group: {"claimMax":1,"perOption":3,"options":["Canons of Taxation","Perfect Competition","Laissez Faire"]} },
     { id: "r-explanation", kind: "point", verbatim: "The principles of a fair taxation system: equitable, economic, convenient and certain.", marks: 3, contextNote: "The contribution explained, 3 marks: the scheme’s explanation is of the Canons of Taxation.", openList: true },
     ],
@@ -9997,7 +9997,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name one other economist who contributed to economic thought and outline one of this person’s contributions. Answer for: Thomas Malthus.",
     tariffModel: {"kind":"fixed","notation":"2 + 3 + 3","answer":null,"ofParts":null,"perPart":null}, totalMarks: 8,
     rows: [
-    { id: "r-name", kind: "point", verbatim: "Thomas Malthus", marks: 2, contextNote: "The economist named, 2 marks.", openList: true },
+    { id: "r-name", kind: "point", verbatim: "Thomas Malthus", marks: 2, contextNote: "The economist named, 2 marks." },
     { id: "r-statement", kind: "point", verbatim: "Theory of Population", marks: 3, contextNote: "The contribution stated, 3 marks.", openList: true },
     { id: "r-explanation", kind: "point", verbatim: "Population grows geometrically while food supply grows arithmetically, resulting in an inadequate food supply.", marks: 3, contextNote: "The contribution explained, 3 marks.", openList: true },
     ],
@@ -10022,7 +10022,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name one other economist who contributed to economic thought and outline one of this person’s contributions. Answer for: David Ricardo.",
     tariffModel: {"kind":"fixed","notation":"2 + 3 + 3","answer":null,"ofParts":null,"perPart":null}, totalMarks: 8,
     rows: [
-    { id: "r-name", kind: "point", verbatim: "David Ricardo", marks: 2, contextNote: "The economist named, 2 marks.", openList: true },
+    { id: "r-name", kind: "point", verbatim: "David Ricardo", marks: 2, contextNote: "The economist named, 2 marks." },
     { id: "r-statement", kind: "point", verbatim: "Law of Comparative Advantage", marks: 3, contextNote: "The contribution stated, 3 marks.", openList: true },
     { id: "r-explanation", kind: "point", verbatim: "Where one country is most efficient in the production of all commodities it should specialise in the production of the one in which it is relatively most efficient and trade for the rest of its requirements.", marks: 3, contextNote: "The contribution explained, 3 marks.", openList: true },
     ],
@@ -10071,7 +10071,7 @@ export const CARDS: SecCard[] = [
     questionText: "Using the above data calculate the Balance of Trade and explain your answer.",
     tariffModel: {"kind":"fixed","notation":"6 + 2 + 2","answer":null,"ofParts":null,"perPart":null}, totalMarks: 10,
     rows: [
-    { id: "r-working", kind: "point", verbatim: "€25,000 m - €24,200 m = €800m", marks: 6, contextNote: "The working and the balance, 6 marks (2 + 2 + 2).", openList: true },
+    { id: "r-working", kind: "point", verbatim: "€25,000 m - €24,200 m = €800m", marks: 6, contextNote: "The working and the balance, 6 marks (2 + 2 + 2)." },
     { id: "r-surplus", kind: "point", verbatim: "It is a surplus balance of trade.", marks: 2, contextNote: "The surplus, 2 marks (the scheme’s 4 marks: 2 + 2).", openList: true },
     { id: "r-because", kind: "point", verbatim: "Because visible exports are greater than visible imports.", marks: 2, contextNote: "The reason, 2 marks.", openList: true },
     ],
@@ -10107,7 +10107,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r-imports", kind: "point", verbatim: "New visible imports — €25,200", marks: 4, contextNote: "4 marks: the scheme’s raised 1 beside each of €24,200m and €1,000m and 2 beside €25,200m.", openList: true },
     { id: "r-balance", kind: "point", verbatim: "New Balance of Trade — - €200", marks: 4, contextNote: "4 marks: 1 beside each of €25,000m and €25,200m and 2 beside the -€200.", openList: true },
-    { id: "r-deficit", kind: "point", verbatim: "It is a deficit", marks: 2, contextNote: "2 marks. The figure shows the working as printed.", openList: true },
+    { id: "r-deficit", kind: "point", verbatim: "It is a deficit", marks: 2, contextNote: "2 marks. The figure shows the working as printed." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -10246,9 +10246,9 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the current budget deficit. (Show your workings.)",
     tariffModel: {"kind":"fixed","notation":"1 + 2 + 2","answer":null,"ofParts":null,"perPart":null}, totalMarks: 5,
     rows: [
-    { id: "r-income", kind: "point", verbatim: "Government current income — €45,255", marks: 1, contextNote: "1 mark, printed beside the income figure.", openList: true },
-    { id: "r-expenditure", kind: "point", verbatim: "Less government current expenditure — €48,985", marks: 2, contextNote: "2 marks, the scheme’s 1 beside the minus sign and 1 beside the expenditure figure.", openList: true },
-    { id: "r-deficit", kind: "point", verbatim: "Current budget deficit — (€ 3,730)", marks: 2, contextNote: "2 marks, printed beside the answer: 3 at 1 mark each and correct answer 2 marks. The figure shows the working.", openList: true },
+    { id: "r-income", kind: "point", verbatim: "Government current income — €45,255", marks: 1, contextNote: "1 mark, printed beside the income figure." },
+    { id: "r-expenditure", kind: "point", verbatim: "Less government current expenditure — €48,985", marks: 2, contextNote: "2 marks, the scheme’s 1 beside the minus sign and 1 beside the expenditure figure." },
+    { id: "r-deficit", kind: "point", verbatim: "Current budget deficit — (€ 3,730)", marks: 2, contextNote: "2 marks, printed beside the answer: 3 at 1 mark each and correct answer 2 marks. The figure shows the working." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -10331,7 +10331,7 @@ export const CARDS: SecCard[] = [
     questionText: "What do the initials USC stand for?",
     tariffModel: {"kind":"fixed","notation":"6","answer":null,"ofParts":null,"perPart":null}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Universal Social Charge", marks: 6, contextNote: "The name, 6 marks.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "Universal Social Charge", marks: 6, contextNote: "The name, 6 marks." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -10380,8 +10380,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain one possible economic effect which the reduction in the rate of income tax may have on any two of the following: • the government’s current budget deficit • the level of employment in Ireland • the level of emigration from Ireland.",
     tariffModel: {"kind":"fixed","notation":"2 x 3 + 2 x 3","answer":null,"ofParts":null,"perPart":null}, totalMarks: 12,
     rows: [
-    { id: "r-statement", kind: "anyN", verbatim: "The effect stated — any two areas", marks: 6, contextNote: "The effect on two of the three areas, 3 marks each: the scheme’s Statement column, 2 at 3 marks.", openList: true, group: {"claimMax":2,"perOption":3,"options":["Government’s current budget deficit — Deficit may increase.","Government’s current budget deficit — Deficit may decrease.","Level of employment in Ireland — May increase.","Level of emigration from Ireland — May fall."]} },
-    { id: "r-explanation", kind: "anyN", verbatim: "The effect explained — the same two areas", marks: 6, contextNote: "The explanation for each of the two areas, 3 marks each: the scheme’s Explanation column, 2 at 3 marks. The budget deficit’s first explanation goes with Deficit may increase, the other two with Deficit may decrease.", openList: true, group: {"claimMax":2,"perOption":3,"options":["Government’s current budget deficit — If there is no increase in employment then the level of income tax revenue will fall.","Government’s current budget deficit — If there is an increase in employment then the level of income tax revenue may rise.","Government’s current budget deficit — Level of indirect tax revenues may rise if the level of spending rises.","Level of employment in Ireland — If spending increases this may boost demand and so employment may increase.","Level of employment in Ireland — As disposable incomes increase employees may moderate wage demands, costs may fall and this may lead to increased demand for employees.","Level of emigration from Ireland — More disposable incomes may encourage workers to remain in Ireland.","Level of emigration from Ireland — If demand rises due to higher disposable incomes further job opportunities may result so less need to emigrate."]} },
+    { id: "r-pairs", kind: "anyN", verbatim: "State / Explain", marks: 12, contextNote: "The effect on two of the three areas, 3 marks each: the scheme’s Statement column, 2 at 3 marks.\nThe explanation for each of the two areas, 3 marks each: the scheme’s Explanation column, 2 at 3 marks. The budget deficit’s first explanation goes with Deficit may increase, the other two with Deficit may decrease.", group: {"perOption":3,"claimMax":4,"subsetLimit":2,"options":["State\nGovernment’s current budget deficit — Deficit may increase.\nGovernment’s current budget deficit — Deficit may decrease.","Explain\nGovernment’s current budget deficit — If there is no increase in employment then the level of income tax revenue will fall.\nGovernment’s current budget deficit — If there is an increase in employment then the level of income tax revenue may rise.\nGovernment’s current budget deficit — Level of indirect tax revenues may rise if the level of spending rises.","State\nLevel of employment in Ireland — May increase.","Explain\nLevel of employment in Ireland — If spending increases this may boost demand and so employment may increase.\nLevel of employment in Ireland — As disposable incomes increase employees may moderate wage demands, costs may fall and this may lead to increased demand for employees.","State\nLevel of emigration from Ireland — May fall.","Explain\nLevel of emigration from Ireland — More disposable incomes may encourage workers to remain in Ireland.\nLevel of emigration from Ireland — If demand rises due to higher disposable incomes further job opportunities may result so less need to emigrate."],"subsets":[{"label":"Government’s current budget deficit","options":[0,1],"claimMax":2},{"label":"Level of employment in Ireland","options":[2,3],"claimMax":2},{"label":"Level of emigration from Ireland","options":[4,5],"claimMax":2}]} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -10763,9 +10762,9 @@ export const CARDS: SecCard[] = [
     questionText: "State what each of the letters I, X and M stand for.",
     tariffModel: {"kind":"fixed","notation":"3 x 5","answer":null,"ofParts":null,"perPart":null}, totalMarks: 15,
     rows: [
-    { id: "r-i", kind: "point", verbatim: "I: Investment expenditure.", marks: 5, contextNote: "I, 5 marks.", openList: true },
-    { id: "r-x", kind: "point", verbatim: "X: Exports.", marks: 5, contextNote: "X, 5 marks.", openList: true },
-    { id: "r-m", kind: "point", verbatim: "M: Imports", marks: 5, contextNote: "M, 5 marks.", openList: true },
+    { id: "r-i", kind: "point", verbatim: "I: Investment expenditure.", marks: 5, contextNote: "I, 5 marks." },
+    { id: "r-x", kind: "point", verbatim: "X: Exports.", marks: 5, contextNote: "X, 5 marks." },
+    { id: "r-m", kind: "point", verbatim: "M: Imports", marks: 5, contextNote: "M, 5 marks." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -10846,7 +10845,7 @@ export const CARDS: SecCard[] = [
     questionText: "Assume that MPM is 0.3 and MPS is 0.2. Calculate, using the above formula, the size of the Multiplier. (Show all your workings.)",
     tariffModel: {"kind":"fixed","notation":"4 x 2","answer":null,"ofParts":null,"perPart":null}, totalMarks: 8,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "Each starred figure", marks: 8, contextNote: "8 marks: each * figure at 2 marks each. The figure shows the working as printed: 1 over 0.3 + 0.2, and the answer 2.", openList: true, group: {"claimMax":4,"perOption":2,"options":["1*","0.3*","0.2*","2*"]} },
+    { id: "r-1", kind: "anyN", verbatim: "Each starred figure", marks: 8, contextNote: "8 marks: each * figure at 2 marks each. The figure shows the working as printed: 1 over 0.3 + 0.2, and the answer 2.", group: {"claimMax":4,"perOption":2,"options":["1*","0.3*","0.2*","2*"]} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -10887,7 +10886,7 @@ export const CARDS: SecCard[] = [
     questionText: "Complete the following statement: Land is a factor of production and is defined as anything supplied by … which helps in the production of … and services. The payment for land is called … .",
     tariffModel: {"kind":"fixed","notation":"8 + 4 + 4","answer":null,"ofParts":null,"perPart":null}, totalMarks: 16,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "Each blank completed", marks: 16, contextNote: "The three blanks: the first correct response 8 marks, the 2nd and 3rd 4 each.", openList: true, group: {"claimMax":3,"perOption":8,"options":["anything supplied by — NATURE","production of — GOODS","The payment for land is called — RENT"],"perOptionSteps":[8,4,4]} },
+    { id: "r-1", kind: "anyN", verbatim: "Each blank completed", marks: 16, contextNote: "The three blanks: the first correct response 8 marks, the 2nd and 3rd 4 each.", group: {"claimMax":3,"perOption":8,"options":["anything supplied by — NATURE","production of — GOODS","The payment for land is called — RENT"],"perOptionSteps":[8,4,4]} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -10942,9 +10941,9 @@ export const CARDS: SecCard[] = [
     questionText: "Complete the blank spaces in the table above.",
     tariffModel: {"kind":"fixed","notation":"4 + 4 + 4","answer":null,"ofParts":null,"perPart":null}, totalMarks: 12,
     rows: [
-    { id: "r-3", kind: "point", verbatim: "Marginal utility of unit 3 — 30", marks: 4, contextNote: "Unit 3, 4 marks.", openList: true },
-    { id: "r-5", kind: "point", verbatim: "Marginal utility of unit 5 — 10", marks: 4, contextNote: "Unit 5, 4 marks.", openList: true },
-    { id: "r-6", kind: "point", verbatim: "Marginal utility of unit 6 — 5", marks: 4, contextNote: "Unit 6, 4 marks.", openList: true },
+    { id: "r-3", kind: "point", verbatim: "Marginal utility of unit 3 — 30", marks: 4, contextNote: "Unit 3, 4 marks." },
+    { id: "r-5", kind: "point", verbatim: "Marginal utility of unit 5 — 10", marks: 4, contextNote: "Unit 5, 4 marks." },
+    { id: "r-6", kind: "point", verbatim: "Marginal utility of unit 6 — 5", marks: 4, contextNote: "Unit 6, 4 marks." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -11008,11 +11007,11 @@ export const CARDS: SecCard[] = [
     questionText: "Total cost of producing 50 units.",
     tariffModel: {"kind":"fixed","notation":"5 x 2","answer":null,"ofParts":null,"perPart":null}, totalMarks: 10,
     rows: [
-    { id: "r-wages", kind: "point", verbatim: "Wages — €5,000", marks: 2, contextNote: "Wages, 2 marks: Each correct figure: 5 x 2 marks.", openList: true },
-    { id: "r-materials", kind: "point", verbatim: "Raw materials — €25,000", marks: 2, contextNote: "Raw materials, 2 marks: Each correct figure: 5 x 2 marks.", openList: true },
-    { id: "r-light", kind: "point", verbatim: "Light & Heat — €3,000", marks: 2, contextNote: "Light & Heat, 2 marks: Each correct figure: 5 x 2 marks.", openList: true },
-    { id: "r-rent", kind: "point", verbatim: "Rent of premises — €7,000", marks: 2, contextNote: "Rent of premises, 2 marks: Each correct figure: 5 x 2 marks.", openList: true },
-    { id: "r-total", kind: "point", verbatim: "Total cost — €40,000", marks: 2, contextNote: "Total cost, 2 marks: Each correct figure: 5 x 2 marks.", openList: true },
+    { id: "r-wages", kind: "point", verbatim: "Wages — €5,000", marks: 2, contextNote: "Wages, 2 marks: Each correct figure: 5 x 2 marks." },
+    { id: "r-materials", kind: "point", verbatim: "Raw materials — €25,000", marks: 2, contextNote: "Raw materials, 2 marks: Each correct figure: 5 x 2 marks." },
+    { id: "r-light", kind: "point", verbatim: "Light & Heat — €3,000", marks: 2, contextNote: "Light & Heat, 2 marks: Each correct figure: 5 x 2 marks." },
+    { id: "r-rent", kind: "point", verbatim: "Rent of premises — €7,000", marks: 2, contextNote: "Rent of premises, 2 marks: Each correct figure: 5 x 2 marks." },
+    { id: "r-total", kind: "point", verbatim: "Total cost — €40,000", marks: 2, contextNote: "Total cost, 2 marks: Each correct figure: 5 x 2 marks." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -11036,9 +11035,9 @@ export const CARDS: SecCard[] = [
     questionText: "Profit made on sales.",
     tariffModel: {"kind":"fixed","notation":"3 x 1","answer":null,"ofParts":null,"perPart":null}, totalMarks: 3,
     rows: [
-    { id: "r-sales", kind: "point", verbatim: "Sales — €50,000", marks: 1, contextNote: "Sales, 1 mark.", openList: true },
-    { id: "r-cost", kind: "point", verbatim: "Less total cost — €40,000", marks: 1, contextNote: "Less total cost, 1 mark.", openList: true },
-    { id: "r-profit", kind: "point", verbatim: "Profit — €10,000", marks: 1, contextNote: "Profit, 1 mark.", openList: true },
+    { id: "r-sales", kind: "point", verbatim: "Sales — €50,000", marks: 1, contextNote: "Sales, 1 mark." },
+    { id: "r-cost", kind: "point", verbatim: "Less total cost — €40,000", marks: 1, contextNote: "Less total cost, 1 mark." },
+    { id: "r-profit", kind: "point", verbatim: "Profit — €10,000", marks: 1, contextNote: "Profit, 1 mark." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -11062,9 +11061,9 @@ export const CARDS: SecCard[] = [
     questionText: "Cost of producing one unit. (average cost)",
     tariffModel: {"kind":"fixed","notation":"3 x 1","answer":null,"ofParts":null,"perPart":null}, totalMarks: 3,
     rows: [
-    { id: "r-cost", kind: "point", verbatim: "Total cost — €40,000", marks: 1, contextNote: "Total cost, 1 mark.", openList: true },
-    { id: "r-units", kind: "point", verbatim: "Divided by the units produced — 50", marks: 1, contextNote: "Divided by the units produced, 1 mark.", openList: true },
-    { id: "r-average", kind: "point", verbatim: "Average cost — €800", marks: 1, contextNote: "Average cost, 1 mark.", openList: true },
+    { id: "r-cost", kind: "point", verbatim: "Total cost — €40,000", marks: 1, contextNote: "Total cost, 1 mark." },
+    { id: "r-units", kind: "point", verbatim: "Divided by the units produced — 50", marks: 1, contextNote: "Divided by the units produced, 1 mark." },
+    { id: "r-average", kind: "point", verbatim: "Average cost — €800", marks: 1, contextNote: "Average cost, 1 mark." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -11119,7 +11118,7 @@ export const CARDS: SecCard[] = [
     questionText: "Outline one economic reason for the increase in homelessness. Outline one possible economic measure that could be taken by the Irish government to help reduce the numbers becoming homeless in Ireland.",
     tariffModel: {"kind":"fixed","notation":"10 + 7","answer":null,"ofParts":null,"perPart":null}, totalMarks: 17,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "One reason and one measure", marks: 17, contextNote: "One reason for (a) and one measure for (b). The scheme prices the two by order, not by part: the first correct response 10 marks, the second 7.", openList: true, group: {"claimMax":2,"perOption":10,"options":["(a) Outline one reason for the increase in homelessness — Growing demand for housing caused by increased population.","(a) Outline one reason for the increase in homelessness — Reduced supply of social houses due to less building of houses by local authorities.","(a) Outline one reason for the increase in homelessness — Reduced availability of rental properties.","(a) Outline one reason for the increase in homelessness — Rising rent costs which are in excess of government rent supplements.","(a) Outline one reason for the increase in homelessness — Poverty / unemployment leading to inability of some people to pay the high rents for housing in Ireland.","(a) Outline one reason for the increase in homelessness — High personal debt during the recession making it difficult for some people to meet their mortgage repayments.","(a) Outline one reason for the increase in homelessness — Central Bank regulation requiring first time buyers to have 20% of the purchase price saved making it more difficult to afford a house.","(a) Outline one reason for the increase in homelessness — Profit margin on new build / semi-detached houses and apartments is too low to encourage property developers to invest.","(b) Outline one possible economic measure — Increase availability of social housing / suitable housing acquired by NAMA could be sold to local authorities to provide affordable housing.","(b) Outline one possible economic measure — Provision of modular housing such as is in Dublin at present.","(b) Outline one possible economic measure — Repair and supply boarded-up houses and apartments by local authorities.","(b) Outline one possible economic measure — Increase provision of emergency short term accommodation by local authorities.","(b) Outline one possible economic measure — Increase subsidies for people on low incomes / increase rent allowances to people in receipt of social welfare to make renting more affordable.","(b) Outline one possible economic measure — Reduce taxation on construction / on rental income which may lead to an increase in supply of houses / rental properties.","(b) Outline one possible economic measure — New regulations introduced in December 2015 to protect security of tenure of tenants and regulation with regard to rent increases."],"perOptionSteps":[10,7]} },
+    { id: "r-1", kind: "anyN", verbatim: "One reason and one measure", marks: 17, contextNote: "One reason for (a) and one measure for (b). The scheme prices the two by order, not by part: the first correct response 10 marks, the second 7.", openList: true, group: {"claimMax":2,"perOption":10,"options":["(a) Outline one reason for the increase in homelessness — Growing demand for housing caused by increased population.","(a) Outline one reason for the increase in homelessness — Reduced supply of social houses due to less building of houses by local authorities.","(a) Outline one reason for the increase in homelessness — Reduced availability of rental properties.","(a) Outline one reason for the increase in homelessness — Rising rent costs which are in excess of government rent supplements.","(a) Outline one reason for the increase in homelessness — Poverty / unemployment leading to inability of some people to pay the high rents for housing in Ireland.","(a) Outline one reason for the increase in homelessness — High personal debt during the recession making it difficult for some people to meet their mortgage repayments.","(a) Outline one reason for the increase in homelessness — Central Bank regulation requiring first time buyers to have 20% of the purchase price saved making it more difficult to afford a house.","(a) Outline one reason for the increase in homelessness — Profit margin on new build / semi-detached houses and apartments is too low to encourage property developers to invest.","(b) Outline one possible economic measure — Increase availability of social housing / suitable housing acquired by NAMA could be sold to local authorities to provide affordable housing.","(b) Outline one possible economic measure — Provision of modular housing such as is in Dublin at present.","(b) Outline one possible economic measure — Repair and supply boarded-up houses and apartments by local authorities.","(b) Outline one possible economic measure — Increase provision of emergency short term accommodation by local authorities.","(b) Outline one possible economic measure — Increase subsidies for people on low incomes / increase rent allowances to people in receipt of social welfare to make renting more affordable.","(b) Outline one possible economic measure — Reduce taxation on construction / on rental income which may lead to an increase in supply of houses / rental properties.","(b) Outline one possible economic measure — New regulations introduced in December 2015 to protect security of tenure of tenants and regulation with regard to rent increases."],"perOptionSteps":[10,7],"subsets":[{"label":"(a) Outline one reason for the increase in homelessness","options":[0,1,2,3,4,5,6,7],"claimMax":1},{"label":"(b) Outline one possible economic measure","options":[8,9,10,11,12,13,14],"claimMax":1}],"otherBySubset":true} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -11215,7 +11214,7 @@ export const CARDS: SecCard[] = [
     questionText: "Outline how each of the following is affected by activities in the black economy. Irish government: Irish businesses:",
     tariffModel: {"kind":"fixed","notation":"8 + 4","answer":null,"ofParts":null,"perPart":null}, totalMarks: 12,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "One effect on each", marks: 12, contextNote: "One effect on the government and one on businesses. The scheme prices the two by order, not by side: the first correct response 8 marks, the second 4.", openList: true, group: {"claimMax":2,"perOption":8,"options":["Irish government — Taxation: reduction in taxation revenues such as VAT or Income tax revenues / introduction of new taxes or charges to make up for shortfall.","Irish government — Increased government spending on law enforcement.","Irish government — Increased social welfare bill: some people are claiming social welfare and earning an income at the same time.","Irish government — Reduction in provision of state services as the government may not have the income available to provide them.","Irish businesses — Reduction in sales / profits as consumers may switch to buying on the black market.","Irish businesses — Reduction in workforce: firms may have to cut back on their workforce as sales decline.","Irish businesses — Pressure to reduce prices / improve quality of service in order to compete with lower prices on the black market."],"perOptionSteps":[8,4]} },
+    { id: "r-1", kind: "anyN", verbatim: "One effect on each", marks: 12, contextNote: "One effect on the government and one on businesses. The scheme prices the two by order, not by side: the first correct response 8 marks, the second 4.", openList: true, group: {"claimMax":2,"perOption":8,"options":["Irish government — Taxation: reduction in taxation revenues such as VAT or Income tax revenues / introduction of new taxes or charges to make up for shortfall.","Irish government — Increased government spending on law enforcement.","Irish government — Increased social welfare bill: some people are claiming social welfare and earning an income at the same time.","Irish government — Reduction in provision of state services as the government may not have the income available to provide them.","Irish businesses — Reduction in sales / profits as consumers may switch to buying on the black market.","Irish businesses — Reduction in workforce: firms may have to cut back on their workforce as sales decline.","Irish businesses — Pressure to reduce prices / improve quality of service in order to compete with lower prices on the black market."],"perOptionSteps":[8,4],"subsets":[{"label":"Irish government","options":[0,1,2,3],"claimMax":1},{"label":"Irish businesses","options":[4,5,6],"claimMax":1}],"otherBySubset":true} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -11238,7 +11237,7 @@ export const CARDS: SecCard[] = [
     questionText: "The formula for measuring Income Elasticity of Demand (YED) is as follows: Complete the following table to indicate what each of the above symbols represent:",
     tariffModel: {"kind":"fixed","notation":"8 + 3 + 3 + 3","answer":null,"ofParts":null,"perPart":null}, totalMarks: 17,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "Each blank symbol explained", marks: 17, contextNote: "The four symbols the paper leaves blank (it prints Y1 and Q2): the first correct response 8 marks, the 2nd, 3rd and 4th 3 each.", openList: true, group: {"claimMax":4,"perOption":8,"options":["∆Q — Change in quantity demanded of the good.","∆Y — Change in the consumer’s income.","Y2 — New income of the consumer.","Q1 — Original quantity demanded of the good."],"perOptionSteps":[8,3,3,3]} },
+    { id: "r-1", kind: "anyN", verbatim: "Each blank symbol explained", marks: 17, contextNote: "The four symbols the paper leaves blank (it prints Y1 and Q2): the first correct response 8 marks, the 2nd, 3rd and 4th 3 each.", group: {"claimMax":4,"perOption":8,"options":["∆Q — Change in quantity demanded of the good.","∆Y — Change in the consumer’s income.","Y2 — New income of the consumer.","Q1 — Original quantity demanded of the good."],"perOptionSteps":[8,3,3,3]} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -11270,11 +11269,11 @@ export const CARDS: SecCard[] = [
     questionText: "Copy the diagram into your answer book. Write each of the six underlined labels in full.",
     tariffModel: {"kind":"fixed","notation":"6 @ 4","answer":null,"ofParts":null,"perPart":null}, totalMarks: 24,
     rows: [
-    { id: "r-p", kind: "point", verbatim: "P — Price", marks: 4, contextNote: "P, 4 marks.", openList: true },
-    { id: "r-q", kind: "point", verbatim: "Q — Quantity", marks: 4, contextNote: "Q, 4 marks.", openList: true },
-    { id: "r-ac", kind: "point", verbatim: "AC — Average Cost", marks: 4, contextNote: "AC, 4 marks (2 + 2).", openList: true },
-    { id: "r-mc", kind: "point", verbatim: "MC — Marginal Cost", marks: 4, contextNote: "MC, 4 marks (2 + 2).", openList: true },
-    { id: "r-ar", kind: "point", verbatim: "AR — Average Revenue", marks: 4, contextNote: "AR, 4 marks (2 + 2).", openList: true },
+    { id: "r-p", kind: "point", verbatim: "P — Price", marks: 4, contextNote: "P, 4 marks." },
+    { id: "r-q", kind: "point", verbatim: "Q — Quantity", marks: 4, contextNote: "Q, 4 marks." },
+    { id: "r-ac", kind: "point", verbatim: "AC — Average Cost", marks: 4, contextNote: "AC, 4 marks (2 + 2)." },
+    { id: "r-mc", kind: "point", verbatim: "MC — Marginal Cost", marks: 4, contextNote: "MC, 4 marks (2 + 2)." },
+    { id: "r-ar", kind: "point", verbatim: "AR — Average Revenue", marks: 4, contextNote: "AR, 4 marks (2 + 2)." },
     { id: "r-mr", kind: "point", verbatim: "MR — Marginal Revenue", marks: 4, contextNote: "MR, 4 marks (2 + 2).", openList: true },
     ],
     sourceMaterial: {
@@ -11307,8 +11306,8 @@ export const CARDS: SecCard[] = [
     questionText: "Equilibrium occurs at point G on the diagram. Show on your diagram: • The price the firm will charge for its output (use label P1). • The output the firm will produce in equilibrium (use label Q1).",
     tariffModel: {"kind":"fixed","notation":"3 + 3","answer":null,"ofParts":null,"perPart":null}, totalMarks: 6,
     rows: [
-    { id: "r-p1", kind: "point", verbatim: "P1 — the price the firm will charge for its output", marks: 3, contextNote: "P1, 3 marks: 3 marks each x 2 = 6 marks. The completed diagram is shown with the answer.", openList: true },
-    { id: "r-q1", kind: "point", verbatim: "Q1 — the output the company will produce", marks: 3, contextNote: "Q1, 3 marks.", openList: true },
+    { id: "r-p1", kind: "point", verbatim: "P1 — the price the firm will charge for its output", marks: 3, contextNote: "P1, 3 marks: 3 marks each x 2 = 6 marks. The completed diagram is shown with the answer." },
+    { id: "r-q1", kind: "point", verbatim: "Q1 — the output the company will produce", marks: 3, contextNote: "Q1, 3 marks." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -11470,9 +11469,9 @@ export const CARDS: SecCard[] = [
     questionText: "Copy the diagram into your answer book. Clearly label each of the lines marked 1 to 3.",
     tariffModel: {"kind":"fixed","notation":"3 x 2","answer":null,"ofParts":null,"perPart":null}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "1 — Price", marks: 2, contextNote: "Line 1, 2 marks.", openList: true },
-    { id: "r-2", kind: "point", verbatim: "2 — Quantity", marks: 2, contextNote: "Line 2, 2 marks.", openList: true },
-    { id: "r-3", kind: "point", verbatim: "3 — Demand", marks: 2, contextNote: "Line 3, 2 marks.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "1 — Price", marks: 2, contextNote: "Line 1, 2 marks." },
+    { id: "r-2", kind: "point", verbatim: "2 — Quantity", marks: 2, contextNote: "Line 2, 2 marks." },
+    { id: "r-3", kind: "point", verbatim: "3 — Demand", marks: 2, contextNote: "Line 3, 2 marks." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -11514,8 +11513,8 @@ export const CARDS: SecCard[] = [
     questionText: "Show on your diagram: • equilibrium price (use label P1) • equilibrium quantity (use label Q1)",
     tariffModel: {"kind":"fixed","notation":"2 + 2","answer":null,"ofParts":null,"perPart":null}, totalMarks: 4,
     rows: [
-    { id: "r-p1", kind: "point", verbatim: "equilibrium price P1", marks: 2, contextNote: "P1, 2 marks. The completed diagram is shown with the answer.", openList: true },
-    { id: "r-q1", kind: "point", verbatim: "equilibrium quantity Q1", marks: 2, contextNote: "Q1, 2 marks.", openList: true },
+    { id: "r-p1", kind: "point", verbatim: "equilibrium price P1", marks: 2, contextNote: "P1, 2 marks. The completed diagram is shown with the answer." },
+    { id: "r-q1", kind: "point", verbatim: "equilibrium quantity Q1", marks: 2, contextNote: "Q1, 2 marks." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -11920,7 +11919,7 @@ export const CARDS: SecCard[] = [
     questionText: "What do the initials CSO stand for?",
     tariffModel: {"kind":"fixed","notation":"5","answer":null,"ofParts":null,"perPart":null}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Central Statistics Office.", marks: 5, contextNote: "The name, 5 marks.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "Central Statistics Office.", marks: 5, contextNote: "The name, 5 marks." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -12258,7 +12257,7 @@ export const CARDS: SecCard[] = [
     questionText: "What do the initials USC stand for?",
     tariffModel: {"kind":"fixed","notation":"5","answer":null,"ofParts":null,"perPart":null}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Universal Social Charge", marks: 5, contextNote: "The name, 5 marks.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "Universal Social Charge", marks: 5, contextNote: "The name, 5 marks." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -12501,7 +12500,7 @@ export const CARDS: SecCard[] = [
     questionText: "What do the initials MNC mean?",
     tariffModel: {"kind":"fixed","notation":"6","answer":null,"ofParts":null,"perPart":null}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Multinational Company.", marks: 6, contextNote: "The name, 6 marks.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "Multinational Company.", marks: 6, contextNote: "The name, 6 marks." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -12620,7 +12619,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name the two other methods used to calculate national income.",
     tariffModel: {"kind":"fixed","notation":"2 x 5","answer":null,"ofParts":null,"perPart":null}, totalMarks: 10,
     rows: [
-    { id: "r-income", kind: "point", verbatim: "Income", marks: 5, contextNote: "The income method, 5 marks: the scheme’s Income and Output methods.", openList: true },
+    { id: "r-income", kind: "point", verbatim: "Income", marks: 5, contextNote: "The income method, 5 marks: the scheme’s Income and Output methods." },
     { id: "r-output", kind: "point", verbatim: "Output methods", marks: 5, contextNote: "The output method, 5 marks.", openList: true },
     ],
     sourceMaterial: {
@@ -12669,11 +12668,11 @@ export const CARDS: SecCard[] = [
     questionText: "State what each of the letters / symbols in the formula above represents.",
     tariffModel: {"kind":"fixed","notation":"5 x 2","answer":null,"ofParts":null,"perPart":null}, totalMarks: 10,
     rows: [
-    { id: "r-c", kind: "point", verbatim: "C — Consumption", marks: 2, contextNote: "C, 2 marks: 2 marks per symbol.", openList: true },
-    { id: "r-i", kind: "point", verbatim: "I — Investment", marks: 2, contextNote: "I, 2 marks: 2 marks per symbol.", openList: true },
+    { id: "r-c", kind: "point", verbatim: "C — Consumption", marks: 2, contextNote: "C, 2 marks: 2 marks per symbol." },
+    { id: "r-i", kind: "point", verbatim: "I — Investment", marks: 2, contextNote: "I, 2 marks: 2 marks per symbol." },
     { id: "r-g", kind: "point", verbatim: "G — Government Expenditure", marks: 2, contextNote: "G, 2 marks: 2 marks per symbol.", openList: true },
-    { id: "r-x", kind: "point", verbatim: "X — Exports", marks: 2, contextNote: "X, 2 marks: 2 marks per symbol.", openList: true },
-    { id: "r-m", kind: "point", verbatim: "M — Imports", marks: 2, contextNote: "M, 2 marks: 2 marks per symbol.", openList: true },
+    { id: "r-x", kind: "point", verbatim: "X — Exports", marks: 2, contextNote: "X, 2 marks: 2 marks per symbol." },
+    { id: "r-m", kind: "point", verbatim: "M — Imports", marks: 2, contextNote: "M, 2 marks: 2 marks per symbol." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -12697,7 +12696,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate, using the figures provided, the level of National Income. Show your workings.",
     tariffModel: {"kind":"fixed","notation":"10","answer":null,"ofParts":null,"perPart":null}, totalMarks: 10,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "€2,000m + €700m + €500m + €200m - €150m = €3,250m", marks: 10, contextNote: "National income with its working, 10 marks.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "€2,000m + €700m + €500m + €200m - €150m = €3,250m", marks: 10, contextNote: "National income with its working, 10 marks." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -12721,8 +12720,8 @@ export const CARDS: SecCard[] = [
     questionText: "What do the letters EU and GDP stand for?",
     tariffModel: {"kind":"fixed","notation":"4 + 6","answer":null,"ofParts":null,"perPart":null}, totalMarks: 10,
     rows: [
-    { id: "r-eu", kind: "point", verbatim: "EU — European Union", marks: 4, contextNote: "The EU, 4 marks: the scheme’s 10marks (4+6), in the order printed.", openList: true },
-    { id: "r-gdp", kind: "point", verbatim: "GDP — Gross Domestic Product", marks: 6, contextNote: "GDP, 6 marks.", openList: true },
+    { id: "r-eu", kind: "point", verbatim: "EU — European Union", marks: 4, contextNote: "The EU, 4 marks: the scheme’s 10marks (4+6), in the order printed." },
+    { id: "r-gdp", kind: "point", verbatim: "GDP — Gross Domestic Product", marks: 6, contextNote: "GDP, 6 marks." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -12937,7 +12936,7 @@ export const CARDS: SecCard[] = [
     questionText: "Suggest one measure which any three of the following could take to protect the environment: • Consumers • Businesses • Local communities • Irish government.",
     tariffModel: {"kind":"bestNofParts","notation":"3 @ 8","answer":3,"ofParts":20,"perPart":8}, totalMarks: 24,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "A measure for a group — any three", marks: 24, contextNote: "One measure each for three of the four groups, 8 marks each (4 + 4).", openList: true, group: {"claimMax":3,"perOption":8,"options":["Consumers — Shop local: buy food from local producers which may reduce transport use.","Consumers — Re-cycle / compost home waste will help maintain a clean and healthy environment.","Consumers — Don’t litter / pollute keeping the environment clean.","Consumers — Use public transport to help reduce emissions or walk rather than drive.","Consumers — Switch to solar energy / energy efficient bulbs reducing the use of fossil fuels.","Consumers — Buy electric cars which will help reduce emissions.","Consumers — Turn off lights, equipment when not in use: less waste of scarce resources.","Businesses — Sponsorship for local communities to help plant trees / shrubs etc. in their local areas.","Businesses — Facilitate re-cycling initiatives: consumers can return old products / re-cycling.","Businesses — Reduce energy use / switch to solar (renewable) energy will help reduce the use of fossil fuels.","Businesses — Introduce charges for plastic bottles and refund when the bottle is returned.","Businesses — Reduce packaging will help reduce waste and save scarce resources.","Local communities — Tidy Towns Competitions will encourage citizens to keep their local communities clean","Local communities — Organise community re-cycling centres which may encourage local communities to reduce waste.","Local communities — Maintain / develop public amenity areas for use by the community so that the environment is enhanced.","Local communities — Facilitate local / farmer markets so people can buy locally and this reduces the need to import foodstuffs or travel long distances.","Irish government — Education campaigns helps to increase awareness of the benefits of a clean/healthy environment.","Irish government — Increase taxes on those practices which impact negatively on the environment i.e. plastic bottle tax; private car tax; congestion tax on cars in Dublin City.","Irish government — Provide / subsidise public transport which would encourage its use and so help reduce emissions.","Irish government — Grants for solar energy use / home insulation which helps reduce waste."]} },
+    { id: "r-1", kind: "anyN", verbatim: "A measure for a group — any three", marks: 24, contextNote: "One measure each for three of the four groups, 8 marks each (4 + 4).", openList: true, group: {"claimMax":3,"perOption":8,"options":["Consumers — Shop local: buy food from local producers which may reduce transport use.","Consumers — Re-cycle / compost home waste will help maintain a clean and healthy environment.","Consumers — Don’t litter / pollute keeping the environment clean.","Consumers — Use public transport to help reduce emissions or walk rather than drive.","Consumers — Switch to solar energy / energy efficient bulbs reducing the use of fossil fuels.","Consumers — Buy electric cars which will help reduce emissions.","Consumers — Turn off lights, equipment when not in use: less waste of scarce resources.","Businesses — Sponsorship for local communities to help plant trees / shrubs etc. in their local areas.","Businesses — Facilitate re-cycling initiatives: consumers can return old products / re-cycling.","Businesses — Reduce energy use / switch to solar (renewable) energy will help reduce the use of fossil fuels.","Businesses — Introduce charges for plastic bottles and refund when the bottle is returned.","Businesses — Reduce packaging will help reduce waste and save scarce resources.","Local communities — Tidy Towns Competitions will encourage citizens to keep their local communities clean","Local communities — Organise community re-cycling centres which may encourage local communities to reduce waste.","Local communities — Maintain / develop public amenity areas for use by the community so that the environment is enhanced.","Local communities — Facilitate local / farmer markets so people can buy locally and this reduces the need to import foodstuffs or travel long distances.","Irish government — Education campaigns helps to increase awareness of the benefits of a clean/healthy environment.","Irish government — Increase taxes on those practices which impact negatively on the environment i.e. plastic bottle tax; private car tax; congestion tax on cars in Dublin City.","Irish government — Provide / subsidise public transport which would encourage its use and so help reduce emissions.","Irish government — Grants for solar energy use / home insulation which helps reduce waste."],"subsets":[{"label":"Consumers","options":[0,1,2,3,4,5,6],"claimMax":1},{"label":"Businesses","options":[7,8,9,10,11],"claimMax":1},{"label":"Local communities","options":[12,13,14,15],"claimMax":1},{"label":"Irish government","options":[16,17,18,19],"claimMax":1}],"otherBySubset":true} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -12995,7 +12994,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw and label the fixed costs for this firm.",
     tariffModel: {"kind":"fixed","notation":"3 + 3 + 4","answer":null,"ofParts":null,"perPart":null}, totalMarks: 10,
     rows: [
-    { id: "r-q-axis", kind: "point", verbatim: "Q axis + label", marks: 3, contextNote: "The quantity axis and its label, 3 marks. The completed graph is shown with the answer.", openList: true },
+    { id: "r-q-axis", kind: "point", verbatim: "Q axis + label", marks: 3, contextNote: "The quantity axis and its label, 3 marks. The completed graph is shown with the answer." },
     { id: "r-costs-axis", kind: "point", verbatim: "Costs axis + label", marks: 3, contextNote: "The costs axis and its label, 3 marks.", openList: true },
     { id: "r-fc", kind: "point", verbatim: "FC labelled at €3,000", marks: 4, contextNote: "The fixed-cost line at €3,000, labelled, 4 marks.", openList: true },
     ],
@@ -13121,7 +13120,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed","notation":"5 + 6 + 5","answer":null,"ofParts":null,"perPart":null}, totalMarks: 16,
     rows: [
     { id: "r-imf", kind: "point", verbatim: "IMF — International Monetary Fund", marks: 5, contextNote: "IMF, 5 marks.", openList: true },
-    { id: "r-ecb", kind: "point", verbatim: "ECB — European Central Bank", marks: 6, contextNote: "ECB, 6 marks.", openList: true },
+    { id: "r-ecb", kind: "point", verbatim: "ECB — European Central Bank", marks: 6, contextNote: "ECB, 6 marks." },
     { id: "r-wto", kind: "point", verbatim: "WTO — World Trade Organisation", marks: 5, contextNote: "WTO, 5 marks.", openList: true },
     ],
     sourceMaterial: {
@@ -13244,7 +13243,7 @@ export const CARDS: SecCard[] = [
     questionText: "Outline one possible economic advantage and one possible economic disadvantage of this measure.",
     tariffModel: {"kind":"fixed","notation":"10 + 7","answer":null,"ofParts":null,"perPart":null}, totalMarks: 17,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "One advantage and one disadvantage", marks: 17, contextNote: "One advantage and one disadvantage. The scheme prices the two by order, not by side: the first correct response 10 marks, the second 7.", openList: true, group: {"claimMax":2,"perOption":10,"options":["Economic advantage — Revenue for the government increases and the government can decide how best this can be used.","Economic advantage — Fund initiatives to help reduce waste by suppliers / introduce incentives to encourage less packaging.","Economic advantage — Encourage suppliers to consider alternative methods of packing so as to reduce waste e.g. recyclable coffee cups / cleaner environment as recycling is encouraged.","Economic advantage — If income from the tax is ring‐fenced then it could be spent on environmental protection issues.","Economic advantage — Polluter pays principle positive influence on consumer behaviour/ encourages consumers to reduce, reuse, and recycle.","Economic advantage — Consumption of fast food may be discouraged due to the tax which could improve health of population.","Economic disadvantage — Increased prices for consumers of these goods so reduced disposable income.","Economic disadvantage — Increased administration costs for business who must collect these taxes / sales and profits of some businesses may be adversely affected.","Economic disadvantage — Citizens may be become more disgruntled at these taxes and it may not achieve its objective.","Economic disadvantage — A regressive tax which is based on consumption rather than ability to pay."],"perOptionSteps":[10,7]} },
+    { id: "r-1", kind: "anyN", verbatim: "One advantage and one disadvantage", marks: 17, contextNote: "One advantage and one disadvantage. The scheme prices the two by order, not by side: the first correct response 10 marks, the second 7.", openList: true, group: {"claimMax":2,"perOption":10,"options":["Economic advantage — Revenue for the government increases and the government can decide how best this can be used.","Economic advantage — Fund initiatives to help reduce waste by suppliers / introduce incentives to encourage less packaging.","Economic advantage — Encourage suppliers to consider alternative methods of packing so as to reduce waste e.g. recyclable coffee cups / cleaner environment as recycling is encouraged.","Economic advantage — If income from the tax is ring‐fenced then it could be spent on environmental protection issues.","Economic advantage — Polluter pays principle positive influence on consumer behaviour/ encourages consumers to reduce, reuse, and recycle.","Economic advantage — Consumption of fast food may be discouraged due to the tax which could improve health of population.","Economic disadvantage — Increased prices for consumers of these goods so reduced disposable income.","Economic disadvantage — Increased administration costs for business who must collect these taxes / sales and profits of some businesses may be adversely affected.","Economic disadvantage — Citizens may be become more disgruntled at these taxes and it may not achieve its objective.","Economic disadvantage — A regressive tax which is based on consumption rather than ability to pay."],"perOptionSteps":[10,7],"subsets":[{"label":"Economic advantage","options":[0,1,2,3,4,5],"claimMax":1},{"label":"Economic disadvantage","options":[6,7,8,9],"claimMax":1}],"otherBySubset":true} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -13335,10 +13334,10 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed","notation":"6 @ 4","answer":null,"ofParts":null,"perPart":null}, totalMarks: 24,
     rows: [
     { id: "r-pc", kind: "point", verbatim: "P / C — Price / Cost", marks: 4, contextNote: "P / C, 4 marks.", openList: true },
-    { id: "r-q", kind: "point", verbatim: "Q — Quantity", marks: 4, contextNote: "Q, 4 marks.", openList: true },
-    { id: "r-ac", kind: "point", verbatim: "AC — Average Cost", marks: 4, contextNote: "AC, 4 marks.", openList: true },
-    { id: "r-ar", kind: "point", verbatim: "AR — Average Revenue", marks: 4, contextNote: "AR, 4 marks.", openList: true },
-    { id: "r-mc", kind: "point", verbatim: "MC — Marginal Cost", marks: 4, contextNote: "MC, 4 marks.", openList: true },
+    { id: "r-q", kind: "point", verbatim: "Q — Quantity", marks: 4, contextNote: "Q, 4 marks." },
+    { id: "r-ac", kind: "point", verbatim: "AC — Average Cost", marks: 4, contextNote: "AC, 4 marks." },
+    { id: "r-ar", kind: "point", verbatim: "AR — Average Revenue", marks: 4, contextNote: "AR, 4 marks." },
+    { id: "r-mc", kind: "point", verbatim: "MC — Marginal Cost", marks: 4, contextNote: "MC, 4 marks." },
     { id: "r-mr", kind: "point", verbatim: "MR — Marginal Revenue", marks: 4, contextNote: "MR, 4 marks.", openList: true },
     ],
     sourceMaterial: {
@@ -13371,8 +13370,8 @@ export const CARDS: SecCard[] = [
     questionText: "The firm is in equilibrium at point G and produces output Q1. Show on your diagram: • The price the firm will charge for Q1. (use label P1) • The average cost of producing this output. (use label C1)",
     tariffModel: {"kind":"questionTotal","notation":"6","answer":null,"ofParts":null,"perPart":null}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "The price the firm will charge for Q1. P1", marks: null, contextNote: "The scheme prices P1 and C1 6 together and does not say which earns which. The completed diagram is shown with the answer.", openList: true },
-    { id: "r-2", kind: "point", verbatim: "The average cost of producing this output. C1", marks: null, contextNote: "Claim the complete answer: 6 marks in all.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "The price the firm will charge for Q1. P1", marks: null, contextNote: "The scheme prices P1 and C1 6 together and does not say which earns which. The completed diagram is shown with the answer." },
+    { id: "r-2", kind: "point", verbatim: "The average cost of producing this output. C1", marks: null, contextNote: "Claim the complete answer: 6 marks in all." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -13533,11 +13532,11 @@ export const CARDS: SecCard[] = [
     questionText: "Using the above information and one diagram (you may use graph paper): (i) Draw and label the market demand curve for the Apple iPhone 7 (ii) Draw and label the market supply curve for the Apple iPhone 7. (iii) Show on your diagram: • The market equilibrium price for the Apple iPhone 7 (use label P1) • The market equilibrium quantity for the Apple iPhone 7 (use label Q1).",
     tariffModel: {"kind":"fixed","notation":"10 + 10 + 4 + 3 + 3","answer":null,"ofParts":null,"perPart":null}, totalMarks: 30,
     rows: [
-    { id: "r-demand", kind: "point", verbatim: "D: 5 points at 2 marks each = 10 marks", marks: 10, contextNote: "The demand curve, 10 marks: its five points at 2 each.", openList: true },
-    { id: "r-supply", kind: "point", verbatim: "S: 5 points at 2 marks each = 10 marks", marks: 10, contextNote: "The supply curve, 10 marks: its five points at 2 each.", openList: true },
-    { id: "r-labels", kind: "point", verbatim: "Labels: P, Q, D/C and S/C = 4 marks", marks: 4, contextNote: "The four labels, 4 marks: the scheme prices them on one line, which spans (i) and (ii).", openList: true },
-    { id: "r-p1", kind: "point", verbatim: "P1 — 600", marks: 3, contextNote: "The equilibrium price P1, 3 marks (the scheme’s P1 and Q1: 2 x 3 marks each).", openList: true },
-    { id: "r-q1", kind: "point", verbatim: "Q1 — 800", marks: 3, contextNote: "The equilibrium quantity Q1, 3 marks. The completed graph is shown with the answer.", openList: true },
+    { id: "r-demand", kind: "point", verbatim: "D: 5 points at 2 marks each = 10 marks", marks: 10, contextNote: "The demand curve, 10 marks: its five points at 2 each." },
+    { id: "r-supply", kind: "point", verbatim: "S: 5 points at 2 marks each = 10 marks", marks: 10, contextNote: "The supply curve, 10 marks: its five points at 2 each." },
+    { id: "r-labels", kind: "point", verbatim: "Labels: P, Q, D/C and S/C = 4 marks", marks: 4, contextNote: "The four labels, 4 marks: the scheme prices them on one line, which spans (i) and (ii)." },
+    { id: "r-p1", kind: "point", verbatim: "P1 — 600", marks: 3, contextNote: "The equilibrium price P1, 3 marks (the scheme’s P1 and Q1: 2 x 3 marks each)." },
+    { id: "r-q1", kind: "point", verbatim: "Q1 — 800", marks: 3, contextNote: "The equilibrium quantity Q1, 3 marks. The completed graph is shown with the answer." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -13581,10 +13580,10 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r-dq", kind: "point", verbatim: "∆Q — Change in the quantity demanded of the good", marks: 2, contextNote: "∆Q, 2 marks.", openList: true },
     { id: "r-dy", kind: "point", verbatim: "∆Y — Change in the income of the consumer.", marks: 2, contextNote: "∆Y, 2 marks.", openList: true },
-    { id: "r-y1", kind: "point", verbatim: "Y1 — Original income of the consumer.", marks: 2, contextNote: "Y1, 2 marks.", openList: true },
-    { id: "r-y2", kind: "point", verbatim: "Y2 — New / current income of the consumer.", marks: 2, contextNote: "Y2, 2 marks.", openList: true },
-    { id: "r-q1", kind: "point", verbatim: "Q1 — Original quantity of the good demanded.", marks: 2, contextNote: "Q1, 2 marks.", openList: true },
-    { id: "r-q2", kind: "point", verbatim: "Q2 — New / current quantity demanded of the good", marks: 2, contextNote: "Q2, 2 marks.", openList: true },
+    { id: "r-y1", kind: "point", verbatim: "Y1 — Original income of the consumer.", marks: 2, contextNote: "Y1, 2 marks." },
+    { id: "r-y2", kind: "point", verbatim: "Y2 — New / current income of the consumer.", marks: 2, contextNote: "Y2, 2 marks." },
+    { id: "r-q1", kind: "point", verbatim: "Q1 — Original quantity of the good demanded.", marks: 2, contextNote: "Q1, 2 marks." },
+    { id: "r-q2", kind: "point", verbatim: "Q2 — New / current quantity demanded of the good", marks: 2, contextNote: "Q2, 2 marks." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -13986,10 +13985,10 @@ export const CARDS: SecCard[] = [
     questionText: "Assume the MPM is 0.25 and MPS is 0.15 Using the formula above calculate the size of the multiplier. Show your workings.",
     tariffModel: {"kind":"fixed","notation":"2 + 3 + 3 + 2","answer":null,"ofParts":null,"perPart":null}, totalMarks: 10,
     rows: [
-    { id: "r-one", kind: "point", verbatim: "The numerator — 1", marks: 2, contextNote: "2 marks, printed beside the 1 over the line.", openList: true },
-    { id: "r-mps", kind: "point", verbatim: "MPS — 0.15", marks: 3, contextNote: "3 marks, printed beside the 0.15.", openList: true },
-    { id: "r-mpm", kind: "point", verbatim: "MPM — 0.25", marks: 3, contextNote: "3 marks, printed beside the 0.25.", openList: true },
-    { id: "r-answer", kind: "point", verbatim: "The multiplier — 2.5", marks: 2, contextNote: "2 marks, printed beside the answer. The figure shows the working as printed.", openList: true },
+    { id: "r-one", kind: "point", verbatim: "The numerator — 1", marks: 2, contextNote: "2 marks, printed beside the 1 over the line." },
+    { id: "r-mps", kind: "point", verbatim: "MPS — 0.15", marks: 3, contextNote: "3 marks, printed beside the 0.15." },
+    { id: "r-mpm", kind: "point", verbatim: "MPM — 0.25", marks: 3, contextNote: "3 marks, printed beside the 0.25." },
+    { id: "r-answer", kind: "point", verbatim: "The multiplier — 2.5", marks: 2, contextNote: "2 marks, printed beside the answer. The figure shows the working as printed." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -14031,9 +14030,9 @@ export const CARDS: SecCard[] = [
     questionText: "Assume the MPM is 0.25 and MPS is 0.15 If investment in the economy increases by €10 million, what is the increase in National Income? Show your workings.",
     tariffModel: {"kind":"fixed","notation":"2 + 2 + 2","answer":null,"ofParts":null,"perPart":null}, totalMarks: 6,
     rows: [
-    { id: "r-investment", kind: "point", verbatim: "The increase in investment — €10 million", marks: 2, contextNote: "2 marks, printed beside the €10 million.", openList: true },
-    { id: "r-multiplier", kind: "point", verbatim: "Times the multiplier — 2.5", marks: 2, contextNote: "2 marks, printed beside the 2.5.", openList: true },
-    { id: "r-answer", kind: "point", verbatim: "The increase in national income — €25 million", marks: 2, contextNote: "2 marks, printed beside the answer. The figure shows the working as printed.", openList: true },
+    { id: "r-investment", kind: "point", verbatim: "The increase in investment — €10 million", marks: 2, contextNote: "2 marks, printed beside the €10 million." },
+    { id: "r-multiplier", kind: "point", verbatim: "Times the multiplier — 2.5", marks: 2, contextNote: "2 marks, printed beside the 2.5." },
+    { id: "r-answer", kind: "point", verbatim: "The increase in national income — €25 million", marks: 2, contextNote: "2 marks, printed beside the answer. The figure shows the working as printed." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -14212,9 +14211,9 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the current budget surplus. Show your workings.",
     tariffModel: {"kind":"fixed","notation":"1 + 2 + 2","answer":null,"ofParts":null,"perPart":null}, totalMarks: 5,
     rows: [
-    { id: "r-income", kind: "point", verbatim: "Government current income — €53,245", marks: 1, contextNote: "1 mark, printed beside the income figure.", openList: true },
-    { id: "r-expenditure", kind: "point", verbatim: "Less government current expenditure — €50,548", marks: 2, contextNote: "2 marks, the scheme’s 1 beside the minus sign and 1 beside the expenditure figure.", openList: true },
-    { id: "r-surplus", kind: "point", verbatim: "Current budget surplus — € 2,697m", marks: 2, contextNote: "2 marks, printed beside the answer. The figure shows the working as printed.", openList: true },
+    { id: "r-income", kind: "point", verbatim: "Government current income — €53,245", marks: 1, contextNote: "1 mark, printed beside the income figure." },
+    { id: "r-expenditure", kind: "point", verbatim: "Less government current expenditure — €50,548", marks: 2, contextNote: "2 marks, the scheme’s 1 beside the minus sign and 1 beside the expenditure figure." },
+    { id: "r-surplus", kind: "point", verbatim: "Current budget surplus — € 2,697m", marks: 2, contextNote: "2 marks, printed beside the answer. The figure shows the working as printed." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -14295,8 +14294,7 @@ export const CARDS: SecCard[] = [
     questionText: "Outline one economic argument in favour of and one economic argument against any two of the following government policies/measures announced in Budget 2017: • An increase in social welfare payments of €5 per week • A decrease in rate of Deposit Interest Retention Tax (DIRT) from 45% to 39% • Increase in excise duty on tobacco (e.g. 50c increase on a packet of 20 cigarettes).",
     tariffModel: {"kind":"fixed","notation":"4 x 6","answer":null,"ofParts":null,"perPart":null}, totalMarks: 24,
     rows: [
-    { id: "r-for", kind: "anyN", verbatim: "An argument in favour — any two", marks: 12, contextNote: "One argument in favour for each of the two measures you chose, 6 marks each.", openList: true, group: {"claimMax":2,"perOption":6,"options":["An increase in social welfare payment of €5 per week — Increased standard of living For those who depend on social welfare it may help them achieve a better standard of living.","An increase in social welfare payment of €5 per week — Fairer distribution of income Citizens who can afford to do so will pay taxes and those who need social welfare receive an extra payment and this reduces inequality in the economy.","An increase in social welfare payment of €5 per week — Reduction in demand for state funding by charitable organisations. As people have more disposable income they may become less reliant on charitable organisations so less funding will be required from government to provide the service.","An increase in social welfare payment of €5 per week — Increased spending in the economy","Decrease in rate of Deposit Interest Retention Tax (DIRT) from 45% to 39%. — Encourage savings The reduced tax may encourage people to save resulting in reduced indebtedness.","Decrease in rate of Deposit Interest Retention Tax (DIRT) from 45% to 39%. — Increased availability of loans Financial institutions may increase the amount of loans created, due to a rise in savings.","Decrease in rate of Deposit Interest Retention Tax (DIRT) from 45% to 39%. — Reduce inflation If people save more they will spend less and this may help reduce inflation in the country.","Decrease in rate of Deposit Interest Retention Tax (DIRT) from 45% to 39%. — Encourage future planning People may be encouraged to save more to provide for their futures rather than spending in the short term.","Increase in excise duty on tobacco (e.g. 50c increase on a packet of 20 cigarettes) — Increase Government revenue This increase will help raise tax revenues for the state.","Increase in excise duty on tobacco (e.g. 50c increase on a packet of 20 cigarettes) — Reduce consumption / better personal health Consumption of tobacco products may fall and so the health of these consumers will improve. It may discourage younger people from smoking.","Increase in excise duty on tobacco (e.g. 50c increase on a packet of 20 cigarettes) — Social benefit of healthier population A healthier and more productive society/less absenteeism.","Increase in excise duty on tobacco (e.g. 50c increase on a packet of 20 cigarettes) — Reduced healthcare costs in society As less people may become ill the costs of healthcare to society will diminish.","Increase in excise duty on tobacco (e.g. 50c increase on a packet of 20 cigarettes) — Opportunity cost The money saved on healthcare can be put to some other use by the government."]} },
-    { id: "r-against", kind: "anyN", verbatim: "An argument against — any two", marks: 12, contextNote: "One argument against for each of the same two measures, 6 marks each.", openList: true, group: {"claimMax":2,"perOption":6,"options":["An increase in social welfare payment of €5 per week — Increased government expenditure / borrowing The government will spend more and so may require more borrowing to fund expenditure.","An increase in social welfare payment of €5 per week — Opportunity cost The money could be put to some alternative use e.g. to fund youth employment initiatives: work, education and training initiatives.","An increase in social welfare payment of €5 per week — Possibility of increased taxation With the increase in government expenditure the government may have to increase direct / indirect taxes to fund this increase.","An increase in social welfare payment of €5 per week — Possible effect on workers/may discourage work An increase in social welfare payments may discourage people from working. This may be seen as unfair by workers who have taken severe pay cuts, tax increases etc. during the recession.","Decrease in rate of Deposit Interest Retention Tax (DIRT) from 45% to 39%. — Reduce Government revenue This increase may reduce tax revenues for the state.","Decrease in rate of Deposit Interest Retention Tax (DIRT) from 45% to 39%. — Need for the government to raise other taxes This may be necessary if the government needs to supplement its income to fund its activities / services.","Decrease in rate of Deposit Interest Retention Tax (DIRT) from 45% to 39%. — May discourage spending If people may save more they may spend less, reducing domestic spending which could lead to job losses.","Decrease in rate of Deposit Interest Retention Tax (DIRT) from 45% to 39%. — Could be considered inequitable This tax affects only those who can afford to save, mainly those on higher incomes. It may be seen to favour the wealthier section of society.","Increase in excise duty on tobacco (e.g. 50c increase on a packet of 20 cigarettes) — Decrease in standard of living Disposable incomes will fall for smokers and this will lead to a lower standard of living.","Increase in excise duty on tobacco (e.g. 50c increase on a packet of 20 cigarettes) — Inflation Prices of tobacco related products rise and this is included in the Consumer Price Index.","Increase in excise duty on tobacco (e.g. 50c increase on a packet of 20 cigarettes) — Inequitable Only applies to smokers.","Increase in excise duty on tobacco (e.g. 50c increase on a packet of 20 cigarettes) — Smuggling/black economy may increase As cigarettes become more expensive more consumers may switch to smuggled cigarettes.","Increase in excise duty on tobacco (e.g. 50c increase on a packet of 20 cigarettes) — Tax revenue may fall If consumption falls and/or smuggling increases then the tax revenue collected by the government may fall."]} },
+    { id: "r-pairs", kind: "anyN", verbatim: "For / Against", marks: 24, contextNote: "One argument in favour for each of the two measures you chose, 6 marks each.\nOne argument against for each of the same two measures, 6 marks each.", group: {"perOption":6,"claimMax":4,"subsetLimit":2,"options":["For\nAn increase in social welfare payment of €5 per week — Increased standard of living For those who depend on social welfare it may help them achieve a better standard of living.\nAn increase in social welfare payment of €5 per week — Fairer distribution of income Citizens who can afford to do so will pay taxes and those who need social welfare receive an extra payment and this reduces inequality in the economy.\nAn increase in social welfare payment of €5 per week — Reduction in demand for state funding by charitable organisations. As people have more disposable income they may become less reliant on charitable organisations so less funding will be required from government to provide the service.\nAn increase in social welfare payment of €5 per week — Increased spending in the economy","Against\nAn increase in social welfare payment of €5 per week — Increased government expenditure / borrowing The government will spend more and so may require more borrowing to fund expenditure.\nAn increase in social welfare payment of €5 per week — Opportunity cost The money could be put to some alternative use e.g. to fund youth employment initiatives: work, education and training initiatives.\nAn increase in social welfare payment of €5 per week — Possibility of increased taxation With the increase in government expenditure the government may have to increase direct / indirect taxes to fund this increase.\nAn increase in social welfare payment of €5 per week — Possible effect on workers/may discourage work An increase in social welfare payments may discourage people from working. This may be seen as unfair by workers who have taken severe pay cuts, tax increases etc. during the recession.","For\nDecrease in rate of Deposit Interest Retention Tax (DIRT) from 45% to 39%. — Encourage savings The reduced tax may encourage people to save resulting in reduced indebtedness.\nDecrease in rate of Deposit Interest Retention Tax (DIRT) from 45% to 39%. — Increased availability of loans Financial institutions may increase the amount of loans created, due to a rise in savings.\nDecrease in rate of Deposit Interest Retention Tax (DIRT) from 45% to 39%. — Reduce inflation If people save more they will spend less and this may help reduce inflation in the country.\nDecrease in rate of Deposit Interest Retention Tax (DIRT) from 45% to 39%. — Encourage future planning People may be encouraged to save more to provide for their futures rather than spending in the short term.","Against\nDecrease in rate of Deposit Interest Retention Tax (DIRT) from 45% to 39%. — Reduce Government revenue This increase may reduce tax revenues for the state.\nDecrease in rate of Deposit Interest Retention Tax (DIRT) from 45% to 39%. — Need for the government to raise other taxes This may be necessary if the government needs to supplement its income to fund its activities / services.\nDecrease in rate of Deposit Interest Retention Tax (DIRT) from 45% to 39%. — May discourage spending If people may save more they may spend less, reducing domestic spending which could lead to job losses.\nDecrease in rate of Deposit Interest Retention Tax (DIRT) from 45% to 39%. — Could be considered inequitable This tax affects only those who can afford to save, mainly those on higher incomes. It may be seen to favour the wealthier section of society.","For\nIncrease in excise duty on tobacco (e.g. 50c increase on a packet of 20 cigarettes) — Increase Government revenue This increase will help raise tax revenues for the state.\nIncrease in excise duty on tobacco (e.g. 50c increase on a packet of 20 cigarettes) — Reduce consumption / better personal health Consumption of tobacco products may fall and so the health of these consumers will improve. It may discourage younger people from smoking.\nIncrease in excise duty on tobacco (e.g. 50c increase on a packet of 20 cigarettes) — Social benefit of healthier population A healthier and more productive society/less absenteeism.\nIncrease in excise duty on tobacco (e.g. 50c increase on a packet of 20 cigarettes) — Reduced healthcare costs in society As less people may become ill the costs of healthcare to society will diminish.\nIncrease in excise duty on tobacco (e.g. 50c increase on a packet of 20 cigarettes) — Opportunity cost The money saved on healthcare can be put to some other use by the government.","Against\nIncrease in excise duty on tobacco (e.g. 50c increase on a packet of 20 cigarettes) — Decrease in standard of living Disposable incomes will fall for smokers and this will lead to a lower standard of living.\nIncrease in excise duty on tobacco (e.g. 50c increase on a packet of 20 cigarettes) — Inflation Prices of tobacco related products rise and this is included in the Consumer Price Index.\nIncrease in excise duty on tobacco (e.g. 50c increase on a packet of 20 cigarettes) — Inequitable Only applies to smokers.\nIncrease in excise duty on tobacco (e.g. 50c increase on a packet of 20 cigarettes) — Smuggling/black economy may increase As cigarettes become more expensive more consumers may switch to smuggled cigarettes.\nIncrease in excise duty on tobacco (e.g. 50c increase on a packet of 20 cigarettes) — Tax revenue may fall If consumption falls and/or smuggling increases then the tax revenue collected by the government may fall."],"subsets":[{"label":"An increase in social welfare payment of €5 per week","options":[0,1],"claimMax":2},{"label":"Decrease in rate of Deposit Interest Retention Tax (DIRT) from 45% to 39%.","options":[2,3],"claimMax":2},{"label":"Increase in excise duty on tobacco (e.g. 50c increase on a packet of 20 cigarettes)","options":[4,5],"claimMax":2}]} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -14415,7 +14413,7 @@ export const CARDS: SecCard[] = [
     questionText: "Using the above data, calculate the Balance of Trade and state if it is a surplus or deficit. Show your workings.",
     tariffModel: {"kind":"questionTotal","notation":"8","answer":null,"ofParts":null,"perPart":null}, totalMarks: 8,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "€22,000 m ‐ €23,500 m = (1,500m)", marks: null, contextNote: "The scheme prices the working and the answer 8 together and does not say which earns which.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "€22,000 m ‐ €23,500 m = (1,500m)", marks: null, contextNote: "The scheme prices the working and the answer 8 together and does not say which earns which." },
     { id: "r-2", kind: "point", verbatim: "The balance of trade is a deficit.", marks: null, contextNote: "Claim the complete answer: 8 marks in all.", openList: true },
     ],
     sourceMaterial: {
@@ -14450,7 +14448,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r-exports", kind: "point", verbatim: "New visible exports — €24,000", marks: 3, contextNote: "3 marks, printed 1 beside each of the €22,000m, the €2,000m and the €24,000m they add to.", openList: true },
     { id: "r-balance", kind: "point", verbatim: "New Balance of Trade — €500", marks: 3, contextNote: "3 marks, printed 1 beside each of the €24,000m, the €23,500m and the €500m.", openList: true },
-    { id: "r-surplus", kind: "point", verbatim: "It is a surplus", marks: 2, contextNote: "2 marks. The figure shows the working as printed.", openList: true },
+    { id: "r-surplus", kind: "point", verbatim: "It is a surplus", marks: 2, contextNote: "2 marks. The figure shows the working as printed." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -14540,7 +14538,7 @@ export const CARDS: SecCard[] = [
     questionText: "What do the letters EU stand for?",
     tariffModel: {"kind":"fixed","notation":"6","answer":null,"ofParts":null,"perPart":null}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "European Union.", marks: 6, contextNote: "The name, 6 marks.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "European Union.", marks: 6, contextNote: "The name, 6 marks." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -14564,7 +14562,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss one economic effect which the exit of the UK from the EU may have on any two of the following: • Irish firms exporting to the UK • Tourism between Ireland and the UK • Consumers in Ireland.",
     tariffModel: {"kind":"bestNofParts","notation":"2 @ 10","answer":2,"ofParts":7,"perPart":10}, totalMarks: 20,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "An area and one effect — any two", marks: 20, contextNote: "Two of the three areas, one effect each, 10 marks each (4 + 6).", openList: true, group: {"claimMax":2,"perOption":10,"options":["Irish firms exporting to UK — Irish firms (faced with possible tariffs and/or a rise in the value of the Euro) may experience reduced sales and profits.","Irish firms exporting to UK — If Irish firms can’t find alternative buyers it may force the closure of businesses e.g. some mushroom producers in Ireland/firms may seek out new markets for products.","Irish firms exporting to UK — Some Irish exporters who rely on trade to the UK may decide to relocate their business into the UK to avoid tariffs and fluctuations in the euro. This could increase unemployment and reduce the Balance of Trade.","Tourism between Ireland & UK — If the euro increases in value (or sterling decreases) then it may discourage UK tourists coming to Ireland and encourage Irish tourists to the UK.","Tourism between Ireland & UK — If the euro decreases in value (or sterling increases) then it may encourage UK tourists to Ireland and discourage Irish tourists visiting the UK.","Tourism between Ireland & UK — The introduction of border controls may discourage tourism.","Consumers in Ireland — If tariffs are imposed by the EU on UK goods imported into EU then the prices for these goods will rise for Irish consumers."]} },
+    { id: "r-1", kind: "anyN", verbatim: "An area and one effect — any two", marks: 20, contextNote: "Two of the three areas, one effect each, 10 marks each (4 + 6).", openList: true, group: {"claimMax":2,"perOption":10,"options":["Irish firms exporting to UK — Irish firms (faced with possible tariffs and/or a rise in the value of the Euro) may experience reduced sales and profits.","Irish firms exporting to UK — If Irish firms can’t find alternative buyers it may force the closure of businesses e.g. some mushroom producers in Ireland/firms may seek out new markets for products.","Irish firms exporting to UK — Some Irish exporters who rely on trade to the UK may decide to relocate their business into the UK to avoid tariffs and fluctuations in the euro. This could increase unemployment and reduce the Balance of Trade.","Tourism between Ireland & UK — If the euro increases in value (or sterling decreases) then it may discourage UK tourists coming to Ireland and encourage Irish tourists to the UK.","Tourism between Ireland & UK — If the euro decreases in value (or sterling increases) then it may encourage UK tourists to Ireland and discourage Irish tourists visiting the UK.","Tourism between Ireland & UK — The introduction of border controls may discourage tourism.","Consumers in Ireland — If tariffs are imposed by the EU on UK goods imported into EU then the prices for these goods will rise for Irish consumers."],"subsets":[{"label":"Irish firms exporting to UK","options":[0,1,2],"claimMax":1},{"label":"Tourism between Ireland & UK","options":[3,4,5],"claimMax":1},{"label":"Consumers in Ireland","options":[6],"claimMax":1}],"otherBySubset":true} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -14588,7 +14586,7 @@ export const CARDS: SecCard[] = [
     questionText: "What do the initials CSO stand for?",
     tariffModel: {"kind":"fixed","notation":"9","answer":null,"ofParts":null,"perPart":null}, totalMarks: 9,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Central Statistics Office", marks: 9, contextNote: "The name, 9 marks.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "Central Statistics Office", marks: 9, contextNote: "The name, 9 marks." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -14731,9 +14729,9 @@ export const CARDS: SecCard[] = [
     questionText: "What do the following letters stand for? Write each answer in the appropriate space.",
     tariffModel: {"kind":"fixed","notation":"9 (3+3+3), (2+1+1), (1+1+1)","answer":null,"ofParts":null,"perPart":null}, totalMarks: 16,
     rows: [
-    { id: "r-gnp", kind: "point", verbatim: "GNP Gross National Product", marks: 9, contextNote: "GNP, 9 marks (3 + 3 + 3), a word at a time.", openList: true },
-    { id: "r-cpi", kind: "point", verbatim: "CPI Consumer Price Index", marks: 4, contextNote: "CPI, 4 marks (2 + 1 + 1).", openList: true },
-    { id: "r-cso", kind: "point", verbatim: "CSO Central Statistics Office", marks: 3, contextNote: "CSO, 3 marks (1 + 1 + 1).", openList: true },
+    { id: "r-gnp", kind: "point", verbatim: "GNP Gross National Product", marks: 9, contextNote: "GNP, 9 marks (3 + 3 + 3), a word at a time." },
+    { id: "r-cpi", kind: "point", verbatim: "CPI Consumer Price Index", marks: 4, contextNote: "CPI, 4 marks (2 + 1 + 1)." },
+    { id: "r-cso", kind: "point", verbatim: "CSO Central Statistics Office", marks: 3, contextNote: "CSO, 3 marks (1 + 1 + 1)." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -15032,7 +15030,7 @@ export const CARDS: SecCard[] = [
     questionText: "What do the letters DIRT stand for?",
     tariffModel: {"kind":"fixed","notation":"8","answer":null,"ofParts":null,"perPart":null}, totalMarks: 8,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Deposit Interest Retention Tax", marks: 8, contextNote: "DIRT in full, 8 marks.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "Deposit Interest Retention Tax", marks: 8, contextNote: "DIRT in full, 8 marks." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -15185,7 +15183,7 @@ export const CARDS: SecCard[] = [
     questionText: "Use three of the five terms below to complete the explanation for economic goods. Utility Price Quantity Scarce resources Opportunity Cost Economic goods require the use of to produce them and so their use has an . Such goods command a in the marketplace.",
     tariffModel: {"kind":"fixed","notation":"1 x 9 & 2 x 4","answer":null,"ofParts":null,"perPart":null}, totalMarks: 17,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "Each term placed", marks: 17, contextNote: "The three terms in order: the first correct 9 marks, the other two 4 each. The scheme’s completed sentence: Economic goods require the use of scarce resources to produce them and so their use has an opportunity cost. Such goods command a price in the marketplace.", openList: true, group: {"claimMax":3,"perOption":9,"options":["scarce resources","opportunity cost","price"],"perOptionSteps":[9,4,4]} },
+    { id: "r-1", kind: "anyN", verbatim: "Each term placed", marks: 17, contextNote: "The three terms in order: the first correct 9 marks, the other two 4 each. The scheme’s completed sentence: Economic goods require the use of scarce resources to produce them and so their use has an opportunity cost. Such goods command a price in the marketplace.", group: {"claimMax":3,"perOption":9,"options":["scarce resources","opportunity cost","price"],"perOptionSteps":[9,4,4]} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -15209,10 +15207,10 @@ export const CARDS: SecCard[] = [
     questionText: "Write out what each of the five underlined labels above represents.",
     tariffModel: {"kind":"fixed","notation":"5 @ 4","answer":null,"ofParts":null,"perPart":null}, totalMarks: 20,
     rows: [
-    { id: "r-mc", kind: "point", verbatim: "MC — Marginal Cost", marks: 4, contextNote: "MC, 4 marks.", openList: true },
-    { id: "r-ac", kind: "point", verbatim: "AC — Average Cost", marks: 4, contextNote: "AC, 4 marks.", openList: true },
+    { id: "r-mc", kind: "point", verbatim: "MC — Marginal Cost", marks: 4, contextNote: "MC, 4 marks." },
+    { id: "r-ac", kind: "point", verbatim: "AC — Average Cost", marks: 4, contextNote: "AC, 4 marks." },
     { id: "r-d", kind: "point", verbatim: "D — Demand", marks: 4, contextNote: "D, 4 marks.", openList: true },
-    { id: "r-ar", kind: "point", verbatim: "AR — Average Revenue", marks: 4, contextNote: "AR, 4 marks.", openList: true },
+    { id: "r-ar", kind: "point", verbatim: "AR — Average Revenue", marks: 4, contextNote: "AR, 4 marks." },
     { id: "r-mr", kind: "point", verbatim: "MR — Marginal Revenue", marks: 4, contextNote: "MR, 4 marks.", openList: true },
     ],
     sourceMaterial: {
@@ -15408,7 +15406,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r-A", kind: "point", verbatim: "A — 110 – 70 = 40", marks: 4, contextNote: "A, 4 marks.", openList: true },
     { id: "r-B", kind: "point", verbatim: "B — 130 – 110 = 20", marks: 4, contextNote: "B, 4 marks.", openList: true },
-    { id: "r-C", kind: "point", verbatim: "C — 140 – 130 = 10", marks: 4, contextNote: "C, 4 marks.", openList: true },
+    { id: "r-C", kind: "point", verbatim: "C — 140 – 130 = 10", marks: 4, contextNote: "C, 4 marks." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -15646,7 +15644,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r-a", kind: "point", verbatim: "A — 200 x €10 — €2,000", marks: 4, contextNote: "A, 4 marks.", openList: true },
     { id: "r-b", kind: "point", verbatim: "B — 300 x €10 — €3,000", marks: 4, contextNote: "B, 4 marks.", openList: true },
-    { id: "r-c", kind: "point", verbatim: "C — 400 x €10 — €4,000", marks: 4, contextNote: "C, 4 marks.", openList: true },
+    { id: "r-c", kind: "point", verbatim: "C — 400 x €10 — €4,000", marks: 4, contextNote: "C, 4 marks." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -15678,7 +15676,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the profit earned when the firm sells 200 units.",
     tariffModel: {"kind":"fixed","notation":"6","answer":null,"ofParts":null,"perPart":null}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "(200 x €10) = €2,000 - €600 = €1,400", marks: 6, contextNote: "The profit with its working, 6 marks.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "(200 x €10) = €2,000 - €600 = €1,400", marks: 6, contextNote: "The profit with its working, 6 marks." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -15881,7 +15879,7 @@ export const CARDS: SecCard[] = [
     questionText: "Is the government planning a budget deficit or budget surplus? Explain your answer. (Show your workings in your answer book.)",
     tariffModel: {"kind":"questionTotal","notation":"6 (3 + 3)","answer":null,"ofParts":null,"perPart":null}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "€67.4 bn - €70.1 bn = €2.7 billion.", marks: null, contextNote: "The scheme prices the answer and its explanation 6 (3 + 3) together and does not say which earns which.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "€67.4 bn - €70.1 bn = €2.7 billion.", marks: null, contextNote: "The scheme prices the answer and its explanation 6 (3 + 3) together and does not say which earns which." },
     { id: "r-2", kind: "point", verbatim: "A budget deficit.", marks: null, contextNote: "Part of the answer." },
     { id: "r-3", kind: "point", verbatim: "It is planning to spend more than it is bringing in in current revenue.", marks: null, contextNote: "Claim the complete answer: 6 marks in all.", openList: true },
     ],
@@ -15911,7 +15909,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Economics 2018 Ordinary Level — © State Examinations Commission.",
     id: "econ-2018-ol-sb-q5-a-ii", topicId: "economics-3-1", conceptId: "the-budget-and-the-national-debt",
     section: "B", questionRef: "2018 OL Section B Q5(a)(ii)",
-    stem: "The following figures were presented in Budget 2018: The national debt is approximately €200 billion currently.",
+    stem: "The following figures were presented in Budget 2018:\n(i) Is the government planning a budget deficit or budget surplus? Explain your answer. (Show your workings in your answer book.)\nThe national debt is approximately €200 billion currently.",
     questionText: "State the effect which Budget 2018, calculated in part (i) above, will have on the national debt. Explain your answer.",
     tariffModel: {"kind":"questionTotal","notation":"6 (3 + 3)","answer":null,"ofParts":null,"perPart":null}, totalMarks: 6,
     rows: [
@@ -16022,7 +16020,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Economics 2018 Ordinary Level — © State Examinations Commission.",
     id: "econ-2018-ol-sb-q5-b-iii", topicId: "economics-3-1", conceptId: "direct-and-indirect-taxes",
     section: "B", questionRef: "2018 OL Section B Q5(b)(iii)",
-    stem: "In the case of each of the following taxes: • a tax on company profits • a tax on employees’ wages • a tax on goods or services.",
+    stem: "In the case of each of the following taxes: • a tax on company profits • a tax on employees’ wages • a tax on goods or services.\n(ii) State whether each tax is an example of a direct tax or an indirect tax.",
     questionText: "Explain each of the underlined terms in part (ii) above.",
     tariffModel: {"kind":"fixed","notation":"2 x 6","answer":null,"ofParts":null,"perPart":null}, totalMarks: 12,
     rows: [
@@ -16099,11 +16097,11 @@ export const CARDS: SecCard[] = [
     questionText: "State what each of the letters in the formula above represents.",
     tariffModel: {"kind":"fixed","notation":"10 (5 x 2)","answer":null,"ofParts":null,"perPart":null}, totalMarks: 10,
     rows: [
-    { id: "r-c", kind: "point", verbatim: "C — Consumption", marks: 2, contextNote: "C, 2 marks.", openList: true },
-    { id: "r-i", kind: "point", verbatim: "I — Investment", marks: 2, contextNote: "I, 2 marks.", openList: true },
+    { id: "r-c", kind: "point", verbatim: "C — Consumption", marks: 2, contextNote: "C, 2 marks." },
+    { id: "r-i", kind: "point", verbatim: "I — Investment", marks: 2, contextNote: "I, 2 marks." },
     { id: "r-g", kind: "point", verbatim: "G — Government expenditure", marks: 2, contextNote: "G, 2 marks.", openList: true },
-    { id: "r-x", kind: "point", verbatim: "X — Exports", marks: 2, contextNote: "X, 2 marks.", openList: true },
-    { id: "r-m", kind: "point", verbatim: "M — Imports", marks: 2, contextNote: "M, 2 marks.", openList: true },
+    { id: "r-x", kind: "point", verbatim: "X — Exports", marks: 2, contextNote: "X, 2 marks." },
+    { id: "r-m", kind: "point", verbatim: "M — Imports", marks: 2, contextNote: "M, 2 marks." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -16127,7 +16125,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate, using the figures provided, the level of National Income. (Show your workings in your answer book.)",
     tariffModel: {"kind":"fixed","notation":"10","answer":null,"ofParts":null,"perPart":null}, totalMarks: 10,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "€2,500m + €500m + €600m + (€300m - €200m) = €3,700m", marks: 10, contextNote: "National income with its working, 10 marks.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "€2,500m + €500m + €600m + (€300m - €200m) = €3,700m", marks: 10, contextNote: "National income with its working, 10 marks." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -16612,7 +16610,7 @@ export const CARDS: SecCard[] = [
     questionText: "What do the following letters stand for? Write each answer in the appropriate space. EU ECB WTO",
     tariffModel: {"kind":"fixed","notation":"8 @ 2","answer":null,"ofParts":null,"perPart":null}, totalMarks: 16,
     rows: [
-    { id: "r-eu", kind: "point", verbatim: "EU European Union", marks: 4, contextNote: "EU, 4 marks: 2 for each word. The scheme prints 8 @ 2 over the eight words of the three names.", openList: true },
+    { id: "r-eu", kind: "point", verbatim: "EU European Union", marks: 4, contextNote: "EU, 4 marks: 2 for each word. The scheme prints 8 @ 2 over the eight words of the three names." },
     { id: "r-ecb", kind: "point", verbatim: "ECB European Central Bank", marks: 6, contextNote: "ECB, 6 marks: 2 for each word.", openList: true },
     { id: "r-wto", kind: "point", verbatim: "WTO World Trade Organisation", marks: 6, contextNote: "WTO, 6 marks: 2 for each word.", openList: true },
     ],
@@ -16759,7 +16757,7 @@ export const CARDS: SecCard[] = [
     questionText: "What do the letters GNP stand for?",
     tariffModel: {"kind":"fixed","notation":"9 (3 x 3)","answer":null,"ofParts":null,"perPart":null}, totalMarks: 9,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Gross National Product.", marks: 9, contextNote: "9 marks: 3 for each word.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "Gross National Product.", marks: 9, contextNote: "9 marks: 3 for each word." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -16783,7 +16781,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the percentage increase in GNP between 2017 and 2018. Show your workings",
     tariffModel: {"kind":"fixed","notation":"7","answer":null,"ofParts":null,"perPart":null}, totalMarks: 7,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Answer: 5%", marks: 7, contextNote: "The answer with its working, 7 marks. The scheme sets the working as a fraction; the figure shows it as printed.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "Answer: 5%", marks: 7, contextNote: "The answer with its working, 7 marks. The scheme sets the working as a fraction; the figure shows it as printed." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -16815,7 +16813,7 @@ export const CARDS: SecCard[] = [
     questionText: "The items listed below are examples of injections or leakages as they relate to the Circular Flow of National Income. From the list indicate which are injections and which are leakages.",
     tariffModel: {"kind":"fixed","notation":"1 @ 8, 3 @ 3","answer":null,"ofParts":null,"perPart":null}, totalMarks: 17,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "Each item placed", marks: 17, contextNote: "All four items: the first correct placement 8 marks, the other three 3 each.", openList: true, group: {"claimMax":4,"perOption":8,"options":["INJECTIONS — INVESTMENT EXPENDITURE","INJECTIONS — EXPORTS","LEAKAGES — TAXATION","LEAKAGES — IMPORTS"],"perOptionSteps":[8,3,3,3]} },
+    { id: "r-1", kind: "anyN", verbatim: "Each item placed", marks: 17, contextNote: "All four items: the first correct placement 8 marks, the other three 3 each.", group: {"claimMax":4,"perOption":8,"options":["INJECTIONS — INVESTMENT EXPENDITURE","INJECTIONS — EXPORTS","LEAKAGES — TAXATION","LEAKAGES — IMPORTS"],"perOptionSteps":[8,3,3,3]} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -16856,7 +16854,7 @@ export const CARDS: SecCard[] = [
     questionText: "What do the letters USC stand for?",
     tariffModel: {"kind":"fixed","notation":"8 (4 + 2 + 2)","answer":null,"ofParts":null,"perPart":null}, totalMarks: 8,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Universal Social Charge", marks: 8, contextNote: "8 marks (4 + 2 + 2).", openList: true },
+    { id: "r-1", kind: "point", verbatim: "Universal Social Charge", marks: 8, contextNote: "8 marks (4 + 2 + 2)." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -17125,8 +17123,8 @@ export const CARDS: SecCard[] = [
     questionText: "Draw and label the demand curve for sandwiches.",
     tariffModel: {"kind":"fixed","notation":"10 + 1","answer":null,"ofParts":null,"perPart":null}, totalMarks: 11,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "D/C: 5 points at 2 marks each = 10 marks", marks: 10, contextNote: "10 marks. The completed graph is in the figure.", openList: true },
-    { id: "r-label-dc", kind: "point", verbatim: "D/C", marks: 1, contextNote: "The demand curve’s label, 1 mark (the scheme’s summary prints 11 (5 @ 2) + 1).", openList: true },
+    { id: "r-1", kind: "point", verbatim: "D/C: 5 points at 2 marks each = 10 marks", marks: 10, contextNote: "10 marks. The completed graph is in the figure." },
+    { id: "r-label-dc", kind: "point", verbatim: "D/C", marks: 1, contextNote: "The demand curve’s label, 1 mark (the scheme’s summary prints 11 (5 @ 2) + 1)." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -17167,8 +17165,8 @@ export const CARDS: SecCard[] = [
     questionText: "Draw and label the supply curve for sandwiches.",
     tariffModel: {"kind":"fixed","notation":"10 + 1","answer":null,"ofParts":null,"perPart":null}, totalMarks: 11,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "S/C: 5 points at 2 marks each = 10 marks", marks: 10, contextNote: "10 marks. The completed graph is in the figure.", openList: true },
-    { id: "r-label-sc", kind: "point", verbatim: "S/C", marks: 1, contextNote: "The supply curve’s label, 1 mark (the scheme’s summary prints 11 (5 @ 2) + 1).", openList: true },
+    { id: "r-1", kind: "point", verbatim: "S/C: 5 points at 2 marks each = 10 marks", marks: 10, contextNote: "10 marks. The completed graph is in the figure." },
+    { id: "r-label-sc", kind: "point", verbatim: "S/C", marks: 1, contextNote: "The supply curve’s label, 1 mark (the scheme’s summary prints 11 (5 @ 2) + 1)." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -17210,8 +17208,8 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed","notation":"6 + 1 + 1","answer":null,"ofParts":null,"perPart":null}, totalMarks: 8,
     rows: [
     { id: "r-1", kind: "point", verbatim: "P1 and Q1 : 2 x 3 marks each = 6 marks", marks: 6, contextNote: "6 marks. The completed graph is in the figure.", openList: true },
-    { id: "r-label-p", kind: "point", verbatim: "P", marks: 1, contextNote: "The price axis label, 1 mark (the scheme’s summary prints 6 (3 + 3) + 1 + 1).", openList: true },
-    { id: "r-label-q", kind: "point", verbatim: "Q", marks: 1, contextNote: "The quantity axis label, 1 mark.", openList: true },
+    { id: "r-label-p", kind: "point", verbatim: "P", marks: 1, contextNote: "The price axis label, 1 mark (the scheme’s summary prints 6 (3 + 3) + 1 + 1)." },
+    { id: "r-label-q", kind: "point", verbatim: "Q", marks: 1, contextNote: "The quantity axis label, 1 mark." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -17958,8 +17956,7 @@ export const CARDS: SecCard[] = [
     questionText: "Outline one economic argument in favour of and one economic argument against any two of the following government measures announced in Budget 2019: • Increase in social welfare payments of €5 per week • Increase of 50c in the price of a packet of 20 cigarettes • Introduction of 2 extra weeks paid parental leave to every parent of a child under one year of age.",
     tariffModel: {"kind":"fixed","notation":"4 @ 6 (3 + 3)","answer":null,"ofParts":null,"perPart":null}, totalMarks: 24,
     rows: [
-    { id: "r-favour", kind: "anyN", verbatim: "An argument in favour — one for each of your two measures", marks: 12, contextNote: "One argument in favour of each measure you choose, 6 marks each (3 + 3). Each option names its measure.", openList: true, group: {"claimMax":2,"perOption":6,"options":["Increase in social welfare payments of €5 per week — Better standard of living More income is provided to the poorer sector so a better standard of living can be achieved. It may also compensate for the increase in the cost of living.","Increase in social welfare payments of €5 per week — Fairer distribution of Income The extra payment helps reduce the gap between rich and poor leading to a fairer distribution of income. May help reward those pensioners who contributed to the growth of the economy during their working lives.","Increase of 50c in the price of a packet of 20 cigarettes — Government revenue This increase will raise tax revenues for the government.","Increase of 50c in the price of a packet of 20 cigarettes — Reduce consumption / personal health Consumption of tobacco products may fall and health of consumers will improve. It may discourage younger people from smoking.","Increase of 50c in the price of a packet of 20 cigarettes — Social benefit A healthier society may lead to less absenteeism and more productivity.","Increase of 50c in the price of a packet of 20 cigarettes — Reduced healthcare costs As less people become ill there will be less demand for health services leading to lower health care costs.","Increase of 50c in the price of a packet of 20 cigarettes — Opportunity cost The money saved on healthcare can be put to some other use by the government.","Introduction of 2 extra weeks paid parental leave to every parent of a child under one year of age. — Some cost savings Reduced childcare costs / more disposable income.","Introduction of 2 extra weeks paid parental leave to every parent of a child under one year of age. — Social benefit Workers may be more contented and happier at work with more time at home and this may benefit employers and society at large.","Introduction of 2 extra weeks paid parental leave to every parent of a child under one year of age. — Increase in population May encourage an increase in the birth rate which will lead to a more productive age group paying tax in the future to finance pensions."]} },
-    { id: "r-against", kind: "anyN", verbatim: "An argument against — one for each of your two measures", marks: 12, contextNote: "One argument against each of the same two measures, 6 marks each (3 + 3).", openList: true, group: {"claimMax":2,"perOption":6,"options":["Increase in social welfare payments of €5 per week — Increased Government expenditure / borrowing The government will spend more and so may require more borrowing to fund expenditure.","Increase in social welfare payments of €5 per week — Opportunity cost The money could be put to some alternative use e.g. to fund youth employment initiatives, education and training initiatives.","Increase in social welfare payments of €5 per week — Possibility of increased taxation With the increase in government expenditure the government may have to increase direct / indirect taxes to fund this increase.","Increase in social welfare payments of €5 per week — Disincentive to work An increase in social welfare payments may discourage people from entering the workforce.","Increase of 50c in the price of a packet of 20 cigarettes — Standard of living Disposable incomes will fall for smokers and this will lead to a lower standard of living.","Increase of 50c in the price of a packet of 20 cigarettes — Inflation Price of tobacco related products rise and this is included in the Consumer Price Index so the rate of inflation increases.","Increase of 50c in the price of a packet of 20 cigarettes — Inequitable / regressive Could be considered unfair as it applies to smokers.","Increase of 50c in the price of a packet of 20 cigarettes — Smuggling/black (shadow) economy may increase As cigarettes become more expensive more consumers may switch to smuggled cigarettes.","Increase of 50c in the price of a packet of 20 cigarettes — Tax revenue If consumption falls and/or smuggling increases then the tax revenue collected by the government may fall.","Introduction of 2 extra weeks paid parental leave to every parent of a child under one year of age. — Increased government expenditure Its provision must be paid for out of general taxation revenue and so taxes could increase.","Introduction of 2 extra weeks paid parental leave to every parent of a child under one year of age. — Opportunity cost The money used on parental leave could have been put to some other use by the government.","Introduction of 2 extra weeks paid parental leave to every parent of a child under one year of age. — Labour shortages Difficulty for employer in filling the temporary vacancies that arise."]} },
+    { id: "r-pairs", kind: "anyN", verbatim: "For / Against", marks: 24, contextNote: "One argument in favour of each measure you choose, 6 marks each (3 + 3). Each option names its measure.\nOne argument against each of the same two measures, 6 marks each (3 + 3).", group: {"perOption":6,"claimMax":4,"subsetLimit":2,"options":["For\nIncrease in social welfare payments of €5 per week — Better standard of living More income is provided to the poorer sector so a better standard of living can be achieved. It may also compensate for the increase in the cost of living.\nIncrease in social welfare payments of €5 per week — Fairer distribution of Income The extra payment helps reduce the gap between rich and poor leading to a fairer distribution of income. May help reward those pensioners who contributed to the growth of the economy during their working lives.","Against\nIncrease in social welfare payments of €5 per week — Increased Government expenditure / borrowing The government will spend more and so may require more borrowing to fund expenditure.\nIncrease in social welfare payments of €5 per week — Opportunity cost The money could be put to some alternative use e.g. to fund youth employment initiatives, education and training initiatives.\nIncrease in social welfare payments of €5 per week — Possibility of increased taxation With the increase in government expenditure the government may have to increase direct / indirect taxes to fund this increase.\nIncrease in social welfare payments of €5 per week — Disincentive to work An increase in social welfare payments may discourage people from entering the workforce.","For\nIncrease of 50c in the price of a packet of 20 cigarettes — Government revenue This increase will raise tax revenues for the government.\nIncrease of 50c in the price of a packet of 20 cigarettes — Reduce consumption / personal health Consumption of tobacco products may fall and health of consumers will improve. It may discourage younger people from smoking.\nIncrease of 50c in the price of a packet of 20 cigarettes — Social benefit A healthier society may lead to less absenteeism and more productivity.\nIncrease of 50c in the price of a packet of 20 cigarettes — Reduced healthcare costs As less people become ill there will be less demand for health services leading to lower health care costs.\nIncrease of 50c in the price of a packet of 20 cigarettes — Opportunity cost The money saved on healthcare can be put to some other use by the government.","Against\nIncrease of 50c in the price of a packet of 20 cigarettes — Standard of living Disposable incomes will fall for smokers and this will lead to a lower standard of living.\nIncrease of 50c in the price of a packet of 20 cigarettes — Inflation Price of tobacco related products rise and this is included in the Consumer Price Index so the rate of inflation increases.\nIncrease of 50c in the price of a packet of 20 cigarettes — Inequitable / regressive Could be considered unfair as it applies to smokers.\nIncrease of 50c in the price of a packet of 20 cigarettes — Smuggling/black (shadow) economy may increase As cigarettes become more expensive more consumers may switch to smuggled cigarettes.\nIncrease of 50c in the price of a packet of 20 cigarettes — Tax revenue If consumption falls and/or smuggling increases then the tax revenue collected by the government may fall.","For\nIntroduction of 2 extra weeks paid parental leave to every parent of a child under one year of age. — Some cost savings Reduced childcare costs / more disposable income.\nIntroduction of 2 extra weeks paid parental leave to every parent of a child under one year of age. — Social benefit Workers may be more contented and happier at work with more time at home and this may benefit employers and society at large.\nIntroduction of 2 extra weeks paid parental leave to every parent of a child under one year of age. — Increase in population May encourage an increase in the birth rate which will lead to a more productive age group paying tax in the future to finance pensions.","Against\nIntroduction of 2 extra weeks paid parental leave to every parent of a child under one year of age. — Increased government expenditure Its provision must be paid for out of general taxation revenue and so taxes could increase.\nIntroduction of 2 extra weeks paid parental leave to every parent of a child under one year of age. — Opportunity cost The money used on parental leave could have been put to some other use by the government.\nIntroduction of 2 extra weeks paid parental leave to every parent of a child under one year of age. — Labour shortages Difficulty for employer in filling the temporary vacancies that arise."],"subsets":[{"label":"Increase in social welfare payments of €5 per week","options":[0,1],"claimMax":2},{"label":"Increase of 50c in the price of a packet of 20 cigarettes","options":[2,3],"claimMax":2},{"label":"Introduction of 2 extra weeks paid parental leave to every parent of a child under one year of age.","options":[4,5],"claimMax":2}]} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -17983,7 +17980,7 @@ export const CARDS: SecCard[] = [
     questionText: "What do the letters CSO stand for?",
     tariffModel: {"kind":"fixed","notation":"9 (3 x 3)","answer":null,"ofParts":null,"perPart":null}, totalMarks: 9,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Central Statistics Office", marks: 9, contextNote: "9 marks: 3 for each word.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "Central Statistics Office", marks: 9, contextNote: "9 marks: 3 for each word." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -18161,7 +18158,7 @@ export const CARDS: SecCard[] = [
     questionText: "Assume that MPS is 0.1 and MPM is 0.4. Calculate, using the above formula, the size of the multiplier. Show your workings.",
     tariffModel: {"kind":"fixed","notation":"8","answer":null,"ofParts":null,"perPart":null}, totalMarks: 8,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "2", marks: 8, contextNote: "The multiplier, 8 marks. The scheme sets the working as a fraction; the figure shows it as printed.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "2", marks: 8, contextNote: "The multiplier, 8 marks. The scheme sets the working as a fraction; the figure shows it as printed." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -18378,7 +18375,7 @@ export const CARDS: SecCard[] = [
     questionText: "The estimated government expenditure for all departments is €89.6 billion. Calculate the estimated expenditure on Education as a percentage of total government expenditure for 2021. Show your workings.",
     tariffModel: {"kind":"fixed","notation":"3 @ 4","answer":null,"ofParts":null,"perPart":null}, totalMarks: 12,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "8.9/ 89.6 x 100 = 9.93%", marks: 12, contextNote: "Three steps at 4 marks: Education’s €8.9bn, read off its bar, over the €89.6bn total, times 100, gives 9.93%.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "8.9/ 89.6 x 100 = 9.93%", marks: 12, contextNote: "Three steps at 4 marks: Education’s €8.9bn, read off its bar, over the €89.6bn total, times 100, gives 9.93%." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -18523,7 +18520,7 @@ export const CARDS: SecCard[] = [
     questionText: "Complete the blank spaces below and answer the question that follows. Show your workings. Based on the table above: At what point does the point of diminishing marginal utility set in?",
     tariffModel: {"kind":"fixed","notation":"6 @ 2, 1 @ 3","answer":null,"ofParts":null,"perPart":null}, totalMarks: 15,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "38 – 25 = 13 47 – 38 = 9", marks: 12, contextNote: "The two marginal utilities, 13 and 9, with workings, 6 @ 2: each is one total utility less the one before it.", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "38 – 25 = 13 47 – 38 = 9", marks: 12, contextNote: "The two marginal utilities, 13 and 9, with workings, 6 @ 2: each is one total utility less the one before it.", permittedMarks: [0,2,4,6,8,10,12] },
     { id: "r-2", kind: "point", verbatim: "After 2nd is consumed or before 3rd is consumed.", marks: 3, contextNote: "The point, 1 @ 3: marginal utility first falls after the second bag (15 down to 13), while total utility is still rising. The completed table is shown in the figure.", openList: true },
     ],
     sourceMaterial: {
@@ -18645,7 +18642,7 @@ export const CARDS: SecCard[] = [
     questionText: "Using the following figures, calculate the expected budgetary position for Ireland in 2022. Indicate if it is a surplus or a deficit. Total income: €87.5 billion Total expenditure: €86.1 billion",
     tariffModel: {"kind":"fixed","notation":"5 @ 3","answer":null,"ofParts":null,"perPart":null}, totalMarks: 15,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Total Income (€87.5 bn) - Total Expenditure (€86.1 bn) = €1.4bn. Surplus", marks: 15, contextNote: "Income less expenditure, €1.4bn, and the verdict SURPLUS: 5 @ 3.", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "Total Income (€87.5 bn) - Total Expenditure (€86.1 bn) = €1.4bn. Surplus", marks: 15, contextNote: "Income less expenditure, €1.4bn, and the verdict SURPLUS: 5 @ 3.", permittedMarks: [0,3,6,9,12,15] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -18710,9 +18707,9 @@ export const CARDS: SecCard[] = [
     questionText: "Name the 3 pillars of sustainability.",
     tariffModel: {"kind":"questionTotal","notation":"1 @ 9, 2 @ 3","answer":null,"ofParts":null,"perPart":null}, totalMarks: 15,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "1. Social", marks: null, contextNote: "The social pillar.", openList: true },
-    { id: "r-2", kind: "point", verbatim: "2. Economic", marks: null, contextNote: "The economic pillar.", openList: true },
-    { id: "r-3", kind: "point", verbatim: "3. Environmental", marks: null, contextNote: "The environmental pillar. The scheme prices the three as 1 @ 9 and 2 @ 3, the first correct answer 9 and the other two 3 each.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "1. Social", marks: null, contextNote: "The social pillar." },
+    { id: "r-2", kind: "point", verbatim: "2. Economic", marks: null, contextNote: "The economic pillar." },
+    { id: "r-3", kind: "point", verbatim: "3. Environmental", marks: null, contextNote: "The environmental pillar. The scheme prices the three as 1 @ 9 and 2 @ 3, the first correct answer 9 and the other two 3 each." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -18808,10 +18805,10 @@ export const CARDS: SecCard[] = [
     questionText: "Using the data provided in the tables above calculate the difference between Ireland’s ranking on the HDI index from 2019 to 2020. Indicate if Ireland’s position has improved.",
     tariffModel: {"kind":"fixed","notation":"4 @ 3","answer":null,"ofParts":null,"perPart":null}, totalMarks: 12,
     rows: [
-    { id: "r-rank", kind: "point", verbatim: "+ 1", marks: 3, contextNote: "The rank, 3 to 2: up one place.", openList: true },
+    { id: "r-rank", kind: "point", verbatim: "+ 1", marks: 3, contextNote: "The rank, 3 to 2: up one place." },
     { id: "r-life", kind: "point", verbatim: "+ 0.2 Years", marks: 3, contextNote: "Life expectancy at birth, 82.1 to 82.3.", openList: true },
-    { id: "r-schooling", kind: "point", verbatim: "+ 0.2", marks: 3, contextNote: "Mean years of schooling, 12.5 to 12.7.", openList: true },
-    { id: "r-improved", kind: "point", verbatim: "Yes", marks: 3, contextNote: "A smaller rank number is a higher place, so the position improved.", openList: true },
+    { id: "r-schooling", kind: "point", verbatim: "+ 0.2", marks: 3, contextNote: "Mean years of schooling, 12.5 to 12.7." },
+    { id: "r-improved", kind: "point", verbatim: "Yes", marks: 3, contextNote: "A smaller rank number is a higher place, so the position improved." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -18841,7 +18838,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Economics 2021 Ordinary Level — © State Examinations Commission.",
     id: "econ-2021-ol-q11-a-ii", topicId: "economics-4-0", conceptId: "what-improved-irelands-hdi",
     section: "B", questionRef: "2021 OL Q11(a)(ii)",
-    stem: "The data below is extracted from the Human Development Index (HDI) in 2019 and 2020.",
+    stem: "The data below is extracted from the Human Development Index (HDI) in 2019 and 2020.\n(i) Using the data provided in the tables above calculate the difference between Ireland’s ranking on the HDI index from 2019 to 2020. Indicate if Ireland’s position has improved.",
     questionText: "Given your answers in (i) above explain what might have caused this change in Ireland’s position on the HDI.",
     tariffModel: {"kind":"bestNofParts","notation":"1 @ 8","answer":1,"ofParts":2,"perPart":8}, totalMarks: 8,
     rows: [
@@ -18975,7 +18972,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Economics 2021 Ordinary Level — © State Examinations Commission.",
     id: "econ-2021-ol-q11-c-i", topicId: "economics-3-5", conceptId: "what-economic-growth-is",
     section: "B", questionRef: "2021 OL Q11(c)(i)",
-    stem: "Foreign Direct Investment (FDI) has been a key contributor to Ireland’s economic growth.",
+    stem: "Foreign Direct Investment (FDI) has been a key contributor to Ireland’s economic growth.\nAdapted from www.enterprise/gov.ie",
     questionText: "Explain the term economic growth.",
     tariffModel: {"kind":"fixed","notation":"10","answer":null,"ofParts":null,"perPart":null}, totalMarks: 10,
     rows: [
@@ -19031,8 +19028,8 @@ export const CARDS: SecCard[] = [
     questionText: "Write out in full what each of the four labels represent.",
     tariffModel: {"kind":"fixed","notation":"4 @ 5","answer":null,"ofParts":null,"perPart":null}, totalMarks: 20,
     rows: [
-    { id: "r-mc", kind: "point", verbatim: "MC Marginal Cost", marks: 5, contextNote: "MC, the rising curve through B.", openList: true },
-    { id: "r-ac", kind: "point", verbatim: "AC Average Cost", marks: 5, contextNote: "AC, the U-shaped curve whose lowest point is B.", openList: true },
+    { id: "r-mc", kind: "point", verbatim: "MC Marginal Cost", marks: 5, contextNote: "MC, the rising curve through B." },
+    { id: "r-ac", kind: "point", verbatim: "AC Average Cost", marks: 5, contextNote: "AC, the U-shaped curve whose lowest point is B." },
     { id: "r-ar", kind: "point", verbatim: "AR Average Revenue", marks: 5, contextNote: "AR, on the horizontal line D = AR = MR.", openList: true },
     { id: "r-mr", kind: "point", verbatim: "MR Marginal Revenue", marks: 5, contextNote: "MR, the same horizontal line: for a price taker demand, average revenue and marginal revenue coincide.", openList: true },
     ],
@@ -19070,7 +19067,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r-1", kind: "point", verbatim: "The price the firm will charge for its output (use label P1)", marks: 4, contextNote: "P1, 4 marks: on the price axis level with B, where the horizontal D = AR = MR line starts.", openList: true },
     { id: "r-2", kind: "point", verbatim: "The output the firm will produce in equilibrium (use label Q1)", marks: 4, contextNote: "Q1, 4 marks: straight down from B on the quantity axis.", openList: true },
-    { id: "r-3", kind: "point", verbatim: "The average cost of producing this output (use point C1)", marks: 2, contextNote: "C1, 2 marks: in long-run equilibrium average cost equals price, so the scheme labels the axis P1/C1. It prints 2 @ 4 and 1 @ 2 beside P1/Q1/C1; the completed diagram is shown in the figure.", openList: true },
+    { id: "r-3", kind: "point", verbatim: "The average cost of producing this output (use point C1)", marks: 2, contextNote: "C1, 2 marks: in long-run equilibrium average cost equals price, so the scheme labels the axis P1/C1. It prints 2 @ 4 and 1 @ 2 beside P1/Q1/C1; the completed diagram is shown in the figure." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -19352,7 +19349,7 @@ export const CARDS: SecCard[] = [
     questionText: "State the term used to describe when the price of goods and services are falling in a country.",
     tariffModel: {"kind":"fixed","notation":"5","answer":null,"ofParts":null,"perPart":null}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Deflation.", marks: 5, contextNote: "The term, 5 marks.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "Deflation.", marks: 5, contextNote: "The term, 5 marks." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -19378,8 +19375,8 @@ export const CARDS: SecCard[] = [
     questionText: "What was the percentage change in inflation in October 2020? Identify the change in the annual percentage change in inflation between August and September 2020? During what months was there an increase in the annual percentage change in inflation?",
     tariffModel: {"kind":"fixed","notation":"3 @ 6","answer":null,"ofParts":null,"perPart":null}, totalMarks: 18,
     rows: [
-    { id: "r-october", kind: "point", verbatim: "-1.5%", marks: 6, contextNote: "October 2020: −1.5%, the lowest point on the line.", openList: true },
-    { id: "r-aug-sep", kind: "point", verbatim: "-0.2%", marks: 6, contextNote: "August to September: from −1 to −1.2, a change of −0.2.", openList: true },
+    { id: "r-october", kind: "point", verbatim: "-1.5%", marks: 6, contextNote: "October 2020: −1.5%, the lowest point on the line." },
+    { id: "r-aug-sep", kind: "point", verbatim: "-0.2%", marks: 6, contextNote: "August to September: from −1 to −1.2, a change of −0.2." },
     { id: "r-increase", kind: "point", verbatim: "October to November November to December", marks: 6, contextNote: "Where the line rises, from −1.5 to −1.1 and then to −1, though every figure is still below zero.", openList: true },
     ],
     sourceMaterial: {
@@ -19681,7 +19678,7 @@ export const CARDS: SecCard[] = [
     questionText: "Does the law of supply apply to hand sanitiser in 2021? Explain your answer.",
     tariffModel: {"kind":"questionTotal","notation":"7","answer":null,"ofParts":null,"perPart":null}, totalMarks: 7,
     rows: [
-    { id: "r-answer", kind: "point", verbatim: "Yes.", marks: null, contextNote: "YES.", openList: true },
+    { id: "r-answer", kind: "point", verbatim: "Yes.", marks: null, contextNote: "YES." },
     { id: "r-explanation", kind: "point", verbatim: "The Law of Supply states that as prices rise the quantity supplied will rise and as prices falls the quantity supplied will fall. This was the case in 2021 as the price consumers were willing to pay increased supply increased (Many new producers entered the market and supply increased).", marks: null, contextNote: "Explain: as the price consumers were willing to pay rose, supply rose. The scheme gives one 7 for the answer and its explanation, with no published split.", openList: true },
     ],
     sourceMaterial: {
@@ -20008,8 +20005,8 @@ export const CARDS: SecCard[] = [
     questionText: "Using the information above, complete the table below. State the year with the highest rate of economic growth: State the year with the lowest rate of economic growth:",
     tariffModel: {"kind":"questionTotal","notation":"9","answer":null,"ofParts":null,"perPart":null}, totalMarks: 9,
     rows: [
-    { id: "r-highest", kind: "point", verbatim: "2022", marks: null, contextNote: "Highest: 2022, at 7.1%.", openList: true },
-    { id: "r-lowest", kind: "point", verbatim: "2020", marks: null, contextNote: "Lowest: 2020, at −4.9%, a fall in output. The scheme prices the two together as 6 + 3, the first correct answer 6 and the second 3.", openList: true },
+    { id: "r-highest", kind: "point", verbatim: "2022", marks: null, contextNote: "Highest: 2022, at 7.1%." },
+    { id: "r-lowest", kind: "point", verbatim: "2020", marks: null, contextNote: "Lowest: 2020, at −4.9%, a fall in output. The scheme prices the two together as 6 + 3, the first correct answer 6 and the second 3." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -20096,10 +20093,10 @@ export const CARDS: SecCard[] = [
     id: "econ-2022-ol-sa-q2-i", topicId: "economics-0-0", conceptId: "what-the-cso-is",
     section: "A", questionRef: "2022 OL Section A Q2(i)",
     stem: "In April 2022 the CSO conducted a census which is an official count of Ireland’s population.",
-    questionText: "What do the initials CSO stand for? (POS in the Irish paper)",
+    questionText: "What do the initials CSO stand for?",
     tariffModel: {"kind":"fixed","notation":"9","answer":null,"ofParts":null,"perPart":null}, totalMarks: 9,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Central Statistics Office", marks: 9, contextNote: "Write the name out in full, 9 marks.\n\nIrish paper: POS stands for Príomhoifig Staidrimh (the Central Statistics Office).", openList: true },
+    { id: "r-1", kind: "point", verbatim: "Central Statistics Office", marks: 9, contextNote: "Write the name out in full, 9 marks.\n\nIrish paper: POS stands for Príomhoifig Staidrimh (the Central Statistics Office)." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -20341,8 +20338,8 @@ export const CARDS: SecCard[] = [
     questionText: "Identify the two months when the number of people unemployed was at its highest.",
     tariffModel: {"kind":"questionTotal","notation":"9","answer":null,"ofParts":null,"perPart":null}, totalMarks: 9,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Month 1: March (2021)", marks: null, contextNote: "March 2021, the top of the curve.", openList: true },
-    { id: "r-2", kind: "point", verbatim: "Month 2: April (2021)", marks: null, contextNote: "April 2021. The scheme prices the two together as 6 + 3, the first correct answer 6 and the second 3.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "Month 1: March (2021)", marks: null, contextNote: "March 2021, the top of the curve." },
+    { id: "r-2", kind: "point", verbatim: "Month 2: April (2021)", marks: null, contextNote: "April 2021. The scheme prices the two together as 6 + 3, the first correct answer 6 and the second 3." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -20524,7 +20521,7 @@ export const CARDS: SecCard[] = [
     questionText: "The total cost of operating the bakery for the week. Show your workings.",
     tariffModel: {"kind":"fixed","notation":"5 x 2","answer":null,"ofParts":null,"perPart":null}, totalMarks: 10,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "€1,000 + €1,500 + €300 + €750 = €3,550", marks: 10, contextNote: "Add every cost in the table, fixed and variable: €3,550. Five steps at 2 marks; deduct 1 if the € is omitted.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "€1,000 + €1,500 + €300 + €750 = €3,550", marks: 10, contextNote: "Add every cost in the table, fixed and variable: €3,550. Five steps at 2 marks; deduct 1 if the € is omitted." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -20569,7 +20566,7 @@ export const CARDS: SecCard[] = [
     questionText: "The net profit the bakery earned in the week. Show your workings.",
     tariffModel: {"kind":"fixed","notation":"2 + 2 + 1","answer":null,"ofParts":null,"perPart":null}, totalMarks: 5,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Total revenue – Total Costs = Net Profit", marks: 5, contextNote: "Net profit = €5,000 − €3,550 = €1,450, the total cost carried from (i). The scheme awards 2 + 2 + 1 and deducts 1 if the € is omitted; the official working is shown in the figure.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "Total revenue – Total Costs = Net Profit", marks: 5, contextNote: "Net profit = €5,000 − €3,550 = €1,450, the total cost carried from (i). The scheme awards 2 + 2 + 1 and deducts 1 if the € is omitted; the official working is shown in the figure." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -20661,7 +20658,7 @@ export const CARDS: SecCard[] = [
     questionText: "Using the formula above, complete the workings to calculate the Price Elasticity of Demand (PED) for these iPads.",
     tariffModel: {"kind":"fixed","notation":"13","answer":null,"ofParts":null,"perPart":null}, totalMarks: 13,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "- 1", marks: 13, contextNote: "PED = (ΔQ ÷ ΔP) × ((P1 + P2) ÷ (Q1 + Q2)) = (15,000 ÷ −250) × (1,250 ÷ 75,000) = −1. Keep the minus sign. The calculation is worth 13 marks; the official working is shown in the figure.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "- 1", marks: 13, contextNote: "PED = (ΔQ ÷ ΔP) × ((P1 + P2) ÷ (Q1 + Q2)) = (15,000 ÷ −250) × (1,250 ÷ 75,000) = −1. Keep the minus sign. The calculation is worth 13 marks; the official working is shown in the figure." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -20941,9 +20938,9 @@ export const CARDS: SecCard[] = [
     questionText: "Write out in full what each of the three numbered items (1-3) in the diagram below represent. (Do not use the abbreviations)",
     tariffModel: {"kind":"fixed","notation":"3 x 7","answer":null,"ofParts":null,"perPart":null}, totalMarks: 21,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Price", marks: 7, contextNote: "Item 1, the vertical axis, 7 marks.\n\nIrish paper labels: 1 Praghas (price); 2 Costas Imeallach / Imeall chostas (marginal cost); 3 Ioncam imeallach (marginal revenue). MCh and MI on its diagram mean average cost and average revenue.", openList: true },
-    { id: "r-2", kind: "point", verbatim: "Marginal Cost", marks: 7, contextNote: "Item 2, the steeper U-shaped curve through G, 7 marks.", openList: true },
-    { id: "r-3", kind: "point", verbatim: "Marginal Revenue", marks: 7, contextNote: "Item 3, the steeper downward-sloping line, 7 marks. AC and AR are printed; write each item in full.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "Price", marks: 7, contextNote: "Item 1, the vertical axis, 7 marks.\n\nIrish paper labels: 1 Praghas (price); 2 Costas Imeallach / Imeall chostas (marginal cost); 3 Ioncam imeallach (marginal revenue). MCh and MI on its diagram mean average cost and average revenue." },
+    { id: "r-2", kind: "point", verbatim: "Marginal Cost", marks: 7, contextNote: "Item 2, the steeper U-shaped curve through G, 7 marks." },
+    { id: "r-3", kind: "point", verbatim: "Marginal Revenue", marks: 7, contextNote: "Item 3, the steeper downward-sloping line, 7 marks. AC and AR are printed; write each item in full." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -20996,12 +20993,12 @@ export const CARDS: SecCard[] = [
     id: "econ-2022-ol-q11-b-ii", topicId: "economics-2-0", conceptId: "marking-output-price-and-average-cost-on-a-monopoly-diagram",
     section: "B", questionRef: "2022 OL Q11(b)(ii)",
     stem: "If Netflix were to buy out (take over) all the other streaming services in the US it would form a monopoly market structure. The diagram below shows a firm operating under conditions of monopoly.",
-    questionText: "Equilibrium occurs at the point G on the diagram above. Clearly show and label on the above diagram: • The output the firm will produce in equilibrium (use label Q1) • The price the firm will charge for its output (use label P1) • The average cost of producing this output (use point C1) On the Irish paper use C₁ for output and Co₁ for average cost; the price label is P₁.",
+    questionText: "Equilibrium occurs at the point G on the diagram above. Clearly show and label on the above diagram: • The output the firm will produce in equilibrium (use label Q1) • The price the firm will charge for its output (use label P1) • The average cost of producing this output (use point C1)",
     tariffModel: {"kind":"fixed","notation":"4 + 4 + 1","answer":null,"ofParts":null,"perPart":null}, totalMarks: 9,
     rows: [
-    { id: "r-q1", kind: "point", verbatim: "The output the firm will produce in equilibrium (use label Q1)", marks: 4, contextNote: "Q1, 4 marks: drop straight down from G, where MC cuts MR, to the quantity axis.\n\nIrish paper: output is C₁, price is P₁ and average cost is Co₁. The solution image uses the English Q₁/P₁/C₁ labels. Use the same three positions, following the labels printed on your question; the Irish scheme repeats the English labels and mistakenly calls both output and cost C₁ in its prose.", openList: true },
-    { id: "r-p1", kind: "point", verbatim: "The price the firm will charge for its output (use label P1)", marks: 4, contextNote: "P1, 4 marks: go up from Q1 to the AR curve and across to the price axis; the price is read off AR, not off G.", openList: true },
-    { id: "r-c1", kind: "point", verbatim: "The average cost of producing this output (use point C1)", marks: 1, contextNote: "C1, 1 mark: average cost read off AC above the same Q1, below P1. The official diagram is shown in the figure.", openList: true },
+    { id: "r-q1", kind: "point", verbatim: "The output the firm will produce in equilibrium (use label Q1)", marks: 4, contextNote: "Q1, 4 marks: drop straight down from G, where MC cuts MR, to the quantity axis.\n\nIrish paper: output is C₁, price is P₁ and average cost is Co₁. The solution image uses the English Q₁/P₁/C₁ labels. Use the same three positions, following the labels printed on your question; the Irish scheme repeats the English labels and mistakenly calls both output and cost C₁ in its prose." },
+    { id: "r-p1", kind: "point", verbatim: "The price the firm will charge for its output (use label P1)", marks: 4, contextNote: "P1, 4 marks: go up from Q1 to the AR curve and across to the price axis; the price is read off AR, not off G." },
+    { id: "r-c1", kind: "point", verbatim: "The average cost of producing this output (use point C1)", marks: 1, contextNote: "C1, 1 mark: average cost read off AC above the same Q1, below P1. The official diagram is shown in the figure." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -21180,10 +21177,10 @@ export const CARDS: SecCard[] = [
     id: "econ-2022-ol-q12-a-i", topicId: "economics-1-0", conceptId: "plotting-demand-supply-and-market-equilibrium",
     section: "B", questionRef: "2022 OL Q12(a)(i)–(iii)",
     stem: "The information below represents the market demand and supply schedules for reusable coffee cups.",
-    questionText: "Using the above information and on one diagram on the graph below (the horizontal and vertical axes have been completed for your benefit): (a) (i) Draw and label the market demand curve for reusable coffee cups. (ii) Draw and label the market supply curve for reusable coffee cups. (iii) Show on your diagram: • The market equilibrium price for reusable coffee cups (use P1) • The market equilibrium quantity for reusable coffee cups (use Q1). On the Irish paper use C₁ for quantity; the price label is P₁.",
+    questionText: "Using the above information and on one diagram on the graph below (the horizontal and vertical axes have been completed for your benefit): (a) (i) Draw and label the market demand curve for reusable coffee cups. (ii) Draw and label the market supply curve for reusable coffee cups. (iii) Show on your diagram: • The market equilibrium price for reusable coffee cups (use P1) • The market equilibrium quantity for reusable coffee cups (use Q1).",
     tariffModel: {"kind":"fixed","notation":"28 (14 x 2)","answer":null,"ofParts":null,"perPart":null}, totalMarks: 28,
     rows: [
-    { id: "r-diagram", kind: "point", verbatim: "Demand and Supply Curves Reusable Coffee Cups", marks: 28, contextNote: "The diagram, 28 marks (14 x 2): plot demand falling from 10,000 cups at €9 to 50,000 at €5 and supply rising from 10,000 at €5 to 50,000 at €9, label them D and S, and mark P1 = €7 and Q1 = 30,000 where they cross (the horizontal axis is in thousands). The official graph is shown in the figure.\n\nIrish paper: demand is É, supply is S, equilibrium price is P₁ (€7) and quantity is C₁ (30,000). The Irish scheme graph mislabels the price guide C₁ and quantity Q₁; follow the question paper’s P₁/C₁ labels. The English solution uses D and Q₁.", openList: true },
+    { id: "r-diagram", kind: "criterion", verbatim: "Demand and Supply Curves Reusable Coffee Cups", marks: 28, contextNote: "The diagram, 28 marks (14 x 2): plot demand falling from 10,000 cups at €9 to 50,000 at €5 and supply rising from 10,000 at €5 to 50,000 at €9, label them D and S, and mark P1 = €7 and Q1 = 30,000 where they cross (the horizontal axis is in thousands). The official graph is shown in the figure.\n\nIrish paper: demand is É, supply is S, equilibrium price is P₁ (€7) and quantity is C₁ (30,000). The Irish scheme graph mislabels the price guide C₁ and quantity Q₁; follow the question paper’s P₁/C₁ labels. The English solution uses D and Q₁.", permittedMarks: [0,2,4,6,8,10,12,14,16,18,20,22,24,26,28] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -21286,7 +21283,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Economics 2022 Ordinary Level — © State Examinations Commission.",
     id: "econ-2022-ol-q12-b-ii", topicId: "economics-1-1", conceptId: "showing-a-demand-shift-after-a-celebrity-endorsement",
     section: "B", questionRef: "2022 OL Q12(b)(ii)",
-    stem: "The diagram below shows the demand and supply curves for Gym + Coffee clothing.",
+    stem: "The diagram below shows the demand and supply curves for Gym + Coffee clothing.\n(i) If a celebrity was featured on a social media platform (TikTok) wearing Gym + Coffee clothing how might this effect the demand for Gym + Coffee clothing?",
     questionText: "Show, on the above diagram how the change in (i) above might affect the demand curve.",
     tariffModel: {"kind":"fixed","notation":"8","answer":null,"ofParts":null,"perPart":null}, totalMarks: 8,
     rows: [
@@ -21344,12 +21341,12 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Economics 2022 Ordinary Level — © State Examinations Commission.",
     id: "econ-2022-ol-q12-b-iii", topicId: "economics-1-0", conceptId: "reading-the-new-equilibrium-after-a-demand-shift",
     section: "B", questionRef: "2022 OL Q12(b)(iii)",
-    stem: "The diagram below shows the demand and supply curves for Gym + Coffee clothing.",
-    questionText: "Show, on the above diagram, the new equilibrium price (P2) and the new equilibrium quantity (Q2) as a result of (ii) above. On the Irish paper use C₂ for the new quantity; the new price label is P₂.",
+    stem: "The diagram below shows the demand and supply curves for Gym + Coffee clothing.\n(i) If a celebrity was featured on a social media platform (TikTok) wearing Gym + Coffee clothing how might this effect the demand for Gym + Coffee clothing?\n(ii) Show, on the above diagram how the change in (i) above might affect the demand curve.",
+    questionText: "Show, on the above diagram, the new equilibrium price (P2) and the new equilibrium quantity (Q2) as a result of (ii) above.",
     tariffModel: {"kind":"fixed","notation":"6 + 6","answer":null,"ofParts":null,"perPart":null}, totalMarks: 12,
     rows: [
-    { id: "r-price", kind: "point", verbatim: "the new equilibrium price (P2)", marks: 6, contextNote: "P2, 6 marks: the higher price where D2 meets the unchanged supply curve.\n\nIrish paper: label the new quantity C₂ and new price P₂ at the shifted demand curve É₂ and supply intersection. The English solution uses Q₂ and D₂.", openList: true },
-    { id: "r-quantity", kind: "point", verbatim: "the new equilibrium quantity (Q2)", marks: 6, contextNote: "Q2, 6 marks: the higher quantity at the same new intersection.", openList: true },
+    { id: "r-price", kind: "point", verbatim: "the new equilibrium price (P2)", marks: 6, contextNote: "P2, 6 marks: the higher price where D2 meets the unchanged supply curve.\n\nIrish paper: label the new quantity C₂ and new price P₂ at the shifted demand curve É₂ and supply intersection. The English solution uses Q₂ and D₂." },
+    { id: "r-quantity", kind: "point", verbatim: "the new equilibrium quantity (Q2)", marks: 6, contextNote: "Q2, 6 marks: the higher quantity at the same new intersection." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -21489,7 +21486,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate current expenditure as a percentage of total government expenditure. Show your workings.",
     tariffModel: {"kind":"fixed","notation":"16","answer":null,"ofParts":null,"perPart":null}, totalMarks: 16,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "86.61%", marks: 16, contextNote: "Current expenditure ÷ total expenditure × 100 = €71.82bn ÷ €82.92bn × 100 = 86.61%, 16 marks; the official working is shown in the figure.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "86.61%", marks: 16, contextNote: "Current expenditure ÷ total expenditure × 100 = €71.82bn ÷ €82.92bn × 100 = 86.61%, 16 marks; the official working is shown in the figure." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -21648,8 +21645,8 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"questionTotal","notation":"12","answer":null,"ofParts":null,"perPart":null}, totalMarks: 12,
     rows: [
     { id: "r-i", kind: "point", verbatim: "Investment", marks: null, contextNote: "I: investment.", openList: true },
-    { id: "r-x", kind: "point", verbatim: "Exports", marks: null, contextNote: "X: exports.", openList: true },
-    { id: "r-m", kind: "point", verbatim: "Imports", marks: null, contextNote: "M: imports. The scheme gives 12 for the three letters, with no published split.", openList: true },
+    { id: "r-x", kind: "point", verbatim: "Exports", marks: null, contextNote: "X: exports." },
+    { id: "r-m", kind: "point", verbatim: "Imports", marks: null, contextNote: "M: imports. The scheme gives 12 for the three letters, with no published split." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -21690,7 +21687,7 @@ export const CARDS: SecCard[] = [
     questionText: "Assume that MPS is 0.1 and MPM is 0.4. Calculate, using the above formula, the size of the multiplier.",
     tariffModel: {"kind":"fixed","notation":"12","answer":null,"ofParts":null,"perPart":null}, totalMarks: 12,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "2", marks: 12, contextNote: "Multiplier = 1 ÷ (MPS + MPM) = 1 ÷ (0.1 + 0.4) = 1 ÷ 0.5 = 2, 12 marks; the official working is shown in the figure.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "2", marks: 12, contextNote: "Multiplier = 1 ÷ (MPS + MPM) = 1 ÷ (0.1 + 0.4) = 1 ÷ 0.5 = 2, 12 marks; the official working is shown in the figure." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -21744,6 +21741,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Economics 2022 Ordinary Level — © State Examinations Commission.",
     id: "econ-2022-ol-q13-b-iii", topicId: "economics-3-0", conceptId: "meaning-of-the-multiplier",
     section: "B", questionRef: "2022 OL Q13(b)(iii)",
+    stem: "(ii) The multiplier formula for an open economy is: 1 ÷ (MPS + MPM) Assume that MPS is 0.1 and MPM is 0.4. Calculate, using the above formula, the size of the multiplier.",
     questionText: "Explain the economic meaning of the figure you have calculated for the multiplier in (ii) above.",
     tariffModel: {"kind":"fixed","notation":"6","answer":null,"ofParts":null,"perPart":null}, totalMarks: 6,
     rows: [
@@ -22833,7 +22831,7 @@ export const CARDS: SecCard[] = [
     questionText: "Identify the month when unemployment was at its lowest.",
     tariffModel: {"kind":"fixed","notation":"8","answer":null,"ofParts":null,"perPart":null}, totalMarks: 8,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "July 2022", marks: 8, contextNote: "July 2022, the first month on the chart, at 4.3%, 8 marks. Give the month, not the rate: the line later falls from 4.5% back to 4.4% but never below July’s figure.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "July 2022", marks: 8, contextNote: "July 2022, the first month on the chart, at 4.3%, 8 marks. Give the month, not the rate: the line later falls from 4.5% back to 4.4% but never below July’s figure." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -23265,11 +23263,11 @@ export const CARDS: SecCard[] = [
     id: "econ-2023-ol-sa-q6-i", topicId: "economics-3-0", conceptId: "what-gdp-stands-for",
     section: "A", questionRef: "2023 OL Section A Q6(i)",
     stem: "Ireland’s GDP is predicted to increase by 2.7% in 2023.",
-    questionText: "What do the initials GDP stand for? G is completed for your benefit.",
+    questionText: "What do the initials GDP stand for? G is completed for your benefit.\nGross   D   P",
     tariffModel: {"kind":"fixed","notation":"2 @ 4","answer":null,"ofParts":null,"perPart":null}, totalMarks: 8,
     rows: [
-    { id: "r-d", kind: "point", verbatim: "DOMESTIC", marks: 4, contextNote: "D___: Domestic, 4 marks. Gross is printed.\n\nIrish terminology: OTI stands for Oll-Táirgeacht Intíre. O (Oll) is already given; fill T with Táirgeacht and I with Intíre, 4 marks each. English GDP uses Domestic and Product in the opposite order.", openList: true },
-    { id: "r-p", kind: "point", verbatim: "PRODUCT", marks: 4, contextNote: "P___: Product, 4 marks.", openList: true },
+    { id: "r-d", kind: "point", verbatim: "DOMESTIC", marks: 4, contextNote: "D___: Domestic, 4 marks. Gross is printed.\n\nIrish terminology: OTI stands for Oll-Táirgeacht Intíre. O (Oll) is already given; fill T with Táirgeacht and I with Intíre, 4 marks each. English GDP uses Domestic and Product in the opposite order." },
+    { id: "r-p", kind: "point", verbatim: "PRODUCT", marks: 4, contextNote: "P___: Product, 4 marks." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -23377,11 +23375,11 @@ export const CARDS: SecCard[] = [
     id: "econ-2023-ol-sa-q8-i", topicId: "economics-4-0", conceptId: "elements-of-the-hdi",
     section: "A", questionRef: "2023 OL Section A Q8(i)",
     stem: "Ireland ranks eighth highest in the world on the Human Development Index (HDI).",
-    questionText: "Name two of the three areas (elements) that the Human Development Index (HDI) measures. One has been completed for your benefit.",
+    questionText: "Name two of the three areas (elements) that the Human Development Index (HDI) measures. One has been completed for your benefit.\n1. Gross National Income\n2.\n3.",
     tariffModel: {"kind":"questionTotal","notation":"6","answer":null,"ofParts":null,"perPart":null}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "EDUCATION", marks: null, contextNote: "Education. Gross National Income is completed on the paper.", openList: true },
-    { id: "r-2", kind: "point", verbatim: "LIFE EXPECTANCY", marks: null, contextNote: "Life expectancy. Both are needed: the scheme prices the two together as one 6, the first correct answer 4 marks and the second 2.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "EDUCATION", marks: null, contextNote: "Education. Gross National Income is completed on the paper." },
+    { id: "r-2", kind: "point", verbatim: "LIFE EXPECTANCY", marks: null, contextNote: "Life expectancy. Both are needed: the scheme prices the two together as one 6, the first correct answer 4 marks and the second 2." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -23620,9 +23618,9 @@ export const CARDS: SecCard[] = [
     questionText: "Write out in full what each of the three numbered items (1-3) in the diagram below represent. (Do not use abbreviations)",
     tariffModel: {"kind":"fixed","notation":"3 @ 8","answer":null,"ofParts":null,"perPart":null}, totalMarks: 24,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "AVERAGE COST", marks: 8, contextNote: "Item 1, the U-shaped curve with W at its lowest point, 8 marks.\n\nIrish labels: 1 is meánchostas (average cost); 2 is meánioncam / éileamh (average revenue / demand); 3 is quantity, called líon in the scheme. Write the full names, not abbreviations.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "AVERAGE COST", marks: 8, contextNote: "Item 1, the U-shaped curve with W at its lowest point, 8 marks.\n\nIrish labels: 1 is meánchostas (average cost); 2 is meánioncam / éileamh (average revenue / demand); 3 is quantity, called líon in the scheme. Write the full names, not abbreviations." },
     { id: "r-2", kind: "point", verbatim: "AVERAGE REVENUE / DEMAND", marks: 8, contextNote: "Item 2, the downward-sloping line, 8 marks.", openList: true },
-    { id: "r-3", kind: "point", verbatim: "QUANTITY", marks: 8, contextNote: "Item 3, the horizontal axis, 8 marks. Write each in full: the paper rules out abbreviations.", openList: true },
+    { id: "r-3", kind: "point", verbatim: "QUANTITY", marks: 8, contextNote: "Item 3, the horizontal axis, 8 marks. Write each in full: the paper rules out abbreviations." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -23678,9 +23676,9 @@ export const CARDS: SecCard[] = [
     questionText: "Equilibrium occurs at point E on the diagram above. Clearly show and label on the above diagram: • The output the firm will produce in the equilibrium (use label Q1) • The price the firm will charge for its output (use label P1) • The average cost of producing this output (using point C1)",
     tariffModel: {"kind":"questionTotal","notation":"9","answer":null,"ofParts":null,"perPart":null}, totalMarks: 9,
     rows: [
-    { id: "r-q1", kind: "point", verbatim: "Q1", marks: null, contextNote: "Q1: drop a line from E, where MC cuts MR, to the quantity axis.\n\nIrish diagram labels: use C1 for output, P1 for price and Co1 for average cost, as the question requests. The English solution and Irish scheme instead use Q1 for output and C1 for average cost. Both mean the same geometry; the paper’s equilibrium E is incorrectly labelled A in the Irish scheme drawing.", openList: true },
-    { id: "r-p1", kind: "point", verbatim: "P1", marks: null, contextNote: "P1: from Q1 go up to the average revenue / demand curve, then across to the price axis.", openList: true },
-    { id: "r-c1", kind: "point", verbatim: "C1", marks: null, contextNote: "C1: in long-run equilibrium the average cost curve just touches the demand curve above Q1, so C1 is the same point as P1 (normal profit only). The scheme gives 9 for the three labels, the first correct 4, the second 4 and the third 1; the official diagram is shown in the figure.", openList: true },
+    { id: "r-q1", kind: "point", verbatim: "Q1", marks: null, contextNote: "Q1: drop a line from E, where MC cuts MR, to the quantity axis.\n\nIrish diagram labels: use C1 for output, P1 for price and Co1 for average cost, as the question requests. The English solution and Irish scheme instead use Q1 for output and C1 for average cost. Both mean the same geometry; the paper’s equilibrium E is incorrectly labelled A in the Irish scheme drawing." },
+    { id: "r-p1", kind: "point", verbatim: "P1", marks: null, contextNote: "P1: from Q1 go up to the average revenue / demand curve, then across to the price axis." },
+    { id: "r-c1", kind: "point", verbatim: "C1", marks: null, contextNote: "C1: in long-run equilibrium the average cost curve just touches the demand curve above Q1, so C1 is the same point as P1 (normal profit only). The scheme gives 9 for the three labels, the first correct 4, the second 4 and the third 1; the official diagram is shown in the figure." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -23738,7 +23736,7 @@ export const CARDS: SecCard[] = [
     questionText: "Is the above firm producing efficiently? Yes: No: Give a reason for your answer.",
     tariffModel: {"kind":"fixed","notation":"1 + 1","answer":null,"ofParts":null,"perPart":null}, totalMarks: 2,
     rows: [
-    { id: "r-choice", kind: "point", verbatim: "No.", marks: 1, contextNote: "Tick NO, 1 mark: the scheme credits no Yes answer.", openList: true },
+    { id: "r-choice", kind: "point", verbatim: "No.", marks: 1, contextNote: "Tick NO, 1 mark: the scheme credits no Yes answer." },
     { id: "r-reason", kind: "point", verbatim: "The firm is not producing at the minimum point on the AC curve so is inefficient and wasting scarce resources.", marks: 1, contextNote: "The reason, 1 mark: equilibrium output is to the left of W, the lowest point of average cost.", openList: true },
     ],
     sourceMaterial: {
@@ -23917,11 +23915,11 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Economics 2023 Ordinary Level — © State Examinations Commission.",
     id: "econ-2023-ol-q12-a-ii", topicId: "economics-3-1", conceptId: "income-tax-as-a-share-of-revenue",
     section: "B", questionRef: "2023 OL Q12(a)(ii)",
-    stem: "The government planned revenue for 2023 is outlined in the pie chart below (figures have been adapted).",
+    stem: "The government planned revenue for 2023 is outlined in the pie chart below (figures have been adapted).\n(i) Using the figures in the pie chart above, calculate how much the government is expecting to receive in total revenue in € millions. Show your workings.",
     questionText: "Using your answer from (i) above calculate what percentage of government revenue will be received in income tax. Show your workings.",
     tariffModel: {"kind":"fixed","notation":"4 @ 3","answer":null,"ofParts":null,"perPart":null}, totalMarks: 12,
     rows: [
-    { id: "r-share", kind: "point", verbatim: "€27.5m / €95m x 100 = 28.94% / 29%.", marks: 12, contextNote: "Income tax share = 27.5 ÷ 95 × 100 = 28.94%, or 29% rounded, using the €95m total from (i). Four steps at 3 marks; deduct 1 if % is omitted.", openList: true },
+    { id: "r-share", kind: "point", verbatim: "€27.5m / €95m x 100 = 28.94% / 29%.", marks: 12, contextNote: "Income tax share = 27.5 ÷ 95 × 100 = 28.94%, or 29% rounded, using the €95m total from (i). Four steps at 3 marks; deduct 1 if % is omitted." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -24131,9 +24129,9 @@ export const CARDS: SecCard[] = [
     questionText: "Name the three pillars of sustainability.",
     tariffModel: {"kind":"questionTotal","notation":"3","answer":null,"ofParts":null,"perPart":null}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Economic.", marks: null, contextNote: "The economic pillar.", openList: true },
-    { id: "r-2", kind: "point", verbatim: "Environment.", marks: null, contextNote: "The environmental pillar.", openList: true },
-    { id: "r-3", kind: "point", verbatim: "Social.", marks: null, contextNote: "The social pillar. The scheme gives 3 for the three names, with no published split.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "Economic.", marks: null, contextNote: "The economic pillar." },
+    { id: "r-2", kind: "point", verbatim: "Environment.", marks: null, contextNote: "The environmental pillar." },
+    { id: "r-3", kind: "point", verbatim: "Social.", marks: null, contextNote: "The social pillar. The scheme gives 3 for the three names, with no published split." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -24174,8 +24172,8 @@ export const CARDS: SecCard[] = [
     questionText: "Using the bar chart above, answer the following questions. State the year with the highest value in food and drink exports from Ireland. State the year with the lowest value in food and drink exports from Ireland.",
     tariffModel: {"kind":"questionTotal","notation":"12","answer":null,"ofParts":null,"perPart":null}, totalMarks: 12,
     rows: [
-    { id: "r-highest", kind: "point", verbatim: "2019", marks: null, contextNote: "Highest: 2019, at €13.85bn.", openList: true },
-    { id: "r-lowest", kind: "point", verbatim: "2016", marks: null, contextNote: "Lowest: 2016, at €10.6bn. The scheme prices the two together as one 12: the first correct answer 8 marks and the second 4.", openList: true },
+    { id: "r-highest", kind: "point", verbatim: "2019", marks: null, contextNote: "Highest: 2019, at €13.85bn." },
+    { id: "r-lowest", kind: "point", verbatim: "2016", marks: null, contextNote: "Lowest: 2016, at €10.6bn. The scheme prices the two together as one 12: the first correct answer 8 marks and the second 4." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -24264,8 +24262,8 @@ export const CARDS: SecCard[] = [
     questionText: "State what each of the letters C and G represent.",
     tariffModel: {"kind":"fixed","notation":"2 @ 4","answer":null,"ofParts":null,"perPart":null}, totalMarks: 8,
     rows: [
-    { id: "r-c", kind: "point", verbatim: "Consumption expenditure.", marks: 4, contextNote: "C: consumption, spending by households, 4 marks.\n\nIrish table note: C means consumption (ídiú) and G means government expenditure (caiteachas rialtais). The Irish scheme table misprints the C column as P; the actual paper and formula use C.", openList: true },
-    { id: "r-g", kind: "point", verbatim: "Government expenditure.", marks: 4, contextNote: "G: government spending, 4 marks.", openList: true },
+    { id: "r-c", kind: "point", verbatim: "Consumption expenditure.", marks: 4, contextNote: "C: consumption, spending by households, 4 marks.\n\nIrish table note: C means consumption (ídiú) and G means government expenditure (caiteachas rialtais). The Irish scheme table misprints the C column as P; the actual paper and formula use C." },
+    { id: "r-g", kind: "point", verbatim: "Government expenditure.", marks: 4, contextNote: "G: government spending, 4 marks." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -24847,7 +24845,7 @@ export const CARDS: SecCard[] = [
     questionText: "Using the information in the table above, calculate the percentage (%) of private cars (new and used), as a percentage of the total vehicles licensed for the first time in 2021. Show your workings.",
     tariffModel: {"kind":"fixed","notation":"5 @ 4","answer":null,"ofParts":null,"perPart":null}, totalMarks: 20,
     rows: [
-    { id: "r-answer", kind: "point", verbatim: "81.32%", marks: 20, contextNote: "Add both private-car rows before dividing: (101,853 + 68,042) ÷ 208,913 × 100 = 81.32%. Five steps at 4 marks; deduct 1 if % is omitted.", openList: true },
+    { id: "r-answer", kind: "point", verbatim: "81.32%", marks: 20, contextNote: "Add both private-car rows before dividing: (101,853 + 68,042) ÷ 208,913 × 100 = 81.32%. Five steps at 4 marks; deduct 1 if % is omitted." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -24935,9 +24933,9 @@ export const CARDS: SecCard[] = [
     questionText: "Draw and label (include the axes) the market demand curve for electric cars.",
     tariffModel: {"kind":"questionTotal","notation":"4 @ 4","answer":null,"ofParts":null,"perPart":null}, totalMarks: 16,
     rows: [
-    { id: "r-price", kind: "point", verbatim: "Price", marks: null, contextNote: "Label the vertical axis Price.\n\nIrish diagram labels: Praghas is price and Méid is quantity. Draw the initial D curve for this part; D2 in the scheme belongs to the following income-increase task.", openList: true },
-    { id: "r-quantity", kind: "point", verbatim: "Quantity", marks: null, contextNote: "Label the horizontal axis Quantity.", openList: true },
-    { id: "r-curve", kind: "point", verbatim: "D", marks: null, contextNote: "Draw the demand curve sloping down from left to right and label it D. The scheme gives 4 @ 4 for the diagram without naming the four elements; its official diagram, which also shows the D2 asked in (ii), is shown in the figure.", openList: true },
+    { id: "r-price", kind: "point", verbatim: "Price", marks: null, contextNote: "Label the vertical axis Price.\n\nIrish diagram labels: Praghas is price and Méid is quantity. Draw the initial D curve for this part; D2 in the scheme belongs to the following income-increase task." },
+    { id: "r-quantity", kind: "point", verbatim: "Quantity", marks: null, contextNote: "Label the horizontal axis Quantity." },
+    { id: "r-curve", kind: "point", verbatim: "D", marks: null, contextNote: "Draw the demand curve sloping down from left to right and label it D. The scheme gives 4 @ 4 for the diagram without naming the four elements; its official diagram, which also shows the D2 asked in (ii), is shown in the figure." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -24983,6 +24981,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Economics 2023 Ordinary Level — © State Examinations Commission.",
     id: "econ-2023-ol-q15-b-ii", topicId: "economics-1-1", conceptId: "shifting-demand-when-incomes-rise",
     section: "B", questionRef: "2023 OL Q15(b)(ii)",
+    stem: "(i) Draw and label (include the axes) the market demand curve for electric cars.",
     questionText: "If consumers income increases, show how this would affect the market demand curve in (i) above. Explain your answer.",
     tariffModel: {"kind":"fixed","notation":"6 + 3","answer":null,"ofParts":null,"perPart":null}, totalMarks: 9,
     rows: [
@@ -25220,7 +25219,7 @@ export const CARDS: SecCard[] = [
     questionText: "In your opinion are entrepreneurs important to the development of the Irish economy? Explain your answer. Yes: No:",
     tariffModel: {"kind":"fixed","notation":"2 + 4","answer":null,"ofParts":null,"perPart":null}, totalMarks: 6,
     rows: [
-    { id: "r-choice", kind: "point", verbatim: "Yes.", marks: 2, contextNote: "Tick YES, 2 marks: the scheme credits no No answer.", openList: true },
+    { id: "r-choice", kind: "point", verbatim: "Yes.", marks: 2, contextNote: "Tick YES, 2 marks: the scheme credits no No answer." },
     { id: "r-explanation", kind: "anyN", verbatim: "Why entrepreneurs matter — any one", marks: 4, contextNote: "Explain, 4 marks.", openList: true, group: {"claimMax":1,"perOption":4,"options":["Entrepreneurs create employment – they need workers to produce the goods and services.","Entrepreneurs organise the other factors of production – Without the entrepreneurs the factors of production would be idle.","Entrepreneurs decide output – which goods and services are going to be produced and in which quantities.","They anticipate consumers demand – decide the prices to be charged.","Entrepreneurs help generate revenue – for the government by generating Corporation tax, VAT, PAYE","May increase exports – If the goods and services produced are exported this will help improve the balance of payments","Help create wealth – leading to economic growth within the country."]} },
     ],
     sourceMaterial: {
@@ -25929,10 +25928,10 @@ export const CARDS: SecCard[] = [
     questionText: "Complete the following table to show what each of the abbreviations stand for.",
     tariffModel: {"kind":"questionTotal","notation":"12","answer":null,"ofParts":null,"perPart":null}, totalMarks: 12,
     rows: [
-    { id: "r-gdp-gross", kind: "point", verbatim: "Gross", marks: null, contextNote: "G___ in the first row: Gross (Gross Domestic Product).\n\nIrish blanks: OTI = Olltáirge Intíre; enter Oll- and Táirge in its O/T blanks. OIN = Ollioncam Náisiúnta; enter Oll- and Náisiúnta in its O/N blanks. The Irish scheme keeps the English column order, so follow the Irish question’s blank positions. Both Oll- fields must be completed.", openList: true },
-    { id: "r-gdp-product", kind: "point", verbatim: "Product", marks: null, contextNote: "P___ in the first row: Product; Domestic is printed.", openList: true },
-    { id: "r-gni-gross", kind: "point", verbatim: "Gross", marks: null, contextNote: "G___ in the second row: Gross (Gross National Income).", openList: true },
-    { id: "r-gni-national", kind: "point", verbatim: "National", marks: null, contextNote: "N___ in the second row: National; Income is printed. The scheme pays the first two correct fields 4 each and the next two 2 each, with no fixed field for each price.", openList: true },
+    { id: "r-gdp-gross", kind: "point", verbatim: "Gross", marks: null, contextNote: "G___ in the first row: Gross (Gross Domestic Product).\n\nIrish blanks: OTI = Olltáirge Intíre; enter Oll- and Táirge in its O/T blanks. OIN = Ollioncam Náisiúnta; enter Oll- and Náisiúnta in its O/N blanks. The Irish scheme keeps the English column order, so follow the Irish question’s blank positions. Both Oll- fields must be completed." },
+    { id: "r-gdp-product", kind: "point", verbatim: "Product", marks: null, contextNote: "P___ in the first row: Product; Domestic is printed." },
+    { id: "r-gni-gross", kind: "point", verbatim: "Gross", marks: null, contextNote: "G___ in the second row: Gross (Gross National Income)." },
+    { id: "r-gni-national", kind: "point", verbatim: "National", marks: null, contextNote: "N___ in the second row: National; Income is printed. The scheme pays the first two correct fields 4 each and the next two 2 each, with no fixed field for each price." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -26163,8 +26162,8 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed","notation":"3 x 8","answer":null,"ofParts":null,"perPart":null}, totalMarks: 24,
     rows: [
     { id: "r-1", kind: "point", verbatim: "Demand/Average Revenue", marks: 8, contextNote: "D=AR in full, 8 marks.\n\nIrish labels: É=MI is Éileamh / Meánioncam (Demand / Average Revenue); CI is Costas Imeallach (Marginal Cost); II is Ioncam Imeallach (Marginal Revenue). Write the names in full.", openList: true },
-    { id: "r-2", kind: "point", verbatim: "Marginal Cost", marks: 8, contextNote: "MC in full, 8 marks.", openList: true },
-    { id: "r-3", kind: "point", verbatim: "Marginal Revenue", marks: 8, contextNote: "MR in full, 8 marks. All three labels are asked.", openList: true },
+    { id: "r-2", kind: "point", verbatim: "Marginal Cost", marks: 8, contextNote: "MC in full, 8 marks." },
+    { id: "r-3", kind: "point", verbatim: "Marginal Revenue", marks: 8, contextNote: "MR in full, 8 marks. All three labels are asked." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -26219,8 +26218,8 @@ export const CARDS: SecCard[] = [
     questionText: "Equilibrium occurs at point E on the diagram above. Clearly show and label on the above diagram: • The output the firm will produce in equilibrium (use label Q1) • The price the firm will charge for its output (use label P1).",
     tariffModel: {"kind":"questionTotal","notation":"3","answer":null,"ofParts":null,"perPart":null}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Q1", marks: null, contextNote: "Q1: drop a line from E to the quantity axis.\n\nIrish paper asks for output label C1, while its scheme retains Q1. Use C1 for the quantity vertically below E, and P1 for the price on the demand/average-revenue curve. The geometry is identical.", openList: true },
-    { id: "r-2", kind: "point", verbatim: "P1", marks: null, contextNote: "P1: from Q1 go up to the demand / average revenue curve (the kink), then across to the price axis; the price is read off the demand curve, not off E. The scheme gives 3 for both labels, with no published split; the official diagram is shown in the figure.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "Q1", marks: null, contextNote: "Q1: drop a line from E to the quantity axis.\n\nIrish paper asks for output label C1, while its scheme retains Q1. Use C1 for the quantity vertically below E, and P1 for the price on the demand/average-revenue curve. The geometry is identical." },
+    { id: "r-2", kind: "point", verbatim: "P1", marks: null, contextNote: "P1: from Q1 go up to the demand / average revenue curve (the kink), then across to the price axis; the price is read off the demand curve, not off E. The scheme gives 3 for both labels, with no published split; the official diagram is shown in the figure." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -26320,7 +26319,7 @@ export const CARDS: SecCard[] = [
     questionText: "In your opinion, is the Irish energy market more competitive or less competitive as a result of this development? Indicate your opinion with a tick (✔) below and explain your choice.",
     tariffModel: {"kind":"bestNofParts","notation":"1 @ 6","answer":1,"ofParts":4,"perPart":6}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "An explanation of the less competitive market — any one", marks: 6, contextNote: "Tick LESS COMPETITIVE: the scheme credits no more-competitive answer. One developed explanation, 6 marks for the choice and its explanation together.", openList: true, group: {"claimMax":1,"perOption":6,"options":["Reduced number of firms: With fewer electricity providers in the market, the remaining firms now have a greater market share, leading to a higher concentration of power among the remaining providers. This has resulted in less competition, as the remaining firms have more control over the market.","Less choice for consumers: With fewer electricity providers available, consumers have fewer choices when selecting their electricity supplier. This reduced choice limits the competitive pressure on the remaining providers to offer better prices, services, or products.","Barriers to entry may exist: If the providers who exited, faced challenges such as high barriers to entry, it might discourage new firms from entering the market, further limiting competition.","Risk of collusion exists: With a smaller number of electricity providers in the market, the possibility of collusion or tacit co-operation between the remaining firms has increased. This could potentially lead to anti-competitive practices, such as price fixing or limiting supply, which would harm consumers."]} },
+    { id: "r-1", kind: "anyN", verbatim: "Less Competitive\nAn explanation of the less competitive market — any one", marks: 6, contextNote: "One developed explanation, 6 marks for the choice and its explanation together.", openList: true, group: {"claimMax":1,"perOption":6,"options":["Reduced number of firms: With fewer electricity providers in the market, the remaining firms now have a greater market share, leading to a higher concentration of power among the remaining providers. This has resulted in less competition, as the remaining firms have more control over the market.","Less choice for consumers: With fewer electricity providers available, consumers have fewer choices when selecting their electricity supplier. This reduced choice limits the competitive pressure on the remaining providers to offer better prices, services, or products.","Barriers to entry may exist: If the providers who exited, faced challenges such as high barriers to entry, it might discourage new firms from entering the market, further limiting competition.","Risk of collusion exists: With a smaller number of electricity providers in the market, the possibility of collusion or tacit co-operation between the remaining firms has increased. This could potentially lead to anti-competitive practices, such as price fixing or limiting supply, which would harm consumers."]} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -26401,7 +26400,7 @@ export const CARDS: SecCard[] = [
     questionText: "From the data given on the left‐hand side of the infographic above (orange part), calculate the percentage increase in the number of people in employment from Q4 2021 to Q4 2022. Show all your workings.",
     tariffModel: {"kind":"fixed","notation":"6 @ 3","answer":null,"ofParts":null,"perPart":null}, totalMarks: 18,
     rows: [
-    { id: "r-answer", kind: "point", verbatim: "Percentage increase: 2.73%", marks: 18, contextNote: "Employment rose from 2,506,000 (Q4 2021) to 2,574,500 (Q4 2022): 2,574,500 − 2,506,000 = 68,500. Percentage increase = 68,500 ÷ 2,506,000 × 100 = 2.73%. Divide by the EARLIER figure. The scheme marks the working 6 @ 3; deduct 1 if % is omitted.", openList: true },
+    { id: "r-answer", kind: "criterion", verbatim: "Percentage increase: 2.73%", marks: 18, contextNote: "Employment rose from 2,506,000 (Q4 2021) to 2,574,500 (Q4 2022): 2,574,500 − 2,506,000 = 68,500. Percentage increase = 68,500 ÷ 2,506,000 × 100 = 2.73%. Divide by the EARLIER figure. The scheme marks the working 6 @ 3; deduct 1 if % is omitted.", permittedMarks: [0,3,6,9,12,15,18] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -26742,9 +26741,9 @@ export const CARDS: SecCard[] = [
     questionText: "You have been given the data below for a firm. On the graph paper provided below, draw and label: • the fixed costs for this firm and • the variable costs for this firm. Note: You must complete/fill in the quantity axis and the costs axis.",
     tariffModel: {"kind":"fixed","notation":"2 @ 2 + 3 + 5","answer":null,"ofParts":null,"perPart":null}, totalMarks: 12,
     rows: [
-    { id: "r-axes", kind: "point", verbatim: "Axes:", marks: 4, contextNote: "Complete and label both axes: Costs (€) and Quantity (units of output), 2 marks each.\n\nIrish cost labels: Costais Sheasta means fixed costs; Costais Athraitheacha means variable costs; Cainníocht means quantity/output. The Irish scheme’s plotted solution uses English labels but the same values.", openList: true },
-    { id: "r-fc", kind: "point", verbatim: "FC @ 3", marks: 3, contextNote: "Draw and label the fixed costs: a horizontal line at €600, 3 marks.", openList: true },
-    { id: "r-vc", kind: "point", verbatim: "VC @ 5", marks: 5, contextNote: "Draw and label the variable costs: €500, €600, €700 and €800 at outputs 1 to 4, a rising line, 5 marks. The two lines cross at output 2, where both are €600. The official graph is shown in the figure.", openList: true },
+    { id: "r-axes", kind: "point", verbatim: "Axes:", marks: 4, contextNote: "Complete and label both axes: Costs (€) and Quantity (units of output), 2 marks each.\n\nIrish cost labels: Costais Sheasta means fixed costs; Costais Athraitheacha means variable costs; Cainníocht means quantity/output. The Irish scheme’s plotted solution uses English labels but the same values." },
+    { id: "r-fc", kind: "point", verbatim: "FC @ 3", marks: 3, contextNote: "Draw and label the fixed costs: a horizontal line at €600, 3 marks." },
+    { id: "r-vc", kind: "point", verbatim: "VC @ 5", marks: 5, contextNote: "Draw and label the variable costs: €500, €600, €700 and €800 at outputs 1 to 4, a rising line, 5 marks. The two lines cross at output 2, where both are €600. The official graph is shown in the figure." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -27106,7 +27105,7 @@ export const CARDS: SecCard[] = [
     questionText: "Using the figures in the chart above answer the following questions. Show all your workings. Calculate how much the government planned to spend in total in the above 5 areas in €bn’s.",
     tariffModel: {"kind":"fixed","notation":"5 @ 1 + 7","answer":null,"ofParts":null,"perPart":null}, totalMarks: 12,
     rows: [
-    { id: "r-total", kind: "point", verbatim: "€44.22 billion", marks: 12, contextNote: "Total = €23.4bn + €9.63bn + €3.91bn + €3.98bn + €3.30bn = €44.22 billion. Five figures at 1 mark each and the answer 7. Deduct 1 for omission of € and 1 for omission of bn.", openList: true },
+    { id: "r-total", kind: "point", verbatim: "€44.22 billion", marks: 12, contextNote: "Total = €23.4bn + €9.63bn + €3.91bn + €3.98bn + €3.30bn = €44.22 billion. Five figures at 1 mark each and the answer 7. Deduct 1 for omission of € and 1 for omission of bn." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -27151,11 +27150,11 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Economics 2024 Ordinary Level — © State Examinations Commission.",
     id: "econ-2024-ol-q14-a-i-education", topicId: "economics-3-1", conceptId: "education-share-of-government-spending",
     section: "B", questionRef: "2024 OL Q14(a)(i) — education share",
-    stem: "The chart below shows estimated levels of spending in some areas by the Irish government in 2023.",
-    questionText: "Using the figures in the chart above answer the following questions. Show all your workings. Using your answer from (i) above calculate what percentage (%) of government spending was planned to be spent on Education.",
+    stem: "The chart below shows estimated levels of spending in some areas by the Irish government in 2023.\n(i) Using the figures in the chart above answer the following questions. Show all your workings. Calculate how much the government planned to spend in total in the above 5 areas in €bn’s.",
+    questionText: "Using your answer from (i) above calculate what percentage (%) of government spending was planned to be spent on Education.",
     tariffModel: {"kind":"fixed","notation":"3 @ 1 + 5","answer":null,"ofParts":null,"perPart":null}, totalMarks: 8,
     rows: [
-    { id: "r-share", kind: "point", verbatim: "21.78%", marks: 8, contextNote: "Education share = 9.63 ÷ 44.22 × 100 = 21.78%, using the €44.22bn total from the first calculation. Three working entries at 1 mark and the answer 5. Deduct 1 if % is omitted.", openList: true },
+    { id: "r-share", kind: "point", verbatim: "21.78%", marks: 8, contextNote: "Education share = 9.63 ÷ 44.22 × 100 = 21.78%, using the €44.22bn total from the first calculation. Three working entries at 1 mark and the answer 5. Deduct 1 if % is omitted." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -27450,7 +27449,7 @@ export const CARDS: SecCard[] = [
     questionText: "Using the information in the table above, calculate Ireland’s Balance of Trade in 2021. Indicate with a tick (✔) whether it was a surplus or a deficit. Show all your workings. Explain your answer.",
     tariffModel: {"kind":"fixed","notation":"4 @ 3 + 4","answer":null,"ofParts":null,"perPart":null}, totalMarks: 16,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Balance of trade: Total exports – Total imports Balance of trade: €165.7bn – €103.7bn = €62bn", marks: 12, contextNote: "Balance of trade = total exports − total imports = €165.7bn − €103.7bn = €62bn. The working is 4 @ 3; deduct 1 for omission of € or bn.\n\nIrish trade labels: Easpórtálacha are exports and Iompórtálacha imports. €165.7bn − €103.7bn = €62bn; select Barrachas (surplus), not Easnamh (deficit).", openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "Balance of trade: Total exports – Total imports Balance of trade: €165.7bn – €103.7bn = €62bn", marks: 12, contextNote: "Balance of trade = total exports − total imports = €165.7bn − €103.7bn = €62bn. The working is 4 @ 3; deduct 1 for omission of € or bn.\n\nIrish trade labels: Easpórtálacha are exports and Iompórtálacha imports. €165.7bn − €103.7bn = €62bn; select Barrachas (surplus), not Easnamh (deficit).", permittedMarks: [0,3,6,9,12] },
     { id: "r-2", kind: "point", verbatim: "The Balance of Trade is a surplus because the exports are greater than the imports.", marks: 4, contextNote: "Tick SURPLUS and explain, 4 marks: exports exceed imports.", openList: true },
     ],
     sourceMaterial: {
@@ -27757,7 +27756,7 @@ export const CARDS: SecCard[] = [
     questionText: "Using the formula supplied, calculate the consumers price elasticity of demand when the price of a bar of chocolate changes due to increases in the costs of production. Show all your workings.",
     tariffModel: {"kind":"fixed","notation":"10 @ 2","answer":null,"ofParts":null,"perPart":null}, totalMarks: 20,
     rows: [
-    { id: "r-answer", kind: "point", verbatim: "Answer: -1.71", marks: 20, contextNote: "PED = (ΔQ ÷ ΔP) × ((P1 + P2) ÷ (Q1 + Q2)) = (−40÷40) × (240÷140) = −1.714…, so −1.71. The scheme marks the working 10 @ 2 and deducts 2 if the minus sign is omitted; the official working is shown in the figure.", openList: true },
+    { id: "r-answer", kind: "criterion", verbatim: "Answer: -1.71", marks: 20, contextNote: "PED = (ΔQ ÷ ΔP) × ((P1 + P2) ÷ (Q1 + Q2)) = (−40÷40) × (240÷140) = −1.714…, so −1.71. The scheme marks the working 10 @ 2 and deducts 2 if the minus sign is omitted; the official working is shown in the figure.", permittedMarks: [0,2,4,6,8,10,12,14,16,18,20] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -28214,11 +28213,11 @@ export const CARDS: SecCard[] = [
     id: "econ-2025-ol-sa-q1-i", topicId: "economics-3-0", conceptId: "what-cso-stands-for",
     section: "A", questionRef: "2025 OL Section A Q1(i)",
     stem: "The CSO released the following information in September 2024.",
-    questionText: "What do the initials CSO stand for? S is completed for your benefit.",
+    questionText: "What do the initials CSO stand for? S is completed for your benefit.\nC   Statistics   O",
     tariffModel: {"kind":"fixed","notation":"2 @ 4","answer":null,"ofParts":null,"perPart":null}, totalMarks: 8,
     rows: [
-    { id: "r-c", kind: "point", verbatim: "Central", marks: 4, contextNote: "C stands for Central, 4 marks.", openList: true },
-    { id: "r-o", kind: "point", verbatim: "Office", marks: 4, contextNote: "O stands for Office, 4 marks. Statistics is completed on the paper.", openList: true },
+    { id: "r-c", kind: "point", verbatim: "Central", marks: 4, contextNote: "C stands for Central, 4 marks." },
+    { id: "r-o", kind: "point", verbatim: "Office", marks: 4, contextNote: "O stands for Office, 4 marks. Statistics is completed on the paper." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -28481,7 +28480,7 @@ export const CARDS: SecCard[] = [
     questionText: "Is there an opportunity cost of these measures to the government? Place a tick (✔) in the relevant box below and explain your answer.",
     tariffModel: {"kind":"bestNofParts","notation":"1 @ 12","answer":1,"ofParts":3,"perPart":12}, totalMarks: 12,
     rows: [
-    { id: "r-1", kind: "anyN", verbatim: "An explanation of the opportunity cost — any one", marks: 12, contextNote: "Tick YES: the scheme ticks Yes and credits no No answer. One developed explanation, 12 marks for the tick and the explanation together.", openList: true, group: {"claimMax":1,"perOption":12,"options":["Less tax revenue for the government and public services - this may mean that the government has less money to spend on other areas of the budget / this could lead to public services being underfunded.","Government now more reliant on corporation tax revenues - it may mean that the government is now even more reliant on corporation tax as a form of revenue and this may not be sustainable.","Alternative use of funds - instead of tax cuts, the government could use the funds to invest in job creation, infrastructure, or innovation. They could use the funds to provide a much-needed improvement in public services."]} },
+    { id: "r-1", kind: "anyN", verbatim: "Yes\nAn explanation of the opportunity cost — any one", marks: 12, contextNote: "One developed explanation, 12 marks for the tick and the explanation together.", openList: true, group: {"claimMax":1,"perOption":12,"options":["Less tax revenue for the government and public services - this may mean that the government has less money to spend on other areas of the budget / this could lead to public services being underfunded.","Government now more reliant on corporation tax revenues - it may mean that the government is now even more reliant on corporation tax as a form of revenue and this may not be sustainable.","Alternative use of funds - instead of tax cuts, the government could use the funds to invest in job creation, infrastructure, or innovation. They could use the funds to provide a much-needed improvement in public services."]} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -28502,10 +28501,10 @@ export const CARDS: SecCard[] = [
     id: "econ-2025-ol-sa-q5-i", topicId: "economics-3-0", conceptId: "what-gdp-stands-for",
     section: "A", questionRef: "2025 OL Section A Q5(i)",
     stem: "Ireland’s GDP is expected to grow by 3.6% in 2025 supported by an improvement in global trade, falling inflation and a strong labour market.",
-    questionText: "What do the initials GDP stand for? P is completed for your benefit.",
+    questionText: "What do the initials GDP stand for? P is completed for your benefit.\nG   D   Product",
     tariffModel: {"kind":"fixed","notation":"4","answer":null,"ofParts":null,"perPart":null}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "GROSS DOMESTIC PRODUCT", marks: 4, contextNote: "G stands for Gross and D for Domestic; Product is completed on the paper. One 4 for the answer.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "GROSS DOMESTIC PRODUCT", marks: 4, contextNote: "G stands for Gross and D for Domestic; Product is completed on the paper. One 4 for the answer." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -28586,7 +28585,7 @@ export const CARDS: SecCard[] = [
     questionText: "The number of people aged 65 and over has increased by 243,700. Calculate the percentage increase in number of people aged 65 and over from 2014 to 2024. Show all your workings.",
     tariffModel: {"kind":"fixed","notation":"4","answer":null,"ofParts":null,"perPart":null}, totalMarks: 4,
     rows: [
-    { id: "r-answer", kind: "point", verbatim: "41.3 %", marks: 4, contextNote: "Increase ÷ 2014 population × 100 = 243,700 ÷ 589,500 × 100 = 41.3%. The official working is shown in the figure.", openList: true },
+    { id: "r-answer", kind: "point", verbatim: "41.3 %", marks: 4, contextNote: "Increase ÷ 2014 population × 100 = 243,700 ÷ 589,500 × 100 = 41.3%. The official working is shown in the figure." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -28890,7 +28889,7 @@ export const CARDS: SecCard[] = [
     questionText: "Equilibrium occurs at point E on the diagram above. Clearly show and label on the above diagram: • The output the firm will produce in equilibrium (use label Q1) • The price the firm will charge for its output (use label P1).",
     tariffModel: {"kind":"fixed","notation":"4","answer":null,"ofParts":null,"perPart":null}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Q1", marks: 4, contextNote: "Drop a line from E to the quantity axis and label it Q1; read across from E to the price axis and label it P1. One 4 for both labels. The official diagram is shown in the figure.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "Q1", marks: 4, contextNote: "Drop a line from E to the quantity axis and label it Q1; read across from E to the price axis and label it P1. One 4 for both labels. The official diagram is shown in the figure." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -29021,7 +29020,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate capital expenditure as a percentage of total government expenditure. Show all your workings.",
     tariffModel: {"kind":"fixed","notation":"16","answer":null,"ofParts":null,"perPart":null}, totalMarks: 16,
     rows: [
-    { id: "r-answer", kind: "point", verbatim: "14.14 %", marks: 16, contextNote: "Capital ÷ total × 100 = €14.9bn ÷ €105.4bn × 100 = 14.14%. The scheme prints its mark split on the working: 6 for €14.9bn, 4 for €105.4bn, 2 for ×100 and 4 for the answer. The official working is shown in the figure.", openList: true },
+    { id: "r-answer", kind: "point", verbatim: "14.14 %", marks: 16, contextNote: "Capital ÷ total × 100 = €14.9bn ÷ €105.4bn × 100 = 14.14%. The scheme prints its mark split on the working: 6 for €14.9bn, 4 for €105.4bn, 2 for ×100 and 4 for the answer. The official working is shown in the figure." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -29090,9 +29089,9 @@ export const CARDS: SecCard[] = [
     questionText: "State what each of the letters C, G and X stand for.",
     tariffModel: {"kind":"fixed","notation":"3 @ 4","answer":null,"ofParts":null,"perPart":null}, totalMarks: 12,
     rows: [
-    { id: "r-c", kind: "point", verbatim: "C: Consumption expenditure", marks: 4, contextNote: "C, 4 marks.", openList: true },
+    { id: "r-c", kind: "point", verbatim: "C: Consumption expenditure", marks: 4, contextNote: "C, 4 marks." },
     { id: "r-g", kind: "point", verbatim: "G: Government Spending", marks: 4, contextNote: "G, 4 marks.", openList: true },
-    { id: "r-x", kind: "point", verbatim: "X: Exports", marks: 4, contextNote: "X, 4 marks. The scheme prints one 12 for the three letters.", openList: true },
+    { id: "r-x", kind: "point", verbatim: "X: Exports", marks: 4, contextNote: "X, 4 marks. The scheme prints one 12 for the three letters." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -29118,7 +29117,7 @@ export const CARDS: SecCard[] = [
     questionText: "The Multiplier for an open economy is: 1 / (MPS + MPM). Assume that MPS is 0.2 and MPM is 0.3. Calculate, using the above formula, the size of the multiplier. Show all your workings.",
     tariffModel: {"kind":"fixed","notation":"4 @ 3","answer":null,"ofParts":null,"perPart":null}, totalMarks: 12,
     rows: [
-    { id: "r-answer", kind: "point", verbatim: "0.2 + 0.3 = 0.5 = 2", marks: 12, contextNote: "1 ÷ (0.2 + 0.3) = 1 ÷ 0.5 = 2. The scheme gives 12 as 4 @ 3 across the working; the official working is shown in the figure.", openList: true },
+    { id: "r-answer", kind: "criterion", verbatim: "0.2 + 0.3 = 0.5 = 2", marks: 12, contextNote: "1 ÷ (0.2 + 0.3) = 1 ÷ 0.5 = 2. The scheme gives 12 as 4 @ 3 across the working; the official working is shown in the figure.", permittedMarks: [0,3,6,9,12] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -29179,9 +29178,9 @@ export const CARDS: SecCard[] = [
     questionText: "What do the initials ECB stand for?",
     tariffModel: {"kind":"fixed","notation":"3 @ 4","answer":null,"ofParts":null,"perPart":null}, totalMarks: 12,
     rows: [
-    { id: "r-e", kind: "point", verbatim: "European", marks: 4, contextNote: "E: European, 4 marks.", openList: true },
-    { id: "r-c", kind: "point", verbatim: "Central", marks: 4, contextNote: "C: Central, 4 marks.", openList: true },
-    { id: "r-b", kind: "point", verbatim: "Bank", marks: 4, contextNote: "B: Bank, 4 marks.", openList: true },
+    { id: "r-e", kind: "point", verbatim: "European", marks: 4, contextNote: "E: European, 4 marks." },
+    { id: "r-c", kind: "point", verbatim: "Central", marks: 4, contextNote: "C: Central, 4 marks." },
+    { id: "r-b", kind: "point", verbatim: "Bank", marks: 4, contextNote: "B: Bank, 4 marks." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -29363,10 +29362,10 @@ export const CARDS: SecCard[] = [
     questionText: "On the graph paper provided below, draw and label: • the average costs (AC) for this firm. • the marginal costs (MC) for this firm. • the marginal revenue (MR) for this firm. Note: You must complete/fill in the quantity axis and the costs axis.",
     tariffModel: {"kind":"fixed","notation":"4 + 5 + 5 + 3","answer":null,"ofParts":null,"perPart":null}, totalMarks: 17,
     rows: [
-    { id: "r-axes", kind: "point", verbatim: "Axes", marks: 4, contextNote: "Complete both axes, 2 @ 2.", openList: true },
-    { id: "r-ac", kind: "point", verbatim: "AC1", marks: 5, contextNote: "Plot and label the AC curve, 5 marks.", openList: true },
-    { id: "r-mc", kind: "point", verbatim: "MC1", marks: 5, contextNote: "Plot and label the MC curve, 5 marks. The scheme margin prints MC:5 twice; one of the two is the AC curve.", openList: true },
-    { id: "r-mr", kind: "point", verbatim: "MR: 3", marks: 3, contextNote: "Draw MR as a horizontal line at €200, 3 marks. The official graph is shown in the figure.", openList: true },
+    { id: "r-axes", kind: "criterion", verbatim: "Axes", marks: 4, contextNote: "Complete both axes, 2 @ 2.", permittedMarks: [0,2,4] },
+    { id: "r-ac", kind: "point", verbatim: "AC1", marks: 5, contextNote: "Plot and label the AC curve, 5 marks." },
+    { id: "r-mc", kind: "point", verbatim: "MC1", marks: 5, contextNote: "Plot and label the MC curve, 5 marks. The scheme margin prints MC:5 twice; one of the two is the AC curve." },
+    { id: "r-mr", kind: "point", verbatim: "MR: 3", marks: 3, contextNote: "Draw MR as a horizontal line at €200, 3 marks. The official graph is shown in the figure." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -29690,7 +29689,7 @@ export const CARDS: SecCard[] = [
     questionText: "Based on the data in the table above, state if Ireland's HDI position has improved or disimproved. Indicate with a tick (✔) in the relevant box below. Justify your decision.",
     tariffModel: {"kind":"fixed","notation":"13","answer":null,"ofParts":null,"perPart":null}, totalMarks: 13,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Ireland's HDI position has Improved as their HDI figure has increased from 0.87 in 2003 to 0.95 in 2022. The higher the HDI figure the better it is for a country.", marks: 13, contextNote: "Tick IMPROVED: the scheme ticks Improved only. Justify with two figures: the HDI rose from 0.87 in 2003 to 0.95 in 2022 (“Increased + reference to 2 figures”); improvements in the other rows are also accepted. 13 marks for the tick and the justification together.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "Ireland's HDI position has Improved as their HDI figure has increased from 0.87 in 2003 to 0.95 in 2022. The higher the HDI figure the better it is for a country.", marks: 13, contextNote: "Accept correct reference to other values improving also i.e. GNP has increased / life expectancy has improved / people are spending longer in education. Increased  + reference to 2 figures", openList: true },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -29776,7 +29775,7 @@ export const CARDS: SecCard[] = [
     questionText: "An entrepreneur must control their costs of production. Do you agree or disagree with this statement? Indicate your choice with a tick (✓) in the corresponding box below. Justify your answer.",
     tariffModel: {"kind":"fixed","notation":"4","answer":null,"ofParts":null,"perPart":null}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Entrepreneurs must control their costs so that they can make a sufficient profit in the long run and remain in business. Without a profit the business will not be sustainable.", marks: 4, contextNote: "Tick AGREE: the scheme ticks Agree and prints no disagree answer. Justify it, 4 marks for the tick and the justification together.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "Agree\nEntrepreneurs must control their costs so that they can make a sufficient profit in the long run and remain in business. Without a profit the business will not be sustainable.", marks: 4, contextNote: "Justify it, 4 marks for the tick and the justification together.", openList: true },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -30094,11 +30093,10 @@ export const CARDS: SecCard[] = [
     id: "econ-2025-ol-q16-b-i", topicId: "economics-3-3", conceptId: "what-cpi-stands-for",
     section: "B", questionRef: "2025 OL Q16(b)(i)",
     stem: "The chart below shows Ireland’s CPI annual percentage change in price inflation from May 2024 to September 2024.",
-    questionText: "What do the letters CPI stand for? I is completed for your benefit.",
+    questionText: "What do the letters CPI stand for? I is completed for your benefit.\nC   P   Index",
     tariffModel: {"kind":"fixed","notation":"3 + 2","answer":null,"ofParts":null,"perPart":null}, totalMarks: 5,
     rows: [
-    { id: "r-c", kind: "point", verbatim: "Consumer", marks: 3, contextNote: "C stands for Consumer. The scheme gives the first correct word 3 marks and the second 2.", openList: true },
-    { id: "r-p", kind: "point", verbatim: "Price", marks: 2, contextNote: "P stands for Price. Index is completed on the paper.", openList: true },
+    { id: "r-words", kind: "anyN", verbatim: "Consumer Price Index", marks: 5, contextNote: "The first correct word earns 3 marks and the second earns 2.", group: {"claimMax":2,"perOption":3,"perOptionSteps":[3,2],"options":["Consumer","Price"]} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -30259,11 +30257,11 @@ export const CARDS: SecCard[] = [
     id: "econ-2026-ol-sa-q1-i", topicId: "economics-0-0", conceptId: "what-cso-stands-for",
     section: "A", questionRef: "2026 OL Section A Q1(i)",
     stem: "The Minister for Enterprise, Peter Burke, welcomed the statistics published by the CSO on goods exported from and imported to Ireland, which showed that goods exported increased to €224 billion.",
-    questionText: "What do the initials CSO stand for? C is completed for your benefit.",
+    questionText: "What do the initials CSO stand for? C is completed for your benefit.\nCentral   S   O",
     tariffModel: {"kind":"questionTotal","notation":"6","answer":null,"ofParts":null,"perPart":null}, totalMarks: 6,
     rows: [
-    { id: "r-s", kind: "point", verbatim: "Statistics", marks: null, contextNote: "The S: Statistics.", openList: true },
-    { id: "r-o", kind: "point", verbatim: "Office", marks: null, contextNote: "The O: Office. Central is given; first correct 4 marks, second 2.", openList: true },
+    { id: "r-s", kind: "point", verbatim: "Statistics", marks: null, contextNote: "The S: Statistics." },
+    { id: "r-o", kind: "point", verbatim: "Office", marks: null, contextNote: "The O: Office. Central is given; first correct 4 marks, second 2." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -30783,7 +30781,7 @@ export const CARDS: SecCard[] = [
     questionText: "Is Irish Rail an example of a monopoly? Justify your answer.",
     tariffModel: {"kind":"fixed","notation":"4 + 5","answer":null,"ofParts":null,"perPart":null}, totalMarks: 9,
     rows: [
-    { id: "r-yes", kind: "point", verbatim: "YES", marks: 4, contextNote: "Tick YES: the scheme credits YES only, 4 marks.", openList: true },
+    { id: "r-yes", kind: "point", verbatim: "YES", marks: 4, contextNote: "Tick YES: the scheme credits YES only, 4 marks." },
     { id: "r-justify", kind: "anyN", verbatim: "A justification", marks: 5, contextNote: "Justify, 5 marks.", openList: true, group: {"claimMax":1,"perOption":5,"options":["Sole supplier in the industry – There is only one firm in the industry. The firm is the industry.","Controls either price or quantity supplied – The firm controls either price or quantity supplied but it cannot control both. The firm is a price maker.","Barriers to entry – Since there are no other firms in the industry, the monopolist could earn supernormal profits. This situation will occur in both the short run and long run due to barriers to entry.","Price maker – The monopolist can set the price for its product because it faces little or no competition. The firm can influence market prices by adjusting output."]} },
     ],
     sourceMaterial: {
@@ -30834,12 +30832,12 @@ export const CARDS: SecCard[] = [
     id: "econ-2026-ol-q11-b-i", topicId: "economics-2-0", conceptId: "monopoly-diagram-labels",
     section: "B", questionRef: "2026 OL Q11(b)(i)",
     stem: "The diagram below represents the long‐run equilibrium position of a firm in a Monopoly market.",
-    questionText: "Write out in full what each of the following labels represent. AC has been completed for your benefit. MC AC AR MR",
+    questionText: "Write out in full what each of the following labels represent. AC has been completed for your benefit.\nMC\nAC   Average Cost\nAR\nMR",
     tariffModel: {"kind":"fixed","notation":"3 x 8","answer":null,"ofParts":null,"perPart":null}, totalMarks: 24,
     rows: [
-    { id: "r-mc", kind: "point", verbatim: "Marginal Cost", marks: 8, contextNote: "MC — the yellow curve rising through E.", openList: true },
-    { id: "r-ar", kind: "point", verbatim: "Average Revenue", marks: 8, contextNote: "AR — the red downward-sloping line.", openList: true },
-    { id: "r-mr", kind: "point", verbatim: "Marginal Revenue", marks: 8, contextNote: "MR — the blue line falling more steeply than AR, through E.", openList: true },
+    { id: "r-mc", kind: "point", verbatim: "Marginal Cost", marks: 8, contextNote: "MC — the yellow curve rising through E." },
+    { id: "r-ar", kind: "point", verbatim: "Average Revenue", marks: 8, contextNote: "AR — the red downward-sloping line." },
+    { id: "r-mr", kind: "point", verbatim: "Marginal Revenue", marks: 8, contextNote: "MR — the blue line falling more steeply than AR, through E." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -30873,7 +30871,7 @@ export const CARDS: SecCard[] = [
     questionText: "Equilibrium occurs at point E on the diagram above and the output the firm produces is shown as Q1. Clearly show and label on the above diagram: • The price the firm will charge for its output (use label P1) • The average cost (AC) of producing this output (use label AC1)",
     tariffModel: {"kind":"fixed","notation":"4","answer":null,"ofParts":null,"perPart":null}, totalMarks: 4,
     rows: [
-    { id: "r-diagram", kind: "point", verbatim: "P1 AC1 C1 Q1", marks: 4, contextNote: "Go vertically up from Q1: where the line meets AC mark C1 and read AC1 on the price axis; where it meets AR read the price P1. The scheme gives 4 for both labels with no split.", openList: true },
+    { id: "r-diagram", kind: "point", verbatim: "P1 AC1 C1 Q1", marks: 4, contextNote: "Go vertically up from Q1: where the line meets AC mark C1 and read AC1 on the price axis; where it meets AR read the price P1. The scheme gives 4 for both labels with no split." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -32001,8 +31999,8 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the total weekly cost and the total weekly profit of Castore from producing the Ireland jersey. Show all of your workings.",
     tariffModel: {"kind":"questionTotal","notation":"16","answer":null,"ofParts":null,"perPart":null}, totalMarks: 16,
     rows: [
-    { id: "r-cost", kind: "point", verbatim: "€35,000", marks: null, contextNote: "Total weekly cost = €5,000 + €25,000 + €2,000 + €3,000 = €35,000.", openList: true },
-    { id: "r-profit", kind: "point", verbatim: "€65,000", marks: null, contextNote: "Profit = revenue − total cost = €100,000 − €35,000 = €65,000.", openList: true },
+    { id: "r-cost", kind: "point", verbatim: "€35,000", marks: null, contextNote: "Total weekly cost = €5,000 + €25,000 + €2,000 + €3,000 = €35,000." },
+    { id: "r-profit", kind: "point", verbatim: "€65,000", marks: null, contextNote: "Profit = revenue − total cost = €100,000 − €35,000 = €65,000." },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -32191,7 +32189,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Economics 2026 Ordinary Level — © State Examinations Commission.",
     id: "econ-2026-ol-q16-b-ii", topicId: "economics-2-1", conceptId: "explaining-a-factor-of-production",
     section: "B", questionRef: "2026 OL Q16(b)(ii)",
-    stem: "Entrepreneurs take a risk in organising the other factors of production to produce a good or a service.",
+    stem: "Entrepreneurs take a risk in organising the other factors of production to produce a good or a service.\n(i) Name any two factors of production other than enterprise.",
     questionText: "Explain one of the factors of production you named above in part (i).",
     tariffModel: {"kind":"bestNofParts","notation":"1 @ 7","answer":1,"ofParts":3,"perPart":7}, totalMarks: 7,
     rows: [

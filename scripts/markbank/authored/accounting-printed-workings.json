@@ -712,6 +712,17 @@
       "(d) Overhead absorption rate for Dept B - Labour hours\nBudgeted Overheads / Budgeted Labour hrs = €66,000 / 1,200 = €55.00 per Labour hour"
     ]
   },
+  "acc-2013-ol-q9(b)": {
+    "source": "paper-trail-corpus/markingschemes/2013/LC032GLP000EV.pdf",
+    "sha256": "2c41818f4ff2b45bc3410e4c4414a4d6aa3b9bd3d614d3cc206dfb84a26c57fe",
+    "pages": [
+      15
+    ],
+    "rowsSha256": "a0d8edc007867c3eb21a1881fe6b4b8f361758b858f0844f6c0161e50204fc42",
+    "text": [
+      "• It shows her surplus/deficit at the end of each month. • It will help Mairead to decide when a bank overdraft needs to be arranged. • It will help Mairead to decide how to invest the surplus. • A Cash Budget shows all the inflows and outflows for the period. • It helps Mairead to plan and control her business."
+    ]
+  },
   "acc-2014-hl-q5(a)(i)": {
     "source": "paper-trail-corpus/markingschemes/2014/LC032ALP000EV.pdf",
     "sha256": "c73094b35449abb3a8be7c5429d0b415624c7da853ac00b3aa84728597136f5c",
@@ -2672,6 +2683,17 @@
     "rowsSha256": "c79511e6bbf858cf01ff9982dbdfeb316063046bfe38a4b553d74b4725cf8943",
     "text": [
       "(d) Break-even point = Fixed Costs / C.P.U\n€159,540 / €6 = 26,590 units\nSales Value 26,590 x €15 = €398,850"
+    ]
+  },
+  "acc-2026-ol-q9(c)": {
+    "source": "paper-trail-corpus/markingschemes/2026/LC032GLP000EV.pdf",
+    "sha256": "2b5523f78708efbcf689b5553945d7d1369cc77dc87f56aaa219facd282cbc5b",
+    "pages": [
+      20
+    ],
+    "rowsSha256": "69b6a8ca9b5235210cf53483229d19ecbd86e2683cd2e946d6cb3d55585847fe",
+    "text": [
+      "Two benefits • It shows the surplus/deficit at the end of each month • It can help Kelly to decide when a bank overdraft is needed • It can help Kelly to decide how to invest the surplus • A cash budget can show the inflows and outflows for a period of time"
     ]
   }
 }

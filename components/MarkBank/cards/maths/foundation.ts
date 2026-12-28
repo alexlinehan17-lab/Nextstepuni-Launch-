@@ -1227,7 +1227,8 @@ export const CARDS: SecCard[] = [
     questionText: "(i) First, he made an estimate of what the answer should be. To do this, he wrote each number correct to the nearest whole number. Fill in the boxes below to find Patrick’s estimate. (ii) Patrick then used his calculator and got 7·9 as his answer. He knows from his estimate that this is incorrect. Patrick keyed the following buttons into his calculator: 7·35 + 2·53 ÷ 4·6 =. What should Patrick key into his calculator to get the correct answer?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
-    { id: "maths-2026-fl-q1-b-solution-1", kind: "point", verbatim: "(7·35 + 2·53) ÷ 4·6 =", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2026-fl-q1-b-solution-1", kind: "point", verbatim: "(i) (7 + 3)/5 = 10/5 = 2", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2026-fl-q1-b-solution-2", kind: "point", verbatim: "(ii) (7·35 + 2·53) ÷ 4·6 =\nOR\n(7·35 + 2·53)/4·6\n(or similar)", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     ],
     mathematicsScale: {"code":"10D","marks":[0,4,6,8,10],"fullCreditMinusOne":true,"schemeFileid":"LC003BLP000EV.pdf","schemePages":[9],"generalNotesPages":[4,5,6,7]},
     sourceMaterial: {
@@ -7024,7 +7025,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
     { id: "maths-2020-fl-q2-b-solution-1", kind: "point", verbatim: "30 × 30 + 20 × 20 + 30 × 20 =", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
-    { id: "maths-2020-fl-q2-b-solution-2", kind: "point", verbatim: "900 + 400 + 600 =", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
+    { id: "maths-2020-fl-q2-b-solution-2", kind: "point", verbatim: "900 + 400 + 600 = 1900", marks: null, contextNote: "The original scheme reader provides the full solution, including graphical answers and all credit notes." },
     ],
     mathematicsScale: {"code":"10C","marks":[0,4,8,10],"fullCreditMinusOne":true,"schemeFileid":"LC003BLP000EV.pdf","schemePages":[7],"generalNotesPages":[4,5,6]},
     sourceMaterial: {

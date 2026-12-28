@@ -12,6 +12,7 @@ and the merge was the one step nothing checked.
 Refuses on a duplicate card id, because two scripts claiming one id is a merge
 that would silently drop a paper's worth of work.
 """
+import hashlib
 import json
 import os
 import re
@@ -85,6 +86,33 @@ for card in cards:
                 row[field] = value
 if printed:
     failed.append(f'Unmatched printed answers: {sorted(printed)}')
+
+# Review the published questions, response boundaries and tariffs together.
+# Bind edits to the exact source card. A changed extraction needs comparison
+# with the printed paper before these row and option indices can be used again.
+with open(os.path.join(DIR, 'economics-print-review.json'), encoding='utf-8') as fh:
+    reviewed = json.load(fh)
+for card in cards:
+    changes = reviewed.pop(card['id'], None)
+    if not changes:
+        continue
+    canonical = json.dumps(card, ensure_ascii=False, sort_keys=True, separators=(',', ':'))
+    if hashlib.sha256(canonical.encode()).hexdigest() != changes.pop('before'):
+        failed.append(f"{card['id']}: recheck the paper and scheme before updating the printed answers")
+        continue
+    by_id = {row['id']: row for row in card['rows']}
+    for row_id, fields in changes.pop('cells', {}).items():
+        row = by_id[row_id]
+        for field, value in fields.items():
+            if value is None and field != 'marks':
+                del row[field]
+            else:
+                row[field] = value
+    if set(changes) - {'stem', 'questionText', 'rows', 'tariffModel', 'answerPresentation'}:
+        raise ValueError(f"{card['id']}: unexpected printed-answer field")
+    card.update(changes)
+if reviewed:
+    failed.append(f'Unmatched reviewed cards: {sorted(reviewed)}')
 
 if failed:
     for f in failed:

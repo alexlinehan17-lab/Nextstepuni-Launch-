@@ -524,7 +524,7 @@ export const CARDS: SecCard[] = [
     questionText: "Write a nuclear equation for the conversion of plutonium–239 into plutonium–241.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "²³⁹₉₄Pu + 2¹₀n → ²⁴¹₉₄Pu", marks: 6, contextNote: "The scheme prices the equation [(5 × 1) + 1]. [–3 for each additional incorrect species]" },
+    { id: "r1", kind: "criterion", verbatim: "²³⁹₉₄Pu + 2¹₀n → ²⁴¹₉₄Pu", marks: 6, contextNote: "The scheme prices the equation [(5 × 1) + 1]. [–3 for each additional incorrect species]", permittedMarks: [0,1,2,3,4,5,6] },
     ],
   } as SecCard,
   {
@@ -538,7 +538,7 @@ export const CARDS: SecCard[] = [
     questionText: "Write a nuclear equation for the conversion of plutonium–241 into americium–241.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "²⁴¹₉₄Pu → ²⁴¹₉₅Am + ⁰₋₁e", marks: 7, contextNote: "The scheme prices the equation [7 × 1]. [–3 for each additional incorrect species]" },
+    { id: "r1", kind: "criterion", verbatim: "²⁴¹₉₄Pu → ²⁴¹₉₅Am + ⁰₋₁e", marks: 7, contextNote: "The scheme prices the equation [7 × 1]. [–3 for each additional incorrect species]", permittedMarks: [0,1,2,3,4,5,6,7] },
     ],
   } as SecCard,
   {
@@ -700,7 +700,7 @@ export const CARDS: SecCard[] = [
     questionText: "Determine the frequency of the string if the tension is now reduced by a factor of four.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "220 Hz", marks: 4, contextNote: "[accept partial answer for 2, e.g. any use of factor of two]" },
+    { id: "r1", kind: "criterion", verbatim: "220 Hz", marks: 4, contextNote: "[accept partial answer for 2, e.g. any use of factor of two]", permittedMarks: [0,2,4] },
     ],
   } as SecCard,
   {
@@ -1528,7 +1528,7 @@ export const CARDS: SecCard[] = [
     questionText: "Carbon–14 undergoes nuclear decay. The daughter nucleus is nitrogen–14. Write a nuclear equation for this decay.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "C¹⁴₆ → N¹⁴₇ + e⁰₋₁", marks: 7, contextNote: "The scheme prices the equation (7 × 1). (–3 for each additional incorrect species)" },
+    { id: "r1", kind: "criterion", verbatim: "C¹⁴₆ → N¹⁴₇ + e⁰₋₁", marks: 7, contextNote: "The scheme prices the equation (7 × 1). (–3 for each additional incorrect species)", permittedMarks: [0,1,2,3,4,5,6,7] },
     ],
   } as SecCard,
   {
@@ -2068,7 +2068,7 @@ export const CARDS: SecCard[] = [
     questionText: "Write the nuclear equation for this event.",
     tariffModel: {"kind":"fixed"}, totalMarks: 11,
     rows: [
-    { id: "r1", kind: "point", verbatim: "Be⁹₄ + He⁴₂ → C¹²₆ + n¹₀", marks: 11, contextNote: "The scheme prices the equation (11 × 1). (–3 for each additional incorrect species)" },
+    { id: "r1", kind: "criterion", verbatim: "Be⁹₄ + He⁴₂ → C¹²₆ + n¹₀", marks: 11, contextNote: "The scheme prices the equation (11 × 1). (–3 for each additional incorrect species)", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11] },
     ],
     figure: {
           "candId": "physics-2021-hl-q11-photo",
@@ -2294,7 +2294,7 @@ export const CARDS: SecCard[] = [
     questionText: "Write a nuclear equation for the pair annihilation of a proton and an antiproton.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "p¹₁ + p̅¹₋₁ = 2γ", marks: 7, contextNote: "The scheme prices the equation (7 × 1). (–3 for each additional incorrect species)" },
+    { id: "r1", kind: "criterion", verbatim: "p¹₁ + p̅¹₋₁ = 2γ", marks: 7, contextNote: "The scheme prices the equation (7 × 1). (–3 for each additional incorrect species)", permittedMarks: [0,1,2,3,4,5,6,7] },
     ],
   } as SecCard,
   {
@@ -2557,10 +2557,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain, with the aid of a labelled diagram, how a loudspeaker produces sound.",
     tariffModel: {"kind":"fixed"}, totalMarks: 11,
     rows: [
-    { id: "r1", kind: "point", verbatim: "current in the coil", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "creates a magnetic field", marks: 3 },
-    { id: "r3", kind: "point", verbatim: "force produced from the interaction between the two magnetic fields", marks: 3 },
-    { id: "r4", kind: "point", verbatim: "cone vibrates [to produce sound]", marks: 2, contextNote: "[–1 if no label present on diagram]" },
+    { id: "r1", kind: "criterion", verbatim: "current in the coil (3)\ncreates a magnetic field (3)\nforce produced from the interaction between the two magnetic fields (3)\ncone vibrates [to produce sound] (2)", marks: 11, contextNote: "[–1 if no label present on diagram]", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11] },
     ],
   } as SecCard,
   {
@@ -2587,9 +2584,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a labelled diagram of an experiment to demonstrate the wave nature of light.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "light source", marks: 2 },
-    { id: "r2", kind: "point", verbatim: "diffraction grating", marks: 2 },
-    { id: "r3", kind: "point", verbatim: "screen/spectrometer", marks: 2, contextNote: "[–1 if no label present on diagram]" },
+    { id: "r1", kind: "criterion", verbatim: "light source (2)\ndiffraction grating (2)\nscreen/spectrometer (2)", marks: 6, contextNote: "[–1 if no label present on diagram]", permittedMarks: [0,1,2,3,4,5,6] },
     ],
   } as SecCard,
   {
@@ -5086,7 +5081,7 @@ export const CARDS: SecCard[] = [
     questionText: "Ra–224 decays by releasing an alpha-particle. Write a nuclear equation for this decay.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "²²⁴₈₈Ra → ⁴₂He + ²²⁰₈₆Rn", marks: 7, contextNote: "[-3 for additional incorrect species] [7 × 1]: the scheme prices the equation one mark at a time." },
+    { id: "r1", kind: "criterion", verbatim: "²²⁴₈₈Ra → ⁴₂He + ²²⁰₈₆Rn", marks: 7, contextNote: "[-3 for additional incorrect species] [7 × 1]: the scheme prices the equation one mark at a time.", permittedMarks: [0,1,2,3,4,5,6,7] },
     ],
     figure: {
           "candId": "physics-2024-hl-q14bi-scheme",
@@ -5125,7 +5120,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r1", kind: "point", verbatim: "the time taken", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "for half of the nuclei to decay", marks: 3, contextNote: "[-1 for incorrect reference to atoms]" },
+    { id: "r2", kind: "criterion", verbatim: "for half of the nuclei to decay", marks: 3, contextNote: "[-1 for incorrect reference to atoms]", permittedMarks: [0,2,3] },
     ],
   } as SecCard,
   {
@@ -5915,7 +5910,7 @@ export const CARDS: SecCard[] = [
     questionText: "Write an equation to represent the decay of a neutron (n₀ ¹) by beta-decay.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "¹₀n → ¹₁p + ⁰₋₁e + ν̅", marks: 7, contextNote: "[-3 for additional incorrect species] [7 × 1]: the scheme prices the equation one mark at a time." },
+    { id: "r1", kind: "criterion", verbatim: "¹₀n → ¹₁p + ⁰₋₁e + ν̅", marks: 7, contextNote: "[-3 for additional incorrect species] [7 × 1]: the scheme prices the equation one mark at a time.", permittedMarks: [0,1,2,3,4,5,6,7] },
     ],
     questionFigure: {
           "candId": "physics-2024-hl-q12a-vii-question",
@@ -6426,7 +6421,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain the principle of the source of the Sun’s energy.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "fusion", marks: 7, contextNote: "[award 4 marks for reference to nuclear reactions / E = mc²]" },
+    { id: "r1", kind: "criterion", verbatim: "fusion", marks: 7, contextNote: "[award 4 marks for reference to nuclear reactions / E = mc²]", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -7447,7 +7442,7 @@ export const CARDS: SecCard[] = [
     questionText: "For a mass undergoing simple harmonic motion, explain what is meant by amplitude.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "maximum displacement", marks: 6, contextNote: "[accept reference to equilibrium position or extreme positions for 3 marks]" },
+    { id: "r1", kind: "criterion", verbatim: "maximum displacement", marks: 6, contextNote: "[accept reference to equilibrium position or extreme positions for 3 marks]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -7537,7 +7532,7 @@ export const CARDS: SecCard[] = [
     questionText: "Identify the type of glass, from the table, in which light travels fastest.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "Y", marks: 4, contextNote: "[accept n = c₁/c₂ for 3 marks]" },
+    { id: "r1", kind: "criterion", verbatim: "Y", marks: 4, contextNote: "[accept n = c₁/c₂ for 3 marks]", permittedMarks: [0,3,4] },
     ],
     figure: {
           "candId": "physics-2025-hl-q14b-table",
@@ -7885,7 +7880,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r1", kind: "criterion", verbatim: "formula", marks: 3, contextNote: "The scheme prints no answer here, only what earns the marks." },
-    { id: "r2", kind: "point", verbatim: "average value for f (≈ 12.1 cm)", marks: 3, contextNote: "(–1 if average not found)" },
+    { id: "r2", kind: "criterion", verbatim: "average value for f (≈ 12.1 cm)", marks: 3, contextNote: "(–1 if average not found)", permittedMarks: [0,2,3] },
     ],
     figure: {
           "candId": "physics-2021-hl-q2-table",
@@ -8226,9 +8221,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a labelled diagram of how the apparatus was arranged in this experiment.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "correct arrangement of bob", marks: 3, contextNote: "The scheme prints no answer here, only what earns the marks." },
-    { id: "r2", kind: "point", verbatim: "string", marks: 3 },
-    { id: "r3", kind: "alt", verbatim: "split cork or similar / timer / metre stick", marks: 3, contextNote: "(–1 if no diagram present or no label present)" },
+    { id: "r1", kind: "criterion", verbatim: "correct arrangement of bob (3)\nstring (3)\nsplit cork or similar / timer / metre stick (3)", marks: 9, contextNote: "The scheme prints no answer here, only what earns the marks.\n(–1 if no diagram present or no label present)", permittedMarks: [0,2,3,5,6,8,9] },
     ],
   } as SecCard,
   {
@@ -8368,10 +8361,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a labelled diagram of how the apparatus was arranged in this experiment.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "point", verbatim: "stretched string", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "newtonmeter / weights and pan", marks: 3 },
-    { id: "r3", kind: "point", verbatim: "metre stick / bridge(s) / paper rider", marks: 3 },
-    { id: "r4", kind: "point", verbatim: "tuning fork", marks: 3, contextNote: "(–1 if no diagram present or no label present)" },
+    { id: "r1", kind: "criterion", verbatim: "stretched string (3)\nnewtonmeter / weights and pan (3)\nmetre stick / bridge(s) / paper rider (3)\ntuning fork (3)", marks: 12, contextNote: "(–1 if no diagram present or no label present)", permittedMarks: [0,2,3,5,6,8,9,11,12] },
     ],
   } as SecCard,
   {
@@ -8410,10 +8400,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a labelled diagram of how the apparatus was arranged in this experiment.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "point", verbatim: "resistor (in liquid)", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "ohmmeter", marks: 3 },
-    { id: "r3", kind: "point", verbatim: "source of heat", marks: 3 },
-    { id: "r4", kind: "point", verbatim: "thermometer", marks: 3, contextNote: "(–1 if no diagram present or no label present)" },
+    { id: "r1", kind: "criterion", verbatim: "resistor (in liquid)", marks: 12, contextNote: "(3)\nohmmeter (3)\nsource of heat (3)\nthermometer (3)\n(–1 if no diagram present or no label present)", permittedMarks: [0,2,3,5,6,8,9,11,12] },
     ],
   } as SecCard,
   {
@@ -8427,10 +8414,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a labelled diagram of how the apparatus was arranged in this experiment.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "point", verbatim: "power source", marks: 3 },
-    { id: "r2", kind: "criterion", verbatim: "means of varying current", marks: 3, contextNote: "The scheme prints no answer here, only what earns the marks." },
-    { id: "r3", kind: "point", verbatim: "ammeter in series", marks: 3 },
-    { id: "r4", kind: "point", verbatim: "thermometer / coil (in water)", marks: 3, contextNote: "(–1 if no diagram present or no label present)" },
+    { id: "r1", kind: "criterion", verbatim: "power source (3)\nmeans of varying current (3)\nammeter in series (3)\nthermometer / coil (in water) (3)", marks: 12, contextNote: "The scheme prints no answer here, only what earns the marks.\n(–1 if no diagram present or no label present)", permittedMarks: [0,2,3,5,6,8,9,11,12] },
     ],
   } as SecCard,
   {
@@ -8443,8 +8427,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a labelled diagram to represent the second harmonic of a stationary wave in a pipe that is open at both ends.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "antinode shown at both ends", marks: 4 },
-    { id: "r2", kind: "point", verbatim: "one full wave shown (i.e. antinode-node-antinode-node-antinode)", marks: 3, contextNote: "(–1 if no label present)" },
+    { id: "r1", kind: "criterion", verbatim: "antinode shown at both ends (4)\none full wave shown (i.e. antinode-node-antinode-node-antinode) (3)", marks: 7, contextNote: "(–1 if no label present)", permittedMarks: [0,2,3,4,6,7] },
     ],
   } as SecCard,
   {
@@ -8542,8 +8525,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe with the aid of a labelled diagram the gold foil experiment.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "alpha source and gold target", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "flashes of light on detector", marks: 3, contextNote: "(–1 if no diagram present)" },
+    { id: "r1", kind: "criterion", verbatim: "alpha source and gold target (3)\nflashes of light on detector (3)", marks: 6, contextNote: "(–1 if no diagram present)", permittedMarks: [0,2,3,5,6] },
     ],
   } as SecCard,
   {
@@ -8718,9 +8700,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the net moment about the 0 cm position.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(2 × 0.321) + (1.2 × 0.506) + (3 × 0.722) = 3.4152 [N m]", marks: 3, contextNote: "[accept partial answer for 3, e.g. moment = force × distance, any moment calculated]" },
-    { id: "r2", kind: "point", verbatim: "(2.85 × 0.225) + (3.4 × 0.813) = 3.40545 [N m]", marks: 3 },
-    { id: "r3", kind: "point", verbatim: "3.4152 – 3.40545 = 0.00975 N m", marks: 3, contextNote: "[–1 if incorrect fulcrum used]" },
+    { id: "r1", kind: "criterion", verbatim: "(2 × 0.321) + (1.2 × 0.506) + (3 × 0.722) = 3.4152 [N m] (3)\n(2.85 × 0.225) + (3.4 × 0.813) = 3.40545 [N m] (3)\n3.4152 – 3.40545 = 0.00975 N m (3)", marks: 9, contextNote: "[accept partial answer for 3, e.g. moment = force × distance, any moment calculated]\n[–1 if incorrect fulcrum used]", permittedMarks: [0,2,3,5,6,8,9] },
     ],
     figure: {
           "candId": "physics-2022-hl-q1-table",
@@ -8832,10 +8812,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a labelled diagram of a moving-coil galvanometer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "point", verbatim: "magnet", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "coil", marks: 3 },
-    { id: "r3", kind: "point", verbatim: "[soft] iron core", marks: 3 },
-    { id: "r4", kind: "point", verbatim: "scale and pointer", marks: 3, contextNote: "[–1 if no label present on diagram]" },
+    { id: "r1", kind: "criterion", verbatim: "magnet (3)\ncoil (3)\n[soft] iron core (3)\nscale and pointer (3)", marks: 12, contextNote: "[–1 if no label present on diagram]", permittedMarks: [0,2,3,5,6,8,9,11,12] },
     ],
   } as SecCard,
   {
@@ -8899,8 +8876,7 @@ export const CARDS: SecCard[] = [
     questionText: "Indicate on a labelled diagram how these vertical forces were applied to the metre stick.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "weights [for downward forces]", marks: 2 },
-    { id: "r2", kind: "point", verbatim: "newtonmeters / weights and pulleys [for upward forces]", marks: 2, contextNote: "[–1 if no label present on diagram]" },
+    { id: "r1", kind: "criterion", verbatim: "weights [for downward forces] (2)\nnewtonmeters / weights and pulleys [for upward forces] (2)", marks: 4, contextNote: "[–1 if no label present on diagram]", permittedMarks: [0,1,2,3,4] },
     ],
   } as SecCard,
   {
@@ -9015,9 +8991,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a labelled diagram of how the apparatus was arranged in this experiment.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "point", verbatim: "transparent block", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "ray box / laser / pins", marks: 3 },
-    { id: "r3", kind: "point", verbatim: "detail e.g. paper, ruler, protractor", marks: 3, contextNote: "[–1 if no label present on diagram]" },
+    { id: "r1", kind: "criterion", verbatim: "transparent block (3)\nray box / laser / pins (3)\ndetail e.g. paper, ruler, protractor (3)", marks: 9, contextNote: "[–1 if no label present on diagram]", permittedMarks: [0,2,3,5,6,8,9] },
     ],
   } as SecCard,
   {
@@ -9031,10 +9005,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a labelled diagram of how the apparatus was arranged in this experiment.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "point", verbatim: "tube", marks: 3 },
-    { id: "r2", kind: "criterion", verbatim: "means of changing length", marks: 3, contextNote: "The scheme prints no answer here, only what earns the marks." },
-    { id: "r3", kind: "criterion", verbatim: "means of measuring length", marks: 3, contextNote: "The scheme prints no answer here, only what earns the marks." },
-    { id: "r4", kind: "point", verbatim: "tuning fork[s]", marks: 3, contextNote: "[–1 if no label present on diagram]" },
+    { id: "r1", kind: "criterion", verbatim: "tube (3)\nmeans of changing length (3)\nmeans of measuring length (3)\ntuning fork[s] (3)", marks: 12, contextNote: "The scheme prints no answer here, only what earns the marks.\n[–1 if no label present on diagram]", permittedMarks: [0,2,3,5,6,8,9,11,12] },
     ],
   } as SecCard,
   {
@@ -9071,10 +9042,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a labelled diagram of how the apparatus was arranged in this experiment.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "point", verbatim: "heating coil", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "power supply / battery", marks: 3 },
-    { id: "r3", kind: "point", verbatim: "ammeter in series", marks: 3 },
-    { id: "r4", kind: "point", verbatim: "thermometer", marks: 3, contextNote: "[–1 if no label present on diagram]" },
+    { id: "r1", kind: "criterion", verbatim: "heating coil (3)\npower supply / battery (3)\nammeter in series (3)\nthermometer (3)", marks: 12, contextNote: "[–1 if no label present on diagram]", permittedMarks: [0,2,3,5,6,8,9,11,12] },
     ],
   } as SecCard,
   {
@@ -9140,8 +9108,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a labelled diagram of the forces acting on the object when the string has its minimum tension.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "weight acting downwards", marks: 2, contextNote: "[–2 for each additional incorrect force; ignore references to centripetal force]" },
-    { id: "r2", kind: "point", verbatim: "tension acting downwards", marks: 2, contextNote: "[ –1 if no label present on diagram]" },
+    { id: "r1", kind: "criterion", verbatim: "weight acting downwards (2)\ntension acting downwards (2)", marks: 4, contextNote: "[–2 for each additional incorrect force; ignore references to centripetal force]\n[ –1 if no label present on diagram]", permittedMarks: [0,1,2,3,4] },
     ],
   } as SecCard,
   {
@@ -9263,7 +9230,7 @@ export const CARDS: SecCard[] = [
     questionText: "Write a nuclear equation for the interaction between a proton and a nucleus of lithium–7.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "point", verbatim: "⁷₃Li + ¹₁p → 2⁴₂He", marks: 9, contextNote: "The scheme prices the equation [9 × 1]. [–3 for each additional incorrect species]" },
+    { id: "r1", kind: "criterion", verbatim: "⁷₃Li + ¹₁p → 2⁴₂He", marks: 9, contextNote: "The scheme prices the equation [9 × 1]. [–3 for each additional incorrect species]", permittedMarks: [0,1,2,3,4,5,6,7,8,9] },
     ],
   } as SecCard,
   {
@@ -9805,7 +9772,7 @@ export const CARDS: SecCard[] = [
     questionText: "Write a nuclear equation for the alpha decay of plutonium–238.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "r1", kind: "point", verbatim: "²³⁸₉₄Pu → ²³⁴₉₂U + ⁴₂He", marks: 8, contextNote: "[–3 for each additional incorrect species] [8 × 1]: the scheme prices the equation one mark at a time." },
+    { id: "r1", kind: "criterion", verbatim: "²³⁸₉₄Pu → ²³⁴₉₂U + ⁴₂He", marks: 8, contextNote: "[–3 for each additional incorrect species] [8 × 1]: the scheme prices the equation one mark at a time.", permittedMarks: [0,1,2,3,4,5,6,7,8] },
     ],
     figure: {
           "candId": "physics-2023-hl-q9i-scheme",
@@ -10233,9 +10200,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a labelled diagram of how the apparatus was arranged in this experiment.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "r1", kind: "point", verbatim: "trolley", marks: 4 },
-    { id: "r2", kind: "point", verbatim: "applied force", marks: 3 },
-    { id: "r3", kind: "point", verbatim: "ticker timer/light gates", marks: 3, contextNote: "[–1 if no label present on diagram]" },
+    { id: "r1", kind: "criterion", verbatim: "trolley (4)\napplied force (3)\nticker timer/light gates (3)", marks: 10, contextNote: "[–1 if no label present on diagram]", permittedMarks: [0,2,3,4,5,6,7,9,10] },
     ],
   } as SecCard,
   {
@@ -10491,10 +10456,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a labelled diagram of the apparatus used in this experiment.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "r1", kind: "point", verbatim: "ice", marks: 2 },
-    { id: "r2", kind: "point", verbatim: "calorimeter with water", marks: 2 },
-    { id: "r3", kind: "point", verbatim: "balance", marks: 2 },
-    { id: "r4", kind: "point", verbatim: "thermometer", marks: 2, contextNote: "[–1 if no label present on diagram]" },
+    { id: "r1", kind: "criterion", verbatim: "ice (2)\ncalorimeter with water (2)\nbalance (2)\nthermometer (2)", marks: 8, contextNote: "[–1 if no label present on diagram]", permittedMarks: [0,1,2,3,4,5,6,7,8] },
     ],
   } as SecCard,
   {
@@ -10636,7 +10598,7 @@ export const CARDS: SecCard[] = [
     questionText: "Write a nuclear equation to represent the beta decay of Iodine–131.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "¹³¹₅₃I → ¹³¹₅₄Xe + ⁰₋₁β", marks: 7, contextNote: "[–3 additional incorrect species] [7 × 1]: the scheme prices the equation one mark at a time." },
+    { id: "r1", kind: "criterion", verbatim: "¹³¹₅₃I → ¹³¹₅₄Xe + ⁰₋₁β", marks: 7, contextNote: "[–3 additional incorrect species] [7 × 1]: the scheme prices the equation one mark at a time.", permittedMarks: [0,1,2,3,4,5,6,7] },
     ],
     figure: {
           "candId": "physics-2025-hl-q14c-ii-scheme",
@@ -10763,9 +10725,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a labelled diagram of the arrangement of the apparatus used in this experiment.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "tube", marks: 4, contextNote: "The scheme prints no answer here, only what earns the marks." },
-    { id: "r2", kind: "criterion", verbatim: "means of varying length l", marks: 4, contextNote: "The scheme prints no answer here, only what earns the marks." },
-    { id: "r3", kind: "point", verbatim: "tuning fork / metre stick", marks: 4, contextNote: "[–1 if no label present on diagram]" },
+    { id: "r1", kind: "criterion", verbatim: "tube (4)\nmeans of varying length l (4)\ntuning fork / metre stick (4)", marks: 12, contextNote: "The scheme prints no answer here, only what earns the marks.\n[–1 if no label present on diagram]", permittedMarks: [0,3,4,7,8,11,12] },
     ],
   } as SecCard,
   {
@@ -11190,7 +11150,7 @@ export const CARDS: SecCard[] = [
     questionText: "State the nuclear equation for the reaction in the experiment.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "r1", kind: "point", verbatim: "¹₁H + ⁷₃Li → ⁴₂He + ⁴₂He", marks: 8, contextNote: "[–2 additional incorrect species] [4 × 2]: the scheme prices the four nuclei." },
+    { id: "r1", kind: "criterion", verbatim: "¹₁H + ⁷₃Li → ⁴₂He + ⁴₂He", marks: 8, contextNote: "[–2 additional incorrect species] [4 × 2]: the scheme prices the four nuclei.", permittedMarks: [0,2,4,6,8] },
     ],
     figure: {
           "candId": "physics-2025-hl-q12a-i-scheme",
@@ -11228,7 +11188,7 @@ export const CARDS: SecCard[] = [
     questionText: "Write a nuclear equation for this decay.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "¹⁸₉F → ¹⁸₈O + ⁰₊₁e", marks: 7, contextNote: "[–3 additional incorrect species] [7 × 1]: the scheme prices the equation one mark at a time." },
+    { id: "r1", kind: "criterion", verbatim: "¹⁸₉F → ¹⁸₈O + ⁰₊₁e", marks: 7, contextNote: "[–3 additional incorrect species] [7 × 1]: the scheme prices the equation one mark at a time.", permittedMarks: [0,1,2,3,4,5,6,7] },
     ],
     figure: {
           "candId": "physics-2025-hl-q12a-ix-scheme",
@@ -11295,9 +11255,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a labelled diagram to show how the apparatus was arranged in this experiment.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "point", verbatim: "trapped gas", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "pressure gauge", marks: 3 },
-    { id: "r3", kind: "point", verbatim: "method of reading volume", marks: 3, contextNote: "[–1 if no label present on diagram]" },
+    { id: "r1", kind: "criterion", verbatim: "trapped gas (3)\npressure gauge (3)\nmethod of reading volume (3)", marks: 9, contextNote: "[–1 if no label present on diagram]", permittedMarks: [0,2,3,5,6,8,9] },
     ],
   } as SecCard,
   {
@@ -11503,8 +11461,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe, with the aid of a labelled diagram, how the student determined the length of the pendulum.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "measure distance from fixed point to", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "centre of bob", marks: 3, contextNote: "[–1 if no label present on diagram]" },
+    { id: "r1", kind: "criterion", verbatim: "measure distance from fixed point to (3)\ncentre of bob (3)", marks: 6, contextNote: "[–1 if no label present on diagram]", permittedMarks: [0,2,3,5,6] },
     ],
   } as SecCard,
   {
@@ -11610,9 +11567,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a labelled diagram to show how the apparatus was arranged in this experiment.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "point", verbatim: "spectrometer / screen", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "light source", marks: 3 },
-    { id: "r3", kind: "point", verbatim: "diffraction grating", marks: 3, contextNote: "[–1 if no label present on diagram]" },
+    { id: "r1", kind: "criterion", verbatim: "spectrometer / screen (3)\nlight source (3)\ndiffraction grating (3)", marks: 9, contextNote: "[–1 if no label present on diagram]", permittedMarks: [0,2,3,5,6,8,9] },
     ],
   } as SecCard,
   {
@@ -11718,9 +11673,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a labelled diagram of the apparatus used in the experiment.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "point", verbatim: "calorimeter with water", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "steam generator", marks: 3 },
-    { id: "r3", kind: "point", verbatim: "point of detail e.g. steam trap / thermometer / lagging", marks: 3, contextNote: "[–1 if no label present on diagram]" },
+    { id: "r1", kind: "criterion", verbatim: "calorimeter with water (3)\nsteam generator (3)\npoint of detail e.g. steam trap / thermometer / lagging (3)", marks: 9, contextNote: "[–1 if no label present on diagram]", permittedMarks: [0,2,3,5,6,8,9] },
     ],
   } as SecCard,
   {
@@ -11908,9 +11861,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a labelled diagram to show how the apparatus was arranged in this experiment.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "point", verbatim: "connected conductor in liquid", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "thermometer", marks: 3 },
-    { id: "r3", kind: "point", verbatim: "ohmmeter", marks: 3, contextNote: "[–1 if no label present on diagram]" },
+    { id: "r1", kind: "criterion", verbatim: "connected conductor in liquid (3)\nthermometer (3)\nohmmeter (3)", marks: 9, contextNote: "[–1 if no label present on diagram]", permittedMarks: [0,2,3,5,6,8,9] },
     ],
   } as SecCard,
   {
@@ -13636,7 +13587,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain what is meant by a bi-polar transistor.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "consists of npn / pnp", marks: 6, contextNote: "The scheme prices this one line [2 + 2 + 2] and prints no split of it." },
+    { id: "r1", kind: "criterion", verbatim: "consists of npn / pnp", marks: 6, contextNote: "The scheme prices this one line [2 + 2 + 2] and prints no split of it.", permittedMarks: [0,2,4,6] },
     ],
   } as SecCard,
   {
@@ -14398,7 +14349,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r1", kind: "point", verbatim: "s=ut+ ½ at² / v²=u²+2as", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "s=20+1.6=21.6 m", marks: 3, contextNote: "[–1 if addition of 1.6 m is omitted]" },
+    { id: "r2", kind: "criterion", verbatim: "s=20+1.6=21.6 m", marks: 3, contextNote: "[–1 if addition of 1.6 m is omitted]", permittedMarks: [0,2,3] },
     ],
   } as SecCard,
   {
@@ -14617,7 +14568,7 @@ export const CARDS: SecCard[] = [
     questionText: "Write a nuclear equation for the first decay in this series.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "²³⁸₉₂U → ⁴₂He + ²³⁴₉₀Th", marks: 7, contextNote: "The scheme prices the equation \"7 × 1\"." },
+    { id: "r1", kind: "criterion", verbatim: "²³⁸₉₂U → ⁴₂He + ²³⁴₉₀Th", marks: 7, contextNote: "The scheme prices the equation \"7 × 1\".", permittedMarks: [0,1,2,3,4,5,6,7] },
     ],
   } as SecCard,
   {
@@ -14631,7 +14582,7 @@ export const CARDS: SecCard[] = [
     questionText: "Write a nuclear equation for the final decay in this series.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "²⁰⁶₈₁Tl → ⁰₋₁e + ²⁰⁶₈₂Pb", marks: 7, contextNote: "The scheme prices the equation \"7 × 1\"." },
+    { id: "r1", kind: "criterion", verbatim: "²⁰⁶₈₁Tl → ⁰₋₁e + ²⁰⁶₈₂Pb", marks: 7, contextNote: "The scheme prices the equation \"7 × 1\".", permittedMarks: [0,1,2,3,4,5,6,7] },
     ],
   } as SecCard,
   {
@@ -14955,8 +14906,8 @@ export const CARDS: SecCard[] = [
     questionText: "What is nuclear fission?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "Splitting of a large nucleus into smaller nuclei", marks: 3, contextNote: "[−1 for “atom” instead of nucleus] [−1 for omission of nuclear size]" },
-    { id: "r2", kind: "point", verbatim: "With the emission of energy and neutrons", marks: 3, contextNote: "[−1 for omission of neutrons]" },
+    { id: "r1", kind: "criterion", verbatim: "Splitting of a large nucleus into smaller nuclei", marks: 3, contextNote: "[−1 for “atom” instead of nucleus] [−1 for omission of nuclear size]", permittedMarks: [0,1,2,3] },
+    { id: "r2", kind: "criterion", verbatim: "With the emission of energy and neutrons", marks: 3, contextNote: "[−1 for omission of neutrons]", permittedMarks: [0,2,3] },
     ],
   } as SecCard,
   {
@@ -16027,9 +15978,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a labelled diagram to show the forces acting on the book as it moves on the table.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "force up", marks: 3, contextNote: "(–1 for each incorrect force)" },
-    { id: "r2", kind: "point", verbatim: "(equal) force down", marks: 2 },
-    { id: "r3", kind: "point", verbatim: "net horizontal force to the left", marks: 2 },
+    { id: "r1", kind: "criterion", verbatim: "force up", marks: 7, contextNote: "(3)\n(equal) force down (2)\nnet horizontal force to the left (2)\n(–1 for each incorrect force)", permittedMarks: [0,1,2,3,4,5,6,7] },
     ],
   } as SecCard,
   {
@@ -16084,7 +16033,7 @@ export const CARDS: SecCard[] = [
     questionText: "Power P is generated in a resistor of resistance R when a potential difference V is applied across it. Write P in terms of R and V.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "V²/R", marks: 7, contextNote: "(allow 4 marks for VI or I²R or V=IR)" },
+    { id: "r1", kind: "criterion", verbatim: "V²/R", marks: 7, contextNote: "(allow 4 marks for VI or I²R or V=IR)", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -16229,7 +16178,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r1", kind: "point", verbatim: "T²= 4π²R³/(Gm) / (86400)²= 4π²R³/((6.67×10⁻¹¹)(6.0×10²⁴))", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "h= 3.596 × 10⁷ m / 36000 km", marks: 3, contextNote: "(–1 if answer left as R= 4.236 × 10⁷ m / 42360 km)" },
+    { id: "r2", kind: "criterion", verbatim: "h= 3.596 × 10⁷ m / 36000 km", marks: 3, contextNote: "(–1 if answer left as R= 4.236 × 10⁷ m / 42360 km)", permittedMarks: [0,2,3] },
     ],
   } as SecCard,
   {
@@ -16581,7 +16530,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r1", kind: "point", verbatim: "eV / hf", marks: 3 },
     { id: "r2", kind: "point", verbatim: "eV=hf / (1.6×10⁻¹⁹)(50×10³)=(6.6×10⁻³⁴)f", marks: 3 },
-    { id: "r3", kind: "point", verbatim: "λ= 2.5×10⁻¹¹ m", marks: 3, contextNote: "(–1 if answer left as f = 1.2×10¹⁹ Hz)" },
+    { id: "r3", kind: "criterion", verbatim: "λ= 2.5×10⁻¹¹ m", marks: 3, contextNote: "(–1 if answer left as f = 1.2×10¹⁹ Hz)", permittedMarks: [0,2,3] },
     ],
   } as SecCard,
   {
@@ -18017,7 +17966,7 @@ export const CARDS: SecCard[] = [
     questionText: "Write an expression for the electric field intensity E at a distance d from a charge Q.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "Q/(4πϵd²)", marks: 7, contextNote: "The scheme allows 4 marks for Coulomb’s force formula or E = F/Q." },
+    { id: "r1", kind: "criterion", verbatim: "Q/(4πϵd²)", marks: 7, contextNote: "The scheme allows 4 marks for Coulomb’s force formula or E = F/Q.", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2018-hl-q5g-charge",
@@ -18349,8 +18298,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a labelled diagram to represent the fundamental frequency of a stationary wave in a pipe that is closed at one end.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "node at closed end", marks: 3, contextNote: "(–1 if neither node nor antinode labelled)" },
-    { id: "r2", kind: "point", verbatim: "antinode at open end with no other nodes", marks: 3 },
+    { id: "r1", kind: "criterion", verbatim: "node at closed end (3)\nantinode at open end with no other nodes (3)", marks: 6, contextNote: "(–1 if neither node nor antinode labelled)", permittedMarks: [0,2,3,5,6] },
     ],
   } as SecCard,
   {
@@ -18410,7 +18358,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain the terms nuclear fission and specific heat capacity.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "point", verbatim: "splitting of a (large) nucleus into two (similar sized) nuclei", marks: 3, contextNote: "(–1 for atom instead of nucleus)" },
+    { id: "r1", kind: "criterion", verbatim: "splitting of a (large) nucleus into two (similar sized) nuclei", marks: 3, contextNote: "(–1 for atom instead of nucleus)", permittedMarks: [0,2,3] },
     { id: "r2", kind: "point", verbatim: "with the emission of energy/neutrons", marks: 3 },
     { id: "r3", kind: "point", verbatim: "the energy required to change the temperature", marks: 3 },
     { id: "r4", kind: "point", verbatim: "of 1 kg by 1 K", marks: 3 },
@@ -19738,7 +19686,7 @@ export const CARDS: SecCard[] = [
     { id: "r1", kind: "point", verbatim: "mw= 48.4", marks: 2 },
     { id: "r2", kind: "point", verbatim: "∆θw= 14.5", marks: 2 },
     { id: "r3", kind: "point", verbatim: "∆θi= 12.0", marks: 2 },
-    { id: "r4", kind: "point", verbatim: "mil+ micw∆θi= mwcw∆θw+ mccc∆θc", marks: 6, contextNote: "The scheme deducts three marks for each omitted or incorrect Δθ block; it allows three of the six marks for any one block if no equation marks were already awarded." },
+    { id: "r4", kind: "criterion", verbatim: "mil+ micw∆θi= mwcw∆θw+ mccc∆θc", marks: 6, contextNote: "The scheme deducts three marks for each omitted or incorrect Δθ block; it allows three of the six marks for any one block if no equation marks were already awarded.", permittedMarks: [0,3,6] },
     { id: "r5", kind: "point", verbatim: "(8.2)l+ (8.2)(4180)(12) = (48.4)(4180)(14.5) + (61.8)(390)(14.5)", marks: 3 },
     { id: "r6", kind: "point", verbatim: "l= 3.5× 10⁵ J kg⁻¹", marks: 3 },
     ],
@@ -19793,7 +19741,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a circuit diagram for the apparatus used in this experiment.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "point", verbatim: "power supply, bulb, ammeter, voltmeter", marks: 3, contextNote: "The scheme deducts one mark for each missing component." },
+    { id: "r1", kind: "criterion", verbatim: "power supply, bulb, ammeter, voltmeter", marks: 3, contextNote: "The scheme deducts one mark for each missing component.", permittedMarks: [0,1,2,3] },
     { id: "r2", kind: "point", verbatim: "power supply, bulb and ammeter in series", marks: 3 },
     { id: "r3", kind: "point", verbatim: "voltmeter in parallel with bulb", marks: 3 },
     { id: "r4", kind: "criterion", verbatim: "means of varying voltage", marks: 3, contextNote: "The scheme prints this marking criterion rather than a worked answer." },
@@ -22552,9 +22500,9 @@ export const CARDS: SecCard[] = [
     questionText: "Lise Meitner and Marie Curie are the only women scientists to have elements named after them. In the case of Meitner this was for her work on fission and in the case of Curie it was for her discovery of radium and her work on radioactivity. Explain the underlined terms.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "point", verbatim: "the breaking up of a large nucleus into smaller nuclei", marks: 3, contextNote: "The scheme deducts one mark for “atom” instead of “nucleus” and one for omission of nuclear size." },
+    { id: "r1", kind: "criterion", verbatim: "the breaking up of a large nucleus into smaller nuclei", marks: 3, contextNote: "The scheme deducts one mark for “atom” instead of “nucleus” and one for omission of nuclear size.", permittedMarks: [0,1,2,3] },
     { id: "r2", kind: "point", verbatim: "with the release of energy and neutrons", marks: 3, contextNote: "The scheme deducts one mark for omission of neutrons." },
-    { id: "r3", kind: "point", verbatim: "the (spontaneous) disintegration of a nucleus", marks: 3, contextNote: "The scheme deducts one mark for “atom” instead of “nucleus”." },
+    { id: "r3", kind: "criterion", verbatim: "the (spontaneous) disintegration of a nucleus", marks: 3, contextNote: "The scheme deducts one mark for “atom” instead of “nucleus”.", permittedMarks: [0,2,3] },
     { id: "r4", kind: "point", verbatim: "with the emission of one or more types of radiation", marks: 3 },
     ],
     questionFigure: {
@@ -23468,7 +23416,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe, with the aid of a labelled diagram, how the student obtained the data.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "point", verbatim: "Diagram — • volume scale • pressure gauge • method of changing volume/pressure", marks: 3, contextNote: "The three apparatus features share 3 marks; deduct one for each missing or incorrect part." },
+    { id: "r1", kind: "criterion", verbatim: "Diagram — • volume scale • pressure gauge • method of changing volume/pressure", marks: 3, contextNote: "The three apparatus features share 3 marks; deduct one for each missing or incorrect part.", permittedMarks: [0,1,2,3] },
     { id: "r2", kind: "point", verbatim: "Labelled column of air/gas", marks: 3 },
     { id: "r3", kind: "point", verbatim: "Read pressure (from gauge) and volume (from scale)", marks: 3 },
     { id: "r4", kind: "point", verbatim: "Change pressure/volume (and repeat measurements)", marks: 3 },
@@ -23639,7 +23587,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 18,
     rows: [
     { id: "r1", kind: "anyN", verbatim: "Δθₛ = 70 K / Δθw = 19 K / mₛ = 0.0026 kg / mw = 0.0834 kg", marks: null, contextNote: "All four data conversions are required, 2 marks each.", group: {"claimMax":4,"perOption":2,"options":["Δθₛ = 70 K","Δθw = 19 K","mₛ = 0.0026 kg","mw = 0.0834 kg"]} },
-    { id: "r2", kind: "point", verbatim: "ml + mcΔθ = mcΔθ", marks: 6, contextNote: "The three heat terms each carry 2 marks." },
+    { id: "r2", kind: "criterion", verbatim: "ml + mcΔθ = mcΔθ", marks: 6, contextNote: "The three heat terms each carry 2 marks.", permittedMarks: [0,2,4,6] },
     { id: "r3", kind: "point", verbatim: "(0.0026 × l) + (0.0026 × 4180 × 70) = 0.0834 × 4180 × 19", marks: 2 },
     { id: "r4", kind: "point", verbatim: "l = 2.25 × 10⁶ J kg⁻¹", marks: 2 },
     ],
@@ -24041,7 +23989,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r1", kind: "point", verbatim: "Current which in two (parallel) conductors", marks: 2, contextNote: "This is the SI definition examined in the 2015 paper." },
     { id: "r2", kind: "point", verbatim: "Placed one metre apart (in a vacuum)", marks: 2 },
-    { id: "r3", kind: "point", verbatim: "Causes a force of 2 × 10⁻⁷ N m⁻¹", marks: 3, contextNote: "Deduct one mark for missing or incorrect units." },
+    { id: "r3", kind: "criterion", verbatim: "Causes a force of 2 × 10⁻⁷ N m⁻¹", marks: 3, contextNote: "Deduct one mark for missing or incorrect units.", permittedMarks: [0,2,3] },
     ],
   } as SecCard,
   {
@@ -24076,7 +24024,7 @@ export const CARDS: SecCard[] = [
     questionText: "The first artificial transmutation of an atom was achieved by Rutherford in 1919. An alpha-particle collided with a nitrogen–14 nucleus to create an isotope of oxygen and a proton. Write a nuclear equation for this transmutation.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "N¹⁴₇ + He⁴₂ → O¹⁷₈ + H¹₁", marks: 7, contextNote: "Deduct one mark for each missing or incorrect part." },
+    { id: "r1", kind: "criterion", verbatim: "N¹⁴₇ + He⁴₂ → O¹⁷₈ + H¹₁", marks: 7, contextNote: "Deduct one mark for each missing or incorrect part.", permittedMarks: [0,1,2,3,4,5,6,7] },
     ],
     figure: {
           "candId": "physics-2015-hl-q5-nuclear-solution",
@@ -24505,8 +24453,8 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
     { id: "r1", kind: "point", verbatim: "d = 24 cm", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "E = Q/4πεd²", marks: 6, contextNote: "The denominator is 4πεd². The scheme also allows F = q₁q₂/(4πεd²) and E = F/q, worth 3 marks each." },
-    { id: "r3", kind: "point", verbatim: "E = 5.9 × 10⁵ N C⁻¹ away (from the centre of the dome)", marks: 3, contextNote: "Deduct one mark if the direction is missing or incorrect." },
+    { id: "r2", kind: "criterion", verbatim: "E = Q/4πεd²", marks: 6, contextNote: "The denominator is 4πεd². The scheme also allows F = q₁q₂/(4πεd²) and E = F/q, worth 3 marks each.", permittedMarks: [0,3,6] },
+    { id: "r3", kind: "criterion", verbatim: "E = 5.9 × 10⁵ N C⁻¹ away (from the centre of the dome)", marks: 3, contextNote: "Deduct one mark if the direction is missing or incorrect.", permittedMarks: [0,2,3] },
     ],
     figure: {
           "candId": "physics-2015-hl-q8-dome",
@@ -24719,7 +24667,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name one fundamental particle that is subject to the strong nuclear force.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r1", kind: "point", verbatim: "Quark", marks: 3, contextNote: "The scheme awards 2 marks for a non-fundamental hadron, for example a proton." },
+    { id: "r1", kind: "criterion", verbatim: "Quark", marks: 3, contextNote: "The scheme awards 2 marks for a non-fundamental hadron, for example a proton.", permittedMarks: [0,2,3] },
     ],
   } as SecCard,
   {
@@ -24856,7 +24804,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe, with the aid of a labelled diagram, the principle of operation of the moving-coil loudspeaker.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "point", verbatim: "Coil, magnet, cone", marks: 3, contextNote: "Deduct one mark for each missing or incorrect part." },
+    { id: "r1", kind: "criterion", verbatim: "Coil, magnet, cone", marks: 3, contextNote: "Deduct one mark for each missing or incorrect part.", permittedMarks: [0,1,2,3] },
     { id: "r2", kind: "point", verbatim: "A.c. signal", marks: 3 },
     { id: "r3", kind: "point", verbatim: "Force on coil which changes direction", marks: 3 },
     { id: "r4", kind: "point", verbatim: "Coil and cone vibrate", marks: 3 },
@@ -25187,7 +25135,7 @@ export const CARDS: SecCard[] = [
     questionText: "Ignoring friction, calculate her maximum velocity when she has travelled 400 m.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "point", verbatim: "mgh = ½mv² // v² = u² + 2as", marks: 6, contextNote: "If no other marks are awarded, the scheme allows 3 marks for a correct energy formula." },
+    { id: "r1", kind: "criterion", verbatim: "mgh = ½mv² // v² = u² + 2as", marks: 6, contextNote: "If no other marks are awarded, the scheme allows 3 marks for a correct energy formula.", permittedMarks: [0,3,6] },
     { id: "r2", kind: "point", verbatim: "v = 42 m s⁻¹", marks: 3 },
     ],
     figure: {
@@ -25233,7 +25181,7 @@ export const CARDS: SecCard[] = [
     questionText: "What force does the snow drift exert on her?",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r1", kind: "point", verbatim: "F = 3727.5 (N) in opposite direction", marks: 3, contextNote: "Deduct one mark if direction is missing or incorrect." },
+    { id: "r1", kind: "criterion", verbatim: "F = 3727.5 (N) in opposite direction", marks: 3, contextNote: "Deduct one mark if direction is missing or incorrect.", permittedMarks: [0,2,3] },
     ],
     figure: {
           "candId": "physics-2015-hl-q12-skier",
@@ -25427,7 +25375,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is meant by the term radioactive?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(Spontaneous) disintegration of a nucleus (–1 for atom instead of nucleus)", marks: 3, contextNote: "Deduct one mark for “atom” instead of “nucleus”." },
+    { id: "r1", kind: "criterion", verbatim: "(Spontaneous) disintegration of a nucleus (–1 for atom instead of nucleus)", marks: 3, contextNote: "Deduct one mark for “atom” instead of “nucleus”.", permittedMarks: [0,2,3] },
     { id: "r2", kind: "point", verbatim: "With the emission of radiation", marks: 3 },
     ],
     figure: {
@@ -25451,10 +25399,10 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 13,
     rows: [
     { id: "r1", kind: "point", verbatim: "Geiger-Müller tube/counter", marks: 6, contextNote: "Each complete alternative method retains the stated marks; do not add the methods together.", route: "geiger-muller" },
-    { id: "r2", kind: "point", verbatim: "Diagram: • cathode / • wire anode / • (low pressure inert) gas / • case", marks: 4, contextNote: "All four features belong to this detector. Deduct one mark for each missing item.", route: "geiger-muller" },
+    { id: "r2", kind: "criterion", verbatim: "Diagram: • cathode / • wire anode / • (low pressure inert) gas / • case", marks: 4, contextNote: "All four features belong to this detector. Deduct one mark for each missing item.", permittedMarks: [0,1,2,3,4], route: "geiger-muller" },
     { id: "r3", kind: "point", verbatim: "Ionisation of gas", marks: 3, route: "geiger-muller" },
     { id: "r4", kind: "point", verbatim: "Solid-state detector", marks: 6, route: "solid-state" },
-    { id: "r5", kind: "point", verbatim: "Diagram: • cathode / • anode / • semiconductor material / • housing", marks: 4, contextNote: "All four features belong to this detector. Deduct one mark for each missing item.", route: "solid-state" },
+    { id: "r5", kind: "criterion", verbatim: "Diagram: • cathode / • anode / • semiconductor material / • housing", marks: 4, contextNote: "All four features belong to this detector. Deduct one mark for each missing item.", permittedMarks: [0,1,2,3,4], route: "solid-state" },
     { id: "r6", kind: "point", verbatim: "Free electrons + holes produced", marks: 3, route: "solid-state" },
     ],
     figure: {
@@ -25553,7 +25501,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r1", kind: "point", verbatim: "0.3251 × 0.84 = 0.273 kg m s⁻¹", marks: 3 },
     { id: "r2", kind: "point", verbatim: "(0.3251 + 0.3498) × 0.41 = 0.277 kg m s⁻¹", marks: 3 },
-    { id: "r3", kind: "alt", verbatim: "0.273 kg m s⁻¹ ≈ 0.277 kg m s⁻¹/ or equivalent", marks: 3, contextNote: "The scheme awards 3 marks for the formula alone, and deducts one for missing or incorrect units." },
+    { id: "r3", kind: "criterion", verbatim: "0.273 kg m s⁻¹ ≈ 0.277 kg m s⁻¹/ or equivalent", marks: 3, contextNote: "The scheme awards 3 marks for the formula alone, and deducts one for missing or incorrect units.", permittedMarks: [0,2,3] },
     ],
     figure: {
           "candId": "physics-2014-hl-q1-data",
@@ -25648,12 +25596,12 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate a value for the refractive index of the substance by drawing a suitable graph based on the recorded data.",
     tariffModel: {"kind":"fixed"}, totalMarks: 18,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "sin i and sin r calculated", marks: 3, contextNote: "Deduct one mark for each incorrect value." },
-    { id: "r2", kind: "criterion", verbatim: "axes labelled", marks: 3, contextNote: "The scheme prints this marking criterion rather than a worked answer." },
-    { id: "r3", kind: "criterion", verbatim: "6 points plotted", marks: 3, contextNote: "Deduct one mark for each incorrect point; all seven printed pairs, including the outlier, are retained in the question." },
+    { id: "r1", kind: "criterion", verbatim: "sin i and sin r calculated", marks: 3, contextNote: "Deduct one mark for each incorrect value.", permittedMarks: [0,1,2,3] },
+    { id: "r2", kind: "criterion", verbatim: "axes labelled", marks: 3, contextNote: "The scheme prints this marking criterion rather than a worked answer.\nDeduct one mark for an inappropriate scale.", permittedMarks: [0,2,3] },
+    { id: "r3", kind: "criterion", verbatim: "6 points plotted", marks: 3, contextNote: "Deduct one mark for each incorrect point; all seven printed pairs, including the outlier, are retained in the question.", permittedMarks: [0,1,2,3] },
     { id: "r4", kind: "criterion", verbatim: "straight line with good fit", marks: 3, contextNote: "The scheme prints this marking criterion rather than a worked answer." },
     { id: "r5", kind: "criterion", verbatim: "method for finding slope", marks: 3, contextNote: "The scheme prints this marking criterion rather than a worked answer." },
-    { id: "r6", kind: "point", verbatim: "slope = n ≈ 1.44", marks: 3, contextNote: "Deduct one mark for an inappropriate scale." },
+    { id: "r6", kind: "point", verbatim: "slope = n ≈ 1.44", marks: 3 },
     ],
     figure: {
           "candId": "physics-2014-hl-q2-data",
@@ -25697,9 +25645,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a labelled diagram of the apparatus used in the experiment.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(vibrating) tuning fork", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "column of air", marks: 3 },
-    { id: "r3", kind: "point", verbatim: "means of changing length of column / metre stick and callipers", marks: 3, contextNote: "Deduct one mark if the diagram has no label." },
+    { id: "r1", kind: "criterion", verbatim: "(vibrating) tuning fork (3)\ncolumn of air (3)\nmeans of changing length of column / metre stick and callipers (3)", marks: 9, contextNote: "Deduct one mark if the diagram has no label.", permittedMarks: [0,2,3,5,6,8,9] },
     ],
     figure: {
           "candId": "physics-2014-hl-q3-data",
@@ -25769,7 +25715,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why was it necessary to measure the diameter of the air column?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "because wave exists partially above the top of the tube", marks: 6, contextNote: "The scheme accepts “end correction” or “error in length” alone for 3 marks." },
+    { id: "r1", kind: "criterion", verbatim: "because wave exists partially above the top of the tube", marks: 6, contextNote: "The scheme accepts “end correction” or “error in length” alone for 3 marks.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2014-hl-q3-data",
@@ -25880,7 +25826,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r1", kind: "point", verbatim: "I² = 2.56", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "highest temperature ≈ 25.3 °C", marks: 3, contextNote: "Deduct one for failing to add the initial 20 °C, and one for missing or incorrect units." },
+    { id: "r2", kind: "criterion", verbatim: "highest temperature ≈ 25.3 °C", marks: 3, contextNote: "Deduct one for failing to add the initial 20 °C, and one for missing or incorrect units.", permittedMarks: [0,2,3] },
     ],
     figure: {
           "candId": "physics-2014-hl-q4-data",
@@ -25972,7 +25918,7 @@ export const CARDS: SecCard[] = [
     questionText: "The U-value of the material in a double-glazed window in a house is 2.8 W m⁻² K⁻¹. The window has an area of 3.0 m². How much energy is lost through the window in one hour if the temperature inside the house is 20 °C and the outside temperature is 11 °C?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "272160 J", marks: 7, contextNote: "Partial credit: 4 marks for ΔE/Δt = AUΔθ; 3 marks for 9 °C or 3600 s. Deduct one for missing or incorrect units." },
+    { id: "r1", kind: "criterion", verbatim: "272160 J", marks: 7, contextNote: "Partial credit: 4 marks for ΔE/Δt = AUΔθ; 3 marks for 9 °C or 3600 s. Deduct one for missing or incorrect units.", permittedMarks: [0,3,4,6,7] },
     ],
     figure: {
           "candId": "physics-2014-hl-q5-window",
@@ -26022,7 +25968,7 @@ export const CARDS: SecCard[] = [
     questionText: "With reference to domestic electric circuits, what do the letters in the acronyms (i) RCD and (ii) MCB stand for?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "residual current device; miniature circuit breaker", marks: 7, contextNote: "The six words earn one mark each, with a further mark for the complete response." },
+    { id: "r1", kind: "criterion", verbatim: "residual current device; miniature circuit breaker", marks: 7, contextNote: "The six words earn one mark each, with a further mark for the complete response.", permittedMarks: [0,1,2,3,4,5,7] },
     ],
   } as SecCard,
   {
@@ -26112,7 +26058,7 @@ export const CARDS: SecCard[] = [
     questionText: "Give one example of each.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "point", verbatim: "e.g. velocity and speed", marks: 4, contextNote: "One vector and one scalar are required; each earns 2 marks." },
+    { id: "r1", kind: "criterion", verbatim: "e.g. velocity and speed", marks: 4, contextNote: "One vector and one scalar are required; each earns 2 marks.", permittedMarks: [0,2,4] },
     ],
   } as SecCard,
   {
@@ -26394,7 +26340,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r1", kind: "alt", verbatim: "a self-sustaining reaction / a reaction where the release of one or more neutrons causes further fission", marks: 3 },
     { id: "r2", kind: "point", verbatim: "fission is the splitting of a large nucleus", marks: 3 },
-    { id: "r3", kind: "point", verbatim: "into two (smaller) nuclei with the release of energy/neutrons", marks: 3, contextNote: "Deduct one mark if “atom” is used in place of nucleus." },
+    { id: "r3", kind: "criterion", verbatim: "into two (smaller) nuclei with the release of energy/neutrons", marks: 3, contextNote: "Deduct one mark if “atom” is used in place of nucleus.", permittedMarks: [0,2,3] },
     ],
     questionFigure: {
           "candId": "physics-2014-hl-q8-terms",
@@ -26487,7 +26433,7 @@ export const CARDS: SecCard[] = [
     questionText: "Write an equation for this nuclear reaction.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "r1", kind: "point", verbatim: "U²³⁸₉₂ + n¹₀ → Pu²³⁹₉₄ + 2β⁰₋₁", marks: 10, contextNote: "The historical scheme awards ten one-mark components and deducts 3 for extra particles. This is the overall process; the source equation omits the two electron antineutrinos from the beta decays." },
+    { id: "r1", kind: "criterion", verbatim: "U²³⁸₉₂ + n¹₀ → Pu²³⁹₉₄ + 2β⁰₋₁", marks: 10, contextNote: "The historical scheme awards ten one-mark components and deducts 3 for extra particles. This is the overall process; the source equation omits the two electron antineutrinos from the beta decays.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10] },
     ],
     figure: {
           "candId": "physics-2014-hl-q8-nuclear-solution",
@@ -26883,7 +26829,7 @@ export const CARDS: SecCard[] = [
     questionText: "Write a nuclear equation to represent the decay of carbon–11.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "C¹¹₆ → B¹¹₅ + e⁰₁ ( + νₑ)", marks: 7, contextNote: "The scheme shows the electron neutrino in brackets and deducts 3 marks for extra particles." },
+    { id: "r1", kind: "criterion", verbatim: "C¹¹₆ → B¹¹₅ + e⁰₁ ( + νₑ)", marks: 7, contextNote: "The scheme shows the electron neutrino in brackets and deducts 3 marks for extra particles.", permittedMarks: [0,1,2,3,4,5,6,7] },
     ],
     questionFigure: {
           "candId": "physics-2014-hl-q11-decay-question",
@@ -26959,7 +26905,7 @@ export const CARDS: SecCard[] = [
     questionText: "Give an expression for the momentum of a particle in the cyclotron in terms of the magnetic flux density of the field, the charge on the particle and the radius of its circular path at any instant.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "qrB", marks: 7, contextNote: "Partial credit: 4 for equating centripetal and magnetic force, or qvB, mv²/r or mrω². Deduct one if e replaces the general charge q." },
+    { id: "r1", kind: "criterion", verbatim: "qrB", marks: 7, contextNote: "Partial credit: 4 for equating centripetal and magnetic force, or qvB, mv²/r or mrω². Deduct one if e replaces the general charge q.", permittedMarks: [0,4,6,7] },
     ],
     figure: {
           "candId": "physics-2014-hl-q11-pet-passage",
@@ -27288,7 +27234,7 @@ export const CARDS: SecCard[] = [
     questionText: "A person looks at her image in a shiny spherical decoration when her face is 30 cm from the surface of the decoration. The diameter of the decoration is 20 cm. Find the position of the image.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "point", verbatim: "f = r/2 = 5 cm", marks: 3, contextNote: "This is the focal-length magnitude. Apply the convex-mirror sign consistently; the image is virtual, behind the mirror. Deduct one if f = 10 cm is used." },
+    { id: "r1", kind: "criterion", verbatim: "f = r/2 = 5 cm", marks: 3, contextNote: "This is the focal-length magnitude. Apply the convex-mirror sign consistently; the image is virtual, behind the mirror. Deduct one if f = 10 cm is used.", permittedMarks: [0,2,3] },
     { id: "r2", kind: "point", verbatim: "1/u + 1/v = 1/f", marks: 3 },
     { id: "r3", kind: "criterion", verbatim: "substitution", marks: 3, contextNote: "The scheme prints this marking criterion rather than a worked answer." },
     { id: "r4", kind: "point", verbatim: "v = 30/7 = 4.3 cm (behind the mirror)", marks: 3 },
@@ -27341,7 +27287,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r1", kind: "point", verbatim: "m = ρV", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "m = 43.125 g", marks: 3, contextNote: "All three cubes are required; deduct one if only one cube is used, and one for missing or incorrect units." },
+    { id: "r2", kind: "criterion", verbatim: "m = 43.125 g", marks: 3, contextNote: "All three cubes are required; deduct one if only one cube is used, and one for missing or incorrect units.", permittedMarks: [0,2,3] },
     ],
     figure: {
           "candId": "physics-2014-hl-q12-ice",
@@ -27365,7 +27311,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r1", kind: "point", verbatim: "any mcΔθ", marks: 3, contextNote: "Stated or implied." },
     { id: "r2", kind: "point", verbatim: "ml", marks: 3, contextNote: "Stated or implied." },
-    { id: "r3", kind: "point", verbatim: "(0.043125×2100×20) + (0.043125×3.3×10⁵) + (0.043125×4200×T) = (0.5 × 4200 × (24 – T))", marks: 8, contextNote: "Each of the four energy terms carries 2 marks." },
+    { id: "r3", kind: "criterion", verbatim: "(0.043125×2100×20) + (0.043125×3.3×10⁵) + (0.043125×4200×T) = (0.5 × 4200 × (24 – T))", marks: 8, contextNote: "Each of the four energy terms carries 2 marks.", permittedMarks: [0,2,4,6,8] },
     { id: "r4", kind: "point", verbatim: "T = 15.06 °C", marks: 2 },
     ],
     questionFigure: {
@@ -27511,7 +27457,7 @@ export const CARDS: SecCard[] = [
     { id: "r2", kind: "criterion", verbatim: "correct calculation of the moment of any force about any fulcrum", marks: 3, contextNote: "The scheme prints this marking criterion rather than a worked answer." },
     { id: "r3", kind: "point", verbatim: "moment due to weight of metre stick (= 1.3 × 0.003 = 0.0039 N m)", marks: 3 },
     { id: "r4", kind: "point", verbatim: "moments (i): (2.0 × 0.386) + (3.0 × 0.282) + (4.6 × 0.154) = 0.772 + 0.846 + 0.7084 = 2.3264 N m", marks: 3 },
-    { id: "r5", kind: "point", verbatim: "moments (ii): (5.7 × 0.197) + (1.3 × 0.003) + (4.0 × 0.3) = 1.1229 + 0.0039 + 1.2 = 2.3268 N m", marks: 3, contextNote: "Deduct 3 for moments about a point other than 50 cm; deduct 1 for missing or incorrect units." },
+    { id: "r5", kind: "criterion", verbatim: "moments (ii): (5.7 × 0.197) + (1.3 × 0.003) + (4.0 × 0.3) = 1.1229 + 0.0039 + 1.2 = 2.3268 N m", marks: 3, contextNote: "Deduct 3 for moments about a point other than 50 cm; deduct 1 for missing or incorrect units.", permittedMarks: [0,2,3] },
     ],
     questionFigure: {
           "candId": "physics-2013-hl-q1-moments-question",
@@ -27839,9 +27785,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw and label the circuit diagram used by the student.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "point", verbatim: "apparatus: p.s.u. / battery, ammeter, voltmeter", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "ammeter in series with conductor", marks: 3 },
-    { id: "r3", kind: "point", verbatim: "voltmeter in parallel with conductor", marks: 3, contextNote: "Deduct 1 if there is no label." },
+    { id: "r1", kind: "criterion", verbatim: "apparatus: p.s.u. / battery, ammeter, voltmeter (3)\nammeter in series with conductor (3)\nvoltmeter in parallel with conductor (3)", marks: 9, contextNote: "Deduct 1 if there is no label.", permittedMarks: [0,2,3,5,6,8,9] },
     ],
     figure: {
           "candId": "physics-2013-hl-q4-data",
@@ -27941,9 +27885,9 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r1", kind: "point", verbatim: "V ≈ 4.5 V (when I = 0.7 A on graph)", marks: 3, route: "voltage-current" },
-    { id: "r2", kind: "point", verbatim: "R ≈ 6.4 Ω", marks: 3, contextNote: "Use R = V/I. Deduct 1 for missing or incorrect units.", route: "voltage-current" },
+    { id: "r2", kind: "criterion", verbatim: "R ≈ 6.4 Ω", marks: 3, contextNote: "Use R = V/I. Deduct 1 for missing or incorrect units.", permittedMarks: [0,2,3], route: "voltage-current" },
     { id: "r3", kind: "point", verbatim: "slope method", marks: 3, route: "slope" },
-    { id: "r4", kind: "point", verbatim: "answer compatible with graph drawn", marks: 3, contextNote: "Use the same method throughout. Deduct 1 for missing or incorrect units.", route: "slope" },
+    { id: "r4", kind: "criterion", verbatim: "answer compatible with graph drawn", marks: 3, contextNote: "Use the same method throughout. Deduct 1 for missing or incorrect units.", permittedMarks: [0,2,3], route: "slope" },
     ],
     figure: {
           "candId": "physics-2013-hl-q4-data",
@@ -27988,7 +27932,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
     { id: "r1", kind: "point", verbatim: "v = u + at / s = ut + ½at² / v² = u² + 2as", marks: 4 },
-    { id: "r2", kind: "point", verbatim: "t = 6.4 s", marks: 3, contextNote: "Deduct 1 for missing or incorrect units." },
+    { id: "r2", kind: "criterion", verbatim: "t = 6.4 s", marks: 3, contextNote: "Deduct 1 for missing or incorrect units.", permittedMarks: [0,2,3] },
     ],
   } as SecCard,
   {
@@ -28043,7 +27987,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
     { id: "r1", kind: "point", verbatim: "n= c₁/c₂", marks: 4 },
-    { id: "r2", kind: "point", verbatim: "=1.24 ×10⁸ m s⁻¹", marks: 3, contextNote: "Deduct 1 for missing or incorrect units." },
+    { id: "r2", kind: "criterion", verbatim: "=1.24 ×10⁸ m s⁻¹", marks: 3, contextNote: "Deduct 1 for missing or incorrect units.", permittedMarks: [0,2,3] },
     ],
     figure: {
           "candId": "physics-2013-hl-q5-diamond-solution",
@@ -28129,7 +28073,7 @@ export const CARDS: SecCard[] = [
     questionText: "Give an expression for the minimum frequency of a photon that can form an electron and a positron by pair production.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(f =) 2mₑc²/h", marks: 7, contextNote: "4 marks for hf or mc² alone." },
+    { id: "r1", kind: "criterion", verbatim: "(f =) 2mₑc²/h", marks: 7, contextNote: "4 marks for hf or mc² alone.", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2013-hl-q5-pair-solution",
@@ -28226,7 +28170,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r1", kind: "point", verbatim: "ω = 2π/T", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "ω = 2π/5570 /1.1 ×10⁻³ s⁻¹", marks: 3, contextNote: "Deduct 1 for missing or incorrect units; use the unrounded value in subsequent calculations." },
+    { id: "r2", kind: "criterion", verbatim: "ω = 2π/5570 /1.1 ×10⁻³ s⁻¹", marks: 3, contextNote: "Deduct 1 for missing or incorrect units; use the unrounded value in subsequent calculations.", permittedMarks: [0,2,3] },
     ],
     questionFigure: {
           "candId": "physics-2013-hl-q6-angular-question",
@@ -28258,7 +28202,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r1", kind: "point", verbatim: "v = rω", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "v = (6.783 × 10⁶) × (1.1 × 10⁻³) = 7651.5 m s⁻¹", marks: 3, contextNote: "The printed result uses the unrounded angular velocity 2π/5570. The displayed rounded 1.1 × 10⁻³ would give 7461.3 m s⁻¹. Deduct 1 for missing or incorrect units." },
+    { id: "r2", kind: "criterion", verbatim: "v = (6.783 × 10⁶) × (1.1 × 10⁻³) = 7651.5 m s⁻¹", marks: 3, contextNote: "The printed result uses the unrounded angular velocity 2π/5570. The displayed rounded 1.1 × 10⁻³ would give 7461.3 m s⁻¹. Deduct 1 for missing or incorrect units.", permittedMarks: [0,2,3] },
     ],
     figure: {
           "candId": "physics-2013-hl-q6-iss",
@@ -28325,7 +28269,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r1", kind: "point", verbatim: "F = mv²/r // F = mrω²", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "F = 3.884 × 10⁶ N", marks: 3, contextNote: "Deduct 1 for missing or incorrect units." },
+    { id: "r2", kind: "criterion", verbatim: "F = 3.884 × 10⁶ N", marks: 3, contextNote: "Deduct 1 for missing or incorrect units.", permittedMarks: [0,2,3] },
     ],
     questionFigure: {
           "candId": "physics-2013-hl-q6-force-question",
@@ -28358,7 +28302,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r1", kind: "point", verbatim: "F= GmM/r² // T² = 4π²r³/(GM) // g= GM/r²", marks: 3, contextNote: "Choose one complete method: gravitational force, orbital period, or g = 8.63 m s⁻². Use the same method in the next row." },
     { id: "r2", kind: "point", verbatim: "M = Fr²/(Gm) // M= 4π²r³/(GT²) // M= (8.63)r²/G", marks: 3, contextNote: "Use the rearrangement matching your chosen formula." },
-    { id: "r3", kind: "point", verbatim: "M = 5.95 × 10²⁴ kg", marks: 3, contextNote: "Deduct 1 for missing or incorrect units." },
+    { id: "r3", kind: "criterion", verbatim: "M = 5.95 × 10²⁴ kg", marks: 3, contextNote: "Deduct 1 for missing or incorrect units.", permittedMarks: [0,2,3] },
     ],
     questionFigure: {
           "candId": "physics-2013-hl-q6-earth-mass-question",
@@ -28486,11 +28430,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw labelled diagrams to show how the tube produces each of these frequencies.",
     tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
-    { id: "r1", kind: "point", verbatim: "antinodes (A) at both ends", marks: 3, contextNote: "550 Hz fundamental." },
-    { id: "r2", kind: "point", verbatim: "linked correctly to one node (N) (in the centre)", marks: 3 },
-    { id: "r3", kind: "point", verbatim: "1100 Hz (2f): antinodes at both ends", marks: 3 },
-    { id: "r4", kind: "point", verbatim: "linked correctly to two nodes", marks: 3 },
-    { id: "r5", kind: "point", verbatim: "1651 Hz (3f): antinodes at both ends linked correctly to three nodes", marks: 3, contextNote: "Deduct 1 if no correct label." },
+    { id: "r1", kind: "criterion", verbatim: "antinodes (A) at both ends (3)\nlinked correctly to one node (N) (in the centre) (3)\n1100 Hz (2f): antinodes at both ends (3)\nlinked correctly to two nodes (3)\n1651 Hz (3f): antinodes at both ends linked correctly to three nodes (3)", marks: 15, contextNote: "550 Hz fundamental.\nDeduct 1 if no correct label.", permittedMarks: [0,2,3,5,6,8,9,11,12,14,15] },
     ],
     figure: {
           "candId": "physics-2013-hl-q7-chimes",
@@ -28514,7 +28454,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r1", kind: "point", verbatim: "c = fλ", marks: 3 },
     { id: "r2", kind: "point", verbatim: "λ = 0.60 m", marks: 3, contextNote: "This is the fundamental method; for 1100 Hz use 0.30 m, or for 1651 Hz use 0.20 m." },
-    { id: "r3", kind: "point", verbatim: "c ≈ 550 × 0.60 = 330 m s⁻¹", marks: 3, contextNote: "Any of the three given frequencies is permitted. The third gives about 330.2 m s⁻¹. Deduct 1 for missing or incorrect units." },
+    { id: "r3", kind: "criterion", verbatim: "c ≈ 550 × 0.60 = 330 m s⁻¹", marks: 3, contextNote: "Any of the three given frequencies is permitted. The third gives about 330.2 m s⁻¹. Deduct 1 for missing or incorrect units.", permittedMarks: [0,2,3] },
     ],
     figure: {
           "candId": "physics-2013-hl-q7-chimes",
@@ -28538,7 +28478,7 @@ export const CARDS: SecCard[] = [
     { id: "r1", kind: "point", verbatim: "µ = 0.048 ÷ 12 = 0.004 kg m⁻¹", marks: 3 },
     { id: "r2", kind: "point", verbatim: "f= 1/(2l) √(T/(µ))", marks: 3 },
     { id: "r3", kind: "point", verbatim: "T = 4(lf)²µ", marks: 3 },
-    { id: "r4", kind: "point", verbatim: "T [= 4 × (0.64 × 173)² × 0.004] = 196 N", marks: 3, contextNote: "Deduct 1 for missing or incorrect units." },
+    { id: "r4", kind: "criterion", verbatim: "T [= 4 × (0.64 × 173)² × 0.004] = 196 N", marks: 3, contextNote: "Deduct 1 for missing or incorrect units.", permittedMarks: [0,2,3] },
     ],
     figure: {
           "candId": "physics-2013-hl-q7-tension-solution",
@@ -28638,7 +28578,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r1", kind: "point", verbatim: "E = ½CV²", marks: 3 },
     { id: "r2", kind: "point", verbatim: "E = ½ × (2200 × 10⁻⁶) × (16)²", marks: 3 },
-    { id: "r3", kind: "point", verbatim: "E = 0.2816 J", marks: 3, contextNote: "Deduct 1 for missing or incorrect units." },
+    { id: "r3", kind: "criterion", verbatim: "E = 0.2816 J", marks: 3, contextNote: "Deduct 1 for missing or incorrect units.", permittedMarks: [0,2,3] },
     ],
     questionFigure: {
           "candId": "physics-2013-hl-q8-energy-question",
@@ -28684,7 +28624,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r1", kind: "point", verbatim: "R = ρl/A", marks: 3 },
     { id: "r2", kind: "point", verbatim: "A = πr²", marks: 3 },
-    { id: "r3", kind: "point", verbatim: "R = 0.33 Ω", marks: 3, contextNote: "Deduct 1 for missing or incorrect units." },
+    { id: "r3", kind: "criterion", verbatim: "R = 0.33 Ω", marks: 3, contextNote: "Deduct 1 for missing or incorrect units.", permittedMarks: [0,2,3] },
     ],
     questionFigure: {
           "candId": "physics-2013-hl-q8-wire-question",
@@ -28795,7 +28735,7 @@ export const CARDS: SecCard[] = [
     questionText: "Write an equation for the beta-decay of iodine–131.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "point", verbatim: "¹³¹₅₃I → ¹³¹₅₄Xe + ⁰₋₁e", marks: 9, contextNote: "1 mark for each of the nine correct numbers and symbols; β is accepted for e. The historical scheme omits the electron antineutrino, which is also emitted in beta-minus decay." },
+    { id: "r1", kind: "criterion", verbatim: "¹³¹₅₃I → ¹³¹₅₄Xe + ⁰₋₁e", marks: 9, contextNote: "1 mark for each of the nine correct numbers and symbols; β is accepted for e. The historical scheme omits the electron antineutrino, which is also emitted in beta-minus decay.", permittedMarks: [0,1,2,3,4,5,6,7,8,9] },
     ],
     questionFigure: {
           "candId": "physics-2013-hl-q9-decay-question",
@@ -28842,7 +28782,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r1", kind: "point", verbatim: "λ = ln2/(T½)", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "λ = 7.32 × 10⁻¹⁰ s⁻¹", marks: 3, contextNote: "Deduct 1 for missing or incorrect units." },
+    { id: "r2", kind: "criterion", verbatim: "λ = 7.32 × 10⁻¹⁰ s⁻¹", marks: 3, contextNote: "Deduct 1 for missing or incorrect units.", permittedMarks: [0,2,3] },
     ],
     figure: {
           "candId": "physics-2013-hl-q9-caesium-solution",
@@ -28909,7 +28849,7 @@ export const CARDS: SecCard[] = [
     questionText: "Write the nuclear equation for the reaction that occurred",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "point", verbatim: "⁷₃Li + ¹₁H → ⁴₂He + ⁴₂He", marks: 9, contextNote: "Deduct 1 for every incorrect or omitted symbol or number." },
+    { id: "r1", kind: "criterion", verbatim: "⁷₃Li + ¹₁H → ⁴₂He + ⁴₂He", marks: 9, contextNote: "Deduct 1 for every incorrect or omitted symbol or number.", permittedMarks: [0,1,2,3,4,5,6,7,8,9] },
     ],
     figure: {
           "candId": "physics-2013-hl-q10-reaction-solution",
@@ -28949,7 +28889,7 @@ export const CARDS: SecCard[] = [
     { id: "r1", kind: "point", verbatim: "700 keV = 1.12 × 10⁻¹³ J", marks: 3 },
     { id: "r2", kind: "point", verbatim: "E = ½mv²", marks: 3 },
     { id: "r3", kind: "criterion", verbatim: "correct substitution", marks: 3, contextNote: "The scheme prints this marking criterion rather than a worked answer." },
-    { id: "r4", kind: "point", verbatim: "v = 1.16 × 10⁷ m s⁻¹", marks: 3, contextNote: "Deduct 1 for missing or incorrect units." },
+    { id: "r4", kind: "criterion", verbatim: "v = 1.16 × 10⁷ m s⁻¹", marks: 3, contextNote: "Deduct 1 for missing or incorrect units.", permittedMarks: [0,2,3] },
     ],
   } as SecCard,
   {
@@ -29119,7 +29059,7 @@ export const CARDS: SecCard[] = [
     { id: "r2", kind: "point", verbatim: "Ishunt × Rshunt = Igalvanometer × Rgalvanometer", marks: 3 },
     { id: "r3", kind: "point", verbatim: "Ishunt = 4.998 A", marks: 3 },
     { id: "r4", kind: "criterion", verbatim: "correct substitution", marks: 3, contextNote: "The scheme prints this marking criterion rather than a worked answer." },
-    { id: "r5", kind: "point", verbatim: "Rshunt = 0.0400 Ω ( = 40.016 mΩ)", marks: 3, contextNote: "Deduct 1 for missing or incorrect units." },
+    { id: "r5", kind: "criterion", verbatim: "Rshunt = 0.0400 Ω ( = 40.016 mΩ)", marks: 3, contextNote: "Deduct 1 for missing or incorrect units.", permittedMarks: [0,2,3] },
     ],
     figure: {
           "candId": "physics-2013-hl-q10-shunt-solution",
@@ -29228,7 +29168,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
     { id: "r1", kind: "point", verbatim: "s = vt", marks: 4 },
-    { id: "r2", kind: "point", verbatim: "s = 5000 × 27 = 135000 m = 135 km", marks: 3, contextNote: "Deduct 1 for missing or incorrect units." },
+    { id: "r2", kind: "criterion", verbatim: "s = 5000 × 27 = 135000 m = 135 km", marks: 3, contextNote: "Deduct 1 for missing or incorrect units.", permittedMarks: [0,2,3] },
     ],
     figure: {
           "candId": "physics-2013-hl-q11-passage",
@@ -29250,8 +29190,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a diagram to show the forces acting on the suspended mass when the seismometer is at rest.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "weight acting downwards", marks: 4 },
-    { id: "r2", kind: "point", verbatim: "tension acting upwards", marks: 3, contextNote: "Deduct 1 for unequal vectors; deduct 3 for incorrect additional forces." },
+    { id: "r1", kind: "criterion", verbatim: "weight acting downwards", marks: 7, contextNote: "(4)\ntension acting upwards (3)\nDeduct 1 for unequal vectors; deduct 3 for incorrect additional forces.", permittedMarks: [0,1,3,4,6,7] },
     ],
     figure: {
           "candId": "physics-2013-hl-q11-passage",
@@ -29296,7 +29235,7 @@ export const CARDS: SecCard[] = [
     questionText: "What type of motion does the frame have when it moves relative to the mass?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "simple harmonic motion", marks: 7, contextNote: "4 marks for wave motion, periodic motion or up-down motion." },
+    { id: "r1", kind: "criterion", verbatim: "simple harmonic motion", marks: 7, contextNote: "4 marks for wave motion, periodic motion or up-down motion.", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2013-hl-q11-passage",
@@ -29350,7 +29289,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
     { id: "r1", kind: "point", verbatim: "aₘₐₓ= 4π²(0.008)/(17²)", marks: 4 },
-    { id: "r2", kind: "point", verbatim: "aₘₐₓ= 0.0011 m s⁻²", marks: 3, contextNote: "Deduct 1 for missing or incorrect units." },
+    { id: "r2", kind: "criterion", verbatim: "aₘₐₓ= 0.0011 m s⁻²", marks: 3, contextNote: "Deduct 1 for missing or incorrect units.", permittedMarks: [0,2,3] },
     ],
     questionFigure: {
           "candId": "physics-2013-hl-q11-maximum-question",
@@ -29421,7 +29360,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r1", kind: "point", verbatim: "h = l(1 – cos θ) / h = 8 – 8 cos 30 / h = 1.07 m", marks: 3 },
     { id: "r2", kind: "point", verbatim: "E = mgh", marks: 3 },
-    { id: "r3", kind: "point", verbatim: "E = 6 × 9.8 × 1.07 = 63 J", marks: 3, contextNote: "Deduct 1 for missing or incorrect units." },
+    { id: "r3", kind: "criterion", verbatim: "E = 6 × 9.8 × 1.07 = 63 J", marks: 3, contextNote: "Deduct 1 for missing or incorrect units.", permittedMarks: [0,2,3] },
     ],
     figure: {
           "candId": "physics-2013-hl-q12-pendulum",
@@ -29445,7 +29384,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r1", kind: "point", verbatim: "kinetic energy = 63 J", marks: 3 },
     { id: "r2", kind: "point", verbatim: "½mv² = 63 J", marks: 3 },
-    { id: "r3", kind: "point", verbatim: "v = 4.58 m s⁻¹", marks: 3, contextNote: "Deduct 1 for missing or incorrect units." },
+    { id: "r3", kind: "criterion", verbatim: "v = 4.58 m s⁻¹", marks: 3, contextNote: "Deduct 1 for missing or incorrect units.", permittedMarks: [0,2,3] },
     ],
     figure: {
           "candId": "physics-2013-hl-q12-pendulum",
@@ -29468,9 +29407,9 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r1", kind: "point", verbatim: "W = Fd", marks: 3, route: "work-energy" },
-    { id: "r2", kind: "point", verbatim: "F = 63 ÷ 0.005 = 12604.3 N", marks: 3, contextNote: "Use the matching method. The printed force uses the unrounded energy 6 × 9.8 × 8(1−cos 30°) ≈ 63.0216 J; using the displayed 63 J gives 12600 N. Deduct 1 for missing or incorrect units.", route: "work-energy" },
+    { id: "r2", kind: "criterion", verbatim: "F = 63 ÷ 0.005 = 12604.3 N", marks: 3, contextNote: "Use the matching method. The printed force uses the unrounded energy 6 × 9.8 × 8(1−cos 30°) ≈ 63.0216 J; using the displayed 63 J gives 12600 N. Deduct 1 for missing or incorrect units.", permittedMarks: [0,2,3], route: "work-energy" },
     { id: "r3", kind: "point", verbatim: "F = ma", marks: 3, route: "force-acceleration" },
-    { id: "r4", kind: "point", verbatim: "F = 6 × 2100.7 = 12604.3 N", marks: 3, contextNote: "Use the matching method. The printed force uses the unrounded energy 6 × 9.8 × 8(1−cos 30°) ≈ 63.0216 J; using the displayed 63 J gives 12600 N. Deduct 1 for missing or incorrect units.", route: "force-acceleration" },
+    { id: "r4", kind: "criterion", verbatim: "F = 6 × 2100.7 = 12604.3 N", marks: 3, contextNote: "Use the matching method. The printed force uses the unrounded energy 6 × 9.8 × 8(1−cos 30°) ≈ 63.0216 J; using the displayed 63 J gives 12600 N. Deduct 1 for missing or incorrect units.", permittedMarks: [0,2,3], route: "force-acceleration" },
     ],
     figure: {
           "candId": "physics-2013-hl-q12-pendulum",
@@ -29602,7 +29541,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r1", kind: "point", verbatim: "F= q₁q₂/(4πε₀d²)", marks: 3 },
     { id: "r2", kind: "criterion", verbatim: "correct substitution", marks: 3, contextNote: "The scheme prints this marking criterion rather than a worked answer." },
-    { id: "r3", kind: "point", verbatim: "F = 12.64 N", marks: 3, contextNote: "Deduct 1 for missing or incorrect units." },
+    { id: "r3", kind: "criterion", verbatim: "F = 12.64 N", marks: 3, contextNote: "Deduct 1 for missing or incorrect units.", permittedMarks: [0,2,3] },
     ],
     questionFigure: {
           "candId": "physics-2013-hl-q12-repulsion-question",
@@ -29774,7 +29713,7 @@ export const CARDS: SecCard[] = [
     { id: "r1", kind: "criterion", verbatim: "correct method for slope", marks: 3, contextNote: "Use two well-separated points on your best-fit line. Deduct 1 if (0,0) is chosen: the plotted data have a nonzero intercept." },
     { id: "r2", kind: "point", verbatim: "correct slope value (3.47 ≤ m ≤ 4.14 s² m⁻¹ )", marks: 6 },
     { id: "r3", kind: "criterion", verbatim: "state/imply", marks: 3, contextNote: "The original equation is shown in the solution figure: g = 4π²/m, where m is the slope of T² against length." },
-    { id: "r4", kind: "point", verbatim: "value for g (9.5 ≤ g ≤ 11.0 m s⁻² )", marks: 3, contextNote: "The source tolerance is retained. Deduct 1 for omitted or incorrect units." },
+    { id: "r4", kind: "criterion", verbatim: "value for g (9.5 ≤ g ≤ 11.0 m s⁻² )", marks: 3, contextNote: "The source tolerance is retained. Deduct 1 for omitted or incorrect units.", permittedMarks: [0,2,3] },
     ],
     questionFigure: {
           "candId": "physics-2012-hl-q1-graph-question",
@@ -29933,8 +29872,7 @@ export const CARDS: SecCard[] = [
     questionText: "How were the data obtained?",
     tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
-    { id: "r1", kind: "point", verbatim: "arrangement showing string, means of changing l , pulley and pan / newton balance / fixed at both ends", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "vibrating fork placed on bridge", marks: 3, contextNote: "Deduct 1 per omitted apparatus item." },
+    { id: "r1", kind: "criterion", verbatim: "arrangement showing string, means of changing l , pulley and pan / newton balance / fixed at both ends", marks: 6, contextNote: "(3)\nvibrating fork placed on bridge (3)\nDeduct 1 per omitted apparatus item.", permittedMarks: [0,1,2,3,4,5,6] },
     { id: "r3", kind: "point", verbatim: "adjust length until standing wave formed / resonance occurs /rider falls", marks: 3 },
     { id: "r4", kind: "point", verbatim: "measure length (between nodes / bridges)", marks: 3, contextNote: "Measure the vibrating length between the nodes or bridges." },
     { id: "r5", kind: "point", verbatim: "repeat with forks of different frequencies --- stated/implied", marks: 3 },
@@ -30040,7 +29978,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a circuit diagram used by the student.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "point", verbatim: "apparatus: p.s.u., ammeter, voltmeter, diode", marks: 3, contextNote: "Deduct 1 per missing apparatus item." },
+    { id: "r1", kind: "criterion", verbatim: "apparatus: p.s.u., ammeter, voltmeter, diode", marks: 3, contextNote: "Deduct 1 per missing apparatus item.", permittedMarks: [0,1,2,3] },
     { id: "r2", kind: "criterion", verbatim: "correct arrangement", marks: 3, contextNote: "The scheme prints this marking criterion rather than a worked answer." },
     { id: "r3", kind: "point", verbatim: "diode in forward bias (state/imply)", marks: 3 },
     ],
@@ -30121,7 +30059,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r1", kind: "point", verbatim: "no / ‘resistance not constant’", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "I not proportional to V or equivalent, e.g. ‘graph is not a straight line through origin’.", marks: 3, contextNote: "Explain that current is not proportional to voltage: the graph is not a straight line through the origin. Deduct 1 if “through origin” is omitted." },
+    { id: "r2", kind: "criterion", verbatim: "I not proportional to V or equivalent, e.g. ‘graph is not a straight line through origin’.", marks: 3, contextNote: "Explain that current is not proportional to voltage: the graph is not a straight line through the origin. Deduct 1 if “through origin” is omitted.", permittedMarks: [0,2,3] },
     ],
     figure: {
           "candId": "physics-2012-hl-q4-data",
@@ -30165,7 +30103,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
     { id: "r1", kind: "point", verbatim: "distance = 77.(3) mm = 7.7(3) cm", marks: 4, contextNote: "Measure the straight-line separation on the original printed map at its original size. A screen image may be scaled; 7.73 cm is the source measurement." },
-    { id: "r2", kind: "point", verbatim: "displacement = (290 ± 3) km, north", marks: 3, contextNote: "Include the northward direction; deduct 1 if it is omitted." },
+    { id: "r2", kind: "criterion", verbatim: "displacement = (290 ± 3) km, north", marks: 3, contextNote: "Include the northward direction; deduct 1 if it is omitted.", permittedMarks: [0,2,3] },
     ],
     figure: {
           "candId": "physics-2012-hl-q5-map",
@@ -30214,7 +30152,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
     { id: "r1", kind: "criterion", verbatim: "P =", marks: 4, contextNote: "Use P = 1/f with f in metres. The original fraction is shown in the solution figure." },
-    { id: "r2", kind: "point", verbatim: "f = (–)0.50 m = (–)50 cm", marks: 3, contextNote: "The negative sign identifies a diverging lens. Deduct 1 for missing or incorrect units." },
+    { id: "r2", kind: "criterion", verbatim: "f = (–)0.50 m = (–)50 cm", marks: 3, contextNote: "The negative sign identifies a diverging lens. Deduct 1 for missing or incorrect units.", permittedMarks: [0,2,3] },
     ],
     figure: {
           "candId": "physics-2012-hl-q5-lens-solution",
@@ -30236,7 +30174,7 @@ export const CARDS: SecCard[] = [
     questionText: "List three conditions necessary for an observer to see a rainbow.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "any valid answer: observer’s back to sun / (bright) sunlight /(suspended) droplets of water /proper angle of viewing, etc.", marks: 7, contextNote: "Give three conditions. The first earns 4; the two additional conditions together earn 3. All source examples remain available. A reference to refraction or total reflection alone earns 4." },
+    { id: "r1", kind: "criterion", verbatim: "any valid answer: observer’s back to sun / (bright) sunlight /(suspended) droplets of water /proper angle of viewing, etc.", marks: 7, contextNote: "Give three conditions. The first earns 4; the two additional conditions together earn 3. All source examples remain available. A reference to refraction or total reflection alone earns 4.", permittedMarks: [0,4,7] },
     ],
   } as SecCard,
   {
@@ -30288,7 +30226,7 @@ export const CARDS: SecCard[] = [
     questionText: "It takes 30 minutes for a 100 g sample of a radioactive isotope to decay to 12.5 g. What is the half-life of the radioisotope?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "= 10 minutes", marks: 7, contextNote: "The original image gives 4 for establishing three half-lives in 30 minutes and 3 for the 10-minute result. Follow 100→50→25→12.5 g, then divide 30 by 3. Deduct 1 for missing or incorrect units." },
+    { id: "r1", kind: "criterion", verbatim: "= 10 minutes", marks: 7, contextNote: "The original image gives 4 for establishing three half-lives in 30 minutes and 3 for the 10-minute result. Follow 100→50→25→12.5 g, then divide 30 by 3. Deduct 1 for missing or incorrect units.", permittedMarks: [0,3,4,6,7] },
     ],
     figure: {
           "candId": "physics-2012-hl-q5-half-life-solution",
@@ -30364,7 +30302,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r1", kind: "point", verbatim: "(W = F =) mg", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "F = 180(9.715) / 1748.7 N", marks: 3, contextNote: "The printed result follows the source’s 9.715 m s⁻² route. Carry through your consistently calculated acceleration. Deduct 1 for missing or incorrect units." },
+    { id: "r2", kind: "criterion", verbatim: "F = 180(9.715) / 1748.7 N", marks: 3, contextNote: "The printed result follows the source’s 9.715 m s⁻² route. Carry through your consistently calculated acceleration. Deduct 1 for missing or incorrect units.", permittedMarks: [0,2,3] },
     ],
     figure: {
           "candId": "physics-2012-hl-q6-context",
@@ -30388,7 +30326,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r1", kind: "criterion", verbatim: "equation", marks: 3, contextNote: "Use s = ut + ½at²." },
     { id: "r2", kind: "criterion", verbatim: "substitution", marks: 3, contextNote: "Use u = 0, t = 13 s and your acceleration from part(i)." },
-    { id: "r3", kind: "point", verbatim: "s = 820.(92) m", marks: 3, contextNote: "The source uses g =9.715 m s⁻². Deduct 1 for missing or incorrect units." },
+    { id: "r3", kind: "criterion", verbatim: "s = 820.(92) m", marks: 3, contextNote: "The source uses g =9.715 m s⁻². Deduct 1 for missing or incorrect units.", permittedMarks: [0,2,3] },
     ],
     figure: {
           "candId": "physics-2012-hl-q6-fall-solution",
@@ -30435,7 +30373,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r1", kind: "point", verbatim: "average speed = distance ÷ time", marks: 3 },
     { id: "r2", kind: "point", verbatim: "distance = 31000 – 820.(92) –5000 / ≈ 25180", marks: 3 },
-    { id: "r3", kind: "point", verbatim: "average speed = 25180 ÷ 276 / ≈ 91.23 m s⁻¹", marks: 3, contextNote: "4 minutes 36 seconds =276 seconds. Deduct 1 for missing or incorrect units." },
+    { id: "r3", kind: "criterion", verbatim: "average speed = 25180 ÷ 276 / ≈ 91.23 m s⁻¹", marks: 3, contextNote: "4 minutes 36 seconds =276 seconds. Deduct 1 for missing or incorrect units.", permittedMarks: [0,2,3] },
     ],
     figure: {
           "candId": "physics-2012-hl-q6-context",
@@ -30458,7 +30396,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
     { id: "r1", kind: "criterion", verbatim: "pressure", marks: 3, contextNote: "Use pressure = force/area, as shown in the original solution." },
-    { id: "r2", kind: "point", verbatim: "/ 22.3", marks: 6, contextNote: "The source awards 3 for forming the area ratio and 3 for its value. At equal pressure the force ratio is(8.5/1.8)²≈22.3; the larger parachute carries 22.3 times the force." },
+    { id: "r2", kind: "criterion", verbatim: "/ 22.3", marks: 6, contextNote: "The source awards 3 for forming the area ratio and 3 for its value. At equal pressure the force ratio is(8.5/1.8)²≈22.3; the larger parachute carries 22.3 times the force.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2012-hl-q6-parachute-solution",
@@ -30483,7 +30421,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r1", kind: "point", verbatim: "upthrust (U) = mg", marks: 3 },
     { id: "r2", kind: "point", verbatim: "= (180)(9.81)", marks: 3 },
-    { id: "r3", kind: "point", verbatim: "≈ 1766 N", marks: 2, contextNote: "At constant velocity the upward force balances weight. Deduct 1 for missing or incorrect units." },
+    { id: "r3", kind: "criterion", verbatim: "≈ 1766 N", marks: 2, contextNote: "At constant velocity the upward force balances weight. Deduct 1 for missing or incorrect units.", permittedMarks: [0,1,2] },
     ],
     figure: {
           "candId": "physics-2012-hl-q6-context",
@@ -30586,7 +30524,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name the section of the electromagnetic spectrum in which this radiation is located.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "point", verbatim: "f = 7.5 × 10⁷ Hz ( ≈ 75 MHz )", marks: 6, contextNote: "First use c = fλ for 3 marks, then f =3×10⁸/4=7.5×10⁷Hz for 3; the original equation is retained in the solution figure." },
+    { id: "r1", kind: "criterion", verbatim: "f = 7.5 × 10⁷ Hz ( ≈ 75 MHz )", marks: 6, contextNote: "First use c = fλ for 3 marks, then f =3×10⁸/4=7.5×10⁷Hz for 3; the original equation is retained in the solution figure.", permittedMarks: [0,3,6] },
     { id: "r2", kind: "point", verbatim: "short wave radio / TV FM radio", marks: 3 },
     ],
     questionFigure: {
@@ -30710,7 +30648,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r1", kind: "point", verbatim: "fusion: two small nuclei join", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "to form a larger nucleus", marks: 3, contextNote: "Deduct 1 if atoms are described instead of nuclei." },
+    { id: "r2", kind: "criterion", verbatim: "to form a larger nucleus", marks: 3, contextNote: "Deduct 1 if atoms are described instead of nuclei.", permittedMarks: [0,2,3] },
     ],
     figure: {
           "candId": "physics-2012-hl-q8-context",
@@ -30781,7 +30719,7 @@ export const CARDS: SecCard[] = [
     { id: "r3", kind: "point", verbatim: "Δm = 0.018875 u / 3.1344 × 10⁻²⁹kg", marks: 3, contextNote: "Subtracting the displayed mass totals gives 0.018876 u; the source’s 0.018875 u differs in its last digit. Keep precision through the calculation." },
     { id: "r4", kind: "point", verbatim: "E = mc²", marks: 3 },
     { id: "r5", kind: "criterion", verbatim: "substitution", marks: 3, contextNote: "The scheme prints this marking criterion rather than a worked answer." },
-    { id: "r6", kind: "point", verbatim: "E= 2.82(096) ×10⁻¹²J", marks: 3, contextNote: "The scheme also accepts its 931 MeV-per-u route, giving 2.81(17)×10⁻¹²J. Deduct 1 for missing or incorrect units." },
+    { id: "r6", kind: "criterion", verbatim: "E= 2.82(096) ×10⁻¹²J", marks: 3, contextNote: "The scheme also accepts its 931 MeV-per-u route, giving 2.81(17)×10⁻¹²J. Deduct 1 for missing or incorrect units.", permittedMarks: [0,2,3] },
     ],
     questionFigure: {
           "candId": "physics-2012-hl-q8-energy-question",
@@ -30813,7 +30751,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
     { id: "r1", kind: "criterion", verbatim: "F =", marks: 6, contextNote: "The original solution awards 3 for Coulomb’s law, F = q₁q₂/(4πε₀r²), and 3 for substituting q₁=q₂=e and r=2×10⁻⁹m. Both image equations are retained below." },
-    { id: "r2", kind: "point", verbatim: "F = 5.7(664) × 10⁻¹¹N", marks: 3, contextNote: "Deduct 1 for missing or incorrect units." },
+    { id: "r2", kind: "criterion", verbatim: "F = 5.7(664) × 10⁻¹¹N", marks: 3, contextNote: "Deduct 1 for missing or incorrect units.", permittedMarks: [0,2,3] },
     ],
     questionFigure: {
           "candId": "physics-2012-hl-q8-repulsion-question",
@@ -30966,7 +30904,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the resistance of the unknown resistor R?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "/ R = 968 Ω", marks: 6, contextNote: "The source awards 3 for the balanced-bridge equation and 3 for the result. Use X/Y = R/Z, so R =2200×440/1000=968Ω. The original equations are shown below." },
+    { id: "r1", kind: "criterion", verbatim: "/ R = 968 Ω", marks: 6, contextNote: "The source awards 3 for the balanced-bridge equation and 3 for the result. Use X/Y = R/Z, so R =2200×440/1000=968Ω. The original equations are shown below.", permittedMarks: [0,3,6] },
     ],
     questionFigure: {
           "candId": "physics-2012-hl-q9-resistance-question",
@@ -31109,7 +31047,7 @@ export const CARDS: SecCard[] = [
     { id: "r2", kind: "point", verbatim: "E = m c²", marks: 3 },
     { id: "r3", kind: "point", verbatim: "E= (9.1093826 × 10⁻³¹)(3 ×10⁸)² / E = 8.198444 × 10⁻¹⁴J", marks: 3 },
     { id: "r4", kind: "point", verbatim: "E= hf /", marks: 3, contextNote: "Use the energy of one photon: one electron rest energy per photon at the minimum." },
-    { id: "r5", kind: "point", verbatim: "f = 1.237 × 10²⁰Hz", marks: 3, contextNote: "Deduct 1 for a factor-of-two error; deduct 1 for missing or incorrect units." },
+    { id: "r5", kind: "criterion", verbatim: "f = 1.237 × 10²⁰Hz", marks: 3, contextNote: "Deduct 1 for a factor-of-two error; deduct 1 for missing or incorrect units.", permittedMarks: [0,2,3] },
     ],
     figure: {
           "candId": "physics-2012-hl-q10-frequency-solution",
@@ -31265,7 +31203,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
     { id: "r1", kind: "criterion", verbatim: "labelled axes", marks: 3, contextNote: "The scheme prints this marking criterion rather than a worked answer." },
-    { id: "r2", kind: "point", verbatim: "Vin shown high and Vout indicated low (digital or analogue signal)", marks: 6, contextNote: "Input high and corresponding output low are separately 3 marks each; show both on the same axes and scale." },
+    { id: "r2", kind: "criterion", verbatim: "Vin shown high and Vout indicated low (digital or analogue signal)", marks: 6, contextNote: "Input high and corresponding output low are separately 3 marks each; show both on the same axes and scale.", permittedMarks: [0,3,6] },
     ],
     questionFigure: {
           "candId": "physics-2012-hl-q10-waveforms-question",
@@ -31410,8 +31348,8 @@ export const CARDS: SecCard[] = [
     questionText: "What is electromagnetic induction?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(when) a conductor/wire cuts magnetic flux", marks: 4 },
-    { id: "r2", kind: "point", verbatim: "an emf /voltage is induced", marks: 3, contextNote: "Deduct 1 if the magnetic nature of the flux is omitted." },
+    { id: "r1", kind: "criterion", verbatim: "(when) a conductor/wire cuts magnetic flux", marks: 4, contextNote: "Deduct 1 if the magnetic nature of the flux is omitted.", permittedMarks: [0,3,4] },
+    { id: "r2", kind: "point", verbatim: "an emf /voltage is induced", marks: 3 },
     ],
     figure: {
           "candId": "physics-2012-hl-q11-passage",
@@ -31455,7 +31393,7 @@ export const CARDS: SecCard[] = [
     questionText: "Estimate the factor by which the sound intensity changes when you move from a position which is about 200 m away to a position which is about 150 m away from a typical wind turbine.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(sound intensity is) doubled / (increased) by a factor of 2", marks: 7, contextNote: "45−42=3 dB corresponds to approximately twice the sound intensity. A 3 dB level increase alone earns 4 marks, not 4+7." },
+    { id: "r1", kind: "criterion", verbatim: "(sound intensity is) doubled / (increased) by a factor of 2", marks: 7, contextNote: "45−42=3 dB corresponds to approximately twice the sound intensity. A 3 dB level increase alone earns 4 marks, not 4+7.", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2012-hl-q11-passage",
@@ -31477,7 +31415,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the tip speed (the linear velocity of the outer end) of a blade of radius 30 m when it completes a revolution every 3 seconds?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "/ 20π / 62.8(3) m s⁻¹", marks: 7, contextNote: "Use v=2πr/T:4 marks for the equation and 3 for 20π≈62.83 m s⁻¹. The source equation is retained visually. Deduct 1 for missing or incorrect units." },
+    { id: "r1", kind: "criterion", verbatim: "/ 20π / 62.8(3) m s⁻¹", marks: 7, contextNote: "Use v=2πr/T:4 marks for the equation and 3 for 20π≈62.83 m s⁻¹. The source equation is retained visually. Deduct 1 for missing or incorrect units.", permittedMarks: [0,3,4,6,7] },
     ],
     questionFigure: {
           "candId": "physics-2012-hl-q11-tip-question",
@@ -31552,7 +31490,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the angular velocity of the hammer during its final swing?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "/ 7.8(54) s⁻¹", marks: 6, contextNote: "Use ω=2π/T for 3 marks; ω≈7.854 rad s⁻¹ for 3. The source equation is retained below. Deduct 1 for missing or incorrect units." },
+    { id: "r1", kind: "criterion", verbatim: "/ 7.8(54) s⁻¹", marks: 6, contextNote: "Use ω=2π/T for 3 marks; ω≈7.854 rad s⁻¹ for 3. The source equation is retained below. Deduct 1 for missing or incorrect units.", permittedMarks: [0,3,6] },
     ],
     questionFigure: {
           "candId": "physics-2012-hl-q12-angular-question",
@@ -31606,7 +31544,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
     { id: "r1", kind: "point", verbatim: "= (7.854)²(2)", marks: 6, contextNote: "The source equation a=ω²r earns 3, followed by substitution for 3. The original formula is shown below." },
-    { id: "r2", kind: "point", verbatim: "acceleration = 123.37 m s⁻² , towards the centre (of orbit) / inwards", marks: 3, contextNote: "Include the inward direction. Deduct 1 for missing direction, and 1 for missing or incorrect units." },
+    { id: "r2", kind: "criterion", verbatim: "acceleration = 123.37 m s⁻² , towards the centre (of orbit) / inwards", marks: 3, contextNote: "Include the inward direction. Deduct 1 for missing direction, and 1 for missing or incorrect units.", permittedMarks: [0,2,3] },
     ],
     questionFigure: {
           "candId": "physics-2012-hl-q12-acceleration-question",
@@ -31639,7 +31577,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r1", kind: "criterion", verbatim: "K.E =", marks: 3, contextNote: "Use K.E.=½mv², as printed in the source image." },
     { id: "r2", kind: "criterion", verbatim: "=", marks: 3, contextNote: "Substitute m=7.26 kg and v=rω≈15.708 m s⁻¹." },
-    { id: "r3", kind: "point", verbatim: "K.E = 896 J", marks: 3, contextNote: "Deduct 1 for missing or incorrect units." },
+    { id: "r3", kind: "criterion", verbatim: "K.E = 896 J", marks: 3, contextNote: "Deduct 1 for missing or incorrect units.", permittedMarks: [0,2,3] },
     ],
     questionFigure: {
           "candId": "physics-2012-hl-q12-energy-question",
@@ -31670,7 +31608,7 @@ export const CARDS: SecCard[] = [
     questionText: "If the refractive index of the glass is 1.5, calculate the value of θ.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "point", verbatim: "correct value for i (= 60°)", marks: 6, contextNote: "The source gives 3 for Snell’s-law equation and 3 for i=60° measured from the normal. The original diagram gives 30° from the surface." },
+    { id: "r1", kind: "criterion", verbatim: "correct value for i (= 60°)", marks: 6, contextNote: "The source gives 3 for Snell’s-law equation and 3 for i=60° measured from the normal. The original diagram gives 30° from the surface.", permittedMarks: [0,3,6] },
     { id: "r2", kind: "point", verbatim: "correct value for r ( = 35.26)", marks: 3, contextNote: "The refracted angle measured from the normal is approximately 35.26°." },
     { id: "r3", kind: "point", verbatim: "answer: θ = 54.7(4)°", marks: 3, contextNote: "θ is measured from the surface: θ=90°−r." },
     ],
@@ -31704,7 +31642,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
     { id: "r1", kind: "criterion", verbatim: "reference to critical angle, ic", marks: 3, contextNote: "The ray along the surface corresponds to the critical angle measured from the normal." },
-    { id: "r2", kind: "point", verbatim: "θ = 48.2°", marks: 6, contextNote: "The source gives 3 for sin i꜀=1/1.5, followed by 3 for θ=90°−i꜀≈48.2°. Both source equations are retained below." },
+    { id: "r2", kind: "criterion", verbatim: "θ = 48.2°", marks: 6, contextNote: "The source gives 3 for sin i꜀=1/1.5, followed by 3 for θ=90°−i꜀≈48.2°. Both source equations are retained below.", permittedMarks: [0,3,6] },
     ],
     questionFigure: {
           "candId": "physics-2012-hl-q12-critical-question",
@@ -31735,7 +31673,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the speed of light as it passes through the glass.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "/ 2 × 10⁸ m s⁻¹", marks: 7, contextNote: "Use n=c/v for 4 marks, then v=3×10⁸/1.5=2×10⁸m s⁻¹ for 3. Deduct 1 for missing or incorrect units." },
+    { id: "r1", kind: "criterion", verbatim: "/ 2 × 10⁸ m s⁻¹", marks: 7, contextNote: "Use n=c/v for 4 marks, then v=3×10⁸/1.5=2×10⁸m s⁻¹ for 3. Deduct 1 for missing or incorrect units.", permittedMarks: [0,3,4,6,7] },
     ],
     questionFigure: {
           "candId": "physics-2012-hl-q12-light-speed-question",
@@ -31817,7 +31755,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r1", kind: "point", verbatim: "energy (E) required to melt 0.15 kg of ice = (59 – 10) / 49 (kJ)", marks: 3 },
     { id: "r2", kind: "point", verbatim: "E = m L", marks: 3 },
-    { id: "r3", kind: "point", verbatim: "/ 3.26(7) × 10⁵ J kg⁻¹", marks: 4, contextNote: "Use 49,000 J/0.15 kg. Deduct 1 for missing or incorrect units." },
+    { id: "r3", kind: "criterion", verbatim: "/ 3.26(7) × 10⁵ J kg⁻¹", marks: 4, contextNote: "Use 49,000 J/0.15 kg. Deduct 1 for missing or incorrect units.", permittedMarks: [0,3,4] },
     ],
     questionFigure: {
           "candId": "physics-2012-hl-q12-latent-question",
@@ -31984,7 +31922,7 @@ export const CARDS: SecCard[] = [
     { id: "r1", kind: "point", verbatim: "momentum = mass × velocity", marks: 2 },
     { id: "r2", kind: "point", verbatim: "initial momt = (0.230)(0.53) / 0.1219 (kg m s⁻¹)", marks: 2 },
     { id: "r3", kind: "point", verbatim: "final momt = (0.390)(0.32) / 0.1248 ( kg m s⁻¹)", marks: 2 },
-    { id: "r4", kind: "point", verbatim: "principle verified since 0.1219 kg m s⁻¹ ≈ 0.1248 kg m s⁻¹ or equivalent", marks: 2, contextNote: "The two experimental momenta agree approximately. Deduct 1 for missing or incorrect units." },
+    { id: "r4", kind: "criterion", verbatim: "principle verified since 0.1219 kg m s⁻¹ ≈ 0.1248 kg m s⁻¹ or equivalent", marks: 2, contextNote: "The two experimental momenta agree approximately. Deduct 1 for missing or incorrect units.", permittedMarks: [0,1,2] },
     ],
   } as SecCard,
   {
@@ -32012,10 +31950,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a labelled diagram of the apparatus used in the experiment.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "point", verbatim: "gas container", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "pressure gauge", marks: 3 },
-    { id: "r3", kind: "point", verbatim: "scale for reading volume", marks: 3 },
-    { id: "r4", kind: "alt", verbatim: "means of adjusting p or V, e.g. pump/valve", marks: 3, contextNote: "Four apparatus components, 3 each. Deduct 1 if no label." },
+    { id: "r1", kind: "criterion", verbatim: "gas container", marks: 12, contextNote: "(3)\npressure gauge (3)\nscale for reading volume (3)\nmeans of adjusting p or V, e.g. pump/valve (3)\nFour apparatus components, 3 each. Deduct 1 if no label.", permittedMarks: [0,2,3,5,6,8,9,11,12] },
     ],
     figure: {
           "candId": "physics-2011-hl-q2-data",
@@ -32192,12 +32127,8 @@ export const CARDS: SecCard[] = [
     questionText: "Describe, with the aid of a diagram, how the data were obtained.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "point", verbatim: "diagram showing: monochromatic light source, spectrometer, grating (on turntable)", marks: 3, route: "spectrometer" },
-    { id: "r2", kind: "point", verbatim: "focus on nth image on l.h.s read scale/angle", marks: 3, route: "spectrometer" },
-    { id: "r3", kind: "point", verbatim: "repeat for nth image on r.h.s.", marks: 3, route: "spectrometer" },
-    { id: "r4", kind: "point", verbatim: "diagram showing: light source, grating,(metre rule)", marks: 3, route: "screen" },
-    { id: "r5", kind: "point", verbatim: "measure x for nth image and measure D", marks: 3, route: "screen" },
-    { id: "r6", kind: "point", verbatim: "determine angle θ (using trigonometry/tan θ)", marks: 3, contextNote: "Choose one complete three-step method, 9 marks. Deduct 1 if no diagram. The original alternative-method diagram is shown.", route: "screen" },
+    { id: "r1", kind: "criterion", verbatim: "diagram showing: monochromatic light source, spectrometer, grating (on turntable)", marks: 9, contextNote: "(3)\nfocus on nth image on l.h.s read scale/angle (3)\nrepeat for nth image on r.h.s. (3)\nDeduct 1 if no diagram.", permittedMarks: [0,2,3,5,6,8,9], route: "spectrometer" },
+    { id: "r4", kind: "criterion", verbatim: "diagram showing: light source, grating,(metre rule)", marks: 9, contextNote: "(3)\nmeasure x for nth image and measure D (3)\ndetermine angle θ (using trigonometry/tan θ) (3)\nDeduct 1 if no diagram.", permittedMarks: [0,2,3,5,6,8,9], route: "screen" },
     ],
     questionFigure: {
           "candId": "physics-2011-hl-q3-method-question",
@@ -32231,7 +32162,7 @@ export const CARDS: SecCard[] = [
     { id: "r1", kind: "point", verbatim: "nλ =dsinθ", marks: 3 },
     { id: "r2", kind: "point", verbatim: "d= 1/400", marks: 3, contextNote: "The grating spacing is 1/400 mm = 2.5 × 10⁻⁶ m; convert units before using SI." },
     { id: "r3", kind: "criterion", verbatim: "any λ value", marks: 3 },
-    { id: "r4", kind: "point", verbatim: "λave=642.3nm", marks: 3, contextNote: "Use all four angles with their first/second orders, then average. Deduct 1 if not all data are used; deduct 1 for missing/incorrect units." },
+    { id: "r4", kind: "criterion", verbatim: "λave=642.3nm", marks: 3, contextNote: "Use all four angles with their first/second orders, then average. Deduct 1 if not all data are used; deduct 1 for missing/incorrect units.", permittedMarks: [0,2,3] },
     ],
     questionFigure: {
           "candId": "physics-2011-hl-q3-wavelength-question",
@@ -32407,7 +32338,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r1", kind: "criterion", verbatim: "method for slope", marks: 3, contextNote: "For I in amperes on the vertical axis, resistance is the reciprocal of the slope. Convert a slope in mA/V to A/V first." },
-    { id: "r2", kind: "point", verbatim: "R = 1/0.0323 / 30.96 / ≈ 31 Ω", marks: 3, contextNote: "Deduct 1 for missing or incorrect units; use a slope consistent with your graph." },
+    { id: "r2", kind: "criterion", verbatim: "R = 1/0.0323 / 30.96 / ≈ 31 Ω", marks: 3, contextNote: "Deduct 1 for missing or incorrect units; use a slope consistent with your graph.", permittedMarks: [0,2,3] },
     ],
     questionFigure: {
           "candId": "physics-2011-hl-q4-resistance-question",
@@ -32646,7 +32577,7 @@ export const CARDS: SecCard[] = [
     questionText: "A toy, such as that shown, has a heavy hemispherical base and its centre of gravity is located at C. When the toy is knocked over, it always returns to the upright position. Explain why this happens.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(toy non-vertical) c.g. has a (turning) moment about fulcrum / point of support/contact / (c.g. has) zero turning moment when toy is in vertical position", marks: 6, contextNote: "A restoring moment returns the toy to stable equilibrium. Partial relevant reference such as low centre of gravity or turning moment: 3." },
+    { id: "r1", kind: "criterion", verbatim: "(toy non-vertical) c.g. has a (turning) moment about fulcrum / point of support/contact / (c.g. has) zero turning moment when toy is in vertical position", marks: 6, contextNote: "A restoring moment returns the toy to stable equilibrium. Partial relevant reference such as low centre of gravity or turning moment: 3.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2011-hl-q6-toy",
@@ -32686,7 +32617,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r1", kind: "point", verbatim: "30g(1.8) / 40g(0.8) / 45g(x)", marks: 6 },
     { id: "r2", kind: "point", verbatim: "30g(1.8) = 40g(0.8) + 45g(x)", marks: 3 },
-    { id: "r3", kind: "point", verbatim: "x = 0.488 m / 0.49 m / 49 cm", marks: 3, contextNote: "The 45 kg child sits approximately 0.49 m to the right of the fulcrum. Deduct 1 for missing or incorrect units." },
+    { id: "r3", kind: "criterion", verbatim: "x = 0.488 m / 0.49 m / 49 cm", marks: 3, contextNote: "The 45 kg child sits approximately 0.49 m to the right of the fulcrum. Deduct 1 for missing or incorrect units.", permittedMarks: [0,2,3] },
     ],
     figure: {
           "candId": "physics-2011-hl-q6-seesaw-solution",
@@ -32709,9 +32640,9 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a diagram showing the forces acting on the child as the merry-go-round rotates.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "point", verbatim: "R (reaction)", marks: 3, contextNote: "Normal reaction vertically upward." },
-    { id: "r2", kind: "point", verbatim: "F (friction)", marks: 3, contextNote: "Friction horizontally inward towards the centre." },
-    { id: "r3", kind: "point", verbatim: "W (weight)", marks: 3, contextNote: "Weight vertically downward. Deduct 1 for each unlabelled force." },
+    { id: "r1", kind: "criterion", verbatim: "R (reaction)", marks: 3, contextNote: "Normal reaction vertically upward.\nDeduct 1 for each unlabelled force.", permittedMarks: [0,2,3] },
+    { id: "r2", kind: "criterion", verbatim: "F (friction)", marks: 3, contextNote: "Friction horizontally inward towards the centre.\nDeduct 1 for each unlabelled force.", permittedMarks: [0,2,3] },
+    { id: "r3", kind: "criterion", verbatim: "W (weight)", marks: 3, contextNote: "Weight vertically downward. Deduct 1 for each unlabelled force.", permittedMarks: [0,2,3] },
     ],
     questionFigure: {
           "candId": "physics-2011-hl-q6-forces-question",
@@ -32744,7 +32675,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r1", kind: "point", verbatim: "F=mω²r", marks: 3 },
     { id: "r2", kind: "point", verbatim: "50 =(32)(ω ) ²(2.2)", marks: 3 },
-    { id: "r3", kind: "point", verbatim: "ω=0.842", marks: 3, contextNote: "ω = √(50/(32 × 2.2)) = 0.8427 rad s⁻¹. The scheme rounds to 0.842; deduct 1 for missing or incorrect units." },
+    { id: "r3", kind: "criterion", verbatim: "ω=0.842", marks: 3, contextNote: "ω = √(50/(32 × 2.2)) = 0.8427 rad s⁻¹. The scheme rounds to 0.842; deduct 1 for missing or incorrect units.", permittedMarks: [0,2,3] },
     ],
     questionFigure: {
           "candId": "physics-2011-hl-q6-angular-question",
@@ -32799,7 +32730,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r1", kind: "point", verbatim: "( m c Δ θ ) ₘ = ( m l ) ₛₜₑₐₘ + ( m c Δ θ ) cond", marks: 6, contextNote: "Three 2-mark energy terms: heating the milk, condensing the steam, and cooling the condensed water. Energy gained by milk equals the two energy losses by steam/water." },
     { id: "r2", kind: "point", verbatim: "(0.160)(3.90×10³)(50)=mₛ(2.34×10⁶) + (mₛ)(4.18×10³)(30)", marks: 3 },
-    { id: "r3", kind: "point", verbatim: "mₛ= (31.2×10³)/(2.4654×10⁶) /12.655×10⁻³kg/12.66g", marks: 3, contextNote: "Mass ≈ 0.012655 kg = 12.66 g. Deduct 1 for missing or incorrect units." },
+    { id: "r3", kind: "criterion", verbatim: "mₛ= (31.2×10³)/(2.4654×10⁶) /12.655×10⁻³kg/12.66g", marks: 3, contextNote: "Mass ≈ 0.012655 kg = 12.66 g. Deduct 1 for missing or incorrect units.", permittedMarks: [0,2,3] },
     ],
     questionFigure: {
           "candId": "physics-2011-hl-q7-steam-question",
@@ -32833,7 +32764,7 @@ export const CARDS: SecCard[] = [
     { id: "r1", kind: "point", verbatim: "energy gained by spoon = energy lost by hot drink (state/imply)", marks: 3 },
     { id: "r2", kind: "point", verbatim: "(CΔθ)ₛₚₒₒₙ=(mcΔθ)ₕₒₜdrink(whereC=mc)", marks: 3, contextNote: "C is the spoon’s heat capacity, not its specific heat capacity." },
     { id: "r3", kind: "point", verbatim: "48C=(0.17266)(4.05×10³)(2 )/1.3985×10³", marks: 3, contextNote: "The hot drink includes 0.160 kg milk plus the condensed steam from the first calculation; use the given hot-drink specific heat capacity." },
-    { id: "r4", kind: "point", verbatim: "C=29.14JK⁻¹", marks: 3, contextNote: "Deduct 1 for missing/incorrect units. Using separate milk and water heat capacities gives about 28.2 J K⁻¹ and loses 1 under the historical scheme." },
+    { id: "r4", kind: "criterion", verbatim: "C=29.14JK⁻¹", marks: 3, contextNote: "Deduct 1 for missing/incorrect units. Using separate milk and water heat capacities gives about 28.2 J K⁻¹ and loses 1 under the historical scheme.", permittedMarks: [0,2,3] },
     ],
     questionFigure: {
           "candId": "physics-2011-hl-q7-spoon-question",
@@ -32995,7 +32926,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r1", kind: "point", verbatim: "λ=0.720m", marks: 3, contextNote: "The full diagram shows five quarter-wavelengths in 0.90 m: 5λ/4 = 0.90, so λ = 0.720 m." },
     { id: "r2", kind: "point", verbatim: "v=fλ", marks: 3 },
-    { id: "r3", kind: "point", verbatim: "f=472.2Hz", marks: 3, contextNote: "Use f = 340/0.720. Deduct 1 for missing or incorrect units; the original solution retains the fraction." },
+    { id: "r3", kind: "criterion", verbatim: "f=472.2Hz", marks: 3, contextNote: "Use f = 340/0.720. Deduct 1 for missing or incorrect units; the original solution retains the fraction.", permittedMarks: [0,2,3] },
     ],
     questionFigure: {
           "candId": "physics-2011-hl-q8-frequency-question",
@@ -33027,7 +32958,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r1", kind: "point", verbatim: "λ=3.60m", marks: 3, contextNote: "At the fundamental, a closed pipe contains one quarter wavelength: λ = 4 × 0.90 = 3.60 m." },
-    { id: "r2", kind: "point", verbatim: "fₒ=94.44Hz", marks: 3, contextNote: "f₀ = 340/3.60 ≈ 94.44 Hz; deduct 1 for missing or incorrect units." },
+    { id: "r2", kind: "criterion", verbatim: "fₒ=94.44Hz", marks: 3, contextNote: "f₀ = 340/3.60 ≈ 94.44 Hz; deduct 1 for missing or incorrect units.", permittedMarks: [0,2,3] },
     ],
     questionFigure: {
           "candId": "physics-2011-hl-q8-fundamental-question",
@@ -33080,7 +33011,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r1", kind: "point", verbatim: "SI= Power/(Area)", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "SI= 100/(4π(8)²) /0.124Wm⁻²", marks: 3, contextNote: "The sound spreads over a sphere of area 4πr². Deduct 1 for missing or incorrect units." },
+    { id: "r2", kind: "criterion", verbatim: "SI= 100/(4π(8)²) /0.124Wm⁻²", marks: 3, contextNote: "The sound spreads over a sphere of area 4πr². Deduct 1 for missing or incorrect units.", permittedMarks: [0,2,3] },
     ],
     figure: {
           "candId": "physics-2011-hl-q8-intensity-solution",
@@ -33106,7 +33037,7 @@ export const CARDS: SecCard[] = [
     { id: "r1", kind: "point", verbatim: "SIL decreased by 3 dB → SI halved (state/imply)", marks: 3, contextNote: "The scheme uses the standard rounded approximation that a 3 dB reduction halves intensity." },
     { id: "r2", kind: "point", verbatim: "SIα 1/R² //0.062= 100/(4πR²)", marks: 3, contextNote: "Use the inverse-square law; the scheme rounds half the intensity to 0.062 W m⁻²." },
     { id: "r3", kind: "point", verbatim: "100/(4π(0.062)) /128.35", marks: 3, contextNote: "Rearrange for R²=100/(4π×0.062)≈128.35m²." },
-    { id: "r4", kind: "point", verbatim: "R₂=11.32m//R=11.33m", marks: 3, contextNote: "Taking the square root gives about 11.3 m from the speaker. Both original methods are shown. The scheme’s 11.32/11.33 values follow its rounding; deduct 1 for missing/incorrect units." },
+    { id: "r4", kind: "criterion", verbatim: "R₂=11.32m//R=11.33m", marks: 3, contextNote: "Taking the square root gives about 11.3 m from the speaker. Both original methods are shown. The scheme’s 11.32/11.33 values follow its rounding; deduct 1 for missing/incorrect units.", permittedMarks: [0,2,3] },
     ],
     figure: {
           "candId": "physics-2011-hl-q8-distance-solution",
@@ -33663,7 +33594,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
     { id: "r1", kind: "point", verbatim: "E=hf//E= hc/λ", marks: 4 },
-    { id: "r2", kind: "point", verbatim: "E= ((6.63×10⁻³⁴)(3×10⁸))/(254×10⁻⁹) /7.83×10⁻¹⁹J", marks: 3, contextNote: "Use the passage’s wavelength 254 nm = 254 × 10⁻⁹ m. Deduct 1 for missing or incorrect units." },
+    { id: "r2", kind: "criterion", verbatim: "E= ((6.63×10⁻³⁴)(3×10⁸))/(254×10⁻⁹) /7.83×10⁻¹⁹J", marks: 3, contextNote: "Use the passage’s wavelength 254 nm = 254 × 10⁻⁹ m. Deduct 1 for missing or incorrect units.", permittedMarks: [0,2,3] },
     ],
     questionFigure: {
           "candId": "physics-2011-hl-q11-photon-question",
@@ -33853,7 +33784,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r1", kind: "point", verbatim: "ω²=16/ω=4", marks: 3 },
     { id: "r2", kind: "point", verbatim: "f= ω/(2π)", marks: 3 },
-    { id: "r3", kind: "point", verbatim: "f=0.64Hz", marks: 3, contextNote: "ω = 4 rad s⁻¹, so f = 4/(2π) ≈ 0.64 Hz. Deduct 1 for missing or incorrect units." },
+    { id: "r3", kind: "criterion", verbatim: "f=0.64Hz", marks: 3, contextNote: "ω = 4 rad s⁻¹, so f = 4/(2π) ≈ 0.64 Hz. Deduct 1 for missing or incorrect units.", permittedMarks: [0,2,3] },
     ],
     questionFigure: {
           "candId": "physics-2011-hl-q12-frequency-question",
@@ -33885,7 +33816,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
     { id: "r1", kind: "point", verbatim: "a max = (–)16(0.05) / 0.80 // Fₘₐₓ occurs when acceleration / displacement is a maximum", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "Fₘₐₓ = (0.250)(0.800) / 0.20 N", marks: 2, contextNote: "Use mass 0.250 kg and maximum acceleration 0.80 m s⁻²; deduct 1 for missing/incorrect units." },
+    { id: "r2", kind: "criterion", verbatim: "Fₘₐₓ = (0.250)(0.800) / 0.20 N", marks: 2, contextNote: "Use mass 0.250 kg and maximum acceleration 0.80 m s⁻²; deduct 1 for missing/incorrect units.", permittedMarks: [0,1,2] },
     ],
     figure: {
           "candId": "physics-2011-hl-q12-oscillator",
@@ -34055,7 +33986,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r1", kind: "point", verbatim: "P=RI²", marks: 3 },
     { id: "r2", kind: "point", verbatim: "2.7=R(20)²", marks: 3 },
-    { id: "r3", kind: "point", verbatim: "R=6.75×10⁻³Ω", marks: 3, contextNote: "This is the resistance of a one-metre segment:6.75×10⁻³ Ω per metre. Deduct1 for missing or incorrect units." },
+    { id: "r3", kind: "criterion", verbatim: "R=6.75×10⁻³Ω", marks: 3, contextNote: "This is the resistance of a one-metre segment:6.75×10⁻³ Ω per metre. Deduct1 for missing or incorrect units.", permittedMarks: [0,2,3] },
     ],
     questionFigure: {
           "candId": "physics-2011-hl-q12-resistance-question",
@@ -34088,7 +34019,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r1", kind: "point", verbatim: "ρ= RA/l", marks: 6, contextNote: "Use ρ=RA/l (3), then A=πr² to rearrange to r²=ρl/(πR) (3). Both original stages are shown." },
     { id: "r2", kind: "point", verbatim: "r²= ((1.7×10⁻⁸)(1))/(π(6.75×10⁻³)) //8.017×10⁻⁷", marks: 3 },
-    { id: "r3", kind: "point", verbatim: "r=9.0×10⁻⁴m/0.9mm/diameter=1.8mm", marks: 3, contextNote: "Use R = 6.75×10⁻³ Ω for a 1 m segment. Double the radius to get diameter; deduct 1 if only the radius is given, and 1 for missing/incorrect units." },
+    { id: "r3", kind: "criterion", verbatim: "r=9.0×10⁻⁴m/0.9mm/diameter=1.8mm", marks: 3, contextNote: "Use R = 6.75×10⁻³ Ω for a 1 m segment. Double the radius to get diameter; deduct 1 if only the radius is given, and 1 for missing/incorrect units.", permittedMarks: [0,2,3] },
     ],
     questionFigure: {
           "candId": "physics-2011-hl-q12-diameter-question",
@@ -34299,7 +34230,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r1", kind: "criterion", verbatim: "correct method for slope", marks: 3, contextNote: "For a versus F, slope = 1/m; invert it. For F versus a, slope = m." },
-    { id: "r2", kind: "point", verbatim: "(m = ) 2.32 kg [range: 2.1 ↔ 2.4 kg]", marks: 3, contextNote: "Accept 2.1–2.4 kg from a suitable best-fit line; deduct 1 for missing/incorrect units." },
+    { id: "r2", kind: "criterion", verbatim: "(m = ) 2.32 kg [range: 2.1 ↔ 2.4 kg]", marks: 3, contextNote: "Accept 2.1–2.4 kg from a suitable best-fit line; deduct 1 for missing/incorrect units.", permittedMarks: [0,2,3] },
     ],
     questionFigure: {
           "candId": "physics-2010-hl-q1-mass-question",
@@ -34344,7 +34275,7 @@ export const CARDS: SecCard[] = [
     questionText: "How was the water cooled below room temperature?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "reference to appropriate use of ice / water taken from fridge", marks: 6, contextNote: "Deduct 3 for inappropriate use of ice; remove ice before taking the initial masses and temperature." },
+    { id: "r1", kind: "criterion", verbatim: "reference to appropriate use of ice / water taken from fridge", marks: 6, contextNote: "Deduct 3 for inappropriate use of ice; remove ice before taking the initial masses and temperature.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2010-hl-q2-data",
@@ -34434,9 +34365,9 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r1", kind: "point", verbatim: "[mₛ=1.2×10⁻³(kg)and]mw=6.18×10⁻²(kg)", marks: 3, contextNote: "Steam mass 0.0012 kg; water mass (96.4 − 34.6) g = 0.0618 kg." },
     { id: "r2", kind: "point", verbatim: "Δθsv=80(K )andΔθw(=Δθcu)=11.8(K )", marks: 3, contextNote: "Condensed steam cools by 80 K; water and calorimeter warm by 11.8 K." },
-    { id: "r3", kind: "point", verbatim: "(ml)ₛ + (mcΔθ)ₛ/v=(mcΔθ)w + (mcΔθ)cu", marks: 4, contextNote: "Heat lost by steam = heat gained by water and copper. The original energy-balance equation is shown; the s/v subscript labels the steam/water term and is not division. Zero for this row if the latent-heat term is missing; otherwise deduct 1 per missing/incorrect quantity." },
-    { id: "r4", kind: "point", verbatim: "/(1.2×10⁻³)lv + 401.3=3048.2 + 159.2", marks: 3, contextNote: "Use the full original substitution shown; deduct 1 per incorrect substitution." },
-    { id: "r5", kind: "point", verbatim: "lv=2.34×10⁶Jkg⁻¹", marks: 3, contextNote: "Deduct 1 for missing/incorrect units." },
+    { id: "r3", kind: "criterion", verbatim: "(ml)ₛ + (mcΔθ)ₛ/v=(mcΔθ)w + (mcΔθ)cu", marks: 4, contextNote: "Heat lost by steam = heat gained by water and copper. The original energy-balance equation is shown; the s/v subscript labels the steam/water term and is not division. Zero for this row if the latent-heat term is missing; otherwise deduct 1 per missing/incorrect quantity.", permittedMarks: [0,1,2,3,4] },
+    { id: "r4", kind: "criterion", verbatim: "/(1.2×10⁻³)lv + 401.3=3048.2 + 159.2", marks: 3, contextNote: "Use the full original substitution shown; deduct 1 per incorrect substitution.", permittedMarks: [0,1,2,3] },
+    { id: "r5", kind: "criterion", verbatim: "lv=2.34×10⁶Jkg⁻¹", marks: 3, contextNote: "Deduct 1 for missing/incorrect units.", permittedMarks: [0,2,3] },
     ],
     questionFigure: {
           "candId": "physics-2010-hl-q2-latent-question",
@@ -34676,7 +34607,7 @@ export const CARDS: SecCard[] = [
     questionText: "Use your graph to estimate the average variation of resistance per kelvin in the range 45°C – 55°C.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(±) 30 Ω (⁰C⁻¹) or Ω (K⁻¹) [range: 28↔ 32]", marks: 3, contextNote: "Resistance decreases: the signed mean gradient is approximately −30 Ω K⁻¹. The scheme accepts the magnitude, 28–32 Ω K⁻¹. Deduct 1 for missing/incorrect units." },
+    { id: "r1", kind: "criterion", verbatim: "(±) 30 Ω (⁰C⁻¹) or Ω (K⁻¹) [range: 28↔ 32]", marks: 3, contextNote: "Resistance decreases: the signed mean gradient is approximately −30 Ω K⁻¹. The scheme accepts the magnitude, 28–32 Ω K⁻¹. Deduct 1 for missing/incorrect units.", permittedMarks: [0,2,3] },
     ],
     questionFigure: {
           "candId": "physics-2010-hl-q4-variation-question",
@@ -34733,7 +34664,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the critical angle of a sample of glass whose refractive index is 1.46?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "ic = 43.2°", marks: 7, contextNote: "Critical angle = sin⁻¹(1/1.46) ≈ 43.2°. The original equation earns 4 for partial credit." },
+    { id: "r1", kind: "criterion", verbatim: "ic = 43.2°", marks: 7, contextNote: "Critical angle = sin⁻¹(1/1.46) ≈ 43.2°. The original equation earns 4 for partial credit.", permittedMarks: [0,4,7] },
     ],
     figure: {
           "candId": "physics-2010-hl-q5-angle-solution",
@@ -34794,7 +34725,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the positive charge stored on a 5 μF capacitor when it is connected to a 120 V d.c. supply?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "q = 6.0 × 10⁻⁴ C / 0.60 mC / 600 µC", marks: 7, contextNote: "Q = CV; equation alone earns 4. Deduct 1 for missing/incorrect units." },
+    { id: "r1", kind: "criterion", verbatim: "q = 6.0 × 10⁻⁴ C / 0.60 mC / 600 µC", marks: 7, contextNote: "Q = CV; equation alone earns 4. Deduct 1 for missing/incorrect units.", permittedMarks: [0,4,6,7] },
     ],
   } as SecCard,
   {
@@ -34914,7 +34845,7 @@ export const CARDS: SecCard[] = [
     { id: "r1", kind: "point", verbatim: "2d above surface results in a distance = 3d from earth’s centre (state/imply)", marks: 3 },
     { id: "r2", kind: "point", verbatim: "g= GM/d²", marks: 3 },
     { id: "r3", kind: "point", verbatim: "g₁= GM/(9d²)", marks: 3 },
-    { id: "r4", kind: "point", verbatim: "∴g₁= g/9 /1.09ms⁻²", marks: 3, contextNote: "At height 2R, the centre-to-centre distance is 3R. Deduct 1 for missing/incorrect units." },
+    { id: "r4", kind: "criterion", verbatim: "∴g₁= g/9 /1.09ms⁻²", marks: 3, contextNote: "At height 2R, the centre-to-centre distance is 3R. Deduct 1 for missing/incorrect units.", permittedMarks: [0,2,3] },
     ],
     figure: {
           "candId": "physics-2010-hl-q6-gravity-solution",
@@ -34985,7 +34916,7 @@ export const CARDS: SecCard[] = [
     { id: "r1", kind: "point", verbatim: "gravitational pull of earth = gravitational pull of moon", marks: 3 },
     { id: "r2", kind: "point", verbatim: "GMEm/R₁² = GMₘm/R₂²", marks: 3 },
     { id: "r3", kind: "point", verbatim: "ME/Mₘ (=81)= R₁²/R₂²", marks: 3 },
-    { id: "r4", kind: "point", verbatim: "height above earth = 3.39 × 10⁸ m", marks: 3, contextNote: "R₁/R₂ = 9 and R₁+R₂=3.84×10⁸m; subtract Earth’s radius to obtain height above the surface. Deduct 1 for an incomplete answer or missing/incorrect units as indicated in the scheme." },
+    { id: "r4", kind: "criterion", verbatim: "height above earth = 3.39 × 10⁸ m", marks: 3, contextNote: "R₁/R₂ = 9 and R₁+R₂=3.84×10⁸m; subtract Earth’s radius to obtain height above the surface. Deduct 1 for an incomplete answer or missing/incorrect units as indicated in the scheme.", permittedMarks: [0,2,3] },
     ],
     questionFigure: {
           "candId": "physics-2010-hl-q6-weightless-question",
@@ -35018,7 +34949,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r1", kind: "point", verbatim: "v= 2πr/T", marks: 3 },
     { id: "r2", kind: "point", verbatim: "v= (2π(3.84×10⁸))/(27.3×24×60×60)", marks: 3 },
-    { id: "r3", kind: "point", verbatim: "v=1022.9ms⁻¹(≈1.02×10³ms⁻¹)", marks: 3, contextNote: "Convert the period from days to seconds. Deduct 1 for missing/incorrect units." },
+    { id: "r3", kind: "criterion", verbatim: "v=1022.9ms⁻¹(≈1.02×10³ms⁻¹)", marks: 3, contextNote: "Convert the period from days to seconds. Deduct 1 for missing/incorrect units.", permittedMarks: [0,2,3] },
     ],
     questionFigure: {
           "candId": "physics-2010-hl-q6-orbit-question",
@@ -35167,7 +35098,7 @@ export const CARDS: SecCard[] = [
     { id: "r1", kind: "point", verbatim: "λ′=λ( (c+u)/c )", marks: 6 },
     { id: "r2", kind: "point", verbatim: "u=c( λ′/λ −1)", marks: 3 },
     { id: "r3", kind: "point", verbatim: "substitution[f=5.11073×10¹⁴andf′=5.08475×10¹⁴]", marks: 3, contextNote: "Substitute λ=587 nm, λ′=590 nm and c=3.00×10⁸m/s, or use the equivalent frequencies printed in the source." },
-    { id: "r4", kind: "point", verbatim: "u=1.5333×10⁶ms⁻¹", marks: 3, contextNote: "Deduct 1 for missing/incorrect units. Both complete wavelength and frequency routes are shown." },
+    { id: "r4", kind: "criterion", verbatim: "u=1.5333×10⁶ms⁻¹", marks: 3, contextNote: "Deduct 1 for missing/incorrect units. Both complete wavelength and frequency routes are shown.", permittedMarks: [0,2,3] },
     ],
     questionFigure: {
           "candId": "physics-2010-hl-q7-speed-question",
@@ -35295,8 +35226,8 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
     { id: "r1", kind: "point", verbatim: "P= IV", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "I(= P/V )= 2000/230 /8.7A", marks: 3, contextNote: "Current through the heating coil; deduct 1 for missing/incorrect units." },
-    { id: "r3", kind: "point", verbatim: "V=RI/R= 230/8.696 /=26.4Ω", marks: 3, contextNote: "The two results share the published 9-mark calculation. Retain the common P=IV stage; deduct 1 for missing/incorrect units." },
+    { id: "r2", kind: "criterion", verbatim: "I(= P/V )= 2000/230 /8.7A", marks: 3, contextNote: "Current through the heating coil; deduct 1 for missing/incorrect units.", permittedMarks: [0,2,3] },
+    { id: "r3", kind: "criterion", verbatim: "V=RI/R= 230/8.696 /=26.4Ω", marks: 3, contextNote: "The two results share the published 9-mark calculation. Retain the common P=IV stage; deduct 1 for missing/incorrect units.", permittedMarks: [0,2,3] },
     ],
     questionFigure: {
           "candId": "physics-2010-hl-q8-values-question",
@@ -35332,7 +35263,7 @@ export const CARDS: SecCard[] = [
     { id: "r3", kind: "point", verbatim: "A=2.27×10⁻⁸(m²)", marks: 3 },
     { id: "r4", kind: "point", verbatim: "ρ= RA/l", marks: 3 },
     { id: "r5", kind: "point", verbatim: "l= ((26.4)(2.27×10⁻⁸))/(1.1×10⁻⁶)", marks: 3 },
-    { id: "r6", kind: "point", verbatim: "l=0.5448m/54.5cm", marks: 3, contextNote: "Use half the diameter for the radius. R=V²/P=26.45 Ω from the supplied circuit. Deduct 1 for missing/incorrect units." },
+    { id: "r6", kind: "criterion", verbatim: "l=0.5448m/54.5cm", marks: 3, contextNote: "Use half the diameter for the radius. R=V²/P=26.45 Ω from the supplied circuit. Deduct 1 for missing/incorrect units.", permittedMarks: [0,2,3] },
     ],
     questionFigure: {
           "candId": "physics-2010-hl-q8-length-question",
@@ -35463,7 +35394,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r1", kind: "point", verbatim: "W= qV", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "W=(1.6×10⁻¹⁹)(40×10³)/=6.4×10⁻¹⁵J", marks: 3, contextNote: "Deduct 1 for missing/incorrect units." },
+    { id: "r2", kind: "criterion", verbatim: "W=(1.6×10⁻¹⁹)(40×10³)/=6.4×10⁻¹⁵J", marks: 3, contextNote: "Deduct 1 for missing/incorrect units.", permittedMarks: [0,2,3] },
     ],
     figure: {
           "candId": "physics-2010-hl-q9-energy-solution",
@@ -35487,7 +35418,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
     { id: "r1", kind: "point", verbatim: "E=hf", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "f= (6.4×10⁻¹⁵)/(6.6×10⁻³⁴) /=9.7×10¹⁸Hz", marks: 2, contextNote: "First obtain E=qV=6.4×10⁻¹⁵J from the supplied 40 kV. Deduct 1 for missing/incorrect units." },
+    { id: "r2", kind: "criterion", verbatim: "f= (6.4×10⁻¹⁵)/(6.6×10⁻³⁴) /=9.7×10¹⁸Hz", marks: 2, contextNote: "First obtain E=qV=6.4×10⁻¹⁵J from the supplied 40 kV. Deduct 1 for missing/incorrect units.", permittedMarks: [0,1,2] },
     ],
     figure: {
           "candId": "physics-2010-hl-q9-frequency-solution",
@@ -35583,7 +35514,7 @@ export const CARDS: SecCard[] = [
     { id: "r2", kind: "point", verbatim: "E=mc²/E=2mc²", marks: 3 },
     { id: "r3", kind: "point", verbatim: "E=2(9.1×10⁻³¹)(3.0×10⁸)²/=1.638×10⁻¹³(J )", marks: 3 },
     { id: "r4", kind: "point", verbatim: "ΔE=[2.376−1.638]10⁻¹³/7.38×10⁻¹⁴", marks: 3 },
-    { id: "r5", kind: "point", verbatim: "Eₖperparticle=3.69×10⁻¹⁴J", marks: 3, contextNote: "Subtract both rest energies before dividing the remaining energy equally between the two particles, as the scheme assumes. Deduct 1 for missing/incorrect units." },
+    { id: "r5", kind: "criterion", verbatim: "Eₖperparticle=3.69×10⁻¹⁴J", marks: 3, contextNote: "Subtract both rest energies before dividing the remaining energy equally between the two particles, as the scheme assumes. Deduct 1 for missing/incorrect units.", permittedMarks: [0,2,3] },
     ],
     figure: {
           "candId": "physics-2010-hl-q10-kinetic-solution",
@@ -35919,7 +35850,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
     { id: "r1", kind: "point", verbatim: "(lower value ≈) 20 Hz", marks: 4 },
-    { id: "r2", kind: "point", verbatim: "(upper value ≈) 20 000 Hz", marks: 3, contextNote: "Deduct 1 for missing/incorrect units." },
+    { id: "r2", kind: "criterion", verbatim: "(upper value ≈) 20 000 Hz", marks: 3, contextNote: "Deduct 1 for missing/incorrect units.", permittedMarks: [0,2,3] },
     ],
     figure: {
           "candId": "physics-2010-hl-q11-passage",
@@ -35964,7 +35895,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
     { id: "r1", kind: "point", verbatim: "λ= c/f / (3×10⁸)/(1.2×10⁹) /0.25(m)", marks: 4 },
-    { id: "r2", kind: "point", verbatim: "lengthofantenna=0.0625≈0.06m", marks: 3, contextNote: "The antenna is one quarter of the wavelength. Deduct 1 for missing/incorrect units." },
+    { id: "r2", kind: "criterion", verbatim: "lengthofantenna=0.0625≈0.06m", marks: 3, contextNote: "The antenna is one quarter of the wavelength. Deduct 1 for missing/incorrect units.", permittedMarks: [0,2,3] },
     ],
     questionFigure: {
           "candId": "physics-2010-hl-q11-antenna-question",
@@ -36047,7 +35978,7 @@ export const CARDS: SecCard[] = [
     { id: "r2", kind: "anyN", verbatim: "s₁ = (average speed × time) = 150 × 6 = 900 (m) / s₂ = 300 × 8 = 2400 (m) / s₃ = 150 × 5 =750 (m)", marks: null, contextNote: "All three areas under the velocity–time graph are required, 2 each: initial triangle, rectangle, final triangle.", group: {"claimMax":3,"perOption":2,"options":["s₁ = (average speed × time) = 150 × 6 = 900 (m)","s₂ = 300 × 8 = 2400 (m)","s₃ = 150 × 5 =750 (m)"]} },
     { id: "r3", kind: "point", verbatim: "total distance = 4050 (m)", marks: 2 },
     { id: "r4", kind: "point", verbatim: "averagespeed= (total)distance/((total)time)", marks: 2 },
-    { id: "r5", kind: "point", verbatim: "averagespeed= 4050/19 /213.2mmin⁻¹/3.55ms⁻¹", marks: 2, contextNote: "Use the full 19-minute journey. Deduct 1 for missing/incorrect units." },
+    { id: "r5", kind: "criterion", verbatim: "averagespeed= 4050/19 /213.2mmin⁻¹/3.55ms⁻¹", marks: 2, contextNote: "Use the full 19-minute journey. Deduct 1 for missing/incorrect units.", permittedMarks: [0,1,2] },
     ],
     questionFigure: {
           "candId": "physics-2010-hl-q12-cyclist-question",
@@ -36102,7 +36033,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r1", kind: "point", verbatim: "E=mc²", marks: 3 },
     { id: "r2", kind: "point", verbatim: "m= ((202.5×10⁶)(1.6×10⁻¹⁹))/(3×10⁸)²", marks: 3 },
-    { id: "r3", kind: "point", verbatim: "m=3.6×10⁻²⁸kg", marks: 3, contextNote: "Convert 202.5 MeV to joules before dividing by c². Deduct 1 for missing/incorrect units." },
+    { id: "r3", kind: "criterion", verbatim: "m=3.6×10⁻²⁸kg", marks: 3, contextNote: "Convert 202.5 MeV to joules before dividing by c². Deduct 1 for missing/incorrect units.", permittedMarks: [0,2,3] },
     ],
     questionFigure: {
           "candId": "physics-2010-hl-q12-mass-question",
@@ -36314,7 +36245,7 @@ export const CARDS: SecCard[] = [
     { id: "r1", kind: "point", verbatim: "E= q/(4πεd²)", marks: 3 },
     { id: "r2", kind: "point", verbatim: "1/(4πε) [ q₁/d₁² + q₂/d₂² ]", marks: 3, contextNote: "At P the two field contributions point in the same direction, so add their magnitudes." },
     { id: "r3", kind: "point", verbatim: "1/(4πε) [ (2×10⁻⁶)/(0.1)² + (5×10⁻⁶)/(0.15)² ]", marks: 3 },
-    { id: "r4", kind: "point", verbatim: "Eₜₒₜₐₗ=3.77×10⁶NC⁻¹(directionindicated)", marks: 3, contextNote: "Resultant field is leftwards. Deduct 1 for missing/incorrect units." },
+    { id: "r4", kind: "criterion", verbatim: "Eₜₒₜₐₗ=3.77×10⁶NC⁻¹(directionindicated)", marks: 3, contextNote: "Resultant field is leftwards. Deduct 1 for missing/incorrect units.", permittedMarks: [0,2,3] },
     ],
     questionFigure: {
           "candId": "physics-2010-hl-q12-field-question",
@@ -36794,10 +36725,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a labelled diagram of the experimental arrangement used and describe how the data in the table were obtained.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "conductor in liquid", marks: 3, contextNote: "The scheme prints this marking criterion rather than a worked answer." },
-    { id: "r2", kind: "criterion", verbatim: "heat source and thermometer", marks: 3, contextNote: "The scheme prints this marking criterion rather than a worked answer." },
-    { id: "r3", kind: "criterion", verbatim: "ohmmeter / multimeter (set to read ohms) / ammeter and voltmeter", marks: 3, contextNote: "The scheme prints this marking criterion rather than a worked answer." },
-    { id: "r4", kind: "point", verbatim: "heat water and read thermometer and ohmmeter", marks: 3, contextNote: "Deduct 1 if the diagram has no label." },
+    { id: "r1", kind: "criterion", verbatim: "conductor in liquid (3)\nheat source and thermometer (3)\nohmmeter / multimeter (set to read ohms) / ammeter and voltmeter (3)\nheat water and read thermometer and ohmmeter (3)", marks: 12, contextNote: "Deduct 1 if the diagram has no label.", permittedMarks: [0,2,3,5,6,8,9,11,12] },
     ],
     figure: {
           "candId": "physics-2022-hl-deferred-q5-data",
@@ -37044,7 +36972,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
     { id: "r1", kind: "point", verbatim: "1/fT = 1/f₁ + 1/f₂ or PT = P₁ + P₂", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "f₁ = 5 (cm); f₂ = –15 (cm)", marks: 2, contextNote: "1 mark for each signed focal length." },
+    { id: "r2", kind: "criterion", verbatim: "f₁ = 5 (cm); f₂ = –15 (cm)", marks: 2, contextNote: "1 mark for each signed focal length.", permittedMarks: [0,1,2] },
     { id: "r3", kind: "point", verbatim: "fT = 7.5 cm", marks: 2 },
     ],
     figure: {
@@ -38962,7 +38890,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r1", kind: "point", verbatim: "the splitting of a large nucleus", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "into two smaller nuclei [with the release of neutrons/energy]", marks: 3, contextNote: "Deduct 1 if “atom” is used instead of “nucleus”." },
+    { id: "r2", kind: "criterion", verbatim: "into two smaller nuclei [with the release of neutrons/energy]", marks: 3, contextNote: "Deduct 1 if “atom” is used instead of “nucleus”.", permittedMarks: [0,2,3] },
     ],
   } as SecCard,
   {
@@ -40582,7 +40510,7 @@ export const CARDS: SecCard[] = [
     questionText: "Use Fleming's left‐hand rule to determine the direction of the magnetic field.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "into the page / downwards", marks: 6, contextNote: "The scheme also allows “perpendicular to the page / out of the page / upwards” for 3 marks; this is partial credit, not an additional row." },
+    { id: "r1", kind: "criterion", verbatim: "into the page / downwards", marks: 6, contextNote: "The scheme also allows “perpendicular to the page / out of the page / upwards” for 3 marks; this is partial credit, not an additional row.", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-2023-hl-deferred-q9-radiation",
