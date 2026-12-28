@@ -38231,5 +38231,3825 @@
       "humanReviewedBy": "agent-verified",
       "humanReviewedAt": "2026-12-28"
     }
+  },
+  {
+    "id": "lca-hair-and-beauty-2015-cl-q1-a",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2015,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2015 CL Q1(a)",
+    "topicId": "lca-hair-and-beauty-0-0",
+    "conceptId": "lca-hair-and-beauty-receptionist-grooming",
+    "questionText": "A receptionist should always be well groomed. State four ways that this might be achieved.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Good personal hygiene\n*No strong perfumes/aftershave\n*Smart dress\n*Clothes freshly laundered and ironed\n*Clothes in good repair e.g. no missing buttons, hems falling down\n*Clean shoes\n*Shoes repaired e.g. heels\n*Hands and nails clean\n*No chipped varnish\n*Hair washed and tidy\n*Hair styled\n*Clean teeth/fresh breath",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Way 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Way 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Way 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Way 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      4
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2015-cl-q1-b",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2015,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2015 CL Q1(b) — Music",
+    "topicId": "lca-hair-and-beauty-0-0",
+    "conceptId": "lca-hair-and-beauty-reception-music",
+    "questionText": "Outline the factors that a receptionist should consider when managing each area of a salon identified below. Give two factors for each area.",
+    "practiceFocus": "Music",
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "* Match salon style to create the right atmosphere e.g. peaceful, high energy\n*Type of clientele e.g. younger or older clients\n*Volume so as not too intrusive\n*Background music only\n*Not selected based on receptionists preferences",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          4,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Factor 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Factor 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      4
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2015-cl-q1-b-2",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2015,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2015 CL Q1(b) — Refreshments",
+    "topicId": "lca-hair-and-beauty-0-0",
+    "conceptId": "lca-hair-and-beauty-reception-refreshments",
+    "questionText": "Outline the factors that a receptionist should consider when managing each area of a salon identified below. Give two factors for each area.",
+    "practiceFocus": "Refreshments",
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Vary refreshments available e.g. hot and cold\n*Make sure all clients are offered refreshments\n*Ensure cups are clean\n*Ensure safe practices when serving hot drinks\n*Keep refreshment area stocked\n*Keep refreshment area clean and tidy",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          4,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Factor 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Factor 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      4
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2015-cl-q1-b-3",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2015,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2015 CL Q1(b) — Reading Material",
+    "topicId": "lca-hair-and-beauty-0-0",
+    "conceptId": "lca-hair-and-beauty-reception-reading-material",
+    "questionText": "Outline the factors that a receptionist should consider when managing each area of a salon identified below. Give two factors for each area.",
+    "practiceFocus": "Reading Material",
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Magazines / newspapers are in good condition and removed when they become torn\n*Old dated magazines are removed\n*A range of reading material available to suit male/female and younger/older clients\n*Reading material offered to all clients",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          4,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Factor 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Factor 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      5
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2015-cl-q1-b-4",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2015,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2015 CL Q1(b) — Cloakroom",
+    "topicId": "lca-hair-and-beauty-0-0",
+    "conceptId": "lca-hair-and-beauty-reception-cloakroom",
+    "questionText": "Outline the factors that a receptionist should consider when managing each area of a salon identified below. Give two factors for each area.",
+    "practiceFocus": "Cloakroom",
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Hang coats up carefully on hangers\n*Look after clients’ belongings – keep them safe / watch over them\n*Return correct items to clients / assist clients",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          4,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Factor 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Factor 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      5
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2015-cl-q1-c",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2015,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2015 CL Q1(c)",
+    "topicId": "lca-hair-and-beauty-0-0",
+    "conceptId": "lca-hair-and-beauty-reception-phone",
+    "questionText": "The receptionist is on the phone when a client arrives. What should the receptionist do?",
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Use body language to acknowledge the client e.g. eye contact, nod of the head to indicate you have seen them arrive.\n*Indicate to them to take a seat.\n*Don’t linger on the phone, deal with the phone call as efficiently as possible\n*As soon as the call is finished give the client your full attention immediately\n*Apologise for keeping the client waiting",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          4,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      5
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2015-cl-q1-d",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2015,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2015 CL Q1(d)",
+    "topicId": "lca-hair-and-beauty-0-0",
+    "conceptId": "lca-hair-and-beauty-contact-effect",
+    "questionText": "The receptionist is often the first and last point of contact for a client. Discuss the effect that this can have on a salon. Give two developed points.",
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*First and last impressions count so the receptionist needs to present a professional image\n*The manner in which a receptionist handles a customer has a direct impact on customer satisfaction\n*The receptionist can ensure that a client doesn’t leave a salon unhappy by talking to them about their experience and trying to deal with / rectify any issues",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          4,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      5
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2015-cl-q2-a",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2015,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2015 CL Q2(a)",
+    "topicId": "lca-hair-and-beauty-0-0",
+    "conceptId": "lca-hair-and-beauty-preventing-slips",
+    "questionText": "Identify four measures that can be taken to avoid slips and trips occurring in a salon.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Wipe up any water spillages immediately\n*Carry out repairs immediately that could lead to slips e.g. leaking pipes and sinks\n*Watch out for slippery surfaces caused by products e.g. oils\n*Avoid washing floors during opening hours\n*Watch for loose rugs and curling corners that could cause trips\n*Make sure rugs have non slip backing\n*Avoid trailing flexes\n*Keep all areas well lit\n*Don’t leave rubbish lying around to fall over",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Measure 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Measure 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Measure 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Measure 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      6
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2015-cl-q2-b",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2015,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2015 CL Q2(b)",
+    "topicId": "lca-hair-and-beauty-0-0",
+    "conceptId": "lca-hair-and-beauty-safe-footwear",
+    "questionText": "Discuss safe footwear for salon employees. Give three points.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Shoes should have non slip / rubber soles to reduce the risk of slipping\n*Shoes should protect the feet and have closed toes\n*Shoes should have sensible heel height to avoid the risk of back pain and sore feet",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          4,
+          8,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Point 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      6
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2015-cl-q2-c",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2015,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2015 CL Q2(c)",
+    "topicId": "lca-hair-and-beauty-0-0",
+    "conceptId": "lca-hair-and-beauty-back-pain",
+    "questionText": "Identify three possible causes of back pain for salon employees.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Bad posture from bending over clients\n*Standing for long periods of time\n*Wearing incorrect footwear that provides little or no support\n*Bending / lifting incorrectly",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          4,
+          8,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Cause 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Cause 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Cause 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      6
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2015-cl-q2-d",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2015,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2015 CL Q2(d)",
+    "topicId": "lca-hair-and-beauty-0-0",
+    "conceptId": "lca-hair-and-beauty-safety-training",
+    "questionText": "Give four reasons why a salon should have staff trained in health and safety management.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*To help to prevent workplace injuries and ill health\n*To identify the hazards associated with salon activities and the risks\n*To put safety measures and systems in place\n*To monitor and review health and safety standards\n*To ensure health and safety awareness and practices amongst staff",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Reason 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Reason 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Reason 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Reason 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      7
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2015-cl-q2-e",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2015,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2015 CL Q2(e)",
+    "topicId": "lca-hair-and-beauty-0-0",
+    "conceptId": "lca-hair-and-beauty-safety-awareness",
+    "questionText": "Suggest four practical ways that staff knowledge and on-going awareness of health and safety can be addressed and promoted in a salon.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Putting on the agenda of staff meetings\n*Discussing at staff meetings\n*Organising training sessions\n*Displaying posters / signage in the staff room\n*Fire drills\n*Observation of practices and feedback\n*Involvement in the updating / revision of a safety statement\n*Participating in safety audits / safety checks",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Way 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Way 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Way 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Way 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      7
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2015-cl-q3-a",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2015,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2015 CL Q3(a)",
+    "topicId": "lca-hair-and-beauty-1-0",
+    "conceptId": "lca-hair-and-beauty-comb-selection",
+    "questionText": "Suggest four factors to consider when purchasing a hair comb.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Size of the comb e.g.is it for pocket, handbag, dressing table etc.\n*What the comb is needed for e.g. removing tangles from long hair\n*Distance between the teeth e.g. wide tooth comb or fine tooth comb\n*Material it is made from e.g. plastic, metal, bone or wood\n*Sharpness of the teeth to avoid scratching the scalp\n*Strength of the teeth so they don’t break easily",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Factor 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Factor 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Factor 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Factor 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      8
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2015-cl-q3-b",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2015,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2015 CL Q3(b)",
+    "topicId": "lca-hair-and-beauty-1-0",
+    "conceptId": "lca-hair-and-beauty-comb-hygiene",
+    "questionText": "State three reasons why it is important to clean and sterilise combs in the salon.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*To ensure the salon is hygienic and professional\n*To remove dandruff, dirt, grease and skin particles\n*To remove the build-up of hair products\n*To prevent the spread of infection between clients",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          4,
+          8,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Reason 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Reason 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Reason 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      8
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2015-cl-q3-c",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2015,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2015 CL Q3(c) — Name",
+    "topicId": "lca-hair-and-beauty-1-0",
+    "conceptId": "lca-hair-and-beauty-comb-sterilisation-name",
+    "questionText": "Name and describe one method that can be used to sterilise a comb.",
+    "practiceFocus": "Name",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Ultra violet (UV) radiation cabinet",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          4
+        ]
+      }
+    ],
+    "schemePages": [
+      8
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2015-cl-q3-c-2",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2015,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2015 CL Q3(c) — Description",
+    "topicId": "lca-hair-and-beauty-1-0",
+    "conceptId": "lca-hair-and-beauty-comb-sterilisation-description",
+    "questionText": "Name and describe one method that can be used to sterilise a comb.",
+    "practiceFocus": "Description",
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Remove all hair from the comb\n*Wash the comb in warm soapy water to remove grease and hair products\n*Place in an ultra violet radiation cabinet\n*Turn frequently to expose all surfaces for 20-30 minutes",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          4,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      8
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2015-cl-q3-d",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2015,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2015 CL Q3(d) — Comb 1",
+    "topicId": "lca-hair-and-beauty-1-0",
+    "conceptId": "lca-hair-and-beauty-comb-functions-comb-1",
+    "questionText": "Identify two functions / tasks that can be carried out using each type of comb pictured below.",
+    "practiceFocus": "Comb 1",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Comb 1",
+      "pages": [
+        7
+      ],
+      "regions": [
+        {
+          "p": 7,
+          "r": [
+            0.18195,
+            0.10713,
+            0.38826,
+            0.26805
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hair and Beauty 2015 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Tail used for sectioning the hair when cutting\n*Helps to get a parting straight\n* Tail used for sectioning the hair when applying colour",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          4,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Function 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Function 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      9
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2015-cl-q3-d-2",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2015,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2015 CL Q3(d) — Comb 2",
+    "topicId": "lca-hair-and-beauty-1-0",
+    "conceptId": "lca-hair-and-beauty-comb-functions-comb-2",
+    "questionText": "Identify two functions / tasks that can be carried out using each type of comb pictured below.",
+    "practiceFocus": "Comb 2",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Comb 2",
+      "pages": [
+        7
+      ],
+      "regions": [
+        {
+          "p": 7,
+          "r": [
+            0.18447,
+            0.288,
+            0.39263,
+            0.44133
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hair and Beauty 2015 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Used for thick curly hair to lift the hair from the scalp outwards\n*Used to create an ‘afro’ style",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          4,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Function 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Function 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      9
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2015-cl-q3-d-3",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2015,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2015 CL Q3(d) — Comb 3",
+    "topicId": "lca-hair-and-beauty-1-0",
+    "conceptId": "lca-hair-and-beauty-comb-functions-comb-3",
+    "questionText": "Identify two functions / tasks that can be carried out using each type of comb pictured below.",
+    "practiceFocus": "Comb 3",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Comb 3",
+      "pages": [
+        7
+      ],
+      "regions": [
+        {
+          "p": 7,
+          "r": [
+            0.1838,
+            0.4696,
+            0.39011,
+            0.62185
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hair and Beauty 2015 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Helps to hold hair in place\n*Acts as a decorative accessory\n*Used to embellish the hair for a special occasion\n*Gives a focal point to the hair",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          4,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Function 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Function 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      9
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2015-cl-q4-a",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2015,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2015 CL Q4(a)",
+    "topicId": "lca-hair-and-beauty-1-0",
+    "conceptId": "lca-hair-and-beauty-hair-colour",
+    "questionText": "Suggest four reasons why a client might request hair colouring services from a salon.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*To get a professional service\n*To get the benefit of advice from a professional\n*Because they don’t want to do it themself\n*It can be a messy process at home\n*To cover grey hair\n*To get a new look\n*To avail of a wider range of colours and products\n*To fix a problem with home colouring that may have turned out wrong",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Reason 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Reason 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Reason 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Reason 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      10
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2015-cl-q4-b",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2015,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2015 CL Q4(b)",
+    "topicId": "lca-hair-and-beauty-1-0",
+    "conceptId": "lca-hair-and-beauty-colour-chart",
+    "questionText": "Identify four functions / benefits of using a hair colour chart in a salon.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Hair colour chart",
+      "pages": [
+        8
+      ],
+      "regions": [
+        {
+          "p": 8,
+          "r": [
+            0.28813,
+            0.38753,
+            0.8323,
+            0.59976
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hair and Beauty 2015 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*To be able to show a client the full range of colours available\n*To see the differences between colours\n*To enable the client and hairdresser agree on the final colour that will be applied\n*Can be used as part of a client consultation\n*To provide the exact reference no that can be recorded for future applications",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Function 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Function 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Function 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Function 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      10
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2015-cl-q4-c",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2015,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2015 CL Q4(c)",
+    "topicId": "lca-hair-and-beauty-1-0",
+    "conceptId": "lca-hair-and-beauty-patch-test",
+    "questionText": "Why is a patch test (skin test) carried out before a hair colouring service?",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*To ensure that the client is not sensitive or allergic to the colour",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          4
+        ]
+      }
+    ],
+    "schemePages": [
+      11
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2015-cl-q4-d",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2015,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2015 CL Q4(d)",
+    "topicId": "lca-hair-and-beauty-1-0",
+    "conceptId": "lca-hair-and-beauty-test-reaction",
+    "questionText": "How would you recognise a reaction following a patch test? Give four signs / symptoms.",
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Red skin around the test area\n*A rash appears\n*Spots appear\n*The skin becomes itchy\n*The skin stings / burns\n*Swelling in the area",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Sign 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Sign 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Sign 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Sign 4",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      11
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2015-cl-q4-e",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2015,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2015 CL Q4(e)",
+    "topicId": "lca-hair-and-beauty-1-0",
+    "conceptId": "lca-hair-and-beauty-client-record",
+    "questionText": "Identify four items of information that should be recorded on a client record card following a hair colour service.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Date of colour service\n*Name of stylist/colourist\n*Type of colour service provided\n*Name of product used\n*Colour reference number\n*Notes/remarks about the service",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Item 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Item 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Item 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Item 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      11
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2015-cl-q4-f",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2015,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2015 CL Q4(f)",
+    "topicId": "lca-hair-and-beauty-1-0",
+    "conceptId": "lca-hair-and-beauty-colour-aftercare",
+    "questionText": "Suggest four tips / areas of advice that a hair stylist might offer to a client following a hair colour service.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Use shampoo and conditioner made for colour treated hair to help maintain the colour\n*When possible allow hair to dry naturally to avoid the hair dryer drying it out\n*Avoid swimming because chlorinated water affects the colour\n*Wear a swimming hat to protect the hair when swimming\n*Protect hair from sun to avoid fading e.g. wear a hat\n*Get roots touched up every 4 weeks to keep colour looking good",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Tip 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Tip 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Tip 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Tip 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      11
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2015-cl-q5-a",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2015,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2015 CL Q5(a)",
+    "topicId": "lca-hair-and-beauty-2-0",
+    "conceptId": "lca-hair-and-beauty-nail-colour",
+    "questionText": "Suggest four factors that should be considered when selecting nail polish colour.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Nail polish colours",
+      "pages": [
+        10
+      ],
+      "regions": [
+        {
+          "p": 10,
+          "r": [
+            0.30275,
+            0.17316,
+            0.71621,
+            0.29798
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hair and Beauty 2015 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Your favourite colour and what makes you feel good\n*A colour that complements the clothes you wear\n*What’s in fashion ‘on trend’\n*A colour suitable for an occasion\n*A colour for the season e.g. red for Christmas, pastels for spring etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Factor 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Factor 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Factor 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Factor 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      12
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2015-cl-q5-b",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2015,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2015 CL Q5(b)",
+    "topicId": "lca-hair-and-beauty-2-0",
+    "conceptId": "lca-hair-and-beauty-base-coat",
+    "questionText": "Give four reasons why base coat is applied before nail colour.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Helps the coloured varnish to adhere to the nail more easily\n*Creates a barrier that protects the nails from damaging dyes and staining\n*Gives nails a more even / smooth texture before applying nail colour\n*Gives extra strength to the nails to help prevent breaking and splitting",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Reason 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Reason 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Reason 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Reason 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      12
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2015-cl-q5-c",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2015,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2015 CL Q5(c) — Problems",
+    "topicId": "lca-hair-and-beauty-2-0",
+    "conceptId": "lca-hair-and-beauty-nail-varnish-problems",
+    "questionText": "Identify two problems with the nail varnish application in the photograph below.",
+    "practiceFocus": "Problems",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Nail varnish application",
+      "pages": [
+        11
+      ],
+      "regions": [
+        {
+          "p": 11,
+          "r": [
+            0.2809,
+            0.08373,
+            0.75014,
+            0.20475
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hair and Beauty 2015 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Uneven application of varnish\n*Nails painted too close to cuticles\n*Cuticles flooded",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          4,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Problem 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Problem 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      13
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2015-cl-q5-c-2",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2015,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2015 CL Q5(c) — Ways to rectify the problem",
+    "topicId": "lca-hair-and-beauty-2-0",
+    "conceptId": "lca-hair-and-beauty-nail-varnish-correction",
+    "questionText": "Outline two ways the problem could be rectified.",
+    "stem": "Identify two problems with the nail varnish application in the photograph below.",
+    "practiceFocus": "Ways to rectify the problem",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Nail varnish application",
+      "pages": [
+        11
+      ],
+      "regions": [
+        {
+          "p": 11,
+          "r": [
+            0.2809,
+            0.08373,
+            0.75014,
+            0.20475
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hair and Beauty 2015 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Not overloading nail polish brush\n*Paint close to but not touching cuticles\n*Dip cotton wool bud in nail polish remover and use to clean up nail edges/cuticles\n*Use good quality nail polish\n*Make sure brush is in good condition\n*Ensure nails are left to dry before using hands",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          4,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Way 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Way 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      13
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2015-cl-q5-d",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2015,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2015 CL Q5(d)",
+    "topicId": "lca-hair-and-beauty-2-0",
+    "conceptId": "lca-hair-and-beauty-nail-aftercare",
+    "questionText": "Suggest four tips that a beauty therapist could give to a client on caring for his / her nails after they have been painted.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Keep hands out of hot water e.g. baths\n*Avoid washing up without wearing rubber gloves\n*Use top coat to help the polish last longer\n*Wear gloves for jobs such as gardening\n*Don’t use nails as tools for opening items etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Tip 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Tip 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Tip 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Tip 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      13
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2015-cl-q5-e",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2015,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2015 CL Q5(e)",
+    "topicId": "lca-hair-and-beauty-2-0",
+    "conceptId": "lca-hair-and-beauty-two-week-manicure",
+    "questionText": "Discuss the nail service called the two-week manicure. Give two points.",
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*This is a gel based product\n*It is set/sealed with a UV lamp\n*It is durable\n*It lasts longer than ordinary nail polish and doesn’t chip\n*Needs to be removed by soaking nails in acetone to loosen the product",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          4,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      13
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2015-cl-q6-a",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2015,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2015 CL Q6(a)",
+    "topicId": "lca-hair-and-beauty-2-0",
+    "conceptId": "lca-hair-and-beauty-skin-preparation",
+    "questionText": "Give four reasons why it is important to cleanse, tone and moisturise the skin before applying make-up.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Make-up will go on more smoothly if the skin is free of oil and dirt\n*Old make-up that is not removed can lead to blocked pores and spots and affect the appearance and texture of the skin\n*It is easier to apply foundation to moisturised skin\n*Make-up will last better if skin is hydrated",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Reason 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Reason 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Reason 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Reason 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      14
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2015-cl-q6-b",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2015,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2015 CL Q6(b) — Make-up product",
+    "topicId": "lca-hair-and-beauty-2-0",
+    "conceptId": "lca-hair-and-beauty-makeup-make-up-product",
+    "questionText": "Below is a photograph from a make-up shoot. Identify four different make-up products and four different tools that could be used to recreate the look.",
+    "practiceFocus": "Make-up product",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Make-up shoot",
+      "pages": [
+        12
+      ],
+      "regions": [
+        {
+          "p": 12,
+          "r": [
+            0.40019,
+            0.41865,
+            0.66093,
+            0.60238
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hair and Beauty 2015 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Brow liner\n*Eye liner\n*Eye shadow\n*Mascara\n*Concealer\n*Primer\n*Foundation\n*Lip liner\n*Lipstick\n*Lip pencil\n*Bronzer\n*Blusher\n*Highlighter\n*Face powder etc.",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Item 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Item 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Item 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Item 4",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      14
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2015-cl-q6-b-2",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2015,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2015 CL Q6(b) — Make-up tools",
+    "topicId": "lca-hair-and-beauty-2-0",
+    "conceptId": "lca-hair-and-beauty-makeup-make-up-tools",
+    "questionText": "Below is a photograph from a make-up shoot. Identify four different make-up products and four different tools that could be used to recreate the look.",
+    "practiceFocus": "Make-up tools",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Make-up shoot",
+      "pages": [
+        12
+      ],
+      "regions": [
+        {
+          "p": 12,
+          "r": [
+            0.40019,
+            0.41865,
+            0.66093,
+            0.60238
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hair and Beauty 2015 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Foundation brush\n*Concealer brush\n*Eyebrow tweezers\n*Mirror\n*Pencil sharpener\n*Eyelash curler\n*Brown comb\n*Blending wedge\n*Make-up sponge\n*Blusher brush\n*Lip brush\n*Eye shadow brush\n*Sponge tip applicator etc.",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Item 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Item 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Item 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Item 4",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      14
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2015-cl-q6-c",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2015,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2015 CL Q6(c) — Eyes · Name of product",
+    "topicId": "lca-hair-and-beauty-2-0",
+    "conceptId": "lca-hair-and-beauty-makeup-eyes-name-of-product",
+    "questionText": "Name a product and describe how it could be applied to emphasise each area of the face listed below.",
+    "practiceFocus": "Eyes · Name of product",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*e.g. mascara",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      15
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2015-cl-q6-c-2",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2015,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2015 CL Q6(c) — Eyes · How it could be used",
+    "topicId": "lca-hair-and-beauty-2-0",
+    "conceptId": "lca-hair-and-beauty-makeup-eyes-how-it-could-be-used",
+    "questionText": "Name a product and describe how it could be applied to emphasise each area of the face listed below.",
+    "practiceFocus": "Eyes · How it could be used",
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Dip the mascara brush into mascara and coat bristles\n*Close eyes and apply mascara from roots to tips of upper lashes\n*Open eyes and apply from root to tips on lower lashes\n*Use mascara comb to separate the lashes\n*Repeat application of mascara again",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      15
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2015-cl-q6-c-3",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2015,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2015 CL Q6(c) — Lips · Name of product",
+    "topicId": "lca-hair-and-beauty-2-0",
+    "conceptId": "lca-hair-and-beauty-makeup-lips-name-of-product",
+    "questionText": "Name a product and describe how it could be applied to emphasise each area of the face listed below.",
+    "practiceFocus": "Lips · Name of product",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*e.g. lip pencil",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      15
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2015-cl-q6-c-4",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2015,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2015 CL Q6(c) — Lips · How it could be used",
+    "topicId": "lca-hair-and-beauty-2-0",
+    "conceptId": "lca-hair-and-beauty-makeup-lips-how-it-could-be-used",
+    "questionText": "Name a product and describe how it could be applied to emphasise each area of the face listed below.",
+    "practiceFocus": "Lips · How it could be used",
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Draw pencil along the line of the lips or just outside\n*Draw from the middle to the outer edges\n*Fill in with lipstick\n*Blend in to the liner with a brush or your finger",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      15
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2015-cl-q6-c-5",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2015,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2015 CL Q6(c) — Cheeks · Name of product",
+    "topicId": "lca-hair-and-beauty-2-0",
+    "conceptId": "lca-hair-and-beauty-makeup-cheeks-name-of-product",
+    "questionText": "Name a product and describe how it could be applied to emphasise each area of the face listed below.",
+    "practiceFocus": "Cheeks · Name of product",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*e.g. blush",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      15
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2015-cl-q6-c-6",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2015,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2015 CL Q6(c) — Cheeks · How it could be used",
+    "topicId": "lca-hair-and-beauty-2-0",
+    "conceptId": "lca-hair-and-beauty-makeup-cheeks-how-it-could-be-used",
+    "questionText": "Name a product and describe how it could be applied to emphasise each area of the face listed below.",
+    "practiceFocus": "Cheeks · How it could be used",
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Put blush on brush\n*Tap off excess\n*Sweep brush along cheek bone and extend to temples\n*Apply over foundation",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      15
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2015-cl-q6-d",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2015,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2015 CL Q6(d)",
+    "topicId": "lca-hair-and-beauty-2-0",
+    "conceptId": "lca-hair-and-beauty-makeup-storage",
+    "questionText": "Discuss the care and storage of make-up. Give two developed points.",
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Sort through make-up occasionally and remove old make-up as it can be a breeding ground for bacteria and cause infections\n*Check for make-up that is discoloured, strange smelling, or where the consistency has changed and remove it\n*Keep containers clean and from time to time clean edges of jars, tubes, caps etc.\n*Keep lids closed to avoid products drying out in the air",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          4,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      15
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2015-cl-q7-a",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2015,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2015 CL Q7(a)",
+    "topicId": "lca-hair-and-beauty-3-0",
+    "conceptId": "lca-hair-and-beauty-regular-exercise",
+    "questionText": "State four reasons why regular exercise is important.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Helps to maintain weight / prevent excess weight gain\n*When you engage in physical activity you burn more calories\n*Helps to improve your mood\n*Can be fun\n*Helps to de-stress\n* Physical activity stimulates the brain chemicals that leave you feeling happier and more Relaxed\n*helps balance and co-ordination\n*It increases energy levels\n*Helps combat health conditions / diseases\n*It improves muscle strength\n*Helps to promote better sleep",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Reason 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Reason 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Reason 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Reason 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      16
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2015-cl-q7-b",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2015,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2015 CL Q7(b)",
+    "topicId": "lca-hair-and-beauty-3-0",
+    "conceptId": "lca-hair-and-beauty-physical-activities",
+    "questionText": "Give four examples of physical activity that would be suitable for a teenager who is not keen on competitive sports.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Swimming\n*Ice skating\n*Dancing\n*Zumba classes\n*Walking\n*Skate boarding\n*Cycling\n*Taking dog for a walk\n*Pilates\n*Yoga\n*Martial arts\n*Kick boxing etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Activity 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Activity 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Activity 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Activity 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      16
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2015-cl-q7-c",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2015,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2015 CL Q7(c)",
+    "topicId": "lca-hair-and-beauty-3-0",
+    "conceptId": "lca-hair-and-beauty-exercise-partner",
+    "questionText": "Suggest three practical benefits of exercising with a friend or family member.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Meeting someone motivates you to show up as you are less inclined to cancel or let each other down\n*You motivate and encourage each other to keep going\n*Avoids boredom as you can spend time together and socialise\n*You can set goals and challenges together",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          4,
+          8,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Benefit 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Benefit 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Benefit 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      16
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2015-cl-q7-d",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2015,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2015 CL Q7(d)",
+    "topicId": "lca-hair-and-beauty-3-0",
+    "conceptId": "lca-hair-and-beauty-exercise-footwear",
+    "questionText": "Shown below are three types of footwear. Identify the footwear (A), (B) or (C) that you would select for an exercise routine and give three reasons for your selection.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Footwear A, B and C",
+      "pages": [
+        15
+      ],
+      "regions": [
+        {
+          "p": 15,
+          "r": [
+            0.17305,
+            0.08432,
+            0.92067,
+            0.26366
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hair and Beauty 2015 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "e.g.\n*Soft and comfortable\n*Price\n*Availability\n*Non slip sole\n*Stability\n*Light weight\n*Protects the feet\n*Colour and design\n*Laced up for support\n*Shock absorption\n*Cushioned heels\n*Breathable\n*Easy to clean\n*Durable\n*Padding etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          4,
+          8,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Reason 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Reason 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Reason 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      17
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2015-cl-q7-e",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2015,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2015 CL Q7(e)",
+    "topicId": "lca-hair-and-beauty-3-0",
+    "conceptId": "lca-hair-and-beauty-exercise-safety",
+    "questionText": "Identify four precautions that should be observed to avoid injury when exercising.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Warm up before each session\n*Cool down afterwards to help heart rate and breathing reduce to resting and prevent dizziness\n*Slowly build the pace\n*Don’t overdo it\n*Use correct techniques\n*Don’t take on too much too quickly\n*Vary exercise to give muscles a break from the same routines",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Precaution 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Precaution 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Precaution 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Precaution 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      17
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2015-cl-q8-a",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2015,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2015 CL Q8(a)",
+    "topicId": "lca-hair-and-beauty-3-0",
+    "conceptId": "lca-hair-and-beauty-dry-skin-signs",
+    "questionText": "Identify four signs / symptoms of dry skin on the body.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Skin looks rough\n*Skin feels rough\n*Cracks in skin that may bleed\n*Itching\n*Redness\n*Tightness of skin\n*Flaking skin\n*Scaly skin",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Sign 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Sign 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Sign 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Sign 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      18
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2015-cl-q8-b",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2015,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2015 CL Q8(b)",
+    "topicId": "lca-hair-and-beauty-3-0",
+    "conceptId": "lca-hair-and-beauty-dry-skin-causes",
+    "questionText": "State four factors that contribute to the skin becoming dry.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*As we age our skin gets thinner and dryer\n*Living in a dry climate\n*Reduced humidity from central heating\n*Type of job a person does and conditions they work in\n*Chlorine from swimming pools\n*Hot baths that can remove natural oils\n*Harsh soaps/detergents can contain alcohol that strips oils from hands\n*Cold weather can cause chapping",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Factor 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Factor 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Factor 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Factor 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      18
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2015-cl-q8-c",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2015,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2015 CL Q8(c)",
+    "topicId": "lca-hair-and-beauty-3-0",
+    "conceptId": "lca-hair-and-beauty-exfoliation",
+    "questionText": "What is exfoliation?",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*A process that removes old dead skin cells from the surface of the skin to leave it feeling smoother and fresher",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          4
+        ]
+      }
+    ],
+    "schemePages": [
+      18
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2015-cl-q8-d",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2015,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2015 CL Q8(d)",
+    "topicId": "lca-hair-and-beauty-3-0",
+    "conceptId": "lca-hair-and-beauty-exfoliation-ingredients",
+    "questionText": "Name two kitchen ingredients that can be used to help to exfoliate the skin.",
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Oatmeal\n*Baking soda\n*Sugar\n*Sea salt",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          4,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Ingredient 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Ingredient 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      18
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2015-cl-q8-e",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2015,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2015 CL Q8(e)",
+    "topicId": "lca-hair-and-beauty-3-0",
+    "conceptId": "lca-hair-and-beauty-exfoliation-tools",
+    "questionText": "Shown below are three items that can be used as part of an exfoliation routine. Identify the item (A), (B) or (C) that you would select to exfoliate the body and give three reasons for your selection.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Exfoliation items A, B and C",
+      "pages": [
+        17
+      ],
+      "regions": [
+        {
+          "p": 17,
+          "r": [
+            0.17305,
+            0.08432,
+            0.92067,
+            0.27553
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hair and Beauty 2015 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "e.g\n*Easy to hold\n*Different colours available\n*Small and lightweight so can be packed easily when doing an overnight\n*More/less abrasive\n*Easy to clean\n*Cost\n*Availability\n*Suitable for whole body\n*Easy to reach different parts of the body\n*Helps to stimulate circulation",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          4,
+          8,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Reason 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Reason 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Reason 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      19
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2015-cl-q8-f",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2015,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2015 CL Q8(f)",
+    "topicId": "lca-hair-and-beauty-3-0",
+    "conceptId": "lca-hair-and-beauty-coconut-oil",
+    "questionText": "Discuss the use / benefits of coconut oil which has become popular as a health and beauty product. Give three points.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Coconut oil",
+      "pages": [
+        17
+      ],
+      "regions": [
+        {
+          "p": 17,
+          "r": [
+            0.36793,
+            0.62114,
+            0.6905,
+            0.74466
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hair and Beauty 2015 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Can be used as a hair conditioner to help damaged hair\n*Can be used to remove eye make-up as it breaks it down and hydrates area\n*Excellent moisturiser and massage oil\n*Antioxidant properties that help to prevent premature ageing\n*Can be used instead of shaving cream as it soothes skin, hydrates and prevents razor burn\n*Excellent for dry hands and helps to heal small wounds and skin imperfections",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          4,
+          8,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Point 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      19
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
   }
 ]
