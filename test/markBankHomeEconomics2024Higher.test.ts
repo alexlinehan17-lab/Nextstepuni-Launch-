@@ -59,7 +59,7 @@ describe('2024 Higher Home Economics full source review', () => {
     expect(get('sb-q1d').rows[1].contextNote).toContain('cooked sweet potatoes');
     expect(get('sb-q4b').taskGroups?.map(g => g.marks)).toEqual([9, 9]);
     expect(get('sb-q4b').rows.map(r => r.marks)).toEqual([3, 6, 3, 6]);
-    expect(get('sb-q4b').rows[0].contextNote).toContain('hire purchase');
+    expect(get('sb-q4b').rows[0].printedAnswer).toContain('hire purchase');
     expect(get('sb-q5a').rows.map(r => r.marks)).toEqual([5, 5, 10]);
     expect(get('sc-q1ai').questionText).toContain('family size and circumstances');
     expect(get('sc-q1ai').rows.map(r => r.marks)).toEqual([4, 4, 4, 8]);

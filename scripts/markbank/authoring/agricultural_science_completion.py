@@ -82,6 +82,7 @@ def card(cid, year, level, ref, topic, concept, question, marks, rows, page, tit
 
 
 def reviewed_tasks():
+    from agricultural_science_allocations import apply_allocations
     cards, reviews = [], []
     ref = '2022 OL Q2(b)(ii)'
     question = ('Jessica could choose either breed E or F to cross with her Suffolk cross ewes for '
@@ -261,6 +262,7 @@ def reviewed_tasks():
     # kept as they were on main, or withdrawn as progress aliases of a pooled card.
     restored = [*RESTORED_2025_HL, *RESTORED_2024_HL, *RESTORED_2023_HL, *RESTORED_2023_OL, *RESTORED_2022_HL, *RESTORED_2022_OL, *RESTORED_2021_HL, *RESTORED_2021_OL]
     assert not {c['id'] for c in restored} & {c['id'] for c in cards}
+    apply_allocations(cards)
     return cards, restored, {'status': 'in-progress', 'reviewedAt': '2026-10-07',
                    'addedCardIds': [c['id'] for c in cards if c['id'] not in corrected],
                    'correctedCardIds': corrected,

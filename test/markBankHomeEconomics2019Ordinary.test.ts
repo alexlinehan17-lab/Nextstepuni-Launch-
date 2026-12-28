@@ -58,16 +58,16 @@ describe('2019 Ordinary Home Economics: independently swept original sources', (
   it('preserves matching bread accounts, full nutrient pools and three coherent menus', () => {
     expect(get('sb-q1ai').taskGroups?.map(g => g.marks)).toEqual([5, 5, 5, 5]);
     expect(get('sb-q1ai').rows.map(r => r.marks)).toEqual([2, 3, 2, 3, 2, 3, 2, 3]);
-    expect(get('sb-q1ai').rows[1].contextNote).toContain('Rolls/Buns/Baps');
+    expect(get('sb-q1ai').rows[0].printedAnswer).toContain('Rolls/Buns/Baps');
     expect(get('sb-q1aii').rows.map(r => r.permittedMarks)).toEqual([[0, 1, 2, 3], [0, 2]]);
     expect(get('sb-q1b').rows.map(r => r.marks)).toEqual([6, 12, 8]);
     expect(get('sb-q1b').rows[1].parts?.[0].permittedMarks).toEqual([0, 4]);
     expect(get('sb-q1d').rows.map(r => r.marks)).toEqual([5, 5, 5, 5]);
     expect(get('sb-q2b').taskGroups?.map(g => g.marks)).toEqual([6, 6, 6]);
     expect(get('sb-q2b').rows.map(r => r.marks)).toEqual([4, 2, 4, 2, 4, 2]);
-    expect(get('sb-q2b').rows[0].contextNote).toContain('Poached eggs');
-    expect(get('sb-q2b').rows[2].contextNote).toContain('Tuna and pasta salad');
-    expect(get('sb-q2b').rows[4].contextNote).toContain('Chicken curry');
+    expect(get('sb-q2b').rows[0].printedAnswer).toContain('Poached eggs');
+    expect(get('sb-q2b').rows[2].printedAnswer).toContain('Tuna and pasta salad');
+    expect(get('sb-q2b').rows[4].printedAnswer).toContain('Chicken curry');
   });
   it('reconciles shared roman tariffs and preserves separately priced roman tasks', () => {
     expect(get('sb-q2c').rows.map(r => r.marks)).toEqual([4, 4, 4]);
@@ -90,7 +90,7 @@ describe('2019 Ordinary Home Economics: independently swept original sources', (
     expect(get('sc-q1bii').rows[1].contextNote).toContain('without detailed model accounts');
     expect(get('sc-q1ci').rows.map(r => r.marks)).toEqual([3, 4, 4, 4]);
     expect(get('sc-q1ci').rows[2].permittedMarks).toEqual([0, 4]);
-    expect(get('sc-q1ci').rows[3].contextNote).toContain('smart phone');
+    expect(get('sc-q1ci').rows[3].printedAnswer).toContain('smart phone');
     expect(get('sc-q1cii').rows[0].contextNote).toContain('no fixed category quota');
     expect(get('sc-q2aii').rows.map(r => r.permittedMarks)).toEqual([[0, 1, 3], [0, 2, 4]]);
   });

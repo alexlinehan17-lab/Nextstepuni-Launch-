@@ -297,7 +297,7 @@ export const CARDS: SecCard[] = [
     questionText: "(i) Identify the value of a resistor with a colour sequence of: Red, Red, Red, Gold. (ii) Describe the significance of:",
     tariffModel: {"kind":"fixed","notation":"(2+2+2 marks)"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Value = 2200 ohm", marks: 2, openList: true },
+    { id: "r-1", kind: "point", verbatim: "Value = 2200 ohm", marks: 2 },
     { id: "r-2", kind: "point", verbatim: "Band 3: multiplier band that determines the number of zero’s", marks: 2, openList: true },
     { id: "r-3", kind: "point", verbatim: "Band 4: tolerance band determines accuracy of resistor (gold = 5%, silver = 10%)", marks: 2, openList: true },
     ],
@@ -366,7 +366,7 @@ export const CARDS: SecCard[] = [
     questionText: "(i) Complete the table of tasks and draw a critical path diagram for the project. (ii) How many weeks will the project take to complete?",
     tariffModel: {"kind":"questionTotal","notation":"(3+2+1 marks)"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "8 weeks", marks: null, contextNote: "The scheme prints (3+2+1 marks) for these parts together and does not say which part each mark is for, so they are assessed as a whole.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "8 weeks", marks: null, contextNote: "The scheme prints (3+2+1 marks) for these parts together and does not say which part each mark is for, so they are assessed as a whole." },
     ],
     questionFigure: {
           "candId": "technology-2010-HL-paper-secA-q11-art",
@@ -635,11 +635,11 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"questionTotal","notation":"(10 marks)"}, totalMarks: 10,
     rows: [
     { id: "r-1", kind: "point", verbatim: "Hydraulics, worm/worm wheel, scissors jack etc", marks: null, openList: true },
-    { id: "r-2", kind: "point", verbatim: "90KG x 10 = 900N", marks: null, openList: true },
-    { id: "r-3", kind: "point", verbatim: "700mm = 0.7M", marks: null, openList: true },
-    { id: "r-4", kind: "point", verbatim: "900mm = 0.9M F x BX = F x AX", marks: null, openList: true },
-    { id: "r-5", kind: "point", verbatim: "F x 0.9m = 900N x 0.7m", marks: null, openList: true },
-    { id: "r-6", kind: "point", verbatim: "F = 700N", marks: null, openList: true },
+    { id: "r-2", kind: "point", verbatim: "90KG x 10 = 900N", marks: null },
+    { id: "r-3", kind: "point", verbatim: "700mm = 0.7M", marks: null },
+    { id: "r-4", kind: "point", verbatim: "900mm = 0.9M F x BX = F x AX", marks: null },
+    { id: "r-5", kind: "point", verbatim: "F x 0.9m = 900N x 0.7m", marks: null },
+    { id: "r-6", kind: "point", verbatim: "F = 700N", marks: null },
     { id: "r-7", kind: "point", verbatim: "Limit switches on legs wired to a buzzer/output device", marks: null, openList: true },
     { id: "r-8", kind: "point", verbatim: "Any appropriate warning method etc.", marks: null, openList: true },
     ],
@@ -1303,7 +1303,7 @@ export const CARDS: SecCard[] = [
     questionText: "(i) Identify the technology used. (ii) Outline two advantages of using this technology rather than traditional surgery.",
     tariffModel: {"kind":"questionTotal","notation":"(2 + 2 + 2)"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Laser", marks: null, contextNote: "The scheme prints (2 + 2 + 2) for these parts together and does not say which part each mark is for, so they are assessed as a whole.", openList: true },
+    { id: "r-1", kind: "point", verbatim: "Laser", marks: null, contextNote: "The scheme prints (2 + 2 + 2) for these parts together and does not say which part each mark is for, so they are assessed as a whole." },
     { id: "r-2", kind: "point", verbatim: "Accurate with precise control of process", marks: null, openList: true },
     { id: "r-3", kind: "point", verbatim: "Less invasive with short recovery time", marks: null, openList: true },
     { id: "r-4", kind: "point", verbatim: "Less risk of scaring etc.", marks: null, openList: true },
@@ -1518,7 +1518,7 @@ export const CARDS: SecCard[] = [
     questionText: "A light-emitting diode has a current rating of 0.15mA in a 9V circuit. Calculate the size of the protective resistor needed.",
     tariffModel: {"kind":"fixed","notation":"(3 + 2 + 1)"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "R = V / I = 9 / 0.15 = 60Ω (1 mark for formula, 1 mark for answer)", marks: 2, openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "R = V / I = 9 / 0.15 = 60Ω", marks: 2, contextNote: "(1 mark for formula, 1 mark for answer)", permittedMarks: [0,1,2] },
     ],
     questionFigure: {
           "candId": "technology-2011-HL-paper-secA-q9-art",
@@ -1541,7 +1541,7 @@ export const CARDS: SecCard[] = [
     questionText: "Select the most suitable resistor from R1, R2 and R3 to protect the above LED.",
     tariffModel: {"kind":"fixed","notation":"(3 + 2 + 1)"}, totalMarks: 1,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "R2 = 63Ω", marks: 1, openList: true },
+    { id: "r-1", kind: "point", verbatim: "R2 = 63Ω", marks: 1 },
     ],
     questionFigure: {
           "candId": "technology-2011-HL-paper-secA-q9-art",
@@ -1644,11 +1644,10 @@ export const CARDS: SecCard[] = [
     section: "A", questionRef: "2011 HL Section A Q12(ii)",
     stem: "There are three classes of lever.",
     questionText: "For the can crusher shown, calculate the force applied to the can if the force applied at the end of the lever is 100N. (The length of the lever is 500 mm, distance to pivot is 200 mm)",
-    tariffModel: {"kind":"questionTotal","notation":"(3 + 3)"}, totalMarks: 3,
+    tariffModel: {"kind":"fixed","notation":"(3 + 3)"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "F1 x D1 = F2 x D2 (2 marks for formula, 1 mark for answer)", marks: null, openList: true },
-    { id: "r-2", kind: "point", verbatim: "F1 x 0.2 = 100 x 0.5", marks: null, openList: true },
-    { id: "r-3", kind: "point", verbatim: "F1 = 250N", marks: null, openList: true },
+    { id: "r-1", kind: "point", verbatim: "F1 x D1 = F2 x D2", marks: 2, contextNote: "(2 marks for formula, 1 mark for answer)" },
+    { id: "r-2", kind: "point", verbatim: "F1 x 0.2 = 100 x 0.5\nF1 = 250N", marks: 1 },
     ],
     questionFigure: {
           "candId": "technology-2011-HL-paper-secA-q12-art",
@@ -2107,7 +2106,7 @@ export const CARDS: SecCard[] = [
     { id: "r-2", kind: "point", verbatim: "Process: 555 timer IC", marks: null, openList: true },
     { id: "r-3", kind: "point", verbatim: "Output: Buzzer", marks: null, openList: true },
     { id: "r-4", kind: "point", verbatim: "A square wave with T1 as time on and T2 as time off.", marks: null, openList: true },
-    { id: "r-5", kind: "point", verbatim: "f = 0.07Hz", marks: null, openList: true },
+    { id: "r-5", kind: "point", verbatim: "f = 0.07Hz", marks: null },
     ],
     questionFigure: {
           "candId": "technology-2011-HL-paper-secC-q2b-art",
@@ -2321,13 +2320,13 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Technology 2011 Higher Level — © State Examinations Commission.",
     id: "tech-2011-hl-c4b", topicId: "tech-opt-manufacturing", conceptId: "opt-manufacturing",
     section: "C", questionRef: "2011 HL Section C Q4(b)(i), (ii)",
-    questionText: "(i) Sampling is an important consideration in conducting market research. Describe the consequences of: • not sampling enough of the target group • excessive sampling of the target group. (ii) A large batch of DC motors is manufactured using an automated process. A sample of the motors will be tested to assess the conformance of the length of the output shaft A. The formula for calculating sample size is S = (Z/E)2 where: S = sample size; E = the error which is acceptable as a proportion of standard deviation; Z is a number relating to the confidence in the accuracy of the sample as shown in the given table. The standard deviation of the length of shaft A is already known and an error of 10% (0.1) of this is acceptable. Calculate the sample size that will allow the conformance of shaft A to be determined with 95% confidence.",
+    questionText: "(i) Sampling is an important consideration in conducting market research. Describe the consequences of: • not sampling enough of the target group • excessive sampling of the target group. (ii) A large batch of DC motors is manufactured using an automated process. A sample of the motors will be tested to assess the conformance of the length of the output shaft A. The formula for calculating sample size is S = (Z/E)² where: S = sample size; E = the error which is acceptable as a proportion of standard deviation; Z is a number relating to the confidence in the accuracy of the sample as shown in the given table. The standard deviation of the length of shaft A is already known and an error of 10% (0.1) of this is acceptable. Calculate the sample size that will allow the conformance of shaft A to be determined with 95% confidence.",
     tariffModel: {"kind":"questionTotal","notation":"(b) - 16 marks"}, totalMarks: 16,
     rows: [
     { id: "r-1", kind: "point", verbatim: "Results of sampling are less likely to be accurate, results cannot generate significant confidence", marks: null, openList: true },
     { id: "r-2", kind: "point", verbatim: "Accuracy is not likely to be improved, time consuming, expensive etc.", marks: null, openList: true },
-    { id: "r-3", kind: "point", verbatim: "S = (1.96/0.1)2", marks: null, openList: true },
-    { id: "r-4", kind: "point", verbatim: "S = 384.16 (385 motors to be tested)", marks: null, openList: true },
+    { id: "r-3", kind: "point", verbatim: "S = (1.96/0.1)²", marks: null },
+    { id: "r-4", kind: "point", verbatim: "S = 384.16 (385 motors to be tested)", marks: null },
     ],
     questionFigure: {
           "candId": "technology-2011-HL-paper-secC-q4b-art",
@@ -2740,8 +2739,8 @@ export const CARDS: SecCard[] = [
     questionText: "The graphics show a gantry crane. Using the principle of moments calculate the reaction force at pillar A. (Show all calculations).",
     tariffModel: {"kind":"questionTotal","notation":"All questions carry 6 marks"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "A x 3m = 285N x 2m", marks: null, openList: true },
-    { id: "r-2", kind: "point", verbatim: "A = 190N", marks: null, openList: true },
+    { id: "r-1", kind: "point", verbatim: "A x 3m = 285N x 2m", marks: null },
+    { id: "r-2", kind: "point", verbatim: "A = 190N", marks: null },
     ],
     questionFigure: {
           "candId": "technology-2012-HL-paper-secA-q10-art",
@@ -3246,7 +3245,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r-1", kind: "point", verbatim: "Redraw/label circuit", marks: null, openList: true },
     { id: "r-2", kind: "point", verbatim: "Monostable: This is a system which has only one stable state. It can be made to change but it will always return to its original stable state, used in timing circuits etc. Astable: This is a system which has no stable state. It changes from one state to the other all the time, used to flash lights etc.", marks: null, openList: true },
-    { id: "r-3", kind: "point", verbatim: "R = V / I = 2 / 0.02 = 100Ω", marks: null, openList: true },
+    { id: "r-3", kind: "point", verbatim: "R = V / I = 2 / 0.02 = 100Ω", marks: null },
     ],
     questionFigure: {
           "candId": "technology-2012-HL-paper-secC-q2b-art",
@@ -4977,8 +4976,8 @@ export const CARDS: SecCard[] = [
     questionText: "A hotel elevator has a load carrying capacity of 8 persons (average weight 80 kg). The elevator has a factor of safety of 4. Calculate the design load of the elevator.",
     tariffModel: {"kind":"questionTotal","notation":"All questions carry 6 marks"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Capacity = 8 × 80kg = 640kg", marks: null, openList: true },
-    { id: "r-2", kind: "point", verbatim: "Design load = 640 × 4 = 2560kg", marks: null, openList: true },
+    { id: "r-1", kind: "point", verbatim: "Capacity = 8 × 80kg = 640kg", marks: null },
+    { id: "r-2", kind: "point", verbatim: "Design load = 640 × 4 = 2560kg", marks: null },
     ],
   } as SecCard,
   {
@@ -5205,7 +5204,7 @@ export const CARDS: SecCard[] = [
     id: "tech-2014-hl-b3b", topicId: "tech-core-structures", conceptId: "core-structures",
     section: "B", questionRef: "2014 HL Section B Q3(b)(i), (ii), (iii)",
     stem: "The rover has a robotic arm with a cross-shaped turret, which holds five devices. The turret can rotate through a 350° angle.",
-    questionText: "(i) Name any two electronic devices that might be attached to the turret. (ii) A servo motor is used to move the robotic arm. From the data given below calculate the torque of the motor required to move the arm. Note: g = 9.8m/s2 (iii) Each wheel of the Mars rover is driven independently and designed to rotate with very little friction as this reduces power usage. Sketch and label a drive mechanism for the rover wheel and include a means of reducing friction as the wheel rotates.",
+    questionText: "(i) Name any two electronic devices that might be attached to the turret. (ii) A servo motor is used to move the robotic arm. From the data given below calculate the torque of the motor required to move the arm. Note: g = 9.8m/s² (iii) Each wheel of the Mars rover is driven independently and designed to rotate with very little friction as this reduces power usage. Sketch and label a drive mechanism for the rover wheel and include a means of reducing friction as the wheel rotates.",
     tariffModel: {"kind":"questionTotal","notation":"(b) - 10 marks"}, totalMarks: 10,
     rows: [
     { id: "r-1", kind: "point", verbatim: "Camera system, dust removal tool, rock drill, x-ray spectrometer, laser, etc.", marks: null, openList: true },
@@ -6373,7 +6372,7 @@ export const CARDS: SecCard[] = [
     questionText: "State the mechanical advantage of the pulley system shown.",
     tariffModel: {"kind":"fixed","notation":"(10 marks, 4+3+3)"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Mechanical Advantage = 2:1", marks: 4, openList: true },
+    { id: "r-1", kind: "point", verbatim: "Mechanical Advantage = 2:1", marks: 4 },
     ],
     questionFigure: {
           "candId": "technology-2015-HL-paper-secB-q3b-art",
@@ -6419,7 +6418,7 @@ export const CARDS: SecCard[] = [
     questionText: "If the weight is lifted 150 mm, calculate the distance the rope will have to be pulled.",
     tariffModel: {"kind":"fixed","notation":"(10 marks, 4+3+3)"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "150mm x 2 (M.A.) = 300mm", marks: 3, openList: true },
+    { id: "r-1", kind: "point", verbatim: "150mm x 2 (M.A.) = 300mm", marks: 3 },
     ],
     questionFigure: {
           "candId": "technology-2015-HL-paper-secB-q3b-art",
@@ -6692,7 +6691,7 @@ export const CARDS: SecCard[] = [
     id: "tech-2015-hl-c1d-ii", topicId: "tech-opt-control", conceptId: "opt-control",
     section: "C", questionRef: "2015 HL Section C Q1(d)(ii)",
     stem: "The pneumatic circuit shown incorporates a time delay function.",
-    questionText: "Calculate the output force (F) if the cylinder has a radius of 20 mm and a pressure of 0.4 N/mm2. Note: Force = pressure × area",
+    questionText: "Calculate the output force (F) if the cylinder has a radius of 20 mm and a pressure of 0.4 N/mm². Note: Force = pressure × area",
     tariffModel: {"kind":"fixed","notation":"(14 marks,8+6)"}, totalMarks: 6,
     rows: [
     { id: "r-1", kind: "point", verbatim: "Force = Pressure × Area = 0.4 × (20² × 3.14 ) = 502.4N", marks: 6, openList: true },
@@ -7046,7 +7045,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"questionTotal","notation":"(10 marks,6+4)"}, totalMarks: 4,
     rows: [
     { id: "r-1", kind: "point", verbatim: "5250/5 hrs per day = 1050 days.", marks: null, openList: true },
-    { id: "r-2", kind: "point", verbatim: "1050/365 = 2.87 years.", marks: null, openList: true },
+    { id: "r-2", kind: "point", verbatim: "1050/365 = 2.87 years.", marks: null },
     { id: "r-3", kind: "point", verbatim: "A manufacturing guarantee period two and a half years could be recommended.", marks: null, openList: true },
     { id: "r-4", kind: "point", verbatim: "The guarantee needs to lapse before this time to minimise returns and still offer an attractive length of time.", marks: null, openList: true },
     ],
@@ -7711,8 +7710,8 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the effort required for the lever shown below.",
     tariffModel: {"kind":"questionTotal","notation":"(2+4 marks)"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Effort x 0.12m = 300N x 0.02m", marks: null, openList: true },
-    { id: "r-2", kind: "point", verbatim: "Effort = 50 N", marks: null, openList: true },
+    { id: "r-1", kind: "point", verbatim: "Effort x 0.12m = 300N x 0.02m", marks: null },
+    { id: "r-2", kind: "point", verbatim: "Effort = 50 N", marks: null },
     ],
     questionFigure: {
           "candId": "technology-2016-HL-paper-secA-q10-ii-art",
@@ -8056,7 +8055,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"questionTotal","notation":"(10 marks, 4+4+2)"}, totalMarks: 4,
     rows: [
     { id: "r-1", kind: "point", verbatim: "Power = 80kW x 2 hours = 160 kWh", marks: null, openList: true },
-    { id: "r-2", kind: "point", verbatim: "Cost = 160 x 0.185 = €29.60", marks: null, openList: true },
+    { id: "r-2", kind: "point", verbatim: "Cost = 160 x 0.185 = €29.60", marks: null },
     ],
   } as SecCard,
   {
@@ -9098,7 +9097,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain the meaning of the abbreviation ‘MW’.",
     tariffModel: {"kind":"fixed","notation":"(2+4 marks)"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Megawatt– the measure of power.", marks: 4, openList: true },
+    { id: "r-1", kind: "point", verbatim: "Megawatt– the measure of power.", marks: 4 },
     ],
   } as SecCard,
   {
@@ -10833,7 +10832,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the output power of a solar motor on start-up, drawing a current of 30 mA when operated on a 12 V DC supply.",
     tariffModel: {"kind":"fixed","notation":"(6 marks)"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Power = V x I = 12V x 0.03A = 0.36W (Correct formula– 3 marks)", marks: 6, openList: true },
+    { id: "r-1", kind: "criterion", verbatim: "Power = V x I = 12V x 0.03A = 0.36W", marks: 6, contextNote: "(Correct formula– 3 marks)", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -10868,7 +10867,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the total resistance of the circuit shown.",
     tariffModel: {"kind":"fixed","notation":"(6 marks)"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Calculate the total resistance of the circuit shown.", marks: 6, contextNote: "The scheme answers this part with a drawing its text cannot carry; its own print is shown with the answer.", openList: true, ask: true },
+    { id: "r-1", kind: "criterion", verbatim: "Resistors in parallel: 1/Rt = 1/2000 + 1/3000\nTotal: 500 + 1200 = 1700 Ω", marks: 6, contextNote: "(Correct formula– 3 marks)", permittedMarks: [0,3,6] },
     ],
     questionFigure: {
           "candId": "technology-2018-HL-paper-secA-q6-art",
@@ -11045,10 +11044,10 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Technology 2018 Higher Level — © State Examinations Commission.",
     id: "tech-2018-hl-a12", topicId: "tech-core-energy", conceptId: "core-energy",
     section: "A", questionRef: "2018 HL Section A Q12",
-    questionText: "The image shows a winch used on a helicopter to lift loads. The winch lifts a load with a mass of 65 kg through a vertical distance so that the load gains 7014.15 J in potential energy before coming to rest. Assume g = 9.81 m/s2 Calculate the vertical distance through which the load is lifted.",
+    questionText: "The image shows a winch used on a helicopter to lift loads. The winch lifts a load with a mass of 65 kg through a vertical distance so that the load gains 7014.15 J in potential energy before coming to rest. Assume g = 9.81 m/s² Calculate the vertical distance through which the load is lifted.",
     tariffModel: {"kind":"fixed","notation":"(6 marks)"}, totalMarks: 6,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "The image shows a winch used on a helicopter to lift loads. The winch lifts a load with a mass of 65 kg through a vertical distance so that the load gains 7014.15 J in potential energy before coming to rest. Assume g = 9.81 m/s2 Calculate the vertical distance through which the load is lifted.", marks: 6, contextNote: "The scheme answers this part with a drawing its text cannot carry; its own print is shown with the answer.", openList: true, ask: true },
+    { id: "r-1", kind: "criterion", verbatim: "PE = mgh\nh = PE/mg = 7014.15/(65 x 9.81) = 11m\n(Alt Formula: Work = Force x Distance)", marks: 6, contextNote: "(Correct formula= 3 marks)", permittedMarks: [0,3,6] },
     ],
     questionFigure: {
           "candId": "technology-2018-HL-paper-secA-q12-art",
@@ -11701,8 +11700,8 @@ export const CARDS: SecCard[] = [
     questionText: "Using your answer from (ii) above, calculate the resistance of the LDR when the voltage at point A is the same as the voltage at point B.",
     tariffModel: {"kind":"questionTotal","notation":"(16 marks, 8+4+4)"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "6V - 3.6V = 2.4V", marks: null, openList: true },
-    { id: "r-2", kind: "point", verbatim: "(15kΩ/3.6V) x 2.4V = 10 kΩ", marks: null, openList: true },
+    { id: "r-1", kind: "point", verbatim: "6V - 3.6V = 2.4V", marks: null },
+    { id: "r-2", kind: "point", verbatim: "(15kΩ/3.6V) x 2.4V = 10 kΩ", marks: null },
     ],
     questionFigure: {
           "candId": "technology-2018-HL-paper-secC-q2b-art",
@@ -12625,7 +12624,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Technology 2019 Higher Level — © State Examinations Commission.",
     id: "tech-2019-hl-a11-i", topicId: "tech-core-structures", conceptId: "core-structures",
     section: "A", questionRef: "2019 HL Section A Q11(i)",
-    stem: "The pulley system shown is used to assist in raising heavy loads. Assume g = 9.81 m/s2",
+    stem: "The pulley system shown is used to assist in raising heavy loads. Assume g = 9.81 m/s²",
     questionText: "Calculate the work done to raise the 90 kg weight through 500 mm by applying a force at F.",
     tariffModel: {"kind":"questionTotal","notation":"(4+2 marks)"}, totalMarks: 4,
     rows: [
@@ -12649,7 +12648,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Technology 2019 Higher Level — © State Examinations Commission.",
     id: "tech-2019-hl-a11-ii", topicId: "tech-core-structures", conceptId: "core-structures",
     section: "A", questionRef: "2019 HL Section A Q11(ii)",
-    stem: "The pulley system shown is used to assist in raising heavy loads. Assume g = 9.81 m/s2",
+    stem: "The pulley system shown is used to assist in raising heavy loads. Assume g = 9.81 m/s²",
     questionText: "Explain the term mechanical advantage.",
     tariffModel: {"kind":"questionTotal","notation":"(4+2 marks)"}, totalMarks: 2,
     rows: [
@@ -12812,7 +12811,7 @@ export const CARDS: SecCard[] = [
     questionText: "If a home uses 6500 kWh of electricity annually, calculate the percentage of this requirement that the typical 3 kW solar panel system described above may provide.",
     tariffModel: {"kind":"fixed","notation":"(8 marks, 4+4)"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "2600/6500 x100 = 40%", marks: 4, openList: true },
+    { id: "r-1", kind: "point", verbatim: "2600/6500 x100 = 40%", marks: 4 },
     ],
   } as SecCard,
   {
@@ -13936,7 +13935,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain the abbreviation PET.",
     tariffModel: {"kind":"fixed","notation":"(3+3 marks)"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Polyethylene terephthalate.", marks: 3, openList: true },
+    { id: "r-1", kind: "point", verbatim: "Polyethylene terephthalate.", marks: 3 },
     ],
   } as SecCard,
   {
@@ -14008,9 +14007,9 @@ export const CARDS: SecCard[] = [
     questionText: "A circuit requires a 5 V supply. Find the value of R2 in order to deliver a 5 V supply at A.",
     tariffModel: {"kind":"questionTotal","notation":"(4 + 2 marks)"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Vout = (R2/R1+R2) x Vin", marks: null, openList: true },
-    { id: "r-2", kind: "point", verbatim: "Vout = (R2/120+R2)x6 = 5", marks: null, openList: true },
-    { id: "r-3", kind: "point", verbatim: "Therefore R2 = 600 Ω", marks: null, openList: true },
+    { id: "r-1", kind: "point", verbatim: "Vout = (R2/R1+R2) x Vin", marks: null },
+    { id: "r-2", kind: "point", verbatim: "Vout = (R2/120+R2)x6 = 5", marks: null },
+    { id: "r-3", kind: "point", verbatim: "Therefore R2 = 600 Ω", marks: null },
     { id: "r-4", kind: "point", verbatim: "Alt: Voltage divider rule: The voltage drop across both resistors when combined is 6V. Drop in voltage across 120 Ω = 1 V, drop in voltage across R2 = 5 V, therefore R2 = 120 Ω x 5 =600 Ω", marks: null, openList: true },
     ],
     questionFigure: {
@@ -14033,8 +14032,8 @@ export const CARDS: SecCard[] = [
     questionText: "The resistor R1 has a red tolerance band (± 2%). Calculate the maximum and minimum values of the resistor.",
     tariffModel: {"kind":"questionTotal","notation":"(4 + 2 marks)"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Max value = 122.4 Ω", marks: null, openList: true },
-    { id: "r-2", kind: "point", verbatim: "Min. value = 117.6 Ω", marks: null, openList: true },
+    { id: "r-1", kind: "point", verbatim: "Max value = 122.4 Ω", marks: null },
+    { id: "r-2", kind: "point", verbatim: "Min. value = 117.6 Ω", marks: null },
     ],
     questionFigure: {
           "candId": "technology-2020-HL-paper-secA-q5-art",
@@ -14333,7 +14332,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the maximum current drawn by the motor.",
     tariffModel: {"kind":"fixed","notation":"(3 + 3 marks)"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "I = P / V = 252 / 24 = 10.5 A", marks: 3, openList: true },
+    { id: "r-1", kind: "point", verbatim: "I = P / V = 252 / 24 = 10.5 A", marks: 3 },
     ],
     questionFigure: {
           "candId": "technology-2020-HL-paper-secA-q14-art",
@@ -14783,11 +14782,11 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Technology 2020 Higher Level — © State Examinations Commission.",
     id: "tech-2020-hl-c1a-i", topicId: "tech-opt-control", conceptId: "opt-control",
     section: "C", questionRef: "2020 HL Section C Q1(a)(i)",
-    stem: "Nanorobotics is an emerging technology creating machines or robots whose components are at or near the scale of a nanometre (1 × 10-9 metres). Nanorobotics is expected to have a significant influence in healthcare, construction and manufacturing in the future.",
-    questionText: "Explain the notation 1 × 10-9 metres.",
+    stem: "Nanorobotics is an emerging technology creating machines or robots whose components are at or near the scale of a nanometre (1 × 10⁻⁹ metres). Nanorobotics is expected to have a significant influence in healthcare, construction and manufacturing in the future.",
+    questionText: "Explain the notation 1 × 10⁻⁹ metres.",
     tariffModel: {"kind":"questionTotal","notation":"(10 marks, 4+6)"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "1 × 10-9 metres = 0.000 000 001 metres.", marks: null, openList: true },
+    { id: "r-1", kind: "point", verbatim: "1 × 10⁻⁹ metres = 0.000 000 001 metres.", marks: null },
     { id: "r-2", kind: "point", verbatim: "One billionth the size of a metre (extremely small scale).", marks: null, openList: true },
     ],
   } as SecCard,
@@ -14798,7 +14797,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Technology 2020 Higher Level — © State Examinations Commission.",
     id: "tech-2020-hl-c1a-ii", topicId: "tech-opt-control", conceptId: "opt-control",
     section: "C", questionRef: "2020 HL Section C Q1(a)(ii)",
-    stem: "Nanorobotics is an emerging technology creating machines or robots whose components are at or near the scale of a nanometre (1 × 10-9 metres). Nanorobotics is expected to have a significant influence in healthcare, construction and manufacturing in the future.",
+    stem: "Nanorobotics is an emerging technology creating machines or robots whose components are at or near the scale of a nanometre (1 × 10⁻⁹ metres). Nanorobotics is expected to have a significant influence in healthcare, construction and manufacturing in the future.",
     questionText: "Suggest two potential uses for nanorobotics in medicine.",
     tariffModel: {"kind":"fixed","notation":"(10 marks, 4+6)"}, totalMarks: 6,
     rows: [
@@ -17361,7 +17360,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"questionTotal","notation":"(2 + 4 marks)"}, totalMarks: 4,
     rows: [
     { id: "r-1", kind: "point", verbatim: "Calculation: 1/R = (1/8 +1/8). R = 4Ω, or Product/Sum", marks: null, openList: true },
-    { id: "r-2", kind: "point", verbatim: "RTotal = 5 + 4 + 6 = 15Ω", marks: null, openList: true },
+    { id: "r-2", kind: "point", verbatim: "RTotal = 5 + 4 + 6 = 15Ω", marks: null },
     ],
     questionFigure: {
           "candId": "technology-2022-HL-paper-secA-q5-art",
@@ -17588,10 +17587,10 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the maximum load that can be lifted by the crane using this counterweight. (Ignore the mass of the beam.)",
     tariffModel: {"kind":"questionTotal","notation":"(4 + 2 marks)"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Load × 7.6 = 9850 × 4.1", marks: null, openList: true },
-    { id: "r-2", kind: "point", verbatim: "Load × 7.6 = 40,385", marks: null, openList: true },
-    { id: "r-3", kind: "point", verbatim: "Load = 40,385/7.6", marks: null, openList: true },
-    { id: "r-4", kind: "point", verbatim: "Load = 5313.82 kg", marks: null, openList: true },
+    { id: "r-1", kind: "point", verbatim: "Load × 7.6 = 9850 × 4.1", marks: null },
+    { id: "r-2", kind: "point", verbatim: "Load × 7.6 = 40,385", marks: null },
+    { id: "r-3", kind: "point", verbatim: "Load = 40,385/7.6", marks: null },
+    { id: "r-4", kind: "point", verbatim: "Load = 5313.82 kg", marks: null },
     { id: "r-5", kind: "point", verbatim: "5313.82 kg x 10 = 53138.2 Newtons (N)", marks: null, openList: true },
     { id: "r-6", kind: "point", verbatim: "5313.82 kg x 9.81 = 52128.5 Newtons (N)", marks: null, openList: true },
     ],
@@ -18058,7 +18057,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"questionTotal","notation":"(6 marks, 3 + 3)"}, totalMarks: 3,
     rows: [
     { id: "r-1", kind: "point", verbatim: "R = (Vs – Vled) / ILed 12 – 2 = 10V", marks: null, openList: true },
-    { id: "r-2", kind: "point", verbatim: "10V/20mA = 10/0.02 = 500Ω", marks: null, openList: true },
+    { id: "r-2", kind: "point", verbatim: "10V/20mA = 10/0.02 = 500Ω", marks: null },
     ],
   } as SecCard,
   {
@@ -19168,7 +19167,7 @@ export const CARDS: SecCard[] = [
     { id: "r-1", kind: "point", verbatim: "Efficiency = (Output power / Input power) x 100% where Output power = 2400 watts, Input power = Voltage x Current", marks: null, openList: true },
     { id: "r-2", kind: "point", verbatim: "Input power = 240 V x 11 A = 2640 watts", marks: null, openList: true },
     { id: "r-3", kind: "point", verbatim: "Efficiency = (2400 / 2640) x 100%", marks: null, openList: true },
-    { id: "r-4", kind: "point", verbatim: "Efficiency = 0.909 x 100%", marks: null, openList: true },
+    { id: "r-4", kind: "point", verbatim: "Efficiency = 0.909 x 100%", marks: null },
     ],
   } as SecCard,
   {
@@ -19225,7 +19224,7 @@ export const CARDS: SecCard[] = [
     id: "tech-2023-hl-a5-i", topicId: "tech-core-materials", conceptId: "core-materials",
     section: "A", questionRef: "2023 HL Section A Q5(i)",
     stem: "An elevator with mass of 2000 kg is raised 15 meters in 20 seconds. The elevator has a factor of safety of 5 in its design specification.",
-    questionText: "Calculate the work done and the power required to raise the elevator. (Assume g = 9.81 m/s2)",
+    questionText: "Calculate the work done and the power required to raise the elevator. (Assume g = 9.81 m/s²)",
     tariffModel: {"kind":"fixed","notation":"(6 marks, 4 + 2)"}, totalMarks: 4,
     rows: [
     { id: "r-1", kind: "point", verbatim: "work = force x distance where force = 2000 kg x 9.81 m/s² = 19620 N work = force x distance = 19620 N x 15 m = 294300 J power required = work / time = 294300 J / 20 s = 14715 W = 14.7 kW.", marks: 4, openList: true },
@@ -21038,8 +21037,8 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r-1", kind: "point", verbatim: "Driven/Driver x Driven/Driver 75/15 x 75/15 = 5/1 x 5/1 = 25/1 = 25:1", marks: null, openList: true },
     { id: "r-2", kind: "point", verbatim: "Gear A rotates 25 times faster.", marks: null, openList: true },
-    { id: "r-3", kind: "point", verbatim: "25 x 17 = 425 RPM.", marks: null, openList: true },
-    { id: "r-4", kind: "point", verbatim: "Gear speed Gear A = 425 RPM.", marks: null, openList: true },
+    { id: "r-3", kind: "point", verbatim: "25 x 17 = 425 RPM.", marks: null },
+    { id: "r-4", kind: "point", verbatim: "Gear speed Gear A = 425 RPM.", marks: null },
     ],
     questionFigure: {
           "candId": "technology-2024-HL-paper-secA-q7-art",
@@ -21160,11 +21159,11 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Technology 2024 Higher Level — © State Examinations Commission.",
     id: "tech-2024-hl-a11-i", topicId: "tech-core-structures", conceptId: "core-structures",
     section: "A", questionRef: "2024 HL Section A Q11(i)",
-    questionText: "Calculate the mechanical advantage of a forklift if it lifts a mass of 1800 kg with an effort force of 200 N. Assume g = 9.81 m/s2",
+    questionText: "Calculate the mechanical advantage of a forklift if it lifts a mass of 1800 kg with an effort force of 200 N. Assume g = 9.81 m/s²",
     tariffModel: {"kind":"questionTotal","notation":"(6 marks, 4 + 2)"}, totalMarks: 4,
     rows: [
     { id: "r-1", kind: "point", verbatim: "Mechanical advantage = Load force / effort force 1800 x 9.81/200 =", marks: null, openList: true },
-    { id: "r-2", kind: "point", verbatim: "17,658/200 = 88.29", marks: null, openList: true },
+    { id: "r-2", kind: "point", verbatim: "17,658/200 = 88.29", marks: null },
     ],
     questionFigure: {
           "candId": "technology-2024-HL-paper-secA-q11-art",
@@ -21590,7 +21589,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the total energy that a solar panel generates in 4 hours with an output of 50 watts per hour and 15% efficiency.",
     tariffModel: {"kind":"questionTotal","notation":"(10 marks, 4 + 4 + 2)"}, totalMarks: 2,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "15% efficiency = 0.15", marks: null, openList: true },
+    { id: "r-1", kind: "point", verbatim: "15% efficiency = 0.15", marks: null },
     { id: "r-2", kind: "point", verbatim: "Total energy = (50 watts/hour × 4 hours) × 0.15 = 30 watt/hour", marks: null, openList: true },
     ],
   } as SecCard,
@@ -22361,9 +22360,9 @@ export const CARDS: SecCard[] = [
     questionText: "Determine the BEQ (break-even quantity) and recommend the most suitable assembly method for the product.",
     tariffModel: {"kind":"questionTotal","notation":"(16 marks, 6 + 6 + 4)"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "BEQ (break-even quantity) = Fixed costs", marks: null, openList: true },
-    { id: "r-2", kind: "point", verbatim: "Manual cost per unit – automated cost per unit = 500 = 60 8.5 – 0.15", marks: null, openList: true },
-    { id: "r-3", kind: "point", verbatim: "Option A is most suitable for a batch of 50 products.", marks: null, openList: true },
+    { id: "r-1", kind: "point", verbatim: "BEQ (break-even quantity) = Fixed costs ÷ (Manual cost per unit – automated cost per unit)", marks: null },
+    { id: "r-2", kind: "point", verbatim: "= 500 ÷ (8.5 – 0.15) = 60", marks: null },
+    { id: "r-3", kind: "point", verbatim: "Option A is most suitable for a batch of 50 products.", marks: null },
     ],
     questionFigure: {
           "candId": "technology-2024-HL-paper-secC-q4b-art",
@@ -22799,7 +22798,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"questionTotal","notation":"(6 marks)"}, totalMarks: 6,
     rows: [
     { id: "r-1", kind: "point", verbatim: "Work done = force x distance", marks: null, openList: true },
-    { id: "r-2", kind: "point", verbatim: "Work done = 1200 x 5 = 6000", marks: null, openList: true },
+    { id: "r-2", kind: "point", verbatim: "Work done = 1200 x 5 = 6000", marks: null },
     { id: "r-3", kind: "point", verbatim: "Power required (W/T) = 6000/6 = 1000 W", marks: null, openList: true },
     ],
     questionFigure: {
@@ -23005,7 +23004,7 @@ export const CARDS: SecCard[] = [
     { id: "r-1", kind: "point", verbatim: "Series: R2 + R3 = 8k + 4k = 12k", marks: null, openList: true },
     { id: "r-2", kind: "point", verbatim: "1/Rtotal = 1/Rseries + 1/R4 = 1/12kΩ + 1/12kΩ = 2/12 = 1/6kΩ", marks: null, openList: true },
     { id: "r-3", kind: "point", verbatim: "1/ Rtotal =1/6kΩ or (Product/Sum =144/24 = 6KΩ)", marks: null, openList: true },
-    { id: "r-4", kind: "point", verbatim: "Rtotal = 6 kΩ", marks: null, openList: true },
+    { id: "r-4", kind: "point", verbatim: "Rtotal = 6 kΩ", marks: null },
     { id: "r-5", kind: "point", verbatim: "Total Resistance of circuit: 6 + 6 = 12kΩ", marks: null, openList: true },
     ],
     questionFigure: {
@@ -23150,11 +23149,11 @@ export const CARDS: SecCard[] = [
     questionText: "An RGB LED requires a voltage of 2.2 V (red), 3.3 V (green), and 3.3 V (blue). If the current for each diode is set to 20 mA, calculate the total power consumption of one RGB LED.",
     tariffModel: {"kind":"questionTotal","notation":"(10 marks, 4 + 3 + 3)"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "P = V × I (P = I2 x R or P=V2/R)", marks: null, openList: true },
-    { id: "r-2", kind: "point", verbatim: "Red LED = 2.2V × 0.02A = 0.044W", marks: null, openList: true },
-    { id: "r-3", kind: "point", verbatim: "Green LED = 3.3V × 0.02A = 0.066W", marks: null, openList: true },
-    { id: "r-4", kind: "point", verbatim: "Blue LED = 3.3V × 0.02A = 0.066W", marks: null, openList: true },
-    { id: "r-5", kind: "point", verbatim: "Total Power of one RGB LED = 0.044W + 0.066W + 0.066W = 0.176W", marks: null, openList: true },
+    { id: "r-1", kind: "point", verbatim: "P = V × I (P = I² x R or P=V²/R)", marks: null },
+    { id: "r-2", kind: "point", verbatim: "Red LED = 2.2V × 0.02A = 0.044W", marks: null },
+    { id: "r-3", kind: "point", verbatim: "Green LED = 3.3V × 0.02A = 0.066W", marks: null },
+    { id: "r-4", kind: "point", verbatim: "Blue LED = 3.3V × 0.02A = 0.066W", marks: null },
+    { id: "r-5", kind: "point", verbatim: "Total Power of one RGB LED = 0.044W + 0.066W + 0.066W = 0.176W", marks: null },
     ],
   } as SecCard,
   {
@@ -23168,8 +23167,8 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the value of the protective resistor required for a 12 V car LED light which is limited to a current of 15 mA with a voltage drop of 1.95 V.",
     tariffModel: {"kind":"questionTotal","notation":"(10 marks, 4 + 3 + 3)"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "V = 12 - 1.95 = 10.05 V", marks: null, openList: true },
-    { id: "r-2", kind: "point", verbatim: "I = 15 mA = 0.015 A", marks: null, openList: true },
+    { id: "r-1", kind: "point", verbatim: "V = 12 - 1.95 = 10.05 V", marks: null },
+    { id: "r-2", kind: "point", verbatim: "I = 15 mA = 0.015 A", marks: null },
     { id: "r-3", kind: "point", verbatim: "R = V = 10.05 = 670 Ω (680 Ω is the closest standard resistor size)", marks: null, openList: true },
     ],
   } as SecCard,
@@ -23327,7 +23326,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"questionTotal","notation":"(10 marks, 4 + 4 + 2)"}, totalMarks: 4,
     rows: [
     { id: "r-1", kind: "point", verbatim: "(Driver/driven x Driver/driven) x speed (20/60 x 30/60) x 630 = (1/3 x 1/2) x 630", marks: null, openList: true },
-    { id: "r-2", kind: "point", verbatim: "1/6 x 630 = 105 RPM", marks: null, openList: true },
+    { id: "r-2", kind: "point", verbatim: "1/6 x 630 = 105 RPM", marks: null },
     ],
     questionFigure: {
           "candId": "technology-2025-HL-paper-secB-q3b-art",
@@ -23794,9 +23793,9 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"questionTotal","notation":"(14 marks, 6 + 8)"}, totalMarks: 8,
     rows: [
     { id: "r-1", kind: "point", verbatim: "Meter A: I = V/Rtotal", marks: null, openList: true },
-    { id: "r-2", kind: "point", verbatim: "I=12/(4000 + 2000) = .002A", marks: null, openList: true },
-    { id: "r-3", kind: "point", verbatim: "Meter V: V = I x R1", marks: null, openList: true },
-    { id: "r-4", kind: "point", verbatim: "V= .002 x 4000 = 8V", marks: null, openList: true },
+    { id: "r-2", kind: "point", verbatim: "I=12/(4000 + 2000) = .002A", marks: null },
+    { id: "r-3", kind: "point", verbatim: "Meter V: V = I x R1", marks: null },
+    { id: "r-4", kind: "point", verbatim: "V= .002 x 4000 = 8V", marks: null },
     ],
     questionFigure: {
           "candId": "technology-2025-HL-paper-secC-q2d-art",
@@ -24334,8 +24333,8 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"questionTotal","notation":"(6 marks)"}, totalMarks: 6,
     rows: [
     { id: "r-1", kind: "point", verbatim: "Vout = (Vin × R2) / (R1 + R2 +R3) = (12 × 40) / (10 + 40 +10) = 480 / 60 = 8V", marks: null, openList: true },
-    { id: "r-2", kind: "point", verbatim: "R total = 10 + 40 + 10 = 60 Ω", marks: null, openList: true },
-    { id: "r-3", kind: "point", verbatim: "I = V/R = 12/60 = 0.2 amp", marks: null, openList: true },
+    { id: "r-2", kind: "point", verbatim: "R total = 10 + 40 + 10 = 60 Ω", marks: null },
+    { id: "r-3", kind: "point", verbatim: "I = V/R = 12/60 = 0.2 amp", marks: null },
     { id: "r-4", kind: "point", verbatim: "Voltage across 40 Ω = I x R = 0.2 x 40 = 8 V", marks: null, openList: true },
     ],
     questionFigure: {
@@ -24504,10 +24503,10 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"questionTotal","notation":"(6 marks, 4 + 2)"}, totalMarks: 4,
     rows: [
     { id: "r-1", kind: "point", verbatim: "F x D = Effort x D", marks: null, openList: true },
-    { id: "r-2", kind: "point", verbatim: "250 x 50 = Effort x 250", marks: null, openList: true },
-    { id: "r-3", kind: "point", verbatim: "12500 = Effort x 250", marks: null, openList: true },
-    { id: "r-4", kind: "point", verbatim: "Effort = 12500/250", marks: null, openList: true },
-    { id: "r-5", kind: "point", verbatim: "Effort = 50 N", marks: null, openList: true },
+    { id: "r-2", kind: "point", verbatim: "250 x 50 = Effort x 250", marks: null },
+    { id: "r-3", kind: "point", verbatim: "12500 = Effort x 250", marks: null },
+    { id: "r-4", kind: "point", verbatim: "Effort = 12500/250", marks: null },
+    { id: "r-5", kind: "point", verbatim: "Effort = 50 N", marks: null },
     ],
     questionFigure: {
           "candId": "technology-2026-HL-paper-secA-q9-art",
@@ -24972,7 +24971,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate how many houses (average annual usage of 3,500 kWh per house) could be served by the 700 MW of available power.",
     tariffModel: {"kind":"questionTotal","notation":"(10 marks, 4 + 4 + 2)"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "700MW = 700,000 kWh", marks: null, openList: true },
+    { id: "r-1", kind: "point", verbatim: "700MW = 700,000 kWh", marks: null },
     { id: "r-2", kind: "point", verbatim: "(700,000 x (365 x 24)) / 3,500 = 1.752,000 houses 1.75 Million homes.", marks: null, openList: true },
     ],
   } as SecCard,
@@ -25298,7 +25297,7 @@ export const CARDS: SecCard[] = [
     questionText: "The battery has a capacity of 3000 mAh, and it discharges at an average hourly rate of 150 mA. Calculate the time to fully discharge the battery.",
     tariffModel: {"kind":"fixed","notation":"(16 marks, 4 + 8 + 4)"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "3000/150 = 20 hours.", marks: 4, openList: true },
+    { id: "r-1", kind: "point", verbatim: "3000/150 = 20 hours.", marks: 4 },
     ],
     questionFigure: {
           "candId": "technology-2026-HL-paper-secC-q2b-art",
@@ -25616,7 +25615,7 @@ export const CARDS: SecCard[] = [
     questionText: "Determine the number of rejected units (non-repairable units).",
     tariffModel: {"kind":"questionTotal","notation":"(14 marks, 4 + 6 + 4)"}, totalMarks: 4,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "Defective units: = 10", marks: null, openList: true },
+    { id: "r-1", kind: "point", verbatim: "Defective units: = 10", marks: null },
     { id: "r-2", kind: "point", verbatim: "80% repairable: = 10 x (80/100) = 8", marks: null, openList: true },
     { id: "r-3", kind: "point", verbatim: "Rejected units: = 10 – 8 = 2 units", marks: null, openList: true },
     ],

@@ -224,6 +224,56 @@ describe('parts whose source or allocation the SEC left incomplete', () => {
     if (card.rubric.system !== 'geography') throw new Error(`${id}: wrong rubric`);
     return card.rubric;
   };
+  it('keeps task-only totals separate from the page 2 note on the deferred schemes', () => {
+    const omitted = ALL.filter(card => rubricOf(card.id).unprintedAnswer);
+    expect(omitted).toHaveLength(21);
+    for (const card of omitted) {
+      const rubric = rubricOf(card.id);
+      expect(rubric.criteria).toHaveLength(1);
+      expect(rubric.criteria[0].maxMarks).toBe(card.totalMarks);
+      expect(rubric.criteria[0].allocation).toBeUndefined();
+      expect(rubric.srpMarks).toBeUndefined();
+      expect(rubric.unprintedAnswer?.citation).toContain('will only have been finalised');
+      expect(card.schemeCitation, card.id).toMatch(/p\.2 and p\.\d+, deferred examination/);
+      expect(geographyMarks(card, { [geographyScoreId('c1')]: 30, [geographySrpScoreId('c1', 's1')]: 20 })).toBe(0);
+      expect(tariffReconciles(card)).toBe(true);
+    }
+    expect(byId.get('geography-2024-hl-deferred-p2-q10c-development-of-resources')?.schemeCitation).toContain('p.35');
+    expect(byId.get('geography-2024-hl-p2-q12a')?.schemeCitation).toContain('p.41–42');
+    expect(byId.get('geography-2024-hl-deferred-p1-q12')?.schemeCitation).toContain('p.3–4');
+    expect(byId.get('geography-2025-ol-p2-q7b-ii')?.schemeCitation).toContain('p.23–24');
+  });
+
+  it('preserves answer cells, map positions and separate paper and scheme references', () => {
+    const answers = (id: string) => rubricOf('geography-' + id).criteria.map(c => c.allocation?.groups[0].rows[0].text);
+    expect(answers('2011-hl-p1-q3-iii')).toEqual(['Q 446 007']);
+    expect(answers('2018-ol-p1-q2-ii')).toEqual(['Richter Scale/Mercalli or any valid scale']);
+    expect(answers('2024-ol-p1-q9')).toEqual(['A Tertiary', 'B Primary', 'C Secondary', 'D Tertiary']);
+    expect(answers('2024-ol-p2-q3a-ii')).toEqual(['A Lava cooling', 'C Folding', 'B Faulting.']);
+    expect(answers('2025-hl-p1-q4')).toEqual(['Sand · Sandstone · Quartzite', 'Molten Rock · Basalt · Schist']);
+    expect(answers('2024-hl-deferred-p1-q9')).toEqual([
+      'B Left background · C Right middleground · D Right foreground · E Centre middleground',
+    ]);
+    expect(rubricOf('geography-2010-ol-p1-q4').criteria.map(c => c.label))
+      .toEqual(['Middle left', 'Top left', 'Bottom left', 'Bottom right', 'Middle right']);
+    expect(rubricOf('geography-2025-hl-deferred-p2-q5a-v').criteria.map(c => c.allocation?.groups[0].part))
+      .toEqual(['Paper (v) · Scheme (vi)', undefined]);
+  });
+
+  it('prices two printed increments without a plus-sign claim or a conflicting general SRP rate', () => {
+    for (const q of [3, 6, 12]) {
+      const card = byId.get(`geography-2026-ol-p2-q${q}a-iv`)!;
+      const row = rubricOf(card.id).criteria[0].allocation!.groups[0].rows;
+      expect(row).toHaveLength(1);
+      expect(row[0]).toMatchObject({ marks: 6, steps: [3, 6], tariffOnly: true });
+      expect(geographyMarks(card, { [geographyRowScoreId('c1', 'r2')]: 3 })).toBe(0);
+      for (const mark of [0, 3, 6]) expect(geographyMarks(card, { [geographyRowScoreId('c1', 'r1')]: mark })).toBe(mark);
+    }
+    const mixed = byId.get('geography-2019-ol-p2-q10c')!;
+    expect(rubricOf(mixed.id).srpMarks).toBeUndefined();
+    expect(geographyMarks(mixed, { [geographySrpScoreId('c1', 's1')]: 2, [geographySrpScoreId('c2', 's1')]: 1 })).toBe(7);
+  });
+
   const LEGEND = /^The SEC did not publish a legend for the 2011 Ordnance Survey map/;
 
   it('cards the 2011 symbol and sketch parts with the scheme answers and a no-legend note', () => {
@@ -267,8 +317,8 @@ describe('parts whose source or allocation the SEC left incomplete', () => {
       .toMatch(/^Crop of the official 2011/);
     // Each printed term is its own scheme line, as the drawing's boxes print them.
     expect(rubricOf('geography-2010-ol-p1-q4').criteria.map(c => [c.label, c.maxMarks, c.guidance])).toEqual([
-      ['Vent', 2, ['Five terms @ 2 marks each as follows:', 'Vent']], ['Crater', 2, ['Crater']],
-      ['Magma Chamber', 2, ['Magma Chamber']], ['Lava Flow', 2, ['Lava Flow']], ['Caldera Lake', 2, ['Caldera Lake']],
+      ['Middle left', 2, ['Five terms @ 2 marks each as follows:', 'Vent']], ['Top left', 2, ['Crater']],
+      ['Bottom left', 2, ['Magma Chamber']], ['Bottom right', 2, ['Lava Flow']], ['Middle right', 2, ['Caldera Lake']],
     ]);
   });
 
@@ -1258,10 +1308,17 @@ describe('independently reviewed Geography sittings', () => {
       [task.questionRef, task.cards.length]))).toEqual({
       '2015 HL Part 2 Q1B': 4, '2015 HL Part 2 Q3B': 2, '2015 HL Part 2 Q3C': 4, '2015 HL Part 2 Q4C': 2,
     });
-    // Part One prices by question in its heading, so every Part One card carries that line.
+    // Q6 has four separately priced responses. Its shared heading also covers Q1 and Q2.
     for (const card of ALL.filter(card => card.id.startsWith('geography-2015-hl-p1-'))) {
       if (card.rubric.system !== 'geography') throw new Error('wrong rubric');
-      expect(card.rubric.criteria[0].guidance[0], card.id).toMatch(/^Q\.(1, 2, 6|3, 4, 5, 7, 8, 9, 12|10|11):/);
+      if (card.id === 'geography-2015-hl-p1-q6') {
+        expect(card.rubric.criteria[0].guidance).toEqual(['Q.6 (i) D Rotational slump']);
+        expect(card.rubric.criteria.map(c => c.allocation?.groups[0].rows[0].text))
+          .toEqual(['D Rotational slump', 'A Soil creep', 'B Landslide', 'C Mudflow']);
+        expect(card.rubric.criteria[0].allocation?.groups[0].prompt).toBeUndefined();
+      } else {
+        expect(card.rubric.criteria[0].guidance[0], card.id).toMatch(/^Q\.(1, 2, 6|3, 4, 5, 7, 8, 9, 12|10|11):/);
+      }
     }
     for (const id of ['geography-2015-hl-p1-q7', 'geography-2015-hl-p1-q8', 'geography-2015-hl-p1-q9',
       'geography-2015-hl-p2-q2a', 'geography-2015-hl-p2-q8a', 'geography-2015-hl-p2-q9b',

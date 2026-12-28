@@ -109,7 +109,7 @@ export function geographyAllocationMarks(criterion: GeographyCriterion, scores: 
 
 /** The marks a Geography card is placed at, across all its criteria. */
 export function geographyMarks(card: SecRubricCard, scores: GeographyScores): number {
-  if (card.rubric.system !== 'geography') return 0;
+  if (card.rubric.system !== 'geography' || card.rubric.unprintedAnswer) return 0;
   const total = card.rubric.criteria.reduce(
     (sum, criterion) => sum + geographyAllocationMarks(criterion, scores), 0,
   );

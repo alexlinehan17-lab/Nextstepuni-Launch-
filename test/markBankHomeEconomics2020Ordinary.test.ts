@@ -47,7 +47,7 @@ describe('2020 Ordinary Home Economics: independent 78-page original sweep', () 
     expect(get('sa-q10-payment').totalMarks).toBe(2);
     expect(get('sa-q4').rows.map(r => r.marks)).toEqual([2, 4]);
     expect(get('sa-q4').rows[1].contextNote).toContain('SAME TWO');
-    expect(get('sa-q4').rows[0].contextNote).toContain('emulsifying');
+    expect(get('sa-q4').rows[0].printedAnswer).toContain('emulsifying');
   });
   it('retains ten complete original figures, both companion contexts and no footer leakage', () => {
     expect(Object.keys(review.figures)).toHaveLength(10);
@@ -71,10 +71,10 @@ describe('2020 Ordinary Home Economics: independent 78-page original sweep', () 
     const menu = get('sb-q2c');
     expect(menu.taskGroups?.map(g => g.marks)).toEqual([6, 6, 6]);
     expect(menu.rows.map(r => r.marks)).toEqual([4, 2, 4, 2, 4, 2]);
-    expect(menu.rows[0].contextNote).toContain('Porridge with low fat milk');
-    expect(menu.rows[0].contextNote).not.toContain('Carrot and Lentil');
-    expect(menu.rows[2].contextNote).toContain('Carrot and Lentil soup');
-    expect(menu.rows[4].contextNote).toContain('Vegetable stir fry');
+    expect(menu.rows[0].printedAnswer).toContain('Porridge with low fat milk');
+    expect(menu.rows[0].printedAnswer).not.toContain('Carrot and Lentil');
+    expect(menu.rows[2].printedAnswer).toContain('Carrot and Lentil soup');
+    expect(menu.rows[4].printedAnswer).toContain('Vegetable stir fry');
     expect(get('sb-q3a').rows.map(r => r.marks)).toEqual([8, 8, 4]);
     expect(get('sb-q3a').rows[2].contextNote).toContain('additional distinct');
     expect(get('sb-q3b').rows.map(r => r.marks)).toEqual([8, 8]);
@@ -83,7 +83,7 @@ describe('2020 Ordinary Home Economics: independent 78-page original sweep', () 
     const c = get('sb-q3c');
     expect(c.taskGroups?.map(g => g.marks)).toEqual([7, 7]);
     expect(c.rows.map(r => r.marks)).toEqual([3, 4, 3, 4]);
-    for (const label of ['Metal:', 'Glass:', 'Paper:', 'Plastic:', 'Polystyrene:']) expect(c.rows[0].contextNote).toContain(label);
+    for (const label of ['Metal:', 'Glass:', 'Paper:', 'Plastic:', 'Polystyrene:']) expect(c.rows[0].printedAnswer).toContain(label);
     expect(c.rows[3].contextNote).toContain('SAME material 2');
     expect(get('sb-q4c').rows.map(r => r.marks)).toEqual([12, 4, 3, 3]);
     expect(get('sb-q4c').rows[2].contextNote).toContain('ONE required reference to care');
@@ -94,11 +94,11 @@ describe('2020 Ordinary Home Economics: independent 78-page original sweep', () 
   });
   it('preserves coherent elective choices, cross-page profiles and visible name-only gaps', () => {
     expect(get('sc-q1aiii').taskGroups?.map(g => g.marks)).toEqual([5, 5]);
-    expect(get('sc-q1aiii').rows[0].contextNote).toContain('Builder:');
+    expect(get('sc-q1aiii').rows[0].printedAnswer).toContain('Builder:');
     expect(get('sc-q1aiii').rows[0].contextNote).toContain('Interior Designer');
     expect(get('sc-q1aiii').rows[1].contextNote).toContain('no description model is invented');
     expect(get('sc-q1bii').rows.map(r => r.marks)).toEqual([3, 6, 3, 6]);
-    expect(get('sc-q1bii').rows[0].contextNote).toContain('electric motor rotates blades');
+    expect(get('sc-q1bii').rows[0].printedAnswer).toContain('electric motor rotates blades');
     expect(get('sc-q1cii').answerVariants).toHaveLength(8);
     expect(get('sc-q1cii').answerVariants?.[6].rows[1].contextNote).toContain('name only');
     expect(get('sc-q2ai').rows.map(r => r.marks)).toEqual([6, 6, 6]);
@@ -111,10 +111,10 @@ describe('2020 Ordinary Home Economics: independent 78-page original sweep', () 
     expect(get('sc-q3ai').rows.map(r => r.permittedMarks)).toEqual([[0, 2, 3], [0, 2, 3]]);
     expect(get('sc-q3aiii').rows.map(r => r.marks)).toEqual([4, 4, 8]);
     expect(get('sc-q3aiv').rows.map(r => r.marks)).toEqual([2, 6]);
-    expect(get('sc-q3aiv').rows[0].contextNote).toContain('Emotional support; social support');
+    expect(get('sc-q3aiv').rows[0].printedAnswer).toContain('Emotional support; social support');
     expect(get('sc-q3bii').rows.map(r => r.marks)).toEqual([3, 4, 3, 4]);
-    expect(get('sc-q3bii').rows[0].contextNote).toContain('Early Start Programme');
-    expect(get('sc-q3bii').rows[0].contextNote).toContain('School-age childcare');
+    expect(get('sc-q3bii').rows[0].printedAnswer).toContain('Early Start Programme');
+    expect(get('sc-q3bii').rows[0].printedAnswer).toContain('School-age childcare');
     expect(get('sc-q3ci').rows.map(r => r.marks)).toEqual([6, 6, 6]);
     expect(get('sc-q3ci').rows[2].contextNote).toContain('Home School Community Liaison Scheme');
     expect(get('sc-q3cii').rows[0].parts).toHaveLength(3);

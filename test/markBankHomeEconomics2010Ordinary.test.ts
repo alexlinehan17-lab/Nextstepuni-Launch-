@@ -63,7 +63,7 @@ describe('2010 Ordinary Home Economics: independently swept original sources', (
   });
   it('retains low-printed prompts and models, and makes source omissions explicit', () => {
     expect(get('sc-q1cii').questionText).toContain('State two properties of each.');
-    expect(get('sc-q1cii').rows[1].contextNote).toContain('marmoleum – wide variety of colours, patterns, easy-care, quiet, etc.');
+    expect(get('sc-q1cii').rows[1].printedAnswer).toContain('marmoleum – wide variety of colours, patterns, easy-care, quiet, etc.');
     expect(get('sc-q1cii').taskGroups?.map(g => g.marks)).toEqual([9, 9]);
     expect(get('sc-q2ai').rows[0].contextNote).toContain('fashion-influences answer bullet is blank');
     expect(get('sc-q2aii').rows.map(r => r.marks)).toEqual([3, 4]);

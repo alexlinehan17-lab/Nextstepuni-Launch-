@@ -257,8 +257,15 @@ describe('the falling-split sentence is said only of a split that falls', () => 
     expect(screen.queryByText(/higher than the rest/)).not.toBeInTheDocument();
   });
 
-  test('a falling split keeps it (bio-2023-hl-q2-f, "2(5) + 5(2)")', () => {
+  test('a falling split over the whole question never promises marks for an isolated part', () => {
     renderSession(card(BIOLOGY_HIGHER, 'bio-2023-hl-q2-f'));
+    reveal();
+    expect(screen.getByTestId('mark-bank-unpriced-section')).toHaveTextContent('2(5) + 5(2)');
+    expect(screen.queryByText(/higher than the rest/)).not.toBeInTheDocument();
+  });
+
+  test('a falling split priced on this part keeps it (bio-2019-hl-q9-a, "4 + 2")', () => {
+    renderSession(card(BIOLOGY_HIGHER, 'bio-2019-hl-q9-a'));
     reveal();
     expect(screen.getByText(/higher than the rest/)).toBeInTheDocument();
   });

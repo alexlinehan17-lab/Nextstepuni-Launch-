@@ -51,7 +51,9 @@ export const stemWithPrintedBreaks = (stem: string): string =>
     ((gap.match(/\n/g) ?? []).length > 1 ? '\n\n' : '\n'));
 
 /** The subjects whose stems record the paper's own line breaks. */
-export const stemKeepsPrintedBreaks = (subjectId: string): boolean =>
+export const stemKeepsPrintedBreaks = (subjectId: string, stem = ''): boolean =>
+  // In JC Classics a follow-up can carry the previous part's response fields, one per printed line.
+  (subjectId === 'jc-classics' && stem.includes('\nName of ')) ||
   subjectId === 'history' || subjectId === 'music' || subjectId === 'classical-studies' || subjectId === 'physics'
   || subjectId === 'religious-education'
   || subjectId === 'jc-business-studies'

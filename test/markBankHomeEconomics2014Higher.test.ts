@@ -57,23 +57,32 @@ describe('2014 Higher Home Economics: independently swept original sources', () 
     expect(get('sb-q2b-factors').questionText).not.toContain('tenderising');
     expect(get('sb-q2b-methods').questionText).toContain('two methods of tenderising');
     expect(get('sb-q1d').rows.map(r => r.marks)).toEqual([12, 12, 8, 5, 5, 5]);
-    expect(get('sb-q1d').rows[2].contextNote).toContain('Lysine ↑');
+    expect(get('sb-q1d').rows[2].printedAnswer).toContain('Lysine ↑');
     expect(get('sb-q2c').rows.map(r => r.marks)).toEqual([2, 9, 4]);
     expect(get('sb-q2c').rows[0].group?.options).toHaveLength(6);
-    expect(get('sb-q2c').rows[1].contextNote).toContain('Dehydration');
+    expect(get('sb-q2c').rows[1].printedAnswer).toContain('Dehydration');
     expect(get('sb-q4b').rows.map(r => r.marks)).toEqual([8, 12, 6]);
     expect(get('sb-q3b').rows.map(r => r.marks)).toEqual([9, 9, 2]);
   });
   it('preserves linked HACCP, insulation and wall-finish quotas plus energy allowance', () => {
     expect(get('sb-q3a').rows.map(r => r.marks)).toEqual([4, 4, 16]);
-    expect(get('sb-q3a').rows[0].contextNote).toContain('Corresponding control measures');
+    expect(get('sb-q3a').rows[0].printedAnswer).toContain('Corresponding control measures');
     expect(get('sb-q3a').rows[2].contextNote).toContain('Four ADDITIONAL');
     expect(get('sc-q1ai').taskGroups?.map(g => g.marks)).toEqual([8, 8, 8]);
     expect(get('sc-q1bii').taskGroups?.map(g => g.marks)).toEqual([7, 7]);
     const energy = get('sc-q1aii');
     expect(energy.answerVariants).toHaveLength(6);
     expect(energy.rows.map(r => r.marks)).toEqual([2, 3, 6, 3]);
-    for (const variant of energy.answerVariants ?? []) for (const row of variant.rows) expect(row.contextNote).toContain('NON-RENEWABLE');
+    for (const variant of energy.answerVariants ?? []) {
+      expect(variant.rows[0].contextNote).toContain('NON-RENEWABLE');
+      const models = variant.rows.flatMap(row => row.printedAnswer ? [row.printedAnswer] : []);
+      if (variant.id === 'another-source') {
+        expect(models).toHaveLength(0);
+      } else {
+        expect(models).toHaveLength(1);
+        expect(models[0]).toContain(variant.label);
+      }
+    }
     expect(energy.answerVariants?.at(-1)?.label).toContain('non-renewable');
   });
   it('keeps complete design/education continuations, source gaps and family headings', () => {

@@ -230,7 +230,7 @@ CARDS = [
              '3 correct 4, all 6',
          ask=P(7, 'Complete the truth table for the OR logic gate, shown below in Figure 3.'),
          rows=[anyn([S(8, '0 0 0'), S(8, '0 1 1'), S(8, '1 0 1'), S(8, '1 1 1')], 4, 2, steps=[2, 1, 1, 2],
-                    head=S(8, 'A B out (A OR B)'),
+                    head=S(8, 'A B out (A OR B)'), open_list=False,
                     instruction=S(8, 'Accept False (for 0) and True (for 1);'),
                     note=S(8, 'Do not accept either A or B as a valid response', 'All correct answers 6 marks'))]),
     dict(key=(11, None, None), topic='cs-2-2', qfigure='q11-code0', total=6,

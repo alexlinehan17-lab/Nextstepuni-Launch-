@@ -321,7 +321,7 @@ add('q12-b-ii', '3-0', 'open-economy-multiplier', ref(12, '(b)(ii)'),
     [point('r-answer', '0.2 + 0.3 = 0.5 = 2', 12,
            '1 ÷ (0.2 + 0.3) = 1 ÷ 0.5 = 2. The scheme gives 12 as 4 @ 3 across the working; the '
            'official working is shown in the figure.')],
-    stem=q12b_stem, figure=SOL + 'p21-q12bii-working')
+    figure=SOL + 'p21-q12bii-working')
 add('q12-b-iii', '3-0', 'what-an-open-economy-is', ref(12, '(b)(iii)'),
     O.ask(15, 'Explain what is meant by the economic term open economy.', ' Explanation:'), '4', 4,
     [point('r-1', O.run('An Open Economy is an economy where international trade', '20 | P a g e'), 4,

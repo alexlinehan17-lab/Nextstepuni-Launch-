@@ -24,6 +24,7 @@ import type {
   SecRubricCard,
 } from '../../../../types/markBank';
 import authored from './authored.json';
+import { applySchemeLayout } from './schemeLayout';
 import {
   geographyColumnLabels,
   geographyPointRoutes,
@@ -226,6 +227,6 @@ const makeCard = (card: AuthoredGeographyCard): SecRubricCard => ({
 });
 
 export const generatedCardsForLevel = (level: GeographyLevel): SecRubricCard[] =>
-  DATA.filter(card => card.level === level).map(makeCard);
+  DATA.filter(card => card.level === level).map(card => applySchemeLayout(makeCard(card)));
 
 export const GEOGRAPHY_AUTHORED_CARD_COUNT = DATA.length;

@@ -15,7 +15,8 @@ export const irishRowScoreId = (criterionId: string, partId: string, rowId: stri
   `irish:${criterionId}:${partId}:${rowId}`;
 
 export const irishRowClaimed = (criterionId: string, part: IrishAnswerPart, rowId: string, scores: IrishScores) =>
-  (scores[irishRowScoreId(criterionId, part.id, rowId)] ?? 0) > 0;
+  (scores[irishRowScoreId(criterionId, part.id, rowId)] ?? 0) > 0
+    && !part.rows.some(row => row.id === rowId && row.award === 'none');
 
 /** A row's point: rows sharing a group are one point's printed alternatives; every other row is its own point. */
 export const irishRowPoint = (row: IrishAnswerPart['rows'][number]) => row.group ?? row.id;
@@ -23,7 +24,10 @@ export const irishRowPoint = (row: IrishAnswerPart['rows'][number]) => row.group
 /** One entry per point, at its best row's marks (a group counts once). */
 const irishPoints = (part: IrishAnswerPart): number[] => {
   const best = new Map<string, number>();
-  for (const row of part.rows) best.set(irishRowPoint(row), Math.max(best.get(irishRowPoint(row)) ?? 0, row.marks));
+  for (const row of part.rows) {
+    if (row.award === 'none') continue;
+    best.set(irishRowPoint(row), Math.max(best.get(irishRowPoint(row)) ?? 0, row.marks));
+  }
   return [...best.values()];
 };
 
@@ -45,6 +49,7 @@ export const irishPartCount = (part: IrishAnswerPart): number => {
 
 /** What a claimed row is worth: its placed step where it has steps, else its marks. */
 export const irishRowValue = (criterionId: string, part: IrishAnswerPart, row: IrishAnswerPart['rows'][number], scores: IrishScores): number => {
+  if (row.award === 'none') return 0;
   const stored = scores[irishRowScoreId(criterionId, part.id, row.id)] ?? 0;
   if (row.steps) return row.steps.includes(stored) ? stored : 0;
   return stored > 0 ? row.marks : 0;
@@ -54,9 +59,20 @@ export const irishRowValue = (criterionId: string, part: IrishAnswerPart, row: I
  * `count` claimed rows added, never above the sub-question's tariff. */
 export const irishPartMarks = (criterionId: string, part: IrishAnswerPart, scores: IrishScores): number => {
   const claimed = part.rows.filter(row => irishRowClaimed(criterionId, part, row.id, scores));
+  if (claimed.some(row => row.award === 'whole')) return part.tariff;
   if (part.ladder) {
     const ticked = Math.min(new Set(claimed.map(irishRowPoint)).size, part.ladder.length);
-    return ticked > 0 ? part.ladder[ticked - 1] : 0;
+    if (!ticked) return 0;
+    const total = part.ladder[ticked - 1];
+    // An explicitly incomplete answer earns one even when it is the only
+    // selection. Different versions of a single fact still count once.
+    if (!claimed.some(row => row.award === 'fixed')) return total;
+    const points = new Map<string, number>();
+    for (const row of claimed) {
+      const key = irishRowPoint(row);
+      points.set(key, Math.max(points.get(key) ?? 0, row.award === 'fixed' ? row.marks : part.ladder[0]));
+    }
+    return Math.min(total, bestClaimedMarks([...points.values()], ticked));
   }
   // A point counts once, at its best claimed row; the part takes its best points.
   const best = new Map<string, number>();

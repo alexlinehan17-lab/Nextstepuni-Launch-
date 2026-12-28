@@ -29,7 +29,17 @@ describe('slash-joined alternatives as option rows', () => {
       for (const group of new Set(part.rows.filter(row => row.group).map(row => row.group))) {
         const members = part.rows.filter(row => row.group === group);
         expect(members.length, card.id).toBeGreaterThan(1);
-        expect(new Set(members.map(row => row.marks)).size, card.id).toBe(1);
+        // Two schemes explicitly give a shorter version less. These are
+        // separately printed bullets. Every slash split still has one price.
+        if (group === 'upbringing') {
+          expect(card.id).toMatch(/^irish-2022-hl-deferred-p2-reading-a-q2(-a)?$/);
+          expect(members.map(row => [row.marks, row.award])).toEqual([[0, undefined], [0, undefined], [1, 'fixed'], [1, 'fixed']]);
+        } else if (group === 'westmeath') {
+          expect(card.id).toMatch(/^irish-2025-ol-deferred-p2-reading-a-q1(-a)?$/);
+          expect(members.map(row => row.marks)).toEqual([3, 2]);
+        } else {
+          expect(new Set(members.map(row => row.marks)).size, card.id).toBe(1);
+        }
         expect(members.every(row => !row.text.includes('/') || row.text.includes('/go dona')), `${card.id} ${members[0].text}`).toBe(true);
       }
     }

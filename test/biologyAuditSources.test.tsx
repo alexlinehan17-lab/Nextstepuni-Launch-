@@ -13,6 +13,17 @@ afterEach(cleanup);
 const card = (id: string) => [...HIGHER, ...ORDINARY].find(c => c.id === id) as SecQuestionCard;
 const show = (c: SecQuestionCard, onGrade = vi.fn()) => render(<SessionScreen cards={[c]} subjectLabel="Biology" onGrade={onGrade} onFinish={vi.fn()} onExit={vi.fn()} />);
 describe('Biology original-source repairs', () => {
+  it('shows the shared notation, retaining menu answers without a standalone price', async () => {
+    const c = card('bio-2010-ol-q1-d');
+    expect(c.unpricedSection).toEqual({ label: 'Q1', totalMarks: 20, allocationSource: 'scheme', notation: '2(7) + 2 + 4(1)' });
+    expect(marksClaimed(c, {}, { r1: [1] })).toBe(0);
+    show(c);
+    fireEvent.click(await screen.findByRole('button', { name: 'Reveal the marking scheme' }));
+    expect(screen.getByTestId('mark-bank-unpriced-section')).toHaveTextContent('The scheme allocates 20 marks across Q1 using 2(7) + 2 + 4(1).');
+    expect(screen.getByText('One of these')).toBeInTheDocument();
+    expect(screen.getByText('earthworms')).toBeInTheDocument();
+    expect(screen.queryByText(/One of these.*marks|0 marks each|undefined marks/i)).not.toBeInTheDocument();
+  });
   it.each(confirmed.filter(item => item.pool))('$cardId retains its published pool without an invented standalone price', item => {
     const c=card(item.cardId);
     expect(c.unpricedSection).toEqual(item.pool);

@@ -119,11 +119,7 @@ def write():
     assert hashlib.sha256(image_path.read_bytes()).hexdigest() == FIGURE_SHA
     # Full table text, with column associations checked independently on the
     # rendered source, is also available to screen-reader users.
-    alt = ('SEC scheme: Property; Explanation; Example. Reflected: rays bounce off a shiny surface; mirrors, polished porcelain, light colours on walls, gloss paint, glazed wall tiles. '
-           'Diffused: rays scatter through translucent substances or on a non-reflecting surface; net curtains, frosted glass, translucent lampshades. '
-           'Absorbed: dark and matt surfaces absorb light; dark painted walls, brick walls, stone. '
-           'Dispersed: a prism or crystal splits rays into component colours; chandeliers. '
-           'Refracted: thick or ridged glass bends rays; glass bricks, double glazing.')
+    alt = ('Property — Explanation — Example. Reflected — Rays of light bounce off a shiny surface; etc. — mirrors; polished porcelain; light colours on walls; gloss paint; glazed wall tiles; etc. Diffused — Rays of light are scattered when they pass through translucent substances or hit a non-reflecting surface; etc. — net curtains; frosted glass; translucent lampshades; etc. Absorbed — Dark and matt surfaces absorb light rays; etc. — dark painted walls; brick walls; stone; etc. Dispersed — Rays of light that pass through a prism or crystal break down into their component colours; etc. — chandeliers; etc. Refracted — Rays of light bend when they pass through thick or ridged glass; etc. — glass bricks; double glazing; etc.')
     path = ROOT / 'components/MarkBank/figures-home-economics.json'
     manifest = json.loads(path.read_text())
     manifest[FIGURE] = dict(src=f'/exam-figures/home-economics/{FIGURE}.png', md5=hashlib.md5(image_path.read_bytes()).hexdigest(),

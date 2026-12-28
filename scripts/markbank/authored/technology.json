@@ -397,8 +397,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "Value = 2200 ohm",
-    "marks": 2,
-    "openList": true
+    "marks": 2
    },
    {
     "id": "r-2",
@@ -506,7 +505,6 @@
     "kind": "point",
     "verbatim": "8 weeks",
     "marks": null,
-    "openList": true,
     "contextNote": "The scheme prints (3+2+1 marks) for these parts together and does not say which part each mark is for, so they are assessed as a whole."
    }
   ],
@@ -1003,36 +1001,31 @@
     "id": "r-2",
     "kind": "point",
     "verbatim": "90KG x 10 = 900N",
-    "marks": null,
-    "openList": true
+    "marks": null
    },
    {
     "id": "r-3",
     "kind": "point",
     "verbatim": "700mm = 0.7M",
-    "marks": null,
-    "openList": true
+    "marks": null
    },
    {
     "id": "r-4",
     "kind": "point",
     "verbatim": "900mm = 0.9M F x BX = F x AX",
-    "marks": null,
-    "openList": true
+    "marks": null
    },
    {
     "id": "r-5",
     "kind": "point",
     "verbatim": "F x 0.9m = 900N x 0.7m",
-    "marks": null,
-    "openList": true
+    "marks": null
    },
    {
     "id": "r-6",
     "kind": "point",
     "verbatim": "F = 700N",
-    "marks": null,
-    "openList": true
+    "marks": null
    },
    {
     "id": "r-7",
@@ -2478,10 +2471,15 @@
    },
    {
     "id": "r-2",
-    "kind": "point",
-    "verbatim": "(R): 107.5 Ω (7.5 + 100) (Formula- 2 marks)",
+    "kind": "criterion",
+    "verbatim": "(R): 107.5 Ω (7.5 + 100)",
     "marks": 4,
-    "openList": true
+    "permittedMarks": [
+     0,
+     2,
+     4
+    ],
+    "contextNote": "(Formula- 2 marks)"
    }
   ],
   "notes": "The scheme prints '(4+4 marks)' for this question."
@@ -4036,7 +4034,6 @@
     "kind": "point",
     "verbatim": "Laser",
     "marks": null,
-    "openList": true,
     "contextNote": "The scheme prints (2 + 2 + 2) for these parts together and does not say which part each mark is for, so they are assessed as a whole."
    },
    {
@@ -4398,10 +4395,15 @@
   "rows": [
    {
     "id": "r-1",
-    "kind": "point",
-    "verbatim": "R = V / I = 9 / 0.15 = 60Ω (1 mark for formula, 1 mark for answer)",
+    "kind": "criterion",
+    "verbatim": "R = V / I = 9 / 0.15 = 60Ω",
     "marks": 2,
-    "openList": true
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ],
+    "contextNote": "(1 mark for formula, 1 mark for answer)"
    }
   ],
   "notes": "The scheme prints '(3 + 2 + 1)' for this part."
@@ -4431,8 +4433,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "R2 = 63Ω",
-    "marks": 1,
-    "openList": true
+    "marks": 1
    }
   ],
   "notes": "The scheme prints '(3 + 2 + 1)' for this part."
@@ -4591,7 +4592,7 @@
   "questionFigureIncludesPrompt": false,
   "labelKey": [],
   "tariffModel": {
-   "kind": "questionTotal",
+   "kind": "fixed",
    "notation": "(3 + 3)"
   },
   "totalMarks": 3,
@@ -4599,23 +4600,15 @@
    {
     "id": "r-1",
     "kind": "point",
-    "verbatim": "F1 x D1 = F2 x D2 (2 marks for formula, 1 mark for answer)",
-    "marks": null,
-    "openList": true
+    "verbatim": "F1 x D1 = F2 x D2",
+    "marks": 2,
+    "contextNote": "(2 marks for formula, 1 mark for answer)"
    },
    {
     "id": "r-2",
     "kind": "point",
-    "verbatim": "F1 x 0.2 = 100 x 0.5",
-    "marks": null,
-    "openList": true
-   },
-   {
-    "id": "r-3",
-    "kind": "point",
-    "verbatim": "F1 = 250N",
-    "marks": null,
-    "openList": true
+    "verbatim": "F1 x 0.2 = 100 x 0.5\nF1 = 250N",
+    "marks": 1
    }
   ],
   "notes": "The scheme prints '(3 + 3)' for this part."
@@ -5373,8 +5366,7 @@
     "id": "r-5",
     "kind": "point",
     "verbatim": "f = 0.07Hz",
-    "marks": null,
-    "openList": true
+    "marks": null
    }
   ],
   "notes": "The scheme prints '(b) - 16 marks' for this question."
@@ -5737,7 +5729,7 @@
   "subjectId": "technology",
   "section": "C",
   "questionRef": "2011 HL Section C Q4(b)(i), (ii)",
-  "questionText": "(i) Sampling is an important consideration in conducting market research. Describe the consequences of: • not sampling enough of the target group • excessive sampling of the target group. (ii) A large batch of DC motors is manufactured using an automated process. A sample of the motors will be tested to assess the conformance of the length of the output shaft A. The formula for calculating sample size is S = (Z/E)2 where: S = sample size; E = the error which is acceptable as a proportion of standard deviation; Z is a number relating to the confidence in the accuracy of the sample as shown in the given table. The standard deviation of the length of shaft A is already known and an error of 10% (0.1) of this is acceptable. Calculate the sample size that will allow the conformance of shaft A to be determined with 95% confidence.",
+  "questionText": "(i) Sampling is an important consideration in conducting market research. Describe the consequences of: • not sampling enough of the target group • excessive sampling of the target group. (ii) A large batch of DC motors is manufactured using an automated process. A sample of the motors will be tested to assess the conformance of the length of the output shaft A. The formula for calculating sample size is S = (Z/E)² where: S = sample size; E = the error which is acceptable as a proportion of standard deviation; Z is a number relating to the confidence in the accuracy of the sample as shown in the given table. The standard deviation of the length of shaft A is already known and an error of 10% (0.1) of this is acceptable. Calculate the sample size that will allow the conformance of shaft A to be determined with 95% confidence.",
   "stem": "",
   "figureKey": "",
   "questionFigureKey": "technology-2011-HL-paper-secC-q4b-art",
@@ -5766,16 +5758,14 @@
    {
     "id": "r-3",
     "kind": "point",
-    "verbatim": "S = (1.96/0.1)2",
-    "marks": null,
-    "openList": true
+    "verbatim": "S = (1.96/0.1)²",
+    "marks": null
    },
    {
     "id": "r-4",
     "kind": "point",
     "verbatim": "S = 384.16 (385 motors to be tested)",
-    "marks": null,
-    "openList": true
+    "marks": null
    }
   ],
   "notes": "The scheme prints '(b) - 16 marks' for this question."
@@ -6467,15 +6457,13 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "kWh: kilo Watt hour",
-    "marks": null,
-    "openList": true
+    "marks": null
    },
    {
     "id": "r-2",
     "kind": "point",
     "verbatim": "Total: €109.56 + €21.50 = €131.06",
-    "marks": null,
-    "openList": true
+    "marks": null
    }
   ],
   "notes": "The scheme prints '(4+2+2 marks)' for this question."
@@ -8270,15 +8258,13 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "A x 3m = 285N x 2m",
-    "marks": null,
-    "openList": true
+    "marks": null
    },
    {
     "id": "r-2",
     "kind": "point",
     "verbatim": "A = 190N",
-    "marks": null,
-    "openList": true
+    "marks": null
    }
   ],
   "notes": "The scheme prints 'All questions carry 6 marks' for this question."
@@ -9075,8 +9061,7 @@
     "id": "r-3",
     "kind": "point",
     "verbatim": "R = V / I = 2 / 0.02 = 100Ω",
-    "marks": null,
-    "openList": true
+    "marks": null
    }
   ],
   "notes": "The scheme prints '(b) - 16 marks' for this question."
@@ -10599,8 +10584,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "Light Emitting Diode (LED)",
-    "marks": null,
-    "openList": true
+    "marks": null
    },
    {
     "id": "r-2",
@@ -16374,15 +16358,13 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "Capacity = 8 × 80kg = 640kg",
-    "marks": null,
-    "openList": true
+    "marks": null
    },
    {
     "id": "r-2",
     "kind": "point",
     "verbatim": "Design load = 640 × 4 = 2560kg",
-    "marks": null,
-    "openList": true
+    "marks": null
    }
   ],
   "notes": "The scheme prints 'All questions carry 6 marks' for this question."
@@ -16816,7 +16798,7 @@
   "subjectId": "technology",
   "section": "B",
   "questionRef": "2014 HL Section B Q3(b)(i), (ii), (iii)",
-  "questionText": "(i) Name any two electronic devices that might be attached to the turret. (ii) A servo motor is used to move the robotic arm. From the data given below calculate the torque of the motor required to move the arm. Note: g = 9.8m/s2 (iii) Each wheel of the Mars rover is driven independently and designed to rotate with very little friction as this reduces power usage. Sketch and label a drive mechanism for the rover wheel and include a means of reducing friction as the wheel rotates.",
+  "questionText": "(i) Name any two electronic devices that might be attached to the turret. (ii) A servo motor is used to move the robotic arm. From the data given below calculate the torque of the motor required to move the arm. Note: g = 9.8m/s² (iii) Each wheel of the Mars rover is driven independently and designed to rotate with very little friction as this reduces power usage. Sketch and label a drive mechanism for the rover wheel and include a means of reducing friction as the wheel rotates.",
   "stem": "The rover has a robotic arm with a cross-shaped turret, which holds five devices. The turret can rotate through a 350° angle.",
   "figureKey": "technology-2014-HL-scheme-secB-q3b",
   "questionFigureKey": "technology-2014-HL-paper-secB-q3b-art",
@@ -20759,8 +20741,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "Mechanical Advantage = 2:1",
-    "marks": 4,
-    "openList": true
+    "marks": 4
    }
   ],
   "notes": "The scheme prints '(10 marks, 4+3+3)' for this part."
@@ -20821,8 +20802,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "150mm x 2 (M.A.) = 300mm",
-    "marks": 3,
-    "openList": true
+    "marks": 3
    }
   ],
   "notes": "The scheme prints '(10 marks, 4+3+3)' for this part."
@@ -21232,7 +21212,7 @@
   "subjectId": "technology",
   "section": "C",
   "questionRef": "2015 HL Section C Q1(d)(ii)",
-  "questionText": "Calculate the output force (F) if the cylinder has a radius of 20 mm and a pressure of 0.4 N/mm2. Note: Force = pressure × area",
+  "questionText": "Calculate the output force (F) if the cylinder has a radius of 20 mm and a pressure of 0.4 N/mm². Note: Force = pressure × area",
   "stem": "The pneumatic circuit shown incorporates a time delay function.",
   "figureKey": "",
   "questionFigureKey": "technology-2015-HL-paper-secC-q1d-art",
@@ -21946,8 +21926,7 @@
     "id": "r-2",
     "kind": "point",
     "verbatim": "1050/365 = 2.87 years.",
-    "marks": null,
-    "openList": true
+    "marks": null
    },
    {
     "id": "r-3",
@@ -22598,8 +22577,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "LED: Light Emitting Diode.",
-    "marks": 4,
-    "openList": true
+    "marks": 4
    },
    {
     "id": "r-2",
@@ -22821,15 +22799,13 @@
     "id": "r-2",
     "kind": "point",
     "verbatim": "F = 60Nm/5m",
-    "marks": null,
-    "openList": true
+    "marks": null
    },
    {
     "id": "r-3",
     "kind": "point",
     "verbatim": "F = 12N",
-    "marks": null,
-    "openList": true
+    "marks": null
    }
   ],
   "notes": "The scheme prints '(4+4 marks)' for this part."
@@ -24099,8 +24075,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "P= 0.25 x 12 = 3W",
-    "marks": 6,
-    "openList": true
+    "marks": 6
    }
   ],
   "notes": "The scheme prints '(10 Marks, 4+6)' for this part."
@@ -25746,15 +25721,13 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "Effort x 0.12m = 300N x 0.02m",
-    "marks": null,
-    "openList": true
+    "marks": null
    },
    {
     "id": "r-2",
     "kind": "point",
     "verbatim": "Effort = 50 N",
-    "marks": null,
-    "openList": true
+    "marks": null
    }
   ],
   "notes": "The scheme prints '(2+4 marks)' for this part."
@@ -26420,8 +26393,7 @@
     "id": "r-2",
     "kind": "point",
     "verbatim": "Cost = 160 x 0.185 = €29.60",
-    "marks": null,
-    "openList": true
+    "marks": null
    }
   ],
   "notes": "The scheme prints '(10 marks, 4+4+2)' for this part."
@@ -28276,8 +28248,7 @@
     "id": "r-2",
     "kind": "point",
     "verbatim": "Global Positioning System.",
-    "marks": null,
-    "openList": true
+    "marks": null
    }
   ],
   "notes": "The scheme prints '(2+2+4 marks)' for this question."
@@ -28587,8 +28558,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "Printed Circuit Board",
-    "marks": 4,
-    "openList": true
+    "marks": 4
    }
   ],
   "notes": "The scheme prints '(4+4 marks)' for this part."
@@ -28618,15 +28588,13 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "Voltage = 0.012A x 200Ω",
-    "marks": null,
-    "openList": true
+    "marks": null
    },
    {
     "id": "r-2",
     "kind": "point",
     "verbatim": "Voltage = 2.4V",
-    "marks": null,
-    "openList": true
+    "marks": null
    }
   ],
   "notes": "The scheme prints '(4+4 marks)' for this part."
@@ -29834,8 +29802,7 @@
     "id": "r-2",
     "kind": "point",
     "verbatim": "R total = 200/3 = 66.7Ω",
-    "marks": null,
-    "openList": true
+    "marks": null
    }
   ],
   "notes": "The scheme prints '(10 Marks, 4+6)' for this part."
@@ -30903,8 +30870,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "Megawatt– the measure of power.",
-    "marks": 4,
-    "openList": true
+    "marks": 4
    }
   ],
   "notes": "The scheme prints '(2+4 marks)' for this part."
@@ -34496,8 +34462,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "Universal Serial Bus.",
-    "marks": 2,
-    "openList": true
+    "marks": 2
    }
   ],
   "notes": "The scheme prints '(6 Marks, 2+4)' for this part."
@@ -36616,10 +36581,15 @@
   "rows": [
    {
     "id": "r-1",
-    "kind": "point",
-    "verbatim": "Power = V x I = 12V x 0.03A = 0.36W (Correct formula– 3 marks)",
+    "kind": "criterion",
+    "verbatim": "Power = V x I = 12V x 0.03A = 0.36W",
     "marks": 6,
-    "openList": true
+    "permittedMarks": [
+     0,
+     3,
+     6
+    ],
+    "contextNote": "(Correct formula– 3 marks)"
    }
   ],
   "notes": "The scheme prints '(6 marks)' for this question."
@@ -36678,12 +36648,15 @@
   "rows": [
    {
     "id": "r-1",
-    "kind": "point",
-    "verbatim": "Calculate the total resistance of the circuit shown.",
+    "kind": "criterion",
+    "verbatim": "Resistors in parallel: 1/Rt = 1/2000 + 1/3000\nTotal: 500 + 1200 = 1700 Ω",
     "marks": 6,
-    "openList": true,
-    "contextNote": "The scheme answers this part with a drawing its text cannot carry; its own print is shown with the answer.",
-    "ask": true
+    "permittedMarks": [
+     0,
+     3,
+     6
+    ],
+    "contextNote": "(Correct formula– 3 marks)"
    }
   ],
   "notes": "The scheme prints '(6 marks)' for this question."
@@ -36955,7 +36928,7 @@
   "subjectId": "technology",
   "section": "A",
   "questionRef": "2018 HL Section A Q12",
-  "questionText": "The image shows a winch used on a helicopter to lift loads. The winch lifts a load with a mass of 65 kg through a vertical distance so that the load gains 7014.15 J in potential energy before coming to rest. Assume g = 9.81 m/s2 Calculate the vertical distance through which the load is lifted.",
+  "questionText": "The image shows a winch used on a helicopter to lift loads. The winch lifts a load with a mass of 65 kg through a vertical distance so that the load gains 7014.15 J in potential energy before coming to rest. Assume g = 9.81 m/s² Calculate the vertical distance through which the load is lifted.",
   "stem": "",
   "figureKey": "technology-2018-HL-scheme-secA-q12",
   "questionFigureKey": "technology-2018-HL-paper-secA-q12-art",
@@ -36969,12 +36942,15 @@
   "rows": [
    {
     "id": "r-1",
-    "kind": "point",
-    "verbatim": "The image shows a winch used on a helicopter to lift loads. The winch lifts a load with a mass of 65 kg through a vertical distance so that the load gains 7014.15 J in potential energy before coming to rest. Assume g = 9.81 m/s2 Calculate the vertical distance through which the load is lifted.",
+    "kind": "criterion",
+    "verbatim": "PE = mgh\nh = PE/mg = 7014.15/(65 x 9.81) = 11m\n(Alt Formula: Work = Force x Distance)",
     "marks": 6,
-    "openList": true,
-    "contextNote": "The scheme answers this part with a drawing its text cannot carry; its own print is shown with the answer.",
-    "ask": true
+    "permittedMarks": [
+     0,
+     3,
+     6
+    ],
+    "contextNote": "(Correct formula= 3 marks)"
    }
   ],
   "notes": "The scheme prints '(6 marks)' for this question."
@@ -38089,15 +38065,13 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "6V - 3.6V = 2.4V",
-    "marks": null,
-    "openList": true
+    "marks": null
    },
    {
     "id": "r-2",
     "kind": "point",
     "verbatim": "(15kΩ/3.6V) x 2.4V = 10 kΩ",
-    "marks": null,
-    "openList": true
+    "marks": null
    }
   ],
   "notes": "The scheme prints '(16 marks, 8+4+4)' for this part."
@@ -39442,8 +39416,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "Work Breakdown Structure.",
-    "marks": 4,
-    "openList": true
+    "marks": 4
    }
   ],
   "notes": "The scheme prints '(4+4 marks)' for this part."
@@ -39539,8 +39512,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "kiloWatt Hour",
-    "marks": 4,
-    "openList": true
+    "marks": 4
    }
   ],
   "notes": "The scheme prints '(4+4 marks)' for this part."
@@ -40714,8 +40686,7 @@
     "id": "r-2",
     "kind": "point",
     "verbatim": "100Ω + 5Ω = 105Ω.",
-    "marks": null,
-    "openList": true
+    "marks": null
    }
   ],
   "notes": "The scheme prints '(10 Marks, 4+6)' for this part."
@@ -40845,8 +40816,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "Integrated Circuit.",
-    "marks": 4,
-    "openList": true
+    "marks": 4
    }
   ],
   "notes": "The scheme prints '(10 Marks, 4+6)' for this part."
@@ -41677,8 +41647,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "Computer Numerically Controlled.",
-    "marks": null,
-    "openList": true
+    "marks": null
    },
    {
     "id": "r-2",
@@ -42359,7 +42328,7 @@
   "section": "A",
   "questionRef": "2019 HL Section A Q11(i)",
   "questionText": "Calculate the work done to raise the 90 kg weight through 500 mm by applying a force at F.",
-  "stem": "The pulley system shown is used to assist in raising heavy loads. Assume g = 9.81 m/s2",
+  "stem": "The pulley system shown is used to assist in raising heavy loads. Assume g = 9.81 m/s²",
   "figureKey": "",
   "questionFigureKey": "technology-2019-HL-paper-secA-q11-art",
   "questionFigureIncludesPrompt": false,
@@ -42397,7 +42366,7 @@
   "section": "A",
   "questionRef": "2019 HL Section A Q11(ii)",
   "questionText": "Explain the term mechanical advantage.",
-  "stem": "The pulley system shown is used to assist in raising heavy loads. Assume g = 9.81 m/s2",
+  "stem": "The pulley system shown is used to assist in raising heavy loads. Assume g = 9.81 m/s²",
   "figureKey": "",
   "questionFigureKey": "technology-2019-HL-paper-secA-q11-art",
   "questionFigureIncludesPrompt": false,
@@ -42651,8 +42620,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "2600/6500 x100 = 40%",
-    "marks": 4,
-    "openList": true
+    "marks": 4
    }
   ],
   "notes": "The scheme prints '(8 marks, 4+4)' for this part."
@@ -45013,7 +44981,7 @@
   "section": "A",
   "questionRef": "2019 OL Section A Q5(i)",
   "questionText": "Give one advantage of offshore wind farms.",
-  "stem": "On September 6th 2018, the Walney Extension became the world’s largest offshore wind farm, covering 145 km2 with 87 turbines.",
+  "stem": "On September 6th 2018, the Walney Extension became the world’s largest offshore wind farm, covering 145 km² with 87 turbines.",
   "figureKey": "",
   "questionFigureKey": "",
   "labelKey": [],
@@ -45043,7 +45011,7 @@
   "section": "A",
   "questionRef": "2019 OL Section A Q5(ii)",
   "questionText": "State two energy conversions that take place in a wind turbine.",
-  "stem": "On September 6th 2018, the Walney Extension became the world’s largest offshore wind farm, covering 145 km2 with 87 turbines.",
+  "stem": "On September 6th 2018, the Walney Extension became the world’s largest offshore wind farm, covering 145 km² with 87 turbines.",
   "figureKey": "",
   "questionFigureKey": "",
   "labelKey": [],
@@ -46540,8 +46508,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "DC: Direct Current",
-    "marks": 6,
-    "openList": true
+    "marks": 6
    }
   ],
   "notes": "The scheme prints '(10 Marks, 6+4)' for this part."
@@ -47614,8 +47581,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "Polyethylene terephthalate.",
-    "marks": 3,
-    "openList": true
+    "marks": 3
    }
   ],
   "notes": "The scheme prints '(3+3 marks)' for this part."
@@ -47744,22 +47710,19 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "Vout = (R2/R1+R2) x Vin",
-    "marks": null,
-    "openList": true
+    "marks": null
    },
    {
     "id": "r-2",
     "kind": "point",
     "verbatim": "Vout = (R2/120+R2)x6 = 5",
-    "marks": null,
-    "openList": true
+    "marks": null
    },
    {
     "id": "r-3",
     "kind": "point",
     "verbatim": "Therefore R2 = 600 Ω",
-    "marks": null,
-    "openList": true
+    "marks": null
    },
    {
     "id": "r-4",
@@ -47796,15 +47759,13 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "Max value = 122.4 Ω",
-    "marks": null,
-    "openList": true
+    "marks": null
    },
    {
     "id": "r-2",
     "kind": "point",
     "verbatim": "Min. value = 117.6 Ω",
-    "marks": null,
-    "openList": true
+    "marks": null
    }
   ],
   "notes": "The scheme prints '(4 + 2 marks)' for this part."
@@ -48287,8 +48248,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "I = P / V = 252 / 24 = 10.5 A",
-    "marks": 3,
-    "openList": true
+    "marks": 3
    }
   ],
   "notes": "The scheme prints '(3 + 3 marks)' for this part."
@@ -48987,8 +48947,8 @@
   "subjectId": "technology",
   "section": "C",
   "questionRef": "2020 HL Section C Q1(a)(i)",
-  "questionText": "Explain the notation 1 × 10-9 metres.",
-  "stem": "Nanorobotics is an emerging technology creating machines or robots whose components are at or near the scale of a nanometre (1 × 10-9 metres). Nanorobotics is expected to have a significant influence in healthcare, construction and manufacturing in the future.",
+  "questionText": "Explain the notation 1 × 10⁻⁹ metres.",
+  "stem": "Nanorobotics is an emerging technology creating machines or robots whose components are at or near the scale of a nanometre (1 × 10⁻⁹ metres). Nanorobotics is expected to have a significant influence in healthcare, construction and manufacturing in the future.",
   "figureKey": "",
   "questionFigureKey": "",
   "labelKey": [],
@@ -49001,9 +48961,8 @@
    {
     "id": "r-1",
     "kind": "point",
-    "verbatim": "1 × 10-9 metres = 0.000 000 001 metres.",
-    "marks": null,
-    "openList": true
+    "verbatim": "1 × 10⁻⁹ metres = 0.000 000 001 metres.",
+    "marks": null
    },
    {
     "id": "r-2",
@@ -49025,7 +48984,7 @@
   "section": "C",
   "questionRef": "2020 HL Section C Q1(a)(ii)",
   "questionText": "Suggest two potential uses for nanorobotics in medicine.",
-  "stem": "Nanorobotics is an emerging technology creating machines or robots whose components are at or near the scale of a nanometre (1 × 10-9 metres). Nanorobotics is expected to have a significant influence in healthcare, construction and manufacturing in the future.",
+  "stem": "Nanorobotics is an emerging technology creating machines or robots whose components are at or near the scale of a nanometre (1 × 10⁻⁹ metres). Nanorobotics is expected to have a significant influence in healthcare, construction and manufacturing in the future.",
   "figureKey": "",
   "questionFigureKey": "",
   "labelKey": [],
@@ -53767,8 +53726,7 @@
     "id": "r-2",
     "kind": "point",
     "verbatim": "R= 9/0.06 = 150 Ω",
-    "marks": null,
-    "openList": true
+    "marks": null
    }
   ],
   "notes": "The scheme prints '(4+4 marks)' for this part."
@@ -53865,8 +53823,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "USB: Universal Serial Bus.",
-    "marks": 4,
-    "openList": true
+    "marks": 4
    }
   ],
   "notes": "The scheme prints '(4+4 marks)' for this part."
@@ -53974,22 +53931,19 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "F x 0.5 M = 50 N x 0.8 M",
-    "marks": null,
-    "openList": true
+    "marks": null
    },
    {
     "id": "r-2",
     "kind": "point",
     "verbatim": "F = 40 NM/0.5 M",
-    "marks": null,
-    "openList": true
+    "marks": null
    },
    {
     "id": "r-3",
     "kind": "point",
     "verbatim": "F = 80 N",
-    "marks": null,
-    "openList": true
+    "marks": null
    }
   ],
   "notes": "The scheme prints '(4+4 marks)' for this part."
@@ -55130,8 +55084,7 @@
     "id": "r-2",
     "kind": "point",
     "verbatim": "I = 2000/230 = 8.69 Amps (A)",
-    "marks": null,
-    "openList": true
+    "marks": null
    }
   ],
   "notes": "The scheme prints '(10 Marks, 6 + 4)' for this part."
@@ -56280,8 +56233,7 @@
     "id": "r-2",
     "kind": "point",
     "verbatim": "RTotal = 5 + 4 + 6 = 15Ω",
-    "marks": null,
-    "openList": true
+    "marks": null
    }
   ],
   "notes": "The scheme prints '(2 + 4 marks)' for this part."
@@ -56628,29 +56580,25 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "Load × 7.6 = 9850 × 4.1",
-    "marks": null,
-    "openList": true
+    "marks": null
    },
    {
     "id": "r-2",
     "kind": "point",
     "verbatim": "Load × 7.6 = 40,385",
-    "marks": null,
-    "openList": true
+    "marks": null
    },
    {
     "id": "r-3",
     "kind": "point",
     "verbatim": "Load = 40,385/7.6",
-    "marks": null,
-    "openList": true
+    "marks": null
    },
    {
     "id": "r-4",
     "kind": "point",
     "verbatim": "Load = 5313.82 kg",
-    "marks": null,
-    "openList": true
+    "marks": null
    },
    {
     "id": "r-5",
@@ -57382,8 +57330,7 @@
     "id": "r-2",
     "kind": "point",
     "verbatim": "10V/20mA = 10/0.02 = 500Ω",
-    "marks": null,
-    "openList": true
+    "marks": null
    }
   ],
   "notes": "The scheme prints '(6 marks, 3 + 3)' for this part."
@@ -59679,8 +59626,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "V = 0.013 × 300 = 3.9V",
-    "marks": 4,
-    "openList": true
+    "marks": 4
    }
   ],
   "notes": "The scheme prints '(4+4 marks)' for this part."
@@ -60171,8 +60117,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "Direct current.",
-    "marks": 2,
-    "openList": true
+    "marks": 2
    }
   ],
   "notes": "The scheme prints '(6 Marks, 2+4)' for this part."
@@ -61855,8 +61800,7 @@
     "id": "r-4",
     "kind": "point",
     "verbatim": "Efficiency = 0.909 x 100%",
-    "marks": null,
-    "openList": true
+    "marks": null
    }
   ],
   "notes": "The scheme prints '(6 marks)' for this question."
@@ -61932,7 +61876,7 @@
   "subjectId": "technology",
   "section": "A",
   "questionRef": "2023 HL Section A Q5(i)",
-  "questionText": "Calculate the work done and the power required to raise the elevator. (Assume g = 9.81 m/s2)",
+  "questionText": "Calculate the work done and the power required to raise the elevator. (Assume g = 9.81 m/s²)",
   "stem": "An elevator with mass of 2000 kg is raised 15 meters in 20 seconds. The elevator has a factor of safety of 5 in its design specification.",
   "figureKey": "",
   "questionFigureKey": "",
@@ -65518,15 +65462,13 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "300N/Effort = 2:1",
-    "marks": null,
-    "openList": true
+    "marks": null
    },
    {
     "id": "r-2",
     "kind": "point",
     "verbatim": "Effort = 300/2 = 150N",
-    "marks": null,
-    "openList": true
+    "marks": null
    }
   ],
   "notes": "The scheme prints '(4+4 marks)' for this part."
@@ -66438,8 +66380,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "Printed Circuit Board.",
-    "marks": 6,
-    "openList": true
+    "marks": 6
    }
   ],
   "notes": "The scheme prints '(10 marks, 6+4)' for this part."
@@ -66507,8 +66448,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "Double Pole Double Throw.",
-    "marks": 6,
-    "openList": true
+    "marks": 6
    }
   ],
   "notes": "The scheme prints '(20 Marks, 6+8+6)' for this part."
@@ -67990,15 +67930,13 @@
     "id": "r-3",
     "kind": "point",
     "verbatim": "25 x 17 = 425 RPM.",
-    "marks": null,
-    "openList": true
+    "marks": null
    },
    {
     "id": "r-4",
     "kind": "point",
     "verbatim": "Gear speed Gear A = 425 RPM.",
-    "marks": null,
-    "openList": true
+    "marks": null
    }
   ],
   "notes": "The scheme prints '(6 marks, 2 + 4)' for this part."
@@ -68159,7 +68097,7 @@
   "subjectId": "technology",
   "section": "A",
   "questionRef": "2024 HL Section A Q11(i)",
-  "questionText": "Calculate the mechanical advantage of a forklift if it lifts a mass of 1800 kg with an effort force of 200 N. Assume g = 9.81 m/s2",
+  "questionText": "Calculate the mechanical advantage of a forklift if it lifts a mass of 1800 kg with an effort force of 200 N. Assume g = 9.81 m/s²",
   "stem": "",
   "figureKey": "",
   "questionFigureKey": "technology-2024-HL-paper-secA-q11-art",
@@ -68182,8 +68120,7 @@
     "id": "r-2",
     "kind": "point",
     "verbatim": "17,658/200 = 88.29",
-    "marks": null,
-    "openList": true
+    "marks": null
    }
   ],
   "notes": "The scheme prints '(6 marks, 4 + 2)' for this part."
@@ -68946,8 +68883,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "15% efficiency = 0.15",
-    "marks": null,
-    "openList": true
+    "marks": null
    },
    {
     "id": "r-2",
@@ -70254,23 +70190,20 @@
    {
     "id": "r-1",
     "kind": "point",
-    "verbatim": "BEQ (break-even quantity) = Fixed costs",
-    "marks": null,
-    "openList": true
+    "verbatim": "BEQ (break-even quantity) = Fixed costs ÷ (Manual cost per unit – automated cost per unit)",
+    "marks": null
    },
    {
     "id": "r-2",
     "kind": "point",
-    "verbatim": "Manual cost per unit – automated cost per unit = 500 = 60 8.5 – 0.15",
-    "marks": null,
-    "openList": true
+    "verbatim": "= 500 ÷ (8.5 – 0.15) = 60",
+    "marks": null
    },
    {
     "id": "r-3",
     "kind": "point",
     "verbatim": "Option A is most suitable for a batch of 50 products.",
-    "marks": null,
-    "openList": true
+    "marks": null
    }
   ],
   "notes": "The scheme prints '(16 marks, 6 + 6 + 4)' for this part."
@@ -72423,8 +72356,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "Integrated circuit.",
-    "marks": 6,
-    "openList": true
+    "marks": 6
    }
   ],
   "notes": "The scheme prints '(20 Marks, 6+8+6)' for this part."
@@ -72517,8 +72449,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "Printed circuit board.",
-    "marks": 4,
-    "openList": true
+    "marks": 4
    }
   ],
   "notes": "The scheme prints '(10 Marks, 4+6)' for this part."
@@ -73730,8 +73661,7 @@
     "id": "r-2",
     "kind": "point",
     "verbatim": "Work done = 1200 x 5 = 6000",
-    "marks": null,
-    "openList": true
+    "marks": null
    },
    {
     "id": "r-3",
@@ -74095,8 +74025,7 @@
     "id": "r-4",
     "kind": "point",
     "verbatim": "Rtotal = 6 kΩ",
-    "marks": null,
-    "openList": true
+    "marks": null
    },
    {
     "id": "r-5",
@@ -74336,37 +74265,32 @@
    {
     "id": "r-1",
     "kind": "point",
-    "verbatim": "P = V × I (P = I2 x R or P=V2/R)",
-    "marks": null,
-    "openList": true
+    "verbatim": "P = V × I (P = I² x R or P=V²/R)",
+    "marks": null
    },
    {
     "id": "r-2",
     "kind": "point",
     "verbatim": "Red LED = 2.2V × 0.02A = 0.044W",
-    "marks": null,
-    "openList": true
+    "marks": null
    },
    {
     "id": "r-3",
     "kind": "point",
     "verbatim": "Green LED = 3.3V × 0.02A = 0.066W",
-    "marks": null,
-    "openList": true
+    "marks": null
    },
    {
     "id": "r-4",
     "kind": "point",
     "verbatim": "Blue LED = 3.3V × 0.02A = 0.066W",
-    "marks": null,
-    "openList": true
+    "marks": null
    },
    {
     "id": "r-5",
     "kind": "point",
     "verbatim": "Total Power of one RGB LED = 0.044W + 0.066W + 0.066W = 0.176W",
-    "marks": null,
-    "openList": true
+    "marks": null
    }
   ],
   "notes": "The scheme prints '(10 marks, 4 + 3 + 3)' for this part."
@@ -74395,15 +74319,13 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "V = 12 - 1.95 = 10.05 V",
-    "marks": null,
-    "openList": true
+    "marks": null
    },
    {
     "id": "r-2",
     "kind": "point",
     "verbatim": "I = 15 mA = 0.015 A",
-    "marks": null,
-    "openList": true
+    "marks": null
    },
    {
     "id": "r-3",
@@ -74788,8 +74710,7 @@
     "id": "r-2",
     "kind": "point",
     "verbatim": "1/6 x 630 = 105 RPM",
-    "marks": null,
-    "openList": true
+    "marks": null
    }
   ],
   "notes": "The scheme prints '(10 marks, 4 + 4 + 2)' for this part."
@@ -75582,22 +75503,19 @@
     "id": "r-2",
     "kind": "point",
     "verbatim": "I=12/(4000 + 2000) = .002A",
-    "marks": null,
-    "openList": true
+    "marks": null
    },
    {
     "id": "r-3",
     "kind": "point",
     "verbatim": "Meter V: V = I x R1",
-    "marks": null,
-    "openList": true
+    "marks": null
    },
    {
     "id": "r-4",
     "kind": "point",
     "verbatim": "V= .002 x 4000 = 8V",
-    "marks": null,
-    "openList": true
+    "marks": null
    }
   ],
   "notes": "The scheme prints '(14 marks, 6 + 8)' for this part."
@@ -76925,15 +76843,13 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "V = I x R, 9 = I x 100",
-    "marks": null,
-    "openList": true
+    "marks": null
    },
    {
     "id": "r-2",
     "kind": "point",
     "verbatim": "I = 9/100 = 0.09A (90mA)",
-    "marks": null,
-    "openList": true
+    "marks": null
    }
   ],
   "notes": "The scheme prints '(4+4 marks)' for this part."
@@ -77517,8 +77433,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "P = 48 x 10 = 480 W",
-    "marks": 2,
-    "openList": true
+    "marks": 2
    }
   ],
   "notes": "The scheme prints '(6 Marks, 4+2)' for this part."
@@ -78228,8 +78143,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "Direct current.",
-    "marks": 6,
-    "openList": true
+    "marks": 6
    }
   ],
   "notes": "The scheme prints '(20 Marks, 6+8+6)' for this part."
@@ -79391,15 +79305,13 @@
     "id": "r-2",
     "kind": "point",
     "verbatim": "R total = 10 + 40 + 10 = 60 Ω",
-    "marks": null,
-    "openList": true
+    "marks": null
    },
    {
     "id": "r-3",
     "kind": "point",
     "verbatim": "I = V/R = 12/60 = 0.2 amp",
-    "marks": null,
-    "openList": true
+    "marks": null
    },
    {
     "id": "r-4",
@@ -79721,29 +79633,25 @@
     "id": "r-2",
     "kind": "point",
     "verbatim": "250 x 50 = Effort x 250",
-    "marks": null,
-    "openList": true
+    "marks": null
    },
    {
     "id": "r-3",
     "kind": "point",
     "verbatim": "12500 = Effort x 250",
-    "marks": null,
-    "openList": true
+    "marks": null
    },
    {
     "id": "r-4",
     "kind": "point",
     "verbatim": "Effort = 12500/250",
-    "marks": null,
-    "openList": true
+    "marks": null
    },
    {
     "id": "r-5",
     "kind": "point",
     "verbatim": "Effort = 50 N",
-    "marks": null,
-    "openList": true
+    "marks": null
    }
   ],
   "notes": "The scheme prints '(6 marks, 4 + 2)' for this part."
@@ -80584,8 +80492,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "700MW = 700,000 kWh",
-    "marks": null,
-    "openList": true
+    "marks": null
    },
    {
     "id": "r-2",
@@ -81188,8 +81095,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "3000/150 = 20 hours.",
-    "marks": 4,
-    "openList": true
+    "marks": 4
    }
   ],
   "notes": "The scheme prints '(16 marks, 4 + 8 + 4)' for this part."
@@ -81887,8 +81793,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "Defective units: = 10",
-    "marks": null,
-    "openList": true
+    "marks": null
    },
    {
     "id": "r-2",
@@ -82734,22 +82639,19 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "40 x 1 = F x 4",
-    "marks": null,
-    "openList": true
+    "marks": null
    },
    {
     "id": "r-2",
     "kind": "point",
     "verbatim": "F = 40/4",
-    "marks": null,
-    "openList": true
+    "marks": null
    },
    {
     "id": "r-3",
     "kind": "point",
     "verbatim": "F = 10N",
-    "marks": null,
-    "openList": true
+    "marks": null
    }
   ],
   "notes": "The scheme prints '(4+4 marks)' for this part."
@@ -83246,8 +83148,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "Universal Serial Bus.",
-    "marks": 2,
-    "openList": true
+    "marks": 2
    }
   ],
   "notes": "The scheme prints '(6 Marks, 2+4)' for this part."
@@ -83306,8 +83207,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "Megapixel.",
-    "marks": 2,
-    "openList": true
+    "marks": 2
    }
   ],
   "notes": "The scheme prints '(6 Marks, 2+4)' for this part."
@@ -83426,8 +83326,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "Megawatt.",
-    "marks": 2,
-    "openList": true
+    "marks": 2
    }
   ],
   "notes": "The scheme prints '(8 Marks, 2+4+2)' for this part."
@@ -83486,8 +83385,7 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "12 x 365 = 4380 x 0.4 = €1752",
-    "marks": 2,
-    "openList": true
+    "marks": 2
    }
   ],
   "notes": "The scheme prints '(8 Marks, 2+4+2)' for this part."
@@ -84114,15 +84012,13 @@
     "id": "r-1",
     "kind": "point",
     "verbatim": "(Note: P = V×I) 3 = 9 × I",
-    "marks": null,
-    "openList": true
+    "marks": null
    },
    {
     "id": "r-2",
     "kind": "point",
     "verbatim": "I = 3/9 = 0.3333A",
-    "marks": null,
-    "openList": true
+    "marks": null
    }
   ],
   "notes": "The scheme prints '(10 marks, 4+6)' for this part."

@@ -28,6 +28,46 @@ const get = (id: string) => {
 };
 
 describe('Agricultural Science reviewed additions (full audit still in progress)', () => {
+  it('counts both sides of a comparison but never a fourth pair or a third named topic', () => {
+    const score = (id: string, picks: number[]) => marksClaimed(get('agsci-' + id), {}, { 'r-1': picks });
+    expect(score('2011-hl-q8c', [0, 2, 4, 6])).toBe(12);
+    expect(score('2023-hl-q7b', [0, 2, 4, 6])).toBe(6);
+    expect(score('2023-hl-q7b', [0, 1, 2, 3])).toBe(10);
+    expect(score('2023-hl-q13ai', [0, 2, 4, 6])).toBe(10);
+    expect(score('2023-hl-q13ai', [0, 1, 4, 5])).toBe(14);
+    expect(score('2026-hl-q2ai', [0, 2, 4, 6])).toBe(6);
+    expect(score('2026-hl-q2ai', [2, 3, 10, 11])).toBe(8);
+    expect(get('agsci-2023-hl-q7b').rows[0].group?.options.filter((_, i) => i % 2 === 0).slice(1, 4))
+      .toEqual(['ASSAP (water) assessment', 'Increasing EBI of the herd', 'Improving soil health']);
+  });
+
+  it('applies each field cap before the scheme’s ordered prices, including every crop variant', () => {
+    const score = (id: string, picks: number[]) => marksClaimed(get('agsci-' + id), {}, { 'r-1': picks });
+    expect(score('2026-hl-q13bi', [1, 2])).toBe(3);
+    expect(score('2026-hl-q13bi', [0, 2])).toBe(4);
+    expect(score('2026-hl-q14bii', [1, 2])).toBe(4);
+    expect(score('2026-hl-q14bii', [1, 0])).toBe(5);
+    expect(score('2026-hl-q16ai', [0, 1, 2, 3])).toBe(9);
+    expect(score('2026-hl-q16ai', [0, 1, 3, 4])).toBe(10);
+    expect(score('2026-ol-q16biii', [0, 2])).toBe(2);
+    expect(score('2026-ol-q16biii', [5, 6])).toBe(2);
+    expect(score('2026-ol-q16biii', [0, 5])).toBe(8);
+    const crop = get('agsci-2025-ol-q14a-ii');
+    for (const { id, rows } of crop.answerVariants!) {
+      const firstRain = id === 'kale' ? 3 : 2;
+      expect(marksClaimed({ ...crop, rows }, {}, { 'r-2': [0, firstRain - 1] })).toBe(3);
+      expect(marksClaimed({ ...crop, rows }, {}, { 'r-2': [0, firstRain] })).toBe(5);
+    }
+    for (const { rows } of get('agsci-2025-ol-q17d').answerVariants!) {
+      expect(rows.map(r => r.contextNote).join(' ')).not.toContain('Named breed must be linked to the choice');
+      expect(rows.filter(r => r.contextNote?.includes('other valid example'))).toHaveLength(2);
+    }
+    expect(get('agsci-2014-hl-q2aiii').rows[0]).toMatchObject({ kind: 'criterion', permittedMarks: [0, 2, 4] });
+    expect(score('2024-ol-q9aii', [0, 0])).toBe(2);
+    expect(score('2024-ol-q9aii', [0, 1])).toBe(4);
+    expect(score('2024-ol-q9aii', [-1, -2])).toBe(4);
+  });
+
   it('matches the independent source census exactly, including option addresses, routes and published marks', () => {
     for (const paper of census.papers) {
       const actual = paper.lang === 'iv'
@@ -174,7 +214,7 @@ describe('Agricultural Science reviewed additions (full audit still in progress)
     expect(get('agsci-2011-hl-q7bi').rows[0].verbatim).toBe('12/16');
     expect(get('agsci-2011-hl-q7bii').rows[0].verbatim).toBe('4/16');
     expect(get('agsci-2011-hl-q7biii').rows[0].verbatim).toBe('3/16');
-    // Any three of four comparison pairs: one card, eight member answers, the best six at 4.
+    // Any three of four comparison pairs: one card, up to three pairs with two members at 4 each.
     expect(legacy.filter(card => card.questionRef.startsWith('2011 HL Q8(c)'))).toHaveLength(1);
     const pairs = get('agsci-2011-hl-q8c');
     expect(pairs.totalMarks).toBe(24);

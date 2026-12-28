@@ -36,6 +36,20 @@ describe('a row priced in named components', () => {
     expect(presentation.parts!.map(part => [part.verbatim, part.marks, part.permittedMarks])).toEqual([['Scale', 4, [0, 2, 3, 4]], ['Drafting', 4, [0, 2, 3, 4]]]);
   });
 
+  test('keeps printed joint grades on the pair, including the complete question', () => {
+    for (const id of ['cons-2026-hl-q1-a', 'cons-2026-hl-q1-complete']) {
+      const row = byId(id).rows.find(r => r.id.endsWith('presentation'))!;
+      expect(row.parts).toBeUndefined();
+      expect(row.permittedMarks).toEqual([0, 4, 6, 8]);
+    }
+  });
+
+  test('does not insert partial steps between the 2015 point and discussion awards', () => {
+    const row = byId('cons-2015-hl-q10-alt-discussion').rows[0];
+    expect(row.permittedMarks).toEqual([0, 3, 5, 8]);
+    expect(row.parts!.map(p => p.permittedMarks)).toEqual([[0, 3], [0, 5]]);
+  });
+
   test('refuses parts that do not add up, repeat an id or step outside their marks', () => {
     const base: MarkRow = { id: 'r', kind: 'criterion', verbatim: 'Item (2 for point, 4 for discussion)', marks: 6, permittedMarks: [0, 1, 2, 3, 4, 5, 6] };
     const part = (id: string, marks: number, steps = Array.from({ length: marks + 1 }, (_, i) => i)) => ({ id, verbatim: id, marks, permittedMarks: steps });

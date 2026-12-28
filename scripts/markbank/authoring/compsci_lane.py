@@ -225,16 +225,17 @@ def crit(text, marks, steps, note=None, head=None, route=None, parts=None):
             'note': note, 'head': head, 'route': route, 'parts': parts}
 
 
-def anyn(options, claim, each, head, note=None, open_list=False, steps=None, route=None,
+def anyn(options, claim, each, head, note=None, open_list=None, steps=None, route=None,
          instruction=None):
     """A bounded choice: any `claim` of the scheme's `options`, `each` marks
     apiece (or `steps`, a descending ladder the scheme prints).
 
     `instruction` is a line the scheme prints among its answers that is not an
     answer -- "Accept any relevant analogue input" -- lifted into the note,
-    never offered as an option (coordinator, 5 Nov). The list is then open."""
+    never offered as an option. A finite list can set open_list=False when
+    the instruction gives equivalent spellings for its existing answers."""
     return {'kind': 'anyN', 'options': options, 'claim': claim, 'each': each,
-            'head': head, 'note': note, 'open': open_list or instruction is not None,
+            'head': head, 'note': note, 'open': instruction is not None if open_list is None else open_list,
             'steps': steps, 'route': route, 'instruction': instruction}
 
 

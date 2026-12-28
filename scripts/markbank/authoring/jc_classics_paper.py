@@ -85,6 +85,13 @@ def lines(year, level=LEVEL):
                     if y > FOOTER_Y:
                         continue
                     text = fold(''.join(s['text'] for s in line['spans']))
+                    # 2025 Q7(c), p17. The opening words of the two answer boxes are drawn as
+                    # outlines. Restore only the missing prefix on each verified printed line.
+                    if year == 2025 and pno == 17:
+                        if round(y) == 432 and text == 'building, structure or public space 1:':
+                            text = 'Name of ' + text
+                        elif round(y) == 597 and text == 'of building, structure or public space 2:':
+                            text = 'Name ' + text
                     bold = bool(spans[0]['flags'] & 16 or 'Bold' in spans[0]['font'])
                     out.append((pno, round(x), round(y), bold, text))
     out.sort(key=lambda t: (t[0], t[2], t[1]))

@@ -13,7 +13,9 @@ import { CARDS as HIGHER } from '../components/MarkBank/cards/irish/higher';
 import { CARDS as ORDINARY } from '../components/MarkBank/cards/irish/ordinary';
 import { parseIrishAnswers } from '../components/MarkBank/cards/irish/answers';
 import SessionScreen, { irishMarks } from '../components/MarkBank/SessionScreen';
-import { irishRowScoreId } from '../components/MarkBank/irishScoring';
+import IrishAllocationPanel from '../components/MarkBank/IrishAllocationPanel';
+import { printedAwards } from '../components/MarkBank/cards/irish/printedAwards';
+import { irishPartMarks, irishRowClaimed, irishRowScoreId } from '../components/MarkBank/irishScoring';
 import type { IrishAllocation, SecRubricCard } from '../types/markBank';
 
 vi.mock('../components/PaperTrail/vaultDocs', () => ({ vaultPdf: vi.fn(() => new Promise(() => {})) }));
@@ -137,5 +139,104 @@ describe('Irish rows score', () => {
     fireEvent.click(screen.getByRole('button', { name: 'Got it' }));
     expect(onGrade).toHaveBeenCalledWith(expect.objectContaining({ cardId: first.id, marksClaimed: 2, marksAvailable: 8 }));
     expect(onGrade).toHaveBeenCalledWith(expect.objectContaining({ cardId: second.id, marksClaimed: 2, marksAvailable: 6 }));
+  });
+});
+
+describe('Irish printed awards in the single and combined cards', () => {
+  const cases = Object.entries(printedAwards).flatMap(([cardId, reviews]) => {
+    const { rubric } = byId(cardId);
+    if (rubric.system !== 'irish') throw new Error(cardId);
+    return Object.entries(reviews).map(([id, action]) => {
+      const criterion = rubric.criteria.find(candidate => candidate.id === id)!;
+      const allocation = criterion.allocation!;
+      const part = allocation.parts[0];
+      const key = (i: number) => irishRowScoreId(id, part.id, part.rows[i].id);
+      const scores = (...indices: number[]) =>
+        Object.fromEntries(indices.map(i => [key(i), part.rows[i].steps ? part.rows[i].marks : 1]));
+      const value = (...indices: number[]) => irishPartMarks(id, part, scores(...indices));
+      return { id, action, criterion, allocation, part, key, scores, value };
+    });
+  });
+  const forAction = (action: string) => cases.filter(c => c.action === action);
+
+  it('keeps printed zero examples visible and out of the claims, even in saved scores', () => {
+    expect(Object.keys(printedAwards)).toHaveLength(178);
+    expect(cases).toHaveLength(209);
+    let rejected = 0;
+    for (const { id, part, scores, value } of forAction('reference')) {
+      for (const [i, row] of part.rows.entries()) {
+        if (row.marks) continue;
+        rejected++;
+        expect(row.award).toBe('none');
+        expect(irishRowClaimed(id, part, row.id, scores(i))).toBe(false);
+        expect(value(i)).toBe(0);
+      }
+    }
+    expect(rejected).toBe(131);
+    const { id, allocation, part, scores } = forAction('reference')[0];
+    const { container } = render(<IrishAllocationPanel criterionId={id} allocation={allocation} scores={scores()} onScore={vi.fn()} />);
+    const examples = container.querySelectorAll('.mb-irish-no-credit');
+    expect(examples).toHaveLength(part.rows.filter(r => !r.marks).length);
+    expect(examples[0].textContent).toContain('0m');
+    expect(examples[0].querySelector('button')).toBeNull();
+  });
+
+  it('gives a complete answer its printed price without a second tick', () => {
+    expect(forAction('bundle')).toHaveLength(60);
+    for (const { part, value } of forAction('bundle')) {
+      const full = part.rows.findIndex(row => row.marks === part.tariff);
+      expect(full).toBeGreaterThanOrEqual(0);
+      expect(value(full)).toBe(part.tariff);
+      expect(value(...part.rows.map((_, i) => i))).toBe(part.tariff);
+    }
+    const { id, allocation, part, scores } = forAction('bundle').find(c => c.part.ladder)!;
+    const full = part.rows.findIndex(r => r.award === 'whole');
+    const single = part.rows.findIndex(r => !r.award);
+    const panel = (i: number) => <IrishAllocationPanel criterionId={id} allocation={allocation} scores={scores(i)} onScore={vi.fn()} />;
+    const { container, rerender } = render(panel(full));
+    const claims = () => container.querySelectorAll<HTMLButtonElement>('button.mb-claim-row');
+    expect(claims()[single].disabled).toBe(true);
+    expect(claims()[full].disabled).toBe(false);
+    rerender(panel(single));
+    expect(claims()[full].disabled).toBe(true);
+  });
+
+  it('lets each graded component take its own printed steps', () => {
+    const scales = cases.filter(c => c.action.startsWith('scale-'));
+    expect(scales).toHaveLength(30);
+    for (const { id, action, part, key } of scales) {
+      const i = part.rows.findIndex(r => r.id === action.slice(6));
+      const row = part.rows[i];
+      expect(row.steps).toEqual(Array.from({ length: row.marks + 1 }, (_, m) => m));
+      for (const m of row.steps!) expect(irishPartMarks(id, part, { [key(i)]: m })).toBe(m);
+    }
+  });
+
+  it('keeps short answers distinct from a second fact and honours the first correct item', () => {
+    const prices: Record<string, number[]> = {
+      definition: [2, 1], debs: [2, 2, 2, 3], incomplete: [2, 2, 2, 1],
+      upbringing: [2, 2, 2, 2, 1, 1, 2, 2], fashion: [3, 3, 3],
+      powers: [5, 3, 3, 3, 3], festivals: [5, 3], counties: [5, 3],
+      kennedy: [5, 3, 3], meeting: [5, 3, 3, 2], term: [3, 2],
+    };
+    for (const [action, expected] of Object.entries(prices)) {
+      expect(forAction(action)).toHaveLength(action === 'term' ? 1 : 2);
+      for (const { part, value, criterion } of forAction(action)) {
+        expect(part.rows.map((_, i) => value(i))).toEqual(expected);
+        expect(criterion.permittedMarks).toEqual(expect.arrayContaining(expected));
+        expect(value(...part.rows.map((_, i) => i))).toBe(part.tariff);
+      }
+    }
+    for (const { value } of forAction('upbringing')) {
+      expect(value(4, 5)).toBe(1);
+      expect(value(2, 4)).toBe(2);
+      expect(value(0, 4)).toBe(3);
+    }
+    for (const { value } of forAction('meeting')) {
+      expect(value(2, 3)).toBe(3);
+      expect(value(1, 3)).toBe(5);
+    }
+    for (const { criterion } of forAction('twoSingles')) expect(criterion.permittedMarks).toContain(1);
+    for (const { criterion } of forAction('history')) expect(criterion.permittedMarks).toEqual(expect.arrayContaining([12, 13]));
   });
 });

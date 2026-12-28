@@ -8,6 +8,7 @@
 import { describe, expect, test, vi } from 'vitest';
 import { fireEvent, render, screen } from '@testing-library/react';
 
+import { CARDS as CS } from '../components/MarkBank/cards/computer-science/ordinary';
 import SessionScreen from '@/components/MarkBank/SessionScreen';
 import type { MarkRow, SecQuestionCard } from '@/types/markBank';
 
@@ -40,6 +41,18 @@ const renderSession = (c: SecQuestionCard) => render(
 const reveal = () => fireEvent.click(screen.getByRole('button', { name: /Reveal the marking scheme/i }));
 
 describe('the any-N heading on screen', () => {
+  test('the complete four-row OR truth table offers no extra answers', () => {
+    const table = CS.find(c => c.id === 'cs-2023-ol-q10')!;
+    expect(table.kind).toBe('question');
+    if (table.kind !== 'question') return;
+    renderSession(table);
+    reveal();
+    for (const line of ['0 0 0', '0 1 1', '1 0 1', '1 1 1']) {
+      expect(screen.getByText(line)).toBeInTheDocument();
+    }
+    expect(screen.queryByText(/Other valid answer/)).not.toBeInTheDocument();
+  });
+
   test('a one-mark menu says "1 mark each"', () => {
     renderSession(card({
       totalMarks: 2,

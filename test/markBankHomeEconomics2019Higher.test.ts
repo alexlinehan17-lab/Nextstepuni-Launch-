@@ -101,7 +101,7 @@ describe('2019 Higher Home Economics: independently swept original sources', () 
     expect(get('sc-q1aii').rows.map(r => r.marks)).toEqual([6, 6, 6]);
     expect(get('sc-q1bii').taskGroups?.map(g => g.marks)).toEqual([7, 7]);
     expect(get('sc-q1bii').rows.map(r => r.marks)).toEqual([1, 2, 4, 1, 2, 4]);
-    for (const token of ['Water-based paint', 'Embossed wall paper', 'Flock', 'Mosaic', 'Stone']) expect(get('sc-q1bii').rows[0].contextNote).toContain(token);
+    for (const token of ['Water-based paint', 'Embossed wall paper', 'Flock', 'Mosaic', 'Stone']) expect(get('sc-q1bii').rows[0].printedAnswer).toContain(token);
     expect(get('sc-q1ci').rows.map(r => r.marks)).toEqual([6, 6]);
     expect(get('sc-q2aii').rows.map(r => r.permittedMarks)).toEqual([[0, 2, 4], [0, 2, 4, 6]]);
     expect(get('sc-q2aii').rows[1].contextNote).toContain('Accept description on labelled sketch');
