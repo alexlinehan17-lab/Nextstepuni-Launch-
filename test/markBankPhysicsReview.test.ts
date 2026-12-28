@@ -450,7 +450,16 @@ describe('Physics — reviewed sittings', () => {
       verbatim: 'mass of empty calorimeter / mass of calorimeter and water // mass of water / mass of calorimeter with water and ice // mass of (dried) ice / initial temperature of water / final temperature of water (and melted ice) // temperature difference',
       contextNote: expect.stringContaining('Any three measurement lines; 6+3+3.'),
     }]);
-    expect(card('q3-i').rows).toHaveLength(5);
+    // Page 6. Each apparatus route is scored as a whole so the one-mark label deduction applies once.
+    expect(card('q3-i').rows.map(r => r.route)).toEqual(['tuning-fork', 'signal-generator']);
+    for (const row of card('q3-i').rows) {
+      expect(row).toMatchObject({
+        kind: 'criterion', marks: 9, permittedMarks: [0, 2, 3, 5, 6, 8, 9], verbatim: 'sonometer and string',
+        contextNote: expect.stringContaining('Deduct one mark for no labels.'),
+      });
+    }
+    expect(card('q3-i').rows[0].contextNote).toContain('tuning fork(s) (3)');
+    expect(card('q3-i').rows[1].contextNote).toContain('signal generator (3)');
     expect(card('q3-i').totalMarks).toBe(9);
     expect(card('q3-v').questionFigure?.candId).toBe('physics-2014-ol-q3-graph-question');
     expect(card('q3-v').rows[0].verbatim).toContain('1.25 1.41 1.56 1.67 1.89 2.33');
