@@ -4,7 +4,7 @@
  * Native Mark Bank renders and scores every selected question.
  */
 
-import { SUBJECTS, deckSize, levelsFor, loadCards, type Level } from '../../MarkBank/deck';
+import { SUBJECTS, deckSize, levelsFor, loadCards, markBankSubjectsForCycle, type Level } from '../../MarkBank/deck';
 import { cardsForCurriculumNode } from '../../MarkBank/curriculumMenu';
 import { resolveSessionQueue } from '../../MarkBank/sessionPlanning';
 import { readLocal } from '../../MarkBank/store';
@@ -46,9 +46,13 @@ export function resolveQuizDeck(
   canonicalSubjectId: string | undefined,
   profileSubjects?: readonly ProfileSubjectLike[],
 ): QuizDeck | null {
-  const canonical = (canonicalSubjectId && resolveSubjectId(canonicalSubjectId)) || resolveSubjectId(subjectName);
+  // Use an explicit course ID first. Some profile names omit the programme
+  // suffix. Only try that suffix if the plain name has no established match.
+  const canonical = (canonicalSubjectId && resolveSubjectId(canonicalSubjectId))
+    || resolveSubjectId(subjectName) || resolveSubjectId(`${subjectName} (LCA)`);
   if (!canonical) return null;
-  const subject = SUBJECTS.find(item => resolveSubjectId(item.id) === canonical);
+  const subjects = canonical.startsWith('lca-') ? markBankSubjectsForCycle('lca') : SUBJECTS;
+  const subject = subjects.find(item => resolveSubjectId(item.id) === canonical);
   if (!subject) return null;
   const profile = profileSubjects?.find(item => sameStudySubject(item.subjectName, subjectName));
   const levels = levelsFor(subject.id);

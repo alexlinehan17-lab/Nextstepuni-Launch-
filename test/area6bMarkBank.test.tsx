@@ -233,3 +233,27 @@ it('opens an uncarded Applied topic in the Atlas without offering an empty pract
   expect(mixed.searchParams.get('topic')).toBe('lca-french-m2u1');
   expect(mixed.searchParams.get('section')).toBe('written');
 }, 15000);
+
+it('keeps earlier Applied papers reachable alongside the first practice cards', async () => {
+  const subjectId = 'lca-hair-and-beauty';
+  const open = vi.fn();
+  const [cards] = await Promise.all([loadCards(subjectId, 'common'), loadAtlasModel(subjectId)]);
+  const start = vi.fn();
+  render(<OpenInPlaceContext.Provider value={open}>
+    <MarkBankLibrary subjectId={subjectId} level="common" subjects={markBankSubjectsForCycle('lca')}
+      cards={cards} state={{ v: 1, cards: {}, updatedAt: 0 }} now={() => NOW}
+      chooseSubject={vi.fn()} chooseLevel={vi.fn()} canSelectSubject={() => true} onStart={start}
+      busy={false} ready loading={false} error={false} onRetry={vi.fn()} online />
+  </OpenInPlaceContext.Provider>);
+  expect(screen.getByText(/Leaving Certificate Applied · Hair and Beauty/)).toBeInTheDocument();
+  expect(screen.queryByText(/Your cohort map is being verified/)).not.toBeInTheDocument();
+  fireEvent.click(screen.getByRole('button', { name: /Browse past papers/ }));
+  const row = await screen.findByRole('button', { name: /Haircare.*questions/ }, { timeout: 10000 });
+  fireEvent.click(row);
+  const target = new URL(open.mock.calls[0][0]);
+  expect(target.searchParams.get('subject')).toBe(subjectId);
+  expect(target.searchParams.get('topic')).toBe('lca-hair-and-beauty-1-0');
+  fireEvent.click(screen.getByRole('button', { name: 'Back to practice' }));
+  expect(screen.getByRole('button', { name: /Browse past papers/ })).toBeVisible();
+  expect(start).not.toHaveBeenCalled();
+}, 20000);

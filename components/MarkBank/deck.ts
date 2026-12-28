@@ -1825,11 +1825,12 @@ export interface MarkBankSubject {
 
 // The common-level LCA papers and the separately enrolled established
 // courses have different questions, even when both are called French.
+const appliedCourses: readonly MarkBankSubject[] = CURRICULUM.filter(s => s.id.startsWith('lca-')).map(s => ({
+  id: s.id, title: s.name.replace(/ \(LCA\)$/, ''), spec: 'Leaving Certificate Applied',
+  strands: legacyCatalogueStrands(s.id),
+}));
 const appliedSubjects: readonly MarkBankSubject[] = [
-  ...CURRICULUM.filter(s => s.id.startsWith('lca-')).map(s => ({
-    id: s.id, title: s.name.replace(/ \(LCA\)$/, ''), spec: 'Leaving Certificate Applied',
-    strands: legacyCatalogueStrands(s.id),
-  })),
+  ...appliedCourses,
   ...LCA_SUBJECTS.flatMap(course => {
     const established = SUBJECTS.find(s => s.title === course.establishedSubject);
     return established ? [{ ...established, title: course.name }] : [];
@@ -1860,7 +1861,7 @@ export const strandsFor = (subjectId: string) =>
   ?? JUNIOR_SUBJECTS.find(s => s.id === subjectId)?.strands
   ?? appliedSubjects.find(s => s.id === subjectId)?.strands ?? STRANDS;
 
-export const ALL_TOPICS: TopicRef[] = [...SUBJECTS, ...JUNIOR_SUBJECTS].flatMap(s => s.strands).flatMap(s => s.topics);
+export const ALL_TOPICS: TopicRef[] = [...SUBJECTS, ...JUNIOR_SUBJECTS, ...appliedCourses].flatMap(s => s.strands).flatMap(s => s.topics);
 export const topicById = (id: string) => ALL_TOPICS.find(t => t.id === id);
 
 /**
@@ -2058,6 +2059,7 @@ export const HAND_BUILT: SecCard[] = [
  * resolve or drags every deck into one chunk, which is the thing this avoids.
  */
 const DECKS: Record<string, Partial<Record<Level, () => Promise<{ CARDS: SecCard[] }>>>> = {
+  'lca-hair-and-beauty': { common: () => import('./cards/lca-hair-and-beauty/common') },
   dcg: {
     higher: () => import('./cards/dcg/higher'),
     ordinary: () => import('./cards/dcg/ordinary'),
@@ -2328,7 +2330,8 @@ export const levelsFor = (subjectId: string): Level[] => {
  *  deck reads "Junior Cycle Mathematics Higher", whether released or not. */
 export const builtDecks = (): { subjectId: string; level: Level; label: string }[] =>
   [...SUBJECTS.map(s => ({ id: s.id, title: s.title as string })),
-    ...JUNIOR_SUBJECTS.map(s => ({ id: s.id, title: `Junior Cycle ${s.title}` }))].flatMap(s => LEVELS
+    ...JUNIOR_SUBJECTS.map(s => ({ id: s.id, title: `Junior Cycle ${s.title}` })),
+    ...appliedCourses.map(s => ({ id: s.id, title: `Leaving Certificate Applied ${s.title}` }))].flatMap(s => LEVELS
     .filter(l => deckSize(s.id, l) > 0)
     .map(l => ({ subjectId: s.id, level: l, label: `${s.title} ${LEVEL_LABEL[l]}` })));
 

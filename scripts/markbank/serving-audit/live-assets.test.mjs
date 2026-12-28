@@ -6,7 +6,7 @@ import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import test from 'node:test';
 import { discoverLiveChunks } from './live-assets.mjs';
-import { liveSubjects } from './live-subjects.mjs';
+import { groupsNotCaptured, liveSubjects } from './live-subjects.mjs';
 
 test('follows a prefetch import when tool chunks move out of the entry', async () => {
   const files = {
@@ -33,6 +33,20 @@ test('the live capture walks the Junior Cycle subjects as well as the Leaving Ce
   assert.throws(() => liveSubjects({ SUBJECTS: senior }), /Junior Cycle subject list not found/);
   const capture = readFileSync(fileURLToPath(new URL('./capture-live.mjs', import.meta.url)), 'utf8');
   assert.match(capture, /for \(const subject of liveSubjects\(deckModule\)\)/);
+});
+
+test('Applied decks are captured separately from the established courses also open to LCA students', () => {
+  const SUBJECTS = [{ id: 'japanese' }], JUNIOR_SUBJECTS = [{ id: 'jc-irish' }];
+  const subjects = liveSubjects({ SUBJECTS, JUNIOR_SUBJECTS, markBankSubjectsForCycle: cycle =>
+    cycle === 'lca' ? [...SUBJECTS, { id: 'lca-hair-and-beauty' }] : [] });
+  assert.deepEqual(subjects.map(s => s.id), ['japanese', 'jc-irish', 'lca-hair-and-beauty']);
+  const decks = subjects.map(({ id }) => ({ subjectId: id }));
+  assert.deepEqual(groupsNotCaptured(decks, decks.slice(0, 2)), ['Leaving Certificate Applied']);
+  // Only an explicitly captured paper-only course allows its first deck.
+  assert.deepEqual(groupsNotCaptured(decks, decks.slice(0, 2), [subjects[2]]), []);
+  assert.deepEqual(groupsNotCaptured(decks, decks.slice(0, 2), [{ id: 'lca-french' }]), ['Leaving Certificate Applied']);
+  assert.deepEqual(groupsNotCaptured(decks, decks.slice(1)), ['Leaving Cert']);
+  assert.deepEqual(groupsNotCaptured(decks, decks), []);
 });
 
 test('a comparison that read no live Junior Cycle deck does not pass', () => {

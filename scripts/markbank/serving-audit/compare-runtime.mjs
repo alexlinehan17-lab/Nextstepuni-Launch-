@@ -11,7 +11,7 @@ const results = source.decks.map(deck => {
     changed: [...current].filter(([id,c]) => served.has(id) && served.get(id).hash !== c.hash).map(([id]) => id),
     fallbackMenu: deck.fallbackMenu, missingFromMenu: deck.missingFromMenu, missingFromStudio: deck.missingFromStudio };
 });
-const notCaptured = groupsNotCaptured(source.decks, live.decks);
+const notCaptured = groupsNotCaptured(source.decks, live.decks, live.subjectsWithoutDecks);
 const report = { capturedAt:new Date().toISOString(), liveEntry:live.main, notCaptured, results,
   onlyLiveDecks:live.decks.filter(d=>!source.decks.some(s=>s.subjectId===d.subjectId&&s.level===d.level)).map(d=>`${d.subjectId}/${d.level}`) };
 await writeFile(process.argv[4], JSON.stringify(report,null,2)+'\n');

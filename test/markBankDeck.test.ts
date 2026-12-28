@@ -38,7 +38,7 @@ import { reviewedHomeEconomicsSourceMetadata } from '../scripts/markbank/homeEco
 // hashes remain mandatory in authoring; optional corpus tests verify those bytes.
 import { createHash } from 'node:crypto';
 
-import { STRANDS, CHEMISTRY_STRANDS, PHYSICS_STRANDS, ALL_TOPICS, SUBJECTS, BLOCKED_FIGURES, deckSize, loadCards } from '../components/MarkBank/deck';
+import { STRANDS, CHEMISTRY_STRANDS, PHYSICS_STRANDS, ALL_TOPICS, SUBJECTS, BLOCKED_FIGURES, builtDecks, deckSize, loadCards, loadAuthoredCards } from '../components/MarkBank/deck';
 import { CARDS as BIO_HIGHER } from '../components/MarkBank/cards/biology/higher';
 import { CARDS as BIO_ORDINARY } from '../components/MarkBank/cards/biology/ordinary';
 import { CARDS as CHEM_HIGHER } from '../components/MarkBank/cards/chemistry/higher';
@@ -142,6 +142,12 @@ import { JUNIOR_DECKS } from '../components/MarkBank/cards/juniorDecks';
 const JUNIOR_CARDS = (await Promise.all(Object.values(JUNIOR_DECKS)
   .flatMap(levels => Object.values(levels).flatMap(load => (load ? [load()] : []))))).flatMap(module => module.CARDS);
 
+// Include every registered Applied deck, even when it shares a
+// display name with an established course.
+const APPLIED_COURSE_CARDS = (await Promise.all(builtDecks()
+  .filter(deck => deck.subjectId.startsWith('lca-'))
+  .map(deck => loadAuthoredCards(deck.subjectId, deck.level)))).flat();
+
 /** Every deck at once. The app loads one at a time; the guards check them all,
  *  so a new subject inherits the whole net the day its first cards land.
  *
@@ -185,7 +191,7 @@ const SAMPLE_CARDS = [
   ...UKRAINIAN_HIGHER,
   ...DCG_HIGHER, ...DCG_ORDINARY,
   ...PE_HIGHER, ...PE_ORDINARY,
-  ...JUNIOR_CARDS,
+  ...JUNIOR_CARDS, ...APPLIED_COURSE_CARDS,
 ];
 import {
   isDiagramCard, isContentFreeRow, isPointCard, looksLikeSectionLabel, tariffReconciles,

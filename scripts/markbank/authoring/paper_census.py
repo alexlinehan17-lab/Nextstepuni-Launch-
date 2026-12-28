@@ -58,6 +58,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.dirname(
 # mode + how a component code maps to a display name. Subjects not listed use
 # 'merged' with no component split.
 SUBJECTS = {
+    'lca-hair-and-beauty': {'mode': 'merged'},  # individually reviewed common-level booklets
     'accounting': {'mode': 'accounting-reviewed'},
     # Biology's carded corpus starts at 2021, the first sitting carded in
     # 2026-08 and the scope of its committed coverage baseline. The papers
@@ -5106,6 +5107,9 @@ def census_subject(subject):
 
 
 def _census_subject(subject):
+    if subject == 'lca-hair-and-beauty':
+        from lca_census import census_hair_and_beauty
+        return census_hair_and_beauty(subject)
     if subject == 'accounting':
         import importlib.util
         spec = importlib.util.spec_from_file_location('accounting_coverage', os.path.join(ROOT, 'scripts', 'markbank', 'accounting', 'coverage.py'))

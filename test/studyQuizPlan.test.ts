@@ -10,7 +10,7 @@ import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { describe, expect, test } from 'vitest';
 import { QUIZ_SIZE, isQuizCard, planQuiz, quizPool, quizTopicLabel, resolveQuizDeck, loadQuiz, preferShortQuestions } from '@/components/study/quiz/studyQuizPlan';
-import { JUNIOR_SUBJECTS, SUBJECTS, builtDecks, loadCards } from '@/components/MarkBank/deck';
+import { JUNIOR_SUBJECTS, SUBJECTS, builtDecks, loadCards, markBankSubjectsForCycle } from '@/components/MarkBank/deck';
 import { studyQuizOpenForCycle } from '@/components/MarkBank/juniorRelease';
 import { isJuniorDeck } from '@/utils/markBankSubjectFamily.mjs';
 import { cardsForCurriculumNode } from '@/components/MarkBank/curriculumMenu';
@@ -120,12 +120,23 @@ describe('which deck', () => {
   });
 
   test('every built level remains available to a student studying that level', () => {
-    // Junior Cycle decks are built too, but the quiz reads the Leaving Certificate list only (next test).
+    // Senior students may study either the established or Applied course.
     for (const { subjectId, level } of builtDecks().filter(deck => !isJuniorDeck(deck.subjectId))) {
-      const subjectName = SUBJECTS.find(subject => subject.id === subjectId)!.title;
-      expect(resolveQuizDeck(subjectName, undefined, [{ subjectName, level }]), `${subjectName}/${level}`)
+      const applied = subjectId.startsWith('lca-');
+      const subjects = applied ? markBankSubjectsForCycle('lca') : SUBJECTS;
+      const subjectName = subjects.find(subject => subject.id === subjectId)!.title;
+      expect(resolveQuizDeck(subjectName, applied ? subjectId : undefined, [{ subjectName, level }]), `${subjectName}/${level}`)
         .toMatchObject({ subjectId, level, deckId: `${subjectId}-${level}` });
     }
+  });
+
+  test('recognises Applied names while keeping shared names on their own courses', () => {
+    for (const name of ['Hair and Beauty', 'Hair and Beauty (LCA)']) {
+      expect(resolveQuizDeck(name, undefined, [{subjectName: name, level: 'common'}]))
+        .toMatchObject({ subjectId: 'lca-hair-and-beauty', level: 'common' });
+    }
+    expect(resolveQuizDeck('French', undefined)?.subjectId).toBe('french');
+    expect(resolveQuizDeck('French', 'lca-french')?.subjectId).not.toBe('french');
   });
 
   test('a Junior Cycle deck never serves the quiz, and a junior student is not offered one', () => {
