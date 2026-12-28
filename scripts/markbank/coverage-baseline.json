@@ -843,19 +843,19 @@
     "refsHash": "08d5e39f5136dbc3"
   },
   "lca-hair-and-beauty": {
-    "cards": 172,
-    "contentHash": "630470c526a051b3",
+    "cards": 360,
+    "contentHash": "6715ade3b3cdaf91",
     "coveragePct": 100.0,
-    "covered": 160,
+    "covered": 316,
     "excluded": 0,
-    "leaves": 160,
+    "leaves": 316,
     "open": 0,
     "orphans": 0,
     "papers": {
-      "count": 4,
-      "hash": "b3303a4551ab0e33"
+      "count": 8,
+      "hash": "b2cc733509d0a1fb"
     },
-    "refsHash": "dfb0f6f5f2eaa7dd"
+    "refsHash": "0996f50702d6690c"
   },
   "lcvp": {
     "cards": 905,
