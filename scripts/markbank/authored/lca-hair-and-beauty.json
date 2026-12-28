@@ -14945,5 +14945,4090 @@
       "humanReviewedBy": "agent-verified",
       "humanReviewedAt": "2026-12-28"
     }
+  },
+  {
+    "id": "lca-hair-and-beauty-2022-cl-q1-a",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2022,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2022 CL Q1(a)",
+    "topicId": "lca-hair-and-beauty-0-0",
+    "conceptId": "lca-hair-and-beauty-salon-reception",
+    "questionText": "List four duties carried out by a salon receptionist.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "greeting clients; storing client’s belongings; offering refreshments; offering reading material; booking appointments; answering the telephone; answering clients’ questions about services; taking payments; issuing receipts; informing stylists or beauticians when clients have arrived; product sales; managing retail; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Duty 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Duty 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Duty 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Duty 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      4
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2022-cl-q1-b",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2022,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2022 CL Q1(b) — Advantages",
+    "topicId": "lca-hair-and-beauty-0-0",
+    "conceptId": "lca-hair-and-beauty-gift-cards-advantages",
+    "questionText": "State two advantages and two disadvantages of gift vouchers and gift cards.",
+    "practiceFocus": "Advantages",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Voucher and gift card",
+      "pages": [
+        2
+      ],
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0.146,
+            0.38729,
+            0.8948,
+            0.52684
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hair and Beauty 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "easy to gift; no need to spend time deciding what to buy; the receiver can choose themselves what they want to buy; attract new customers; can be used in a variety of stores; a person does not have to spend the full value of the gift voucher / gift card in one transaction; no expiry date; etc.",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      4
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2022-cl-q1-b-2",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2022,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2022 CL Q1(b) — Disadvantages",
+    "topicId": "lca-hair-and-beauty-0-0",
+    "conceptId": "lca-hair-and-beauty-gift-cards-disadvantages",
+    "questionText": "State two advantages and two disadvantages of gift vouchers and gift cards.",
+    "practiceFocus": "Disadvantages",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Voucher and gift card",
+      "pages": [
+        2
+      ],
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0.146,
+            0.38729,
+            0.8948,
+            0.52684
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hair and Beauty 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "could lose a gift voucher / gift card; person could forget they have them; goods and services have to be purchased in a specific shop; can seem like an impersonal gift; retailer may go out of business before the gift voucher / gift card is used; some gift voucher / gift cards can decrease in value over time; etc.",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      4
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2022-cl-q1-c",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2022,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2022 CL Q1(c)",
+    "topicId": "lca-hair-and-beauty-0-0",
+    "conceptId": "lca-hair-and-beauty-consumer-protection",
+    "questionText": "Discuss three ways the consumer is protected when purchasing and using gift vouchers and gift cards.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "under the Consumer Protection (Gift Vouchers) Act 2019 vouchers purchased from 2/12/2020 must have no expiry date or be valid for at least 5 years; a gift voucher / gift card cannot specify that it is spent in one transaction; fee cannot be charged to change the name on a gift voucher / gift card if a name has been registered; if the balance remaining on a gift voucher is more than €1, the balance must be reimburse in cash, another gift voucher / gift card or electronic transfer; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Way 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Way 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Way 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      5
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2022-cl-q1-d",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2022,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2022 CL Q1(d)",
+    "topicId": "lca-hair-and-beauty-0-0",
+    "conceptId": "lca-hair-and-beauty-payment-methods",
+    "questionText": "In addition to gift vouchers and gift cards, name three other forms of payment.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "cash; cheque; debit card; credit card; credit note; apple pay; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Method 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Method 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Method 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      5
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2022-cl-q1-e",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2022,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2022 CL Q1(e)",
+    "topicId": "lca-hair-and-beauty-0-0",
+    "conceptId": "lca-hair-and-beauty-payment-security",
+    "questionText": "Outline four ways a receptionist could safeguard the storage and security of payments made by clients.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "not leaving the reception area unattended; not leaving the till open; finishing the transaction before answering the phone; not keeping large amounts of cash in the till; use a counterfeit detector pen; having a system for accepting notes and giving change; having protocols in place for which staff members can take payments; ensuring security cameras are working; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Way 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Way 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Way 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Way 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      5
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2022-cl-q2-a",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2022,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2022 CL Q2(a)",
+    "topicId": "lca-hair-and-beauty-0-0",
+    "conceptId": "lca-hair-and-beauty-appointment-records",
+    "questionText": "List four items of information that are needed when recording an appointment for a client.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "clients name; address; contact telephone number; email address; service required; date; time; stylist requested; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Item 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Item 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Item 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Item 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      6
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2022-cl-q2-b",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2022,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2022 CL Q2(b)",
+    "topicId": "lca-hair-and-beauty-0-0",
+    "conceptId": "lca-hair-and-beauty-appointment-listening",
+    "questionText": "Discuss four reasons why it is important to listen carefully to a client while taking his / her appointment.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Taking an appointment",
+      "pages": [
+        4
+      ],
+      "regions": [
+        {
+          "p": 4,
+          "r": [
+            0.31098,
+            0.32922,
+            0.71268,
+            0.51876
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hair and Beauty 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "to show respect; to show you are interested in them; to listen to their needs; to ensure they get the correct service; to ensure that details such as date, time, contact details are correct; the client gets the stylist they want; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Reason 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Reason 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Reason 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Reason 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      6
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2022-cl-q2-c",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2022,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2022 CL Q2(c)",
+    "topicId": "lca-hair-and-beauty-0-0",
+    "conceptId": "lca-hair-and-beauty-booking-systems",
+    "questionText": "Name two different types of systems / methods a salon might use for taking appointments.",
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "computer package – scheduling software; iPad; on-line booking; appointment book; diary; phone call; text message; walk-in; etc.",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "System 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "System 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      7
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2022-cl-q2-d",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2022,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2022 CL Q2(d)",
+    "topicId": "lca-hair-and-beauty-0-0",
+    "conceptId": "lca-hair-and-beauty-confidentiality",
+    "questionText": "Outline three reasons why client information should be kept confidential.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "good practice; a salon is in a position of trust, clients trust them with their most important personal information; if data gets into the wrong hands a client is within their rights to make a claim against the salon; requirement under GDPR Regulation; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Reason 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Reason 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Reason 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      7
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2022-cl-q2-e",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2022,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2022 CL Q2(e)",
+    "topicId": "lca-hair-and-beauty-0-0",
+    "conceptId": "lca-hair-and-beauty-client-records",
+    "questionText": "Suggest two ways that client consultation records could be stored safely.",
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "in a file box; in a filing cabinet that is lockable; in a locked safe; laptop / computer / iPad; using password protected computer software; etc.",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Way 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Way 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      7
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2022-cl-q2-f",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2022,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2022 CL Q2(f)",
+    "topicId": "lca-hair-and-beauty-0-0",
+    "conceptId": "lca-hair-and-beauty-data-protection",
+    "questionText": "What is the purpose of General Data Protection Regulation (GDPR)? Give two points.",
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "to impose a uniform data security law on EU members; each member state no longer needs to write its own protection laws; aims to improve people’s privacy in relation to their personal data; gives greater control to people over their personal information and how it is used; greater transparency; compliance; punishment; etc.",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      7
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2022-cl-q3-a",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2022,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2022 CL Q3(a)",
+    "topicId": "lca-hair-and-beauty-1-0",
+    "conceptId": "lca-hair-and-beauty-shampoo-reasons",
+    "questionText": "Give three reasons for shampooing hair.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Shampoo service",
+      "pages": [
+        6
+      ],
+      "regions": [
+        {
+          "p": 6,
+          "r": [
+            0.30459,
+            0.20297,
+            0.67101,
+            0.38527
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hair and Beauty 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "hygiene; cleans the hair and scalp; removes odours from the hair; prevents hair from looking greasy; prevents hair from looking lifeless; gives a shine to hair, gives volume / thickness; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Reason 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Reason 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Reason 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      8
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2022-cl-q3-b",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2022,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2022 CL Q3(b)",
+    "topicId": "lca-hair-and-beauty-1-0",
+    "conceptId": "lca-hair-and-beauty-shampoo-selection",
+    "questionText": "Identify four factors to consider when selecting a shampoo product.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "brand; cost; value for money; size; reviews; past experience of the product; suitability for hair type; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Factor 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Factor 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Factor 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Factor 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      8
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2022-cl-q3-c",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2022,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2022 CL Q3(c)",
+    "topicId": "lca-hair-and-beauty-1-0",
+    "conceptId": "lca-hair-and-beauty-client-protection",
+    "questionText": "Suggest four ways to ensure that a client’s clothes are kept dry during shampoo service.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "use a towel to protect the neck area; use a gown; have chair at correct height; have back of chair at right angle; ensure basin is at the right angle; have basin at right height; pay attention to the direction of the spray head; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Way 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Way 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Way 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Way 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      9
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2022-cl-q3-d",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2022,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2022 CL Q3(d)",
+    "topicId": "lca-hair-and-beauty-1-0",
+    "conceptId": "lca-hair-and-beauty-rinsing-technique",
+    "questionText": "Describe three ways to ensure that shampoo / conditioning products are fully rinsed from hair.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "rinse hair thoroughly from the scalp to the ends; use the fingers to gently lift the hair to aid the rinsing process; move the spray head around the scalp; pay attention to nape of neck and behind the ears; check the hair for residue shampoo or conditioner; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Way 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Way 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Way 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      9
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2022-cl-q3-e",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2022,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2022 CL Q3(e)",
+    "topicId": "lca-hair-and-beauty-1-0",
+    "conceptId": "lca-hair-and-beauty-product-residue",
+    "questionText": "Discuss the effects that shampoo / conditioning products can have on hair and scalp if not rinsed out fully. Give three points.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "hair can look greasy; hair can feel sticky; hair can feel heavy; flat, limp hair; scalp can feel itchy; build up can result in dandruff like flakes; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Effect 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Effect 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Effect 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      9
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2022-cl-q4-a",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2022,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2022 CL Q4(a)",
+    "topicId": "lca-hair-and-beauty-1-0",
+    "conceptId": "lca-hair-and-beauty-barbering-popularity",
+    "questionText": "Give three reasons why men’s hairdressing and barbering have become popular.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Barber shop",
+      "pages": [
+        8
+      ],
+      "regions": [
+        {
+          "p": 8,
+          "r": [
+            0.314,
+            0.09976,
+            0.68546,
+            0.28587
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hair and Beauty 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "men are taking more interest in grooming; social media is influencing styles and fashion; men have become more image conscious; products and services on offer have increased; more barber shops are available; fashions are changing e.g. beards are in fashion and need to be groomed; relaxing experience; many barbers are offering classic barbering services plus other treatment ranges; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Reason 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Reason 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Reason 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      10
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2022-cl-q4-b",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2022,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2022 CL Q4(b)",
+    "topicId": "lca-hair-and-beauty-1-0",
+    "conceptId": "lca-hair-and-beauty-barber-services",
+    "questionText": "Name four services carried out in a barber shop.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "hair cutting; straight razor; hair colouring; conditioning treatments; waxing nose hair; facials; scalp massage; hot towel shave; wet shave; beard trimming; beard sculpturing; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Service 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Service 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Service 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Service 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      10
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2022-cl-q4-c",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2022,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2022 CL Q4(c)",
+    "topicId": "lca-hair-and-beauty-1-0",
+    "conceptId": "lca-hair-and-beauty-styling-products",
+    "questionText": "Identify four different types of hair products used for hair styling.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "hair gel; hair wax; pomade; clay; paste, cream; mousse, hair serum; hairspray; glitter; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Type 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Type 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Type 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Type 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      10
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2022-cl-q4-d",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2022,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2022 CL Q4(d) — 1. Name",
+    "topicId": "lca-hair-and-beauty-1-0",
+    "conceptId": "lca-hair-and-beauty-barber-tools-1-name",
+    "questionText": "Below are pictures of hairdressing / barbering equipment. Name each item of equipment and state its purpose / function.",
+    "practiceFocus": "1. Name",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Barbering equipment 1 and 2",
+      "pages": [
+        9
+      ],
+      "regions": [
+        {
+          "p": 9,
+          "r": [
+            0.15759,
+            0.1171,
+            0.42136,
+            0.50095
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hair and Beauty 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Hair cutting soft brush / duster brush",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "schemePages": [
+      11
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2022-cl-q4-d-2",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2022,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2022 CL Q4(d) — 1. Purpose / function",
+    "topicId": "lca-hair-and-beauty-1-0",
+    "conceptId": "lca-hair-and-beauty-barber-tools-1-purpose-function",
+    "questionText": "Below are pictures of hairdressing / barbering equipment. Name each item of equipment and state its purpose / function.",
+    "practiceFocus": "1. Purpose / function",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Barbering equipment 1 and 2",
+      "pages": [
+        9
+      ],
+      "regions": [
+        {
+          "p": 9,
+          "r": [
+            0.15759,
+            0.1171,
+            0.42136,
+            0.50095
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hair and Beauty 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "remove un-wanted hair from the neck, face; removes hair without irritation of the skin; removes hair from clothes; etc.",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "schemePages": [
+      11
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2022-cl-q4-d-3",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2022,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2022 CL Q4(d) — 2. Name",
+    "topicId": "lca-hair-and-beauty-1-0",
+    "conceptId": "lca-hair-and-beauty-barber-tools-2-name",
+    "questionText": "Below are pictures of hairdressing / barbering equipment. Name each item of equipment and state its purpose / function.",
+    "practiceFocus": "2. Name",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Barbering equipment 1 and 2",
+      "pages": [
+        9
+      ],
+      "regions": [
+        {
+          "p": 9,
+          "r": [
+            0.15759,
+            0.1171,
+            0.42136,
+            0.50095
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hair and Beauty 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Hair clippers / hair trimmer",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "schemePages": [
+      11
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2022-cl-q4-d-4",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2022,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2022 CL Q4(d) — 2. Purpose / function",
+    "topicId": "lca-hair-and-beauty-1-0",
+    "conceptId": "lca-hair-and-beauty-barber-tools-2-purpose-function",
+    "questionText": "Below are pictures of hairdressing / barbering equipment. Name each item of equipment and state its purpose / function.",
+    "practiceFocus": "2. Purpose / function",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Barbering equipment 1 and 2",
+      "pages": [
+        9
+      ],
+      "regions": [
+        {
+          "p": 9,
+          "r": [
+            0.15759,
+            0.1171,
+            0.42136,
+            0.50095
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hair and Beauty 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Dual function / single function; hair clippers used for bulk hair cutting on larger areas; used on head, long thick beards; does not cut extremely close to the skin; etc.\n\nHair trimmer designed for edging, outlining, dry shaving and light shaping on smaller areas such as the back of the neck, around ears, around sideburns; etc.",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "schemePages": [
+      11
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2022-cl-q4-e",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2022,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2022 CL Q4(e)",
+    "topicId": "lca-hair-and-beauty-1-0",
+    "conceptId": "lca-hair-and-beauty-grooming-trends",
+    "questionText": "Discuss current trends in hair styling and grooming. Give three points.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "beards; fade haircuts; buzz cuts; spikes; mullet; crimped hair; swept pixie; hot shaving services; use of aftercare products; use of different hair products; hair extensions; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Point 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      11
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2022-cl-q5-a",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2022,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2022 CL Q5(a)",
+    "topicId": "lca-hair-and-beauty-2-0",
+    "conceptId": "lca-hair-and-beauty-lip-care-importance",
+    "questionText": "State three reasons why lip care is important.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "the skin on lips is thin so it is easy for them to crack and chap; lips have fewer oil glands so have little protection of their own; lips chap easier in cold winter weather; cracked or chapped lips look unattractive; cracked or chapped lips can be painful; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Reason 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Reason 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Reason 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      12
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2022-cl-q5-b",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2022,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2022 CL Q5(b)",
+    "topicId": "lca-hair-and-beauty-2-0",
+    "conceptId": "lca-hair-and-beauty-lip-care-routine",
+    "questionText": "Suggest three ways to care for the lips.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "exfoliate the lips to remove dead layers of skin; to generate regrowth of new skin cells; apply lip balm regularly to hydrate and maintain moisture; avoid smoking, can cause darkened lips and wrinkles on and around the lips; use sunscreen to help to protect against the sun; drink plenty of water to keep lips moist and prevent cracking; use lip mask; use lip scrub; avoid licking or biting lips, can cause lips to dry out and crack; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Way 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Way 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Way 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      12
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2022-cl-q5-c",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2022,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2022 CL Q5(c)",
+    "topicId": "lca-hair-and-beauty-2-0",
+    "conceptId": "lca-hair-and-beauty-lip-colour-selection",
+    "questionText": "Discuss three factors to consider when choosing a make-up look that includes a strong red lip colour.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "red makes a strong statement; is it suitable for the occasion; does red lip colour work well with the outfit; identify which shade of red works best with skin tone; consider matt or gloss effect; lip skin needs to be in good condition to provide a smooth base for the lip colour; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Factor 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Factor 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Factor 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      12
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2022-cl-q5-d",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2022,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2022 CL Q5(d)",
+    "topicId": "lca-hair-and-beauty-2-0",
+    "conceptId": "lca-hair-and-beauty-lip-makeup",
+    "questionText": "Identify four items of equipment or products that would help to create the red lip look in the photograph below.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "The red lip look",
+      "pages": [
+        11
+      ],
+      "regions": [
+        {
+          "p": 11,
+          "r": [
+            0.25201,
+            0.11532,
+            0.74057,
+            0.32245
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hair and Beauty 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "lip primer; lip liner; red lipstick; lip gloss; lipstick brush; tissues for blotting lipstick; lip balm; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Item 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Item 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Item 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Item 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      13
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2022-cl-q5-e",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2022,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2022 CL Q5(e)",
+    "topicId": "lca-hair-and-beauty-2-0",
+    "conceptId": "lca-hair-and-beauty-smoking-effects",
+    "questionText": "Outline three effects of smoking on the lips and mouth.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "bad breath; risk of gum disease; risk of developing oral cancer; yellowing of teeth / stained teeth; build-up of plaque / tartar on teeth; wrinkles on upper lip; uneven pigmentation / darkening of the lips; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Effect 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Effect 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Effect 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      13
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2022-cl-q6-a",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2022,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2022 CL Q6(a)",
+    "topicId": "lca-hair-and-beauty-2-0",
+    "conceptId": "lca-hair-and-beauty-polish-selection",
+    "questionText": "Identify four factors to consider when purchasing nail polish / nail varnish.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "colour; suitability of colour for outfit; the time of the year; cost; value for money; brand; previous experience of product or brand; convenience of usage e.g. number of coats required; odour, some polishes / varnishes have a very strong smell; long wearing; gel based; polish effect e.g. shimmer, glitter, crème, opalescent, matte; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Factor 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Factor 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Factor 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Factor 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      14
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2022-cl-q6-b",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2022,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2022 CL Q6(b) — Nail polish / varnish staining",
+    "topicId": "lca-hair-and-beauty-2-0",
+    "conceptId": "lca-hair-and-beauty-varnish-nail-polish-varnish-staining",
+    "questionText": "The photographs below show problems that can arise with nail polish / nail varnish. Give advice on how each could be avoided.",
+    "practiceFocus": "Nail polish / varnish staining",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Problems with nail polish",
+      "pages": [
+        12
+      ],
+      "regions": [
+        {
+          "p": 12,
+          "r": [
+            0.14784,
+            0.33254,
+            0.40993,
+            0.75891
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hair and Beauty 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "avoid strong colour pigment nail polish / varnish e.g. dark blues and reds; use one or two coats of base coat to protect the nails; do not leave polish on for too long; etc.",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      14
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2022-cl-q6-b-2",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2022,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2022 CL Q6(b) — Chipped nail polish / varnish",
+    "topicId": "lca-hair-and-beauty-2-0",
+    "conceptId": "lca-hair-and-beauty-varnish-chipped-nail-polish-varnish",
+    "questionText": "The photographs below show problems that can arise with nail polish / nail varnish. Give advice on how each could be avoided.",
+    "practiceFocus": "Chipped nail polish / varnish",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Problems with nail polish",
+      "pages": [
+        12
+      ],
+      "regions": [
+        {
+          "p": 12,
+          "r": [
+            0.14784,
+            0.33254,
+            0.40993,
+            0.75891
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hair and Beauty 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "apply polish to nails when completely dry; apply a clear base coat; use a good quality varnish; allow varnish to dry between coats; apply 2-3 coats of varnish; use a top coat; protect nails by wearing gloves; do not pick at the nails; apply a layer of top coat every few days; etc.",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      14
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2022-cl-q6-c",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2022,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2022 CL Q6(c)",
+    "topicId": "lca-hair-and-beauty-2-0",
+    "conceptId": "lca-hair-and-beauty-nail-art-selection",
+    "questionText": "Select your favourite nail art design A, B, or C and give three reasons for your choice.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Nail art designs A, B and C",
+      "pages": [
+        13
+      ],
+      "regions": [
+        {
+          "p": 13,
+          "r": [
+            0.13608,
+            0.09501,
+            0.85011,
+            0.3076
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hair and Beauty 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "1. the colour of the palette / design; suitability for time of year; 2. suitable for the occasion; matches the colour of the outfit; 3. looks easy to create; design is in fashion; fun look; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Reason 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Reason 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Reason 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          }
+        ],
+        "contextNote": "Choose one of the three designs. The three reasons carry the marks."
+      }
+    ],
+    "schemePages": [
+      15
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2022-cl-q6-d",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2022,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2022 CL Q6(d)",
+    "topicId": "lca-hair-and-beauty-2-0",
+    "conceptId": "lca-hair-and-beauty-nail-art-occasions",
+    "questionText": "Indicate two occasions / events where you could wear the nail art design selected.",
+    "stem": "Select your favourite nail art design A, B, or C and give three reasons for your choice. Indicate in the box the nail art design selected, A, B, or C",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Nail art designs A, B and C",
+      "pages": [
+        13
+      ],
+      "regions": [
+        {
+          "p": 13,
+          "r": [
+            0.13608,
+            0.09501,
+            0.85011,
+            0.3076
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hair and Beauty 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "1 wedding; debs; birthday party; charity fund raiser; afternoon tea; 2 retirement party; theatre or musical event; sports event; etc.",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Occasion 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Occasion 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      15
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2022-cl-q6-e",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2022,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2022 CL Q6(e)",
+    "topicId": "lca-hair-and-beauty-2-0",
+    "conceptId": "lca-hair-and-beauty-nail-art-supplies",
+    "questionText": "List four materials / items of equipment needed to create the nail art design.",
+    "stem": "Select your favourite nail art design A, B, or C and give three reasons for your choice. Indicate in the box the nail art design selected, A, B, or C",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Nail art designs A, B and C",
+      "pages": [
+        13
+      ],
+      "regions": [
+        {
+          "p": 13,
+          "r": [
+            0.13608,
+            0.09501,
+            0.85011,
+            0.3076
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hair and Beauty 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "1. base coat; top coat; coloured varnish; 2. cuticle stick; small nail art brush; fine liner brush; 3. polish corrector pen; dotter tool; 4. cuticle oil; cotton wool; nail file; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Item 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Item 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Item 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Item 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      15
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2022-cl-q7-a",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2022,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2022 CL Q7(a)",
+    "topicId": "lca-hair-and-beauty-3-0",
+    "conceptId": "lca-hair-and-beauty-fresh-breath",
+    "questionText": "Give four reasons why fresh breath is important.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Fresh breath",
+      "pages": [
+        14
+      ],
+      "regions": [
+        {
+          "p": 14,
+          "r": [
+            0.33433,
+            0.19086,
+            0.68714,
+            0.35226
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hair and Beauty 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "can be embarrassing in social situations; can make a person very self-conscious; people might avoid a person; might not want to work with people; not want to sit next to a person; can be an indicator of another problem e.g. illness, tooth decay; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Reason 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Reason 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Reason 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Reason 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      16
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2022-cl-q7-b",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2022,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2022 CL Q7(b)",
+    "topicId": "lca-hair-and-beauty-3-0",
+    "conceptId": "lca-hair-and-beauty-bad-breath",
+    "questionText": "Identify three possible causes of bad breath.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "bad oral hygiene routine; bacteria that grows in the mouth when teeth are not brushed regularly; not cleaning the tongue; eating / drinking certain foods e.g. coffee, garlic, onions etc.; smoking; rotting teeth; gum disease; dentures not cleaned properly or regularly; fasting; low carbohydrate diets; some medications; infection or inflammation in the nose, throat, or sinuses; some illnesses; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Cause 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Cause 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Cause 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      16
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2022-cl-q7-c",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2022,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2022 CL Q7(c) — A. Name of product",
+    "topicId": "lca-hair-and-beauty-3-0",
+    "conceptId": "lca-hair-and-beauty-dental-hygiene-a-name-of-product",
+    "questionText": "Shown below are photographs of two products that can help with bad breath. Name the products A and B and state the purpose of each.",
+    "practiceFocus": "A. Name of product",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Products A and B",
+      "pages": [
+        15
+      ],
+      "regions": [
+        {
+          "p": 15,
+          "r": [
+            0.14784,
+            0.11164,
+            0.90219,
+            0.24228
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hair and Beauty 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Dental floss",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          2,
+          4
+        ]
+      }
+    ],
+    "schemePages": [
+      17
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2022-cl-q7-c-2",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2022,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2022 CL Q7(c) — A. Purpose of product",
+    "topicId": "lca-hair-and-beauty-3-0",
+    "conceptId": "lca-hair-and-beauty-dental-hygiene-a-purpose-of-product",
+    "questionText": "Shown below are photographs of two products that can help with bad breath. Name the products A and B and state the purpose of each.",
+    "practiceFocus": "A. Purpose of product",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Products A and B",
+      "pages": [
+        15
+      ],
+      "regions": [
+        {
+          "p": 15,
+          "r": [
+            0.14784,
+            0.11164,
+            0.90219,
+            0.24228
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hair and Beauty 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "to clean between teeth; to avoid plaque build-up; to prevent bad breath; to prevent gum disease; etc.",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          2,
+          4
+        ]
+      }
+    ],
+    "schemePages": [
+      17
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2022-cl-q7-c-3",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2022,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2022 CL Q7(c) — B. Name of product",
+    "topicId": "lca-hair-and-beauty-3-0",
+    "conceptId": "lca-hair-and-beauty-dental-hygiene-b-name-of-product",
+    "questionText": "Shown below are photographs of two products that can help with bad breath. Name the products A and B and state the purpose of each.",
+    "practiceFocus": "B. Name of product",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Products A and B",
+      "pages": [
+        15
+      ],
+      "regions": [
+        {
+          "p": 15,
+          "r": [
+            0.14784,
+            0.11164,
+            0.90219,
+            0.24228
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hair and Beauty 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Mouth freshener spray / fresh breath spray",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          2,
+          4
+        ]
+      }
+    ],
+    "schemePages": [
+      17
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2022-cl-q7-c-4",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2022,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2022 CL Q7(c) — B. Purpose of product",
+    "topicId": "lca-hair-and-beauty-3-0",
+    "conceptId": "lca-hair-and-beauty-dental-hygiene-b-purpose-of-product",
+    "questionText": "Shown below are photographs of two products that can help with bad breath. Name the products A and B and state the purpose of each.",
+    "practiceFocus": "B. Purpose of product",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Products A and B",
+      "pages": [
+        15
+      ],
+      "regions": [
+        {
+          "p": 15,
+          "r": [
+            0.14784,
+            0.11164,
+            0.90219,
+            0.24228
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hair and Beauty 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "to give a fresh sensation in the mouth; to reduce bad breath; to maintain good oral hygiene; etc.",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          2,
+          4
+        ]
+      }
+    ],
+    "schemePages": [
+      17
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2022-cl-q7-d",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2022,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2022 CL Q7(d)",
+    "topicId": "lca-hair-and-beauty-3-0",
+    "conceptId": "lca-hair-and-beauty-dental-products",
+    "questionText": "List four dental care products or items of equipment.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "tooth brushes; toothpaste; flosser; dental tape; whitening strips; disclosing tablets; antiseptic mouth wash; mouth rinses; gels; denture cleansers; denture fixatives; saliva substitutes; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Item 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Item 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Item 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Item 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      17
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2022-cl-q7-e",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2022,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2022 CL Q7(e)",
+    "topicId": "lca-hair-and-beauty-3-0",
+    "conceptId": "lca-hair-and-beauty-dental-visits",
+    "questionText": "Discuss two reasons why it is important to visit the dentist.",
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "to detect oral cancer; to have teeth cleaned; to check for tooth decay / cavities; to check for gum disease; etc.",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Reason 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Reason 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      17
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2022-cl-q8-a",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2022,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2022 CL Q8(a)",
+    "topicId": "lca-hair-and-beauty-3-0",
+    "conceptId": "lca-hair-and-beauty-shaving-areas",
+    "questionText": "Name four parts of the body where a razor can be used for hair removal.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "face; underarms; arms; legs; bikini line; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Body part 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Body part 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Body part 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Body part 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      18
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2022-cl-q8-b",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2022,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2022 CL Q8(b)",
+    "topicId": "lca-hair-and-beauty-3-0",
+    "conceptId": "lca-hair-and-beauty-razor-selection",
+    "questionText": "Give details of four factors / features you would look for when choosing a razor.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Razor selection",
+      "pages": [
+        16
+      ],
+      "regions": [
+        {
+          "p": 16,
+          "r": [
+            0.13894,
+            0.29632,
+            0.90303,
+            0.50285
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hair and Beauty 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "number of blades; an ergonomically designed handle; a built in lubrication strip; disposable razor when travelling; a razor with replaceable blades; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Feature 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Feature 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Feature 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Feature 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      18
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2022-cl-q8-c",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2022,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2022 CL Q8(c)",
+    "topicId": "lca-hair-and-beauty-3-0",
+    "conceptId": "lca-hair-and-beauty-shaving-rash",
+    "questionText": "Describe three signs / symptoms of shaving rash or razor burn.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "skin looks irritated; skin may be itchy; rash appears a few minutes after shaving; swelling; tenderness; burning sensation; small red bumps; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Symptom 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Symptom 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Symptom 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      19
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2022-cl-q8-d",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2022,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2022 CL Q8(d)",
+    "topicId": "lca-hair-and-beauty-3-0",
+    "conceptId": "lca-hair-and-beauty-shaving-preparation",
+    "questionText": "Suggest three ways to avoid shaving rash / razor burn.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "avoid dry shaving; use a shaving foam or oil; do not shave too close to the skin; avoid using an old razor with dull blades; do not shave against the grain of the hair; do not use shaving products that contain harsh chemicals; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Way 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Way 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Way 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      19
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2022-cl-q8-e",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2022,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2022 CL Q8(e)",
+    "topicId": "lca-hair-and-beauty-3-0",
+    "conceptId": "lca-hair-and-beauty-shaving-aftercare",
+    "questionText": "Discuss an aftercare routine following hair removal. Give three points.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "use sunscreen; do not exfoliate the area immediately after hair removal; avoid hot showers; do not scratch the area; keep the area moisturised; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Point 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      19
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-28"
+    }
   }
 ]
