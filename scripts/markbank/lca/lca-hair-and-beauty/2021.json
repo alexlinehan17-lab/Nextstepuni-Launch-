@@ -1,0 +1,128 @@
+{
+  "year": 2021,
+  "fileid": "LB850CLP000EV.pdf",
+  "paperSha256": "1fa95e4a7f1750094c2ce391f147c6934eb842d389dc9a1135bf5f245c672d30",
+  "schemeSha256": "eff4d302bb768214526c2ff2bfa39ca1d8235b6bed3e46a51c43cfdc19cfb061",
+  "directionsPage": 1,
+  "attempt": "One of each pair (Q1 or Q2, Q3 or Q4, Q5 or Q6, Q7 or Q8). Each question carries 60 marks.",
+  "choiceReview": {
+    "1b": "The chosen method has four marks for its name and eight for two description points. Give both.",
+    "2a": "Both workplaces are required. The paper prices the four services separately for each place.",
+    "2b": "Other excludes the two workplaces in 2(a), quoted in the prompt.",
+    "3b": "The consultation is the pre-wedding appointment in 3(a). Carry that setting over.",
+    "3d": "Choose one style from three photographs, then give three reasons for that choice.",
+    "4b": "Three compulsory headings over two pages, including storage. Two points and eight marks each.",
+    "5a": "Two separate four-item lists, equipment and products, worth twelve marks each.",
+    "5c": "Two problems, each with a separate two-point allowance. Carry the corresponding photograph.",
+    "6e": "Advantages and disadvantages share one four-point allowance. No fixed split is printed.",
+    "8b": "All four headings including concentration and emotions on the next page. Two ways for each."
+  },
+  "pagesByQuestion": [
+    [
+      2,
+      2,
+      2,
+      3,
+      3
+    ],
+    [
+      4,
+      5,
+      5,
+      5
+    ],
+    [
+      6,
+      6,
+      6,
+      7,
+      7
+    ],
+    [
+      8,
+      8,
+      9,
+      9
+    ],
+    [
+      10,
+      10,
+      11,
+      11
+    ],
+    [
+      12,
+      12,
+      12,
+      13,
+      13
+    ],
+    [
+      14,
+      14,
+      14,
+      15,
+      15
+    ],
+    [
+      16,
+      16,
+      17,
+      17
+    ]
+  ],
+  "marksByQuestion": [
+    [
+      12,
+      12,
+      12,
+      12,
+      12
+    ],
+    [
+      24,
+      12,
+      12,
+      12
+    ],
+    [
+      12,
+      12,
+      12,
+      12,
+      12
+    ],
+    [
+      12,
+      24,
+      12,
+      12
+    ],
+    [
+      24,
+      12,
+      12,
+      12
+    ],
+    [
+      12,
+      12,
+      12,
+      12,
+      12
+    ],
+    [
+      12,
+      12,
+      12,
+      12,
+      12
+    ],
+    [
+      12,
+      24,
+      12,
+      12
+    ]
+  ]
+}
