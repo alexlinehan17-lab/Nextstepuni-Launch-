@@ -53,3 +53,37 @@ export function bindEconomicsEditions(cards, reviews) {
     }
   }
 }
+
+// Several printed cells can contribute to one award. Trace each cell,
+// including both columns of a labelled answer. Never match the row as a
+// single passage or treat a pair of contribution buttons as the evidence.
+const multiCellRows = new Set([
+  'econ-2011-hl-sa-q2/r-examples', 'econ-2011-hl-sa-q5/r-factors',
+  'econ-2011-hl-sb-q7-a-ii/r-1', 'econ-2012-hl-sb-q7-a-iii/r-1',
+  'econ-2012-hl-sb-q4-a-i/r-srac', 'econ-2012-hl-sb-q4-a-i/r-lrac',
+  'econ-2023-hl-sa-q4-b/r-1', 'econ-2025-hl-q11-a-i/r-answer',
+]);
+const pairedRows = new Set([
+  'econ-2015-ol-sb-q6-b-iii', 'econ-2017-ol-sb-q6-b', 'econ-2019-ol-sb-q6-c',
+]);
+
+/** @returns {string[] | undefined} */
+export function economicsCellClaims(id, row) {
+  if (multiCellRows.has(`${id}/${row.id}`)) {
+    return row.verbatim.split('\n').flatMap(line => line.split(/\s—\s/));
+  }
+  if (row.id === 'r-pairs' && pairedRows.has(id)) {
+    return row.group.options.flatMap(option => option.split('\n'));
+  }
+  if (id !== 'econ-2017-hl-sb-q7-c' || row.id !== 'r-contributions') return undefined;
+  const { subsets, options } = row.group;
+  if (subsets.length !== 5 || options.length !== 10 || subsets.flatMap(s => s.examples).length !== 28) {
+    throw new Error(`${id}: incomplete economist table`);
+  }
+  return [row.verbatim, ...subsets.flatMap(({ label, examples }, i) => {
+    if (options[2*i] !== `${label} · 1` || options[2*i + 1] !== `${label} · 2` || !examples?.length) {
+      throw new Error(`${id}: unmatched economist or contributions`);
+    }
+    return [label, ...examples];
+  })];
+}

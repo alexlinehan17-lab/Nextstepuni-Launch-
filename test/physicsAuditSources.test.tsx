@@ -86,3 +86,43 @@ describe('Physics original-task boundaries, necessary context and published mark
     expect(onGrade).toHaveBeenCalledExactlyOnceWith({ cardId: card.id, grade: 'got', marksClaimed: 11, marksAvailable: 12 });
   });
 });
+
+describe('Physics awards shared across steps', () => {
+  it('keeps the printed explanation, example and diagram award for interference', () => {
+    const card = find('phys-2013-ol-q7-a-iii');
+    expect(card.rows[0].verbatim).toContain('two waves (crests/troughs/curves) meet and add');
+    expect(card.rows[0].verbatim).toContain('example of interference');
+    expect(card.rows[0].contextNote).toContain('full marks may be obtained from a diagram');
+    expect(card.rows[0].permittedMarks).toEqual([0, 3, 6, 9]);
+    expect(marksClaimed(card, { r1: 6 })).toBe(6);
+    expect(marksClaimed(card, { r1: 8 })).toBe(0);
+  });
+
+  it('prices one Doppler diagram and one direction, with the printed deduction for missing labels', () => {
+    const card = find('phys-2017-ol-q8-iv');
+    expect(card.rows.map(r => r.route)).toEqual(['approaching', 'receding']);
+    for (const row of card.rows) {
+      expect(row.permittedMarks).toEqual([0, 1, 3, 4, 6, 7, 9, 10, 12]);
+      expect(row.verbatim).toContain('moving wave source');
+      expect(row.contextNote).toContain('no labels deduct 2');
+    }
+    expect(marksClaimed(card, { r3: 7, r5: 10 })).toBe(7);
+    expect(marksClaimed(card, { r3: 0, r5: 10 })).toBe(10);
+  });
+
+  it('limits the apparatus deduction to the first six marks of the vibrating string method', () => {
+    const card = find('phys-2012-hl-q3-method');
+    expect(card.rows.map(r => r.marks)).toEqual([6, 3, 3, 3]);
+    expect(marksClaimed(card, { r1: 4, r3: 'yes', r4: 'yes', r5: 'yes' })).toBe(13);
+    expect(marksClaimed(card, { r1: 7 })).toBe(0);
+  });
+
+  it('keeps the two wave definitions and the single reversed-explanations allowance', () => {
+    const card = find('phys-2018-ol-q8-i');
+    expect(card.rows.map(r => r.contextNote)).toEqual([
+      'partial answer e.g. light spreads out, bending (3)',
+      'partial answer (3)\nreversed explanations (6)',
+    ]);
+    expect(marksClaimed(card, { r1: 3, r2: 3 })).toBe(6);
+  });
+});

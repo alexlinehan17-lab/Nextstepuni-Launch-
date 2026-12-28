@@ -556,6 +556,18 @@ export const comparableScheme = (raw) => {
     }
   }
   if (numericRun.length >= 2) numericRuns.push(normalise(numericRun.join(' ')));
+  // Foundation Maths prints the last number of an addition and the
+  // denominators of two calculator fractions on lines of their own. Keep
+  // these whole workings together, without admitting isolated marks cells.
+  const arithmetic = [];
+  if (raw.includes('900 + 400 + 600 =')) {
+    const sum = raw.match(/^900 \+ 400 \+ 600 =\s*\n\s*1900[ \t]*$/m);
+    if (sum) arithmetic.push(normalise(sum[0]));
+  }
+  if (raw.includes('7∙35')) {
+    const fractions = raw.match(/^\(i\)\s+7\+3\s+5 =\s+10\s+5 = 2\s+\(ii\)\s+\(7∙35\+2 ∙53\) ÷ 4 ∙6 =\s+OR\s+7∙35 \+ 2∙53\s+4∙6\s+\(or similar\)$/m);
+    if (fractions) arithmetic.push(normalise(fractions[0]));
+  }
   const yearLines = sourceLines.map((l) => l.trim()).filter((l) => YEAR_LINE.test(l));
   const content = (values) => values.filter((l) => !MARKS_ONLY.test(l) && !LABEL_ONLY.test(l));
   const lines = content(sourceLines);
@@ -582,6 +594,7 @@ export const comparableScheme = (raw) => {
     normalise(repairGlyphs(joined)),
     normalise(sourceLines.map((l) => l.replace(MARKS_COLUMN, ''))
       .filter((l) => !MARKS_ONLY.test(l) && !LABEL_ONLY.test(l)).join(' ')),
+    ...arithmetic,
     ...numericRuns,
     ...yearLines,
   ].join('|');

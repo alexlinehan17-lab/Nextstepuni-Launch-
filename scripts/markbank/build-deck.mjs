@@ -40,7 +40,7 @@ import { bandsCoverFault } from './gridBands.mjs';
 import { optionCapFor, MAX_LONG_OPTION_ROWS } from './optionCap.mjs';
 import { isContentFreeRow } from './contentFree.mjs';
 import { questionStandsAlone } from './questionText.mjs';
-import { assertEconomicsReviewCoverage, bindEconomicsEditions } from './economicsEditions.mjs';
+import { assertEconomicsReviewCoverage, bindEconomicsEditions, economicsCellClaims } from './economicsEditions.mjs';
 import { applyMathematicsReview, validateMathematicsReviewSources, assertReviewedMathematicsCards, reviewedMathematicsSource } from './mathematics/review.mjs';
 import { reviewedPhysicsSource } from './physicsSources.mjs';
 import { reviewedHomeEconomicsSource } from './homeEconomicsSources.mjs';
@@ -2074,14 +2074,25 @@ function groupFault(c) {
     // limit below its size, its label printed, and never beside option prices.
     // Never lowering what the whole menu is worth either, so every worth above
     // (and groupMarks) stays what the menu pays when fully claimed.
+    const byTopic = g.subsetLimit !== undefined || g.otherBySubset !== undefined;
+    if (byTopic && (!Array.isArray(g.subsets) || !g.subsets.length
+      || (g.otherBySubset !== undefined && (g.otherBySubset !== true || !r.openList || r.exactTermRequired))
+      || (g.subsetLimit !== undefined && (!Number.isInteger(g.subsetLimit) || g.subsetLimit < 1
+        || g.subsetLimit >= g.subsets.length || (r.openList && !g.otherBySubset))))) {
+      return `row "${r.id}" has no valid set of topics for its answers`;
+    }
     if (g.subsets !== undefined) {
       const seen = new Set();
       const bad = !Array.isArray(g.subsets) || !g.subsets.length || g.optionMarks || g.subsets.some(set => !set.label?.trim()
-        || !Number.isInteger(set.claimMax) || set.claimMax < 1 || !Array.isArray(set.options) || set.options.length <= set.claimMax
+        || !Number.isInteger(set.claimMax) || set.claimMax < 1 || !Array.isArray(set.options) || set.options.length < set.claimMax || (!byTopic && set.options.length === set.claimMax)
+        || (set.examples !== undefined && (!Array.isArray(set.examples) || !set.examples.length
+          || set.examples.some(text => typeof text !== 'string' || !text.trim())))
         || set.options.some((o, k) => !Number.isInteger(o) || o < 0 || o >= g.options.length || seen.has(o)
           || (k > 0 && o !== set.options[k - 1] + 1) || (seen.add(o), false)));
       if (bad) return `row "${r.id}" limits a set of its options inconsistently`;
-      const countable = g.options.length - g.subsets.reduce((n, set) => n + set.options.length - set.claimMax, 0);
+      if (byTopic && seen.size !== g.options.length) return `row "${r.id}" leaves answers outside its topics`;
+      const countable = g.options.length - seen.size + g.subsets.map(set => set.claimMax)
+        .sort((a, b) => b - a).slice(0, g.subsetLimit ?? g.subsets.length).reduce((a, b) => a + b, 0);
       if (countable < g.claimMax) return `row "${r.id}" limits its sets below the ${g.claimMax} options it lets a student claim`;
     }
     // Nothing enforced this before: rowCapFor() caps how many ROWS a card has,
@@ -2679,8 +2690,8 @@ for (const c of cards) {
       }
       continue;
     }
-    const claims = r.publishedAllocations ? [r.verbatim]
-      : r.kind === 'anyN' && r.group ? groupSourceClaims(r) : [String(r.verbatim).split(/\s[—-]\s/).pop()];
+    const claims = economicsCellClaims(c.id, r) ?? (r.publishedAllocations ? [r.verbatim]
+      : r.kind === 'anyN' && r.group ? groupSourceClaims(r) : [String(r.verbatim).split(/\s[—-]\s/).pop()]);
     for (const claim of claims) {
       // A menu option that pairs a label with its value ("thoracic — 12") was
       // read from a scheme TABLE, names in one row and numbers in the next

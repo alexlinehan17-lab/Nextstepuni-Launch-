@@ -24,7 +24,16 @@ describe('25 independently source-reviewed Business allocations', () => {
     expect(card.conceptId).toBe(repair.before.conceptId);
     expect(card.questionText).toBe(repair.after.questionText);
     expect(card.rubric.responses).toEqual(repair.before.rubric.responses);
-    expect(card.rubric).toEqual(repair.after.rubric);
+    if (repair.id === 'bus-2025-hl-s2-abq-b-ii') {
+      const expected = card.rubric.expected!;
+      expect(expected.items.filter(x => x.heading).map(x => [x.id, x.heading])).toEqual([
+        ['e2', 'Credit Control'], ['e6', 'Quality Control'], ['e11', 'Stock Control'], ['e15', 'Finance Control'],
+      ]);
+      const items = expected.items.map(({ heading: _heading, ...item }) => item);
+      expect({ ...card.rubric, expected: { ...expected, items } }).toEqual(repair.after.rubric);
+    } else {
+      expect(card.rubric).toEqual(repair.after.rubric);
+    }
     expect(card.sourceMaterial?.regions).toEqual(repair.after.sourceRegions);
     expect(card.sourceMaterial?.pages).toEqual(repair.after.paperPages);
     for (const response of card.rubric.responses) for (const allocation of response.allocations) {

@@ -24,6 +24,12 @@ describe('Classical 2025 Ordinary complete own-task guidance', () => {
     expect(marksClaimed(c, { 'facts:fact-1': 2, 'facts:fact-2': 5, 'facts:fact-4': 4, facts: 12 })).toBe(0);
   });
 
+  it('shows the printed descriptions in place of the allocation column', () => {
+    expect(find('q2c').rows[0].verbatim).toContain('10 marks: partial/full (specific)');
+    expect(find('q7c').rows[0].verbatim).toContain('6 marks: very basic: general points');
+    expect(find('q11a-explanation').rows[0].verbatim).toContain('10: basic/incomplete');
+  });
+
   it.each([
     ['q1c', [0, 6, 10, 12]], ['q2b', [0, 6, 10, 12]], ['q2c', [0, 5, 10]],
     ['q7c', [0, 6, 10]], ['q10b', [0, 4, 8]], ['q11a-explanation', [0, 5, 10, 15]],

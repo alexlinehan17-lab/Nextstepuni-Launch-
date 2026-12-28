@@ -7,7 +7,7 @@ import { DemoStudentContext, useDemoStudent } from '../glass/demoProfile';
 import type { GlassProps } from '../glass/GlassStage';
 import MarkBankGlass, { MARKBANK_SUBJECTS_LIVE } from '../glass/MarkBankGlass';
 import PaperTrailGlass, { PAPERTRAIL_MODES_LIVE } from '../glass/PaperTrailGlass';
-import AtlasGlass, { ATLAS_TOPICS_LIVE } from '../glass/AtlasGlass';
+import AtlasGlass, { isAtlasDemoTopic } from '../glass/AtlasGlass';
 import PlannerGlass, { PLANNER_MODES_LIVE } from '../glass/PlannerGlass';
 import ReflexGlass, { REFLEX_SUBJECTS_LIVE } from '../glass/ReflexGlass';
 import PassportGlass, { PASSPORT_MODES_LIVE } from '../glass/PassportGlass';
@@ -15,10 +15,9 @@ import FutureFinderGlass, { FUTUREFINDER_MODES_LIVE } from '../glass/FutureFinde
 import { DEMO_EVENT, type DemoEventDetail } from '../glass/demoEvent';
 import StarRings from '../StarRings';
 
-const SUBTABS: Record<PlaygroundTabId, { id: string; label: string }[]> = {
+const SUBTABS: Record<Exclude<PlaygroundTabId, 'atlas'>, { id: string; label: string }[]> = {
   markbank: MARKBANK_SUBJECTS_LIVE,
   papertrail: PAPERTRAIL_MODES_LIVE,
-  atlas: ATLAS_TOPICS_LIVE,
   planner: PLANNER_MODES_LIVE,
   reflex: REFLEX_SUBJECTS_LIVE,
   passport: PASSPORT_MODES_LIVE,
@@ -139,7 +138,9 @@ export default function StudyHome() {
   const [modes, change] = useState<Record<string, string>>(() => {
     const mode = new URLSearchParams(location.search).get('mode');
     const tool = tabs[n].id as PlaygroundTabId;
-    return mode && SUBTABS[tool].some((item) => item.id === mode) ? { [tool]: mode } : {};
+    if (!mode) return {};
+    const known = tool === 'atlas' ? isAtlasDemoTopic(mode) : SUBTABS[tool].some(item => item.id === mode);
+    return known ? { [tool]: mode } : {};
   });
   const id = tabs[n].id as PlaygroundTabId,
     Tool = GLASS[id],

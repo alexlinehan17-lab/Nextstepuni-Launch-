@@ -45,7 +45,8 @@ describe('Classical Studies 2026 Ordinary priced additions', () => {
     expect(row.kind).toBe('criterion');
     expect(row.group).toBeUndefined();
     expect(row.permittedMarks).toEqual([0, 4, 7, 10]);
-    expect(row.contextNote).toBe('(4+3+3 marks, in any order), e.g.: tiered seats, theatron, stage, skene, etc.');
+    expect(row.contextNote).toBe('(4+3+3 marks, in any order)');
+    expect(row.verbatim).toBe('e.g.: tiered seats, theatron, stage, skene, etc.');
     for (const mark of [0, 4, 7, 10]) expect(marksClaimed(c, { 'distinct-features': mark })).toBe(mark);
     for (const mark of [-1, 1, 2, 3, 5, 6, 8, 9, 11]) expect(marksClaimed(c, { 'distinct-features': mark })).toBe(0);
     expect(marksClaimed(c, { 'r-1': 'yes' }, { 'r-1': [0, 1, 2] })).toBe(0);

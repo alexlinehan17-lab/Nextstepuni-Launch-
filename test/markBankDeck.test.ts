@@ -24,6 +24,7 @@ import { existsSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 // One implementation of the provenance comparison, shared with build-deck.mjs —
 // two copies drifted once and reported four correct cards as untraceable.
+import { economicsCellClaims } from '../scripts/markbank/economicsEditions.mjs';
 import { comparableScheme, claimMatches, normalise } from '../scripts/markbank/schemeText.mjs';
 import { askedText, businessStudiesRowTraces, businessStudiesSchemeForm } from '../scripts/markbank/businessStudiesScheme.mjs';
 import { woodTechnologyTickRowTraces } from '../scripts/markbank/woodTechnologyScheme.mjs';
@@ -403,10 +404,10 @@ describe('every card traces to the marking scheme on disk', () => {
           }
           continue;
         }
-        const claims = row.kind === 'anyN' && row.group
+        const claims = economicsCellClaims(card.id, row) ?? (row.kind === 'anyN' && row.group
           ? row.group.options
           // Rows read "Label — answer"; the answer is what the scheme prints.
-          : [row.verbatim.split(/\s[—-]\s/).pop() ?? row.verbatim];
+          : [row.verbatim.split(/\s[—-]\s/).pop() ?? row.verbatim]);
         for (const claim of claims) {
           // As the build: a menu option pairing a label with its value, read
           // from a scheme table ("thoracic — 12"), traces when each half does.

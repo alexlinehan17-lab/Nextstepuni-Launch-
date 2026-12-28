@@ -35,3 +35,13 @@ describe('a scheme line that is only a year', () => {
     expect(claimMatches(comparableScheme('Answer\n1850\nNext question'), '1850')).toBe(false);
   });
 });
+
+describe('Foundation workings with a number on its own line', () => {
+  test('keeps the result with its sum and the two calculator methods with their fractions', () => {
+    const read = (year: number) => comparableScheme(readFileSync(`examiner-reports/maths/schemes/${year}-fl.md`, 'utf8'));
+    expect(claimMatches(read(2020), '900 + 400 + 600 = 1900')).toBe(true);
+    expect(claimMatches(read(2026), '(i) (7 + 3)/5 = 10/5 = 2')).toBe(true);
+    expect(claimMatches(read(2026), '(ii) (7·35 + 2·53) ÷ 4·6 = OR (7·35 + 2·53)/4·6 (or similar)')).toBe(true);
+    expect(claimMatches(comparableScheme('900 + 400 + 600 =\n5\nScale'), '900 + 400 + 600 = 5')).toBe(false);
+  });
+});

@@ -142,11 +142,12 @@ def build():
             # ladder0,4,7,10; no other partial award is inferred.
             assert steps == [4, 3, 3]
             label = 'marks for each feature identified'
-            assert label in entry
+            allocation, examples = entry.split(label, 1)[1].strip().split(', e.g.: ', 1)
+            assert examples and allocation == '(4+3+3 marks, in any order)'
             rows = [{"id": "distinct-features", "kind": "criterion",
-                     "verbatim": label, "marks": marks,
+                     "verbatim": "e.g.: " + examples, "marks": marks,
                      "permittedMarks": [0, 4, 7, 10],
-                     "contextNote": entry.split(label, 1)[1].strip()}]
+                     "contextNote": allocation}]
         elif steps:
             # Examples already appear individually. Keep the published award
             # rule once, without printing that same answer list below them.

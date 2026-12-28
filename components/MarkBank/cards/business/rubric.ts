@@ -18,6 +18,7 @@ interface AuthoredCard {
   conceptId: string;
   questionRef: string;
   questionText: string;
+  stem?: string;
   section: '1' | '2' | '3';
   totalMarks: number;
   paperFileid: string;
@@ -67,6 +68,7 @@ export function businessRubricCards(level: 'higher' | 'ordinary'): SecRubricCard
       year: card.year, level: card.level, topicId: card.topicId, conceptId: card.conceptId,
       ...(card.additionalTopicIds?.length ? { additionalTopicIds: card.additionalTopicIds } : {}),
       section: card.section, questionRef: card.questionRef, questionText: card.questionText,
+      ...(card.stem ? { stem: card.stem } : {}),
       ...(card.practiceFocus ? { practiceFocus: card.practiceFocus } : {}),
       totalMarks: card.totalMarks, paperFileid: card.paperFileid,
       sourceMaterial: {

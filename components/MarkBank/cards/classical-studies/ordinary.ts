@@ -6405,7 +6405,7 @@ export const CARDS: SecCard[] = [
     questionText: "List three architectural features of the theatre.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "distinct-features", kind: "criterion", verbatim: "marks for each feature identified", marks: 10, contextNote: "(4+3+3 marks, in any order), e.g.: tiered seats, theatron, stage, skene, etc.", permittedMarks: [0,4,7,10] },
+    { id: "distinct-features", kind: "criterion", verbatim: "e.g.: tiered seats, theatron, stage, skene, etc.", marks: 10, contextNote: "(4+3+3 marks, in any order)", permittedMarks: [0,4,7,10] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -7960,7 +7960,7 @@ export const CARDS: SecCard[] = [
     questionText: "Which temple do you consider more beautiful? Give reasons for your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "response", kind: "criterion", verbatim: "banded", marks: 10, contextNote: "10 marks: partial/full (specific)\n\n5 marks: very basic/basic (general)\n\n0 marks given if an answer is not attempted or not valid according to marking scheme.", permittedMarks: [0,5,10] },
+    { id: "response", kind: "criterion", verbatim: "10 marks: partial/full (specific)\n5 marks: very basic/basic (general)", marks: 10, contextNote: "0 marks given if an answer is not attempted or not valid according to marking scheme.", permittedMarks: [0,5,10] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -8002,7 +8002,7 @@ export const CARDS: SecCard[] = [
     questionText: "In your opinion, why is Alexander the Great or Julius Caesar such a famous historical figure? Give reasons for your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "response", kind: "criterion", verbatim: "banded", marks: 10, contextNote: "• based on development of opinion or amount of knowledge, clear reasons must be included for top marks\n\n10 marks: partial/full: specific points\n\n6 marks: very basic: general points\n\n0 marks given if an answer is not attempted or not valid according to marking scheme.", permittedMarks: [0,6,10] },
+    { id: "response", kind: "criterion", verbatim: "• based on development of opinion or amount of knowledge, clear reasons must be included for top marks\n10 marks: partial/full: specific points\n6 marks: very basic: general points", marks: 10, contextNote: "0 marks given if an answer is not attempted or not valid according to marking scheme.", permittedMarks: [0,6,10] },
     ],
     sourceMaterial: {
           "kind": "source-question",
@@ -8113,7 +8113,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
-    { id: "response", kind: "criterion", verbatim: "for explanation, banded", marks: 15, contextNote: "• based on level of understanding\n\n15: partial/full\n\n10: basic/incomplete\n\n5: very basic.\n\n0 marks given if an answer is not attempted or not valid according to marking scheme.", permittedMarks: [0,5,10,15] },
+    { id: "response", kind: "criterion", verbatim: "• based on level of understanding\n15: partial/full\n10: basic/incomplete\n5: very basic.", marks: 15, contextNote: "0 marks given if an answer is not attempted or not valid according to marking scheme.", permittedMarks: [0,5,10,15] },
     ],
     sourceMaterial: {
           "kind": "source-question",

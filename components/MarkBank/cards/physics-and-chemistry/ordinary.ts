@@ -37,7 +37,7 @@ export const CARDS: SecCard[] = [
     questionText: "State the SI unit of energy.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "joule / J", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "joule / J", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -50,7 +50,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the weight of a tiger with a mass of 265 kg. [acceleration due to gravity, g = 9.8 m s⁻²]",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "265 × 9.8 = 2597 N", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "265 × 9.8 = 2597 N", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -63,7 +63,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one difference between a scalar and a vector quantity.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "vector quantities have a direction", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "vector quantities have a direction", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -76,7 +76,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the acceleration of an object of mass 18 kg when a force of 8.5 N is applied.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "a = 8.5/18 = 0.472 m s ⁻²", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "a = 8.5/18 = 0.472 m s ⁻²", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -89,7 +89,7 @@ export const CARDS: SecCard[] = [
     questionText: "Pure aluminium metal melts at 660 °C. Convert this temperature to its value on the Kelvin scale.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "660 + 273 = 933 K", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "660 + 273 = 933 K", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -102,7 +102,7 @@ export const CARDS: SecCard[] = [
     questionText: "The wavefronts shown diffract as they pass through the gap. Copy and complete the diagram to show this wave undergoing diffraction.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "diagram to show: at least one wave spreading out from the slit", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "diagram to show: at least one wave spreading out from the slit", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -125,7 +125,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one example of a longitudinal wave.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 6, contextNote: "[accept partial answer for 3] The scheme prints only \"any correct example\" for this part.", unprinted: true },
+    { id: "r1", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 6, contextNote: "[accept partial answer for 3] The scheme prints only \"any correct example\" for this part.", permittedMarks: [0,3,6], unprinted: true },
     ],
   } as SecCard,
   {
@@ -151,7 +151,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one common use for a concave mirror.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "magnification", marks: 6, contextNote: "[accept partial answer for 3] The scheme's line reads \"any correct use e.g. magnification\"." },
+    { id: "r1", kind: "criterion", verbatim: "magnification", marks: 6, contextNote: "[accept partial answer for 3] The scheme's line reads \"any correct use e.g. magnification\".", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -164,7 +164,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the focal length of a concave mirror with a radius of curvature of 10 cm.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "10 ÷ 2 = 5 (cm)", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "10 ÷ 2 = 5 (cm)", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -177,7 +177,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is observed as a negatively-charged rod approaches the cap of a positively charged electroscope?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "leaf collapses", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "leaf collapses", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -203,7 +203,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the effective resistance of two 330 Ω resistors connected in series.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "330 + 330 = 660", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "330 + 330 = 660", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -216,7 +216,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name the phenomenon that results in the release of electrons from the surface of a metal when light of a suitable frequency falls on it.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "photoelectric effect", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "photoelectric effect", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -229,7 +229,7 @@ export const CARDS: SecCard[] = [
     questionText: "Sketch the magnetic field around a bar magnet.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "diagram to show magnet, field lines and correct direction", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "diagram to show magnet, field lines and correct direction", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -256,7 +256,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name a device used to detect nuclear radiation.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "Geiger counter", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "Geiger counter", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -541,7 +541,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw the molecular structure of ethanol showing all atoms and all bonds.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "correct structure", marks: 6, contextNote: "[3 marks for partial answer]" },
+    { id: "r1", kind: "criterion", verbatim: "correct structure", marks: 6, contextNote: "[3 marks for partial answer]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -730,7 +730,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why should the amount of SO₂ released into the atmosphere be limited?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "acidic oxide / causes acid rain", marks: 6, contextNote: "[3 marks for partial answer]" },
+    { id: "r1", kind: "criterion", verbatim: "acidic oxide / causes acid rain", marks: 6, contextNote: "[3 marks for partial answer]", permittedMarks: [0,3,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -900,7 +900,7 @@ export const CARDS: SecCard[] = [
     questionText: "State the mass of one mole of magnesium.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "24.31 g /24", marks: 6, contextNote: "[3 marks for partial answer]" },
+    { id: "r1", kind: "criterion", verbatim: "24.31 g /24", marks: 6, contextNote: "[3 marks for partial answer]", permittedMarks: [0,3,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -924,7 +924,7 @@ export const CARDS: SecCard[] = [
     questionText: "How many moles of magnesium atoms are present in 120 g of the metal?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "120 ÷ 24.31 =4.94", marks: 6, contextNote: "[3 marks for partial answer]" },
+    { id: "r1", kind: "criterion", verbatim: "120 ÷ 24.31 =4.94", marks: 6, contextNote: "[3 marks for partial answer]", permittedMarks: [0,3,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -1064,7 +1064,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a diagram of a H₂O molecule showing the arrangement of bonding pairs and lone pairs of electrons.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "correct diagram", marks: 6, contextNote: "[3 marks for partial answer]" },
+    { id: "r1", kind: "criterion", verbatim: "correct diagram", marks: 6, contextNote: "[3 marks for partial answer]", permittedMarks: [0,3,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -1088,7 +1088,7 @@ export const CARDS: SecCard[] = [
     questionText: "What type of intermolecular forces exist between molecules of water in its solid state?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "hydrogen bonding/van der waals / dipole-dipole", marks: 6, contextNote: "[3 marks for partial answer]" },
+    { id: "r1", kind: "criterion", verbatim: "hydrogen bonding/van der waals / dipole-dipole", marks: 6, contextNote: "[3 marks for partial answer]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -1102,7 +1102,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the meant by velocity?",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "r1", kind: "point", verbatim: "rate of change of displacement / speed in a given direction / s ÷ t", marks: 5, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "rate of change of displacement / speed in a given direction / s ÷ t", marks: 5, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,5] },
     ],
   } as SecCard,
   {
@@ -1132,7 +1132,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the maximum distance travelled in the 2 minute interval.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "5.6 × 120 = 672 m", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "5.6 × 120 = 672 m", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -1965,7 +1965,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is meant by a.c. voltage?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "reverses direction( over time ) / suitable diagram", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "reverses direction( over time ) / suitable diagram", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -1979,7 +1979,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain the term electromagnetic induction.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "voltage induced by a moving magnet", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "voltage induced by a moving magnet", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -2105,7 +2105,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is meant by the half-life of a radioactive isotope?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "time for half the nuclei in a sample to decay", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "time for half the nuclei in a sample to decay", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -2272,7 +2272,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the volume occupied by 2.5 moles of argon gas at s.t.p. [molar volume at s.t.p. = 22.4 litres]",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "2.5 × 22.4 = 56L", marks: 6, contextNote: "[3 marks for partial answer]" },
+    { id: "r1", kind: "criterion", verbatim: "2.5 × 22.4 = 56L", marks: 6, contextNote: "[3 marks for partial answer]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -2300,7 +2300,7 @@ export const CARDS: SecCard[] = [
     questionText: "A hot air balloon contains 1.5 × 10⁵ moles of nitrogen gas. How many molecules of nitrogen does it contain? [Avogadro constant = 6 × 10²³ mol⁻¹]",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "1.5 × 10⁵ × 6 × 10²³ = 9 × 10²⁸", marks: 6, contextNote: "[3 marks for partial answer]" },
+    { id: "r1", kind: "criterion", verbatim: "1.5 × 10⁵ × 6 × 10²³ = 9 × 10²⁸", marks: 6, contextNote: "[3 marks for partial answer]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -2339,7 +2339,7 @@ export const CARDS: SecCard[] = [
     questionText: "Balance the following equation:",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "2FeCl₂ + Cl₂ → 2FeCl₃", marks: 6, contextNote: "The scheme prices this equation \"[4+2]\"." },
+    { id: "r1", kind: "criterion", verbatim: "2FeCl₂ + Cl₂ → 2FeCl₃", marks: 6, contextNote: "The scheme prices this equation \"[4+2]\".", permittedMarks: [0,4,6] },
     ],
   } as SecCard,
   {
@@ -2352,8 +2352,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the pH of 0.018 M solution of nitric acid (HNO₃).",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "pH = –log(0.018) / pH = –log(H⁺)", marks: 4 },
-    { id: "r2", kind: "point", verbatim: "= 1.7", marks: 2, contextNote: "[3 marks for partial answer]" },
+    { id: "r1", kind: "criterion", verbatim: "pH = –log(0.018) / pH = –log(H⁺)", marks: 6, contextNote: "(4)\n= 1.7 (2)\n[3 marks for partial answer]", permittedMarks: [0,2,3,4,6] },
     ],
   } as SecCard,
   {
@@ -2380,7 +2379,7 @@ export const CARDS: SecCard[] = [
     questionText: "List the following elements in their order in the electrochemical series.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "potassium_copper_zinc", marks: 6, contextNote: "[3 marks for partial answer]" },
+    { id: "r1", kind: "criterion", verbatim: "potassium_copper_zinc", marks: 6, contextNote: "[3 marks for partial answer]", permittedMarks: [0,3,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -2403,7 +2402,7 @@ export const CARDS: SecCard[] = [
     questionText: "How many electrons are present in the triple bond between the two carbon atoms in ethyne (C₂H₂)?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "6", marks: 6, contextNote: "[3 marks for partial answer]" },
+    { id: "r1", kind: "criterion", verbatim: "6", marks: 6, contextNote: "[3 marks for partial answer]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -2439,7 +2438,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one use for ethanoic acid.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "food flavouring etc.", marks: 6, contextNote: "[3 marks for partial answer]" },
+    { id: "r1", kind: "criterion", verbatim: "food flavouring etc.", marks: 6, contextNote: "[3 marks for partial answer]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -2812,7 +2811,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is an acid according to the Brønsted-Lowry theory?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "proton donor", marks: 6, contextNote: "[3 marks for partial answer]" },
+    { id: "r1", kind: "criterion", verbatim: "proton donor", marks: 6, contextNote: "[3 marks for partial answer]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -2911,7 +2910,7 @@ export const CARDS: SecCard[] = [
     questionText: "How do the equations show that water is amphoteric?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "NH₃ + H₂O ⇌ NH₄⁺ + OH⁻ - water acts as an acid H₃PO₄ + H₂O ⇌ H₂PO₄⁻ + H₃O⁺ - water acts as a base", marks: 6, contextNote: "[3 marks for partial answer]" },
+    { id: "r1", kind: "criterion", verbatim: "NH₃ + H₂O ⇌ NH₄⁺ + OH⁻ - water acts as an acid H₃PO₄ + H₂O ⇌ H₂PO₄⁻ + H₃O⁺ - water acts as a base", marks: 6, contextNote: "[3 marks for partial answer]", permittedMarks: [0,3,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -2934,7 +2933,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the weight of a small dog with a mass of 5 kg. [acceleration due to gravity, g = 9.8 m s⁻²]",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "5 × 9.8 = 49 (N)", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "5 × 9.8 = 49 (N)", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -2947,7 +2946,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the work done when a force of 150 N moves an object 3.5 m in the direction of the force.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "150 × 3.5 = 525 (J)", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "150 × 3.5 = 525 (J)", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -2974,7 +2973,7 @@ export const CARDS: SecCard[] = [
     questionText: "State Newton’s third law of motion.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "for every action there is an equal and opposite reaction", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "for every action there is an equal and opposite reaction", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -2987,7 +2986,7 @@ export const CARDS: SecCard[] = [
     questionText: "State the lower fixed point on the Celsius temperature scale.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "0 (°C)", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "0 (°C)", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -3000,7 +2999,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is meant by a thermometric property?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "physical property that changes measurable with temperature", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "physical property that changes measurable with temperature", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -3013,7 +3012,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is meant by refraction?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "bending of light as it travels from one medium to another", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "bending of light as it travels from one medium to another", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -3026,7 +3025,7 @@ export const CARDS: SecCard[] = [
     questionText: "The image on the right shows parallel light rays passing through a glass lens. State the name of this type of lens.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "convex / converging", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "convex / converging", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -3049,7 +3048,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one application of total internal reflection.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "fibre optics/ mirage etc.", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "fibre optics/ mirage etc.", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -3062,7 +3061,7 @@ export const CARDS: SecCard[] = [
     questionText: "What term is given to the distance marked X on the waveform shown?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "wavelength / λ", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "wavelength / λ", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -3085,7 +3084,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one difference between a transverse wave and a longitudinal wave.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "direction of vibration perpendicular (parallel) to the direction of motion", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "direction of vibration perpendicular (parallel) to the direction of motion", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -3098,7 +3097,7 @@ export const CARDS: SecCard[] = [
     questionText: "Sketch a diagram to show the diffraction of plane waves after passing through a narrow gap.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "Sketch a diagram to show the diffraction of plane waves after passing through a narrow gap.", marks: 6, contextNote: "The scheme answers with a sketch, priced \"(6)\" and \"[accept partial answer for 3]\".", ask: true },
+    { id: "r1", kind: "criterion", verbatim: "Sketch a diagram to show the diffraction of plane waves after passing through a narrow gap.", marks: 6, contextNote: "The scheme answers with a sketch, priced \"(6)\" and \"[accept partial answer for 3]\".", permittedMarks: [0,3,6], ask: true },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -3143,7 +3142,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the purpose of a transformer?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "change the voltage (of alternating current)", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "change the voltage (of alternating current)", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -3169,7 +3168,7 @@ export const CARDS: SecCard[] = [
     questionText: "Two 16 µF capacitors connected in parallel are shown. Calculate the effective capacitance of the combined capacitors.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "16+16 = 32 (µF)", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "16+16 = 32 (µF)", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -3207,7 +3206,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one difference between nuclear fission and nuclear fusion.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "fission: splitting of a large nucleus (to release energy) / fusion: joining of two smaller nuclei (to release energy)", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "fission: splitting of a large nucleus (to release energy) / fusion: joining of two smaller nuclei (to release energy)", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -3437,7 +3436,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name a technique that can be used to separate the salt, KCl, from the water.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "evaporation / distillation", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "evaporation / distillation", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -3536,7 +3535,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is meant by the term unsaturated?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "contains at least one carbon – carbon double (triple) bond", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "contains at least one carbon – carbon double (triple) bond", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -4406,7 +4405,7 @@ export const CARDS: SecCard[] = [
     questionText: "Use your graph to estimate the pressure of this gas when it occupies a volume of 3.5 litres.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "point", verbatim: "value from graph ≈ 260 kPa", marks: 9, contextNote: "(max 3 marks awarded if graph not used)" },
+    { id: "r1", kind: "criterion", verbatim: "value from graph ≈ 260 kPa", marks: 9, contextNote: "(max 3 marks awarded if graph not used)", permittedMarks: [0,3,9] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -4635,7 +4634,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the combined resistance of the two resistors.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "5 + 10 = 15 Ω", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "5 + 10 = 15 Ω", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -4659,7 +4658,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the current in the circuit.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "12/15 = 0.8 A", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "12/15 = 0.8 A", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -4683,7 +4682,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the power generated in the circuit.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "12 × 0.8 = 9.6 W", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "12 × 0.8 = 9.6 W", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -4895,7 +4894,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the power rating (wattage) of this air fryer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "150000/60 = 2500 W", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "150000/60 = 2500 W", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -5103,7 +5102,7 @@ export const CARDS: SecCard[] = [
     questionText: "What type of atomic orbital is shown on the right?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "s", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "s", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -5215,7 +5214,7 @@ export const CARDS: SecCard[] = [
     questionText: "How many molecules of oxygen are in 0.25 moles of oxygen gas (O₂)?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "0.25 × 6.0 × 10²³ = 1.5 × 10²³", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "0.25 × 6.0 × 10²³ = 1.5 × 10²³", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -5228,7 +5227,7 @@ export const CARDS: SecCard[] = [
     questionText: "Copy, complete and balance the following equation:",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "Na + H₂O → 1/2 H₂ + NaOH", marks: 6, contextNote: "The scheme prices this equation \"(3+3)\", for the two terms it sets in bold." },
+    { id: "r1", kind: "criterion", verbatim: "Na + H₂O → 1/2 H₂ + NaOH", marks: 6, contextNote: "The scheme prices this equation \"(3+3)\", for the two terms it sets in bold.", permittedMarks: [0,3,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -5251,7 +5250,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is meant by an amphoteric substance?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "can behave as both an acid and a base", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "can behave as both an acid and a base", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -5286,7 +5285,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the pH of 0.1 M solution of nitric acid (HNO₃).",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "–log₁₀(0.1) = 1", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "–log₁₀(0.1) = 1", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -5299,7 +5298,7 @@ export const CARDS: SecCard[] = [
     questionText: "State the chemical formula of copper(I) oxide.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "Cu₂O", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "Cu₂O", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -5326,7 +5325,7 @@ export const CARDS: SecCard[] = [
     questionText: "State Hess’s law.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "heat change for a reaction depends only on initial and final states", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "heat change for a reaction depends only on initial and final states", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -5339,7 +5338,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one use for ethanoic (acetic) acid.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "food flavouring/ food preservation/making esters", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "food flavouring/ food preservation/making esters", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -5352,7 +5351,7 @@ export const CARDS: SecCard[] = [
     questionText: "Which alcohol can undergo dehydration to form ethene (C₂H₄)?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "ethanol, C₂H₅OH", marks: 6, contextNote: "[accept partial answer for 3]" },
+    { id: "r1", kind: "criterion", verbatim: "ethanol, C₂H₅OH", marks: 6, contextNote: "[accept partial answer for 3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -5790,7 +5789,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the SI unit of energy?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "J / Nm", marks: 6, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "J / Nm", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
   } as SecCard,
   {
@@ -5803,7 +5802,7 @@ export const CARDS: SecCard[] = [
     questionText: "How long does it take a train, moving at a constant speed of 90 km/h, to travel 40 km?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "0.44 (hour) / 26.7(mins)", marks: 6, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "0.44 (hour) / 26.7(mins)", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
   } as SecCard,
   {
@@ -5816,7 +5815,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one of Newton’s laws of motion.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 6, contextNote: "The scheme prints only \"one law\" for this part, priced \"[6]\". It adds \"[accept F=ma]\". [accept partial answer for 4]", unprinted: true },
+    { id: "r1", kind: "criterion", verbatim: "one law [accept F=ma]", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
   } as SecCard,
   {
@@ -5829,7 +5828,7 @@ export const CARDS: SecCard[] = [
     questionText: "A loudspeaker produces sound waves with a frequency of 500 Hz. How many sound waves pass a point in 3 seconds?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "1500", marks: 6, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "1500", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
   } as SecCard,
   {
@@ -5842,7 +5841,7 @@ export const CARDS: SecCard[] = [
     questionText: "Pure zinc metal melts at 420 °C. What is this temperature on the absolute Kelvin scale?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "693 (K)", marks: 6, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "693 (K)", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
   } as SecCard,
   {
@@ -5855,7 +5854,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one assumption of the kinetic theory of gases.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "(large number of) particles or molecules / rapid motion / random motion / straight line motion / collisions occur (between particles or molecules) / collisions occur with walls of container / collisions elastic or involve neither loss nor gain of energy / negligible volume occupied by particles or molecules / negligible duration of collisions / no forces (between particles except during collisions)", marks: null, contextNote: "[accept partial answer for 4]", group: {"claimMax":1,"perOption":6,"options":["(large number of) particles or molecules","rapid motion","random motion","straight line motion","collisions occur (between particles or molecules)","collisions occur with walls of container","collisions elastic or involve neither loss nor gain of energy","negligible volume occupied by particles or molecules","negligible duration of collisions","no forces (between particles except during collisions)"]} },
+    { id: "r1", kind: "criterion", verbatim: "(large number of) particles or molecules / rapid motion / random motion / straight line motion / collisions occur (between particles or molecules) / collisions occur with walls of container / collisions elastic or involve neither loss nor gain of energy / negligible volume occupied by particles or molecules / negligible duration of collisions / no forces (between particles except during collisions)", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
   } as SecCard,
   {
@@ -5868,7 +5867,7 @@ export const CARDS: SecCard[] = [
     questionText: "State Charles’ law of gases.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "The volume (of a fixed mass of gas) is proportional to ( the absolute) temperature at constant pressure / V ∞ T", marks: 6, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "The volume (of a fixed mass of gas) is proportional to ( the absolute) temperature at constant pressure / V ∞ T", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
   } as SecCard,
   {
@@ -5881,7 +5880,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one use for a convex mirror.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "Rear view mirror / security / sunglasses / reflector", marks: null, contextNote: "[accept partial answer for 4]", group: {"claimMax":1,"perOption":6,"options":["Rear view mirror","security","sunglasses","reflector"]} },
+    { id: "r1", kind: "criterion", verbatim: "Rear view mirror / security / sunglasses / reflector", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
   } as SecCard,
   {
@@ -5894,7 +5893,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the focal length of a concave mirror with a radius of curvature of 25 cm?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "12.5(cm)", marks: 6, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "12.5(cm)", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
   } as SecCard,
   {
@@ -5907,7 +5906,7 @@ export const CARDS: SecCard[] = [
     questionText: "State a law of the reflection of light.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "Incident (ray), reflected (ray) and normal (ray) are all on the same plane / Angle of incidence equals the angle of reflection", marks: 6, contextNote: "[refraction instead of reflection (-1)]; [accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "Incident (ray), reflected (ray) and normal (ray) are all on the same plane / Angle of incidence equals the angle of reflection", marks: 6, contextNote: "[refraction instead of reflection (-1)]; [accept partial answer for 4]", permittedMarks: [0,4,5,6] },
     ],
   } as SecCard,
   {
@@ -5920,8 +5919,8 @@ export const CARDS: SecCard[] = [
     questionText: "Figure 1 shows an isolated negatively‐charged conductor. Copy the diagram and sketch the electric field pattern around it.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "radial lines", marks: 4 },
-    { id: "r2", kind: "criterion", verbatim: "arrows towards the conductor", marks: 2, contextNote: "[incorrect direction …( -1 )]; [accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "radial lines", marks: 4, contextNote: "[accept partial answer for 4]" },
+    { id: "r2", kind: "criterion", verbatim: "arrows towards the conductor", marks: 2, contextNote: "[incorrect direction …( -1 )]", permittedMarks: [0,1,2] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -5944,7 +5943,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the effective resistance of two 50 Ω resistors connected in series?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "100 (Ω)", marks: 6, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "100 (Ω)", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
   } as SecCard,
   {
@@ -5957,7 +5956,7 @@ export const CARDS: SecCard[] = [
     questionText: "Figure 2 shows a three‐pin plug which contains a removable fuse. Which effect of an electrical current may require the replacement of the fuse?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "heating", marks: 6, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "heating", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -5993,7 +5992,7 @@ export const CARDS: SecCard[] = [
     questionText: "An inductive mat can be used to charge smartphones wirelessly. State one law of electromagnetic induction.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "The size of the induced EMF is directly proportional to the rate of change of flux / direction of the induced current is always such as to oppose the change producing it", marks: 6, contextNote: "The scheme prices any one law \"[6]\", and also accepts the law as the formula shown below. [accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "The size of the induced EMF is directly proportional to the rate of change of flux / direction of the induced current is always such as to oppose the change producing it", marks: 6, contextNote: "The scheme prices any one law \"[6]\", and also accepts the law as the formula shown below. [accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
     figure: {
           "candId": "physics-and-chemistry-2024-ol-q1-o-scheme",
@@ -6015,8 +6014,8 @@ export const CARDS: SecCard[] = [
     questionText: "Copy the diagram in Figure 3 and sketch the magnetic field pattern produced by a straight current carrying conductor.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "shape", marks: 4 },
-    { id: "r2", kind: "criterion", verbatim: "direction indicated", marks: 2, contextNote: "[incorrect direction…( -1 )]; [accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "shape", marks: 4, contextNote: "[accept partial answer for 4]" },
+    { id: "r2", kind: "criterion", verbatim: "direction indicated", marks: 2, contextNote: "[incorrect direction…( -1 )]", permittedMarks: [0,1,2] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -6039,7 +6038,7 @@ export const CARDS: SecCard[] = [
     questionText: "Identify one method of detecting nuclear radiation.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "Geiger Muller tube / Solid State Detector / Ionisation Chamber / radon Detector / photographic film / electroscope / scintillations", marks: null, contextNote: "[accept partial answer for 4]", group: {"claimMax":1,"perOption":6,"options":["Geiger Muller tube","Solid State Detector","Ionisation Chamber","radon Detector","photographic film","electroscope","scintillations"]} },
+    { id: "r1", kind: "criterion", verbatim: "Geiger Muller tube / Solid State Detector / Ionisation Chamber / radon Detector / photographic film / electroscope / scintillations", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
   } as SecCard,
   {
@@ -6052,7 +6051,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name two types of nuclear reaction.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "fission / fusion", marks: null, group: {"claimMax":2,"perOption":4,"options":["fission","fusion"],"perOptionSteps":[4,2]} },
+    { id: "r1", kind: "anyN", verbatim: "fission / fusion", marks: null, contextNote: "[accept partial answer for 4]", group: {"claimMax":2,"perOption":4,"options":["fission","fusion"],"perOptionSteps":[4,2]} },
     ],
   } as SecCard,
   {
@@ -6066,7 +6065,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain what is meant by a standardised solution.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(a solution with) a known concentration", marks: 6, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "(a solution with) a known concentration", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
   } as SecCard,
   {
@@ -6096,7 +6095,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain why a conical flask is used when reacting the solutions.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "to avoid splashing / easier to swirl (without spilling)", marks: 6, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "to avoid splashing / easier to swirl (without spilling)", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
   } as SecCard,
   {
@@ -6110,7 +6109,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name the piece of glassware in Figure 20.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "burette", marks: 6, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "burette", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -6134,7 +6133,7 @@ export const CARDS: SecCard[] = [
     questionText: "State two safety precautions taken when carrying out a titration.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 12, contextNote: "The scheme prints only \"two precautions\" for this part, priced \"[6 + 6]\". [accept partial answer for 4]", unprinted: true },
+    { id: "r1", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 12, contextNote: "The scheme prints only \"two precautions\" for this part, priced \"[6 + 6]\". [accept partial answer for 4]", permittedMarks: [0,4,6,12], unprinted: true },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -6158,7 +6157,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one precaution when preparing the piece of glassware for use in the titration.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "Rinse with deionised water/ rinse with HCl / fill using a funnel/ fill part below the tap", marks: 6, contextNote: "The scheme ends this list \"etc\" and prints \"one precaution [6]\". [accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "Rinse with deionised water/ rinse with HCl / fill using a funnel/ fill part below the tap", marks: 6, contextNote: "The scheme ends this list \"etc\" and prints \"one precaution [6]\". [accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -6182,7 +6181,7 @@ export const CARDS: SecCard[] = [
     questionText: "What additional substance was needed to show the end point?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "indicator", marks: 6, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "indicator", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -6206,7 +6205,7 @@ export const CARDS: SecCard[] = [
     questionText: "Copy and complete the equation below:",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "NaCl", marks: 6, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "NaCl", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -6265,7 +6264,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain the underlined term.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "carbon atoms are in (branched, straight or closed) chains / does not contain a benzene ring", marks: 6, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "carbon atoms are in (branched, straight or closed) chains / does not contain a benzene ring", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -6289,7 +6288,7 @@ export const CARDS: SecCard[] = [
     questionText: "Sketch the structural formula of a molecule of butane.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "Sketch the structural formula of a molecule of butane.", marks: 6, contextNote: "The scheme draws the structure, shown below, and prices it \"structural formula shown [6]\". [accept partial answer for 4]", ask: true },
+    { id: "r1", kind: "criterion", verbatim: "Sketch the structural formula of a molecule of butane.", marks: 6, contextNote: "The scheme draws the structure, shown below, and prices it \"structural formula shown [6]\". [accept partial answer for 4]", permittedMarks: [0,4,6], ask: true },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -6322,7 +6321,7 @@ export const CARDS: SecCard[] = [
     questionText: "State another use of butane gas.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "(fuel for) cigarette lighters / (fuel for)heating / (a propellant in)aerosols, a refrigerant", marks: null, contextNote: "[accept partial answer for 4]", group: {"claimMax":1,"perOption":6,"options":["(fuel for) cigarette lighters","(fuel for)heating","(a propellant in)aerosols, a refrigerant"]} },
+    { id: "r1", kind: "criterion", verbatim: "(fuel for) cigarette lighters / (fuel for)heating / (a propellant in)aerosols, a refrigerant", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -6346,7 +6345,7 @@ export const CARDS: SecCard[] = [
     questionText: "In organic chemistry, what is meant by a homologous series?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "compounds with the same functional group /( successive members) differ by CH₂", marks: 6, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "compounds with the same functional group /( successive members) differ by CH₂", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -6370,7 +6369,7 @@ export const CARDS: SecCard[] = [
     questionText: "State the chemical formula of a compound before butane in its homologous series.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "C₃H₈", marks: 6, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "C₃H₈", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -6394,7 +6393,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why are benzene and butane both classified as hydrocarbons?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "composed of hydrogen and carbon atoms (only)", marks: 6, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "composed of hydrogen and carbon atoms (only)", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -6418,7 +6417,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one difference between the structure of a molecule of butane and a molecule of benzene.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "aromatic ring structure (in benzene) /more C in benzene / more H in butane", marks: 6, contextNote: "The scheme prices any one \"[6]\". [accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "aromatic ring structure (in benzene) /more C in benzene / more H in butane", marks: 6, contextNote: "The scheme prices any one \"[6]\". [accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -6442,7 +6441,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the significance of the value of the heat of reaction being a negative quantity?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(indicates) an exothermic reaction / heat is given out", marks: 6, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "(indicates) an exothermic reaction / heat is given out", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -6466,7 +6465,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the heat of combustion of butane.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "2880( kJ mol⁻¹)", marks: 6, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "2880( kJ mol⁻¹)", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -6490,7 +6489,7 @@ export const CARDS: SecCard[] = [
     questionText: "How many moles of butane would release 28 800 kJ of heat energy?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "10 (moles)", marks: 6, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "10 (moles)", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -6514,7 +6513,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one condition that could lead to the formation of carbon monoxide (CO) in the above reaction.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "low levels of oxygen / poor ventilation", marks: 6, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "low levels of oxygen / poor ventilation", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -6538,7 +6537,7 @@ export const CARDS: SecCard[] = [
     questionText: "Identify solid A used in stage I.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "sodium sulfite", marks: 6, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "sodium sulfite", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -6571,7 +6570,7 @@ export const CARDS: SecCard[] = [
     questionText: "Identify liquid B.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "sulphuric acid", marks: 6, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "sulphuric acid", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -6595,7 +6594,7 @@ export const CARDS: SecCard[] = [
     questionText: "Which product in the reaction is removed by liquid B in stage II?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "H₂O", marks: 6, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "H₂O", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -6628,7 +6627,7 @@ export const CARDS: SecCard[] = [
     questionText: "What does this method of collection tell you about the density of SO₂ compared to the density of air?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "density greater than air", marks: 6, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "density greater than air", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -6652,7 +6651,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe a chemical test to verify that SO₂ is an acidic gas.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "Describe a chemical test to verify that SO₂ is an acidic gas.", marks: 6, contextNote: "The scheme's answer, shown below, is priced \"[6]\". [accept partial answer for 4]", ask: true },
+    { id: "r1", kind: "criterion", verbatim: "Describe a chemical test to verify that SO₂ is an acidic gas.", marks: 6, contextNote: "The scheme's answer, shown below, is priced \"[6]\". [accept partial answer for 4]", permittedMarks: [0,4,6], ask: true },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -6709,7 +6708,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is meant by a mole of a substance?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "amount of a substance that contains 6× 10²³ atoms or molecules", marks: 6, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "amount of a substance that contains 6× 10²³ atoms or molecules", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -6733,7 +6732,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the mass of one mole of Li₂O₂.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "46( g)", marks: 6, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "46( g)", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -6757,7 +6756,7 @@ export const CARDS: SecCard[] = [
     questionText: "When 552 g of Li₂O₂ are completely reacted with CO₂, calculate the number of moles of Li₂O₂ reacted,",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "12 (moles)", marks: 6, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "12 (moles)", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -6805,7 +6804,7 @@ export const CARDS: SecCard[] = [
     questionText: "When 552 g of Li₂O₂ are completely reacted with CO₂, calculate the volume of CO₂ absorbed at STP.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "268.8(L)", marks: 6, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "268.8(L)", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -6829,7 +6828,7 @@ export const CARDS: SecCard[] = [
     questionText: "Suggest a reason why this type of reaction would be useful in crewed space missions.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(It provides) oxygen (to breathe)", marks: 6, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "(It provides) oxygen (to breathe)", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -6900,8 +6899,8 @@ export const CARDS: SecCard[] = [
     questionText: "Sketch the shape of a molecule of any of the hydrides to show the position of the atoms.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "correct bonds", marks: 4 },
-    { id: "r2", kind: "criterion", verbatim: "correct shape", marks: 2, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "correct bonds", marks: 4, contextNote: "[accept partial answer for 4]" },
+    { id: "r2", kind: "criterion", verbatim: "correct shape", marks: 2 },
     ],
   } as SecCard,
   {
@@ -6914,7 +6913,7 @@ export const CARDS: SecCard[] = [
     questionText: "(i) State the principle of conservation of energy.\n(iii) potential energy.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 18,
     rows: [
-    { id: "r1", kind: "point", verbatim: "energy cannot be created or destroyed but can be converted from one form to another", marks: null, contextNote: "The scheme prices these parts together with one cell, [9+6+3], and prints no mark beside each part or line: the card is scored on its total, 18." },
+    { id: "r1", kind: "point", verbatim: "energy cannot be created or destroyed but can be converted from one form to another", marks: null, contextNote: "The scheme prices these parts together with one cell, [9+6+3], and prints no mark beside each part or line: the card is scored on its total, 18.\n[accept partial answer for 4]" },
     { id: "r2", kind: "point", verbatim: "force × distance /Fxs", marks: null },
     { id: "r3", kind: "point", verbatim: "mass×acceleration due to gravity×height /mgh /energy stored (in an object due to its position", marks: null },
     ],
@@ -6930,7 +6929,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the weight of a bowling ball of mass 6.1 kg.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "weight = (6.1)(9.8) = 59.8 N", marks: 6, contextNote: "The scheme prices this line \"[4+2]\". [no unit or incorrect unit (-1)] [accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "weight = (6.1)(9.8) = 59.8 N", marks: 6, contextNote: "The scheme prices this line \"[4+2]\". [no unit or incorrect unit (-1)] [accept partial answer for 4]", permittedMarks: [0,2,4,5,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -7002,8 +7001,8 @@ export const CARDS: SecCard[] = [
     questionText: "Sketch a diagram showing the forces acting on the bowling ball when it is held at this height.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "arrow up", marks: 4 },
-    { id: "r2", kind: "criterion", verbatim: "equal arrow down", marks: 2, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "arrow up", marks: 4, contextNote: "[accept partial answer for 4]" },
+    { id: "r2", kind: "criterion", verbatim: "equal arrow down", marks: 2 },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -7027,7 +7026,7 @@ export const CARDS: SecCard[] = [
     questionText: "State two factors which affect the kinetic energy of a moving bowling ball.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "mass / speed", marks: null, group: {"claimMax":2,"perOption":4,"options":["mass","speed"],"perOptionSteps":[4,2]} },
+    { id: "r1", kind: "anyN", verbatim: "mass / speed", marks: null, contextNote: "[accept partial answer for 4]", group: {"claimMax":2,"perOption":4,"options":["mass","speed"],"perOptionSteps":[4,2]} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -7064,8 +7063,8 @@ export const CARDS: SecCard[] = [
     questionText: "What do the symbols G and M stand for?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "G = gravitational constant", marks: 4 },
-    { id: "r2", kind: "point", verbatim: "M = mass", marks: 2, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "point", verbatim: "G = gravitational constant", marks: 4, contextNote: "[accept partial answer for 4]" },
+    { id: "r2", kind: "point", verbatim: "M = mass", marks: 2 },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -7098,7 +7097,7 @@ export const CARDS: SecCard[] = [
     questionText: "Compare the vertical motion due to gravity of a feather and a bowling ball when dropped from the same height above the surface of the moon.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "both fall at the same rate", marks: 6, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "both fall at the same rate", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -7131,7 +7130,7 @@ export const CARDS: SecCard[] = [
     questionText: "Copy Figure 5 and label r, the angle of refraction.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "identify angle of refraction", marks: 6, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "identify angle of refraction", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -7155,7 +7154,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one of the laws of refraction.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "Incident (ray),refracted ( ray) and normal (ray) are all on the same plane / the sin of the angle of incidence is proportional to the sine of the angle of refraction /sin i∞ sin r", marks: 6, contextNote: "The scheme prices any one law \"[6]\". [reflection instead of refraction..(-1)] [accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "Incident (ray),refracted ( ray) and normal (ray) are all on the same plane / the sin of the angle of incidence is proportional to the sine of the angle of refraction /sin i∞ sin r", marks: 6, contextNote: "The scheme prices any one law \"[6]\". [reflection instead of refraction..(-1)] [accept partial answer for 4]", permittedMarks: [0,4,5,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -7179,10 +7178,10 @@ export const CARDS: SecCard[] = [
     questionText: "Describe how to show the path of a light ray through a glass block.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "pins", marks: 4, route: "pins" },
+    { id: "r1", kind: "point", verbatim: "pins", marks: 4, contextNote: "[accept partial answer for 4]", route: "pins" },
     { id: "r2", kind: "point", verbatim: "lined up", marks: 2, route: "pins" },
-    { id: "r3", kind: "point", verbatim: "ray box", marks: 4, route: "ray-box" },
-    { id: "r4", kind: "point", verbatim: "ray shone through block", marks: 2, contextNote: "[accept partial answer for 4]", route: "ray-box" },
+    { id: "r3", kind: "point", verbatim: "ray box", marks: 4, contextNote: "[accept partial answer for 4]", route: "ray-box" },
+    { id: "r4", kind: "point", verbatim: "ray shone through block", marks: 2, route: "ray-box" },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -7206,7 +7205,7 @@ export const CARDS: SecCard[] = [
     questionText: "What would you use to measure the angle of refraction?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "protractor", marks: 6, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "protractor", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -7230,7 +7229,7 @@ export const CARDS: SecCard[] = [
     questionText: "What name is given to the angle labelled X in this case?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "critical angle", marks: 6, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "critical angle", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -7287,8 +7286,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe, with the aid of a diagram, the path of the light ray when angle X is increased.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "point", verbatim: "incident ray", marks: 6 },
-    { id: "r2", kind: "point", verbatim: "reflected ray showing total internal reflection", marks: 3, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "incident ray", marks: 9, contextNote: "(6)\nreflected ray showing total internal reflection (3)\n[accept partial answer for 4]", permittedMarks: [0,3,4,6,9] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -7312,7 +7310,7 @@ export const CARDS: SecCard[] = [
     questionText: "Copy and complete the diagram showing the path of the rays after they pass through the lens.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "converging rays shown", marks: 6, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "converging rays shown", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -7360,7 +7358,7 @@ export const CARDS: SecCard[] = [
     questionText: "State two uses of lenses.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 9, contextNote: "The scheme prints only \"two uses\" for this part, priced \"[6+3]\". [accept partial answer for 4]", unprinted: true },
+    { id: "r1", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 9, contextNote: "The scheme prints only \"two uses\" for this part, priced \"[6+3]\". [accept partial answer for 4]", permittedMarks: [0,4,6,9], unprinted: true },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -7384,7 +7382,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the name given to the type of image that can be formed on a screen?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "real", marks: 6, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "real", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -7408,7 +7406,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain the underlined term.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "a property of a material that changes measurably with temperature", marks: 6, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "a property of a material that changes measurably with temperature", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -7432,7 +7430,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one other example of a thermometric property.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 4, contextNote: "The scheme prints only \"any other example of a thermometric property\" for this part, priced \"[4]\". [accept partial answer for 2]", unprinted: true },
+    { id: "r1", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 4, contextNote: "The scheme prints only \"any other example of a thermometric property\" for this part, priced \"[4]\". [accept partial answer for 2]", permittedMarks: [0,2,4], unprinted: true },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -7456,7 +7454,7 @@ export const CARDS: SecCard[] = [
     questionText: "Identify the two fixed points used to establish the Celsius scale.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "0 (°C) / freezing point of water / 100(°C ) / boiling point of water", marks: null, group: {"claimMax":2,"perOption":6,"options":["0 (°C) / freezing point of water","100(°C ) / boiling point of water"],"perOptionSteps":[6,2]} },
+    { id: "r1", kind: "criterion", verbatim: "0 (°C) / freezing point of water\n100(°C ) / boiling point of water", marks: 8, contextNote: "(6 + 2)\n[accept partial answer for 4]", permittedMarks: [0,4,6,8] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -7506,7 +7504,7 @@ export const CARDS: SecCard[] = [
     questionText: "Use your graph to estimate the temperature when the resistance is 50 kΩ.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "14( °C)", marks: 6, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "14( °C)", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -7564,7 +7562,7 @@ export const CARDS: SecCard[] = [
     questionText: "Use Boyle’s law to predict the volume of the gas, when the pressure applied to the syringe is doubled, if it remains at room temperature.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "10( cm³)", marks: 6, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "10( cm³)", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -7588,7 +7586,7 @@ export const CARDS: SecCard[] = [
     questionText: "What term is given to the gas which obeys the gas laws over all conditions?",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "r1", kind: "point", verbatim: "ideal gas", marks: 7, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "ideal gas", marks: 7, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,7] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -7611,7 +7609,7 @@ export const CARDS: SecCard[] = [
     questionText: "State Ohm’s law.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "current is proportional to voltage / voltage = current × resistance", marks: 6, contextNote: "[constant temperature omitted ..(-1)]; [accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "current is proportional to voltage / voltage = current × resistance", marks: 6, contextNote: "[constant temperature omitted ..(-1)]; [accept partial answer for 4]", permittedMarks: [0,4,5,6] },
     ],
   } as SecCard,
   {
@@ -7652,7 +7650,7 @@ export const CARDS: SecCard[] = [
     questionText: "How does the graph show that the resistor verified Ohm’s law?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "straight line through origin", marks: 6, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "straight line through origin", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -7676,7 +7674,7 @@ export const CARDS: SecCard[] = [
     questionText: "Use your graph to estimate the voltage across the resistor when the current is 0.55 A.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "7.33( V)", marks: 6, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "7.33( V)", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -7699,7 +7697,7 @@ export const CARDS: SecCard[] = [
     questionText: "Define capacitance.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "ratio of charge to its voltage", marks: 6, contextNote: "The scheme also accepts the definition written as a fraction, shown below. [accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "ratio of charge to its voltage", marks: 6, contextNote: "The scheme also accepts the definition written as a fraction, shown below. [accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
     figure: {
           "candId": "physics-and-chemistry-2024-ol-q5-b-i-scheme",
@@ -7722,7 +7720,7 @@ export const CARDS: SecCard[] = [
     questionText: "A battery can be used in place of the PSU to give the same result. Explain why.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "it provides d.c.", marks: 6, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "it provides d.c.", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -7770,7 +7768,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why is an a.c. power supply necessary to ensure that the lamp remains lit?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "capacitor allows alternating current to flow", marks: 6, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "capacitor allows alternating current to flow", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -7842,8 +7840,8 @@ export const CARDS: SecCard[] = [
     questionText: "State the principle of conservation of momentum.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(in a closed system ) momentum before equals momentum after / (in a closed system)", marks: 6, contextNote: "[accept partial answer for 4]", route: "words" },
-    { id: "r2", kind: "point", verbatim: "m₁u₁ + m₂u₂ = m₁v₁ + m₂v₂ or (m₁ + m₂)v", marks: 6, contextNote: "[accept partial answer for 4]", route: "equation" },
+    { id: "r1", kind: "criterion", verbatim: "(in a closed system ) momentum before equals momentum after / (in a closed system)", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6], route: "words" },
+    { id: "r2", kind: "criterion", verbatim: "m₁u₁ + m₂u₂ = m₁v₁ + m₂v₂ or (m₁ + m₂)v", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6], route: "equation" },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -7867,7 +7865,7 @@ export const CARDS: SecCard[] = [
     questionText: "State the SI unit of mass.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "kilogram / kg", marks: 6, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "kilogram / kg", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -7891,7 +7889,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the momentum of ball A before the collision,",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "0.140 (kg m s⁻¹)", marks: 6, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "0.140 (kg m s⁻¹)", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -7915,7 +7913,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the momentum of ball B before the collision,",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "0 (kg m s⁻¹)", marks: 6, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "0 (kg m s⁻¹)", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -7939,7 +7937,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the momentum of ball A after the collision,",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r1", kind: "point", verbatim: "0.092( kg m s⁻¹)", marks: 3, contextNote: "[accept partial answer for 2]" },
+    { id: "r1", kind: "criterion", verbatim: "0.092( kg m s⁻¹)", marks: 3, contextNote: "[accept partial answer for 2]", permittedMarks: [0,2,3] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -7963,7 +7961,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the velocity of ball B after the collision.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "0.29( m s⁻¹)", marks: 6, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "0.29( m s⁻¹)", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -7987,7 +7985,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is meant by the underlined term?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "one wavelength / one colour", marks: 6, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "one wavelength / one colour", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -8011,7 +8009,7 @@ export const CARDS: SecCard[] = [
     questionText: "Identify a source of monochromatic light.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "laser / sodium vapour lamp", marks: null, contextNote: "[accept partial answer for 4]", group: {"claimMax":1,"perOption":6,"options":["laser","sodium vapour lamp"]} },
+    { id: "r1", kind: "criterion", verbatim: "laser / sodium vapour lamp", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -8035,7 +8033,7 @@ export const CARDS: SecCard[] = [
     questionText: "Copy the diagram and show the path of the wavefront after it passes through the narrow slit.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "waves spreading out", marks: 6, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "waves spreading out", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -8059,7 +8057,7 @@ export const CARDS: SecCard[] = [
     questionText: "Which two wave phenomena occur in the formation of this pattern?",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "diffraction / interference", marks: null, group: {"claimMax":2,"perOption":6,"options":["diffraction","interference"],"perOptionSteps":[6,3]} },
+    { id: "r1", kind: "criterion", verbatim: "diffraction\ninterference", marks: 9, contextNote: "(6 + 3)\n[accept partial answer for 4]", permittedMarks: [0,4,6,9] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -8083,7 +8081,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is observed if white light passes through this pair of narrow slits?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "spectra / white at the centre", marks: 6, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "spectra / white at the centre", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -8131,7 +8129,7 @@ export const CARDS: SecCard[] = [
     questionText: "How should the metal be prepared before it is placed on the cap?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "cleaned", marks: 6, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "cleaned", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -8155,7 +8153,7 @@ export const CARDS: SecCard[] = [
     questionText: "State the overall type of charge that should be present on the leaves before switching on the lamp.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "negative", marks: 6, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "negative", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -8203,7 +8201,7 @@ export const CARDS: SecCard[] = [
     questionText: "Which sub‐atomic particle can be added to an atom to form an isotope?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "neutron", marks: 6, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "neutron", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
   } as SecCard,
   {
@@ -8217,7 +8215,7 @@ export const CARDS: SecCard[] = [
     questionText: "Which sub‐atomic particle is emitted in beta emission?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "electron", marks: 6, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "electron", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
   } as SecCard,
   {
@@ -8231,7 +8229,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is meant by the underlined term?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "time taken for half of the nuclei in a sample to decay", marks: 6, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "time taken for half of the nuclei in a sample to decay", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
   } as SecCard,
   {
@@ -8245,7 +8243,7 @@ export const CARDS: SecCard[] = [
     questionText: "How many half‐lives have passed after 24.6 years?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "two half-lives", marks: 6, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "two half-lives", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
   } as SecCard,
   {
@@ -8273,7 +8271,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one precaution taken when working with radioactive isotopes.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 6, contextNote: "The scheme prints only \"one precaution\" for this part, priced \"[6]\". [accept partial answer for 4]", unprinted: true },
+    { id: "r1", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 6, contextNote: "The scheme prints only \"one precaution\" for this part, priced \"[6]\". [accept partial answer for 4]", permittedMarks: [0,4,6], unprinted: true },
     ],
   } as SecCard,
   {
@@ -8286,7 +8284,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain what is meant by the atomic number of an atom of an element.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "number of protons in the nucleus", marks: 6, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "number of protons in the nucleus", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
   } as SecCard,
   {
@@ -8299,7 +8297,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the maximum number of electrons in a p‐orbital?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "two", marks: 6, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "two", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
   } as SecCard,
   {
@@ -8335,7 +8333,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the difference between an atom and an ion?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "atom is neutral / ion has a charge", marks: 6, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "atom is neutral / ion has a charge", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
   } as SecCard,
   {
@@ -8348,7 +8346,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one characteristic of metallic bonding.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "delocalized electrons / malleability / ductility / lustre / high thermal conductivity", marks: null, contextNote: "[accept partial answer for 4]", group: {"claimMax":1,"perOption":6,"options":["delocalized electrons","malleability","ductility","lustre","high thermal conductivity"]} },
+    { id: "r1", kind: "criterion", verbatim: "delocalized electrons / malleability / ductility / lustre / high thermal conductivity", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
   } as SecCard,
   {
@@ -8361,7 +8359,7 @@ export const CARDS: SecCard[] = [
     questionText: "Define the electronegativity of an atom of an element.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "measure of attraction for shared pair of) electrons in a covalent bond", marks: 6, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "measure of attraction for shared pair of) electrons in a covalent bond", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
   } as SecCard,
   {
@@ -8374,7 +8372,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name a substance containing hydrogen bonding.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "Water / Ammonia / Hydrogen Fluoride", marks: null, contextNote: "[accept partial answer for 4]", group: {"claimMax":1,"perOption":6,"options":["Water","Ammonia","Hydrogen Fluoride"]} },
+    { id: "r1", kind: "criterion", verbatim: "Water / Ammonia / Hydrogen Fluoride", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
   } as SecCard,
   {
@@ -8387,7 +8385,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the percentage by mass of oxygen in beryllium oxide (BeO). [Be = 9, O = 16]",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "64%", marks: 6, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "64%", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
   } as SecCard,
   {
@@ -8400,7 +8398,7 @@ export const CARDS: SecCard[] = [
     questionText: "The modelling balloon shown in Figure 17 was inflated with 0.033 mol of nitrogen gas. How many molecules of nitrogen does it contain?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "1.98×10²² molecules", marks: 6, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "1.98×10²² molecules", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -8423,7 +8421,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the purpose of a catalyst in the decomposition of hydrogen peroxide?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "increases the rate of reaction", marks: 6, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "increases the rate of reaction", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
   } as SecCard,
   {
@@ -8436,7 +8434,7 @@ export const CARDS: SecCard[] = [
     questionText: "State Hess’s law.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "heat change for a reaction independent of path followed / depends only on initial and final states", marks: 6, contextNote: "[evolved instead of change ...(-1)]; [accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "heat change for a reaction independent of path followed / depends only on initial and final states", marks: 6, contextNote: "[evolved instead of change ...(-1)]; [accept partial answer for 4]", permittedMarks: [0,4,5,6] },
     ],
   } as SecCard,
   {
@@ -8449,7 +8447,7 @@ export const CARDS: SecCard[] = [
     questionText: "Copy and complete the following reaction between a metal and an acid:",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "ZnSO₄ ,H₂", marks: 6, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "ZnSO₄ ,H₂", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -8472,7 +8470,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the pH of 0.045 M solution of nitric acid (HNO₃).",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "1.3", marks: 6, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "1.3", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
   } as SecCard,
   {
@@ -8485,7 +8483,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name two gases formed during the electrolysis of water.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "hydrogen / oxygen", marks: null, group: {"claimMax":2,"perOption":4,"options":["hydrogen","oxygen"],"perOptionSteps":[4,2]} },
+    { id: "r1", kind: "anyN", verbatim: "hydrogen / oxygen", marks: null, contextNote: "[accept partial answer for 4]", group: {"claimMax":2,"perOption":4,"options":["hydrogen","oxygen"],"perOptionSteps":[4,2]} },
     ],
   } as SecCard,
   {
@@ -8498,7 +8496,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name a chemical used to test for unsaturation of a hydrocarbon.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "bromine test / acidified potassium permanganate", marks: null, contextNote: "[accept partial answer for 4]", group: {"claimMax":1,"perOption":6,"options":["bromine test","acidified potassium permanganate"]} },
+    { id: "r1", kind: "criterion", verbatim: "bromine test / acidified potassium permanganate", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
   } as SecCard,
   {
@@ -8511,7 +8509,7 @@ export const CARDS: SecCard[] = [
     questionText: "How many electrons are present in the triple bond between the two carbon atoms in ethyne (C₂H₂)?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "six", marks: 6, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "six", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
   } as SecCard,
   {
@@ -8524,7 +8522,7 @@ export const CARDS: SecCard[] = [
     questionText: "State the name of the molecule represented by the structural formula in Figure 18.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "ethanol", marks: 6, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "ethanol", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -8547,7 +8545,7 @@ export const CARDS: SecCard[] = [
     questionText: "State a property of an ester.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "Polar / soluble in water / flammable", marks: null, contextNote: "[accept partial answer for 4]", group: {"claimMax":1,"perOption":6,"options":["Polar","soluble in water","flammable"]} },
+    { id: "r1", kind: "criterion", verbatim: "Polar / soluble in water / flammable", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
   } as SecCard,
   {
@@ -8612,7 +8610,7 @@ export const CARDS: SecCard[] = [
     questionText: "Sketch an s‐orbital.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "orbital shape", marks: 6, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "orbital shape", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -8636,7 +8634,7 @@ export const CARDS: SecCard[] = [
     questionText: "State the electron configuration of helium.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "1s²", marks: 6, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "1s²", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -8660,7 +8658,7 @@ export const CARDS: SecCard[] = [
     questionText: "What type of bonding is shown in Figure 19?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(pure) covalent bonding", marks: 6, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "(pure) covalent bonding", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -8708,7 +8706,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one use for hydrogen gas.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "fuel / production of ammonia", marks: null, contextNote: "[accept partial answer for 4]", group: {"claimMax":1,"perOption":6,"options":["fuel","production of ammonia"]} },
+    { id: "r1", kind: "criterion", verbatim: "fuel / production of ammonia", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -8732,7 +8730,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain why helium does not combine with other atoms.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "outermost shell is full / Helium is stable", marks: 6, contextNote: "[allow full energy level ...(6)]; [accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "outermost shell is full / Helium is stable", marks: 6, contextNote: "[allow full energy level ...(6)]; [accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -8756,7 +8754,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one use for helium gas.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "balloons / air bags / production of semi conductor chips", marks: null, contextNote: "[accept partial answer for 4]", group: {"claimMax":1,"perOption":6,"options":["balloons","air bags","production of semi conductor chips"]} },
+    { id: "r1", kind: "criterion", verbatim: "balloons / air bags / production of semi conductor chips", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -8780,7 +8778,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain the underlined word in terms of the movement of electrons.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "loss of electrons", marks: 6, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "loss of electrons", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
   } as SecCard,
   {
@@ -8794,7 +8792,7 @@ export const CARDS: SecCard[] = [
     questionText: "Which substance is oxidised in the following reaction?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "Mg", marks: 6, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "Mg", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -8818,8 +8816,7 @@ export const CARDS: SecCard[] = [
     questionText: "Copy and complete the equation for the following redox reaction:",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "point", verbatim: "Cu", marks: 6 },
-    { id: "r2", kind: "point", verbatim: "H₂O", marks: 6, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "Cu", marks: 12, contextNote: "(6)\nH₂O (6)\n[accept partial answer for 4]", permittedMarks: [0,4,6,12] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -8843,7 +8840,7 @@ export const CARDS: SecCard[] = [
     questionText: "Identify the oxidising agent in the redox reaction from part (iii).",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "Cu / CuO", marks: 6, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "Cu / CuO", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -8866,7 +8863,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is a base according to the Brønsted‐Lowry theory?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "proton acceptor", marks: 6, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "proton acceptor", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
   } as SecCard,
   {
@@ -8879,7 +8876,7 @@ export const CARDS: SecCard[] = [
     questionText: "Identify the two bases in the following reaction: NH₄⁺ + OH⁻ ⇌ NH₃ + H₂O",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "OH⁻ / NH₃", marks: null, group: {"claimMax":2,"perOption":6,"options":["OH⁻","NH₃"]} },
+    { id: "r1", kind: "criterion", verbatim: "OH⁻\nNH₃", marks: 12, contextNote: "(6 + 6)\n[accept partial answer for 4]", permittedMarks: [0,4,6,12] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -8902,7 +8899,7 @@ export const CARDS: SecCard[] = [
     questionText: "State one example of an acid‐base conjugate pair in this reaction.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "NH₃&NH₄⁺ or OH⁻&H₂O", marks: 6, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "NH₃&NH₄⁺ or OH⁻&H₂O", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -8925,7 +8922,7 @@ export const CARDS: SecCard[] = [
     questionText: "What term is used to describe bases which do not fully dissociate?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "weak", marks: 6, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "weak", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
   } as SecCard,
   {
@@ -8938,7 +8935,7 @@ export const CARDS: SecCard[] = [
     questionText: "A base which dissolves in water will form an alkaline solution. State a typical pH value for such a solution.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "between 7 and 14", marks: 6, contextNote: "[accept partial answer for 4]" },
+    { id: "r1", kind: "criterion", verbatim: "between 7 and 14", marks: 6, contextNote: "[accept partial answer for 4]", permittedMarks: [0,4,6] },
     ],
   } as SecCard,
   {
@@ -9235,7 +9232,7 @@ export const CARDS: SecCard[] = [
     questionText: "Taking the charge of an electron as –1, what is the charge of an alpha particle?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "+2", marks: 6, contextNote: "[allow ‘+’ for …3] [allow ‘–2’ for …3]" },
+    { id: "r1", kind: "criterion", verbatim: "+2", marks: 6, contextNote: "[allow ‘+’ for …3] [allow ‘–2’ for …3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -9901,7 +9898,7 @@ export const CARDS: SecCard[] = [
     questionText: "Consider the descriptions in the table relating to the electrolysis of molten sodium chloride (NaCl) using inert electrodes. A Loss of electrons during a reaction B Negative electrode C Electrode where oxidation occurs D Species oxidised during the electrolysis E Particles that conduct electricity through the molten electrolyte F Gain of electrons during a reaction G Species reduced during the electrolysis In your answerbook match each term below with its description (A, B, C, D, E, F or G) in the table. cathode anode Na⁺ ions oxidation reduction Cl⁻ What are the two products of the electrolysis of molten sodium chloride? Suggest a suitable material for use as the inert electrodes.",
     tariffModel: {"kind":"fixed"}, totalMarks: 33,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "cathode / anode / Na⁺ / ions / oxidation / reduction / Cl⁻", marks: null, group: {"claimMax":6,"perOption":9,"options":["cathode","anode","Na⁺","ions","oxidation","reduction","Cl⁻"],"perOptionSteps":[9,6,3,2,2,2]} },
+    { id: "r1", kind: "anyN", verbatim: "B — cathode / C — anode / G — Na⁺ / E — ions / A — oxidation / F — reduction / D — Cl⁻", marks: null, group: {"claimMax":6,"perOption":9,"options":["B — cathode","C — anode","G — Na⁺","E — ions","A — oxidation","F — reduction","D — Cl⁻"],"perOptionSteps":[9,6,3,2,2,2]} },
     { id: "r2", kind: "point", verbatim: "sodium (metal) or Na", marks: 3 },
     { id: "r3", kind: "point", verbatim: "chlorine (gas) or Cl₂", marks: 3 },
     { id: "r4", kind: "point", verbatim: "carbon or graphite or C or platinum or Pt", marks: 3 },
@@ -10124,7 +10121,7 @@ export const CARDS: SecCard[] = [
     questionText: "State the S.I. unit of mass.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "kilogram / kg", marks: 6, contextNote: "[allow ‘grams’ or ‘g’ for …3]" },
+    { id: "r1", kind: "criterion", verbatim: "kilogram / kg", marks: 6, contextNote: "[allow ‘grams’ or ‘g’ for …3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -10341,7 +10338,7 @@ export const CARDS: SecCard[] = [
     questionText: "State the laws of reflection of light.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "point", verbatim: "angle of incidence equal to", marks: 4, contextNote: "[allow ‘ί = R’ for …3]" },
+    { id: "r1", kind: "criterion", verbatim: "angle of incidence equal to", marks: 4, contextNote: "[allow ‘ί = R’ for …3]", permittedMarks: [0,3,4] },
     { id: "r2", kind: "point", verbatim: "angle of reflection", marks: 2, contextNote: "[‘refraction’ instead of ‘reflection’ (–3) but once only for both laws]" },
     { id: "r3", kind: "point", verbatim: "the incident ray or beam, the reflected ray or beam, and the normal, all in the same plane", marks: 6, contextNote: "[‘normal’ omitted (–1)] [reference to only two of: incident ray, reflected ray, normal (–1)]" },
     ],
@@ -10488,7 +10485,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain the term real image.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "formed by intersection of light rays / can be formed on a screen / formed in front of mirror", marks: 6, contextNote: "[allow ‘inverted’ for …3]" },
+    { id: "r1", kind: "criterion", verbatim: "formed by intersection of light rays / can be formed on a screen / formed in front of mirror", marks: 6, contextNote: "[allow ‘inverted’ for …3]", permittedMarks: [0,3,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -10833,7 +10830,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r1", kind: "point", verbatim: "V = IR / I =V/R / I = 12 ÷ 300", marks: 4 },
-    { id: "r2", kind: "point", verbatim: "(⇒ I =) 0.04 A", marks: 2, contextNote: "[no unit or incorrect unit (–1)]" },
+    { id: "r2", kind: "criterion", verbatim: "(⇒ I =) 0.04 A", marks: 2, contextNote: "[no unit or incorrect unit (–1)]", permittedMarks: [0,1,2] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -10882,7 +10879,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r1", kind: "point", verbatim: "P = VI / I = P/V / I = 55 ÷ 12", marks: 4 },
-    { id: "r2", kind: "point", verbatim: "(⇒ I =) 4.58 – 4.6 A", marks: 2, contextNote: "[no unit or incorrect unit (–1)]" },
+    { id: "r2", kind: "criterion", verbatim: "(⇒ I =) 4.58 – 4.6 A", marks: 2, contextNote: "[no unit or incorrect unit (–1)]", permittedMarks: [0,1,2] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -11769,8 +11766,7 @@ export const CARDS: SecCard[] = [
     questionText: "Write the electron configuration (s, p) for an atom of boron.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "point", verbatim: "Is² / [He]", marks: 6 },
-    { id: "r2", kind: "point", verbatim: "2s²2p¹ / 2s² 2pₓ¹", marks: 3, contextNote: "[allow ‘2, 3’ for …5]" },
+    { id: "r1", kind: "criterion", verbatim: "Is² / [He]", marks: 9, contextNote: "(6)\n2s²2p¹ / 2s² 2pₓ¹ (3)\n[allow ‘2, 3’ for …5]", permittedMarks: [0,3,5,6,9] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -12266,7 +12262,7 @@ export const CARDS: SecCard[] = [
     questionText: "Identify the gas law that states that the product of pressure and volume (pV) of a fixed mass of gas is constant at a particular temperature.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "Boyle", marks: 6, contextNote: "[Alllow …3 for Charles]" },
+    { id: "r1", kind: "criterion", verbatim: "Boyle", marks: 6, contextNote: "[Alllow …3 for Charles]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -12292,7 +12288,7 @@ export const CARDS: SecCard[] = [
     questionText: "Copy and complete the following statement of Coulomb’s law: “The force between two point charges is proportional to the.......... of the charges and inversely proportional to the square of the.......... between them.”",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "size / magnitude / product / distance / separation", marks: null, group: {"claimMax":2,"perOption":5,"options":["size / magnitude / product","distance / separation"],"perOptionSteps":[5,1]} },
+    { id: "r1", kind: "criterion", verbatim: "size / magnitude / product\ndistance / separation", marks: 6, contextNote: "(5 + 1)\n[Formula …3]", permittedMarks: [0,3,5,6] },
     ],
   } as SecCard,
   {
@@ -12702,7 +12698,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw the structures of the propane and 2‐chloropropane molecules.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "CH₃CH₂CH₃ / CH₃CHClCH₃", marks: null, group: {"claimMax":2,"perOption":9,"options":["CH₃CH₂CH₃","CH₃CHClCH₃"],"perOptionSteps":[9,3]} },
+    { id: "r1", kind: "anyN", verbatim: "CH₃CH₂CH₃ / CH₃CHClCH₃", marks: null, contextNote: "[Hs need not be shown explicitly]", group: {"claimMax":2,"perOption":9,"options":["CH₃CH₂CH₃","CH₃CHClCH₃"],"perOptionSteps":[9,3]} },
     ],
     figure: {
           "candId": "physics-and-chemistry-2022-ol-q11-b-ii-scheme",
@@ -12982,7 +12978,7 @@ export const CARDS: SecCard[] = [
     questionText: "Define acceleration.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "rate of change or change over time // v – u / of velocity or of speed in a given direction // ÷ t", marks: null, group: {"claimMax":2,"perOption":5,"options":["rate of change or change over time // v – u","of velocity or of speed in a given direction // ÷ t"],"perOptionSteps":[5,1]} },
+    { id: "r1", kind: "criterion", verbatim: "rate of change or change over time // v – u\nof velocity or of speed in a given direction // ÷ t", marks: 6, contextNote: "(5 + 1)\n[change of speed or getting faster ….3]", permittedMarks: [0,3,5,6] },
     ],
   } as SecCard,
   {
@@ -12995,7 +12991,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the S.I. unit of acceleration?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "m s⁻²", marks: 6, contextNote: "[Allow …3 for m s⁻¹]" },
+    { id: "r1", kind: "criterion", verbatim: "m s⁻²", marks: 6, contextNote: "[Allow …3 for m s⁻¹]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -13128,7 +13124,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is meant by the underlined term?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "bending (of light) / as it passes from one medium to another", marks: null, group: {"claimMax":2,"perOption":5,"options":["bending (of light)","as it passes from one medium to another"],"perOptionSteps":[5,1]} },
+    { id: "r1", kind: "criterion", verbatim: "bending (of light)\nas it passes from one medium to another", marks: 6, contextNote: "(5 + 1)\n[Reflection instead of refraction …3]", permittedMarks: [0,3,5,6] },
     ],
     questionFigure: {
           "candId": "physics-and-chemistry-2022-ol-q3-a-paper",
@@ -13150,11 +13146,8 @@ export const CARDS: SecCard[] = [
     questionText: "State the laws of refraction of light.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "point", verbatim: "sini sinr", marks: 3, contextNote: "The scheme writes sin i over sin r, shown below.", route: "A" },
-    { id: "r2", kind: "point", verbatim: "= constant / = k or n or µ or constant", marks: 3, route: "A" },
-    { id: "r3", kind: "point", verbatim: "sine of angle of incidence proportional to // sini is proportional to", marks: 3, route: "B" },
-    { id: "r4", kind: "point", verbatim: "sine angle of refraction // sinr", marks: 3, contextNote: "[reflection instead of refraction …(–1) [sines omitted (–3)]", route: "B" },
-    { id: "r5", kind: "point", verbatim: "the incident ray or beam, the refracted ray or beam and the normal in the same plane", marks: 6, contextNote: "[normal omitted (–1)][reflection instead of refraction (–1) but once only for both laws]" },
+    { id: "r1", kind: "criterion", verbatim: "sin i / sin r", marks: 12, contextNote: "(3)\n= constant / = k or n or µ or constant (3)\nthe incident ray or beam, the refracted ray or beam and the normal in the same plane (6)\nThe scheme writes sin i over sin r, shown below.\n[reflection instead of refraction …(–1) [sines omitted (–3)]\n[normal omitted (–1)][reflection instead of refraction (–1) but once only for both laws]\n[reference two only of incident ray, refracted ray and normal …(–1)]", permittedMarks: [0,2,3,4,5,6,7,8,9,10,11,12], route: "A" },
+    { id: "r3", kind: "criterion", verbatim: "sine of angle of incidence proportional to // sini is proportional to", marks: 12, contextNote: "(3)\nsine angle of refraction // sinr (3)\nthe incident ray or beam, the refracted ray or beam and the normal in the same plane (6)\n[reflection instead of refraction …(–1) [sines omitted (–3)]\n[normal omitted (–1)][reflection instead of refraction (–1) but once only for both laws]\n[reference two only of incident ray, refracted ray and normal …(–1)]", permittedMarks: [0,2,3,4,5,6,7,8,9,10,11,12], route: "B" },
     ],
     figure: {
           "candId": "physics-and-chemistry-2022-ol-q3-a-2-scheme",
@@ -13302,7 +13295,7 @@ export const CARDS: SecCard[] = [
     questionText: "Give one difference between this image and the type of image formed when using reading glasses.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "point", verbatim: "inverted or upside down / object and image on opposite sides of lens / real", marks: 9, contextNote: "[Allow reading glasses give upright image or image on same side of lens as object or virtual image …9]; [Allow reading glasses give magnified image …6]" },
+    { id: "r1", kind: "criterion", verbatim: "inverted or upside down / object and image on opposite sides of lens / real", marks: 9, contextNote: "[Allow reading glasses give upright image or image on same side of lens as object or virtual image …9]; [Allow reading glasses give magnified image …6]", permittedMarks: [0,6,9] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -13563,7 +13556,7 @@ export const CARDS: SecCard[] = [
     questionText: "How much electrical energy was consumed every 15 minutes?",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r1", kind: "point", verbatim: "0.6 kW h / 600 W h / 2.16 × 10⁶ J", marks: 3, contextNote: "The scheme adds \"[Allow …3 for correct use of graph at 15 minutes without giving numerical reading from energy axis]\" and \"[no unit or incorrect unit (–1)]\"." },
+    { id: "r1", kind: "criterion", verbatim: "0.6 kW h / 600 W h / 2.16 × 10⁶ J", marks: 3, contextNote: "The scheme adds \"[Allow …3 for correct use of graph at 15 minutes without giving numerical reading from energy axis]\" and \"[no unit or incorrect unit (–1)]\".", permittedMarks: [0,2,3] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -13612,8 +13605,8 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
     { id: "r1", kind: "point", verbatim: "current (in a conductor) // potential difference", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "at constant temperature is proportional to", marks: 3 },
-    { id: "r3", kind: "point", verbatim: "potential difference // current (in a conductor)", marks: 3, contextNote: "[constant temperature omitted (–1)]; [Allow V = IR...(–1)]" },
+    { id: "r2", kind: "criterion", verbatim: "at constant temperature is proportional to", marks: 3, contextNote: "[constant temperature omitted (–1)]", permittedMarks: [0,2,3] },
+    { id: "r3", kind: "point", verbatim: "potential difference // current (in a conductor)", marks: 3, contextNote: "[Allow V = IR...(–1)]" },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -13715,7 +13708,7 @@ export const CARDS: SecCard[] = [
     { id: "r2", kind: "point", verbatim: "momentum after", marks: 4, route: "A" },
     { id: "r3", kind: "point", verbatim: "(total) momentum remains or is", marks: 4, route: "B" },
     { id: "r4", kind: "point", verbatim: "constant", marks: 4, route: "B" },
-    { id: "r5", kind: "point", verbatim: "m₁u₁ + m₂u₂ = m₁v₁ + m₂v₂ or (m₁ + m₂)v", marks: 8, contextNote: "The scheme prices this answer in parts: 4 + 4.", route: "C" },
+    { id: "r5", kind: "criterion", verbatim: "m₁u₁ + m₂u₂ = m₁v₁ + m₂v₂ or (m₁ + m₂)v", marks: 8, contextNote: "The scheme prices this answer in parts: 4 + 4.", permittedMarks: [0,4,8], route: "C" },
     { id: "r6", kind: "point", verbatim: "when no external force acts or in a closed system", marks: 1, contextNote: "The scheme adds \"[rate of change of momentum proportional to applied force, allow …6]\" and \"[principle of conservation of energy, allow …(6)]\"." },
     ],
   } as SecCard,
@@ -13951,7 +13944,7 @@ export const CARDS: SecCard[] = [
     questionText: "In your answerbook match each term below with its description (A, B, C, D, E, F or G) in the table. alternating direct dynamo farad negative transformer volt",
     tariffModel: {"kind":"fixed"}, totalMarks: 21,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "alternating / direct / dynamo / farad / negative / transformer / volt", marks: null, group: {"claimMax":7,"perOption":10,"options":["alternating","direct","dynamo","farad","negative","transformer","volt"],"perOptionSteps":[10,6,1,1,1,1,1]} },
+    { id: "r1", kind: "anyN", verbatim: "G = alternating / C = direct / F = dynamo / A = farad / D = negative / B = transformer / E = volt", marks: null, group: {"claimMax":7,"perOption":10,"options":["G = alternating","C = direct","F = dynamo","A = farad","D = negative","B = transformer","E = volt"],"perOptionSteps":[10,6,1,1,1,1,1]} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -14010,8 +14003,7 @@ export const CARDS: SecCard[] = [
     questionText: "Draw a labelled diagram of a gold leaf electroscope.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "point", verbatim: "cap, rod, case", marks: 6 },
-    { id: "r2", kind: "point", verbatim: "leaf or leaves shown", marks: 6, contextNote: "[No labels …(–1)]" },
+    { id: "r1", kind: "criterion", verbatim: "cap, rod, case (6)\nleaf or leaves shown (6)", marks: 12, contextNote: "[No labels …(–1)]", permittedMarks: [0,5,6,11,12] },
     ],
   } as SecCard,
   {
@@ -14310,7 +14302,7 @@ export const CARDS: SecCard[] = [
     questionText: "Identify the functional group in a ketone.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "carbonyl (group) / C=O", marks: 6, contextNote: "[Allow CO…3]" },
+    { id: "r1", kind: "criterion", verbatim: "carbonyl (group) / C=O", marks: 6, contextNote: "[Allow CO…3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -14364,7 +14356,7 @@ export const CARDS: SecCard[] = [
     { id: "r2", kind: "point", verbatim: "different numbers of neutrons / different mass number", marks: 3 },
     { id: "r3", kind: "point", verbatim: "element: cannot be broken down (chemically)", marks: 5, route: "A" },
     { id: "r4", kind: "point", verbatim: "into simpler substance(s)", marks: 1, route: "A" },
-    { id: "r5", kind: "point", verbatim: "element: (composed only of) atoms with same number of protons or same atomic number / (composed of only) one type of atom", marks: 6, contextNote: "[Allow …5 for substance listed on periodic table]", route: "B" },
+    { id: "r5", kind: "criterion", verbatim: "element: (composed only of) atoms with same number of protons or same atomic number / (composed of only) one type of atom", marks: 6, contextNote: "[Allow …5 for substance listed on periodic table]", permittedMarks: [0,5,6], route: "B" },
     ],
     questionFigure: {
           "candId": "physics-and-chemistry-2022-ol-q8-a-paper",
@@ -14409,8 +14401,7 @@ export const CARDS: SecCard[] = [
     questionText: "Write the electron configuration (s, p) for an atom of chlorine.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "Is² 2s²2p⁶ / [Ne]", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "3s²3p⁵ / 3s² 3pₓ²3py²3pz¹", marks: 3, contextNote: "[Allow 2,8, 7 …5]" },
+    { id: "r1", kind: "criterion", verbatim: "Is² 2s²2p⁶ / [Ne]", marks: 6, contextNote: "(3)\n3s²3p⁵ / 3s² 3pₓ²3py²3pz¹ (3)\n[Allow 2,8, 7 …5]", permittedMarks: [0,3,5,6] },
     ],
   } as SecCard,
   {
@@ -14423,7 +14414,7 @@ export const CARDS: SecCard[] = [
     questionText: "Define electronegativity.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "relative attraction / measure of power of attraction or measure of force of attraction / for electrons in a shared pair or in a covalent bond", marks: null, group: {"claimMax":2,"perOption":5,"options":["relative attraction / measure of power of attraction or measure of force of attraction","for electrons in a shared pair or in a covalent bond"],"perOptionSteps":[5,1]} },
+    { id: "r1", kind: "criterion", verbatim: "relative attraction / measure of power of attraction or measure of force of attraction\nfor electrons in a shared pair or in a covalent bond", marks: 6, contextNote: "(5 + 1)\n[relative or measure of omitted … (–1)]", permittedMarks: [0,4,5,6] },
     ],
   } as SecCard,
   {
@@ -14436,7 +14427,7 @@ export const CARDS: SecCard[] = [
     questionText: "Use electronegativity values (on page 81 of the Formulae and Tables booklet) to predict the type of bonding found in hydrogen bromide (HBr).",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "polar / polar covalent", marks: 6, contextNote: "[Allow covalent …5]; [Electronegativity values of H and Br …4 if no other marks awarded]" },
+    { id: "r1", kind: "criterion", verbatim: "polar / polar covalent", marks: 6, contextNote: "[Allow covalent …5]; [Electronegativity values of H and Br …4 if no other marks awarded]", permittedMarks: [0,4,5,6] },
     ],
   } as SecCard,
   {
@@ -14525,8 +14516,8 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r1", kind: "point", verbatim: "graphite or carbon / platinum", marks: null, contextNote: "The scheme prices these parts together with one cell, first correct …9, second correct …6, third correct ……3, fourth correct 3, and prints no mark beside each part or line: the card is scored on its total, 21." },
     { id: "r2", kind: "point", verbatim: "anode / left hand side / X", marks: null },
-    { id: "r3", kind: "point", verbatim: "oxygen / O₂", marks: null, contextNote: "[O (–1)] X Y" },
-    { id: "r4", kind: "point", verbatim: "hydrogen / H₂", marks: null, contextNote: "[H (–1)]" },
+    { id: "r3", kind: "point", verbatim: "oxygen / O₂", marks: null, contextNote: "[O (–1)]" },
+    { id: "r4", kind: "point", verbatim: "hydrogen / H₂", marks: null, contextNote: "[H (–1)]\n[If (i) and (ii) reversed (–3)]" },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -14983,7 +14974,7 @@ export const CARDS: SecCard[] = [
     questionText: "What happens to nuclei during nuclear fission?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "break up / spilt into fragments / split into two", marks: 6, contextNote: "[Allow neutrons released …3]" },
+    { id: "r1", kind: "criterion", verbatim: "break up / spilt into fragments / split into two", marks: 6, contextNote: "[Allow neutrons released …3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -15197,7 +15188,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the concentration of the KOH solution in the volumetric flask.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(23.6 × 0.18)/1 = (25.0 × M₂)/1", marks: 6, contextNote: "The scheme gives 3 marks for the formula, shown below, and 3 for these values substituted into it.", route: "A" },
+    { id: "r1", kind: "criterion", verbatim: "(23.6 × 0.18)/1 = (25.0 × M₂)/1", marks: 6, contextNote: "The scheme gives 3 marks for the formula, shown below, and 3 for these values substituted into it.", permittedMarks: [0,3,6], route: "A" },
     { id: "r2", kind: "point", verbatim: "(M₂ =) 0.16992 – 0.17 (mole/l)", marks: 3, contextNote: "[correct formula, incorrect substitution …6 max]", route: "A" },
     { id: "r3", kind: "point", verbatim: "moles of HCl used = (23.6 × 0.18)/1000", marks: 3, route: "B" },
     { id: "r4", kind: "point", verbatim: "(moles HCl used) = 0.00428", marks: 3, route: "B" },
@@ -15535,7 +15526,7 @@ export const CARDS: SecCard[] = [
     questionText: "In your answerbook match each term or formula below with its description (A, B, C, D, E, F or G) in the table. BF₃ electrons linear lone pairs NH₃ bond pairs v-shaped",
     tariffModel: {"kind":"fixed"}, totalMarks: 21,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "BF₃ / electrons / linear / lone pairs / NH₃ / bond pairs / v-shaped", marks: null, group: {"claimMax":7,"perOption":4,"options":["BF₃","electrons","linear","lone pairs","NH₃","bond pairs","v-shaped"],"perOptionSteps":[4,4,4,4,3,1,1]} },
+    { id: "r1", kind: "anyN", verbatim: "G = BF₃ / A = electrons / F = linear / B = lone pairs / E = NH₃ / C = bond pairs / D = v-shaped", marks: null, group: {"claimMax":7,"perOption":4,"options":["G = BF₃","A = electrons","F = linear","B = lone pairs","E = NH₃","C = bond pairs","D = v-shaped"],"perOptionSteps":[4,4,4,4,3,1,1]} },
     ],
     questionFigure: {
           "candId": "physics-and-chemistry-2021-ol-q12-b-paper",
@@ -15801,7 +15792,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r1", kind: "point", verbatim: "(W =) mg", marks: 3 },
     { id: "r2", kind: "point", verbatim: "(W =) 0.11 × 9.8", marks: 3 },
-    { id: "r3", kind: "point", verbatim: "(W =) 1.078 N / 1.1 N", marks: 3, contextNote: "[no unit or incorrect unit (–1)]" },
+    { id: "r3", kind: "criterion", verbatim: "(W =) 1.078 N / 1.1 N", marks: 3, contextNote: "[no unit or incorrect unit (–1)]", permittedMarks: [0,2,3] },
     ],
   } as SecCard,
   {
@@ -15817,7 +15808,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r1", kind: "point", verbatim: "(E =) mgh / (E =) Wh", marks: 3 },
     { id: "r2", kind: "point", verbatim: "mg = 0.11 × 9.8 = 1.078", marks: 3 },
-    { id: "r3", kind: "point", verbatim: "(E =) 0.11 × 9.8 × 2.0 = 2.156 J / (E =) 1.078 × 2.0 = 2.156 J – 2.2 J", marks: 3, contextNote: "[no unit or incorrect unit (–1)]" },
+    { id: "r3", kind: "criterion", verbatim: "(E =) 0.11 × 9.8 × 2.0 = 2.156 J / (E =) 1.078 × 2.0 = 2.156 J – 2.2 J", marks: 3, contextNote: "[no unit or incorrect unit (–1)]", permittedMarks: [0,2,3] },
     ],
   } as SecCard,
   {
@@ -15857,7 +15848,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe, with the aid of a labelled diagram, an experiment to measure the acceleration due to gravity, g.",
     tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "pendulum: suspended bob / string", marks: null, route: "A", group: {"claimMax":2,"perOption":3,"options":["pendulum: suspended bob","string"]} },
+    { id: "r1", kind: "anyN", verbatim: "pendulum: suspended bob / string", marks: null, contextNote: "[no diagram allow …3 max]", route: "A", group: {"claimMax":2,"perOption":3,"options":["pendulum: suspended bob","string"]} },
     { id: "r2", kind: "anyN", verbatim: "freefall apparatus: ball / electromagnet / trapdoor or stop/start timing circuit", marks: null, route: "B", group: {"claimMax":2,"perOption":3,"options":["freefall apparatus: ball","electromagnet","trapdoor or stop/start timing circuit"]} },
     { id: "r3", kind: "anyN", verbatim: "freely falling object: timer / defined drop", marks: null, route: "C", group: {"claimMax":2,"perOption":3,"options":["freely falling object: timer","defined drop"]} },
     { id: "r4", kind: "anyN", verbatim: "pendulum: measure time for bob to complete one oscillation / measure length of string / freefall apparatus: measure time for fall from electromagnet to trapdoor / measure drop / freely falling object: measure time for object to fall from rest / through measured drop", marks: null, group: {"claimMax":1,"perOption":6,"options":["pendulum: measure time for bob to complete one oscillation / measure length of string","freefall apparatus: measure time for fall from electromagnet to trapdoor / measure drop","freely falling object: measure time for object to fall from rest / through measured drop"]} },
@@ -15884,7 +15875,7 @@ export const CARDS: SecCard[] = [
     questionText: "Give one precaution to ensure an accurate result.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "pendulum: average time for several oscillations, repeat (for different lengths of string), use long string, measure length to centre of bob, clamp with split cork, etc / free fall apparatus: minimum time for several falls of same length, repeat (for different lengths of fall), use long fall, measure drop from bottom of ball to top of trapdoor, paper between ball and electromagnet, etc / freely falling object: repeat to get minimum time for several falls of same length, repeat (with different defined drop lengths), use electronic start/stop and not manual start stop system, etc / repeat (experiment) and average (results)", marks: null, group: {"claimMax":1,"perOption":6,"options":["pendulum: average time for several oscillations, repeat (for different lengths of string), use long string, measure length to centre of bob, clamp with split cork, etc","free fall apparatus: minimum time for several falls of same length, repeat (for different lengths of fall), use long fall, measure drop from bottom of ball to top of trapdoor, paper between ball and electromagnet, etc","freely falling object: repeat to get minimum time for several falls of same length, repeat (with different defined drop lengths), use electronic start/stop and not manual start stop system, etc","repeat (experiment) and average (results)"]} },
+    { id: "r1", kind: "criterion", verbatim: "pendulum: average time for several oscillations, repeat (for different lengths of string), use long string, measure length to centre of bob, clamp with split cork, etc / free fall apparatus: minimum time for several falls of same length, repeat (for different lengths of fall), use long fall, measure drop from bottom of ball to top of trapdoor, paper between ball and electromagnet, etc / freely falling object: repeat to get minimum time for several falls of same length, repeat (with different defined drop lengths), use electronic start/stop and not manual start stop system, etc / repeat (experiment) and average (results)", marks: 6, contextNote: "[Accept average time for several falls …3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -15897,7 +15888,7 @@ export const CARDS: SecCard[] = [
     questionText: "State the laws of reflection of light.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "the angle of incidence is equal to the angle of reflection / i = r / the incident ray or beam, the reflected ray or beam and the normal (all) lie in the same plane", marks: null, group: {"claimMax":2,"perOption":9,"options":["the angle of incidence is equal to the angle of reflection / i = r","the incident ray or beam, the reflected ray or beam and the normal (all) lie in the same plane"],"perOptionSteps":[9,3]} },
+    { id: "r1", kind: "criterion", verbatim: "the angle of incidence is equal to the angle of reflection / i = r", marks: 12, contextNote: "the incident ray or beam, the reflected ray or beam and the normal (all) lie in the same plane\n[refraction instead of reflection (–3)]\n[sines mentioned (–3)]\n[allow object distance is equal to image distance …6]\n[normal omitted (–1)]\n[refraction instead of reflection (–1)]", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
     ],
   } as SecCard,
   {
@@ -15933,7 +15924,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the distance between a pencil and its image when the pencil is held upright 10 cm in front of a plane mirror?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "20 cm", marks: 6, contextNote: "[no unit or incorrect unit (–1)]" },
+    { id: "r1", kind: "criterion", verbatim: "20 cm", marks: 6, contextNote: "[no unit or incorrect unit (–1)]", permittedMarks: [0,5,6] },
     ],
   } as SecCard,
   {
@@ -16151,7 +16142,7 @@ export const CARDS: SecCard[] = [
     questionText: "Use your graph to estimate the length of the liquid thread at 50 °C.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "85 ± 2 mm", marks: 6, contextNote: "[no unit or incorrect unit (–1)]" },
+    { id: "r1", kind: "criterion", verbatim: "85 ± 2 mm", marks: 6, contextNote: "[no unit or incorrect unit (–1)]", permittedMarks: [0,5,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -16241,7 +16232,7 @@ export const CARDS: SecCard[] = [
     questionText: "Estimate from your graph the time taken for 6 C to pass when the current in the circuit is 0.75 A.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "10 ± 1 s", marks: 6, contextNote: "[no unit or incorrect unit (–1)]" },
+    { id: "r1", kind: "criterion", verbatim: "10 ± 1 s", marks: 6, contextNote: "[no unit or incorrect unit (–1)]", permittedMarks: [0,5,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -16316,7 +16307,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
     { id: "r1", kind: "point", verbatim: "V = IR / I =V/R", marks: 6 },
-    { id: "r2", kind: "point", verbatim: "(⇒ I =) 9.0 ÷ 10 = 0.9 A / (⇒ I =) 4.5 ÷ 5 = 0.9 A", marks: 3, contextNote: "[no unit or incorrect unit (–1)]" },
+    { id: "r2", kind: "criterion", verbatim: "(⇒ I =) 9.0 ÷ 10 = 0.9 A / (⇒ I =) 4.5 ÷ 5 = 0.9 A", marks: 3, contextNote: "[no unit or incorrect unit (–1)]", permittedMarks: [0,2,3] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -16340,7 +16331,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the voltage (potential difference) across the resistor marked R in circuit Y?",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r1", kind: "point", verbatim: "9 V", marks: 3, contextNote: "[no unit or incorrect unit (–1)]" },
+    { id: "r1", kind: "criterion", verbatim: "9 V", marks: 3, contextNote: "[no unit or incorrect unit (–1)]", permittedMarks: [0,2,3] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -16380,7 +16371,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r1", kind: "point", verbatim: "mv or mu / 30 × 2.5", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "(mv or mu =) 75 kg m s⁻¹ (to the right)", marks: 3, contextNote: "[no unit or incorrect unit (–1)]" },
+    { id: "r2", kind: "criterion", verbatim: "(mv or mu =) 75 kg m s⁻¹ (to the right)", marks: 3, contextNote: "[no unit or incorrect unit (–1)]", permittedMarks: [0,2,3] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -16406,7 +16397,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r1", kind: "point", verbatim: "m₁u₁ + m₂u₂= m₁v₁ + m₂v₂ / 75 + (30 × 0) = (m₁ + m₂)v / 75 = 60v", marks: 3 },
     { id: "r2", kind: "point", verbatim: "v = 75/60", marks: 3 },
-    { id: "r3", kind: "point", verbatim: "(v =) 1.25 m s⁻¹ (to the right)", marks: 3, contextNote: "[no unit or incorrect unit (–1)]*" },
+    { id: "r3", kind: "criterion", verbatim: "(v =) 1.25 m s⁻¹ (to the right)", marks: 3, contextNote: "[no unit or incorrect unit (–1)]*\n*penalise once only", permittedMarks: [0,2,3] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -16432,7 +16423,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r1", kind: "point", verbatim: "(mv or mu =) 75 (kg m s⁻¹)", marks: 3 },
     { id: "r2", kind: "point", verbatim: "75 ÷ 45", marks: 3 },
-    { id: "r3", kind: "point", verbatim: "(u or v =) = 1.67 m s⁻¹ (to the right)", marks: 3, contextNote: "[no unit or incorrect unit (–1)]*" },
+    { id: "r3", kind: "criterion", verbatim: "(u or v =) = 1.67 m s⁻¹ (to the right)", marks: 3, contextNote: "[no unit or incorrect unit (–1)]*\n*penalise once only", permittedMarks: [0,2,3] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -16723,7 +16714,7 @@ export const CARDS: SecCard[] = [
     questionText: "What type of atomic orbital has the shape shown in Figure 15?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "p", marks: 6, contextNote: "[Allow dumbbell …3]" },
+    { id: "r1", kind: "criterion", verbatim: "p", marks: 6, contextNote: "[Allow dumbbell …3]", permittedMarks: [0,3,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -16846,7 +16837,7 @@ export const CARDS: SecCard[] = [
     questionText: "What type of bond exists between the water molecules in ice?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "hydrogen (bond) / dipole-dipole (interaction)", marks: 6, contextNote: "[Allow intermolecular (force) ….5]" },
+    { id: "r1", kind: "criterion", verbatim: "hydrogen (bond) / dipole-dipole (interaction)", marks: 6, contextNote: "[Allow intermolecular (force) ….5]", permittedMarks: [0,5,6] },
     ],
   } as SecCard,
   {
@@ -16962,7 +16953,7 @@ export const CARDS: SecCard[] = [
     questionText: "The electrolysis of acidified water produces two gases. Identify the gas produced in the larger volume.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "Hydrogen / H₂", marks: 6, contextNote: "[Allow H …3] [Allow oxygen / O₂ …3]" },
+    { id: "r1", kind: "criterion", verbatim: "Hydrogen / H₂", marks: 6, contextNote: "[Allow H …3] [Allow oxygen / O₂ …3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -17589,7 +17580,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is produced across the ends of a length of copper wire in a changing magnetic field?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "emf or voltage or potential difference / current / electromagnetic induction", marks: 6, contextNote: "[Allow electricity …3]" },
+    { id: "r1", kind: "criterion", verbatim: "emf or voltage or potential difference / current / electromagnetic induction", marks: 6, contextNote: "[Allow electricity …3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -17655,7 +17646,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name the main nuclear process that takes place in the core of the sun.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "fusion", marks: 6, contextNote: "[Allow fission …3]" },
+    { id: "r1", kind: "criterion", verbatim: "fusion", marks: 6, contextNote: "[Allow fission …3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -17717,7 +17708,7 @@ export const CARDS: SecCard[] = [
     questionText: "How was B prepared for use?",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "rinse with deionised or distilled or pure water / rinse with KOH or base or solution it will contain", marks: null, group: {"claimMax":2,"perOption":6,"options":["rinse with deionised or distilled or pure water","rinse with KOH or base or solution it will contain"],"perOptionSteps":[6,3]} },
+    { id: "r1", kind: "criterion", verbatim: "rinse with deionised or distilled or pure water\nrinse with KOH or base or solution it will contain", marks: 9, contextNote: "(6 + 3)\n[Deionised or distilled omitted ...(–1)]", permittedMarks: [0,5,6,8,9] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -17894,7 +17885,7 @@ export const CARDS: SecCard[] = [
     questionText: "Using the data above, calculate the concentration of the KOH solution.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(17.8 × 0.18)/1 = (20 × M₂)/1", marks: 6, contextNote: "The scheme gives 3 marks for the formula, shown below, and 3 for these values substituted into it.", route: "A" },
+    { id: "r1", kind: "criterion", verbatim: "(17.8 × 0.18)/1 = (20 × M₂)/1", marks: 6, contextNote: "The scheme gives 3 marks for the formula, shown below, and 3 for these values substituted into it.", permittedMarks: [0,3,6], route: "A" },
     { id: "r2", kind: "point", verbatim: "(M₂ =) 0.16 – 0.1602 (mole/l)", marks: 3, contextNote: "[correct formula, incorrect substitution …6 max]", route: "A" },
     { id: "r3", kind: "point", verbatim: "moles of HCl used = (17.8 × 0.18)/1000", marks: 3, route: "B" },
     { id: "r4", kind: "point", verbatim: "(moles HCl used) = 0.0032", marks: 3, route: "B" },
@@ -18350,7 +18341,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
     { id: "r1", kind: "point", verbatim: "(W =) Fs / (W =) 180 × 0.45", marks: 6 },
-    { id: "r2", kind: "point", verbatim: "(W =) 81 J", marks: 3, contextNote: "[no unit or incorrect unit (–1)]" },
+    { id: "r2", kind: "criterion", verbatim: "(W =) 81 J", marks: 3, contextNote: "[no unit or incorrect unit (–1)]", permittedMarks: [0,2,3] },
     ],
   } as SecCard,
   {
@@ -18408,7 +18399,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
     { id: "r1", kind: "point", verbatim: "(K.E. =) ½mv²", marks: 6 },
-    { id: "r2", kind: "point", verbatim: "(K.E. =) ½ (0.062 × 3600) = 111.6 J", marks: 3, contextNote: "[no unit or incorrect unit (–1)]" },
+    { id: "r2", kind: "criterion", verbatim: "(K.E. =) ½ (0.062 × 3600) = 111.6 J", marks: 3, contextNote: "[no unit or incorrect unit (–1)]", permittedMarks: [0,2,3] },
     ],
   } as SecCard,
   {
@@ -18562,7 +18553,7 @@ export const CARDS: SecCard[] = [
     questionText: "Give two differences between the properties of this image and the properties of images formed in plane mirrors.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "criterion", verbatim: "Give two differences between the properties of this image and the properties of images formed in plane mirrors.", marks: 6, contextNote: "The scheme's table of the two images' properties is shown below, priced \"first line correct …5, second line correct …1\".", ask: true },
+    { id: "r1", kind: "criterion", verbatim: "Give two differences between the properties of this image and the properties of images formed in plane mirrors.", marks: 6, contextNote: "The scheme's table of the two images' properties is shown below, priced \"first line correct …5, second line correct …1\".\nTake order of question if candidate does not indicate which properties are associated with which type of mirror", ask: true },
     ],
     questionFigure: {
           "candId": "physics-and-chemistry-2019-ol-q3-7-paper",
@@ -18675,7 +18666,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r1", kind: "point", verbatim: "V₁/T₁ = V₂/T₂", marks: 3 },
     { id: "r2", kind: "point", verbatim: "100/300 = V₂/150", marks: 3 },
-    { id: "r3", kind: "point", verbatim: "(V₂ =) 50 cm³", marks: 3, contextNote: "[no unit or incorrect unit (–1)]" },
+    { id: "r3", kind: "criterion", verbatim: "(V₂ =) 50 cm³", marks: 3, contextNote: "[no unit or incorrect unit (–1)]", permittedMarks: [0,2,3] },
     ],
   } as SecCard,
   {
@@ -18751,7 +18742,7 @@ export const CARDS: SecCard[] = [
     questionText: "What term describes the gas which obeys the gas laws at all temperatures and pressures?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "ideal", marks: 6, contextNote: "[allow …3 for real]" },
+    { id: "r1", kind: "criterion", verbatim: "ideal", marks: 6, contextNote: "[allow …3 for real]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -18809,7 +18800,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r1", kind: "point", verbatim: "V = IR / I =V/R", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "(⇒ V =) 0.80 × 15 = 12.0V", marks: 3, contextNote: "[no unit or incorrect unit (–1) but once only in parts (ii) and (iii)]" },
+    { id: "r2", kind: "criterion", verbatim: "(⇒ V =) 0.80 × 15 = 12.0V", marks: 3, contextNote: "[no unit or incorrect unit (–1) but once only in parts (ii) and (iii)]", permittedMarks: [0,2,3] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -18833,7 +18824,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the voltage across A.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r1", kind: "point", verbatim: "V = IR / I =V/R (⇒ V =) 0.80 × 5 = 4.0V", marks: 3, contextNote: "[no unit or incorrect unit (–1) but once only in parts (ii) and (iii)]" },
+    { id: "r1", kind: "criterion", verbatim: "V = IR / I =V/R (⇒ V =) 0.80 × 5 = 4.0V", marks: 3, contextNote: "[no unit or incorrect unit (–1) but once only in parts (ii) and (iii)]", permittedMarks: [0,2,3] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -18912,7 +18903,7 @@ export const CARDS: SecCard[] = [
     questionText: "If each unit costs 22 cent what is the average electrical cost of using the dishwasher per month?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(23.3333 × 22 =) 513.333 cent / €5.13", marks: 6, contextNote: "[no unit or incorrect unit (–1)]" },
+    { id: "r1", kind: "criterion", verbatim: "(23.3333 × 22 =) 513.333 cent / €5.13", marks: 6, contextNote: "[no unit or incorrect unit (–1)]", permittedMarks: [0,5,6] },
     ],
   } as SecCard,
   {
@@ -18926,7 +18917,7 @@ export const CARDS: SecCard[] = [
     questionText: "Give two factors that contribute to the number of units billed when an appliance is used to carry out a certain task.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "power (rating of appliance) / number of kilowatts or watts / time (appliance is operating) / how long it takes (to do the task)", marks: null, group: {"claimMax":2,"perOption":6,"options":["power (rating of appliance) / number of kilowatts or watts","time (appliance is operating) / how long it takes (to do the task)"],"perOptionSteps":[6,3]} },
+    { id: "r1", kind: "anyN", verbatim: "power (rating of appliance) / number of kilowatts or watts / time (appliance is operating) / how long it takes (to do the task)", marks: null, contextNote: "[allow energy or voltage or current or efficiency for power]", group: {"claimMax":2,"perOption":6,"options":["power (rating of appliance) / number of kilowatts or watts","time (appliance is operating) / how long it takes (to do the task)"],"perOptionSteps":[6,3]} },
     ],
   } as SecCard,
   {
@@ -18953,11 +18944,11 @@ export const CARDS: SecCard[] = [
     questionText: "State the principle of conservation of momentum.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "when no external force acts or in a closed system momentum before equals", marks: 3, route: "A" },
+    { id: "r1", kind: "criterion", verbatim: "when no external force acts or in a closed system momentum before equals", marks: 3, contextNote: "[when no external force acts or in a closed system omitted (–1)]\n[the rate of change of momentum is proportional to the applied force, allow…3]\n[principle of conservation of energy, allow…3]", permittedMarks: [0,2,3], route: "A" },
     { id: "r2", kind: "point", verbatim: "momentum after", marks: 3, route: "A" },
-    { id: "r3", kind: "point", verbatim: "when no external force acts or in a closed system(total) momentum remains or is", marks: 3, route: "B" },
+    { id: "r3", kind: "criterion", verbatim: "when no external force acts or in a closed system(total) momentum remains or is", marks: 3, contextNote: "[when no external force acts or in a closed system omitted (–1)]\n[the rate of change of momentum is proportional to the applied force, allow…3]\n[principle of conservation of energy, allow…3]", permittedMarks: [0,2,3], route: "B" },
     { id: "r4", kind: "point", verbatim: "constant", marks: 3, route: "B" },
-    { id: "r5", kind: "point", verbatim: "when no external force acts or in a closed system m₁u₁ + m₂u₂ =", marks: 3, route: "C" },
+    { id: "r5", kind: "criterion", verbatim: "when no external force acts or in a closed system m₁u₁ + m₂u₂ =", marks: 3, contextNote: "[when no external force acts or in a closed system omitted (–1)]\n[the rate of change of momentum is proportional to the applied force, allow…3]\n[principle of conservation of energy, allow…3]", permittedMarks: [0,2,3], route: "C" },
     { id: "r6", kind: "point", verbatim: "m₁v₁ + m₂v₂ or (m₁ + m₂)v", marks: 3, route: "C" },
     ],
   } as SecCard,
@@ -18973,7 +18964,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r1", kind: "point", verbatim: "mv or mu / 0.55 × 4.8 =", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "2.64 kg m s⁻¹ (to the right)", marks: 3, contextNote: "[no unit or incorrect unit (–1)]*" },
+    { id: "r2", kind: "criterion", verbatim: "2.64 kg m s⁻¹ (to the right)", marks: 3, contextNote: "[no unit or incorrect unit (–1)]*\n*Penalise once only for no unit or incorrect unit for momentum throughout.", permittedMarks: [0,2,3] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -18998,7 +18989,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r1", kind: "point", verbatim: "mv or mu / 0.55 × 3.6 =", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "1.98 kg m s⁻¹ (to the right)", marks: 3, contextNote: "[no unit or incorrect unit (–1)]*" },
+    { id: "r2", kind: "criterion", verbatim: "1.98 kg m s⁻¹ (to the right)", marks: 3, contextNote: "[no unit or incorrect unit (–1)]*\n*Penalise once only for no unit or incorrect unit for momentum throughout.", permittedMarks: [0,2,3] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -19024,7 +19015,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r1", kind: "point", verbatim: "m₁u₁ + m₂u₂= m₁v₁ + m₂v₂ / 2.64 + (0.55 × 0) = m₁v₁ + m₂v₂ / 2.64 = m₁v₁ + 1.98 / 2.64 = 0.55v₁ + 1.98", marks: 3 },
     { id: "r2", kind: "point", verbatim: "0.55v₁= 0.66 kg m s⁻¹ (to the right) / (cancelling mass) 4.8 = v₁ + 3.6 or v₁= 4.8 – 3.6", marks: 3 },
-    { id: "r3", kind: "point", verbatim: "(v₁ =) 1.2 m s⁻¹ (to the right)", marks: 3, contextNote: "[no unit or incorrect unit (–1)]*" },
+    { id: "r3", kind: "criterion", verbatim: "(v₁ =) 1.2 m s⁻¹ (to the right)", marks: 3, contextNote: "[no unit or incorrect unit (–1)]*\n*Penalise once only for no unit or incorrect unit for momentum throughout.", permittedMarks: [0,2,3] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -19048,7 +19039,7 @@ export const CARDS: SecCard[] = [
     questionText: "In your answerbook match each term below with its description (A, B, C, D, E, F or G) in the table. alpha electron photographic films gamma half‐life isotopes nucleus",
     tariffModel: {"kind":"fixed"}, totalMarks: 21,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "alpha / electron / photographic films / gamma / half-life / isotopes / nucleus", marks: null, group: {"claimMax":7,"perOption":3,"options":["alpha","electron","photographic films","gamma","half-life","isotopes","nucleus"]} },
+    { id: "r1", kind: "anyN", verbatim: "D = alpha / B = electron / E = photographic films / G = gamma / C = half-life / F = isotopes / A = nucleus", marks: null, group: {"claimMax":7,"perOption":3,"options":["D = alpha","B = electron","E = photographic films","G = gamma","C = half-life","F = isotopes","A = nucleus"]} },
     ],
     questionFigure: {
           "candId": "physics-and-chemistry-2019-ol-q6-b-paper",
@@ -19161,7 +19152,7 @@ export const CARDS: SecCard[] = [
     questionText: "Give one characteristic property of the type of electromagnetic radiation found at B.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "heating effect / can be detected with a thermometer / used for night vision, etc", marks: 6, contextNote: "The scheme adds \"[Allow correct property for uv if infrared given for A …6]\" and \"[Infra-red given as answer – allow …3]\"." },
+    { id: "r1", kind: "criterion", verbatim: "heating effect / can be detected with a thermometer / used for night vision, etc", marks: 6, contextNote: "The scheme adds \"[Allow correct property for uv if infrared given for A …6]\" and \"[Infra-red given as answer – allow …3]\".", permittedMarks: [0,3,6] },
     ],
     questionFigure: {
           "candId": "physics-and-chemistry-2019-ol-q6-c-4-paper",
@@ -19272,7 +19263,7 @@ export const CARDS: SecCard[] = [
     questionText: "How many neutrons has an atom of phosphorus,",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "16", marks: 6, contextNote: "[Allow …3 for 15]" },
+    { id: "r1", kind: "criterion", verbatim: "16", marks: 6, contextNote: "[Allow …3 for 15]", permittedMarks: [0,3,6] },
     ],
     questionFigure: {
           "candId": "physics-and-chemistry-2019-ol-q7-b-paper",
@@ -19308,7 +19299,7 @@ export const CARDS: SecCard[] = [
     questionText: "Give the chemical symbol of the element with a higher electronegativity value than oxygen.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "F", marks: 6, contextNote: "[Allow fluorine ….5]" },
+    { id: "r1", kind: "criterion", verbatim: "F", marks: 6, contextNote: "[Allow fluorine ….5]", permittedMarks: [0,5,6] },
     ],
   } as SecCard,
   {
@@ -19785,7 +19776,7 @@ export const CARDS: SecCard[] = [
     questionText: "Copy, complete and balance the following equation: HCl + Mg → _____ + _____",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "2HCl + Mg → MgCl₂ + H₂", marks: 6, contextNote: "[allow ….3 for products correct; allow ...3 for balancing]" },
+    { id: "r1", kind: "criterion", verbatim: "2HCl + Mg → MgCl₂ + H₂", marks: 6, contextNote: "[allow ….3 for products correct; allow ...3 for balancing]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -19866,7 +19857,7 @@ export const CARDS: SecCard[] = [
     questionText: "The temperature on the surface of the moon can reach 123 °C. What is this temperature on the Kelvin scale?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(123 + 273 =) 396 (K)", marks: 6, contextNote: "[123 – 273 = –150 (K) allow …3]" },
+    { id: "r1", kind: "criterion", verbatim: "(123 + 273 =) 396 (K)", marks: 6, contextNote: "[123 – 273 = –150 (K) allow …3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -20014,7 +20005,7 @@ export const CARDS: SecCard[] = [
     questionText: "Which part of an atom of a radioactive isotope is unstable?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "nucleus", marks: 6, contextNote: "[centre or middle part, etc allow…5]" },
+    { id: "r1", kind: "criterion", verbatim: "nucleus", marks: 6, contextNote: "[centre or middle part, etc allow…5]", permittedMarks: [0,5,6] },
     ],
   } as SecCard,
   {
@@ -20041,7 +20032,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is meant by the underlined term?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "determine or find concentration (of the sodium hydroxide)", marks: 6, contextNote: "[allow titrate …3]" },
+    { id: "r1", kind: "criterion", verbatim: "determine or find concentration (of the sodium hydroxide)", marks: 6, contextNote: "[allow titrate …3]", permittedMarks: [0,3,6] },
     ],
     questionFigure: {
           "candId": "physics-and-chemistry-2018-ol-q10-paper",
@@ -20320,8 +20311,8 @@ export const CARDS: SecCard[] = [
     questionText: "What is meant by the heat of formation?",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "point", verbatim: "heat change when one mole of a substance", marks: 6 },
-    { id: "r2", kind: "point", verbatim: "is formed from its elements in their standard states", marks: 3, contextNote: "[Deduct one mark for omission of one mole; deduct one mark for omission of standard states.]" },
+    { id: "r1", kind: "criterion", verbatim: "heat change when one mole of a substance", marks: 6, contextNote: "[Deduct one mark for omission of one mole; deduct one mark for omission of standard states.]", permittedMarks: [0,5,6] },
+    { id: "r2", kind: "criterion", verbatim: "is formed from its elements in their standard states", marks: 3, contextNote: "[Deduct one mark for omission of one mole; deduct one mark for omission of standard states.]", permittedMarks: [0,2,3] },
     ],
   } as SecCard,
   {
@@ -20395,7 +20386,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the mass of one mole of silver nitrate?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "108 + 14 + (3 × 16) = 170 g", marks: 6, contextNote: "[no unit or incorrect unit (–1)]**" },
+    { id: "r1", kind: "criterion", verbatim: "108 + 14 + (3 × 16) = 170 g", marks: 6, contextNote: "[no unit or incorrect unit (–1)]**\n** Penalise once only in 12 (a)", permittedMarks: [0,5,6] },
     ],
   } as SecCard,
   {
@@ -20424,7 +20415,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r1", kind: "point", verbatim: "0.5 moles silver nitrate produces 0.5 moles silver / 0.5 moles Ag", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "0.5 × 108 = 54 g", marks: 3, contextNote: "[no unit or incorrect unit (–1)]**" },
+    { id: "r2", kind: "criterion", verbatim: "0.5 × 108 = 54 g", marks: 3, contextNote: "[no unit or incorrect unit (–1)]**\n** Penalise once only in 12 (a)", permittedMarks: [0,2,3] },
     ],
   } as SecCard,
   {
@@ -20551,7 +20542,7 @@ export const CARDS: SecCard[] = [
     questionText: "What chemical property of SO₂ is responsible for this observation? Why should we limit the release of SO₂ gas into the environment?",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "(SO₂ is) acidic / (SO₂) is reducing or has bleaching affect / (SO₂ causes) acid rain / to avoid named effect of acid rain, e.g. deforestation or weathering of buildings / SO₂ is toxic or poisonous or causes breathing difficulties", marks: null, group: {"claimMax":2,"perOption":6,"options":["(SO₂ is) acidic","(SO₂) is reducing or has bleaching affect","(SO₂ causes) acid rain / to avoid named effect of acid rain, e.g. deforestation or weathering of buildings","SO₂ is toxic or poisonous or causes breathing difficulties"],"perOptionSteps":[6,3]} },
+    { id: "r1", kind: "anyN", verbatim: "(SO₂ is) acidic / (SO₂) is reducing or has bleaching affect / (SO₂ causes) acid rain / to avoid named effect of acid rain, e.g. deforestation or weathering of buildings / SO₂ is toxic or poisonous or causes breathing difficulties", marks: null, contextNote: "[linked to observation]", group: {"claimMax":2,"perOption":6,"options":["(SO₂ is) acidic","(SO₂) is reducing or has bleaching affect","(SO₂ causes) acid rain / to avoid named effect of acid rain, e.g. deforestation or weathering of buildings","SO₂ is toxic or poisonous or causes breathing difficulties"],"perOptionSteps":[6,3]} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -20720,7 +20711,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
     { id: "r1", kind: "point", verbatim: "(E =) mgh / (E =) 60 × 9.8 × 7.5", marks: 6 },
-    { id: "r2", kind: "point", verbatim: "(E =) 4410 J", marks: 3, contextNote: "[no unit or incorrect unit (–1)]" },
+    { id: "r2", kind: "criterion", verbatim: "(E =) 4410 J", marks: 3, contextNote: "[no unit or incorrect unit (–1)]", permittedMarks: [0,2,3] },
     ],
   } as SecCard,
   {
@@ -20734,7 +20725,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the kinetic energy of the diver at this instant",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "point", verbatim: "4410 – 3660 = 750 (J)", marks: 9, contextNote: "[no unit or incorrect unit (–1)]" },
+    { id: "r1", kind: "criterion", verbatim: "4410 – 3660 = 750 (J)", marks: 9, contextNote: "[no unit or incorrect unit (–1)]\n[Where no marks awarded in (i) and (ii) allow 9 for (E =) = ½mv².]", permittedMarks: [0,8,9] },
     ],
   } as SecCard,
   {
@@ -20749,7 +20740,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r1", kind: "point", verbatim: "750 = ½mv² / 1500 = mv² / 25 = v²", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "(v =) 5 m s⁻¹", marks: 3, contextNote: "[no unit or incorrect unit (–1)]" },
+    { id: "r2", kind: "criterion", verbatim: "(v =) 5 m s⁻¹", marks: 3, contextNote: "[no unit or incorrect unit (–1)]", permittedMarks: [0,2,3] },
     ],
   } as SecCard,
   {
@@ -20763,8 +20754,8 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate how long it takes, from the instant she steps off the platform, for the diver to strike the water 7.5 m below.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "point", verbatim: "s = ut + ½ at² / 7.5 = (0 × t) + ½ (9.8 × t²)", marks: 9, route: "A" },
-    { id: "r2", kind: "point", verbatim: "(t =) 1.24 s", marks: 3, contextNote: "[no unit or incorrect unit (–1)]", route: "A" },
+    { id: "r1", kind: "point", verbatim: "s = ut + ½ at² / 7.5 = (0 × t) + ½ (9.8 × t²)", marks: 9, contextNote: "[Where no marks awarded for ‘how long’ allow 6 for any equation of motion, e.g. v = u + at and s = vt, etc.]", route: "A" },
+    { id: "r2", kind: "criterion", verbatim: "(t =) 1.24 s", marks: 3, contextNote: "[no unit or incorrect unit (–1)]", permittedMarks: [0,2,3], route: "A" },
     { id: "r3", kind: "point", verbatim: "mgh = ½mv² / v² = u² + 2as / (4410 = ½ × 60 × v² or v² = 0² + 2 × 9.8 × 7.5 ⇒ v = 12.12 (m s⁻¹) / v² = 147 (m s⁻¹)²", marks: 6, route: "B" },
     { id: "r4", kind: "point", verbatim: "(v = u + at ⇒ 12.12 = 0 + 9.8 × t) ⇒ (t =) 1.24 s", marks: 6, route: "B" },
     ],
@@ -20794,7 +20785,7 @@ export const CARDS: SecCard[] = [
     questionText: "State Snell’s law of refraction of light.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "the sine of the angle of incidence is proportional to / sini ∝", marks: 3, route: "A" },
+    { id: "r1", kind: "point", verbatim: "the sine of the angle of incidence is proportional to / sini ∝", marks: 3, contextNote: "[reflection instead of refraction (–3)]\n[sines omitted (–3)]\n[where no other marks awarded, ‘the incident ray or beam, the refracted ray or beam and the normal all lie in the same plane’ ...3]", route: "A" },
     { id: "r2", kind: "point", verbatim: "the sine of the angle of refraction / sinr", marks: 3, route: "A" },
     { id: "r3", kind: "point", verbatim: "sini/sinr", marks: 3, route: "B" },
     { id: "r4", kind: "point", verbatim: "constant or n or μ", marks: 3, route: "B" },
@@ -20813,7 +20804,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r1", kind: "point", verbatim: "n = sini/sinr / 1.4 = sini/sinr / 1.4 = sinA/sinB / 1.4 = sin35/sinr / sinr = sin35 ÷ 1.4", marks: 6 },
     { id: "r2", kind: "point", verbatim: "sinr = 0.4097 / sinB = 0.4097", marks: 3 },
-    { id: "r3", kind: "point", verbatim: "(B = r =) 24.2° / 24°", marks: 3, contextNote: "[no unit or incorrect unit (–1)]" },
+    { id: "r3", kind: "criterion", verbatim: "(B = r =) 24.2° / 24°", marks: 3, contextNote: "[no unit or incorrect unit (–1)]", permittedMarks: [0,2,3] },
     ],
     questionFigure: {
           "candId": "physics-and-chemistry-2018-ol-q3-2-paper",
@@ -20883,7 +20874,7 @@ export const CARDS: SecCard[] = [
     questionText: "Identify where on the principal axis an object should be placed to form a magnified virtual image. In what other way do these magnified images differ?",
     tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "inside F / between F and lens / one erect, the other inverted / one image on same side of lens as object, the other on the opposite side", marks: null, group: {"claimMax":2,"perOption":9,"options":["inside F / between F and lens","one erect, the other inverted / one image on same side of lens as object, the other on the opposite side"],"perOptionSteps":[9,6]} },
+    { id: "r1", kind: "anyN", verbatim: "inside F / between F and lens / one erect, the other inverted / one image on same side of lens as object, the other on the opposite side", marks: null, contextNote: "[may be shown on diagram]", group: {"claimMax":2,"perOption":9,"options":["inside F / between F and lens","one erect, the other inverted / one image on same side of lens as object, the other on the opposite side"],"perOptionSteps":[9,6]} },
     ],
     questionFigure: {
           "candId": "physics-and-chemistry-2018-ol-q3-5-paper",
@@ -20908,7 +20899,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r1", kind: "criterion", verbatim: "first ray refracted correctly", marks: 3 },
     { id: "r2", kind: "criterion", verbatim: "second ray refracted correctly", marks: 3 },
-    { id: "r3", kind: "point", verbatim: "magnified inverted image on opposite side from object, outside 2F / magnified upright image on same side of lens as object", marks: 3, contextNote: "[may be shown on diagram]" },
+    { id: "r3", kind: "point", verbatim: "magnified inverted image on opposite side from object, outside 2F / magnified upright image on same side of lens as object", marks: 3, contextNote: "[may be shown on diagram]\n[arrows not essential]" },
     ],
     questionFigure: {
           "candId": "physics-and-chemistry-2018-ol-q3-6-paper",
@@ -20998,7 +20989,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is meant by Brownian motion?",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "point", verbatim: "random or zig-zag motion", marks: 3, route: "A" },
+    { id: "r1", kind: "point", verbatim: "random or zig-zag motion", marks: 3, contextNote: "[Example only …3]", route: "A" },
     { id: "r2", kind: "point", verbatim: "of (relatively large) particles", marks: 3, route: "A" },
     { id: "r3", kind: "point", verbatim: "suspended in air or gas or liquid", marks: 3, route: "A" },
     { id: "r4", kind: "point", verbatim: "visible particles", marks: 3, route: "B" },
@@ -21093,7 +21084,7 @@ export const CARDS: SecCard[] = [
     questionText: "Using your graph estimate the resistance of the copper wire at 0 °C.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "approximately 71 mΩ", marks: 6, contextNote: "[no unit or incorrect unit (–1)][accept work leading to about 71 mΩ even if 0 °C not on graph]" },
+    { id: "r1", kind: "criterion", verbatim: "approximately 71 mΩ", marks: 6, contextNote: "[no unit or incorrect unit (–1)][accept work leading to about 71 mΩ even if 0 °C not on graph]", permittedMarks: [0,5,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -21211,7 +21202,7 @@ export const CARDS: SecCard[] = [
     questionText: "calculate the effective resistance of this arrangement of the two resistors",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "150 + 150 = 300 Ω", marks: 6, contextNote: "[no unit or incorrect unit (–1)]" },
+    { id: "r1", kind: "criterion", verbatim: "150 + 150 = 300 Ω", marks: 6, contextNote: "[no unit or incorrect unit (–1)]", permittedMarks: [0,5,6] },
     ],
     questionFigure: {
           "candId": "physics-and-chemistry-2018-ol-q5-b-i-paper",
@@ -21235,7 +21226,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
     { id: "r1", kind: "point", verbatim: "V = IR / I = V/R / (I =) 9/300", marks: 6 },
-    { id: "r2", kind: "point", verbatim: "(I =) 0.03 A", marks: 3, contextNote: "[no unit or incorrect unit (–1)]" },
+    { id: "r2", kind: "criterion", verbatim: "(I =) 0.03 A", marks: 3, contextNote: "[no unit or incorrect unit (–1)]", permittedMarks: [0,2,3] },
     ],
     questionFigure: {
           "candId": "physics-and-chemistry-2018-ol-q5-b-ii-paper",
@@ -21259,7 +21250,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r1", kind: "point", verbatim: "P = VI / P = RI²", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "(P = 9 × 0.03 =) 0.27 W / (P = 300 × 0.03 × 0.03) = 0.27 W", marks: 3, contextNote: "[no unit or incorrect unit (–1)]" },
+    { id: "r2", kind: "criterion", verbatim: "(P = 9 × 0.03 =) 0.27 W / (P = 300 × 0.03 × 0.03) = 0.27 W", marks: 3, contextNote: "[no unit or incorrect unit (–1)]", permittedMarks: [0,2,3] },
     ],
     questionFigure: {
           "candId": "physics-and-chemistry-2018-ol-q5-b-iii-paper",
@@ -21314,11 +21305,11 @@ export const CARDS: SecCard[] = [
     questionText: "What is the principle of conservation of momentum?",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "point", verbatim: "momentum before", marks: 3, route: "A" },
-    { id: "r2", kind: "point", verbatim: "equals, when no external force acts, / equals, in a closed system,", marks: 3, route: "A" },
+    { id: "r1", kind: "point", verbatim: "momentum before", marks: 3, contextNote: "[when no external force acts / in a closed system omitted (–1)]\n[the rate of change of momentum is proportional to the applied force, allow…3]\n[principle of conservation of energy, allow…3]", route: "A" },
+    { id: "r2", kind: "criterion", verbatim: "equals, when no external force acts, / equals, in a closed system,", marks: 3, permittedMarks: [0,2,3], route: "A" },
     { id: "r3", kind: "point", verbatim: "momentum after", marks: 3, route: "A" },
-    { id: "r4", kind: "point", verbatim: "(total) momentum equals, when no external force acts, / equals, in a closed system, a constant", marks: 9, contextNote: "The scheme prices this answer in parts: 3 + 3 + 3.", route: "B" },
-    { id: "r5", kind: "point", verbatim: "m₁u₁ + m₂u₂ equals, when no external force acts, / equals, in a closed system, m₁v₁ + m₂v₂ or (m₁ + m₂)v", marks: 9, contextNote: "The scheme prices this answer in parts: 3 + 3 + 3.", route: "C" },
+    { id: "r4", kind: "criterion", verbatim: "(total) momentum equals, when no external force acts, / equals, in a closed system, a constant", marks: 9, contextNote: "The scheme prices this answer in parts: 3 + 3 + 3.", permittedMarks: [0,2,3,5,6,8,9], route: "B" },
+    { id: "r5", kind: "criterion", verbatim: "m₁u₁ + m₂u₂ equals, when no external force acts, / equals, in a closed system, m₁v₁ + m₂v₂ or (m₁ + m₂)v", marks: 9, contextNote: "The scheme prices this answer in parts: 3 + 3 + 3.", permittedMarks: [0,2,3,5,6,8,9], route: "C" },
     ],
   } as SecCard,
   {
@@ -21346,7 +21337,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r1", kind: "point", verbatim: "mv or mu / 2.2 × 45", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "99 kg m s⁻¹ (to the right)", marks: 3, contextNote: "[no unit or incorrect unit (–1)]*" },
+    { id: "r2", kind: "criterion", verbatim: "99 kg m s⁻¹ (to the right)", marks: 3, contextNote: "[no unit or incorrect unit (–1)]*\n*Penalise once only for no unit or incorrect unit for momentum.", permittedMarks: [0,2,3] },
     ],
   } as SecCard,
   {
@@ -21362,7 +21353,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r1", kind: "point", verbatim: "m₁u₁ + m₂u₂ = (m₁ + m₂)v / m₁u₁ + m₂u₂ = 99 + (35 × 0) / m₁u₁ + m₂u₂ = 99 / 99 = (m₁ + m₂)v", marks: 3 },
     { id: "r2", kind: "point", verbatim: "99 = (80 × v)", marks: 3 },
-    { id: "r3", kind: "point", verbatim: "(⇒ v =) 1.2(375) kg m s⁻¹", marks: 3, contextNote: "[no unit or incorrect unit (–1)]*" },
+    { id: "r3", kind: "criterion", verbatim: "(⇒ v =) 1.2(375) kg m s⁻¹", marks: 3, contextNote: "[no unit or incorrect unit (–1)]*\n*Penalise once only for no unit or incorrect unit for momentum.", permittedMarks: [0,2,3] },
     ],
   } as SecCard,
   {
@@ -21484,7 +21475,7 @@ export const CARDS: SecCard[] = [
     questionText: "Give two properties characteristic of wave motion.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "interference (possible) / diffraction (possible)", marks: null, group: {"claimMax":2,"perOption":9,"options":["interference (possible)","diffraction (possible)"],"perOptionSteps":[9,3]} },
+    { id: "r1", kind: "anyN", verbatim: "interference (possible) / diffraction (possible)", marks: null, contextNote: "Allow reflection, refraction, polarisation, dispersion, etc.", group: {"claimMax":2,"perOption":9,"options":["interference (possible)","diffraction (possible)"],"perOptionSteps":[9,3]} },
     ],
   } as SecCard,
   {
@@ -21770,7 +21761,7 @@ export const CARDS: SecCard[] = [
     questionText: "Give a name for the molecule represented by the structure in Figure 14.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "phenol / hydroxybenzene", marks: 6, contextNote: "[Allow benzene / alcohol …3 ]" },
+    { id: "r1", kind: "criterion", verbatim: "phenol / hydroxybenzene", marks: 6, contextNote: "[Allow benzene / alcohol …3 ]", permittedMarks: [0,3,6] },
     ],
     questionFigure: {
           "candId": "physics-and-chemistry-2018-ol-q7-n-paper",
@@ -21933,7 +21924,7 @@ export const CARDS: SecCard[] = [
     questionText: "Define an acid,",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(an acid is a) proton or H⁺", marks: 3, route: "A" },
+    { id: "r1", kind: "point", verbatim: "(an acid is a) proton or H⁺", marks: 3, contextNote: "[Allow …3 for turns blue litmus red, pH less than 7, sour, etc.]", route: "A" },
     { id: "r2", kind: "point", verbatim: "donor", marks: 3, route: "A" },
     { id: "r3", kind: "point", verbatim: "acid produces H⁺", marks: 3, route: "B" },
     { id: "r4", kind: "point", verbatim: "(ions) in water or aqueous solution", marks: 3, route: "B" },
@@ -21990,7 +21981,7 @@ export const CARDS: SecCard[] = [
     questionText: "Define pH.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(pH =) –log[H⁺] / (pH =) –log[H₃O⁺] / (pH =) –log₁₀[H⁺] / (pH =) –log₁₀[H₃O⁺] / (pH =) minus the log (to the base ten) of the hydrogen ion concentration", marks: 6, contextNote: "[allow …3 for measure of acidity]" },
+    { id: "r1", kind: "criterion", verbatim: "(pH =) –log[H⁺] / (pH =) –log[H₃O⁺] / (pH =) –log₁₀[H⁺] / (pH =) –log₁₀[H₃O⁺] / (pH =) minus the log (to the base ten) of the hydrogen ion concentration", marks: 6, contextNote: "[allow …3 for measure of acidity]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -22201,7 +22192,7 @@ export const CARDS: SecCard[] = [
     questionText: "Give an example of a longitudinal wave.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "sound / ultrasound / seismic (waves)or P-waves / explosions, etc", marks: 6, contextNote: "[allow transverse wave ...(3)]" },
+    { id: "r1", kind: "criterion", verbatim: "sound / ultrasound / seismic (waves)or P-waves / explosions, etc", marks: 6, contextNote: "[allow transverse wave ...(3)]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -22254,7 +22245,7 @@ export const CARDS: SecCard[] = [
     questionText: "Figure 3 shows two 10 µF capacitors connected together in parallel. What is the effective capacitance of this arrangement?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "20 (µF )", marks: 6, contextNote: "[allow 0.2 or 1/5 (µF) ….(3)]" },
+    { id: "r1", kind: "criterion", verbatim: "20 (µF )", marks: 6, contextNote: "[allow 0.2 or 1/5 (µF) ….(3)]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -22267,7 +22258,7 @@ export const CARDS: SecCard[] = [
     questionText: "The electrical force between two identical point charges is 0.16 N. State the value of this force if the distance between the point charges is doubled.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "0.04 (N)", marks: 6, contextNote: "[allow quartered or four times smaller…6]; [F=k Q₁Q₂/d² allow…(4)][allow two times smaller...(3)]" },
+    { id: "r1", kind: "criterion", verbatim: "0.04 (N)", marks: 6, contextNote: "[allow quartered or four times smaller…6]; [F=k Q₁Q₂/d² allow…(4)][allow two times smaller...(3)]", permittedMarks: [0,3,4,6] },
     ],
   } as SecCard,
   {
@@ -22404,7 +22395,7 @@ export const CARDS: SecCard[] = [
     questionText: "In a titration experiment, what piece of glassware is filled using A?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "burette / volumetric flask", marks: 6, contextNote: "[allow wash bottle …(3)]" },
+    { id: "r1", kind: "criterion", verbatim: "burette / volumetric flask", marks: 6, contextNote: "[allow wash bottle …(3)]", permittedMarks: [0,3,6] },
     ],
     questionFigure: {
           "candId": "physics-and-chemistry-2017-ol-q10-b-iii-paper",
@@ -22755,7 +22746,7 @@ export const CARDS: SecCard[] = [
     questionText: "Figure 21 shows carbon dioxide (CO₂) gas being prepared in the laboratory by the addition of a liquid A on to solid B. Give the names or formulae of A and B.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "A: hydrochloric acid or HCl, etc / B: calcium carbonate or CaCO₃, etc", marks: null, group: {"claimMax":2,"perOption":9,"options":["A: hydrochloric acid or HCl, etc","B: calcium carbonate or CaCO₃, etc"],"perOptionSteps":[9,3]} },
+    { id: "r1", kind: "anyN", verbatim: "A: hydrochloric acid or HCl, etc / B: calcium carbonate or CaCO₃, etc", marks: null, contextNote: "[allow any acid dropped on to any carbonate or hydrogencarbonate]", group: {"claimMax":2,"perOption":9,"options":["A: hydrochloric acid or HCl, etc","B: calcium carbonate or CaCO₃, etc"],"perOptionSteps":[9,3]} },
     ],
     questionFigure: {
           "candId": "physics-and-chemistry-2017-ol-q12-b-paper",
@@ -22913,7 +22904,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r1", kind: "point", verbatim: "v = u + at / 27 = 0 + (a × 3)", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "(a=) 9 m s⁻² / (a =) 9 m / s / s", marks: 3, contextNote: "[no unit or incorrect unit (–1)]" },
+    { id: "r2", kind: "criterion", verbatim: "(a=) 9 m s⁻² / (a =) 9 m / s / s", marks: 3, contextNote: "[no unit or incorrect unit (–1)]", permittedMarks: [0,2,3] },
     ],
   } as SecCard,
   {
@@ -22928,7 +22919,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r1", kind: "point", verbatim: "s = ut + ½ at² / s = (0 × 3) + ½ (9 × (3)²) / any correct formula", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "(s=) 40.5 m", marks: 3, contextNote: "[no unit or incorrect unit (–1)]" },
+    { id: "r2", kind: "criterion", verbatim: "(s=) 40.5 m", marks: 3, contextNote: "[no unit or incorrect unit (–1)]", permittedMarks: [0,2,3] },
     ],
   } as SecCard,
   {
@@ -22944,7 +22935,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r1", kind: "point", verbatim: "s = ut + ½at²", marks: 3 },
     { id: "r2", kind: "point", verbatim: "18 = ½ × 9 × t²", marks: 3 },
-    { id: "r3", kind: "point", verbatim: "⇒ t = 2 s", marks: 3, contextNote: "[no unit or incorrect unit (–1)]" },
+    { id: "r3", kind: "criterion", verbatim: "⇒ t = 2 s", marks: 3, contextNote: "[no unit or incorrect unit (–1)]", permittedMarks: [0,2,3] },
     ],
   } as SecCard,
   {
@@ -23028,7 +23019,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the weight of each tyre",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(W = mg = 60 × 9.8 =) 588 N", marks: 3, contextNote: "[no unit or incorrect unit (–1)]" },
+    { id: "r1", kind: "criterion", verbatim: "(W = mg = 60 × 9.8 =) 588 N", marks: 3, contextNote: "[no unit or incorrect unit (–1)]", permittedMarks: [0,2,3] },
     ],
   } as SecCard,
   {
@@ -23042,7 +23033,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the work done in storing each tyre",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(W = Fs = mgh = 60 × 9.8 × 8 =) 4704 J / (588 × 8 =) 4704 J", marks: 3, contextNote: "[no unit or incorrect unit (–1)]" },
+    { id: "r1", kind: "criterion", verbatim: "(W = Fs = mgh = 60 × 9.8 × 8 =) 4704 J / (588 × 8 =) 4704 J", marks: 3, contextNote: "[no unit or incorrect unit (–1)]", permittedMarks: [0,2,3] },
     ],
   } as SecCard,
   {
@@ -23070,7 +23061,7 @@ export const CARDS: SecCard[] = [
     questionText: "State the laws of reflection of light.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "the angle of incidence is equal to the angle of reflection / i = r / the incident ray or beam, the reflected ray or beam and the normal all lie in the same plane", marks: null, group: {"claimMax":2,"perOption":9,"options":["the angle of incidence is equal to the angle of reflection / i = r","the incident ray or beam, the reflected ray or beam and the normal all lie in the same plane"],"perOptionSteps":[9,3]} },
+    { id: "r1", kind: "criterion", verbatim: "the angle of incidence is equal to the angle of reflection / i = r", marks: 12, contextNote: "the incident ray or beam, the reflected ray or beam and the normal all lie in the same plane\n[refraction instead of reflection (–3)]\n[sines mentioned (–3)]\n[allow object distance is equal to image distance …(6)]\n[normal omitted (–1)]\n[refraction instead of reflection (–1)]", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
     ],
   } as SecCard,
   {
@@ -23135,7 +23126,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r1", kind: "point", verbatim: "1/f = 1/u + 1/v", marks: 3 },
     { id: "r2", kind: "point", verbatim: "1/3 = 1/9 + 1/v / 1/v = 1/3 − 1/9 / 1/v = 2/9", marks: 3 },
-    { id: "r3", kind: "point", verbatim: "(v =) 4.5 or 9/2 cm", marks: 3, contextNote: "[no unit or incorrect unit (–1)][accept work based on a diagram drawn to scale]" },
+    { id: "r3", kind: "criterion", verbatim: "(v =) 4.5 or 9/2 cm", marks: 3, contextNote: "[no unit or incorrect unit (–1)][accept work based on a diagram drawn to scale]", permittedMarks: [0,2,3] },
     ],
   } as SecCard,
   {
@@ -23271,7 +23262,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r1", kind: "point", verbatim: "V₁/T₁ = V₂/T₂", marks: 3 },
     { id: "r2", kind: "point", verbatim: "100/280 = V₂/70", marks: 3 },
-    { id: "r3", kind: "point", verbatim: "(V₂ =) 25 cm³", marks: 3, contextNote: "[no unit or incorrect unit (–1)]" },
+    { id: "r3", kind: "criterion", verbatim: "(V₂ =) 25 cm³", marks: 3, contextNote: "[no unit or incorrect unit (–1)]", permittedMarks: [0,2,3] },
     ],
   } as SecCard,
   {
@@ -23491,7 +23482,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the effective resistance of the series arrangement in B.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "R = R₁ +R₂ / R = 100 + 100", marks: 5 },
+    { id: "r1", kind: "criterion", verbatim: "R = R₁ +R₂ / R = 100 + 100", marks: 5, contextNote: "[series and parallel reversed …(–1)]", permittedMarks: [0,4,5] },
     { id: "r2", kind: "point", verbatim: "(⇒R =) 200 Ω", marks: 1, contextNote: "[no unit or incorrect unit (–1) but once only]" },
     ],
     questionFigure: {
@@ -23516,7 +23507,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r1", kind: "point", verbatim: "V = IR / I = V/R", marks: 4 },
-    { id: "r2", kind: "point", verbatim: "(⇒ I=) 5/200 = 0.025 A", marks: 2, contextNote: "[no unit or incorrect unit (–1)]" },
+    { id: "r2", kind: "criterion", verbatim: "(⇒ I=) 5/200 = 0.025 A", marks: 2, contextNote: "[no unit or incorrect unit (–1)]", permittedMarks: [0,1,2] },
     ],
     questionFigure: {
           "candId": "physics-and-chemistry-2017-ol-q5-b-ii-2-paper",
@@ -23552,9 +23543,7 @@ export const CARDS: SecCard[] = [
     questionText: "State the principle of conservation of momentum.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "point", verbatim: "momentum before equals // (total) momentum remains or is // m₁u₁ + m₂u₂ =", marks: 4 },
-    { id: "r2", kind: "point", verbatim: "momentum after // constant // m₁v₁ + m₂v₂ or (m₁ + m₂)v", marks: 4 },
-    { id: "r3", kind: "point", verbatim: "when no external force acts / in a closed system", marks: 1 },
+    { id: "r1", kind: "criterion", verbatim: "momentum before equals // (total) momentum remains or is // m₁u₁ + m₂u₂ = (4)\nmomentum after // constant // m₁v₁ + m₂v₂ or (m₁ + m₂)v (4)\nwhen no external force acts / in a closed system (1)", marks: 9, contextNote: "[the rate of change of momentum is proportional to the applied force, allow…(3)]\n[principle of conservation of energy, allow…(3)]", permittedMarks: [0,1,3,4,5,8,9] },
     ],
   } as SecCard,
   {
@@ -23569,7 +23558,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r1", kind: "point", verbatim: "mv or mu / 0.350 × 0.85 =/ 350 × 0.85 =", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "0.2975 kg m s⁻¹ (to the right) /= 297.5 g m s⁻¹", marks: 3, contextNote: "[no unit or incorrect unit (–1)]*" },
+    { id: "r2", kind: "criterion", verbatim: "0.2975 kg m s⁻¹ (to the right) /= 297.5 g m s⁻¹", marks: 3, contextNote: "[no unit or incorrect unit (–1)]*\n*penalise once only for no unit or incorrect unit.", permittedMarks: [0,2,3] },
     ],
   } as SecCard,
   {
@@ -23584,7 +23573,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r1", kind: "point", verbatim: "m₁u₁ + m₂u₂= m₁v₁ + m₂v₂ / 0.2975 + (0.20 × 0) = 0.2975 / 0.2975 = m₁v₁ + m₂v₂ / 0.2975 = (0.350 × 0.45) + 0.2 × v / 0.2975 = 0.1575 + 0.2v / 297.5 = 157.5 + 0.2v", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "(⇒ 0.2v =) 0.14kg m s⁻¹ (to the right) / (⇒ 0.2v =) 140 g m s⁻¹", marks: 3, contextNote: "[no unit or incorrect unit (–1)]*" },
+    { id: "r2", kind: "criterion", verbatim: "(⇒ 0.2v =) 0.14kg m s⁻¹ (to the right) / (⇒ 0.2v =) 140 g m s⁻¹", marks: 3, contextNote: "[no unit or incorrect unit (–1)]*\n*penalise once only for no unit or incorrect unit.", permittedMarks: [0,2,3] },
     ],
   } as SecCard,
   {
@@ -23599,7 +23588,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r1", kind: "point", verbatim: "0.14 = 0.2v / 140 = 200v", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "v = 0.7 m s⁻¹ (to the right)", marks: 3, contextNote: "[no unit or incorrect unit (–1)]*" },
+    { id: "r2", kind: "criterion", verbatim: "v = 0.7 m s⁻¹ (to the right)", marks: 3, contextNote: "[no unit or incorrect unit (–1)]*\n*penalise once only for no unit or incorrect unit.", permittedMarks: [0,2,3] },
     ],
   } as SecCard,
   {
@@ -23848,7 +23837,7 @@ export const CARDS: SecCard[] = [
     questionText: "What type of bond exists between water molecules?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "hydrogen (bonding) / dipole-dipole (bonding)/van der Waals (forces)", marks: 6, contextNote: "[intermolecular (bonding) allow…3]" },
+    { id: "r1", kind: "criterion", verbatim: "hydrogen (bonding) / dipole-dipole (bonding)/van der Waals (forces)", marks: 6, contextNote: "[intermolecular (bonding) allow…3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -23905,8 +23894,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the pH of 0.025 M nitric acid (HNO₃).",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(pH =) –log0.025", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "(pH =)–(–1.6020) = 1.6", marks: 3 },
+    { id: "r1", kind: "criterion", verbatim: "(pH =) –log0.025 (3)\n(pH =)–(–1.6020) = 1.6 (3)", marks: 6, contextNote: "[pH = -log₁₀[H⁺]....(4)]", permittedMarks: [0,3,4,6] },
     ],
   } as SecCard,
   {
@@ -23973,7 +23961,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name the molecule represented by the symbol in Figure 15.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "benzene", marks: 6, contextNote: "[allow (cyclo)hexane …(3)]" },
+    { id: "r1", kind: "criterion", verbatim: "benzene", marks: 6, contextNote: "[allow (cyclo)hexane …(3)]", permittedMarks: [0,3,6] },
     ],
     questionFigure: {
           "candId": "physics-and-chemistry-2017-ol-q7-k-paper",
@@ -24271,8 +24259,8 @@ export const CARDS: SecCard[] = [
     questionText: "Explain the underlined words in terms of electron transfer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "point", verbatim: "oxidised: electron(s) lost or taken", marks: 6 },
-    { id: "r2", kind: "point", verbatim: "reduced: electron(s) gained or added", marks: 6, contextNote: "[allow (3) each for words lost and gained where word ‘electron’ is omitted]; [reversed ...(6)]" },
+    { id: "r1", kind: "criterion", verbatim: "oxidised: electron(s) lost or taken", marks: 6, contextNote: "[allow (3) each for words lost and gained where word ‘electron’ is omitted]", permittedMarks: [0,3,6] },
+    { id: "r2", kind: "criterion", verbatim: "reduced: electron(s) gained or added", marks: 6, contextNote: "[allow (3) each for words lost and gained where word ‘electron’ is omitted]; [reversed ...(6)]", permittedMarks: [0,3,6] },
     ],
     questionFigure: {
           "candId": "physics-and-chemistry-2017-ol-q9-a-i-paper",
@@ -24295,7 +24283,7 @@ export const CARDS: SecCard[] = [
     questionText: "Write a balanced equation for this reaction.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "Na + ½ Cl₂ →NaCl / 2Na + Cl₂ → 2NaCl", marks: 6, contextNote: "[allow ….3 for reactants and products correct; allow ...3 for balancing]" },
+    { id: "r1", kind: "criterion", verbatim: "Na + ½ Cl₂ →NaCl / 2Na + Cl₂ → 2NaCl", marks: 6, contextNote: "[allow ….3 for reactants and products correct; allow ...3 for balancing]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -24309,7 +24297,7 @@ export const CARDS: SecCard[] = [
     questionText: "Copy and complete the chemical reaction: CuO + H₂ → ______ + ______",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "CuO + H₂ → Cu + H₂O", marks: 6, contextNote: "[allow ….3 for products correct; allow ...3 for balancing]" },
+    { id: "r1", kind: "criterion", verbatim: "CuO + H₂ → Cu + H₂O", marks: 6, contextNote: "[allow ….3 for products correct; allow ...3 for balancing]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -24454,7 +24442,7 @@ export const CARDS: SecCard[] = [
     questionText: "Figure 1 shows a soccer ball of mass of 445 g. What is its mass expressed in kilograms (kg)?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "0.445 (kg)", marks: 6, contextNote: "[scaling by 10³ to give 445000 ….3]" },
+    { id: "r1", kind: "criterion", verbatim: "0.445 (kg)", marks: 6, contextNote: "[scaling by 10³ to give 445000 ….3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -24588,7 +24576,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the replaceable safety component found inside a three-pin plug?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "fuse", marks: 6, contextNote: "[allow circuit breaker, earth …3]" },
+    { id: "r1", kind: "criterion", verbatim: "fuse", marks: 6, contextNote: "[allow circuit breaker, earth …3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -25229,7 +25217,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
     { id: "r1", kind: "point", verbatim: "mv or mu / 0.15 × 0.8", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "= 0.12 kg m s⁻¹ (to the right)", marks: 6, contextNote: "[no unit or incorrect unit (–1)]" },
+    { id: "r2", kind: "criterion", verbatim: "= 0.12 kg m s⁻¹ (to the right)", marks: 6, contextNote: "[no unit or incorrect unit (–1)]", permittedMarks: [0,5,6] },
     ],
   } as SecCard,
   {
@@ -25243,8 +25231,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the velocity of snooker ball B after the collision",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "0.12 = m₁v₁ + m₂v₂ / 0.12 = 0.15 × 0.3 + 0.15 × v / 0.12 = 0.045 + 0.15v / 0.075 = 0.15v", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "(v =) 0.5 m s⁻¹ (to the right) / (v =) ½ m s⁻¹ (to the right)", marks: 3, contextNote: "[no unit or incorrect unit (–1)][allow (4) for correct conservation of momentum formula with no calculation or incorrect calculation]" },
+    { id: "r1", kind: "criterion", verbatim: "0.12 = m₁v₁ + m₂v₂ / 0.12 = 0.15 × 0.3 + 0.15 × v / 0.12 = 0.045 + 0.15v / 0.075 = 0.15v (3)\n(v =) 0.5 m s⁻¹ (to the right) / (v =) ½ m s⁻¹ (to the right) (3)", marks: 6, contextNote: "[no unit or incorrect unit (–1)][allow (4) for correct conservation of momentum formula with no calculation or incorrect calculation]", permittedMarks: [0,3,4,5,6] },
     ],
   } as SecCard,
   {
@@ -25259,7 +25246,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r1", kind: "point", verbatim: "½ m₁v₁² / ½0.15(0.3)²", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "0.00675 – 0.007 J", marks: 3, contextNote: "[no unit or incorrect unit (–1)][treat ½0.15(0.8)² as slip (–1)]" },
+    { id: "r2", kind: "criterion", verbatim: "0.00675 – 0.007 J", marks: 3, contextNote: "[no unit or incorrect unit (–1)][treat ½0.15(0.8)² as slip (–1)]", permittedMarks: [0,2,3] },
     ],
   } as SecCard,
   {
@@ -25272,7 +25259,7 @@ export const CARDS: SecCard[] = [
     questionText: "Give two factors that affect the gravitational attraction between the sun and a planet.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "mass (of sun) / mass (of planet) / distance (between centres)", marks: null, group: {"claimMax":2,"perOption":6,"options":["mass (of sun)","mass (of planet)","distance (between centres)"]} },
+    { id: "r1", kind: "anyN", verbatim: "mass (of sun) / mass (of planet) / distance (between centres)", marks: null, contextNote: "[allow distance from sun to planet]", group: {"claimMax":2,"perOption":6,"options":["mass (of sun)","mass (of planet)","distance (between centres)"]} },
     ],
   } as SecCard,
   {
@@ -25285,7 +25272,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe with the aid of a labelled diagram an experiment to measure the acceleration due to gravity, g.",
     tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "pendulum: suspended bob / string", marks: null, route: "A", group: {"claimMax":2,"perOption":3,"options":["pendulum: suspended bob","string"]} },
+    { id: "r1", kind: "anyN", verbatim: "pendulum: suspended bob / string", marks: null, contextNote: "[no diagram - allow 3 max]", route: "A", group: {"claimMax":2,"perOption":3,"options":["pendulum: suspended bob","string"]} },
     { id: "r2", kind: "anyN", verbatim: "freefall apparatus: ball / electromagnet / trapdoor or stop-start timing circuit", marks: null, route: "B", group: {"claimMax":2,"perOption":3,"options":["freefall apparatus: ball","electromagnet","trapdoor or stop-start timing circuit"]} },
     { id: "r3", kind: "anyN", verbatim: "freely falling object: timer / defined drop", marks: null, route: "C", group: {"claimMax":2,"perOption":3,"options":["freely falling object: timer","defined drop"]} },
     { id: "r4", kind: "anyN", verbatim: "pendulum: measure time for bob to complete one oscillation / measure length of string / freefall apparatus: measure time for fall from electromagnet to trapdoor / measure drop / freely falling object: measure time for object to fall from rest / through measured drop", marks: null, group: {"claimMax":1,"perOption":6,"options":["pendulum: measure time for bob to complete one oscillation / measure length of string","freefall apparatus: measure time for fall from electromagnet to trapdoor / measure drop","freely falling object: measure time for object to fall from rest / through measured drop"]} },
@@ -25543,7 +25530,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r1", kind: "point", verbatim: "p₁V₁ = p₂V₂", marks: 3 },
     { id: "r2", kind: "point", verbatim: "300 × 400 =100 × V₂ / 120000 = 100V", marks: 3 },
-    { id: "r3", kind: "point", verbatim: "(V =) 1200 cm³ / 1.2 litres", marks: 3, contextNote: "[no unit or incorrect unit (–1)]" },
+    { id: "r3", kind: "criterion", verbatim: "(V =) 1200 cm³ / 1.2 litres", marks: 3, contextNote: "[no unit or incorrect unit (–1)]", permittedMarks: [0,2,3] },
     ],
   } as SecCard,
   {
@@ -25711,7 +25698,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r1", kind: "point", verbatim: "P = VI / 1300 = 230 × I", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "(I =) 130/23 A = 5.65 – 6 A / 130/23 amps = 5.65 – 6 amps / 130/23 amperes = 5.65 – 6 amperes", marks: 3, contextNote: "[no unit or incorrect unit (–1)]" },
+    { id: "r2", kind: "criterion", verbatim: "(I =) 130/23 A = 5.65 – 6 A / 130/23 amps = 5.65 – 6 amps / 130/23 amperes = 5.65 – 6 amperes", marks: 3, contextNote: "[no unit or incorrect unit (–1)]", permittedMarks: [0,2,3] },
     ],
   } as SecCard,
   {
@@ -25803,7 +25790,7 @@ export const CARDS: SecCard[] = [
     questionText: "How long does it take the horse to complete the part of the race run at constant velocity?",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r1", kind: "point", verbatim: "30 – 5.5 = 24.5 s", marks: 3, contextNote: "[no unit or incorrect unit (–1)]" },
+    { id: "r1", kind: "criterion", verbatim: "30 – 5.5 = 24.5 s", marks: 3, contextNote: "[no unit or incorrect unit (–1)]", permittedMarks: [0,2,3] },
     ],
   } as SecCard,
   {
@@ -25817,7 +25804,7 @@ export const CARDS: SecCard[] = [
     questionText: "Use the graph to estimate the velocity of the horse after 2.5 seconds.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "7.5 m s⁻¹ [accept 7 – 8 m s⁻¹]", marks: 6, contextNote: "[no unit or incorrect unit (–1)]" },
+    { id: "r1", kind: "criterion", verbatim: "7.5 m s⁻¹ [accept 7 – 8 m s⁻¹]", marks: 6, contextNote: "[no unit or incorrect unit (–1)]", permittedMarks: [0,5,6] },
     ],
     questionFigure: {
           "candId": "physics-and-chemistry-2016-ol-q6-a-iv-paper",
@@ -25841,7 +25828,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r1", kind: "point", verbatim: "v = u + at / 16.5 = 0 + (a × 5.5)", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "(a =) 3 m s⁻² / (a =) 3 m / s / s", marks: 3, contextNote: "[no unit or incorrect unit (–1)]" },
+    { id: "r2", kind: "criterion", verbatim: "(a =) 3 m s⁻² / (a =) 3 m / s / s", marks: 3, contextNote: "[no unit or incorrect unit (–1)]", permittedMarks: [0,2,3] },
     ],
   } as SecCard,
   {
@@ -25856,7 +25843,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r1", kind: "point", verbatim: "s = ut + ½ at² / s = (0 × 5.5) + ½ (3 × (5.5)²)", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "(s =) 45.375 m / [Accept (s =) 45 – 45.4 m]", marks: 3, contextNote: "[no unit or incorrect unit (–1)]" },
+    { id: "r2", kind: "criterion", verbatim: "(s =) 45.375 m / [Accept (s =) 45 – 45.4 m]", marks: 3, contextNote: "[no unit or incorrect unit (–1)]", permittedMarks: [0,2,3] },
     ],
   } as SecCard,
   {
@@ -26183,7 +26170,7 @@ export const CARDS: SecCard[] = [
     questionText: "What happens to limewater in the presence of carbon dioxide gas?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(turns) milky", marks: 6, contextNote: "[allow reacts ….3]" },
+    { id: "r1", kind: "criterion", verbatim: "(turns) milky", marks: 6, contextNote: "[allow reacts ….3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -26224,7 +26211,7 @@ export const CARDS: SecCard[] = [
     questionText: "List the following metals in order of increasing activity: aluminium sodium silver",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "silver, aluminium, sodium", marks: 6, contextNote: "[allow reverse order …3]" },
+    { id: "r1", kind: "criterion", verbatim: "silver, aluminium, sodium", marks: 6, contextNote: "[allow reverse order …3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -26579,7 +26566,7 @@ export const CARDS: SecCard[] = [
     questionText: "Define reduction, in terms of electron transfer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(reduction is) gain of electrons", marks: 6, contextNote: "[allow 3 for words loss or gain where word electron is omitted; allow 3 for loss of oxygen or gain of hydrogen]" },
+    { id: "r1", kind: "criterion", verbatim: "(reduction is) gain of electrons", marks: 6, contextNote: "[allow 3 for words loss or gain where word electron is omitted; allow 3 for loss of oxygen or gain of hydrogen]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -26633,7 +26620,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name the electrical process used to extract metals form their ores. At which electrode does reduction occur during this process?",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "electrolysis / cathode / negative", marks: null, group: {"claimMax":2,"perOption":6,"options":["electrolysis","cathode / negative"],"perOptionSteps":[6,3]} },
+    { id: "r1", kind: "criterion", verbatim: "electrolysis\ncathode / negative", marks: 9, contextNote: "(6 + 3)\n[allow anode or positive …max 3]", permittedMarks: [0,3,6,9] },
     ],
   } as SecCard,
   {
@@ -26710,7 +26697,7 @@ export const CARDS: SecCard[] = [
     questionText: "What term is used to describe what happens when white light is split into its component colours?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "dispersion", marks: 6, contextNote: "[rainbow / spectrum allow …5][refraction ...3]" },
+    { id: "r1", kind: "criterion", verbatim: "dispersion", marks: 6, contextNote: "[rainbow / spectrum allow …5][refraction ...3]", permittedMarks: [0,3,5,6] },
     ],
   } as SecCard,
   {
@@ -26799,7 +26786,7 @@ export const CARDS: SecCard[] = [
     questionText: "An energy efficient lamp with a rating of 11.5 W is connected to a 230 V supply. Calculate the current drawn by the lamp.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "power = potential difference (voltage) × current / P = V I / I=\u0003 P/V", marks: 3 },
+    { id: "r1", kind: "point", verbatim: "power = potential difference (voltage) × current / P = V I / I = P/V", marks: 3 },
     { id: "r2", kind: "point", verbatim: "(I =) 11.5/230 = 0.05 (A)", marks: 3, contextNote: "[230 ÷ 11.5 = 20 ...3]" },
     ],
   } as SecCard,
@@ -26972,8 +26959,8 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the concentration of the potassium hydroxide solution.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(V₁M ₁)/n = (V₂ M ₂)/n", marks: 3, contextNote: "The scheme's formula is set as fractions, shown below." },
-    { id: "r2", kind: "point", verbatim: "(18.6\u0003×\u00030.15)/1 = (20\u0003×\u0003M₂)/1", marks: 3 },
+    { id: "r1", kind: "point", verbatim: "(V₁M₁)/n₁ = (V₂M₂)/n₂", marks: 3, contextNote: "The scheme's formula is set as fractions, shown below." },
+    { id: "r2", kind: "point", verbatim: "(18.6 × 0.15)/1 = (20 × M₂)/1", marks: 3 },
     { id: "r3", kind: "point", verbatim: "(M₂ =) 0.1395 – 0.14 (mole/l)", marks: 3, contextNote: "[correct formula, incorrect substitution …6 max]" },
     ],
     figure: {
@@ -27157,7 +27144,7 @@ export const CARDS: SecCard[] = [
     questionText: "Give two physical properties of carbon dioxide gas.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "denser than air / colourless / soluble in water", marks: null, group: {"claimMax":2,"perOption":9,"options":["denser than air","colourless","soluble in water"],"perOptionSteps":[9,3]} },
+    { id: "r1", kind: "anyN", verbatim: "denser than air / colourless / soluble in water", marks: null, contextNote: "[allow chemical properties ....2×3]", group: {"claimMax":2,"perOption":9,"options":["denser than air","colourless","soluble in water"],"perOptionSteps":[9,3]} },
     ],
   } as SecCard,
   {
@@ -27362,7 +27349,7 @@ export const CARDS: SecCard[] = [
     questionText: "Define mass,",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "measure of resistance to motion / measure of quantity of matter or heaviness or amount", marks: 6, contextNote: "[unit allow ..3]" },
+    { id: "r1", kind: "criterion", verbatim: "measure of resistance to motion / measure of quantity of matter or heaviness or amount", marks: 6, contextNote: "[unit allow ..3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -27457,7 +27444,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r1", kind: "point", verbatim: "(a =) (v−u)/t / (0.75−0)/0.12", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "(a =) 0.0625 m s⁻²", marks: 3, contextNote: "[no unit or incorrect unit (–1)]" },
+    { id: "r2", kind: "criterion", verbatim: "(a =) 0.0625 m s⁻²", marks: 3, contextNote: "[no unit or incorrect unit (–1)]", permittedMarks: [0,2,3] },
     ],
   } as SecCard,
   {
@@ -27472,7 +27459,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r1", kind: "point", verbatim: "(F =) ma", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "(F =) 0.650 × 0.0625 = 0.040625 N [0.0406 – 0.041 N]", marks: 3, contextNote: "[no unit or incorrect unit (–1)]" },
+    { id: "r2", kind: "criterion", verbatim: "(F =) 0.650 × 0.0625 = 0.040625 N [0.0406 – 0.041 N]", marks: 3, contextNote: "[no unit or incorrect unit (–1)]", permittedMarks: [0,2,3] },
     ],
   } as SecCard,
   {
@@ -27487,7 +27474,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r1", kind: "point", verbatim: "(E =) ½mv²", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "(E=) ½ × 0.650 × (0.75)² J = 0.183 J [0.182 – 0.183]", marks: 3, contextNote: "[no unit or incorrect unit (–1)][0.09 ...3, 0.24 ...3]" },
+    { id: "r2", kind: "criterion", verbatim: "(E=) ½ × 0.650 × (0.75)² J = 0.183 J [0.182 – 0.183]", marks: 3, contextNote: "[no unit or incorrect unit (–1)][0.09 ...3, 0.24 ...3]", permittedMarks: [0,2,3] },
     ],
   } as SecCard,
   {
@@ -27515,8 +27502,8 @@ export const CARDS: SecCard[] = [
     questionText: "State the laws of reflection of light.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "point", verbatim: "the angle of incidence is equal to the angle of refection / i = r", marks: 9, contextNote: "[refraction instead of reflection (–3)] [sines mentioned (–3)]" },
-    { id: "r2", kind: "point", verbatim: "the incident ray or beam, the reflected ray or beam and the normal all lie in the same plane.", marks: 3, contextNote: "[normal omitted (–1)]" },
+    { id: "r1", kind: "criterion", verbatim: "the angle of incidence is equal to the angle of refection / i = r", marks: 9, contextNote: "[refraction instead of reflection (–3)] [sines mentioned (–3)]\n[allow ‘object distance is equal to image distance’ …6]", permittedMarks: [0,3,6,9] },
+    { id: "r2", kind: "criterion", verbatim: "the incident ray or beam, the reflected ray or beam and the normal all lie in the same plane.", marks: 3, contextNote: "[normal omitted (–1)]\n[refraction instead of reflection (–1)]", permittedMarks: [0,1,2,3] },
     ],
   } as SecCard,
   {
@@ -27566,7 +27553,7 @@ export const CARDS: SecCard[] = [
     questionText: "Give one use for a curved mirror in a shop and explain why it is used instead of a plane mirror.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "security mirror / make-up mirror, etc / wider field of view / small curved mirror can reflect large space / produces magnified image", marks: null, group: {"claimMax":2,"perOption":9,"options":["security mirror","make-up mirror, etc","wider field of view / small curved mirror can reflect large space","produces magnified image"],"perOptionSteps":[9,3]} },
+    { id: "r1", kind: "anyN", verbatim: "security mirror / make-up mirror, etc / wider field of view / small curved mirror can reflect large space / produces magnified image", marks: null, group: {"claimMax":2,"perOption":9,"options":["security mirror","make-up mirror, etc","wider field of view / small curved mirror can reflect large space","produces magnified image"],"perOptionSteps":[9,3],"subsets":[{"options":[0,1],"claimMax":1,"label":"Give one use"},{"options":[2,3],"claimMax":1,"label":"explain why it is used instead of a plane mirror"}]} },
     ],
   } as SecCard,
   {
@@ -27580,7 +27567,7 @@ export const CARDS: SecCard[] = [
     questionText: "Copy and complete the diagram to show the formation of the image of the pin. How far from the concave mirror is the image of the pin located?",
     tariffModel: {"kind":"fixed"}, totalMarks: 18,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "two rays reflected correctly image in correct position / same size as object / inverted / 1/f = 1/u + 1/v 1/3 = 1/6 + 1/v / 1/v = 1/3 − 1/6 / 1/v = 1/6 (v =) 6 cm", marks: null, group: {"claimMax":2,"perOption":12,"options":["two rays reflected correctly image in correct position / same size as object / inverted","1/f = 1/u + 1/v 1/3 = 1/6 + 1/v / 1/v = 1/3 − 1/6 / 1/v = 1/6 (v =) 6 cm"],"perOptionSteps":[12,6]} },
+    { id: "r1", kind: "anyN", verbatim: "two rays reflected correctly image in correct position / same size as object / inverted / 1/f = 1/u + 1/v 1/3 = 1/6 + 1/v / 1/v = 1/3 − 1/6 / 1/v = 1/6 (v =) 6 cm", marks: null, contextNote: "[calculation need not be shown for full marks to be given]", group: {"claimMax":2,"perOption":12,"options":["two rays reflected correctly image in correct position / same size as object / inverted","1/f = 1/u + 1/v 1/3 = 1/6 + 1/v / 1/v = 1/3 − 1/6 / 1/v = 1/6 (v =) 6 cm"],"perOptionSteps":[12,6]} },
     ],
     questionFigure: {
           "candId": "physics-and-chemistry-2015-ol-q3-4-paper",
@@ -27615,7 +27602,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is meant by a virtual image? Where must an object be placed in front of a concave mirror to form a virtual image?",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "(formed by) the apparent intersection of light rays / inside the focus / between mirror and focus / any number smaller than 3", marks: null, group: {"claimMax":2,"perOption":9,"options":["(formed by) the apparent intersection of light rays","inside the focus / between mirror and focus / any number smaller than 3"],"perOptionSteps":[9,3]} },
+    { id: "r1", kind: "criterion", verbatim: "(formed by) the apparent intersection of light rays\ninside the focus / between mirror and focus / any number smaller than 3", marks: 12, contextNote: "(9 + 3)\n[(formed) behind a mirror / (formed) in front of a lens …(–1)]\n[definition of real image…(–2)]", permittedMarks: [0,7,8,9,10,11,12] },
     ],
   } as SecCard,
   {
@@ -27679,7 +27666,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name a liquid used in thermometers.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "mercury / ethanol", marks: 6, contextNote: "[allow ink or dye ….5]" },
+    { id: "r1", kind: "criterion", verbatim: "mercury / ethanol", marks: 6, contextNote: "[allow ink or dye ….5]", permittedMarks: [0,5,6] },
     ],
   } as SecCard,
   {
@@ -27721,7 +27708,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the change in length of the liquid for a change in temperature of 18 ºC.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "0.225 × 18 = 4.05 cm", marks: 6, contextNote: "[no unit or incorrect unit (–1)]" },
+    { id: "r1", kind: "criterion", verbatim: "0.225 × 18 = 4.05 cm", marks: 6, contextNote: "[no unit or incorrect unit (–1)]", permittedMarks: [0,5,6] },
     ],
   } as SecCard,
   {
@@ -27915,7 +27902,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
     { id: "r1", kind: "point", verbatim: "mv or mu / 0.5 × 0.6", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "= 0.3 kg m s⁻¹ (to the right)", marks: 6, contextNote: "[no unit or incorrect unit (–1)]*" },
+    { id: "r2", kind: "criterion", verbatim: "= 0.3 kg m s⁻¹ (to the right)", marks: 6, contextNote: "[no unit or incorrect unit (–1)]*\n*Penalise once only for no unit or incorrect unit for momentum throughout.", permittedMarks: [0,5,6] },
     ],
   } as SecCard,
   {
@@ -27929,7 +27916,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the initial momentum of can B",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(mv or mu = 0.5 × 0.4 =) 0.2 kg m s⁻¹ (to the right)", marks: 6, contextNote: "[no unit or incorrect unit (–1)]*" },
+    { id: "r1", kind: "criterion", verbatim: "(mv or mu = 0.5 × 0.4 =) 0.2 kg m s⁻¹ (to the right)", marks: 6, contextNote: "[no unit or incorrect unit (–1)]*\n*Penalise once only for no unit or incorrect unit for momentum throughout.", permittedMarks: [0,5,6] },
     ],
   } as SecCard,
   {
@@ -27943,7 +27930,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the total initial momentum",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(m₁v₁ + m₂v₂ = 0.3 + 0.2 =) 0.5 kg m s⁻¹ (to the right)", marks: 3, contextNote: "[no unit or incorrect unit (–1)]*" },
+    { id: "r1", kind: "criterion", verbatim: "(m₁v₁ + m₂v₂ = 0.3 + 0.2 =) 0.5 kg m s⁻¹ (to the right)", marks: 3, contextNote: "[no unit or incorrect unit (–1)]*\n*Penalise once only for no unit or incorrect unit for momentum throughout.", permittedMarks: [0,2,3] },
     ],
   } as SecCard,
   {
@@ -27958,7 +27945,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r1", kind: "point", verbatim: "0.5 = 0.5v₁ + 0.5v₂ / 0.5 = (0.5 × 0.3) + 0.50v₂ / 0.5 = 0.15 + 0.5v₂", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "= 0.35 kg m s⁻¹ (to the right)", marks: 3, contextNote: "[no unit or incorrect unit (–1)]*" },
+    { id: "r2", kind: "criterion", verbatim: "= 0.35 kg m s⁻¹ (to the right)", marks: 3, contextNote: "[no unit or incorrect unit (–1)]*\n*Penalise once only for no unit or incorrect unit for momentum throughout.", permittedMarks: [0,2,3] },
     ],
   } as SecCard,
   {
@@ -28068,8 +28055,8 @@ export const CARDS: SecCard[] = [
     { id: "r2", kind: "point", verbatim: "potential difference", marks: 3, route: "A" },
     { id: "r3", kind: "point", verbatim: "(at constant temperature) potential difference (across a resistor) is proportional to", marks: 3, route: "B" },
     { id: "r4", kind: "point", verbatim: "current", marks: 3, route: "B" },
-    { id: "r5", kind: "point", verbatim: "I ∝ V", marks: 6, contextNote: "The scheme prices this answer in parts: 3 + 3.", route: "C" },
-    { id: "r6", kind: "point", verbatim: "V ∝ I", marks: 6, contextNote: "[V = IR allow …6][omit to explain I and R (–1)] The scheme prices this answer in parts: 3 + 3.", route: "D" },
+    { id: "r5", kind: "criterion", verbatim: "I ∝ V", marks: 6, contextNote: "The scheme prices this answer in parts: 3 + 3.", permittedMarks: [0,3,6], route: "C" },
+    { id: "r6", kind: "criterion", verbatim: "V ∝ I", marks: 6, contextNote: "[V = IR allow …6][omit to explain I and R (–1)] The scheme prices this answer in parts: 3 + 3.", permittedMarks: [0,3,6], route: "D" },
     ],
   } as SecCard,
   {
@@ -28099,7 +28086,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
     { id: "r1", kind: "point", verbatim: "V = IR", marks: 6 },
-    { id: "r2", kind: "point", verbatim: "V=\u00030.4\u0003 ×9 =3.6\u0003V", marks: 3, contextNote: "[no unit or incorrect unit (–1)]" },
+    { id: "r2", kind: "criterion", verbatim: "V = 0.4 × 9 = 3.6 V", marks: 3, contextNote: "[no unit or incorrect unit (–1)]\n[9 ÷ 0.4 = 22.5 …3]", permittedMarks: [0,2,3] },
     ],
   } as SecCard,
   {
@@ -28256,7 +28243,7 @@ export const CARDS: SecCard[] = [
     questionText: "Copy and complete the following statement about Bohr’s atomic theory. ‘When an electron in an excited state in an atom falls to a lower energy level it emits..........’",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "electromagnetic radiation / light / any named type of electromagnetic radiation / a photon", marks: null, group: {"claimMax":1,"perOption":6,"options":["electromagnetic radiation","light","any named type of electromagnetic radiation","a photon"]} },
+    { id: "r1", kind: "criterion", verbatim: "electromagnetic radiation / light / any named type of electromagnetic radiation / a photon", marks: 6, contextNote: "[allow energy or heat …3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -28413,7 +28400,7 @@ export const CARDS: SecCard[] = [
     { id: "r1", kind: "point", verbatim: "elements cannot be divided into simpler substances", marks: 3 },
     { id: "r2", kind: "point", verbatim: "chemically", marks: 3, contextNote: "[have one type of atom ….6]" },
     { id: "r3", kind: "point", verbatim: "number of protons (in an atom) / number of electrons in neutral atom", marks: 6, contextNote: "[omit neutral (–1)]" },
-    { id: "r4", kind: "point", verbatim: "charged atom / charged (group of) atoms / (species with) unequal number of protons and electrons / a positive or negative atom / a positive or negative atom group of atoms / an atom that has lost or gained electrons / group of atoms that has lost or gained electrons", marks: 6, contextNote: "[Allow (3) for ‘charged’ or ‘charged particle’.]" },
+    { id: "r4", kind: "criterion", verbatim: "charged atom / charged (group of) atoms / (species with) unequal number of protons and electrons / a positive or negative atom / a positive or negative atom group of atoms / an atom that has lost or gained electrons / group of atoms that has lost or gained electrons", marks: 6, contextNote: "[Allow (3) for ‘charged’ or ‘charged particle’.]\n[example of ion ….3]", permittedMarks: [0,3,6] },
     ],
     questionFigure: {
           "candId": "physics-and-chemistry-2015-ol-q8-paper",
@@ -28569,8 +28556,8 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r1", kind: "point", verbatim: "electrons gained by one substance", marks: 6, route: "A" },
     { id: "r2", kind: "point", verbatim: "must be lost by another", marks: 6, route: "A" },
-    { id: "r3", kind: "point", verbatim: "oxidation is loss of electrons", marks: 6, route: "B" },
-    { id: "r4", kind: "point", verbatim: "reduction is gain of electrons", marks: 6, contextNote: "[allow 3 for words loss or gain where word electron is omitted ]", route: "B" },
+    { id: "r3", kind: "criterion", verbatim: "oxidation is loss of electrons", marks: 6, contextNote: "[allow 3 for words loss or gain where word electron is omitted ]", permittedMarks: [0,3,6], route: "B" },
+    { id: "r4", kind: "criterion", verbatim: "reduction is gain of electrons", marks: 6, contextNote: "[allow 3 for words loss or gain where word electron is omitted ]", permittedMarks: [0,3,6], route: "B" },
     ],
   } as SecCard,
   {
@@ -28584,7 +28571,7 @@ export const CARDS: SecCard[] = [
     questionText: "State which species is (i) oxidised, (ii) reduced.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "substance oxidised: Mg / substance reduced: Cu²⁺", marks: null, group: {"claimMax":2,"perOption":6,"options":["substance oxidised: Mg","substance reduced: Cu²⁺"],"perOptionSteps":[6,3]} },
+    { id: "r1", kind: "anyN", verbatim: "substance oxidised: Mg / substance reduced: Cu²⁺", marks: null, contextNote: "[allow marks for reversed if consistent with (a) above]", group: {"claimMax":2,"perOption":6,"options":["substance oxidised: Mg","substance reduced: Cu²⁺"],"perOptionSteps":[6,3]} },
     ],
   } as SecCard,
   {
@@ -28639,7 +28626,7 @@ export const CARDS: SecCard[] = [
     questionText: "Identify two acids in the following reaction. HCl + H₂O ⇌ H₃O⁺ + Cl⁻",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "HCl / H₃O⁺", marks: null, group: {"claimMax":2,"perOption":9,"options":["HCl","H₃O⁺"],"perOptionSteps":[9,3]} },
+    { id: "r1", kind: "criterion", verbatim: "HCl\nH₃O⁺", marks: 12, contextNote: "[if consistent with incorrect definition of acid above, two bases …6, one base …3]", permittedMarks: [0,3,6,9,12] },
     ],
   } as SecCard,
   {
@@ -28766,7 +28753,7 @@ export const CARDS: SecCard[] = [
     questionText: "Give one use for a concave mirror.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "to produce a magnified image / for applying make-up / shaving / dentistry / reflector for lamp", marks: null, group: {"claimMax":1,"perOption":6,"options":["to produce a magnified image","for applying make-up","shaving","dentistry","reflector for lamp"]} },
+    { id: "r1", kind: "criterion", verbatim: "to produce a magnified image", marks: 6, contextNote: "/ for applying make-up / shaving / dentistry / reflector for lamp\n[correct use for a convex mirror or convex lens allow...3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -28779,7 +28766,7 @@ export const CARDS: SecCard[] = [
     questionText: "Figure 2 shows a waveform. What term is given to the distance marked A?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "wavelength", marks: 6, contextNote: "[amplitude allow …3]" },
+    { id: "r1", kind: "criterion", verbatim: "wavelength", marks: 6, contextNote: "[amplitude allow …3]", permittedMarks: [0,3,6] },
     ],
     questionFigure: {
           "candId": "physics-and-chemistry-2014-ol-q1-f-paper",
@@ -28913,7 +28900,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name the type of nuclear reaction where a large nucleus splits into two smaller nuclei.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(nuclear) fission", marks: 6, contextNote: "[fusion allow ….3]" },
+    { id: "r1", kind: "criterion", verbatim: "(nuclear) fission", marks: 6, contextNote: "[fusion allow ….3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -28955,7 +28942,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name the piece of glassware used to transfer exactly 20 cm³ of the sodium hydroxide solution to a conical flask.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "point", verbatim: "pipette", marks: 9, contextNote: "[burette allow...6]" },
+    { id: "r1", kind: "criterion", verbatim: "pipette", marks: 9, contextNote: "[burette allow...6]", permittedMarks: [0,6,9] },
     ],
   } as SecCard,
   {
@@ -28998,7 +28985,7 @@ export const CARDS: SecCard[] = [
     questionText: "Sketch the piece of glassware used to add the hydrochloric acid solution to the conical flask.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "burette drawing", marks: 6, contextNote: "[‘burette’ only or drawing of pipette allow...3]" },
+    { id: "r1", kind: "criterion", verbatim: "burette drawing", marks: 6, contextNote: "[‘burette’ only or drawing of pipette allow...3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -29165,7 +29152,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe, with the aid of a diagram, an experiment to produce ethene gas from ethanol.",
     tariffModel: {"kind":"fixed"}, totalMarks: 18,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "glasswool, aluminium oxide and (ethanol) // sulfuric acid and (ethanol) / correct arrangement of test tube on its side // correct arrangement of reaction mixture in flask / source of heat / collection of ethene over water", marks: null, group: {"claimMax":4,"perOption":6,"options":["glasswool, aluminium oxide and (ethanol) // sulfuric acid and (ethanol)","correct arrangement of test tube on its side // correct arrangement of reaction mixture in flask","source of heat","collection of ethene over water"],"perOptionSteps":[6,6,3,3]} },
+    { id: "r1", kind: "criterion", verbatim: "glasswool, aluminium oxide and (ethanol) // sulfuric acid and (ethanol)\ncorrect arrangement of test tube on its side // correct arrangement of reaction mixture in flask\nsource of heat\ncollection of ethene over water", marks: 18, contextNote: "(6 + 6 + 3 + 3)\n[information may be given in labelled diagram or in words, no diagram (–3)]", permittedMarks: [0,3,6,9,12,15,18] },
     ],
   } as SecCard,
   {
@@ -29221,7 +29208,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name the two oxides of carbon that can be produced when coal is burned.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "carbon dioxide / carbon monoxide", marks: null, group: {"claimMax":2,"perOption":8,"options":["carbon dioxide","carbon monoxide"],"perOptionSteps":[8,1]} },
+    { id: "r1", kind: "anyN", verbatim: "carbon dioxide / carbon monoxide", marks: null, contextNote: "[accept formulae]", group: {"claimMax":2,"perOption":8,"options":["carbon dioxide","carbon monoxide"],"perOptionSteps":[8,1]} },
     ],
   } as SecCard,
   {
@@ -29490,7 +29477,7 @@ export const CARDS: SecCard[] = [
     questionText: "Give the SI unit of (i) mass, (ii) weight.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "kilogram /kg / newton / N", marks: null, group: {"claimMax":2,"perOption":5,"options":["kilogram /kg","newton / N"],"perOptionSteps":[5,1]} },
+    { id: "r1", kind: "criterion", verbatim: "kilogram /kg", marks: 6, contextNote: "newton / N\n(5 + 1)\n[any multiple of kilogram, e.g. gram allow…2]", permittedMarks: [0,2,5,6] },
     ],
   } as SecCard,
   {
@@ -29527,7 +29514,7 @@ export const CARDS: SecCard[] = [
     questionText: "What energy conversion took place as the bale of hay was falling? Explain why the bale of hay may not land vertically below where it was released if the helicopter was moving forward.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "potential energy (converted to) kinetic energy / bale has forward or horizontal motion (as well as downward motion) /wind, etc", marks: null, group: {"claimMax":2,"perOption":9,"options":["potential energy (converted to) kinetic energy","bale has forward or horizontal motion (as well as downward motion) /wind, etc"],"perOptionSteps":[9,3]} },
+    { id: "r1", kind: "criterion", verbatim: "potential energy (converted to) kinetic energy\nbale has forward or horizontal motion (as well as downward motion) /wind, etc", marks: 12, contextNote: "(9 + 3)\n[energies reversed ...6]", permittedMarks: [0,3,6,9,12] },
     ],
   } as SecCard,
   {
@@ -29540,7 +29527,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe with the aid of a labelled diagram an experiment to measure the acceleration due to gravity, g. Give one precaution to ensure an accurate result.",
     tariffModel: {"kind":"fixed"}, totalMarks: 24,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "pendulum: suspended bob / string", marks: null, route: "A", group: {"claimMax":2,"perOption":9,"options":["pendulum: suspended bob","string"],"perOptionSteps":[9,6]} },
+    { id: "r1", kind: "anyN", verbatim: "pendulum: suspended bob / string", marks: null, contextNote: "[no diagram allow 3 max]\n[Description of an experiment involving acceleration …….arrangement of apparatus 6, 3 …….allow 3 each for procedure, measurements/data handling and precaution]", route: "A", group: {"claimMax":2,"perOption":9,"options":["pendulum: suspended bob","string"],"perOptionSteps":[9,6]} },
     { id: "r2", kind: "anyN", verbatim: "freefall apparatus: ball / electromagnet / trapdoor or stop/start timing circuit", marks: null, route: "B", group: {"claimMax":2,"perOption":9,"options":["freefall apparatus: ball","electromagnet","trapdoor or stop/start timing circuit"],"perOptionSteps":[9,6]} },
     { id: "r3", kind: "anyN", verbatim: "freely falling object: timer / defined drop", marks: null, route: "C", group: {"claimMax":2,"perOption":9,"options":["freely falling object: timer","defined drop"],"perOptionSteps":[9,6]} },
     { id: "r4", kind: "anyN", verbatim: "pendulum: measure time for bob to complete one oscillation / freefall apparatus: measure time for fall from electromagnet to trapdoor / freely falling object: measure time for object to fall from rest through defined drop", marks: null, group: {"claimMax":1,"perOption":3,"options":["pendulum: measure time for bob to complete one oscillation","freefall apparatus: measure time for fall from electromagnet to trapdoor","freely falling object: measure time for object to fall from rest through defined drop"]} },
@@ -29695,7 +29682,7 @@ export const CARDS: SecCard[] = [
     questionText: "Copy Figure 8 and complete it to show the formation of a real, inverted image of O using any two rays.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "ray through centre of lens undeviated / ray parallel to principal axis refracted through focus / ray through focus refracted parallel to principal axis", marks: null, group: {"claimMax":2,"perOption":6,"options":["ray through centre of lens undeviated","ray parallel to principal axis refracted through focus","ray through focus refracted parallel to principal axis"]} },
+    { id: "r1", kind: "criterion", verbatim: "ray through centre of lens undeviated / ray parallel to principal axis refracted through focus / ray through focus refracted parallel to principal axis", marks: 12, contextNote: "Any 2 (6 + 6)\n[if object is at focus and correctly drawn ray in incorrect diagram …3 for each ray, two correct rays for a mirror ….max 9, one correct ray for a mirror ….3, two intersecting incorrect rays to get image….3]", permittedMarks: [0,3,6,9,12] },
     ],
     questionFigure: {
           "candId": "physics-and-chemistry-2014-ol-q3-8-paper",
@@ -29818,7 +29805,7 @@ export const CARDS: SecCard[] = [
     { id: "r2", kind: "point", verbatim: "mass", marks: 3, route: "A" },
     { id: "r3", kind: "point", verbatim: "pressure", marks: 3, route: "A" },
     { id: "r4", kind: "point", verbatim: "temperature", marks: 3, route: "A" },
-    { id: "r5", kind: "point", verbatim: "pressure mass volume temperature", marks: 12, contextNote: "The scheme prices this answer in parts: 3 + 3 + 3 + 3.", route: "B" },
+    { id: "r5", kind: "criterion", verbatim: "pressure mass volume temperature", marks: 12, contextNote: "The scheme prices this answer in parts: 3 + 3 + 3 + 3.", permittedMarks: [0,3,6,9,12], route: "B" },
     ],
   } as SecCard,
   {
@@ -29834,7 +29821,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r1", kind: "point", verbatim: "p₁V₁ = p₂V₂", marks: 6, contextNote: "[p ∝1/V ………3]" },
     { id: "r2", kind: "point", verbatim: "340 × 11 = 100 × V₂", marks: 3 },
-    { id: "r3", kind: "point", verbatim: "V₂ = 37.4 litres", marks: 6, contextNote: "[no unit or incorrect unit (–1)]" },
+    { id: "r3", kind: "criterion", verbatim: "V₂ = 37.4 litres", marks: 6, contextNote: "[no unit or incorrect unit (–1)]", permittedMarks: [0,5,6] },
     ],
   } as SecCard,
   {
@@ -29885,12 +29872,12 @@ export const CARDS: SecCard[] = [
     questionText: "State Ohm’s law.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "(at constant temperature) current (flowing in a resistor) is proportional to", marks: 3, route: "A" },
+    { id: "r1", kind: "point", verbatim: "(at constant temperature) current (flowing in a resistor) is proportional to", marks: 3, contextNote: "[V = IR allow 6]", route: "A" },
     { id: "r2", kind: "point", verbatim: "potential difference", marks: 3, route: "A" },
     { id: "r3", kind: "point", verbatim: "(at constant temperature) potential difference (across a resistor) is proportional to", marks: 3, route: "B" },
     { id: "r4", kind: "point", verbatim: "current", marks: 3, route: "B" },
-    { id: "r5", kind: "point", verbatim: "I ∝ V", marks: 6, contextNote: "The scheme prices this answer in parts: 3 + 3.", route: "C" },
-    { id: "r6", kind: "point", verbatim: "V ∝ I", marks: 6, contextNote: "The scheme prices this answer in parts: 3 + 3.", route: "D" },
+    { id: "r5", kind: "criterion", verbatim: "I ∝ V", marks: 6, contextNote: "The scheme prices this answer in parts: 3 + 3.", permittedMarks: [0,3,6], route: "C" },
+    { id: "r6", kind: "criterion", verbatim: "V ∝ I", marks: 6, contextNote: "The scheme prices this answer in parts: 3 + 3.", permittedMarks: [0,3,6], route: "D" },
     ],
   } as SecCard,
   {
@@ -29905,7 +29892,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r1", kind: "point", verbatim: "V = IR / I = V/R", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "12/8 = 1.5 A", marks: 3, contextNote: "[no unit or incorrect unit (–1)]" },
+    { id: "r2", kind: "criterion", verbatim: "12/8 = 1.5 A", marks: 3, contextNote: "[no unit or incorrect unit (–1)]", permittedMarks: [0,2,3] },
     ],
     questionFigure: {
           "candId": "physics-and-chemistry-2014-ol-q5-a-3-paper",
@@ -29951,7 +29938,7 @@ export const CARDS: SecCard[] = [
     questionText: "What term is given to the arrangement of resistors in B?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "B: parallel", marks: null, group: {"claimMax":1,"perOption":6,"options":["B: parallel"]} },
+    { id: "r1", kind: "criterion", verbatim: "B: parallel", marks: 6, contextNote: "[reversed allow...3]", permittedMarks: [0,3,6] },
     ],
     questionFigure: {
           "candId": "physics-and-chemistry-2014-ol-q5-a-ii-paper",
@@ -30029,7 +30016,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is the principle on which the transformer is based?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "(electromagnetic) induction / voltage or current induced in secondary coil as a result of changing (magnetic) flux", marks: null, group: {"claimMax":1,"perOption":6,"options":["(electromagnetic) induction","voltage or current induced in secondary coil as a result of changing (magnetic) flux"]} },
+    { id: "r1", kind: "criterion", verbatim: "(electromagnetic) induction / voltage or current induced in secondary coil as a result of changing (magnetic) flux", marks: 6, contextNote: "[information on transformer operation ……3, for each piece of information….max 2×3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -30059,7 +30046,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
     { id: "r1", kind: "point", verbatim: "mv / 20 × 0.8", marks: 6 },
-    { id: "r2", kind: "point", verbatim: "= 16 kg m s⁻¹", marks: 3, contextNote: "[no unit or incorrect unit (–1)]" },
+    { id: "r2", kind: "criterion", verbatim: "= 16 kg m s⁻¹", marks: 3, contextNote: "[no unit or incorrect unit (–1)]", permittedMarks: [0,2,3] },
     ],
   } as SecCard,
   {
@@ -30075,7 +30062,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r1", kind: "point", verbatim: "(20u₁ + 10u₂ = 20v₁ + 10v₂ ) / (20 × 0.8) + (10 × 0) = (20 × v ) + (10 × 1.2)", marks: 2 },
     { id: "r2", kind: "point", verbatim: "16 / 20v + 12", marks: 2 },
-    { id: "r3", kind: "point", verbatim: "v = (4 ÷ 20) = 0.2 m s⁻¹", marks: 2, contextNote: "[no unit or incorrect unit (–1)]" },
+    { id: "r3", kind: "criterion", verbatim: "v = (4 ÷ 20) = 0.2 m s⁻¹", marks: 2, contextNote: "[no unit or incorrect unit (–1)]", permittedMarks: [0,1,2] },
     ],
   } as SecCard,
   {
@@ -30090,7 +30077,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r1", kind: "point", verbatim: "(E ₖ =) ½mv²", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "(E ₖ =) ½(10 × (1.2)² ) = 7.2 J", marks: 3, contextNote: "[no unit or incorrect unit (–1)]" },
+    { id: "r2", kind: "criterion", verbatim: "(E ₖ =) ½(10 × (1.2)² ) = 7.2 J", marks: 3, contextNote: "[no unit or incorrect unit (–1)]", permittedMarks: [0,2,3] },
     ],
   } as SecCard,
   {
@@ -30104,7 +30091,7 @@ export const CARDS: SecCard[] = [
     questionText: "In your answerbook match each term below with its description (A, B, C, D, E, F or G). longitudinal wave photoelectric effect diffraction infrared radiation electromagnetic spectrum dispersion interference",
     tariffModel: {"kind":"fixed"}, totalMarks: 27,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "longitudinal waves / photoelectric effect / diffraction / infrared radiation / electromagnetic spectrum / dispersion / interference", marks: null, group: {"claimMax":6,"perOption":8,"options":["longitudinal waves","photoelectric effect","diffraction","infrared radiation","electromagnetic spectrum","dispersion","interference"],"perOptionSteps":[8,8,8,1,1,1]} },
+    { id: "r1", kind: "anyN", verbatim: "C = longitudinal waves / E = photoelectric effect / G = diffraction / A = infrared radiation / B = electromagnetic spectrum / F = dispersion / D = interference", marks: null, group: {"claimMax":6,"perOption":8,"options":["C = longitudinal waves","E = photoelectric effect","G = diffraction","A = infrared radiation","B = electromagnetic spectrum","F = dispersion","D = interference"],"perOptionSteps":[8,8,8,1,1,1]} },
     ],
     questionFigure: {
           "candId": "physics-and-chemistry-2014-ol-q6-b-paper",
@@ -30329,7 +30316,7 @@ export const CARDS: SecCard[] = [
     questionText: "Figure 13 is a photograph of a neon sign. In the periodic table of the elements what is the group number of the element neon (Ne)?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "18, 8 or 0", marks: 6, contextNote: "[inert gases, noble gases allow ...3]" },
+    { id: "r1", kind: "criterion", verbatim: "18, 8 or 0", marks: 6, contextNote: "[inert gases, noble gases allow ...3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -30356,7 +30343,7 @@ export const CARDS: SecCard[] = [
     questionText: "Sketch the shape of a p-orbital.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "dumbell shape", marks: 6, contextNote: "[sphere allow…3]" },
+    { id: "r1", kind: "criterion", verbatim: "dumbell shape", marks: 6, contextNote: "[sphere allow…3]", permittedMarks: [0,3,6] },
     ],
     figure: {
           "candId": "physics-and-chemistry-2014-ol-q7-c-scheme",
@@ -30391,7 +30378,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why is sodium metal very reactive?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "one electron in outer shell / unstable arrangement of electrons / alkali metals reactive / reacts to acquire stable arrangement of electrons", marks: null, group: {"claimMax":1,"perOption":6,"options":["one electron in outer shell","unstable arrangement of electrons","alkali metals reactive","reacts to acquire stable arrangement of electrons"]} },
+    { id: "r1", kind: "anyN", verbatim: "one electron in outer shell / unstable arrangement of electrons / alkali metals reactive / reacts to acquire stable arrangement of electrons", marks: null, contextNote: "[unstable / reference to need to get a full shell allow …6]", group: {"claimMax":1,"perOption":6,"options":["one electron in outer shell","unstable arrangement of electrons","alkali metals reactive","reacts to acquire stable arrangement of electrons"]} },
     ],
   } as SecCard,
   {
@@ -30417,7 +30404,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name the chemical used to test for the presence of carbon dioxide (CO₂) gas.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "limewater", marks: 6, contextNote: "[sodium hydroxide or potassium hydroxide allow…3]" },
+    { id: "r1", kind: "criterion", verbatim: "limewater", marks: 6, contextNote: "[sodium hydroxide or potassium hydroxide allow…3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -30542,7 +30529,7 @@ export const CARDS: SecCard[] = [
     questionText: "What structural feature do aromatic compounds have?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "benzene ring / hexagon with ring drawn", marks: 6, contextNote: "[ring allow…3; hexagon drawn allow…3]" },
+    { id: "r1", kind: "criterion", verbatim: "benzene ring / hexagon with ring drawn", marks: 6, contextNote: "[ring allow…3; hexagon drawn allow…3]", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -30630,7 +30617,7 @@ export const CARDS: SecCard[] = [
     questionText: "State the number of neutrons, in an atom of fluorine, F.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "number of neutrons: 10", marks: null, group: {"claimMax":1,"perOption":3,"options":["number of neutrons: 10"]} },
+    { id: "r1", kind: "anyN", verbatim: "number of neutrons: 10", marks: null, contextNote: "[reversed ...3]", group: {"claimMax":1,"perOption":3,"options":["number of neutrons: 10"]} },
     ],
     questionFigure: {
           "candId": "physics-and-chemistry-2014-ol-q8-a-iv-paper",
@@ -30654,7 +30641,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r1", kind: "point", verbatim: "polar", marks: 1 },
-    { id: "r2", kind: "point", verbatim: "covalent", marks: 5, contextNote: "[correct electronegativity values difference for N and H, allow...3]" },
+    { id: "r2", kind: "criterion", verbatim: "covalent", marks: 5, contextNote: "[correct electronegativity values difference for N and H, allow...3]", permittedMarks: [0,3,5] },
     ],
   } as SecCard,
   {
@@ -30740,7 +30727,7 @@ export const CARDS: SecCard[] = [
     questionText: "Identify (iii) one base, (iv) one acid-base pair, in the following reaction.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "NH₃ / HS⁻ / NH₃ and NH₄⁺ / H₂S and HS⁻", marks: null, group: {"claimMax":2,"perOption":6,"options":["NH₃ / HS⁻","NH₃ and NH₄⁺ / H₂S and HS⁻"],"perOptionSteps":[6,3]} },
+    { id: "r1", kind: "anyN", verbatim: "NH₃ / HS⁻ / NH₃ and NH₄⁺ / H₂S and HS⁻", marks: null, contextNote: "[ignore charges]", group: {"claimMax":2,"perOption":6,"options":["NH₃ / HS⁻","NH₃ and NH₄⁺ / H₂S and HS⁻"],"perOptionSteps":[6,3]} },
     ],
     questionFigure: {
           "candId": "physics-and-chemistry-2014-ol-q9-a-paper",
@@ -30828,7 +30815,7 @@ export const CARDS: SecCard[] = [
     questionText: "Identify (iii) the substance oxidised, (iv) the oxidising agent, in the following reaction.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "the substance oxidised: C / the oxidising agent: ZnO", marks: null, group: {"claimMax":2,"perOption":6,"options":["the substance oxidised: C","the oxidising agent: ZnO"],"perOptionSteps":[6,3]} },
+    { id: "r1", kind: "criterion", verbatim: "the substance oxidised: C\nthe oxidising agent: ZnO", marks: 9, contextNote: "(6 + 3)\n[reversed …..3]", permittedMarks: [0,3,6,9] },
     ],
     questionFigure: {
           "candId": "physics-and-chemistry-2014-ol-q9-b-paper",
@@ -30890,7 +30877,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain reduction, in terms of electron transfer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "reduction: gain", marks: 3 },
+    { id: "r1", kind: "point", verbatim: "reduction: gain", marks: 3, contextNote: "[oxidation and reduction reversed …6]\n[one reversed …3]" },
     { id: "r2", kind: "point", verbatim: "of electrons", marks: 3, contextNote: "[addition of hydrogen or loss of oxygen …3]" },
     ],
   } as SecCard,
@@ -31170,7 +31157,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe the procedure for preparing and filling B.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "rinse with deionised or distilled water / rinse with solution it is to contain or HCl / fill using funnel / fill with acid / avoid air bubbles / fill part below the tap / remove funnel before adjusting to zero or to the mark / open tap to adjust level to mark or until (bottom of) meniscus lies on mark / read at eye level", marks: null, contextNote: "[allow fill with HCl, or wash or rinse instead of first two points…3]", group: {"claimMax":3,"perOption":3,"options":["rinse with deionised or distilled water","rinse with solution it is to contain or HCl","fill using funnel","fill with acid","avoid air bubbles","fill part below the tap","remove funnel before adjusting to zero or to the mark","open tap to adjust level to mark or until (bottom of) meniscus lies on mark","read at eye level"]} },
+    { id: "r1", kind: "anyN", verbatim: "rinse with deionised or distilled water / rinse with solution it is to contain or HCl / fill using funnel / fill with acid / avoid air bubbles / fill part below the tap / remove funnel before adjusting to zero or to the mark / open tap to adjust level to mark or until (bottom of) meniscus lies on mark / read at eye level", marks: null, contextNote: "[allow fill with HCl, or wash or rinse instead of first two points…3]\n[no penalty if reference is to use of NaOH instead of HCl]", group: {"claimMax":3,"perOption":3,"options":["rinse with deionised or distilled water","rinse with solution it is to contain or HCl","fill using funnel","fill with acid","avoid air bubbles","fill part below the tap","remove funnel before adjusting to zero or to the mark","open tap to adjust level to mark or until (bottom of) meniscus lies on mark","read at eye level"]} },
     ],
     questionFigure: {
           "candId": "physics-and-chemistry-2013-ol-q10-ii-paper",
@@ -31606,7 +31593,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain why the elements are in this order by considering their reaction (if any) with water.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "anyN", verbatim: "potassium reacts readily with water / potassium reacts with cold water / magnesium reacts with hot water or steam / copper does not react with water", marks: null, contextNote: "The scheme prices the statements \"first correct statement 6, either of remaining statements …3 each\", and adds \"[potassium is the most reactive, copper is the least reactive …9]\".", group: {"claimMax":3,"perOption":6,"options":["potassium reacts readily with water / potassium reacts with cold water","magnesium reacts with hot water or steam","copper does not react with water"],"perOptionSteps":[6,3,3]} },
+    { id: "r1", kind: "criterion", verbatim: "potassium reacts readily with water / potassium reacts with cold water\nmagnesium reacts with hot water or steam\ncopper does not react with water", marks: 12, contextNote: "The scheme prices the statements \"first correct statement 6, either of remaining statements …3 each\", and adds \"[potassium is the most reactive, copper is the least reactive …9]\".\n[use of mnemonic (if not given above)….3]", permittedMarks: [0,3,6,9,12] },
     ],
   } as SecCard,
   {
@@ -31669,7 +31656,7 @@ export const CARDS: SecCard[] = [
     questionText: "Define acceleration.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "rate of change / (v – u)", marks: 3 },
+    { id: "r1", kind: "point", verbatim: "rate of change / (v – u)", marks: 3, contextNote: "[a = F/m, F = ma …3]" },
     { id: "r2", kind: "point", verbatim: "of velocity / ÷ t", marks: 3, contextNote: "[speeding up / going faster …3]" },
     ],
   } as SecCard,
@@ -31685,7 +31672,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r1", kind: "point", verbatim: "v = u + at / a = (v – u) ÷ t / s = ½(v + u) × t = 81 (m)", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "a = (9 – 0) ÷ 18 = 0.5 m s⁻² / s = ut + ½at² or v² = u² + 2as ⇒ a = 0.5 m s⁻²", marks: 3, contextNote: "[no unit or incorrect unit (–1)]" },
+    { id: "r2", kind: "criterion", verbatim: "a = (9 – 0) ÷ 18 = 0.5 m s⁻² / s = ut + ½at² or v² = u² + 2as ⇒ a = 0.5 m s⁻²", marks: 3, contextNote: "[no unit or incorrect unit (–1)]", permittedMarks: [0,2,3] },
     ],
   } as SecCard,
   {
@@ -31700,7 +31687,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r1", kind: "point", verbatim: "s = ut + ½at² or v² = u² + 2as", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "s = ½ × 0.5 × 18² = 81 m or 9² = 2× 0.5 × s ⇒ s = 81 m", marks: 3, contextNote: "[no unit or incorrect unit (–1)]" },
+    { id: "r2", kind: "criterion", verbatim: "s = ½ × 0.5 × 18² = 81 m or 9² = 2× 0.5 × s ⇒ s = 81 m", marks: 3, contextNote: "[no unit or incorrect unit (–1)]", permittedMarks: [0,2,3] },
     ],
   } as SecCard,
   {
@@ -31716,7 +31703,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r1", kind: "point", verbatim: "s = ut + ½at²", marks: 3 },
     { id: "r2", kind: "point", verbatim: "25 = ½ × 0.5 × t²", marks: 3 },
-    { id: "r3", kind: "point", verbatim: "⇒ t = 10 s", marks: 3, contextNote: "[no unit or incorrect unit (–1)]" },
+    { id: "r3", kind: "criterion", verbatim: "⇒ t = 10 s", marks: 3, contextNote: "[no unit or incorrect unit (–1)]", permittedMarks: [0,2,3] },
     ],
   } as SecCard,
   {
@@ -31791,7 +31778,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r1", kind: "point", verbatim: "(W) = mg", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "(W) = 65 × 9.8 = 637 N", marks: 3, contextNote: "[no unit or incorrect unit (–1)]" },
+    { id: "r2", kind: "criterion", verbatim: "(W) = 65 × 9.8 = 637 N", marks: 3, contextNote: "[no unit or incorrect unit (–1)]", permittedMarks: [0,2,3] },
     ],
   } as SecCard,
   {
@@ -31806,7 +31793,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r1", kind: "point", verbatim: "(W) = Fs / (E) = mgh", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "(W) = 637 × 0.25 = 159.25 J / (E) = 65 × 9.8 × 0.25 = 159.25 J", marks: 3, contextNote: "[no unit or incorrect unit (–1)]" },
+    { id: "r2", kind: "criterion", verbatim: "(W) = 637 × 0.25 = 159.25 J / (E) = 65 × 9.8 × 0.25 = 159.25 J", marks: 3, contextNote: "[no unit or incorrect unit (–1)]", permittedMarks: [0,2,3] },
     ],
   } as SecCard,
   {
@@ -31820,7 +31807,7 @@ export const CARDS: SecCard[] = [
     questionText: "Calculate the total work done by the student during the test.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r1", kind: "point", verbatim: "159.25 × 208 = 33124 J = 33.124 kJ", marks: 3, contextNote: "The scheme adds \"[66248 J or 66.248 kJ (–1)]\" and \"[no unit or incorrect unit (–1)]\"." },
+    { id: "r1", kind: "criterion", verbatim: "159.25 × 208 = 33124 J = 33.124 kJ", marks: 3, contextNote: "The scheme adds \"[66248 J or 66.248 kJ (–1)]\" and \"[no unit or incorrect unit (–1)]\".", permittedMarks: [0,2,3] },
     ],
   } as SecCard,
   {
@@ -31833,11 +31820,11 @@ export const CARDS: SecCard[] = [
     questionText: "State the laws of reflection of light.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "point", verbatim: "the incident ray or beam, the reflected ray or beam and the normal", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "all lie in the same plane.", marks: 3, contextNote: "[normal omitted (–1)]" },
-    { id: "r3", kind: "point", verbatim: "the angle of incidence is equal to", marks: 3, route: "A" },
+    { id: "r1", kind: "criterion", verbatim: "the incident ray or beam, the reflected ray or beam and the normal", marks: 3, contextNote: "[refraction instead of reflection (–1)]", permittedMarks: [0,2,3] },
+    { id: "r2", kind: "criterion", verbatim: "all lie in the same plane.", marks: 3, contextNote: "[normal omitted (–1)]", permittedMarks: [0,2,3] },
+    { id: "r3", kind: "criterion", verbatim: "the angle of incidence is equal to", marks: 3, contextNote: "[refraction instead of reflection (–1)]\n[allow object distance is equal to image distance…6]", permittedMarks: [0,2,3], route: "A" },
     { id: "r4", kind: "point", verbatim: "the angle of refection", marks: 3, route: "A" },
-    { id: "r5", kind: "point", verbatim: "i =", marks: 3, route: "B" },
+    { id: "r5", kind: "criterion", verbatim: "i =", marks: 3, permittedMarks: [0,2,3], route: "B" },
     { id: "r6", kind: "point", verbatim: "r", marks: 3, route: "B" },
     ],
   } as SecCard,
@@ -31906,8 +31893,8 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
     { id: "r1", kind: "point", verbatim: "1/u + 1/v = 1/f / 1/16 + 1/v = 1/8", marks: 6, route: "calculation" },
-    { id: "r2", kind: "point", verbatim: "(v) = 16 cm", marks: 3, contextNote: "[no unit or incorrect unit (–1)][mathematical error with fractions (–1)][incorrect substitution (–1)]", route: "calculation" },
-    { id: "r3", kind: "point", verbatim: "(v) = 16 cm (deduced from diagram)", marks: 9, contextNote: "[no unit or incorrect unit (–1)]", route: "diagram" },
+    { id: "r2", kind: "criterion", verbatim: "(v) = 16 cm", marks: 3, contextNote: "[no unit or incorrect unit (–1)][mathematical error with fractions (–1)][incorrect substitution (–1)]", permittedMarks: [0,2,3], route: "calculation" },
+    { id: "r3", kind: "criterion", verbatim: "(v) = 16 cm (deduced from diagram)", marks: 9, contextNote: "[no unit or incorrect unit (–1)]", permittedMarks: [0,8,9], route: "diagram" },
     ],
     questionFigure: {
           "candId": "physics-and-chemistry-2013-ol-q3-5-paper",
@@ -32127,7 +32114,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "r1", kind: "point", verbatim: "V = IR / I = V/R", marks: 3 },
-    { id: "r2", kind: "point", verbatim: "9/6 = 1.5 A", marks: 3, contextNote: "[no unit or incorrect unit (–1)] [6/9 /0.67A…3]" },
+    { id: "r2", kind: "criterion", verbatim: "9/6 = 1.5 A", marks: 3, contextNote: "[no unit or incorrect unit (–1)] [6/9 /0.67A…3]", permittedMarks: [0,2,3] },
     ],
     figure: {
           "candId": "physics-and-chemistry-2013-ol-q5-a-ii-scheme",
@@ -32248,7 +32235,7 @@ export const CARDS: SecCard[] = [
     questionText: "State the principle of conservation of momentum.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "point", verbatim: "momentum before // momentum // m₁u₁ + m₂u₂", marks: 6 },
+    { id: "r1", kind: "point", verbatim: "momentum before // momentum // m₁u₁ + m₂u₂", marks: 6, contextNote: "[principle of conservation of energy …6]" },
     { id: "r2", kind: "point", verbatim: "equals // remains or is // =", marks: 3 },
     { id: "r3", kind: "point", verbatim: "momentum after // constant // m₁v₁ + m₂v₂ or (m₁ + m₂)v", marks: 3, contextNote: "[the rate of change of momentum is proportional to ..3, (and in the same direction as) the applied force…3]" },
     ],
@@ -32296,7 +32283,7 @@ export const CARDS: SecCard[] = [
     { id: "r1", kind: "point", verbatim: "m₁u₁ + m₂u₂ =/ (64 × 3) + (16 × 0)", marks: 3 },
     { id: "r2", kind: "point", verbatim: "m₁v₁ + m₂v₂ =/ (64 × 2) + 16 v", marks: 3 },
     { id: "r3", kind: "point", verbatim: "192 / 128", marks: 3 },
-    { id: "r4", kind: "point", verbatim: "v = 64 / 16 = 4 m s⁻¹", marks: 3, contextNote: "[no unit or incorrect unit (–1)]" },
+    { id: "r4", kind: "criterion", verbatim: "v = 64 / 16 = 4 m s⁻¹", marks: 3, contextNote: "[no unit or incorrect unit (–1)]", permittedMarks: [0,2,3] },
     ],
   } as SecCard,
   {
@@ -32521,7 +32508,7 @@ export const CARDS: SecCard[] = [
     questionText: "Give the chemical symbol of an element that is more electronegative than oxygen.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "F", marks: 6, contextNote: "[accept fluorine …5]" },
+    { id: "r1", kind: "criterion", verbatim: "F", marks: 6, contextNote: "[accept fluorine …5]", permittedMarks: [0,5,6] },
     ],
   } as SecCard,
   {
@@ -33609,12 +33596,10 @@ export const CARDS: SecCard[] = [
     questionText: "Define the mole of a substance.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "r1", kind: "point", verbatim: "Avogadro number", marks: 3, route: "A" },
-    { id: "r2", kind: "point", verbatim: "of particles", marks: 3, route: "A" },
-    { id: "r3", kind: "point", verbatim: "molecular mass", marks: 3, route: "B" },
-    { id: "r4", kind: "point", verbatim: "in grams", marks: 3, route: "B" },
-    { id: "r5", kind: "criterion", verbatim: "same number of particles as 12 g carbon", marks: 6, contextNote: "The scheme prices this answer in parts: 3 + 3.", permittedMarks: [0,3,6], parts: [{"id":"p1","verbatim":"same number of particles","marks":3,"permittedMarks":[0,3]},{"id":"p2","verbatim":"as 12 g carbon","marks":3,"permittedMarks":[0,3]}], route: "C" },
-    { id: "r6", kind: "criterion", verbatim: "gram molecular mass or weight", marks: 6, contextNote: "The scheme prices this answer in parts: 3 + 3.", permittedMarks: [0,3,6], parts: [{"id":"p1","verbatim":"gram molecular","marks":3,"permittedMarks":[0,3]},{"id":"p2","verbatim":"mass or weight","marks":3,"permittedMarks":[0,3]}], route: "D" },
+    { id: "r1", kind: "criterion", verbatim: "Avogadro number", marks: 6, contextNote: "(3)\nof particles (3)\n[amount of a (chemical or substance) ..5]", permittedMarks: [0,3,5,6], route: "A" },
+    { id: "r3", kind: "criterion", verbatim: "molecular mass", marks: 6, contextNote: "(3)\nin grams (3)\n[amount of a (chemical or substance) ..5]", permittedMarks: [0,3,5,6], route: "B" },
+    { id: "r5", kind: "criterion", verbatim: "same number of particles", marks: 6, contextNote: "(3)\nas 12 g carbon (3)\n[amount of a (chemical or substance) ..5]", permittedMarks: [0,3,5,6], route: "C" },
+    { id: "r6", kind: "criterion", verbatim: "gram molecular", marks: 6, contextNote: "(3)\nmass or weight (3)\n[amount of a (chemical or substance) ..5]", permittedMarks: [0,3,5,6], route: "D" },
     ],
   } as SecCard,
   {
@@ -34502,7 +34487,7 @@ export const CARDS: SecCard[] = [
     questionText: "State the principle of conservation of momentum.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "r1", kind: "point", verbatim: "momentum before", marks: 6, route: "A" },
+    { id: "r1", kind: "point", verbatim: "momentum before", marks: 6, contextNote: "[principle of conservation of energy …6]\n[the rate of change of momentum is proportional to ..3, (and in the same direction as) the applied force…3]", route: "A" },
     { id: "r2", kind: "point", verbatim: "equals", marks: 3, route: "A" },
     { id: "r3", kind: "point", verbatim: "momentum after", marks: 3, route: "A" },
     { id: "r4", kind: "criterion", verbatim: "momentum remains or is constant", marks: 12, contextNote: "The scheme prices this answer in parts: 6 + 3 + 3.", permittedMarks: [0,3,6,9,12], parts: [{"id":"p1","verbatim":"momentum","marks":6,"permittedMarks":[0,6]},{"id":"p2","verbatim":"remains or is","marks":3,"permittedMarks":[0,3]},{"id":"p3","verbatim":"constant","marks":3,"permittedMarks":[0,3]}], route: "B" },

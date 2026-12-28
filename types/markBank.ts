@@ -255,7 +255,11 @@ export interface MarkRow {
      * a run of consecutive options. The build refuses a set that would lower
      * what the whole menu is worth. Absent: the menu scores exactly as before.
      */
-    subsets?: { options: number[]; claimMax: number; label: string }[];
+    subsets?: { options: number[]; claimMax: number; label: string; examples?: string[] }[];
+    /** Limit how many separate topics a student may use, e.g. two of three pairs. */
+    subsetLimit?: number;
+    /** Open examples belong to a named category and use its allowance. */
+    otherBySubset?: true;
     /**
      * Each option's own printed price, where the scheme credits a different
      * answer, or part of the answer, at a price of its own: "A recognised
@@ -1541,6 +1545,8 @@ export interface BusinessAllocation {
  * calls these a sample, never an exhaustive list, so a row is what the scheme
  * printed, not the only answer that scores. */
 export interface BusinessExpectedItem {
+  /** A printed heading over this and following responses. It earns no credit on its own. */
+  heading?: string;
   id: string;
   text: string;
   /** The lines the scheme prints under a heading: the explanation and its case link. */
@@ -2293,7 +2299,7 @@ export function bestClaimedMarks(values: readonly number[], count: number): numb
  * bestClaimedMarks over the claimed prices, as before.
  */
 export function optionGroupMarks(
-  g: { claimMax: number; optionMarks: readonly number[]; optionOf?: readonly (number | null)[]; subsets?: readonly MenuSubset[] },
+  g: { claimMax: number; optionMarks: readonly number[]; optionOf?: readonly (number | null)[] } & MenuLimits,
   picked: readonly number[],
 ): number {
   const best = new Map<number, number>();
@@ -2305,7 +2311,23 @@ export function optionGroupMarks(
 }
 
 /** One set of a menu's options limited inside the menu (MarkRow.group.subsets). */
-export type MenuSubset = { readonly options: readonly number[]; readonly claimMax: number; readonly label: string };
+export type MenuSubset = {
+  readonly options: readonly number[];
+  readonly claimMax: number;
+  readonly label: string;
+  readonly examples?: readonly string[];
+};
+type MenuLimits = { subsets?: readonly MenuSubset[]; subsetLimit?: number; otherBySubset?: boolean };
+
+/** Negative indices denote unlisted valid answers. Allocate them to their own
+ * printed category so an unlisted answer cannot bypass that category's limit. */
+export function menuSubsets(g: MenuLimits): readonly MenuSubset[] | undefined {
+  if (!g.otherBySubset) return g.subsets;
+  let next = 0;
+  return g.subsets?.map(set => ({
+    ...set, options: [...set.options, ...Array.from({ length: set.claimMax }, () => --next)],
+  }));
+}
 
 /**
  * The claimed options a menu counts, each once, in the order claimed: past a
@@ -2313,14 +2335,22 @@ export type MenuSubset = { readonly options: readonly number[]; readonly claimMa
  * that set counts for nothing. A menu with no sets counts every distinct
  * option claimed, as before.
  */
-export function withinSubsets(g: { subsets?: readonly MenuSubset[] }, picked: readonly number[]): number[] {
+export function withinSubsets(g: MenuLimits, picked: readonly number[]): number[] {
   const distinct = [...new Set(picked)];
-  const sets = g.subsets;
+  const sets = menuSubsets(g);
   if (!sets?.length) return distinct;
+  let topics = 0;
   const used = sets.map(() => 0);
   return distinct.filter(option => {
     const at = sets.findIndex(set => set.options.includes(option));
-    return at < 0 || used[at]++ < sets[at].claimMax;
+    if (at < 0) return !g.subsetLimit && !g.otherBySubset;
+    if (used[at] >= sets[at].claimMax) return false;
+    if (used[at] === 0) {
+      if (g.subsetLimit && topics >= g.subsetLimit) return false;
+      topics++;
+    }
+    used[at]++;
+    return true;
   });
 }
 
@@ -2339,7 +2369,7 @@ export function withinSubsets(g: { subsets?: readonly MenuSubset[] }, picked: re
  * as printed, exactly as before (claimedMarks).
  */
 export function ladderGroupMarks(
-  g: { claimMax: number; perOptionSteps: readonly number[]; optionMarks?: readonly number[]; optionOf?: readonly (number | null)[]; subsets?: readonly MenuSubset[] },
+  g: { claimMax: number; perOptionSteps: readonly number[]; optionMarks?: readonly number[]; optionOf?: readonly (number | null)[] } & MenuLimits,
   claimed: readonly number[],
 ): number {
   const picked = withinSubsets(g, claimed);

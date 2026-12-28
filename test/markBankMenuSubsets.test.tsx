@@ -12,7 +12,7 @@
 import { describe, expect, test, vi } from 'vitest';
 import { fireEvent, render, screen } from '@testing-library/react';
 
-import SessionScreen from '@/components/MarkBank/SessionScreen';
+import SessionScreen, { marksClaimed } from '@/components/MarkBank/SessionScreen';
 import { builtDecks, loadCards } from '@/components/MarkBank/deck';
 import {
   bestClaimedMarks, groupMarks, ladderGroupMarks, optionGroupMarks, withinSubsets,
@@ -138,4 +138,74 @@ describe('every deck\'s totals are the same as before', () => {
     expect(menus).toBeGreaterThan(1500);
     expect(limited).toBeGreaterThanOrEqual(1);
   }, 600_000);
+});
+
+describe('Economics limits within and across choices', () => {
+  const pairs = {
+    claimMax: 4, perOption: 7, perOptionSteps: [7, 6, 6, 6],
+    options: ['Demand', 'Supply', 'Consumer surplus', 'Producer surplus', 'Derived demand', 'Joint demand'],
+    subsets: [
+      { label: 'First pair', options: [0, 1], claimMax: 2 },
+      { label: 'Second pair', options: [2, 3], claimMax: 2 },
+      { label: 'Third pair', options: [4, 5], claimMax: 2 },
+    ], subsetLimit: 2,
+  };
+
+  test('awards each printed contribution and keeps both sides on the chosen topics', async () => {
+    const cards = [...await loadCards('economics', 'higher'), ...await loadCards('economics', 'ordinary')];
+    const score = (id: string, choices: number[]) => {
+      const card = cards.find(c => c.id === id);
+      if (!card || card.kind !== 'question') throw new Error(id);
+      const row = card.rows[0].id!;
+      return marksClaimed(card, {}, { [row]: choices });
+    };
+    const econ = 'econ-2017-hl-sb-q7-c';
+    expect(score(econ, [4])).toBe(5);
+    expect(score(econ, [4, 4, 5])).toBe(9);
+    expect(score(econ, [4, 2, 0, 6, 8])).toBe(13);
+    expect(score(econ, [4, 2, 0, 6, 8, 3, 5, 1])).toBe(25);
+    expect(score('econ-2017-hl-sb-q1-a', [0, 2, 4, 5])).toBe(13);
+    expect(score('econ-2017-ol-sb-q6-b', [0, 1, 2, 5])).toBe(18);
+    expect(score('econ-2015-ol-sb-q6-b-iii', [2, 0, 5, 1, 3])).toBe(12);
+    expect(score('econ-2014-ol-sa-q7', [0, -1])).toBe(11);
+    expect(score('econ-2014-ol-sa-q7', [0, -2])).toBe(17);
+  });
+
+  test('a third topic cannot replace a missing half of a pair, including in restored selections', () => {
+    expect(withinSubsets(pairs, [2, 0, 4, 2, 5, 1])).toEqual([2, 0, 1]);
+    expect(ladderGroupMarks(pairs, [2, 0, 4, 5, 1])).toBe(19);
+    expect(ladderGroupMarks(pairs, [4, 2, 5, 3])).toBe(25);
+    expect(withinSubsets(pairs, [-1, 0, 1, 8])).toEqual([0, 1]);
+  });
+
+  test('unlisted answers share the limit of their own category', () => {
+    const sides = {
+      otherBySubset: true, subsets: [
+        { label: 'For', options: [0, 1, 2], claimMax: 2 },
+        { label: 'Against', options: [3, 4], claimMax: 1 },
+      ],
+    };
+    expect(withinSubsets(sides, [0, -2, 2, -1, -3, 3, 4])).toEqual([0, -2, -3]);
+    expect(withinSubsets(sides, [4, -3, -1, -2, -4])).toEqual([4, -1, -2]);
+  });
+
+  test('releasing the last answer in a pair frees the other pair on screen', () => {
+    const card = {
+      source: 'sec', kind: 'question', id: 'pairs-fixture', subjectId: 'economics', level: 'higher',
+      topicId: 'economics', conceptId: 'pairs', year: 2017, paperFileid: null, section: 'B',
+      questionRef: '2017 HL Q1(a)', questionText: 'Distinguish between the concepts.',
+      tariffModel: { kind: 'fixed' }, totalMarks: 25,
+      rows: [{ id: 'pairs', kind: 'anyN', verbatim: 'Two pairs', marks: 25, group: pairs }],
+      schemeCitation: 'fixture', specVersion: 'fixture', qa: { gates: [], humanReviewedBy: 'x', humanReviewedAt: '2026-12-27' },
+    } as unknown as SecQuestionCard;
+    render(<SessionScreen cards={[card]} subjectLabel="Economics" onGrade={vi.fn()} onFinish={vi.fn()} onExit={vi.fn()} />);
+    fireEvent.click(screen.getByRole('button', { name: /Reveal the marking scheme/i }));
+    const button = (name: RegExp) => screen.getByRole('button', { name });
+    fireEvent.click(button(/^Demand/));
+    fireEvent.click(button(/^Producer surplus/));
+    expect(button(/^Derived demand/)).toBeDisabled();
+    expect(button(/^Supply/)).toBeEnabled();
+    fireEvent.click(button(/^Demand/));
+    expect(button(/^Derived demand/)).toBeEnabled();
+  });
 });

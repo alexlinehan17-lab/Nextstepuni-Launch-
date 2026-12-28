@@ -66,7 +66,7 @@ export default function BusinessRubricPanel({ card, scores, onScore }: Props) {
       {layout?.kind === 'reference' && (
         <section aria-label={`Scheme responses, ${sourcePages}`} style={{ marginBlock: 'var(--space-4)' }}>
           <p style={HEAD}>What the scheme printed · {sourcePages}</p>
-          <ul style={{ display: 'grid', gap: 'var(--space-3)', paddingInlineStart: 'var(--space-6)' }}>
+          <ul style={{ display: 'grid', gap: 'var(--space-3)', overflowWrap: 'anywhere', paddingInlineStart: 'var(--space-6)' }}>
             {layout.items.map(item => (
               <li key={item.id}>
                 {item.text}
@@ -81,7 +81,12 @@ export default function BusinessRubricPanel({ card, scores, onScore }: Props) {
       {layout?.kind === 'pool' && (
         <section aria-label={`Scheme responses, ${sourcePages}`} style={{ margin: '14px 0' }}>
           <p style={HEAD}>What the scheme printed · {sourcePages}</p>
-          {layout.items.map(item => row(item))}
+          {layout.items.map(item => item.heading ? (
+            <React.Fragment key={item.id}>
+              <h4 style={HEAD}>{item.heading}</h4>
+              {row(item)}
+            </React.Fragment>
+          ) : row(item))}
           <ClaimRow text="Another valid response" tag={worth.marks === undefined ? worth.tag : undefined} marks={worth.marks}
             note="The scheme prints a sample of possible responses, never the only answers that score."
             claimed={claimed(BUSINESS_OTHER_RESPONSE)} onToggle={() => toggle(BUSINESS_OTHER_RESPONSE)} />

@@ -43223,7 +43223,14 @@
    {
     "id": "maths-2026-fl-q1-b-solution-1",
     "kind": "point",
-    "verbatim": "(7·35 + 2·53) ÷ 4·6 =",
+    "verbatim": "(i) (7 + 3)/5 = 10/5 = 2",
+    "marks": null,
+    "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
+   },
+   {
+    "id": "maths-2026-fl-q1-b-solution-2",
+    "kind": "point",
+    "verbatim": "(ii) (7·35 + 2·53) ÷ 4·6 =\nOR\n(7·35 + 2·53)/4·6\n(or similar)",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    }
@@ -49542,7 +49549,7 @@
    {
     "id": "maths-2020-fl-q2-b-solution-2",
     "kind": "point",
-    "verbatim": "900 + 400 + 600 =",
+    "verbatim": "900 + 400 + 600 = 1900",
     "marks": null,
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    }

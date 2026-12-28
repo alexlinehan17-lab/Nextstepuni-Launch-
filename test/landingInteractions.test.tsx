@@ -2,6 +2,8 @@ import React from 'react';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { cleanup, fireEvent, render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
+import { SchoolPreview } from '../components/landing/sections/SchoolPreview';
+import { BIOLOGY_TOPICS } from '../components/landing/glass/AtlasGlass';
 import { MarkBankExample } from '../components/landing/sections/MarkBankExample';
 import { ResearchExample } from '../components/landing/sections/ResearchExample';
 import PassportGlass from '../components/landing/glass/PassportGlass';
@@ -24,6 +26,20 @@ vi.mock('../contexts/InnovationDataContext', () => ({
 afterEach(() => { cleanup(); localStorage.clear(); });
 
 describe('Landing interactions', () => {
+  it('opens the matching Atlas topic for every school preview choice', () => {
+    const { rerender } = render(<SchoolPreview guidance={false} dark={false} />);
+    const { ecology, inheritance, enzymes } = BIOLOGY_TOPICS;
+    for (const { id, label } of [ecology, inheritance, enzymes]) {
+      fireEvent.click(screen.getByRole('button', { name: label }));
+      expect(screen.getByRole('heading', { name: label })).toBeVisible();
+      const link = screen.getByRole('link', { name: 'Practise ' + label + ' in Topic Atlas' });
+      expect(link).toHaveAttribute('href', '/tools/topic-atlas?light&mode=' + id);
+    }
+    rerender(<SchoolPreview guidance dark />);
+    expect(screen.getAllByRole('button')).toHaveLength(3);
+    expect(screen.getByRole('link')).toHaveAttribute('href', '/tools/future-finder');
+  });
+
   it('keeps the answer in place, scores each marking point once and retries only missed or uncertain questions', async () => {
     const user = userEvent.setup();
     render(<MarkBankExample />);
