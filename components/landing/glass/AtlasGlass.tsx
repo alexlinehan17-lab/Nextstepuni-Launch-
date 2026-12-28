@@ -6,6 +6,7 @@
  */
 
 import React from 'react';
+import { currentTopicIds, hasPreviousTopic } from '../../PaperTrail/atlasModel';
 import type { GlassProps } from './GlassStage';
 import PaperTrailGlass from './PaperTrailGlass';
 
@@ -19,6 +20,13 @@ export const BIOLOGY_TOPICS = {
 } as const;
 
 export const ATLAS_TOPICS_LIVE = Object.values(BIOLOGY_TOPICS);
+
+// Keep the original selection when a shared link predates a topic split.
+// The Atlas can recover its exact questions from the old ID.
+export function isAtlasDemoTopic(id: string): boolean {
+  return ATLAS_TOPICS_LIVE.some(topic => topic.id === id)
+    || (hasPreviousTopic('biology', id) && currentTopicIds('biology', id).length > 0);
+}
 
 // Share the paper viewer so a visitor can open a whole paper and return to the same topic.
 const AtlasGlass: React.FC<GlassProps> = props => <PaperTrailGlass {...props} atlas />;
