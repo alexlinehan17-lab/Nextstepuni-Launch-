@@ -2,23 +2,23 @@ import React, { useState } from 'react';
 import { publicHref } from '../publicRoutes';
 import { ArrowLeft, ArrowRight, ArrowUpRight, Plus } from 'lucide-react';
 import { CAO_COURSES } from '../../futureFinderData';
-import { ATLAS_TOPICS_LIVE } from '../glass/AtlasGlass';
+import { BIOLOGY_TOPICS } from '../glass/AtlasGlass';
 import Waitlist from '../Waitlist';
 import '../school-preview.css';
 
 const topics = [
-  { label: 'Ecology', ask: 'Could you draw a food web and explain what the arrows mean?' },
-  { label: 'Genetics', ask: 'Where did you get stuck when you tried the genetic cross?' },
-  { label: 'Enzymes', ask: 'What would happen to the enzyme if we raised the temperature?' },
-].map(topic => ({ ...topic, mode: ATLAS_TOPICS_LIVE.find(t => t.label === topic.label)!.id }));
+  { ...BIOLOGY_TOPICS.ecology, ask: 'Could you draw a food web and explain what the arrows mean?' },
+  { ...BIOLOGY_TOPICS.inheritance, ask: 'Where did you get stuck when you tried the genetic cross?' },
+  { ...BIOLOGY_TOPICS.enzymes, ask: 'What would happen to the enzyme if we raised the temperature?' },
+];
 
 const courses = [
   { code: 'GY350', ask: 'Which appeals to you more, writing a program or finding out how computers work?' },
   { code: 'DN200', ask: 'Which two areas of science would you most like to try in first year?' },
   { code: 'CK600', ask: 'What kind of problem would you like to solve as an engineer?' },
-].map(({ code, ask }) => {
-  const { title, institution } = CAO_COURSES.find(c => c.code === code)!;
-  return { label: title, meta: institution + ' · ' + code, ask };
+].flatMap(({ code, ask }) => {
+  const course = CAO_COURSES.find(c => c.code === code);
+  return course ? [{ label: course.title, meta: course.institution + ' · ' + code, ask }] : [];
 });
 
 function PreviewNav({ guidance, select }: {
@@ -40,8 +40,9 @@ export function SchoolPreview({ guidance, dark }: { guidance: boolean; dark: boo
   const [topic, pickTopic] = useState(topics[0]);
   const [course, pickCourse] = useState(courses[0]);
   const example = guidance ? course : topic;
+  if (!example) return null;
   const guide = publicHref(guidance ? '/tools/future-finder' : '/tools/topic-atlas', dark);
-  const link = guidance ? guide : guide + (guide.includes('?') ? '&' : '?') + 'mode=' + topic.mode;
+  const link = guidance ? guide : guide + (guide.includes('?') ? '&' : '?') + 'mode=' + topic.id;
   return (
     <div className="schoolPreview">
       <div className="studentSide">
@@ -58,7 +59,7 @@ export function SchoolPreview({ guidance, dark }: { guidance: boolean; dark: boo
               </button>
             ))
             : topics.map(t => (
-              <button key={t.label} aria-pressed={topic === t} onClick={() => pickTopic(t)}>
+              <button key={t.id} aria-pressed={topic === t} onClick={() => pickTopic(t)}>
                 {t.label}
               </button>
             ))}
@@ -107,7 +108,7 @@ export function SchoolGuide({ home, dark }: { home: string; dark: boolean }) {
         </section>
       </div>
       <section className="product" aria-label="An example from the school dashboard">
-        <PreviewNav guidance={guidance} select={select} />
+        {courses.length > 0 && <PreviewNav guidance={guidance} select={select} />}
         <SchoolPreview guidance={guidance} dark={dark} />
       </section>
       <div className="schoolDetails">
