@@ -46947,5 +46947,4727 @@
       "humanReviewedBy": "agent-verified",
       "humanReviewedAt": "2026-12-29"
     }
+  },
+  {
+    "id": "lca-childcare-community-care-2015-cl-q1-a",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2015,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2015 CL Q1(a)",
+    "topicId": "lca-childcare-community-care-0-0",
+    "conceptId": "lca-childcare-community-care-first-aid-kit",
+    "questionText": "Name six items that should be in a first-aid kit.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Plasters\n*Scissors\n*Sterile gauze dressing\n*Examination gloves\n*Sterile eye pads\n*Crepe bandage\n*Safety pins\n*Burns dressing\n*Disinfectant wipes, etc",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Item 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Item 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Item 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Item 4",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-5",
+            "verbatim": "Item 5",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-6",
+            "verbatim": "Item 6",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      4
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2015-cl-q1-b",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2015,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2015 CL Q1(b) — Storage place",
+    "topicId": "lca-childcare-community-care-0-0",
+    "conceptId": "lca-childcare-community-care-storage",
+    "questionText": "Suggest a storage place for a first-aid kit in the home.",
+    "practiceFocus": "Storage place",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Up high\n*In a locked cupboard",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          4
+        ]
+      }
+    ],
+    "schemePages": [
+      4
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2015-cl-q1-b-2",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2015,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2015 CL Q1(b) — Reasons",
+    "topicId": "lca-childcare-community-care-0-0",
+    "conceptId": "lca-childcare-community-care-storage-reasons",
+    "questionText": "Give two reasons for suggesting this storage place.",
+    "stem": "Suggest a storage place for a first-aid kit in the home.",
+    "practiceFocus": "Reasons",
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*So that children can’t reach / get at the first-aid kit\n*To avoid children choking on small parts e.g. on safety pins\n*To avoid children getting cut from the scissors",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          4,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Reason 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Reason 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      4
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2015-cl-q1-c",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2015,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2015 CL Q1(c)",
+    "topicId": "lca-childcare-community-care-0-0",
+    "conceptId": "lca-childcare-community-care-emergency-contacts",
+    "questionText": "Identify four emergency services / contacts whose details should be easily available in the home in case of an emergency.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Ambulance services\n*GP\n*Samaritans\n*Fire Brigade\n*Family Members\n*Garda Síochána\n*Bord Gáis",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Service 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Service 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Service 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Service 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      4
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2015-cl-q1-d",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2015,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2015 CL Q1(d) — Photograph 1",
+    "topicId": "lca-childcare-community-care-0-0",
+    "conceptId": "lca-childcare-community-care-hazard-1",
+    "questionText": "The photographs below show three areas of the home that can be unsafe for a child. Identify a safety hazard and a risk for each area and describe how the area could be made safe.",
+    "practiceFocus": "Photograph 1",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Photograph 1",
+      "pages": [
+        3
+      ],
+      "regions": [
+        {
+          "p": 3,
+          "r": [
+            0.16465,
+            0.1057,
+            0.50402,
+            0.25653
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2015 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "part-1",
+        "kind": "criterion",
+        "verbatim": "*Open or Unlocked Window",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      },
+      {
+        "id": "part-2",
+        "kind": "criterion",
+        "verbatim": "*Child might climb up, open window, fall out and injure themselves",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      },
+      {
+        "id": "part-3",
+        "kind": "criterion",
+        "verbatim": "*Window could be kept locked.\n*Child lock fitted\n*Child supervised/not left alone\n*Furniture kept away from windows so that child couldn’t climb up to window",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          4
+        ]
+      }
+    ],
+    "schemePages": [
+      5
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2015-cl-q1-d-2",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2015,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2015 CL Q1(d) — Photograph 2",
+    "topicId": "lca-childcare-community-care-0-0",
+    "conceptId": "lca-childcare-community-care-hazard-2",
+    "questionText": "The photographs below show three areas of the home that can be unsafe for a child. Identify a safety hazard and a risk for each area and describe how the area could be made safe.",
+    "practiceFocus": "Photograph 2",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Photograph 2",
+      "pages": [
+        3
+      ],
+      "regions": [
+        {
+          "p": 3,
+          "r": [
+            0.16465,
+            0.37648,
+            0.50402,
+            0.53563
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2015 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "part-1",
+        "kind": "criterion",
+        "verbatim": "*Open stairs",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      },
+      {
+        "id": "part-2",
+        "kind": "criterion",
+        "verbatim": "*Falling down the stairs & injuring themselves",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      },
+      {
+        "id": "part-3",
+        "kind": "criterion",
+        "verbatim": "*Stair gate fitted at top and bottom of stairs",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          4
+        ]
+      }
+    ],
+    "schemePages": [
+      5
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2015-cl-q1-d-3",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2015,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2015 CL Q1(d) — Photograph 3",
+    "topicId": "lca-childcare-community-care-0-0",
+    "conceptId": "lca-childcare-community-care-hazard-3",
+    "questionText": "The photographs below show three areas of the home that can be unsafe for a child. Identify a safety hazard and a risk for each area and describe how the area could be made safe.",
+    "practiceFocus": "Photograph 3",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Photograph 3",
+      "pages": [
+        3
+      ],
+      "regions": [
+        {
+          "p": 3,
+          "r": [
+            0.16801,
+            0.66508,
+            0.50234,
+            0.81235
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2015 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "part-1",
+        "kind": "criterion",
+        "verbatim": "*Water in the toilet bowl\n*Chemicals in bowl",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      },
+      {
+        "id": "part-2",
+        "kind": "criterion",
+        "verbatim": "*Falling into toilet and drowning",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      },
+      {
+        "id": "part-3",
+        "kind": "criterion",
+        "verbatim": "*Keep bathroom door locked\n*Fit a childproof toilet lock to prevent lid from being lifted",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          4
+        ]
+      }
+    ],
+    "schemePages": [
+      5
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2015-cl-q2-a",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2015,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2015 CL Q2(a)",
+    "topicId": "lca-childcare-community-care-0-0",
+    "conceptId": "lca-childcare-community-care-feeding-choice",
+    "questionText": "What factors should be considered when deciding whether to breastfeed or to bottle-feed a baby? Give four factors.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Health benefits of breast feeding e.g. antibodies that protect baby from illness\n*Nutritional benefits of breast milk e.g. the most complete source of naturally balanced nutrition\n*Breast feeding mums can get sore nipples and leaky breasts\n*Breast milk is less expensive\n*Breast milk is easier to digest than formula milk\n*Easier for mums to return to work if bottle feeding\n*Breast feeding mums need to be available to feed their babies\n*Mum, dad or other family can feed the baby if bottle feeding\n*The food and medications a mother takes can enter the baby’s system through breast milk",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Factor 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Factor 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Factor 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Factor 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      6
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2015-cl-q2-b",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2015,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2015 CL Q2(b)",
+    "topicId": "lca-childcare-community-care-0-0",
+    "conceptId": "lca-childcare-community-care-feeding-information",
+    "questionText": "Suggest three sources of information on breastfeeding.",
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Books\n*Leaflets\n*The internet\n*Blogs\n*Breast feeding support groups\n*Family members and friends\n*GP\n*Health Nurse\n*Maternity Hospital",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Source 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Source 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Source 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      6
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2015-cl-q2-c",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2015,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2015 CL Q2(c)",
+    "topicId": "lca-childcare-community-care-0-0",
+    "conceptId": "lca-childcare-community-care-formula-packaging",
+    "questionText": "Identify four items of information that a parent would expect to find on the packaging of infant formula.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Ingredients\n*Best before date\n*Age suitability\n*Weight of formula\n*Instructions on how to make up the formula\n*Safety and hygiene guidelines\n*Guidelines for storage",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Item 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Item 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Item 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Item 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      6
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2015-cl-q2-d",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2015,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2015 CL Q2(d) — Item 1",
+    "topicId": "lca-childcare-community-care-0-0",
+    "conceptId": "lca-childcare-community-care-feeding-item-1",
+    "questionText": "Shown below are three items that may be used as part of a feeding or bottle cleaning routine. State the name and purpose of each item.",
+    "practiceFocus": "Item 1",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Item 1",
+      "pages": [
+        5
+      ],
+      "regions": [
+        {
+          "p": 5,
+          "r": [
+            0.22177,
+            0.0772,
+            0.42337,
+            0.24109
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2015 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "name",
+        "kind": "criterion",
+        "verbatim": "* Bib",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      },
+      {
+        "id": "purpose",
+        "kind": "criterion",
+        "verbatim": "*To protect the baby’s clothes from becoming stained\n*To help to keep the baby’s chest area dry",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          4
+        ]
+      }
+    ],
+    "schemePages": [
+      7
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2015-cl-q2-d-2",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2015,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2015 CL Q2(d) — Item 2",
+    "topicId": "lca-childcare-community-care-0-0",
+    "conceptId": "lca-childcare-community-care-feeding-item-2",
+    "questionText": "Shown below are three items that may be used as part of a feeding or bottle cleaning routine. State the name and purpose of each item.",
+    "practiceFocus": "Item 2",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Item 2",
+      "pages": [
+        5
+      ],
+      "regions": [
+        {
+          "p": 5,
+          "r": [
+            0.21337,
+            0.24584,
+            0.43177,
+            0.41449
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2015 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "name",
+        "kind": "criterion",
+        "verbatim": "*Teat",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      },
+      {
+        "id": "purpose",
+        "kind": "criterion",
+        "verbatim": "*Helps baby to drink from a bottle.\n*Teat simulates the breast and baby can suck on it",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          4
+        ]
+      }
+    ],
+    "schemePages": [
+      7
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2015-cl-q2-d-3",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2015,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2015 CL Q2(d) — Item 3",
+    "topicId": "lca-childcare-community-care-0-0",
+    "conceptId": "lca-childcare-community-care-feeding-item-3",
+    "questionText": "Shown below are three items that may be used as part of a feeding or bottle cleaning routine. State the name and purpose of each item.",
+    "practiceFocus": "Item 3",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Item 3",
+      "pages": [
+        5
+      ],
+      "regions": [
+        {
+          "p": 5,
+          "r": [
+            0.20161,
+            0.41924,
+            0.44185,
+            0.5677
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2015 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "name",
+        "kind": "criterion",
+        "verbatim": "*Bottle brush",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      },
+      {
+        "id": "purpose",
+        "kind": "criterion",
+        "verbatim": "*Helps to remove milk product from the inside of the bottle",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          4
+        ]
+      }
+    ],
+    "schemePages": [
+      7
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2015-cl-q2-e",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2015,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2015 CL Q2(e)",
+    "topicId": "lca-childcare-community-care-0-0",
+    "conceptId": "lca-childcare-community-care-steriliser",
+    "questionText": "Discuss the benefits of using a steam steriliser. Give three points.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Easy to use\n*No chemicals required so avoids the purchase of sterilising fluid or tablets\n*Quick to sterilise e.g. in as little as 4 minutes\n*Not restricted to bottles only\n*Items can remain sterile for up to 24 hours if lid is kept closed",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          4,
+          8,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Benefit 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Benefit 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Benefit 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      7
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2015-cl-q3-a",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2015,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2015 CL Q3(a)",
+    "topicId": "lca-childcare-community-care-1-0",
+    "conceptId": "lca-childcare-community-care-activity-planning",
+    "questionText": "Outline four factors that should be considered when planning an activity for a child.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Stage of development of child\n*Age of child\n*How the activity will nurture the child’s development\n*Time of year / weather conditions if an outdoor activity\n*Childs interests\n*The type of activity e.g. creative, physical etc.\n*Where the activity will take place\n*Any costs involved",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Factor 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Factor 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Factor 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Factor 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      8
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2015-cl-q3-b",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2015,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2015 CL Q3(b)",
+    "topicId": "lca-childcare-community-care-1-0",
+    "conceptId": "lca-childcare-community-care-painting-benefits",
+    "questionText": "State four benefits of painting activities for children.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Child painting",
+      "pages": [
+        6
+      ],
+      "regions": [
+        {
+          "p": 6,
+          "r": [
+            0.30409,
+            0.51188,
+            0.75098,
+            0.69477
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2015 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Allows a child to express themselves\n*It’s a form of communication\n*It stimulates language\n*Develops hand eye co-ordination\n*Develops fine motor skills\n*Develops imagination\n*Good for concentration\n*It helps to release stress\n*Its enjoyable / fun\n*Develops creativity",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Benefit 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Benefit 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Benefit 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Benefit 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      8
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2015-cl-q3-c",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2015,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2015 CL Q3(c) — Type of painting activity",
+    "topicId": "lca-childcare-community-care-1-0",
+    "conceptId": "lca-childcare-community-care-painting-activity",
+    "questionText": "Shown in the picture below is an example of a painting produced during a painting activity with a pre-school child. Name the type of painting activity, list the materials needed and describe how the activity is carried out.",
+    "practiceFocus": "Type of painting activity",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Painting activity",
+      "pages": [
+        7
+      ],
+      "regions": [
+        {
+          "p": 7,
+          "r": [
+            0.31417,
+            0.11758,
+            0.80474,
+            0.32185
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2015 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Printing",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          3
+        ]
+      }
+    ],
+    "schemePages": [
+      9
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2015-cl-q3-c-2",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2015,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2015 CL Q3(c) — List of materials needed",
+    "topicId": "lca-childcare-community-care-1-0",
+    "conceptId": "lca-childcare-community-care-painting-materials",
+    "questionText": "Shown in the picture below is an example of a painting produced during a painting activity with a pre-school child. Name the type of painting activity, list the materials needed and describe how the activity is carried out.",
+    "practiceFocus": "List of materials needed",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Painting activity",
+      "pages": [
+        7
+      ],
+      "regions": [
+        {
+          "p": 7,
+          "r": [
+            0.31417,
+            0.11758,
+            0.80474,
+            0.32185
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2015 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 9,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Paper\n*Paint\n*Items that can be used to print shapes e.g. a cut potato or cookie cutter",
+        "marks": 9,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Item 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Item 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Item 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      9
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2015-cl-q3-c-3",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2015,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2015 CL Q3(c) — Description of how the activity is carried out.",
+    "topicId": "lca-childcare-community-care-1-0",
+    "conceptId": "lca-childcare-community-care-painting-method",
+    "questionText": "Shown in the picture below is an example of a painting produced during a painting activity with a pre-school child. Name the type of painting activity, list the materials needed and describe how the activity is carried out.",
+    "practiceFocus": "Description of how the activity is carried out.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Painting activity",
+      "pages": [
+        7
+      ],
+      "regions": [
+        {
+          "p": 7,
+          "r": [
+            0.31417,
+            0.11758,
+            0.80474,
+            0.32185
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2015 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Lay a sheet of paper on a flat surface\n*Spread a layer of paint on a plate\n*Use a new plate for each colour\n*Dip one of the shapes into the paint\n*Press the shape onto the paper\n*Use a different shape for each colour or wash the shape in between colours\n*Continue until page is filled with printed shapes\n*Leave to dry\n*Clean up",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Point 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Point 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      9
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2015-cl-q3-d",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2015,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2015 CL Q3(d)",
+    "topicId": "lca-childcare-community-care-1-0",
+    "conceptId": "lca-childcare-community-care-other-painting",
+    "questionText": "Name four other painting activities that could be carried out with pre-school children.",
+    "stem": "Shown in the picture below is an example of a painting produced during a painting activity with a pre-school child.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Painting activity",
+      "pages": [
+        7
+      ],
+      "regions": [
+        {
+          "p": 7,
+          "r": [
+            0.31417,
+            0.11758,
+            0.80474,
+            0.32185
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2015 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Bubble painting\n*Blow painting\n*Finger painting\n*Hand printing\n*Marble painting\n*Painting with wheels\n*Splatter painting\n*Butterfly printing\n*String painting\n*Texture painting",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Activity 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Activity 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Activity 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Activity 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      9
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2015-cl-q4-a",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2015,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2015 CL Q4(a)",
+    "topicId": "lca-childcare-community-care-1-0",
+    "conceptId": "lca-childcare-community-care-bedtime-stories",
+    "questionText": "State four reasons why children enjoy having stories read to them at bedtime.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Reading together",
+      "pages": [
+        8
+      ],
+      "regions": [
+        {
+          "p": 8,
+          "r": [
+            0.26881,
+            0.09501,
+            0.77114,
+            0.29572
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2015 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*It can be fun / entertaining\n*Children enjoy choosing the story\n*Children enjoy having alone time with the person reading the story to them e.g. a parent or grandparent\n*It’s something they can do together\n*They sit close to each other\n*It’s cosy being in bed listening to a story\n*It helps the child to get to sleep to get to sleep\n*It’s part of a bedtime routine\n*It’s calming",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Reason 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Reason 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Reason 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Reason 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      10
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2015-cl-q4-b",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2015,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2015 CL Q4(b) — Language",
+    "topicId": "lca-childcare-community-care-1-0",
+    "conceptId": "lca-childcare-community-care-language",
+    "questionText": "Give two examples of how books can support a child’s development in each area listed below.",
+    "practiceFocus": "Language",
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Children are exposed to new words\n*Children learn the meaning of words\n* A child’s vocabulary is increased\n*Children hear words used in different contexts\n*Children hear words placed in different sentences.\n*Children can see and hear words\n*Children can repeat words / sentences when the get involved in a story\n*Children can practice using words",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          4,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Example 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Example 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      10
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2015-cl-q4-b-2",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2015,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2015 CL Q4(b) — Imagination",
+    "topicId": "lca-childcare-community-care-1-0",
+    "conceptId": "lca-childcare-community-care-imagination",
+    "questionText": "Give two examples of how books can support a child’s development in each area listed below.",
+    "practiceFocus": "Imagination",
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Helps children to focus and concentrate\n*Helps a child’s memory\n*Supports a child’s creativity\n*Exposes a child to new ideas, situations and characters",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          4,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Example 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Example 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      10
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2015-cl-q4-c",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2015,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2015 CL Q4(c)",
+    "topicId": "lca-childcare-community-care-1-0",
+    "conceptId": "lca-childcare-community-care-puppet",
+    "questionText": "State three benefits of using a puppet when reading a story to a child.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Storytelling puppet",
+      "pages": [
+        9
+      ],
+      "regions": [
+        {
+          "p": 9,
+          "r": [
+            0.28561,
+            0.07363,
+            0.76442,
+            0.27197
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2015 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Bring the story to life\n*Sparks the child imagination\n*Story can become more vivid / real\n*Gets the child’s attention / child focused on puppet\n*Children enjoy interacting with puppets\n*Puppet can get up to all sorts of things\n*Some children find it easier to express themselves to a puppet",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          4,
+          8,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Benefit 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Benefit 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Benefit 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      11
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2015-cl-q4-d",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2015,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2015 CL Q4(d)",
+    "topicId": "lca-childcare-community-care-1-0",
+    "conceptId": "lca-childcare-community-care-props",
+    "questionText": "Name four other props (items) that could be used when reading a story to a child.",
+    "stem": "State three benefits of using a puppet when reading a story to a child.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Storytelling puppet",
+      "pages": [
+        9
+      ],
+      "regions": [
+        {
+          "p": 9,
+          "r": [
+            0.28561,
+            0.07363,
+            0.76442,
+            0.27197
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2015 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Clothes e.g. hat or cloak\n*Container e.g. mystery bag / box\n*Stuffed animal, teddy bear or doll\n*Small puppet theatre",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Prop 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Prop 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Prop 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Prop 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      11
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2015-cl-q4-e",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2015,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2015 CL Q4(e)",
+    "topicId": "lca-childcare-community-care-1-0",
+    "conceptId": "lca-childcare-community-care-ebooks",
+    "questionText": "Discuss the role of ebooks instead of traditional books for children. Give two points.",
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*ebooks are usually cheaper\n*ebooks can be stored on a device so handy for travel\n*Lots of ebooks can be stored on the same device so no need for physical storage space\n*ebook fonts can be enlarged for easy ready or for children with special needs\n*traditional books can be resold or bought second hand\n*No device needed to read a traditional book\n*Traditional books feel nice, smell nice etc.\n*They come in all shapes and sizes\n*Children like to physical turn the pages, look at the pictures etc.",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          4,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      11
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2015-cl-q5-a",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2015,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2015 CL Q5(a) — Skills",
+    "topicId": "lca-childcare-community-care-2-0",
+    "conceptId": "lca-childcare-community-care-parent-skills",
+    "questionText": "Identify four skills and four qualities needed for parenting.",
+    "practiceFocus": "Skills",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Childcare skills e.g.\n*cleaning and preparing bottles,\n*nappy changing,\n*caring for a sick child\n*Cooking skills\n*Laundry skills\n*Disciplinary skills",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Skill 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Skill 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Skill 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Skill 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      12
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2015-cl-q5-a-2",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2015,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2015 CL Q5(a) — Qualities",
+    "topicId": "lca-childcare-community-care-2-0",
+    "conceptId": "lca-childcare-community-care-parent-qualities",
+    "questionText": "Identify four skills and four qualities needed for parenting.",
+    "practiceFocus": "Qualities",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Loving\n* Caring\n*Patient\n* Responsible\n*Kind\n*Good communicator\n*Understanding\n*Comforter\n*Listener\n*Firm\n*Fair\n*Respectful",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Quality 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Quality 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Quality 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Quality 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      12
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2015-cl-q5-b",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2015,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2015 CL Q5(b)",
+    "topicId": "lca-childcare-community-care-2-0",
+    "conceptId": "lca-childcare-community-care-role-challenges",
+    "questionText": "Why do some parents find the role of parenting challenging? Give four reasons.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Full time role\n*Trying to juggle jobs and parenting\n*Tired because of loss of sleep\n*Isolation as often not able to get out\n*Financial pressures due to additional costs such as childcare\n*Learning on the job especially on a first child as no previous experience\n*24/7 role",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Reason 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Reason 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Reason 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Reason 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      12
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2015-cl-q5-c",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2015,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2015 CL Q5(c)",
+    "topicId": "lca-childcare-community-care-2-0",
+    "conceptId": "lca-childcare-community-care-learning-skills",
+    "questionText": "Suggest four ways that parenting skills and qualities can be developed.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Learning on the job\n*Doing a course\n*Watching parenting videos\n*Reading parenting books / leaflets\n*Observing other parents\n*Seeking advice and help from friends and family\n*Advice from medical people e.g. health nurse, GP, pharmacist",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Way 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Way 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Way 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Way 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      13
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2015-cl-q5-d",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2015,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2015 CL Q5(d)",
+    "topicId": "lca-childcare-community-care-2-0",
+    "conceptId": "lca-childcare-community-care-family-changes",
+    "questionText": "Describe how parenting styles and family life may differ from previous generations. Give four points.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Mothers stayed at home in the past to look after their children; a lot of mums now combine parenting and work outside of the home\n*Some dads are now stay at home dads; in the past this was unusual\n*Men now have a very hands-on parenting role; in the past the father didn’t do things like change nappies, feed babies etc.\n*Parenting is now shared; in the past fathers tended to have the disciplinarian role\n*Family life is more informal than previous generations e.g. mealtimes\n*Families are on the go more as children are brought to school, activities etc.\n*More children spend time in Childcare as parents are working\n*More children are living in single parent families etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Point 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Point 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      13
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2015-cl-q6-a",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2015,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2015 CL Q6(a)",
+    "topicId": "lca-childcare-community-care-2-0",
+    "conceptId": "lca-childcare-community-care-preschool-benefits",
+    "questionText": "State four benefits of a child attending pre-school.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Children get to play /socialise with other children\n*Children make friends\n*Children engage in different types of play\n*Children have access to play items they may not have at home\n*Preschool provides a foundation for learning\n*Preschool provides a structured environment and routine\n*Gives children independence\n*Parents and children get a break from each other",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Benefit 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Benefit 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Benefit 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Benefit 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      14
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2015-cl-q6-b",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2015,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2015 CL Q6(b)",
+    "topicId": "lca-childcare-community-care-2-0",
+    "conceptId": "lca-childcare-community-care-preschool-types",
+    "questionText": "Give two examples of different types of pre-schools.",
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Montessori\n*Waldorf\n*High Scope\n*Naionra",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          4,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Type 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Type 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      14
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2015-cl-q6-c",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2015,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2015 CL Q6(c) — Indoor facilities",
+    "topicId": "lca-childcare-community-care-2-0",
+    "conceptId": "lca-childcare-community-care-indoor-facilities",
+    "questionText": "Describe the indoor and outdoor facilities that you would expect to see in a pre-school. Give two points for each.",
+    "practiceFocus": "Indoor facilities",
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Reading area well stocked with books, comfy seating etc.\n*Dressing up clothes and props for pretend play\n*Creative play area for painting, craft etc.\n*Construction play area to play with bricks, Lego etc.\n*Kitchen area for food preparation",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          4,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      14
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2015-cl-q6-c-2",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2015,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2015 CL Q6(c) — Outdoor facilities",
+    "topicId": "lca-childcare-community-care-2-0",
+    "conceptId": "lca-childcare-community-care-outdoor-facilities",
+    "questionText": "Describe the indoor and outdoor facilities that you would expect to see in a pre-school. Give two points for each.",
+    "practiceFocus": "Outdoor facilities",
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Play area to nurture physical development e.g. climbing frame, swings etc.\n*Flat area for riding tricycles etc.\n*Covered sand pit\n*Safety surfaces e.g. soft tiles\n*Garden area for children to grow plants and vegetable",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          4,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      14
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2015-cl-q6-d",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2015,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2015 CL Q6(d)",
+    "topicId": "lca-childcare-community-care-2-0",
+    "conceptId": "lca-childcare-community-care-programme",
+    "questionText": "Describe a typical daily programme of activities in a pre-school. Give four points.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Arrival and greeting of children\n*Free play\n*Circle time\n*Snack time\n*Music and Movement, story time etc.\n*Outdoor play\n*Getting ready for departure",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Point 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Point 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      15
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2015-cl-q6-e",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2015,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2015 CL Q6(e)",
+    "topicId": "lca-childcare-community-care-2-0",
+    "conceptId": "lca-childcare-community-care-fees",
+    "questionText": "Identify three financial factors (charging / payment arrangements) that should be considered by a parent when selecting a pre-school.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Does the parent pay even when their child doesn’t attend e.g. if sick or on holidays\n*Do they pay monthly or weekly?\n*Do they have to make an advance payment?\n*Is their child entitled to a free ECCE place?\n*What is covered by the fee e.g. snacks?\n*Are there penalties for late payment?",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          4,
+          8,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Factor 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Factor 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Factor 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      15
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2015-cl-q7-a",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2015,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2015 CL Q7(a)",
+    "topicId": "lca-childcare-community-care-3-0",
+    "conceptId": "lca-childcare-community-care-visual-impairment",
+    "questionText": "State four possible causes of a visual impairment.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Injury to the eyes\n*Cataract\n*Cancer of the eye\n*Inherited condition\n*Viral infection e.g. German Measles passed from mother during pregnancy\n*Eye infections\n*Diabetic retinopathy\n*Glaucoma\n*Amblyopia – impaired vision due to lack of use in early childhood\n*Age related degeneration",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Cause 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Cause 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Cause 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Cause 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      16
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2015-cl-q7-b",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2015,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2015 CL Q7(b)",
+    "topicId": "lca-childcare-community-care-3-0",
+    "conceptId": "lca-childcare-community-care-braille",
+    "questionText": "Suggest three advantages of braille.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Braille",
+      "pages": [
+        14
+      ],
+      "regions": [
+        {
+          "p": 14,
+          "r": [
+            0.30409,
+            0.35748,
+            0.7661,
+            0.54869
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2015 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*System that can be used by blind people to read and write\n*Effective as a means of communication\n*Gives access to the literary world\n*Provides independence",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          4,
+          8,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Advantage 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Advantage 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Advantage 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      16
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2015-cl-q7-c",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2015,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2015 CL Q7(c)",
+    "topicId": "lca-childcare-community-care-3-0",
+    "conceptId": "lca-childcare-community-care-braille-places",
+    "questionText": "Identify three places where braille might be found.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Books\n*Signage outside toilets,\n*In elevators\n*On packaging e.g. medicines",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          4,
+          8,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Place 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Place 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Place 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      16
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2015-cl-q7-d",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2015,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2015 CL Q7(d)",
+    "topicId": "lca-childcare-community-care-3-0",
+    "conceptId": "lca-childcare-community-care-guide-dog",
+    "questionText": "Outline four ways that a guide dog can be of benefit to a person who has a visual impairment.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Guide dog",
+      "pages": [
+        15
+      ],
+      "regions": [
+        {
+          "p": 15,
+          "r": [
+            0.35953,
+            0.08789,
+            0.74426,
+            0.2601
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2015 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Provides assistance in finding different locations /places\n*Guides the owner around various obstacles\n*Helps to keep the person safe\n*Aids the persons independence\n*Gives the person confidence\n*Offers companionship\n*Encourages the person to be active",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Way 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Way 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Way 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Way 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      17
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2015-cl-q7-e",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2015,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2015 CL Q7(e)",
+    "topicId": "lca-childcare-community-care-3-0",
+    "conceptId": "lca-childcare-community-care-cane",
+    "questionText": "Discuss the use of a cane as an aid to support a person who has a visual impairment. Give three points",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Using a cane",
+      "pages": [
+        15
+      ],
+      "regions": [
+        {
+          "p": 15,
+          "r": [
+            0.34273,
+            0.60095,
+            0.74258,
+            0.76603
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2015 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*The cane supports mobility and getting around more easily / quickly\n*The cane can detect objects in the path of the user and help to prevent falls / trips\n*The white colour alerts others that the person has a visual impairment\n*Using a cane can support independence as it takes away some of the fear of going out\n* A white ball on the end of a cane avoids the need to lift and tap the cane which can be tiring",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          4,
+          8,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Point 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      17
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2015-cl-q8-a",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2015,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2015 CL Q8(a)",
+    "topicId": "lca-childcare-community-care-3-0",
+    "conceptId": "lca-childcare-community-care-inclusion",
+    "questionText": "State four of the benefits of people with special needs being integrated into the community.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Everyone gets to know each other\n*People with special needs can get involved in a wide range of activities\n*They feel part of the community\n*Helps to break down stereotypes\n*Helps to change people’s attitudes / perception of each other\n*Helps to overcome the fear of meeting people with special needs",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Benefit 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Benefit 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Benefit 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Benefit 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      18
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2015-cl-q8-b",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2015,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2015 CL Q8(b) — Discrimination",
+    "topicId": "lca-childcare-community-care-3-0",
+    "conceptId": "lca-childcare-community-care-discrimination",
+    "questionText": "Identify three ways that a person with special needs might be discriminated against when seeking employment.",
+    "practiceFocus": "Discrimination",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*An employer deciding they don’t want to take on people with special needs\n*Not calling people with special needs for interview even if they have the required qualifications\n*Perception of employer that the person is less capable / less talented because of the special needs and therefore not selecting them",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          4,
+          8,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Way 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Way 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Way 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      18
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2015-cl-q8-b-2",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2015,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2015 CL Q8(b) — Effects",
+    "topicId": "lca-childcare-community-care-3-0",
+    "conceptId": "lca-childcare-community-care-effects",
+    "questionText": "Outline how this might affect the person with special needs. Give two points.",
+    "stem": "Identify three ways that a person with special needs might be discriminated against when seeking employment.",
+    "practiceFocus": "Effects",
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Frustration\n*Depressions\n*Poor self-esteem\n*Isolation\n*Experiencing unemployment\n*Having to take lower paid jobs\n*Feeling excluded",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          4,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      18
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2015-cl-q8-c",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2015,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2015 CL Q8(c) — Access to workplace buildings",
+    "topicId": "lca-childcare-community-care-3-0",
+    "conceptId": "lca-childcare-community-care-building-access",
+    "questionText": "Describe how employment opportunities for people with special needs might be improved under each heading identified below.",
+    "practiceFocus": "Access to workplace buildings",
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Parking spaces located close to entrances\n*Automatic doors\n*Wide doors for easier entrance\n*Ramp up to door where there are steps\n*Talking lift",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          4,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      19
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2015-cl-q8-c-2",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2015,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2015 CL Q8(c) — Facilities at work",
+    "topicId": "lca-childcare-community-care-3-0",
+    "conceptId": "lca-childcare-community-care-work-facilities",
+    "questionText": "Describe how employment opportunities for people with special needs might be improved under each heading identified below.",
+    "practiceFocus": "Facilities at work",
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Provision of assistive technology\n*Disabled toilets\n*Adjustable height desks\n*Desks well lit\n*Appropriate signage\n*Adaptive equipment\n*Hands free telephone sets",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          4,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      19
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2015-cl-q8-d",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2015,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2015 CL Q8(d)",
+    "topicId": "lca-childcare-community-care-3-0",
+    "conceptId": "lca-childcare-community-care-advocacy",
+    "questionText": "Outline three ways that people with special needs can ensure that their needs are heard.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Talk to an employer when starting a job and outline what supports, technology etc. might help\n*At appraisals with line managers discuss how you are getting on and any reasonable supports that need to be put in place for you to improve things/make things easier\n*Talk to support organisations and get advice on what supports are available and how others have resolved issues/ had needs net etc.\n*Talk to a union representative at work if reasonable requests / needs are being ignored",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          4,
+          8,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Way 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Way 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Way 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      19
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2015-cl-q9-a",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2015,
+    "level": "common",
+    "section": "Q9",
+    "questionRef": "2015 CL Q9(a) — Awareness of weather conditions",
+    "topicId": "lca-childcare-community-care-4-0",
+    "conceptId": "lca-childcare-community-care-weather",
+    "questionText": "Suggest ways that older people can deal with the challenges of winter weather. Give two points under each heading below.",
+    "practiceFocus": "Awareness of weather conditions",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Winter weather",
+      "pages": [
+        18
+      ],
+      "regions": [
+        {
+          "p": 18,
+          "r": [
+            0.26545,
+            0.17815,
+            0.7913,
+            0.42993
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2015 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Always check the weather forecast before venturing out so that appropriate dress can be worn\n*Listen to updates on radio or TV\n*Check if there are orange or red alerts and stay indoors in these situations until the warning has been lifted",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          4,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      20
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2015-cl-q9-a-2",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2015,
+    "level": "common",
+    "section": "Q9",
+    "questionRef": "2015 CL Q9(a) — Keeping warm and dry",
+    "topicId": "lca-childcare-community-care-4-0",
+    "conceptId": "lca-childcare-community-care-warm-and-dry",
+    "questionText": "Suggest ways that older people can deal with the challenges of winter weather. Give two points under each heading below.",
+    "practiceFocus": "Keeping warm and dry",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Winter weather",
+      "pages": [
+        18
+      ],
+      "regions": [
+        {
+          "p": 18,
+          "r": [
+            0.26545,
+            0.17815,
+            0.7913,
+            0.42993
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2015 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Ask a friend or neighbour to check roof tiles, gutters etc. before winter starts\n*Insulate your home\n*Seal leaking / draughty windows and doors\n*Make sure you have enough fuel in to keep the house heated\n*Dress warmly\n*If you can’t afford to heat the whole house, heat the room you are in and your bedroom",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          4,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      20
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2015-cl-q9-a-3",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2015,
+    "level": "common",
+    "section": "Q9",
+    "questionRef": "2015 CL Q9(a) — Staying healthy",
+    "topicId": "lca-childcare-community-care-4-0",
+    "conceptId": "lca-childcare-community-care-staying-healthy",
+    "questionText": "Suggest ways that older people can deal with the challenges of winter weather. Give two points under each heading below.",
+    "practiceFocus": "Staying healthy",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Winter weather",
+      "pages": [
+        18
+      ],
+      "regions": [
+        {
+          "p": 18,
+          "r": [
+            0.26545,
+            0.17815,
+            0.7913,
+            0.42993
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2015 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Try to get out regularly for a walk – watch for breaks in the weather and steer clear of icy mornings etc.\n*Get the flu injection\n*Eat healthy food – at least one hot meal a day and sip hot drinks regularly",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          4,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      20
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2015-cl-q9-b",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2015,
+    "level": "common",
+    "section": "Q9",
+    "questionRef": "2015 CL Q9(b)",
+    "topicId": "lca-childcare-community-care-4-0",
+    "conceptId": "lca-childcare-community-care-hypothermia",
+    "questionText": "Identify three of the warning signs of hypothermia.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Cold feet and hands\n*Sleepy\n*Angry or confused\n*Puffy or swollen face\n*Pale skin\n*Shivering\n*Slow heartbeat\n*Slower speech or slurring words\n*Slow shallow breathing\n*Trouble walking\n*Blacking out",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          4,
+          8,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Sign 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Sign 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Sign 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      21
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2015-cl-q9-c",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2015,
+    "level": "common",
+    "section": "Q9",
+    "questionRef": "2015 CL Q9(c)",
+    "topicId": "lca-childcare-community-care-4-0",
+    "conceptId": "lca-childcare-community-care-prevention",
+    "questionText": "Suggest four practical ways to avoid hypothermia.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Heat the home (21C)\n*Set the timer to come on before you get up\n*Dress warmly on cold days even if staying indoors\n*Wear a hat, scarf and gloves when going out on chilly days\n*Wear several layers\n*Stay dry\n*Don’t stay out in the cold or wind for too long\n*Keep active\n*If you live alone ask a neighbour / friend to check on you regularly",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Way 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Way 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Way 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Way 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      21
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2015-cl-q9-d",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2015,
+    "level": "common",
+    "section": "Q9",
+    "questionRef": "2015 CL Q9(d)",
+    "topicId": "lca-childcare-community-care-4-0",
+    "conceptId": "lca-childcare-community-care-good-neighbour",
+    "questionText": "Discuss how to be a good neighbour to older people in wintertime. Give four points.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Check on them regularly, especially in bad weather\n*Offer to give them a lift to the shops or walk with them\n*Let them know if bad weather is due\n*Help them to get stocked up with wood for the fire\n*Remind them to order heating oil etc.\n*See if any jobs need doing\n*Clear leaves, snow etc. away from their doorways\n*Be on the lookout for signs that something might be wrong e.g. curtains drawn during daytime",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Point 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Point 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      21
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2015-cl-q10-a",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2015,
+    "level": "common",
+    "section": "Q10",
+    "questionRef": "2015 CL Q10(a)",
+    "topicId": "lca-childcare-community-care-4-0",
+    "conceptId": "lca-childcare-community-care-ageing",
+    "questionText": "Identify four reasons why everyday tasks can become more challenging as people get older.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Strength decreases and the older person may not have the stamina to manage household tasks e.g. cleaning\n*Memory declines and may result in forgetting to turn off appliances, take medication etc.\n*Illnesses can restrict a person’s ability to perform self-care\n*arthritis can make it difficult to perform small, precise movements of the hands and arms e.g. open jars\n*Vision loss occurs and can make it difficult to read instructions",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Reason 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Reason 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Reason 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Reason 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      22
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2015-cl-q10-b",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2015,
+    "level": "common",
+    "section": "Q10",
+    "questionRef": "2015 CL Q10(b)",
+    "topicId": "lca-childcare-community-care-4-0",
+    "conceptId": "lca-childcare-community-care-mental-health",
+    "questionText": "State four reasons why mental health is important.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*To be able to manage the ups and downs of life\n*To be able to make good life choices\n*To maintain physical health and well-being\n*To prevent excessive anxiety and stress\n*To be able to reach our potential\n*To avoid accidents related to mental health problems\n*To prevent absenteeism from school or work",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Reason 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Reason 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Reason 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Reason 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      22
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2015-cl-q10-c",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2015,
+    "level": "common",
+    "section": "Q10",
+    "questionRef": "2015 CL Q10(c)",
+    "topicId": "lca-childcare-community-care-4-0",
+    "conceptId": "lca-childcare-community-care-mental-activity",
+    "questionText": "Suggest four practical ways to keep the mind active as a person gets older.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Pursuing a hobby\n*Learning a new skill\n*Becoming a volunteer\n*Read newspapers, magazines and books\n*Keep up a social life\n*Engage in stimulating conversations\n*Learn a language\n*Do a cross word puzzle\n*Play a game that challenges the brain e.g. chess",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Way 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Way 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Way 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Way 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      22
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2015-cl-q10-d",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2015,
+    "level": "common",
+    "section": "Q10",
+    "questionRef": "2015 CL Q10(d)",
+    "topicId": "lca-childcare-community-care-4-0",
+    "conceptId": "lca-childcare-community-care-will",
+    "questionText": "Give two reasons for making a will.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Will",
+      "pages": [
+        21
+      ],
+      "regions": [
+        {
+          "p": 21,
+          "r": [
+            0.30241,
+            0.07126,
+            0.82659,
+            0.22684
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2015 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*To give instructions about how you would like your estate to be distributed\n*To avoid probate\n*To avoid problems for those left behind\n*Peace of mind\n*To ensure your wishes are carried out",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          4,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Reason 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Reason 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      23
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2015-cl-q10-e",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2015,
+    "level": "common",
+    "section": "Q10",
+    "questionRef": "2015 CL Q10(e)",
+    "topicId": "lca-childcare-community-care-4-0",
+    "conceptId": "lca-childcare-community-care-will-information",
+    "questionText": "Identify four items of information found in a will.",
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*The name and address of the person making the will\n*Revocation clause cancelling any other Wills made previously\n*Bequest clause directs who receives specific property or assets and how they will be distributed.\n*Signature of person making the will\n*Date\n*Signatures of witnesses",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Item 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Item 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Item 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Item 4",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      23
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2015-cl-q10-f",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2015,
+    "level": "common",
+    "section": "Q10",
+    "questionRef": "2015 CL Q10(f)",
+    "topicId": "lca-childcare-community-care-4-0",
+    "conceptId": "lca-childcare-community-care-will-advice",
+    "questionText": "Suggest two ways to get help or advice on making a will.",
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Call into a Citizens information centre\n*Meet with your solicitor\n*Engage in conversation with someone else who has recently made a will\n*Check online\n*Read a books on the subject",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          4,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Way 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Way 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      23
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
   }
 ]
