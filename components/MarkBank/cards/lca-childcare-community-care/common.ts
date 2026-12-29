@@ -8526,4 +8526,4736 @@ export const CARDS: SecCard[] = [
     { id: "answer", kind: "criterion", verbatim: "available to people over 66 years who are permanently resident in Ireland; people can travel free on all state public transport e.g. bus, rail and LUAS; the person’s partner, even if they are under 66 years, can travel free only when they are travelling together; there are no restrictions on the times when people can travel; etc.", marks: 12, permittedMarks: [0,4,8,12], parts: [{"id":"part-1","verbatim":"Point 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Point 2","marks":4,"permittedMarks":[0,4]},{"id":"part-3","verbatim":"Point 3","marks":4,"permittedMarks":[0,4]}] },
     ],
   } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2017, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2017 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2017-cl-q1-a", topicId: "lca-childcare-community-care-0-0", conceptId: "lca-childcare-community-care-clothing",
+    section: "Q1", questionRef: "2017 CL Q1(a)",
+    questionText: "List six items of clothing that a parent might purchase for a new baby.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "babygrow; bodysuit; bib; vest; hat; socks; mittens; tights; cardigan; jacket; etc.", marks: 12, permittedMarks: [0,2,4,6,8,10,12], parts: [{"id":"part-1","verbatim":"Item 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Item 2","marks":2,"permittedMarks":[0,2]},{"id":"part-3","verbatim":"Item 3","marks":2,"permittedMarks":[0,2]},{"id":"part-4","verbatim":"Item 4","marks":2,"permittedMarks":[0,2]},{"id":"part-5","verbatim":"Item 5","marks":2,"permittedMarks":[0,2]},{"id":"part-6","verbatim":"Item 6","marks":2,"permittedMarks":[0,2]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2017, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2017 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2017-cl-q1-b", topicId: "lca-childcare-community-care-0-0", conceptId: "lca-childcare-community-care-size",
+    section: "Q1", questionRef: "2017 CL Q1(b)",
+    questionText: "What three pieces of information would help a parent / carer to buy the correct size clothing for a baby?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "age of baby; knowledge of brand e.g. if it is a generous fit, small fit; weight of baby; previous knowledge / experience of purchasing clothes for the baby; information on the clothing label; a baby grows quickly, if in doubt buy slightly larger; etc.", marks: 12, permittedMarks: [0,4,8,12], parts: [{"id":"part-1","verbatim":"Point 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Point 2","marks":4,"permittedMarks":[0,4]},{"id":"part-3","verbatim":"Point 3","marks":4,"permittedMarks":[0,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2017, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2017 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2017-cl-q1-c", topicId: "lca-childcare-community-care-0-0", conceptId: "lca-childcare-community-care-safety",
+    section: "Q1", questionRef: "2017 CL Q1(c)",
+    questionText: "State four safety factors that must be considered when selecting baby clothes.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "avoid clothes with long ties / drawstrings; clothes with small buttons, rhinestones; etc. check label for fire safe / flame retardant fabrics; no loose threads; scratchy zips; no items that could irritate / cut delicate skin; etc.", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Factor 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Factor 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Factor 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Factor 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2017, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2017 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2017-cl-q1-d", topicId: "lca-childcare-community-care-0-0", conceptId: "lca-childcare-community-care-washing-clothes",
+    section: "Q1", questionRef: "2017 CL Q1(d) — Washing baby clothes",
+    questionText: "What advice would you give on laundering baby clothes? Give two points on washing and two points on drying.",
+    practiceFocus: "Washing baby clothes",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "wash new clothes before wearing to remove dust etc. that may irritate a baby’s skin; check care label for washing instructions; wash colours and whites separately; use non- biological detergent especially if the baby’s skin is sensitive; place small items such as socks in a mesh bag; use fabric conditioner to soften clothes; wash at lower temperature; launder nappies separately; do not wash more than necessary as clothes fade and lose their structure the more they are washed; etc.", marks: 6, permittedMarks: [0,3,6], parts: [{"id":"part-1","verbatim":"Point 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Point 2","marks":3,"permittedMarks":[0,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Clothes on the line",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.26713,
+                            0.0677,
+                            0.7493,
+                            0.2601
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2017 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2017, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2017 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2017-cl-q1-d-2", topicId: "lca-childcare-community-care-0-0", conceptId: "lca-childcare-community-care-drying-clothes",
+    section: "Q1", questionRef: "2017 CL Q1(d) — Drying baby clothes",
+    questionText: "What advice would you give on laundering baby clothes? Give two points on washing and two points on drying.",
+    practiceFocus: "Drying baby clothes",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "check the label to see if the clothes can be put in a tumble dryer; if using a dryer set it at a lower temperature to avoid shrinkage; watch for static that a dryer can create; dry on the line on dry days; the sun is a natural whitener for clothes so is good for whites; clothes dried on the line have a lovely fresh smell; can be a little hard, so finish off for a few minutes in the dryer; use a fabric softener when washing; etc.", marks: 6, permittedMarks: [0,3,6], parts: [{"id":"part-1","verbatim":"Point 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Point 2","marks":3,"permittedMarks":[0,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Clothes on the line",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.26713,
+                            0.0677,
+                            0.7493,
+                            0.2601
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2017 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2017, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2017 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2017-cl-q1-e", topicId: "lca-childcare-community-care-0-0", conceptId: "lca-childcare-community-care-storage",
+    section: "Q1", questionRef: "2017 CL Q1(e)",
+    questionText: "Give four tips on the care and storage of baby clothes after a baby has grown out of them.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "ensure clothes are clean; dry / aired before storing; sort and store clothes by size, type etc.; repair clothing before storage; store in a suitable bag or container - vacuum bags; use moth balls / repellent; keep smelling fresh - bar of soap; store in a dry place; store in a dark place; etc.", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Tip 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Tip 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Tip 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Tip 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2017, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2017 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2017-cl-q2-a", topicId: "lca-childcare-community-care-0-0", conceptId: "lca-childcare-community-care-highchair-benefits",
+    section: "Q2", questionRef: "2017 CL Q2(a)",
+    questionText: "Suggest four advantages of using a highchair for a baby.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "comfortable for a baby; designed to suit baby; safer and more secure; baby cannot interfere with items on the family table; baby is at same level as other members of the family; good for social development; some models can fold up when not in use; easy to clean; mess is contained to one area; etc.", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Advantage 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Advantage 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Advantage 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Advantage 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2017, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2017 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2017-cl-q2-b", topicId: "lca-childcare-community-care-0-0", conceptId: "lca-childcare-community-care-highchair-selection",
+    section: "Q2", questionRef: "2017 CL Q2(b)",
+    questionText: "Shown below are two photographs of highchairs. Choose one highchair, either A or B, that you would select for a baby. Give three reasons for your selection.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "traditional design; modern / contemporary design; easy to fold up; non slip feet; matches kitchen; colour of highchair e.g. frame / fabric; fabric quality e.g. durable; easy to clean; ease of storage when not in use; comfort for baby; more suited to a younger baby; etc.", marks: 12, permittedMarks: [0,4,8,12], parts: [{"id":"part-1","verbatim":"Reason 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Reason 2","marks":4,"permittedMarks":[0,4]},{"id":"part-3","verbatim":"Reason 3","marks":4,"permittedMarks":[0,4]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Highchairs A and B",
+          "pages": [
+                4
+          ],
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.19489,
+                            0.40499,
+                            0.91395,
+                            0.61105
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2017 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2017, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2017 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2017-cl-q2-c", topicId: "lca-childcare-community-care-0-0", conceptId: "lca-childcare-community-care-highchair-stage",
+    section: "Q2", questionRef: "2017 CL Q2(c)",
+    questionText: "At what stage of development can a parent / carer introduce a baby to a highchair?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "when the baby can sit unsupported; etc.", marks: 4, permittedMarks: [0,4] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2017, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2017 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2017-cl-q2-d", topicId: "lca-childcare-community-care-0-0", conceptId: "lca-childcare-community-care-highchair-safety",
+    section: "Q2", questionRef: "2017 CL Q2(d)",
+    questionText: "Outline four ways to ensure the safety of a baby when in a highchair.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "harness should always be worn; harness should fit snuggly; highchair should be used at mealtimes and not playtime; baby should never be left unattended; should not be allowed to stand or climb while in the chair; highchair should be placed on an even surface; where floor is on two levels, keep away from step edge; highchair should be far enough away from counter tops so that baby’s legs cannot be used to push highchair over; keep away from cookers, radiators; etc.", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Way 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Way 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Way 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Way 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2017, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2017 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2017-cl-q2-e", topicId: "lca-childcare-community-care-0-0", conceptId: "lca-childcare-community-care-highchair-hygiene",
+    section: "Q2", questionRef: "2017 CL Q2(e)",
+    questionText: "Why is it important to keep a highchair clean? Give two reasons.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "to remove germs and prevent infection; when food dries in it is harder to remove; so that the highchair looks well; is comfortable for baby to sit in e.g. not sticky; to maintain the highchair in good condition; etc.", marks: 8, permittedMarks: [0,4,8], parts: [{"id":"part-1","verbatim":"Reason 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Reason 2","marks":4,"permittedMarks":[0,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2017, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2017 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2017-cl-q2-f", topicId: "lca-childcare-community-care-0-0", conceptId: "lca-childcare-community-care-highchair-cleaning",
+    section: "Q2", questionRef: "2017 CL Q2(f)",
+    questionText: "Give four tips on cleaning a highchair.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "wipe down immediately after use; check crevices for food that has slipped down side / back; use a disinfectant spray to kill germs; if padded seat can be removed, wash occasionally; wash straps / harness if removable; etc.", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Tip 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Tip 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Tip 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Tip 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2017, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2017 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2017-cl-q3-a", topicId: "lca-childcare-community-care-1-0", conceptId: "lca-childcare-community-care-game-enjoyment",
+    section: "Q3", questionRef: "2017 CL Q3(a)",
+    questionText: "State four reasons why many children enjoy playing computer games.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "find them fun / enjoyable; enjoy solving problems; way of relaxing; they get totally absorbed in them and forget about everything else that’s going on / escapism; enjoy the challenge; they are in charge; etc.", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Reason 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Reason 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Reason 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Reason 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Computer games",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.33097,
+                            0.15321,
+                            0.7157,
+                            0.32898
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2017 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2017, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2017 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2017-cl-q3-b", topicId: "lca-childcare-community-care-1-0", conceptId: "lca-childcare-community-care-game-selection",
+    section: "Q3", questionRef: "2017 CL Q3(b)",
+    questionText: "Suggest six factors that should be considered before purchasing a computer game for a child.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "age rating; developmental stage; interests of child; content description on game; reviews / ratings from other users; level of violence; appropriate language; cost; etc.", marks: 12, permittedMarks: [0,2,4,6,8,10,12], parts: [{"id":"part-1","verbatim":"Factor 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Factor 2","marks":2,"permittedMarks":[0,2]},{"id":"part-3","verbatim":"Factor 3","marks":2,"permittedMarks":[0,2]},{"id":"part-4","verbatim":"Factor 4","marks":2,"permittedMarks":[0,2]},{"id":"part-5","verbatim":"Factor 5","marks":2,"permittedMarks":[0,2]},{"id":"part-6","verbatim":"Factor 6","marks":2,"permittedMarks":[0,2]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2017, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2017 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2017-cl-q3-c", topicId: "lca-childcare-community-care-1-0", conceptId: "lca-childcare-community-care-intellectual-development",
+    section: "Q3", questionRef: "2017 CL Q3(c) — Intellectual development",
+    questionText: "Outline the effect that computer games might have under each heading below. Give two points for each.",
+    practiceFocus: "Intellectual development",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "violent content can be disturbing for some children and play on their minds; can help child to learn from mistakes; discussions can take place with other players about strategies; can help critical thinking / problem solving; etc.", marks: 8, permittedMarks: [0,4,8], parts: [{"id":"part-1","verbatim":"Point 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Point 2","marks":4,"permittedMarks":[0,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2017, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2017 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2017-cl-q3-c-2", topicId: "lca-childcare-community-care-1-0", conceptId: "lca-childcare-community-care-social-development",
+    section: "Q3", questionRef: "2017 CL Q3(c) — Social development",
+    questionText: "Outline the effect that computer games might have under each heading below. Give two points for each.",
+    practiceFocus: "Social development",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "can be socially isolating; reduce meeting people face to face; can increase social interactions online with others; good for team work, turn taking; etc.", marks: 8, permittedMarks: [0,4,8], parts: [{"id":"part-1","verbatim":"Point 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Point 2","marks":4,"permittedMarks":[0,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2017, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2017 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2017-cl-q3-c-3", topicId: "lca-childcare-community-care-1-0", conceptId: "lca-childcare-community-care-physical-wellbeing",
+    section: "Q3", questionRef: "2017 CL Q3(c) — Physical well-being",
+    questionText: "Outline the effect that computer games might have under each heading below. Give two points for each.",
+    practiceFocus: "Physical well-being",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "can reduce opportunities for outdoor activities; lack of physical activity - poor physical health; overweight / obesity; some games can be good for spatial awareness, head to toe co-ordination; etc.", marks: 8, permittedMarks: [0,4,8], parts: [{"id":"part-1","verbatim":"Point 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Point 2","marks":4,"permittedMarks":[0,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2017, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2017 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2017-cl-q3-d", topicId: "lca-childcare-community-care-1-0", conceptId: "lca-childcare-community-care-game-dependency",
+    section: "Q3", questionRef: "2017 CL Q3(d)",
+    questionText: "Identify four signs that can indicate that a child is becoming dependent on computer games.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "missing sleep; playing games late into the night; waking up in the middle of the night to play games; getting angry / aggressive; lashing out when asked to stop; spends lots of time in bedroom; friends stop visiting; school grades dropping; always wanting to buy the next game out /obsessed; etc.", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Sign 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Sign 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Sign 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Sign 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2017, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2017 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2017-cl-q4-a", topicId: "lca-childcare-community-care-1-0", conceptId: "lca-childcare-community-care-development",
+    section: "Q4", questionRef: "2017 CL Q4(a)",
+    questionText: "Give two reasons why knowledge of child development is useful for parents / carers.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "to know what to expect their child to be able to do; approximately when; to have age appropriate expectations; if there is a delay or problem, it will be recognised; etc.", marks: 8, permittedMarks: [0,4,8], parts: [{"id":"part-1","verbatim":"Reason 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Reason 2","marks":4,"permittedMarks":[0,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2017, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2017 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2017-cl-q4-b", topicId: "lca-childcare-community-care-1-0", conceptId: "lca-childcare-community-care-walking-stages",
+    section: "Q4", questionRef: "2017 CL Q4(b)",
+    questionText: "Identify four milestones (stages) that a baby goes through before walking.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "sitting unaided; crawling; pulling himself / herself up to stand; standing holding on to something; cruising; etc.", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Milestone 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Milestone 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Milestone 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Milestone 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Learning to walk",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.33265,
+                            0.25416,
+                            0.6905,
+                            0.45606
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2017 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2017, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2017 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2017-cl-q4-c", topicId: "lca-childcare-community-care-1-0", conceptId: "lca-childcare-community-care-walking-age",
+    section: "Q4", questionRef: "2017 CL Q4(c)",
+    questionText: "What is the average age that a baby walks?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "9 – 18 months", marks: 4, permittedMarks: [0,4] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2017, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2017 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2017-cl-q4-d", topicId: "lca-childcare-community-care-1-0", conceptId: "lca-childcare-community-care-learning-to-walk",
+    section: "Q4", questionRef: "2017 CL Q4(d)",
+    questionText: "Suggest three ways that a parent / carer could support a child when he / she is learning to walk.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "give lots of encouragement; hold child’s hands help child balance; ensure area is flat; ensure child cannot slip; child could go barefoot; wears socks with non-slip soles; stand in front of child and encourage child to walk towards you; provide child with push toys; etc.", marks: 12, permittedMarks: [0,4,8,12], parts: [{"id":"part-1","verbatim":"Way 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Way 2","marks":4,"permittedMarks":[0,4]},{"id":"part-3","verbatim":"Way 3","marks":4,"permittedMarks":[0,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2017, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2017 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2017-cl-q4-e", topicId: "lca-childcare-community-care-1-0", conceptId: "lca-childcare-community-care-push-pull-toy",
+    section: "Q4", questionRef: "2017 CL Q4(e)",
+    questionText: "Shown below are two photographs of push-pull toys. Choose one toy, either A or B, that you would select for a baby who is learning to walk. Give three reasons for your selection.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "looks strong / sturdy; colourful; child can hold on with both hands; child can play with it; etc.", marks: 12, permittedMarks: [0,4,8,12], parts: [{"id":"part-1","verbatim":"Reason 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Reason 2","marks":4,"permittedMarks":[0,4]},{"id":"part-3","verbatim":"Reason 3","marks":4,"permittedMarks":[0,4]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Push-pull toys A and B",
+          "pages": [
+                9
+          ],
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.1428,
+                            0.0962,
+                            0.89883,
+                            0.29216
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2017 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2017, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2017 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2017-cl-q4-f", topicId: "lca-childcare-community-care-1-0", conceptId: "lca-childcare-community-care-walking-shoes",
+    section: "Q4", questionRef: "2017 CL Q4(f)",
+    questionText: "Give four points on selecting walking shoes for young children.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "top of the shoe should not press on the child’s toes / toenails; shoes should be wide enough; look for shoes with a rounded toe box; toe area should be closed for protection; shoes should be lightweight as young children put a lot of energy into walking; no hand me downs as child’s foot will be forced into the shape of someone else’s foot; properly measure feet before purchasing shoes; etc.", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Point 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Point 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Point 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Point 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2017, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2017 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2017-cl-q5-a", topicId: "lca-childcare-community-care-2-0", conceptId: "lca-childcare-community-care-family-planning",
+    section: "Q5", questionRef: "2017 CL Q5(a)",
+    questionText: "Identify four factors a couple should consider before starting a family.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "are both ready for a child; are they financially ready; lots of expense is involved; lifestyle is going to change; lots of responsibility is involved; etc.", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Factor 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Factor 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Factor 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Factor 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2017, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2017 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2017-cl-q5-b", topicId: "lca-childcare-community-care-2-0", conceptId: "lca-childcare-community-care-responsibilities",
+    section: "Q5", questionRef: "2017 CL Q5(b)",
+    questionText: "State four responsibilities involved in bringing up children.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "providing a safe environment; meeting basic physical needs; providing an education for the children; setting appropriate boundaries / discipline; providing a comfortable home; loving / caring for children; nurturing / encouraging children; teaching children right from wrong; spending time with the children; etc.", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Responsibility 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Responsibility 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Responsibility 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Responsibility 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2017, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2017 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2017-cl-q5-c", topicId: "lca-childcare-community-care-2-0", conceptId: "lca-childcare-community-care-parenting-skills",
+    section: "Q5", questionRef: "2017 CL Q5(c)",
+    questionText: "Suggest four ways a parent could develop good parenting skills.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "attend a childcare course; read childcare books; observe other parents; learn from parents / grandparents; read online articles, blogs etc. related to parenting; listen to parenting experts, psychologists etc.; on the job; learn by practice; etc.", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Way 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Way 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Way 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Way 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2017, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2017 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2017-cl-q5-d", topicId: "lca-childcare-community-care-2-0", conceptId: "lca-childcare-community-care-tantrums",
+    section: "Q5", questionRef: "2017 CL Q5(d) — Child throwing a tantrum",
+    questionText: "Outline how a parent might deal with each situation below. Give three points for each.",
+    practiceFocus: "Child throwing a tantrum",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "speak calmly and reassuringly to the child; try time out; give child space; give a big hug to help them feel secure; let them know that you love them; create a diversion if needed; change venue / remove child and take to a different place; etc.", marks: 12, permittedMarks: [0,4,8,12], parts: [{"id":"part-1","verbatim":"Point 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Point 2","marks":4,"permittedMarks":[0,4]},{"id":"part-3","verbatim":"Point 3","marks":4,"permittedMarks":[0,4]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Child throwing a tantrum",
+          "pages": [
+                11
+          ],
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0.32089,
+                            0.06413,
+                            0.68882,
+                            0.21971
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2017 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2017, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2017 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2017-cl-q5-d-2", topicId: "lca-childcare-community-care-2-0", conceptId: "lca-childcare-community-care-bedtime",
+    section: "Q5", questionRef: "2017 CL Q5(d) — Child refusing to go to bed",
+    questionText: "Outline how a parent might deal with each situation below. Give three points for each.",
+    practiceFocus: "Child refusing to go to bed",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "look at possible causes to understand why this is happening; be firm; be gentle and calm; set up a bedtime routine and time for going to bed; ensure child’s bedroom is comfortable and warm; try a bath to relax child; read story before bed time; turn off TVs, computers etc.; allow sufficient quiet wind down time before bedtime; etc.", marks: 12, permittedMarks: [0,4,8,12], parts: [{"id":"part-1","verbatim":"Point 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Point 2","marks":4,"permittedMarks":[0,4]},{"id":"part-3","verbatim":"Point 3","marks":4,"permittedMarks":[0,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2017, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2017 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2017-cl-q6-a", topicId: "lca-childcare-community-care-2-0", conceptId: "lca-childcare-community-care-care-types",
+    section: "Q6", questionRef: "2017 CL Q6(a)",
+    questionText: "Identify four different types of childcare arrangements that parents might have in place for their children.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "1. au pair; parent and toddler group; preschool playgroup; Montessori school; 2. private arrangement with grandparent or other family member; 3. crèche / nursery; 4. childminder coming to child’s home; child going to childminders home; etc.", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Type 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Type 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Type 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Type 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2017, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2017 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2017-cl-q6-b", topicId: "lca-childcare-community-care-2-0", conceptId: "lca-childcare-community-care-family-needs",
+    section: "Q6", questionRef: "2017 CL Q6(b)",
+    questionText: "Outline four ways childcare arrangements help to meet the needs of children and their parents.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "(1 reference to children, 1 reference to parents + 2 other points) 1. facilitate parents to go to work; 2. give time out for a parent to have time for themselves; 3. provide the opportunity for a child to socialise with other children; 4. provides learning opportunities; etc.", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Children","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Parents","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Other point 1","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Other point 2","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2017, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2017 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2017-cl-q6-c", topicId: "lca-childcare-community-care-2-0", conceptId: "lca-childcare-community-care-creche-activities",
+    section: "Q6", questionRef: "2017 CL Q6(c)",
+    questionText: "Give six examples of activities that might form part of a day in a crèche.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Circle time; show and tell; outdoor play; story time; sand play; water play; creative play; painting; dressing-up play; snack / meal time; etc.", marks: 12, permittedMarks: [0,2,4,6,8,10,12], parts: [{"id":"part-1","verbatim":"Activity 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Activity 2","marks":2,"permittedMarks":[0,2]},{"id":"part-3","verbatim":"Activity 3","marks":2,"permittedMarks":[0,2]},{"id":"part-4","verbatim":"Activity 4","marks":2,"permittedMarks":[0,2]},{"id":"part-5","verbatim":"Activity 5","marks":2,"permittedMarks":[0,2]},{"id":"part-6","verbatim":"Activity 6","marks":2,"permittedMarks":[0,2]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2017, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2017 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2017-cl-q6-d", topicId: "lca-childcare-community-care-2-0", conceptId: "lca-childcare-community-care-childcare-career",
+    section: "Q6", questionRef: "2017 CL Q6(d)",
+    questionText: "Suggest four reasons why a school leaver might be interested in a career in childcare.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "1. like / enjoy being with young children; flexible working hours; feel it would be a rewarding career; high demand for childcare professionals; 2. can travel with a childcare qualification; 3. fun / active job; 4. lots of opportunities in different types of childcare provision; etc.", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Reason 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Reason 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Reason 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Reason 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2017, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2017 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2017-cl-q6-e", topicId: "lca-childcare-community-care-2-0", conceptId: "lca-childcare-community-care-qualification",
+    section: "Q6", questionRef: "2017 CL Q6(e)",
+    questionText: "Name one qualification that is desirable for a childcare worker.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "QQI Level 5 Award Early Childhood Care and Education; degree in Early Childhood Studies; First-Aid Certificate; etc.", marks: 4, permittedMarks: [0,4] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2017, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2017 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2017-cl-q6-f", topicId: "lca-childcare-community-care-2-0", conceptId: "lca-childcare-community-care-men-in-childcare",
+    section: "Q6", questionRef: "2017 CL Q6(f)",
+    questionText: "Discuss the value of men being employed in childcare. Give two developed points.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "1. bring new ideas and ways of working into childcare because they often have different ways of looking at things; important for children to have contact with, and be cared for by not just women; particularly important where there is no male role model at home; 2. show that manliness can include care; shows men as positive role models; demonstrates that men and women can follow whatever career they want; men are underrepresented in childcare; important to have a gender balance; etc.", marks: 8, permittedMarks: [0,4,8], parts: [{"id":"part-1","verbatim":"Point 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Point 2","marks":4,"permittedMarks":[0,4]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Childcare worker",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.27368,
+                            0.49299,
+                            0.74527,
+                            0.71663
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2017 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2017, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2017 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2017-cl-q7-a", topicId: "lca-childcare-community-care-3-0", conceptId: "lca-childcare-community-care-employment",
+    section: "Q7", questionRef: "2017 CL Q7(a)",
+    questionText: "What is the value of people with special needs working in local businesses? Give four points.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "people with special needs often find it hard to get employment; when they are offered a job they tend to show great loyalty to their employer; helps people to get to know each other in the community; places of employment are often easier to get to; avoids long or challenging commutes; helps to increase understanding of special needs / disability; etc.", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Point 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Point 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Point 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Point 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Person at work",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.31921,
+                            0.16983,
+                            0.69722,
+                            0.36105
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2017 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2017, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2017 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2017-cl-q7-b", topicId: "lca-childcare-community-care-3-0", conceptId: "lca-childcare-community-care-employers",
+    section: "Q7", questionRef: "2017 CL Q7(b)",
+    questionText: "Suggest three ways that employers could be encouraged to employ people with special needs.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "avail of the DSP wage subsidy scheme; disability / Special Needs training could be offered; case studies could be promoted / advertised so that they could learn from the experiences of other employers; an internship programmes could be promoted where they could pilot employing someone with special needs to see how everyone gets on; etc.", marks: 12, permittedMarks: [0,4,8,12], parts: [{"id":"part-1","verbatim":"Way 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Way 2","marks":4,"permittedMarks":[0,4]},{"id":"part-3","verbatim":"Way 3","marks":4,"permittedMarks":[0,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2017, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2017 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2017-cl-q7-c", topicId: "lca-childcare-community-care-3-0", conceptId: "lca-childcare-community-care-discrimination",
+    section: "Q7", questionRef: "2017 CL Q7(c)",
+    questionText: "Give three examples of how a person who has special needs might be discriminated against.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "job advertisements may not be accessible; some people assume that people with special needs are stupid; access denied to buildings / services i.e. theatres etc. due to lack of ramps, lifts etc.; may not get called for interviews; selection panels may not have the knowledge or skills needed to evaluate candidates with special needs; etc.", marks: 12, permittedMarks: [0,4,8,12], parts: [{"id":"part-1","verbatim":"Example 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Example 2","marks":4,"permittedMarks":[0,4]},{"id":"part-3","verbatim":"Example 3","marks":4,"permittedMarks":[0,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2017, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2017 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2017-cl-q7-d", topicId: "lca-childcare-community-care-3-0", conceptId: "lca-childcare-community-care-public-anxieties",
+    section: "Q7", questionRef: "2017 CL Q7(d)",
+    questionText: "Outline three anxieties that some members of the public have about interacting with people with special needs.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "feeling awkward / uncomfortable; saying the wrong thing; fear of not understanding what they are saying; not understanding the special needs; not knowing what to expect; etc.", marks: 12, permittedMarks: [0,4,8,12], parts: [{"id":"part-1","verbatim":"Anxiety 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Anxiety 2","marks":4,"permittedMarks":[0,4]},{"id":"part-3","verbatim":"Anxiety 3","marks":4,"permittedMarks":[0,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2017, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2017 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2017-cl-q7-e", topicId: "lca-childcare-community-care-3-0", conceptId: "lca-childcare-community-care-easing-anxieties",
+    section: "Q7", questionRef: "2017 CL Q7(e)",
+    stem: "Outline three anxieties that some members of the public have about interacting with people with special needs.",
+    questionText: "Suggest three ways that members of the public could overcome their anxieties.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "interacting with people with special needs; not avoiding people with special needs; start a conversation; ask questions; volunteer with a local special needs group; read articles on line to better understand special needs; etc.", marks: 12, permittedMarks: [0,4,8,12], parts: [{"id":"part-1","verbatim":"Way 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Way 2","marks":4,"permittedMarks":[0,4]},{"id":"part-3","verbatim":"Way 3","marks":4,"permittedMarks":[0,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2017, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2017 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2017-cl-q8-a", topicId: "lca-childcare-community-care-3-0", conceptId: "lca-childcare-community-care-physical-disabilities",
+    section: "Q8", questionRef: "2017 CL Q8(a)",
+    questionText: "Give four examples of a physical disability.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "spina bifida; multiple sclerosis, muscular dystrophy; cerebral palsy; paraplegia / quadriplegia; arthritis; amputee; impaired speech; hearing loss; etc.", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Example 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Example 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Example 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Example 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2017, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2017 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2017-cl-q8-b", topicId: "lca-childcare-community-care-3-0", conceptId: "lca-childcare-community-care-causes",
+    section: "Q8", questionRef: "2017 CL Q8(b)",
+    questionText: "State four possible causes of physical disabilities.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "present at birth; heart disease; stroke; inherited / genetic; serious illness; ageing; accident; etc.", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Cause 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Cause 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Cause 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Cause 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2017, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2017 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2017-cl-q8-c", topicId: "lca-childcare-community-care-3-0", conceptId: "lca-childcare-community-care-health-effects",
+    section: "Q8", questionRef: "2017 CL Q8(c)",
+    questionText: "Outline how a physical disability might affect a person’s health and wellbeing. Give four points.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "increased health risks associated with sedentary lifestyle; weight gain / obesity, risk of diabetes; risk of heart disease; etc. believing that physical activity is not possible; difficulty accessing fitness facilities; difficulties accessing trainers who can assist them; depression due to loss of hope; limited social activity; prone to getting sick more easily; weakened immune system; etc.", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Point 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Point 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Point 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Point 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2017, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2017 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2017-cl-q8-d", topicId: "lca-childcare-community-care-3-0", conceptId: "lca-childcare-community-care-equipment",
+    section: "Q8", questionRef: "2017 CL Q8(d)",
+    questionText: "Identify three benefits of equipment designed for people with physical disabilities.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "makes everyday jobs / tasks easier; decreases the need for someone to help; helps someone to do something that they would not otherwise be able to do; helps to maintain independence; helps the individual to participate as fully as possible in home and community life; etc.", marks: 12, permittedMarks: [0,4,8,12], parts: [{"id":"part-1","verbatim":"Benefit 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Benefit 2","marks":4,"permittedMarks":[0,4]},{"id":"part-3","verbatim":"Benefit 3","marks":4,"permittedMarks":[0,4]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Equipment for people with physical disabilities",
+          "pages": [
+                17
+          ],
+          "regions": [
+                {
+                      "p": 17,
+                      "r": [
+                            0.29905,
+                            0.05226,
+                            0.7157,
+                            0.25416
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2017 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2017, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2017 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2017-cl-q8-e", topicId: "lca-childcare-community-care-3-0", conceptId: "lca-childcare-community-care-paralympics",
+    section: "Q8", questionRef: "2017 CL Q8(e)",
+    questionText: "Suggest three reasons why events like the Paralympics are so important.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "gives participants encouragement to overcome adversity / face difficulties; highly entertaining as a sports event; showing a high standard of sporting excellence; the media coverage highlights / generates discussion about disability issues; inspirational, demonstrating how people have overcome unique challenges; participants are strong role models for society; friendships are formed amongst participants and families; etc.", marks: 12, permittedMarks: [0,4,8,12], parts: [{"id":"part-1","verbatim":"Reason 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Reason 2","marks":4,"permittedMarks":[0,4]},{"id":"part-3","verbatim":"Reason 3","marks":4,"permittedMarks":[0,4]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Paralympics",
+          "pages": [
+                17
+          ],
+          "regions": [
+                {
+                      "p": 17,
+                      "r": [
+                            0.29905,
+                            0.51663,
+                            0.72242,
+                            0.7209
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2017 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2017, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2017 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2017-cl-q9-a", topicId: "lca-childcare-community-care-4-0", conceptId: "lca-childcare-community-care-cold-weather",
+    section: "Q9", questionRef: "2017 CL Q9(a)",
+    questionText: "Identify four ways that cold weather can be challenging for older people.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "difficult to get out and about; people can feel cut off and lonely / depressed; isolation; risk of slips and falls; can increase joint aches and pains / arthritis flare-ups; uncomfortable temperatures can lead to an older person getting very cold; hypothermia and frostbite; homes cost more to heat in cold weather; extra costs can be challenging; etc.", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Point 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Point 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Point 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Point 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Cold weather",
+          "pages": [
+                18
+          ],
+          "regions": [
+                {
+                      "p": 18,
+                      "r": [
+                            0.30241,
+                            0.15202,
+                            0.73754,
+                            0.33254
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2017 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2017, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2017 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2017-cl-q9-b", topicId: "lca-childcare-community-care-4-0", conceptId: "lca-childcare-community-care-hypothermia",
+    section: "Q9", questionRef: "2017 CL Q9(b)",
+    questionText: "Give one reason why hypothermia is dangerous.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "when the body temperature falls; below 35°C; it cannot produce enough energy to stay warm; can result in death; etc.", marks: 4, permittedMarks: [0,4] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2017, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2017 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2017-cl-q9-c", topicId: "lca-childcare-community-care-4-0", conceptId: "lca-childcare-community-care-symptoms",
+    section: "Q9", questionRef: "2017 CL Q9(c)",
+    questionText: "Identify two symptoms of hypothermia.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "shivering; cold skin; pale / ashy skin; lack of coordination; mental confusion; weakened breathing; weakened heart beat; sleepiness; etc.", marks: 8, permittedMarks: [0,4,8], parts: [{"id":"part-1","verbatim":"Symptom 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Symptom 2","marks":4,"permittedMarks":[0,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2017, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2017 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2017-cl-q9-d", topicId: "lca-childcare-community-care-4-0", conceptId: "lca-childcare-community-care-staying-warm",
+    section: "Q9", questionRef: "2017 CL Q9(d) — Staying warm during the winter",
+    questionText: "What should an older person do in order to stay warm and well during the winter? Give three different points under each heading below.",
+    practiceFocus: "Staying warm during the winter",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "stay indoors in very cold weather, high winds, snow and rain; stay dry as wet clothes chill the body quickly; wear several layers of clothes – more effective than one single layer; keep the house warm; close curtains before it gets dark to keep heat in; use draught excluders by doors and windows; etc.", marks: 12, permittedMarks: [0,4,8,12], parts: [{"id":"part-1","verbatim":"Point 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Point 2","marks":4,"permittedMarks":[0,4]},{"id":"part-3","verbatim":"Point 3","marks":4,"permittedMarks":[0,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2017, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2017 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2017-cl-q9-d-2", topicId: "lca-childcare-community-care-4-0", conceptId: "lca-childcare-community-care-staying-well",
+    section: "Q9", questionRef: "2017 CL Q9(d) — Staying well during the winter",
+    questionText: "What should an older person do in order to stay warm and well during the winter? Give three different points under each heading below.",
+    practiceFocus: "Staying well during the winter",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "staying active is important for boosting mood; staying connected with other people and undertaking social activities is important for good mental health; wearing shoes with a good grip can help prevent slips and falls; getting flu vaccine reduces the chance of getting the flu; pneumonia vaccines reduces complications;; keeping cupboards and the freezer stocked means that food is always at hand especially when weather is bad; eat a balanced diet; etc.", marks: 12, permittedMarks: [0,4,8,12], parts: [{"id":"part-1","verbatim":"Point 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Point 2","marks":4,"permittedMarks":[0,4]},{"id":"part-3","verbatim":"Point 3","marks":4,"permittedMarks":[0,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2017, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2017 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2017-cl-q9-e", topicId: "lca-childcare-community-care-4-0", conceptId: "lca-childcare-community-care-reluctance",
+    section: "Q9", questionRef: "2017 CL Q9(e)",
+    questionText: "Suggest two reasons why some older people are reluctant to ask for help.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "they want to maintain their independence; do not want to admit their limitations and that they need help; are embarrassed to ask for help; may not realise that they are in need of help; do not want to be a burden; etc.", marks: 8, permittedMarks: [0,4,8], parts: [{"id":"part-1","verbatim":"Reason 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Reason 2","marks":4,"permittedMarks":[0,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2017, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2017 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2017-cl-q9-f", topicId: "lca-childcare-community-care-4-0", conceptId: "lca-childcare-community-care-voluntary-organisation",
+    section: "Q9", questionRef: "2017 CL Q9(f)",
+    questionText: "Name one voluntary organisation that an older person could call on for help.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Alone; St Vincent De Paul; HomeLink; Age Action Ireland; Age and Opportunity; etc.", marks: 4, permittedMarks: [0,4] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2017, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2017 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2017-cl-q10-a", topicId: "lca-childcare-community-care-4-0", conceptId: "lca-childcare-community-care-healthy-diet",
+    section: "Q10", questionRef: "2017 CL Q10(a)",
+    questionText: "State four reasons why it is important for an older person to eat a healthy diet.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "maintain a healthy weight; maintain muscle strength; maintain healthy bones; to improve well-being; to stay well; etc.", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Reason 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Reason 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Reason 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Reason 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2017, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2017 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2017-cl-q10-b", topicId: "lca-childcare-community-care-4-0", conceptId: "lca-childcare-community-care-diet-information",
+    section: "Q10", questionRef: "2017 CL Q10(b)",
+    questionText: "List four sources of information on nutrition and health for older people.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "GP; Public Health Nurse; Dietician; Home Economist; organisations supporting older people; internet; books; etc.", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Source 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Source 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Source 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Source 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2017, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2017 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2017-cl-q10-c", topicId: "lca-childcare-community-care-4-0", conceptId: "lca-childcare-community-care-healthy-dinner",
+    section: "Q10", questionRef: "2017 CL Q10(c)",
+    questionText: "Describe a healthy dinner for an older person. Give four points.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "should be nutritionally balanced; easy to prepare and cook; easy to digest; should include protein to help them to stay fit and strong; sample dinner might include chicken breast, baked potato, vegetables, dessert of fresh fruit or stewed fruit and drink of milk; etc.", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Point 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Point 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Point 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Point 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2017, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2017 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2017-cl-q10-d", topicId: "lca-childcare-community-care-4-0", conceptId: "lca-childcare-community-care-planning",
+    section: "Q10", questionRef: "2017 CL Q10(d) — Challenge when planning meals",
+    questionText: "Identify the challenges that an older person might experience when planning, preparing and cooking healthy meals. Identify one challenge for each area.",
+    practiceFocus: "Challenge when planning meals",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "may not feel like planning a meal just for themselves if they are alone; appetite may not be great; may not be able to get out shopping for ingredients; financial constraints may mean that they are cutting back on spending on food; not knowledgeable enough about nutrition and what is healthy; etc.", marks: 4, permittedMarks: [0,4] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Preparing meals",
+          "pages": [
+                21
+          ],
+          "regions": [
+                {
+                      "p": 21,
+                      "r": [
+                            0.35583,
+                            0.08029,
+                            0.71873,
+                            0.30736
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2017 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2017, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2017 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2017-cl-q10-d-2", topicId: "lca-childcare-community-care-4-0", conceptId: "lca-childcare-community-care-preparation",
+    section: "Q10", questionRef: "2017 CL Q10(d) — Challenge when preparing meals",
+    questionText: "Identify the challenges that an older person might experience when planning, preparing and cooking healthy meals. Identify one challenge for each area.",
+    practiceFocus: "Challenge when preparing meals",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "dexterity and co-ordination may make some aspects of food preparation difficult; difficulty reaching cupboards; opening tins / opening packages; chopping ingredients; etc.", marks: 4, permittedMarks: [0,4] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Preparing meals",
+          "pages": [
+                21
+          ],
+          "regions": [
+                {
+                      "p": 21,
+                      "r": [
+                            0.35583,
+                            0.08029,
+                            0.71873,
+                            0.30736
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2017 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2017, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2017 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2017-cl-q10-d-3", topicId: "lca-childcare-community-care-4-0", conceptId: "lca-childcare-community-care-cooking",
+    section: "Q10", questionRef: "2017 CL Q10(d) — Challenge when cooking meals",
+    questionText: "Identify the challenges that an older person might experience when planning, preparing and cooking healthy meals. Identify one challenge for each area.",
+    practiceFocus: "Challenge when cooking meals",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "safety challenges e.g. burns, scalds etc.; food safety e.g. judging when chicken is cooked; fatigue; etc.", marks: 4, permittedMarks: [0,4] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Preparing meals",
+          "pages": [
+                21
+          ],
+          "regions": [
+                {
+                      "p": 21,
+                      "r": [
+                            0.35583,
+                            0.08029,
+                            0.71873,
+                            0.30736
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2017 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2017, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2017 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2017-cl-q10-e", topicId: "lca-childcare-community-care-4-0", conceptId: "lca-childcare-community-care-daily-routine",
+    section: "Q10", questionRef: "2017 CL Q10(e)",
+    questionText: "Suggest four ways to ensure an older person has a healthy eating routine.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "1. encourage them to eat at least three times each day; do not skip meals; 2. meals can be cooked in advance and frozen until needed; groceries can be delivered; 3. meals on wheels can support them; avail of community centres who offer meals; 4. inviting a friend for dinner is a motivation to prepare a meal; etc.", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Way 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Way 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Way 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Way 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2016, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2016 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2016-cl-q1-a", topicId: "lca-childcare-community-care-0-0", conceptId: "lca-childcare-community-care-buying-nappies",
+    section: "Q1", questionRef: "2016 CL Q1(a)",
+    questionText: "Identify four factors a parent / carer might consider when purchasing nappies for a baby.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "disposable or reusable nappies; brands available; best value for money; size of the nappies – the baby’s weight should match the size of the nappy; design features e.g. types of closure, elasticated leg, etc.; nappies for boys or girls - disposable nappies for boys are more absorbent at the front, girls are more absorbent in the centre; night or daytime nappies - disposable nappies for night-time are more absorbent; etc.", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Factor 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Factor 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Factor 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Factor 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2016, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2016 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2016-cl-q1-b", topicId: "lca-childcare-community-care-0-0", conceptId: "lca-childcare-community-care-nappy-item-1",
+    section: "Q1", questionRef: "2016 CL Q1(b) — Item 1",
+    questionText: "Shown below are three items that could be used during a nappy changing routine. State the name and purpose of each item.",
+    practiceFocus: "Item 1",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "name", kind: "criterion", verbatim: "Nappy stacker / organiser / holder", marks: 2, permittedMarks: [0,2] },
+    { id: "purpose", kind: "criterion", verbatim: "used for storing nappies in an attractive way; keeps nappies neat and tidy; easy access to nappies; etc.", marks: 4, permittedMarks: [0,4] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Item 1",
+          "pages": [
+                2
+          ],
+          "regions": [
+                {
+                      "p": 2,
+                      "r": [
+                            0.22009,
+                            0.538,
+                            0.51578,
+                            0.69834
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2016 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2016, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2016 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2016-cl-q1-b-2", topicId: "lca-childcare-community-care-0-0", conceptId: "lca-childcare-community-care-nappy-item-2",
+    section: "Q1", questionRef: "2016 CL Q1(b) — Item 2",
+    questionText: "Shown below are three items that could be used during a nappy changing routine. State the name and purpose of each item.",
+    practiceFocus: "Item 2",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "name", kind: "criterion", verbatim: "nappy changing mat", marks: 2, permittedMarks: [0,2] },
+    { id: "purpose", kind: "criterion", verbatim: "comfortable padded surface for baby to lie on when nappy is being changed; hygienic mat that can be easily wiped clean after nappy changing; etc.", marks: 4, permittedMarks: [0,4] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Item 2",
+          "pages": [
+                2
+          ],
+          "regions": [
+                {
+                      "p": 2,
+                      "r": [
+                            0.21169,
+                            0.73397,
+                            0.51746,
+                            0.89074
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2016 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2016, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2016 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2016-cl-q1-b-3", topicId: "lca-childcare-community-care-0-0", conceptId: "lca-childcare-community-care-nappy-item-3",
+    section: "Q1", questionRef: "2016 CL Q1(b) — Item 3",
+    questionText: "Shown below are three items that could be used during a nappy changing routine. State the name and purpose of each item.",
+    practiceFocus: "Item 3",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "name", kind: "criterion", verbatim: "Nappy bucket / bin", marks: 2, permittedMarks: [0,2] },
+    { id: "purpose", kind: "criterion", verbatim: "used to store cloth nappies until they are washed; used for soaking nappies before washing; used to store dirty nappies; etc.", marks: 4, permittedMarks: [0,4] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Item 3",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.26209,
+                            0.05938,
+                            0.46705,
+                            0.21378
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2016 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2016, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2016 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2016-cl-q1-c", topicId: "lca-childcare-community-care-0-0", conceptId: "lca-childcare-community-care-nappy-rash",
+    section: "Q1", questionRef: "2016 CL Q1(c)",
+    questionText: "Identify four signs / symptoms of nappy rash.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "red skin; inflamed skin; blisters; broken skin; shiny skin; itching; pimply skin; crying/cranky/distress; etc.", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Sign 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Sign 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Sign 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Sign 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2016, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2016 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2016-cl-q1-d", topicId: "lca-childcare-community-care-0-0", conceptId: "lca-childcare-community-care-rash-causes",
+    section: "Q1", questionRef: "2016 CL Q1(d)",
+    questionText: "State two causes of nappy rash.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "wearing a wet or dirty nappy for too long; teething; not cleaning the bottom properly/well enough; allergic reaction e.g. to a perfumed nappy, baby wipe, etc.; nappy too tight – no room for air to circulate; etc.", marks: 6, permittedMarks: [0,3,6], parts: [{"id":"part-1","verbatim":"Cause 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Cause 2","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2016, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2016 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2016-cl-q1-e", topicId: "lca-childcare-community-care-0-0", conceptId: "lca-childcare-community-care-changing-hygiene",
+    section: "Q1", questionRef: "2016 CL Q1(e)",
+    questionText: "Discuss nappy changing hygiene. Give three points.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "hands should be washed before and after nappy changing; wipe down nappy changing mat with antibacterial spray after nappy changing; always clean girls from front to back to keep germs away from vagina and bladder; roll up disposable nappies, seal in a plastic bag and place in nappy bin; bin should be emptied every day; etc.", marks: 12, permittedMarks: [0,4,8,12], parts: [{"id":"part-1","verbatim":"Point 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Point 2","marks":4,"permittedMarks":[0,4]},{"id":"part-3","verbatim":"Point 3","marks":4,"permittedMarks":[0,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2016, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2016 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2016-cl-q2-a", topicId: "lca-childcare-community-care-0-0", conceptId: "lca-childcare-community-care-child-diet",
+    section: "Q2", questionRef: "2016 CL Q2(a)",
+    questionText: "State four reasons why a child’s diet is important.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "balanced diet is important for a child’s growth and development; important for brain development and concentration; good nutrition is important for general good health and helping to fight infections; healthy eating and reduced sugar consumption helps prevent dental cavities; developing/learning good eating habits early is important for good habits later in life; introduction to a wide range of foods early can reduce faddy eating later; eating the wrong foods or too much of some foods can lead to overweight/obesity; etc.", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Reason 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Reason 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Reason 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Reason 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2016, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2016 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2016-cl-q2-b", topicId: "lca-childcare-community-care-0-0", conceptId: "lca-childcare-community-care-lunch-box",
+    section: "Q2", questionRef: "2016 CL Q2(b) — Nutritional value",
+    questionText: "Shown below is a child’s lunch box. Discuss the nutritional value of the food in the lunch box and suggest some healthier alternatives. Give two points for each heading.",
+    practiceFocus: "Nutritional value",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "white bread - is low in fibre; high carbohydrate; high GI; cookie is high in sugar, carbohydrates and fat; chipsticks are high in fat and salt; the drink is a canned drink high in sugar, artificial sweeteners; etc.", marks: 8, permittedMarks: [0,4,8], parts: [{"id":"part-1","verbatim":"Point 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Point 2","marks":4,"permittedMarks":[0,4]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Child’s lunch box",
+          "pages": [
+                4
+          ],
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.28561,
+                            0.38361,
+                            0.73586,
+                            0.61045
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2016 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2016, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2016 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2016-cl-q2-b-2", topicId: "lca-childcare-community-care-0-0", conceptId: "lca-childcare-community-care-lunch-alternatives",
+    section: "Q2", questionRef: "2016 CL Q2(b) — Healthier alternatives",
+    questionText: "Shown below is a child’s lunch box. Discuss the nutritional value of the food in the lunch box and suggest some healthier alternatives. Give two points for each heading.",
+    practiceFocus: "Healthier alternatives",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "brown bread sandwich; fresh fruit; dried fruit; raw vegetables e.g. carrot sticks; bottle of water; rice cakes; unsalted/unsweetened popcorn; cheese sticks; etc.", marks: 8, permittedMarks: [0,4,8], parts: [{"id":"part-1","verbatim":"Alternative 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Alternative 2","marks":4,"permittedMarks":[0,4]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Child’s lunch box",
+          "pages": [
+                4
+          ],
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.28561,
+                            0.38361,
+                            0.73586,
+                            0.61045
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2016 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2016, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2016 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2016-cl-q2-c", topicId: "lca-childcare-community-care-0-0", conceptId: "lca-childcare-community-care-first-tooth",
+    section: "Q2", questionRef: "2016 CL Q2(c) — First tooth",
+    questionText: "(i) State the age when a baby’s first tooth generally appears.",
+    practiceFocus: "First tooth",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "4-7 months", marks: 4, permittedMarks: [0,4] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2016, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2016 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2016-cl-q2-c-2", topicId: "lca-childcare-community-care-0-0", conceptId: "lca-childcare-community-care-cleaning-teeth",
+    section: "Q2", questionRef: "2016 CL Q2(c) — Cleaning teeth",
+    questionText: "(ii) When should a parent / carer start to clean a baby’s teeth?",
+    practiceFocus: "Cleaning teeth",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "when a parent/carer sees the first tooth emerging; etc.", marks: 4, permittedMarks: [0,4] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2016, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2016 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2016-cl-q2-c-3", topicId: "lca-childcare-community-care-0-0", conceptId: "lca-childcare-community-care-dentist",
+    section: "Q2", questionRef: "2016 CL Q2(c) — First visit",
+    questionText: "(iii) When should a child be taken on his / her first visit to a dentist?",
+    practiceFocus: "First visit",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "between 6 & 12 months; within six months of first tooth emerging; if parents are visiting the dentist earlier, child can go with them; etc.", marks: 4, permittedMarks: [0,4] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2016, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2016 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2016-cl-q2-d", topicId: "lca-childcare-community-care-0-0", conceptId: "lca-childcare-community-care-toothbrush",
+    section: "Q2", questionRef: "2016 CL Q2(d)",
+    questionText: "Identify four factors that a parent / carer might consider when purchasing a toothbrush for a child.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Buy a brush that states that it is suitable for a child; the size of the toothbrush head so that it is suitable for the size of the child’s mouth; the type of bristles e.g. soft, medium or hard - soft is suitable for young children; an electric brush if the child is old enough; colour and design e.g. novelty factor to encourage child to use it; reliable brand; cost; if the child is old enough involve them in the selection and purchase; etc.", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Factor 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Factor 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Factor 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Factor 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2016, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2016 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2016-cl-q2-e", topicId: "lca-childcare-community-care-0-0", conceptId: "lca-childcare-community-care-fluoride",
+    section: "Q2", questionRef: "2016 CL Q2(e)",
+    questionText: "Give two points on the use of fluoride in dental health.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "fluoride is used in the prevention and management of tooth decay; fluoride is added to drinking water; prevents mineral loss and replaces lost minerals; reduces the ability of bacteria to make acid; most toothpastes contain fluoride - the amount can be found on the packaging; fluoridated toothpaste should not be given to children under 2 years; etc.", marks: 8, permittedMarks: [0,4,8], parts: [{"id":"part-1","verbatim":"Point 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Point 2","marks":4,"permittedMarks":[0,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2016, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2016 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2016-cl-q3-a", topicId: "lca-childcare-community-care-1-0", conceptId: "lca-childcare-community-care-communication",
+    section: "Q3", questionRef: "2016 CL Q3(a)",
+    questionText: "Give four examples of different ways that a young baby communicates.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "smiling; kicking; eye contact; cooing; waving; crying; frowning; gurgling; etc.", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Example 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Example 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Example 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Example 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2016, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2016 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2016-cl-q3-b", topicId: "lca-childcare-community-care-1-0", conceptId: "lca-childcare-community-care-communication-value",
+    section: "Q3", questionRef: "2016 CL Q3(b)",
+    questionText: "State four reasons why it is important for a parent / carer to communicate with a baby / toddler.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "to develop a secure attachment/relationship; voice can convey safety and security even if words are not understood; to learn that language has meaning; to develop attention/listening skills; to increase the baby/toddlers vocabulary; it is fun, enjoyable and playful for everyone; etc.", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Reason 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Reason 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Reason 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Reason 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2016, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2016 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2016-cl-q3-c", topicId: "lca-childcare-community-care-1-0", conceptId: "lca-childcare-community-care-language-delay",
+    section: "Q3", questionRef: "2016 CL Q3(c)",
+    questionText: "Identify three signs / symptoms of possible language delay.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "not meeting language development milestones; lagging behind other children of similar age; not using gestures such as waving, shaking of head, pointing, etc.; difficulty putting words together; limited vocabulary for age; inability to follow directions; unclear speech; etc.", marks: 12, permittedMarks: [0,4,8,12], parts: [{"id":"part-1","verbatim":"Sign 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Sign 2","marks":4,"permittedMarks":[0,4]},{"id":"part-3","verbatim":"Sign 3","marks":4,"permittedMarks":[0,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2016, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2016 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2016-cl-q3-d", topicId: "lca-childcare-community-care-1-0", conceptId: "lca-childcare-community-care-language-play",
+    section: "Q3", questionRef: "2016 CL Q3(d)",
+    questionText: "Name two different activities, games or toys that can help pre-school children develop their language / communication skills. Explain how each activity, game or toy supports the development of language / communication skills.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "part-1", kind: "criterion", verbatim: "e.g. puppets; etc.", marks: 2, permittedMarks: [0,2] },
+    { id: "part-2", kind: "criterion", verbatim: "children can practice using language and actions to make up stories or act out stories; etc.", marks: 4, permittedMarks: [0,4] },
+    { id: "part-3", kind: "criterion", verbatim: "e.g. books", marks: 2, permittedMarks: [0,2] },
+    { id: "part-4", kind: "criterion", verbatim: "children listen to stories being read, look at pictures for understanding, can join in with the repetitive parts; etc.", marks: 4, permittedMarks: [0,4] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2016, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2016 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2016-cl-q3-e", topicId: "lca-childcare-community-care-1-0", conceptId: "lca-childcare-community-care-packaging",
+    section: "Q3", questionRef: "2016 CL Q3(e)",
+    questionText: "Discuss the information that you would expect to find on the packaging of toys and games. Give four points.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "name of game/toy; trade mark; country/address of manufacturer; picture of game/toy; age suitability; materials e.g. non-toxic; advice on safety e.g. information about small parts; the CE label; instructions for use; washing/cleaning instructions; etc.", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Point 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Point 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Point 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Point 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2016, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2016 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2016-cl-q4-a", topicId: "lca-childcare-community-care-1-0", conceptId: "lca-childcare-community-care-dress-up",
+    section: "Q4", questionRef: "2016 CL Q4(a)",
+    questionText: "State four reasons why children enjoy play that involves dressing-up.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "it is great fun pretending to be someone else; children love choosing outfits, accessories, etc.; children like copying their favourite characters; children enjoy playing in groups and having a role; the play is very spontaneous; there are no rules like in many games; children can practice life skills e.g. dressing undressing, making pretend meals; etc.", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Reason 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Reason 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Reason 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Reason 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Dressing up",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.21605,
+                            0.06342,
+                            0.81146,
+                            0.24798
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2016 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2016, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2016 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2016-cl-q4-b", topicId: "lca-childcare-community-care-1-0", conceptId: "lca-childcare-community-care-buying-costumes",
+    section: "Q4", questionRef: "2016 CL Q4(b) — Buying dressing-up clothes for children",
+    questionText: "Identify the safety factors that parents / carers should consider in relation to dressing-up clothes for children. Give two factors for each heading below.",
+    practiceFocus: "Buying dressing-up clothes for children",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "check the labels on the garments for fire safety information/flammability; check if garment carries CE marking; check for possible choking hazards e.g. dangling strings; check for possible sharp objects on the clothes that could cause scratches/cuts; etc.", marks: 8, permittedMarks: [0,4,8], parts: [{"id":"part-1","verbatim":"Factor 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Factor 2","marks":4,"permittedMarks":[0,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2016, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2016 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2016-cl-q4-b-2", topicId: "lca-childcare-community-care-1-0", conceptId: "lca-childcare-community-care-wearing-costumes",
+    section: "Q4", questionRef: "2016 CL Q4(b) — Wearing dressing-up clothes",
+    questionText: "Identify the safety factors that parents / carers should consider in relation to dressing-up clothes for children. Give two factors for each heading below.",
+    practiceFocus: "Wearing dressing-up clothes",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "keep away from naked flame e.g. candles and lanterns; avoid wearing clothes that are too long and that might cause trips; repair clothes when needed so that they do not present any danger/risk; do not wear clothes where the source is unknown and labels are missing; etc.", marks: 8, permittedMarks: [0,4,8], parts: [{"id":"part-1","verbatim":"Factor 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Factor 2","marks":4,"permittedMarks":[0,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2016, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2016 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2016-cl-q4-c", topicId: "lca-childcare-community-care-1-0", conceptId: "lca-childcare-community-care-themes",
+    section: "Q4", questionRef: "2016 CL Q4(c)",
+    questionText: "Give six examples of dressing-up themes that are popular with young children.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "doctor; nurse; policeman; pirate; superhero; princess; cowboy; animal; insect; fairy/angel; fireman; Disney/film characters; etc.", marks: 12, permittedMarks: [0,2,4,6,8,10,12], parts: [{"id":"part-1","verbatim":"Example 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Example 2","marks":2,"permittedMarks":[0,2]},{"id":"part-3","verbatim":"Example 3","marks":2,"permittedMarks":[0,2]},{"id":"part-4","verbatim":"Example 4","marks":2,"permittedMarks":[0,2]},{"id":"part-5","verbatim":"Example 5","marks":2,"permittedMarks":[0,2]},{"id":"part-6","verbatim":"Example 6","marks":2,"permittedMarks":[0,2]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2016, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2016 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2016-cl-q4-d", topicId: "lca-childcare-community-care-1-0", conceptId: "lca-childcare-community-care-dressing-physical-development",
+    section: "Q4", questionRef: "2016 CL Q4(d) — Physical development",
+    questionText: "How can dressing-up play support a child’s development in each area listed below? Give one different example for each.",
+    practiceFocus: "Physical development",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "developing small physical skills - when putting clothes on/off; closing e.g. managing buttons and zips; etc.", marks: 4, permittedMarks: [0,4] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2016, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2016 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2016-cl-q4-d-2", topicId: "lca-childcare-community-care-1-0", conceptId: "lca-childcare-community-care-dressing-intellectual-development",
+    section: "Q4", questionRef: "2016 CL Q4(d) — Intellectual development",
+    questionText: "How can dressing-up play support a child’s development in each area listed below? Give one different example for each.",
+    practiceFocus: "Intellectual development",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "imagining they have become someone else and acting out what they think that person would say/do; etc.", marks: 4, permittedMarks: [0,4] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2016, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2016 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2016-cl-q4-d-3", topicId: "lca-childcare-community-care-1-0", conceptId: "lca-childcare-community-care-dressing-language-development",
+    section: "Q4", questionRef: "2016 CL Q4(d) — Language development",
+    questionText: "How can dressing-up play support a child’s development in each area listed below? Give one different example for each.",
+    practiceFocus: "Language development",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Learning; using new words; etc.", marks: 4, permittedMarks: [0,4] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2016, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2016 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2016-cl-q4-d-4", topicId: "lca-childcare-community-care-1-0", conceptId: "lca-childcare-community-care-dressing-emotional-development",
+    section: "Q4", questionRef: "2016 CL Q4(d) — Emotional development",
+    questionText: "How can dressing-up play support a child’s development in each area listed below? Give one different example for each.",
+    practiceFocus: "Emotional development",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "acting out feelings they may not be able to talk about; acting out experiences that they feel safe to do when they are someone else; etc.", marks: 4, permittedMarks: [0,4] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2016, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2016 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2016-cl-q4-d-5", topicId: "lca-childcare-community-care-1-0", conceptId: "lca-childcare-community-care-dressing-social-development",
+    section: "Q4", questionRef: "2016 CL Q4(d) — Social development",
+    questionText: "How can dressing-up play support a child’s development in each area listed below? Give one different example for each.",
+    practiceFocus: "Social development",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "practicing how to behave in different/new situations with others; etc.", marks: 4, permittedMarks: [0,4] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2016, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2016 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2016-cl-q5-a", topicId: "lca-childcare-community-care-2-0", conceptId: "lca-childcare-community-care-babysitting-skills",
+    section: "Q5", questionRef: "2016 CL Q5(a)",
+    questionText: "Identify four skills required to be an effective babysitter.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "nappy changing; storytelling/reading; listening; bottle feeding; preparing snacks/meals; entertaining children; managing behaviour; planning/organising children; dressing children; first-aid; good communication; good time keeping; etc.", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Skill 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Skill 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Skill 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Skill 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2016, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2016 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2016-cl-q5-b", topicId: "lca-childcare-community-care-2-0", conceptId: "lca-childcare-community-care-learning-skills",
+    section: "Q5", questionRef: "2016 CL Q5(b)",
+    questionText: "Suggest four ways that babysitting skills can be developed.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "observing: - another babysitter or parents; practice by doing; reading books; watching videos; planning ahead; going on a course; look for advice; etc.", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Way 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Way 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Way 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Way 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2016, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2016 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2016-cl-q5-c", topicId: "lca-childcare-community-care-2-0", conceptId: "lca-childcare-community-care-sitter-information",
+    section: "Q5", questionRef: "2016 CL Q5(c)",
+    questionText: "List four essential items of information that a babysitter should have before the babysitting session begins.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "parents telephone number; children’s medical information and details; doctor’s, ambulance, police phone numbers; escape route in case of fire; children’s likes/dislikes; what the children can/can’t eat/drink; allergies; bedtime routine; favourite toy; time parents are expected home; how the babysitter will get home; etc.", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Item 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Item 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Item 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Item 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2016, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2016 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2016-cl-q5-d", topicId: "lca-childcare-community-care-2-0", conceptId: "lca-childcare-community-care-challenges",
+    section: "Q5", questionRef: "2016 CL Q5(d)",
+    questionText: "Identify four aspects (parts) of the babysitting job that can be challenging.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "a crying child; temper tantrums; children making strange; child not eating / taking bottle; children who will not go to bed / sleep; difficult children; sick child; parents that don’t come home on time; arrangements for getting home late at night; etc.", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Aspect 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Aspect 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Aspect 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Aspect 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2016, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2016 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2016-cl-q5-e", topicId: "lca-childcare-community-care-2-0", conceptId: "lca-childcare-community-care-sitter-safety",
+    section: "Q5", questionRef: "2016 CL Q5(e)",
+    questionText: "State four safety factors that a babysitter must be aware of during a babysitting session.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "potential safety hazards in the house for the children and what to watch out for; the importance of giving the children your full attention; awareness of checking on baby at regular intervals; the babysitters responsibilities; what to do if the phone rings; what to do if someone comes to the door; security systems in the house e.g. house alarm - code, fire alarm, etc. locked doors /windows; how and when to call the emergency services; etc.", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Factor 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Factor 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Factor 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Factor 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2016, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2016 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2016-cl-q6-a", topicId: "lca-childcare-community-care-2-0", conceptId: "lca-childcare-community-care-pregnancy-signs",
+    section: "Q6", questionRef: "2016 CL Q6(a)",
+    questionText: "Identify four signs / symptoms of pregnancy.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "missed period; tender/swollen breasts; nausea; vomiting; mood swings; fatigue; increased urination; dizziness; food aversions; food cravings; constipation; etc.", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Sign 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Sign 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Sign 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Sign 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2016, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2016 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2016-cl-q6-b", topicId: "lca-childcare-community-care-2-0", conceptId: "lca-childcare-community-care-antenatal-care",
+    section: "Q6", questionRef: "2016 CL Q6(b) — Definition",
+    questionText: "What is antenatal care?",
+    practiceFocus: "Definition",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "care and support received from health professionals during pregnancy; etc.", marks: 4, permittedMarks: [0,4] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2016, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2016 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2016-cl-q6-b-2", topicId: "lca-childcare-community-care-2-0", conceptId: "lca-childcare-community-care-antenatal-reasons",
+    section: "Q6", questionRef: "2016 CL Q6(b) — Reasons",
+    questionText: "Give two reasons why antenatal care is important.",
+    practiceFocus: "Reasons",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "to ensure a normal pregnancy; to deliver a healthy baby; to promote good habits; to address anxieties/answer questions; etc.", marks: 8, permittedMarks: [0,4,8], parts: [{"id":"part-1","verbatim":"Point 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Point 2","marks":4,"permittedMarks":[0,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2016, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2016 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2016-cl-q6-c", topicId: "lca-childcare-community-care-2-0", conceptId: "lca-childcare-community-care-ultrasound",
+    section: "Q6", questionRef: "2016 CL Q6(c)",
+    questionText: "Name the procedure that is being carried out in the photograph below and identify two items of information that the procedure can provide.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "name", kind: "criterion", verbatim: "Ultrasound/Scan", marks: 4, permittedMarks: [0,4] },
+    { id: "details", kind: "criterion", verbatim: "baby’s general wellbeing; expected due date; the number of foetuses; sex of baby; measurement/size of the foetus; confirmation of foetal heartbeat; position of baby; etc.", marks: 8, permittedMarks: [0,4,8], parts: [{"id":"part-1","verbatim":"Information the procedure can provide 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Information the procedure can provide 2","marks":4,"permittedMarks":[0,4]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Medical procedure",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.31417,
+                            0.59798,
+                            0.70394,
+                            0.77292
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2016 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "diagram",
+    year: 2016, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2016 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2016-cl-q6-d", topicId: "lca-childcare-community-care-2-0", conceptId: "lca-childcare-community-care-diagram",
+    section: "Q6", questionRef: "2016 CL Q6(d)",
+    questionText: "Label the four parts of the diagram A, B, C and D below.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "label-a", kind: "point", verbatim: "A Placenta", marks: 3 },
+    { id: "label-b", kind: "point", verbatim: "B Umbilical cord", marks: 3 },
+    { id: "label-c", kind: "point", verbatim: "C Foetus", marks: 3 },
+    { id: "label-d", kind: "point", verbatim: "D Uterus / Womb", marks: 3 },
+    ],
+    figure: {
+          "candId": "lca-childcare-community-care-2016-cl-q6-d-p13",
+          "src": "/exam-figures/lca-childcare-community-care/lca-childcare-community-care-2016-cl-q6-d-p13.png",
+          "srcHash": "9415436900d13656b80f8ab4154eaa9b",
+          "alt": "Cross section with four lines to label, A to D.",
+          "attribution": "State Examinations Commission, Leaving Certificate Applied 2016, Childcare/Community Care, question paper, page 13.",
+          "lettersVisible": [
+                "A",
+                "B",
+                "C",
+                "D"
+          ]
+    },
+    labelKey: [{"letter":"A","meaning":"Placenta","askedInThisQuestion":true},{"letter":"B","meaning":"Umbilical cord","askedInThisQuestion":true},{"letter":"C","meaning":"Foetus","askedInThisQuestion":true},{"letter":"D","meaning":"Uterus / Womb","askedInThisQuestion":true}],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2016, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2016 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2016-cl-q6-e", topicId: "lca-childcare-community-care-2-0", conceptId: "lca-childcare-community-care-folic-before",
+    section: "Q6", questionRef: "2016 CL Q6(e) — Before pregnancy",
+    stem: "The poster below is part of an advertising campaign about the importance of folic acid. Is it recommended that folic acid be taken before pregnancy and during pregnancy.",
+    questionText: "For how many months is it recommended that folic acid be taken: Before pregnancy?",
+    practiceFocus: "Before pregnancy",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "at least 3 months before getting pregnant", marks: 4, permittedMarks: [0,4] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Folic acid campaign",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.20161,
+                            0.47981,
+                            0.56618,
+                            0.90499
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2016 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2016, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2016 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2016-cl-q6-e-2", topicId: "lca-childcare-community-care-2-0", conceptId: "lca-childcare-community-care-folic-during",
+    section: "Q6", questionRef: "2016 CL Q6(e) — During pregnancy",
+    stem: "The poster below is part of an advertising campaign about the importance of folic acid. Is it recommended that folic acid be taken before pregnancy and during pregnancy.",
+    questionText: "For how many months is it recommended that folic acid be taken: During pregnancy?",
+    practiceFocus: "During pregnancy",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "up to 3 months into pregnancy", marks: 4, permittedMarks: [0,4] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Folic acid campaign",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.20161,
+                            0.47981,
+                            0.56618,
+                            0.90499
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2016 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2016, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2016 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2016-cl-q6-e-3", topicId: "lca-childcare-community-care-2-0", conceptId: "lca-childcare-community-care-folic-importance",
+    section: "Q6", questionRef: "2016 CL Q6(e) — Importance",
+    stem: "The poster below is part of an advertising campaign about the importance of folic acid. Is it recommended that folic acid be taken before pregnancy and during pregnancy.",
+    questionText: "Why is folic acid important?",
+    practiceFocus: "Importance",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Baby’s health: prevents birth defects/ special needs; etc.\n\nMother’s health: prevents stroke; heart attack; cancer; lack of folic acid can lead to anaemia; etc.", marks: 4, permittedMarks: [0,4] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Folic acid campaign",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.20161,
+                            0.47981,
+                            0.56618,
+                            0.90499
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2016 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2016, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2016 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2016-cl-q7-a", topicId: "lca-childcare-community-care-3-0", conceptId: "lca-childcare-community-care-library",
+    section: "Q7", questionRef: "2016 CL Q7(a)",
+    questionText: "Outline four ways a public library can be a resource for people with special needs.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "important meeting place for people in the community; helps people to integrate; offers on line services making libraries more accessible; many libraries are wheelchair accessible; some resources are available in different media so that they are accessible to people with different needs e.g. books on tape; stocks a wide range of books etc. to meet different interests and needs; Libraries provide other services e.g. access to computers, social activities; etc.", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Way 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Way 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Way 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Way 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Library",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.26007,
+                            0.18634,
+                            0.79769,
+                            0.41295
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2016 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2016, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2016 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2016-cl-q7-b", topicId: "lca-childcare-community-care-3-0", conceptId: "lca-childcare-community-care-access-concerns",
+    section: "Q7", questionRef: "2016 CL Q7(b)",
+    questionText: "Outline three anxieties that a library staff member might experience when interacting with a person who has special needs.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "they might not understand what the person is saying; saying the wrong thing/using the wrong language/terms; not sure how to behave; feeling awkward; etc.", marks: 12, permittedMarks: [0,4,8,12], parts: [{"id":"part-1","verbatim":"Anxiety 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Anxiety 2","marks":4,"permittedMarks":[0,4]},{"id":"part-3","verbatim":"Anxiety 3","marks":4,"permittedMarks":[0,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2016, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2016 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2016-cl-q7-c", topicId: "lca-childcare-community-care-3-0", conceptId: "lca-childcare-community-care-library-building",
+    section: "Q7", questionRef: "2016 CL Q7(c) — The library building",
+    questionText: "How can the public library meet the needs of people with special needs? Make three suggestions under each heading below.",
+    practiceFocus: "The library building",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "automatic entrance doors; wide entrances; ramp up to entrance; disability parking close by; well-lit areas; toilets for disabled; induction loop system; elevators to avoid stairs; clear and easy to read signage; etc.", marks: 12, permittedMarks: [0,4,8,12], parts: [{"id":"part-1","verbatim":"Suggestion 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Suggestion 2","marks":4,"permittedMarks":[0,4]},{"id":"part-3","verbatim":"Suggestion 3","marks":4,"permittedMarks":[0,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2016, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2016 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2016-cl-q7-c-2", topicId: "lca-childcare-community-care-3-0", conceptId: "lca-childcare-community-care-library-equipment",
+    section: "Q7", questionRef: "2016 CL Q7(c) — Library equipment and furniture",
+    questionText: "How can the public library meet the needs of people with special needs? Make three suggestions under each heading below.",
+    practiceFocus: "Library equipment and furniture",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "furniture at different heights to accommodate wheelchairs; shelves reachable; chairs with armrests for support; unobstructed aisles; assistive technology; etc.", marks: 12, permittedMarks: [0,4,8,12], parts: [{"id":"part-1","verbatim":"Suggestion 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Suggestion 2","marks":4,"permittedMarks":[0,4]},{"id":"part-3","verbatim":"Suggestion 3","marks":4,"permittedMarks":[0,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2016, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2016 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2016-cl-q7-c-3", topicId: "lca-childcare-community-care-3-0", conceptId: "lca-childcare-community-care-library-books",
+    section: "Q7", questionRef: "2016 CL Q7(c) — Library books",
+    questionText: "How can the public library meet the needs of people with special needs? Make three suggestions under each heading below.",
+    practiceFocus: "Library books",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "books that come in different media e.g. on tape/talking books, braille, tactile books, etc. books that are easier to read e.g. larger font, different fonts, easy language; eBooks available online; visual formats; etc.", marks: 12, permittedMarks: [0,4,8,12], parts: [{"id":"part-1","verbatim":"Suggestion 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Suggestion 2","marks":4,"permittedMarks":[0,4]},{"id":"part-3","verbatim":"Suggestion 3","marks":4,"permittedMarks":[0,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2016, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2016 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2016-cl-q8-a", topicId: "lca-childcare-community-care-3-0", conceptId: "lca-childcare-community-care-hearing-causes",
+    section: "Q8", questionRef: "2016 CL Q8(a)",
+    questionText: "State four causes of deafness or hearing problems in children.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "inflammation of the middle ear; ear infections; influenza; measles; German measles; meningitis; noise exposure; chicken pox; mumps; head injury; damage to ear drum i.e. using cotton buds; blocked ears; wax in ear; water in ear; air pressure when flying; congenital e.g. hereditary; prematurity; toxaemia/high blood pressure during pregnancy; etc.", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Cause 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Cause 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Cause 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Cause 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2016, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2016 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2016-cl-q8-b", topicId: "lca-childcare-community-care-3-0", conceptId: "lca-childcare-community-care-academic-effects",
+    section: "Q8", questionRef: "2016 CL Q8(b) — Academically",
+    questionText: "Identify how children with deafness or hearing problems might be affected in school. Give two points under each heading below.",
+    practiceFocus: "Academically",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "misunderstanding instructions/directions; inappropriate responses to questions; inattentive; not able to follow the teacher; day dreaming during class; getting poor grades; falling behind peers; speech problems; etc.", marks: 6, permittedMarks: [0,3,6], parts: [{"id":"part-1","verbatim":"Point 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Point 2","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2016, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2016 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2016-cl-q8-b-2", topicId: "lca-childcare-community-care-3-0", conceptId: "lca-childcare-community-care-social-effects",
+    section: "Q8", questionRef: "2016 CL Q8(b) — Socially",
+    questionText: "Identify how children with deafness or hearing problems might be affected in school. Give two points under each heading below.",
+    practiceFocus: "Socially",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "isolation; behavioural problems; withdrawn; lonely; difficulty interacting/communicating with peers; etc.", marks: 6, permittedMarks: [0,3,6], parts: [{"id":"part-1","verbatim":"Point 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Point 2","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2016, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2016 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2016-cl-q8-b-3", topicId: "lca-childcare-community-care-3-0", conceptId: "lca-childcare-community-care-emotional-effects",
+    section: "Q8", questionRef: "2016 CL Q8(b) — Emotionally",
+    questionText: "Identify how children with deafness or hearing problems might be affected in school. Give two points under each heading below.",
+    practiceFocus: "Emotionally",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "irritability; anger; stress; depression; frustration; confusion; low self-esteem; etc.", marks: 6, permittedMarks: [0,3,6], parts: [{"id":"part-1","verbatim":"Point 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Point 2","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2016, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2016 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2016-cl-q8-c", topicId: "lca-childcare-community-care-3-0", conceptId: "lca-childcare-community-care-school-support",
+    section: "Q8", questionRef: "2016 CL Q8(c)",
+    questionText: "Suggest three ways a school might support a child with deafness or hearing problems.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "create opportunities for deaf children to mix with peers; speak clearly and at a reasonable pace; consider an amplification system; provide SNA; invite students to sit near/facing teacher so that they can lip read; ensure lighting is good so faces can be seen; reduce background noise; Teacher should not speak with their back to the class e.g. when writing on blackboard; etc.", marks: 12, permittedMarks: [0,4,8,12], parts: [{"id":"part-1","verbatim":"Way 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Way 2","marks":4,"permittedMarks":[0,4]},{"id":"part-3","verbatim":"Way 3","marks":4,"permittedMarks":[0,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2016, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2016 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2016-cl-q8-d", topicId: "lca-childcare-community-care-3-0", conceptId: "lca-childcare-community-care-hearing-aid",
+    section: "Q8", questionRef: "2016 CL Q8(d) — Advantages",
+    questionText: "State two advantages and two disadvantages of a child wearing a hearing-aid.",
+    practiceFocus: "Advantages",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Availability - children like the variety of styles, shapes and colours; many are very discrete and barely visible; improves quality of life; easier to follow conversations; social interaction; do not have to struggle to hear; etc.", marks: 6, permittedMarks: [0,3,6], parts: [{"id":"part-1","verbatim":"Advantage 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Advantage 2","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2016, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2016 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2016-cl-q8-d-2", topicId: "lca-childcare-community-care-3-0", conceptId: "lca-childcare-community-care-hearing-aid-disadvantages",
+    section: "Q8", questionRef: "2016 CL Q8(d) — Disadvantages",
+    questionText: "State two advantages and two disadvantages of a child wearing a hearing-aid.",
+    practiceFocus: "Disadvantages",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "high price; conscious about wearing; can break; bullying; regulating volume; potential discomfort; maintenance issues; etc.", marks: 6, permittedMarks: [0,3,6], parts: [{"id":"part-1","verbatim":"Disadvantage 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Disadvantage 2","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2016, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2016 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2016-cl-q8-e", topicId: "lca-childcare-community-care-3-0", conceptId: "lca-childcare-community-care-communication-method",
+    section: "Q8", questionRef: "2016 CL Q8(e)",
+    questionText: "Give two points on the communication being used in the photograph below. www-tc.pbs.org/parents/education/files",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "adult and child are using sign language; both are engaged in a conversation; they appear to be enjoying the conversation; they are paying close attention to each other; etc.", marks: 6, permittedMarks: [0,3,6], parts: [{"id":"part-1","verbatim":"Point 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Point 2","marks":3,"permittedMarks":[0,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Communication with a child",
+          "pages": [
+                17
+          ],
+          "regions": [
+                {
+                      "p": 17,
+                      "r": [
+                            0.29535,
+                            0.65059,
+                            0.69672,
+                            0.8209
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2016 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2016, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2016 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2016-cl-q9-a", topicId: "lca-childcare-community-care-4-0", conceptId: "lca-childcare-community-care-age-differences",
+    section: "Q9", questionRef: "2016 CL Q9(a)",
+    questionText: "Outline four differences between being old and being young.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "experience of life – older people are often more experienced/wise; physical appearance e.g. older peoples bodies change e.g. they get wrinkles; health – older people have reduced levels of immunity and generally experience more health issues; the brain tends to work faster in younger people with some older people experiencing memory challenges; older people have nothing to prove and don’t often worry about the opinions of others; etc.", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Difference 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Difference 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Difference 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Difference 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2016, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2016 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2016-cl-q9-b", topicId: "lca-childcare-community-care-4-0", conceptId: "lca-childcare-community-care-stereotypes",
+    section: "Q9", questionRef: "2016 CL Q9(b)",
+    questionText: "Give three examples of how older people can be stereotyped.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "grouchy and cantankerous; weak and helpless; cannot learn; are a burden; easily ripped off/taken advantage of; set in their ways/unable to change; in poor health; lonely and isolated; etc.", marks: 12, permittedMarks: [0,4,8,12], parts: [{"id":"part-1","verbatim":"Example 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Example 2","marks":4,"permittedMarks":[0,4]},{"id":"part-3","verbatim":"Example 3","marks":4,"permittedMarks":[0,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2016, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2016 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2016-cl-q9-c", topicId: "lca-childcare-community-care-4-0", conceptId: "lca-childcare-community-care-positives",
+    section: "Q9", questionRef: "2016 CL Q9(c)",
+    questionText: "Identify four positive aspects (features) of ageing.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "you stop caring what others think; time to do the things you want; mortgage generally paid; more/less money to spend; dressing for comfort rather than fashion; retirement; time for yourself; raised your children - time for grandchildren; you become emotionally stable; etc.", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Aspect 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Aspect 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Aspect 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Aspect 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2016, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2016 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2016-cl-q9-d", topicId: "lca-childcare-community-care-4-0", conceptId: "lca-childcare-community-care-shared-time",
+    section: "Q9", questionRef: "2016 CL Q9(d)",
+    questionText: "State four benefits of younger people and older people spending time together.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "can bring purpose and meaning to lives; challenges perceptions of each other – stereotypical assumptions; each can share skills, experiences, etc. with the other; people like to feel needed; pleasure in each other’s company; helps to make new friends; prevents isolation and loneliness; etc.", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Benefit 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Benefit 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Benefit 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Benefit 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Spending time together",
+          "pages": [
+                19
+          ],
+          "regions": [
+                {
+                      "p": 19,
+                      "r": [
+                            0.26898,
+                            0.07708,
+                            0.78374,
+                            0.29596
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2016 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2016, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2016 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2016-cl-q9-e", topicId: "lca-childcare-community-care-4-0", conceptId: "lca-childcare-community-care-shared-activities",
+    section: "Q9", questionRef: "2016 CL Q9(e)",
+    questionText: "Suggest four practical activities that younger people and older people could do together to get to know each other better.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "reading stories; baking; computer classes; playing cards; dancing; singing; musicals; drama; walking/hiking; gardening; learning a language; etc.", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Activity 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Activity 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Activity 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Activity 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2016, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2016 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2016-cl-q10-a", topicId: "lca-childcare-community-care-4-0", conceptId: "lca-childcare-community-care-older-activity-1",
+    section: "Q10", questionRef: "2016 CL Q10(a) — Photograph 1",
+    questionText: "State two ways that each activity in the photographs below can help to meet the needs of older people.",
+    practiceFocus: "Photograph 1",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "1. keeps the mind active- you have to be alert; you have to memorise rules, etc. competitive so motivates; 2. good fun meeting as a group; gives a purpose/focus to meeting; etc.", marks: 6, permittedMarks: [0,3,6], parts: [{"id":"part-1","verbatim":"Way 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Way 2","marks":3,"permittedMarks":[0,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Photograph 1",
+          "pages": [
+                20
+          ],
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0.21169,
+                            0.10808,
+                            0.53762,
+                            0.2399
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2016 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2016, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2016 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2016-cl-q10-a-2", topicId: "lca-childcare-community-care-4-0", conceptId: "lca-childcare-community-care-older-activity-2",
+    section: "Q10", questionRef: "2016 CL Q10(a) — Photograph 2",
+    questionText: "State two ways that each activity in the photographs below can help to meet the needs of older people.",
+    practiceFocus: "Photograph 2",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "1. helps to maintain muscle strength; keeps joints healthy; good for the heart; 2. helps to manage weight; improves the mood; etc.", marks: 6, permittedMarks: [0,3,6], parts: [{"id":"part-1","verbatim":"Way 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Way 2","marks":3,"permittedMarks":[0,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Photograph 2",
+          "pages": [
+                20
+          ],
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0.21337,
+                            0.31591,
+                            0.53762,
+                            0.44656
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2016 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2016, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2016 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2016-cl-q10-a-3", topicId: "lca-childcare-community-care-4-0", conceptId: "lca-childcare-community-care-older-activity-3",
+    section: "Q10", questionRef: "2016 CL Q10(a) — Photograph 3",
+    questionText: "State two ways that each activity in the photographs below can help to meet the needs of older people.",
+    practiceFocus: "Photograph 3",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "1. important to eat a balanced diet; you don’t always feel like cooking for yourself if you live alone; 2. good to get out of the house and meet people; etc.", marks: 6, permittedMarks: [0,3,6], parts: [{"id":"part-1","verbatim":"Way 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Way 2","marks":3,"permittedMarks":[0,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Photograph 3",
+          "pages": [
+                20
+          ],
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0.21169,
+                            0.51663,
+                            0.5393,
+                            0.66627
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2016 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2016, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2016 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2016-cl-q10-a-4", topicId: "lca-childcare-community-care-4-0", conceptId: "lca-childcare-community-care-older-activity-4",
+    section: "Q10", questionRef: "2016 CL Q10(a) — Photograph 4",
+    questionText: "State two ways that each activity in the photographs below can help to meet the needs of older people.",
+    practiceFocus: "Photograph 4",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "1. good to help to keep in touch with family and friends; important to chat especially when you can’t get out during bad weather, ill health; etc. 2. helps prevent loneliness/isolation; etc.", marks: 6, permittedMarks: [0,3,6], parts: [{"id":"part-1","verbatim":"Way 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Way 2","marks":3,"permittedMarks":[0,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Photograph 4",
+          "pages": [
+                20
+          ],
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0.21169,
+                            0.72684,
+                            0.5393,
+                            0.87886
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2016 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2016, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2016 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2016-cl-q10-b", topicId: "lca-childcare-community-care-4-0", conceptId: "lca-childcare-community-care-longevity",
+    section: "Q10", questionRef: "2016 CL Q10(b)",
+    questionText: "Outline three reasons why people are living longer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "improvements in health e.g. range of medications, medical interventions available; health screening and early diagnosis; cures being found for cancers; improved hygiene e.g. spread of illnesses and diseases; improved nutrition; people are more informed about how to prolong their lives; not smoking; etc.", marks: 12, permittedMarks: [0,4,8,12], parts: [{"id":"part-1","verbatim":"Reason 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Reason 2","marks":4,"permittedMarks":[0,4]},{"id":"part-3","verbatim":"Reason 3","marks":4,"permittedMarks":[0,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2016, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2016 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2016-cl-q10-c", topicId: "lca-childcare-community-care-4-0", conceptId: "lca-childcare-community-care-positive-ageing",
+    section: "Q10", questionRef: "2016 CL Q10(c)",
+    questionText: "Name one national organisation that promotes positive ageing. Describe two activities that the organisation engages in.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "name", kind: "criterion", verbatim: "e.g. Active Retirement Network; Age Action Ireland; etc.", marks: 4, permittedMarks: [0,4] },
+    { id: "details", kind: "criterion", verbatim: "provides local social activities - evenings out, holidays; activities - bowls, swimming, walking; exercise; single events; provides support and information; voice for older people; etc.", marks: 8, permittedMarks: [0,4,8], parts: [{"id":"part-1","verbatim":"Activities that the organisation engages in 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Activities that the organisation engages in 2","marks":4,"permittedMarks":[0,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2016, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2016 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2016-cl-q10-d", topicId: "lca-childcare-community-care-4-0", conceptId: "lca-childcare-community-care-voluntary-organisations",
+    section: "Q10", questionRef: "2016 CL Q10(d)",
+    questionText: "Give three reasons why the work of voluntary organisations is so important for older people.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "promotes the positive aspects of ageing; provides a social programme of local activities; fights against age discrimination; stereotyping; avoids social exclusion that can lead to loneliness and depression; etc.", marks: 12, permittedMarks: [0,4,8,12], parts: [{"id":"part-1","verbatim":"Reason 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Reason 2","marks":4,"permittedMarks":[0,4]},{"id":"part-3","verbatim":"Reason 3","marks":4,"permittedMarks":[0,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2015, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2015 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2015-cl-q1-a", topicId: "lca-childcare-community-care-0-0", conceptId: "lca-childcare-community-care-first-aid-kit",
+    section: "Q1", questionRef: "2015 CL Q1(a)",
+    questionText: "Name six items that should be in a first-aid kit.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Plasters\n*Scissors\n*Sterile gauze dressing\n*Examination gloves\n*Sterile eye pads\n*Crepe bandage\n*Safety pins\n*Burns dressing\n*Disinfectant wipes, etc", marks: 12, permittedMarks: [0,2,4,6,8,10,12], parts: [{"id":"part-1","verbatim":"Item 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Item 2","marks":2,"permittedMarks":[0,2]},{"id":"part-3","verbatim":"Item 3","marks":2,"permittedMarks":[0,2]},{"id":"part-4","verbatim":"Item 4","marks":2,"permittedMarks":[0,2]},{"id":"part-5","verbatim":"Item 5","marks":2,"permittedMarks":[0,2]},{"id":"part-6","verbatim":"Item 6","marks":2,"permittedMarks":[0,2]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2015, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2015 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2015-cl-q1-b", topicId: "lca-childcare-community-care-0-0", conceptId: "lca-childcare-community-care-storage",
+    section: "Q1", questionRef: "2015 CL Q1(b) — Storage place",
+    questionText: "Suggest a storage place for a first-aid kit in the home.",
+    practiceFocus: "Storage place",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Up high\n*In a locked cupboard", marks: 4, permittedMarks: [0,4] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2015, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2015 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2015-cl-q1-b-2", topicId: "lca-childcare-community-care-0-0", conceptId: "lca-childcare-community-care-storage-reasons",
+    section: "Q1", questionRef: "2015 CL Q1(b) — Reasons",
+    stem: "Suggest a storage place for a first-aid kit in the home.",
+    questionText: "Give two reasons for suggesting this storage place.",
+    practiceFocus: "Reasons",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*So that children can’t reach / get at the first-aid kit\n*To avoid children choking on small parts e.g. on safety pins\n*To avoid children getting cut from the scissors", marks: 8, permittedMarks: [0,4,8], parts: [{"id":"part-1","verbatim":"Reason 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Reason 2","marks":4,"permittedMarks":[0,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2015, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2015 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2015-cl-q1-c", topicId: "lca-childcare-community-care-0-0", conceptId: "lca-childcare-community-care-emergency-contacts",
+    section: "Q1", questionRef: "2015 CL Q1(c)",
+    questionText: "Identify four emergency services / contacts whose details should be easily available in the home in case of an emergency.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Ambulance services\n*GP\n*Samaritans\n*Fire Brigade\n*Family Members\n*Garda Síochána\n*Bord Gáis", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Service 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Service 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Service 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Service 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2015, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2015 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2015-cl-q1-d", topicId: "lca-childcare-community-care-0-0", conceptId: "lca-childcare-community-care-hazard-1",
+    section: "Q1", questionRef: "2015 CL Q1(d) — Photograph 1",
+    questionText: "The photographs below show three areas of the home that can be unsafe for a child. Identify a safety hazard and a risk for each area and describe how the area could be made safe.",
+    practiceFocus: "Photograph 1",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "part-1", kind: "criterion", verbatim: "*Open or Unlocked Window", marks: 2, permittedMarks: [0,2] },
+    { id: "part-2", kind: "criterion", verbatim: "*Child might climb up, open window, fall out and injure themselves", marks: 2, permittedMarks: [0,2] },
+    { id: "part-3", kind: "criterion", verbatim: "*Window could be kept locked.\n*Child lock fitted\n*Child supervised/not left alone\n*Furniture kept away from windows so that child couldn’t climb up to window", marks: 4, permittedMarks: [0,4] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Photograph 1",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.16465,
+                            0.1057,
+                            0.50402,
+                            0.25653
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2015 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2015, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2015 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2015-cl-q1-d-2", topicId: "lca-childcare-community-care-0-0", conceptId: "lca-childcare-community-care-hazard-2",
+    section: "Q1", questionRef: "2015 CL Q1(d) — Photograph 2",
+    questionText: "The photographs below show three areas of the home that can be unsafe for a child. Identify a safety hazard and a risk for each area and describe how the area could be made safe.",
+    practiceFocus: "Photograph 2",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "part-1", kind: "criterion", verbatim: "*Open stairs", marks: 2, permittedMarks: [0,2] },
+    { id: "part-2", kind: "criterion", verbatim: "*Falling down the stairs & injuring themselves", marks: 2, permittedMarks: [0,2] },
+    { id: "part-3", kind: "criterion", verbatim: "*Stair gate fitted at top and bottom of stairs", marks: 4, permittedMarks: [0,4] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Photograph 2",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.16465,
+                            0.37648,
+                            0.50402,
+                            0.53563
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2015 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2015, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2015 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2015-cl-q1-d-3", topicId: "lca-childcare-community-care-0-0", conceptId: "lca-childcare-community-care-hazard-3",
+    section: "Q1", questionRef: "2015 CL Q1(d) — Photograph 3",
+    questionText: "The photographs below show three areas of the home that can be unsafe for a child. Identify a safety hazard and a risk for each area and describe how the area could be made safe.",
+    practiceFocus: "Photograph 3",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "part-1", kind: "criterion", verbatim: "*Water in the toilet bowl\n*Chemicals in bowl", marks: 2, permittedMarks: [0,2] },
+    { id: "part-2", kind: "criterion", verbatim: "*Falling into toilet and drowning", marks: 2, permittedMarks: [0,2] },
+    { id: "part-3", kind: "criterion", verbatim: "*Keep bathroom door locked\n*Fit a childproof toilet lock to prevent lid from being lifted", marks: 4, permittedMarks: [0,4] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Photograph 3",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.16801,
+                            0.66508,
+                            0.50234,
+                            0.81235
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2015 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2015, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2015 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2015-cl-q2-a", topicId: "lca-childcare-community-care-0-0", conceptId: "lca-childcare-community-care-feeding-choice",
+    section: "Q2", questionRef: "2015 CL Q2(a)",
+    questionText: "What factors should be considered when deciding whether to breastfeed or to bottle-feed a baby? Give four factors.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Health benefits of breast feeding e.g. antibodies that protect baby from illness\n*Nutritional benefits of breast milk e.g. the most complete source of naturally balanced nutrition\n*Breast feeding mums can get sore nipples and leaky breasts\n*Breast milk is less expensive\n*Breast milk is easier to digest than formula milk\n*Easier for mums to return to work if bottle feeding\n*Breast feeding mums need to be available to feed their babies\n*Mum, dad or other family can feed the baby if bottle feeding\n*The food and medications a mother takes can enter the baby’s system through breast milk", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Factor 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Factor 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Factor 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Factor 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2015, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2015 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2015-cl-q2-b", topicId: "lca-childcare-community-care-0-0", conceptId: "lca-childcare-community-care-feeding-information",
+    section: "Q2", questionRef: "2015 CL Q2(b)",
+    questionText: "Suggest three sources of information on breastfeeding.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Books\n*Leaflets\n*The internet\n*Blogs\n*Breast feeding support groups\n*Family members and friends\n*GP\n*Health Nurse\n*Maternity Hospital", marks: 6, permittedMarks: [0,2,4,6], parts: [{"id":"part-1","verbatim":"Source 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Source 2","marks":2,"permittedMarks":[0,2]},{"id":"part-3","verbatim":"Source 3","marks":2,"permittedMarks":[0,2]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2015, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2015 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2015-cl-q2-c", topicId: "lca-childcare-community-care-0-0", conceptId: "lca-childcare-community-care-formula-packaging",
+    section: "Q2", questionRef: "2015 CL Q2(c)",
+    questionText: "Identify four items of information that a parent would expect to find on the packaging of infant formula.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Ingredients\n*Best before date\n*Age suitability\n*Weight of formula\n*Instructions on how to make up the formula\n*Safety and hygiene guidelines\n*Guidelines for storage", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Item 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Item 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Item 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Item 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2015, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2015 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2015-cl-q2-d", topicId: "lca-childcare-community-care-0-0", conceptId: "lca-childcare-community-care-feeding-item-1",
+    section: "Q2", questionRef: "2015 CL Q2(d) — Item 1",
+    questionText: "Shown below are three items that may be used as part of a feeding or bottle cleaning routine. State the name and purpose of each item.",
+    practiceFocus: "Item 1",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "name", kind: "criterion", verbatim: "* Bib", marks: 2, permittedMarks: [0,2] },
+    { id: "purpose", kind: "criterion", verbatim: "*To protect the baby’s clothes from becoming stained\n*To help to keep the baby’s chest area dry", marks: 4, permittedMarks: [0,4] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Item 1",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.22177,
+                            0.0772,
+                            0.42337,
+                            0.24109
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2015 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2015, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2015 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2015-cl-q2-d-2", topicId: "lca-childcare-community-care-0-0", conceptId: "lca-childcare-community-care-feeding-item-2",
+    section: "Q2", questionRef: "2015 CL Q2(d) — Item 2",
+    questionText: "Shown below are three items that may be used as part of a feeding or bottle cleaning routine. State the name and purpose of each item.",
+    practiceFocus: "Item 2",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "name", kind: "criterion", verbatim: "*Teat", marks: 2, permittedMarks: [0,2] },
+    { id: "purpose", kind: "criterion", verbatim: "*Helps baby to drink from a bottle.\n*Teat simulates the breast and baby can suck on it", marks: 4, permittedMarks: [0,4] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Item 2",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.21337,
+                            0.24584,
+                            0.43177,
+                            0.41449
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2015 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2015, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2015 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2015-cl-q2-d-3", topicId: "lca-childcare-community-care-0-0", conceptId: "lca-childcare-community-care-feeding-item-3",
+    section: "Q2", questionRef: "2015 CL Q2(d) — Item 3",
+    questionText: "Shown below are three items that may be used as part of a feeding or bottle cleaning routine. State the name and purpose of each item.",
+    practiceFocus: "Item 3",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "name", kind: "criterion", verbatim: "*Bottle brush", marks: 2, permittedMarks: [0,2] },
+    { id: "purpose", kind: "criterion", verbatim: "*Helps to remove milk product from the inside of the bottle", marks: 4, permittedMarks: [0,4] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Item 3",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.20161,
+                            0.41924,
+                            0.44185,
+                            0.5677
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2015 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2015, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2015 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2015-cl-q2-e", topicId: "lca-childcare-community-care-0-0", conceptId: "lca-childcare-community-care-steriliser",
+    section: "Q2", questionRef: "2015 CL Q2(e)",
+    questionText: "Discuss the benefits of using a steam steriliser. Give three points.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Easy to use\n*No chemicals required so avoids the purchase of sterilising fluid or tablets\n*Quick to sterilise e.g. in as little as 4 minutes\n*Not restricted to bottles only\n*Items can remain sterile for up to 24 hours if lid is kept closed", marks: 12, permittedMarks: [0,4,8,12], parts: [{"id":"part-1","verbatim":"Benefit 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Benefit 2","marks":4,"permittedMarks":[0,4]},{"id":"part-3","verbatim":"Benefit 3","marks":4,"permittedMarks":[0,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2015, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2015 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2015-cl-q3-a", topicId: "lca-childcare-community-care-1-0", conceptId: "lca-childcare-community-care-activity-planning",
+    section: "Q3", questionRef: "2015 CL Q3(a)",
+    questionText: "Outline four factors that should be considered when planning an activity for a child.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Stage of development of child\n*Age of child\n*How the activity will nurture the child’s development\n*Time of year / weather conditions if an outdoor activity\n*Childs interests\n*The type of activity e.g. creative, physical etc.\n*Where the activity will take place\n*Any costs involved", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Factor 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Factor 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Factor 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Factor 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2015, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2015 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2015-cl-q3-b", topicId: "lca-childcare-community-care-1-0", conceptId: "lca-childcare-community-care-painting-benefits",
+    section: "Q3", questionRef: "2015 CL Q3(b)",
+    questionText: "State four benefits of painting activities for children.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Allows a child to express themselves\n*It’s a form of communication\n*It stimulates language\n*Develops hand eye co-ordination\n*Develops fine motor skills\n*Develops imagination\n*Good for concentration\n*It helps to release stress\n*Its enjoyable / fun\n*Develops creativity", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Benefit 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Benefit 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Benefit 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Benefit 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Child painting",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.30409,
+                            0.51188,
+                            0.75098,
+                            0.69477
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2015 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2015, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2015 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2015-cl-q3-c", topicId: "lca-childcare-community-care-1-0", conceptId: "lca-childcare-community-care-painting-activity",
+    section: "Q3", questionRef: "2015 CL Q3(c) — Type of painting activity",
+    questionText: "Shown in the picture below is an example of a painting produced during a painting activity with a pre-school child. Name the type of painting activity, list the materials needed and describe how the activity is carried out.",
+    practiceFocus: "Type of painting activity",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Printing", marks: 3, permittedMarks: [0,3] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Painting activity",
+          "pages": [
+                7
+          ],
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.31417,
+                            0.11758,
+                            0.80474,
+                            0.32185
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2015 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2015, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2015 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2015-cl-q3-c-2", topicId: "lca-childcare-community-care-1-0", conceptId: "lca-childcare-community-care-painting-materials",
+    section: "Q3", questionRef: "2015 CL Q3(c) — List of materials needed",
+    questionText: "Shown in the picture below is an example of a painting produced during a painting activity with a pre-school child. Name the type of painting activity, list the materials needed and describe how the activity is carried out.",
+    practiceFocus: "List of materials needed",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Paper\n*Paint\n*Items that can be used to print shapes e.g. a cut potato or cookie cutter", marks: 9, permittedMarks: [0,3,6,9], parts: [{"id":"part-1","verbatim":"Item 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Item 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Item 3","marks":3,"permittedMarks":[0,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Painting activity",
+          "pages": [
+                7
+          ],
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.31417,
+                            0.11758,
+                            0.80474,
+                            0.32185
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2015 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2015, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2015 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2015-cl-q3-c-3", topicId: "lca-childcare-community-care-1-0", conceptId: "lca-childcare-community-care-painting-method",
+    section: "Q3", questionRef: "2015 CL Q3(c) — Description of how the activity is carried out.",
+    questionText: "Shown in the picture below is an example of a painting produced during a painting activity with a pre-school child. Name the type of painting activity, list the materials needed and describe how the activity is carried out.",
+    practiceFocus: "Description of how the activity is carried out.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Lay a sheet of paper on a flat surface\n*Spread a layer of paint on a plate\n*Use a new plate for each colour\n*Dip one of the shapes into the paint\n*Press the shape onto the paper\n*Use a different shape for each colour or wash the shape in between colours\n*Continue until page is filled with printed shapes\n*Leave to dry\n*Clean up", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Point 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Point 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Point 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Point 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Painting activity",
+          "pages": [
+                7
+          ],
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.31417,
+                            0.11758,
+                            0.80474,
+                            0.32185
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2015 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2015, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2015 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2015-cl-q3-d", topicId: "lca-childcare-community-care-1-0", conceptId: "lca-childcare-community-care-other-painting",
+    section: "Q3", questionRef: "2015 CL Q3(d)",
+    stem: "Shown in the picture below is an example of a painting produced during a painting activity with a pre-school child.",
+    questionText: "Name four other painting activities that could be carried out with pre-school children.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Bubble painting\n*Blow painting\n*Finger painting\n*Hand printing\n*Marble painting\n*Painting with wheels\n*Splatter painting\n*Butterfly printing\n*String painting\n*Texture painting", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Activity 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Activity 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Activity 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Activity 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Painting activity",
+          "pages": [
+                7
+          ],
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.31417,
+                            0.11758,
+                            0.80474,
+                            0.32185
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2015 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2015, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2015 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2015-cl-q4-a", topicId: "lca-childcare-community-care-1-0", conceptId: "lca-childcare-community-care-bedtime-stories",
+    section: "Q4", questionRef: "2015 CL Q4(a)",
+    questionText: "State four reasons why children enjoy having stories read to them at bedtime.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*It can be fun / entertaining\n*Children enjoy choosing the story\n*Children enjoy having alone time with the person reading the story to them e.g. a parent or grandparent\n*It’s something they can do together\n*They sit close to each other\n*It’s cosy being in bed listening to a story\n*It helps the child to get to sleep to get to sleep\n*It’s part of a bedtime routine\n*It’s calming", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Reason 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Reason 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Reason 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Reason 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Reading together",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.26881,
+                            0.09501,
+                            0.77114,
+                            0.29572
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2015 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2015, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2015 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2015-cl-q4-b", topicId: "lca-childcare-community-care-1-0", conceptId: "lca-childcare-community-care-language",
+    section: "Q4", questionRef: "2015 CL Q4(b) — Language",
+    questionText: "Give two examples of how books can support a child’s development in each area listed below.",
+    practiceFocus: "Language",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Children are exposed to new words\n*Children learn the meaning of words\n* A child’s vocabulary is increased\n*Children hear words used in different contexts\n*Children hear words placed in different sentences.\n*Children can see and hear words\n*Children can repeat words / sentences when the get involved in a story\n*Children can practice using words", marks: 8, permittedMarks: [0,4,8], parts: [{"id":"part-1","verbatim":"Example 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Example 2","marks":4,"permittedMarks":[0,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2015, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2015 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2015-cl-q4-b-2", topicId: "lca-childcare-community-care-1-0", conceptId: "lca-childcare-community-care-imagination",
+    section: "Q4", questionRef: "2015 CL Q4(b) — Imagination",
+    questionText: "Give two examples of how books can support a child’s development in each area listed below.",
+    practiceFocus: "Imagination",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Helps children to focus and concentrate\n*Helps a child’s memory\n*Supports a child’s creativity\n*Exposes a child to new ideas, situations and characters", marks: 8, permittedMarks: [0,4,8], parts: [{"id":"part-1","verbatim":"Example 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Example 2","marks":4,"permittedMarks":[0,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2015, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2015 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2015-cl-q4-c", topicId: "lca-childcare-community-care-1-0", conceptId: "lca-childcare-community-care-puppet",
+    section: "Q4", questionRef: "2015 CL Q4(c)",
+    questionText: "State three benefits of using a puppet when reading a story to a child.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Bring the story to life\n*Sparks the child imagination\n*Story can become more vivid / real\n*Gets the child’s attention / child focused on puppet\n*Children enjoy interacting with puppets\n*Puppet can get up to all sorts of things\n*Some children find it easier to express themselves to a puppet", marks: 12, permittedMarks: [0,4,8,12], parts: [{"id":"part-1","verbatim":"Benefit 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Benefit 2","marks":4,"permittedMarks":[0,4]},{"id":"part-3","verbatim":"Benefit 3","marks":4,"permittedMarks":[0,4]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Storytelling puppet",
+          "pages": [
+                9
+          ],
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.28561,
+                            0.07363,
+                            0.76442,
+                            0.27197
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2015 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2015, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2015 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2015-cl-q4-d", topicId: "lca-childcare-community-care-1-0", conceptId: "lca-childcare-community-care-props",
+    section: "Q4", questionRef: "2015 CL Q4(d)",
+    stem: "State three benefits of using a puppet when reading a story to a child.",
+    questionText: "Name four other props (items) that could be used when reading a story to a child.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Clothes e.g. hat or cloak\n*Container e.g. mystery bag / box\n*Stuffed animal, teddy bear or doll\n*Small puppet theatre", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Prop 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Prop 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Prop 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Prop 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Storytelling puppet",
+          "pages": [
+                9
+          ],
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.28561,
+                            0.07363,
+                            0.76442,
+                            0.27197
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2015 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2015, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2015 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2015-cl-q4-e", topicId: "lca-childcare-community-care-1-0", conceptId: "lca-childcare-community-care-ebooks",
+    section: "Q4", questionRef: "2015 CL Q4(e)",
+    questionText: "Discuss the role of ebooks instead of traditional books for children. Give two points.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*ebooks are usually cheaper\n*ebooks can be stored on a device so handy for travel\n*Lots of ebooks can be stored on the same device so no need for physical storage space\n*ebook fonts can be enlarged for easy ready or for children with special needs\n*traditional books can be resold or bought second hand\n*No device needed to read a traditional book\n*Traditional books feel nice, smell nice etc.\n*They come in all shapes and sizes\n*Children like to physical turn the pages, look at the pictures etc.", marks: 8, permittedMarks: [0,4,8], parts: [{"id":"part-1","verbatim":"Point 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Point 2","marks":4,"permittedMarks":[0,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2015, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2015 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2015-cl-q5-a", topicId: "lca-childcare-community-care-2-0", conceptId: "lca-childcare-community-care-parent-skills",
+    section: "Q5", questionRef: "2015 CL Q5(a) — Skills",
+    questionText: "Identify four skills and four qualities needed for parenting.",
+    practiceFocus: "Skills",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Childcare skills e.g.\n*cleaning and preparing bottles,\n*nappy changing,\n*caring for a sick child\n*Cooking skills\n*Laundry skills\n*Disciplinary skills", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Skill 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Skill 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Skill 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Skill 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2015, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2015 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2015-cl-q5-a-2", topicId: "lca-childcare-community-care-2-0", conceptId: "lca-childcare-community-care-parent-qualities",
+    section: "Q5", questionRef: "2015 CL Q5(a) — Qualities",
+    questionText: "Identify four skills and four qualities needed for parenting.",
+    practiceFocus: "Qualities",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Loving\n* Caring\n*Patient\n* Responsible\n*Kind\n*Good communicator\n*Understanding\n*Comforter\n*Listener\n*Firm\n*Fair\n*Respectful", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Quality 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Quality 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Quality 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Quality 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2015, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2015 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2015-cl-q5-b", topicId: "lca-childcare-community-care-2-0", conceptId: "lca-childcare-community-care-role-challenges",
+    section: "Q5", questionRef: "2015 CL Q5(b)",
+    questionText: "Why do some parents find the role of parenting challenging? Give four reasons.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Full time role\n*Trying to juggle jobs and parenting\n*Tired because of loss of sleep\n*Isolation as often not able to get out\n*Financial pressures due to additional costs such as childcare\n*Learning on the job especially on a first child as no previous experience\n*24/7 role", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Reason 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Reason 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Reason 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Reason 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2015, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2015 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2015-cl-q5-c", topicId: "lca-childcare-community-care-2-0", conceptId: "lca-childcare-community-care-learning-skills",
+    section: "Q5", questionRef: "2015 CL Q5(c)",
+    questionText: "Suggest four ways that parenting skills and qualities can be developed.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Learning on the job\n*Doing a course\n*Watching parenting videos\n*Reading parenting books / leaflets\n*Observing other parents\n*Seeking advice and help from friends and family\n*Advice from medical people e.g. health nurse, GP, pharmacist", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Way 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Way 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Way 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Way 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2015, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2015 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2015-cl-q5-d", topicId: "lca-childcare-community-care-2-0", conceptId: "lca-childcare-community-care-family-changes",
+    section: "Q5", questionRef: "2015 CL Q5(d)",
+    questionText: "Describe how parenting styles and family life may differ from previous generations. Give four points.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Mothers stayed at home in the past to look after their children; a lot of mums now combine parenting and work outside of the home\n*Some dads are now stay at home dads; in the past this was unusual\n*Men now have a very hands-on parenting role; in the past the father didn’t do things like change nappies, feed babies etc.\n*Parenting is now shared; in the past fathers tended to have the disciplinarian role\n*Family life is more informal than previous generations e.g. mealtimes\n*Families are on the go more as children are brought to school, activities etc.\n*More children spend time in Childcare as parents are working\n*More children are living in single parent families etc.", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Point 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Point 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Point 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Point 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2015, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2015 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2015-cl-q6-a", topicId: "lca-childcare-community-care-2-0", conceptId: "lca-childcare-community-care-preschool-benefits",
+    section: "Q6", questionRef: "2015 CL Q6(a)",
+    questionText: "State four benefits of a child attending pre-school.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Children get to play /socialise with other children\n*Children make friends\n*Children engage in different types of play\n*Children have access to play items they may not have at home\n*Preschool provides a foundation for learning\n*Preschool provides a structured environment and routine\n*Gives children independence\n*Parents and children get a break from each other", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Benefit 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Benefit 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Benefit 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Benefit 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2015, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2015 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2015-cl-q6-b", topicId: "lca-childcare-community-care-2-0", conceptId: "lca-childcare-community-care-preschool-types",
+    section: "Q6", questionRef: "2015 CL Q6(b)",
+    questionText: "Give two examples of different types of pre-schools.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Montessori\n*Waldorf\n*High Scope\n*Naionra", marks: 8, permittedMarks: [0,4,8], parts: [{"id":"part-1","verbatim":"Type 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Type 2","marks":4,"permittedMarks":[0,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2015, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2015 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2015-cl-q6-c", topicId: "lca-childcare-community-care-2-0", conceptId: "lca-childcare-community-care-indoor-facilities",
+    section: "Q6", questionRef: "2015 CL Q6(c) — Indoor facilities",
+    questionText: "Describe the indoor and outdoor facilities that you would expect to see in a pre-school. Give two points for each.",
+    practiceFocus: "Indoor facilities",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Reading area well stocked with books, comfy seating etc.\n*Dressing up clothes and props for pretend play\n*Creative play area for painting, craft etc.\n*Construction play area to play with bricks, Lego etc.\n*Kitchen area for food preparation", marks: 8, permittedMarks: [0,4,8], parts: [{"id":"part-1","verbatim":"Point 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Point 2","marks":4,"permittedMarks":[0,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2015, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2015 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2015-cl-q6-c-2", topicId: "lca-childcare-community-care-2-0", conceptId: "lca-childcare-community-care-outdoor-facilities",
+    section: "Q6", questionRef: "2015 CL Q6(c) — Outdoor facilities",
+    questionText: "Describe the indoor and outdoor facilities that you would expect to see in a pre-school. Give two points for each.",
+    practiceFocus: "Outdoor facilities",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Play area to nurture physical development e.g. climbing frame, swings etc.\n*Flat area for riding tricycles etc.\n*Covered sand pit\n*Safety surfaces e.g. soft tiles\n*Garden area for children to grow plants and vegetable", marks: 8, permittedMarks: [0,4,8], parts: [{"id":"part-1","verbatim":"Point 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Point 2","marks":4,"permittedMarks":[0,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2015, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2015 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2015-cl-q6-d", topicId: "lca-childcare-community-care-2-0", conceptId: "lca-childcare-community-care-programme",
+    section: "Q6", questionRef: "2015 CL Q6(d)",
+    questionText: "Describe a typical daily programme of activities in a pre-school. Give four points.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Arrival and greeting of children\n*Free play\n*Circle time\n*Snack time\n*Music and Movement, story time etc.\n*Outdoor play\n*Getting ready for departure", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Point 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Point 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Point 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Point 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2015, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2015 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2015-cl-q6-e", topicId: "lca-childcare-community-care-2-0", conceptId: "lca-childcare-community-care-fees",
+    section: "Q6", questionRef: "2015 CL Q6(e)",
+    questionText: "Identify three financial factors (charging / payment arrangements) that should be considered by a parent when selecting a pre-school.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Does the parent pay even when their child doesn’t attend e.g. if sick or on holidays\n*Do they pay monthly or weekly?\n*Do they have to make an advance payment?\n*Is their child entitled to a free ECCE place?\n*What is covered by the fee e.g. snacks?\n*Are there penalties for late payment?", marks: 12, permittedMarks: [0,4,8,12], parts: [{"id":"part-1","verbatim":"Factor 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Factor 2","marks":4,"permittedMarks":[0,4]},{"id":"part-3","verbatim":"Factor 3","marks":4,"permittedMarks":[0,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2015, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2015 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2015-cl-q7-a", topicId: "lca-childcare-community-care-3-0", conceptId: "lca-childcare-community-care-visual-impairment",
+    section: "Q7", questionRef: "2015 CL Q7(a)",
+    questionText: "State four possible causes of a visual impairment.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Injury to the eyes\n*Cataract\n*Cancer of the eye\n*Inherited condition\n*Viral infection e.g. German Measles passed from mother during pregnancy\n*Eye infections\n*Diabetic retinopathy\n*Glaucoma\n*Amblyopia – impaired vision due to lack of use in early childhood\n*Age related degeneration", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Cause 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Cause 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Cause 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Cause 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2015, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2015 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2015-cl-q7-b", topicId: "lca-childcare-community-care-3-0", conceptId: "lca-childcare-community-care-braille",
+    section: "Q7", questionRef: "2015 CL Q7(b)",
+    questionText: "Suggest three advantages of braille.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*System that can be used by blind people to read and write\n*Effective as a means of communication\n*Gives access to the literary world\n*Provides independence", marks: 12, permittedMarks: [0,4,8,12], parts: [{"id":"part-1","verbatim":"Advantage 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Advantage 2","marks":4,"permittedMarks":[0,4]},{"id":"part-3","verbatim":"Advantage 3","marks":4,"permittedMarks":[0,4]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Braille",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.30409,
+                            0.35748,
+                            0.7661,
+                            0.54869
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2015 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2015, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2015 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2015-cl-q7-c", topicId: "lca-childcare-community-care-3-0", conceptId: "lca-childcare-community-care-braille-places",
+    section: "Q7", questionRef: "2015 CL Q7(c)",
+    questionText: "Identify three places where braille might be found.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Books\n*Signage outside toilets,\n*In elevators\n*On packaging e.g. medicines", marks: 12, permittedMarks: [0,4,8,12], parts: [{"id":"part-1","verbatim":"Place 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Place 2","marks":4,"permittedMarks":[0,4]},{"id":"part-3","verbatim":"Place 3","marks":4,"permittedMarks":[0,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2015, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2015 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2015-cl-q7-d", topicId: "lca-childcare-community-care-3-0", conceptId: "lca-childcare-community-care-guide-dog",
+    section: "Q7", questionRef: "2015 CL Q7(d)",
+    questionText: "Outline four ways that a guide dog can be of benefit to a person who has a visual impairment.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Provides assistance in finding different locations /places\n*Guides the owner around various obstacles\n*Helps to keep the person safe\n*Aids the persons independence\n*Gives the person confidence\n*Offers companionship\n*Encourages the person to be active", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Way 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Way 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Way 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Way 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Guide dog",
+          "pages": [
+                15
+          ],
+          "regions": [
+                {
+                      "p": 15,
+                      "r": [
+                            0.35953,
+                            0.08789,
+                            0.74426,
+                            0.2601
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2015 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2015, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2015 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2015-cl-q7-e", topicId: "lca-childcare-community-care-3-0", conceptId: "lca-childcare-community-care-cane",
+    section: "Q7", questionRef: "2015 CL Q7(e)",
+    questionText: "Discuss the use of a cane as an aid to support a person who has a visual impairment. Give three points",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*The cane supports mobility and getting around more easily / quickly\n*The cane can detect objects in the path of the user and help to prevent falls / trips\n*The white colour alerts others that the person has a visual impairment\n*Using a cane can support independence as it takes away some of the fear of going out\n* A white ball on the end of a cane avoids the need to lift and tap the cane which can be tiring", marks: 12, permittedMarks: [0,4,8,12], parts: [{"id":"part-1","verbatim":"Point 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Point 2","marks":4,"permittedMarks":[0,4]},{"id":"part-3","verbatim":"Point 3","marks":4,"permittedMarks":[0,4]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Using a cane",
+          "pages": [
+                15
+          ],
+          "regions": [
+                {
+                      "p": 15,
+                      "r": [
+                            0.34273,
+                            0.60095,
+                            0.74258,
+                            0.76603
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2015 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2015, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2015 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2015-cl-q8-a", topicId: "lca-childcare-community-care-3-0", conceptId: "lca-childcare-community-care-inclusion",
+    section: "Q8", questionRef: "2015 CL Q8(a)",
+    questionText: "State four of the benefits of people with special needs being integrated into the community.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Everyone gets to know each other\n*People with special needs can get involved in a wide range of activities\n*They feel part of the community\n*Helps to break down stereotypes\n*Helps to change people’s attitudes / perception of each other\n*Helps to overcome the fear of meeting people with special needs", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Benefit 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Benefit 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Benefit 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Benefit 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2015, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2015 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2015-cl-q8-b", topicId: "lca-childcare-community-care-3-0", conceptId: "lca-childcare-community-care-discrimination",
+    section: "Q8", questionRef: "2015 CL Q8(b) — Discrimination",
+    questionText: "Identify three ways that a person with special needs might be discriminated against when seeking employment.",
+    practiceFocus: "Discrimination",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*An employer deciding they don’t want to take on people with special needs\n*Not calling people with special needs for interview even if they have the required qualifications\n*Perception of employer that the person is less capable / less talented because of the special needs and therefore not selecting them", marks: 12, permittedMarks: [0,4,8,12], parts: [{"id":"part-1","verbatim":"Way 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Way 2","marks":4,"permittedMarks":[0,4]},{"id":"part-3","verbatim":"Way 3","marks":4,"permittedMarks":[0,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2015, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2015 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2015-cl-q8-b-2", topicId: "lca-childcare-community-care-3-0", conceptId: "lca-childcare-community-care-effects",
+    section: "Q8", questionRef: "2015 CL Q8(b) — Effects",
+    stem: "Identify three ways that a person with special needs might be discriminated against when seeking employment.",
+    questionText: "Outline how this might affect the person with special needs. Give two points.",
+    practiceFocus: "Effects",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Frustration\n*Depressions\n*Poor self-esteem\n*Isolation\n*Experiencing unemployment\n*Having to take lower paid jobs\n*Feeling excluded", marks: 8, permittedMarks: [0,4,8], parts: [{"id":"part-1","verbatim":"Point 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Point 2","marks":4,"permittedMarks":[0,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2015, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2015 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2015-cl-q8-c", topicId: "lca-childcare-community-care-3-0", conceptId: "lca-childcare-community-care-building-access",
+    section: "Q8", questionRef: "2015 CL Q8(c) — Access to workplace buildings",
+    questionText: "Describe how employment opportunities for people with special needs might be improved under each heading identified below.",
+    practiceFocus: "Access to workplace buildings",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Parking spaces located close to entrances\n*Automatic doors\n*Wide doors for easier entrance\n*Ramp up to door where there are steps\n*Talking lift", marks: 8, permittedMarks: [0,4,8], parts: [{"id":"part-1","verbatim":"Point 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Point 2","marks":4,"permittedMarks":[0,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2015, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2015 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2015-cl-q8-c-2", topicId: "lca-childcare-community-care-3-0", conceptId: "lca-childcare-community-care-work-facilities",
+    section: "Q8", questionRef: "2015 CL Q8(c) — Facilities at work",
+    questionText: "Describe how employment opportunities for people with special needs might be improved under each heading identified below.",
+    practiceFocus: "Facilities at work",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Provision of assistive technology\n*Disabled toilets\n*Adjustable height desks\n*Desks well lit\n*Appropriate signage\n*Adaptive equipment\n*Hands free telephone sets", marks: 8, permittedMarks: [0,4,8], parts: [{"id":"part-1","verbatim":"Point 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Point 2","marks":4,"permittedMarks":[0,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2015, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2015 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2015-cl-q8-d", topicId: "lca-childcare-community-care-3-0", conceptId: "lca-childcare-community-care-advocacy",
+    section: "Q8", questionRef: "2015 CL Q8(d)",
+    questionText: "Outline three ways that people with special needs can ensure that their needs are heard.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Talk to an employer when starting a job and outline what supports, technology etc. might help\n*At appraisals with line managers discuss how you are getting on and any reasonable supports that need to be put in place for you to improve things/make things easier\n*Talk to support organisations and get advice on what supports are available and how others have resolved issues/ had needs net etc.\n*Talk to a union representative at work if reasonable requests / needs are being ignored", marks: 12, permittedMarks: [0,4,8,12], parts: [{"id":"part-1","verbatim":"Way 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Way 2","marks":4,"permittedMarks":[0,4]},{"id":"part-3","verbatim":"Way 3","marks":4,"permittedMarks":[0,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2015, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2015 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2015-cl-q9-a", topicId: "lca-childcare-community-care-4-0", conceptId: "lca-childcare-community-care-weather",
+    section: "Q9", questionRef: "2015 CL Q9(a) — Awareness of weather conditions",
+    questionText: "Suggest ways that older people can deal with the challenges of winter weather. Give two points under each heading below.",
+    practiceFocus: "Awareness of weather conditions",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Always check the weather forecast before venturing out so that appropriate dress can be worn\n*Listen to updates on radio or TV\n*Check if there are orange or red alerts and stay indoors in these situations until the warning has been lifted", marks: 8, permittedMarks: [0,4,8], parts: [{"id":"part-1","verbatim":"Point 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Point 2","marks":4,"permittedMarks":[0,4]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Winter weather",
+          "pages": [
+                18
+          ],
+          "regions": [
+                {
+                      "p": 18,
+                      "r": [
+                            0.26545,
+                            0.17815,
+                            0.7913,
+                            0.42993
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2015 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2015, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2015 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2015-cl-q9-a-2", topicId: "lca-childcare-community-care-4-0", conceptId: "lca-childcare-community-care-warm-and-dry",
+    section: "Q9", questionRef: "2015 CL Q9(a) — Keeping warm and dry",
+    questionText: "Suggest ways that older people can deal with the challenges of winter weather. Give two points under each heading below.",
+    practiceFocus: "Keeping warm and dry",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Ask a friend or neighbour to check roof tiles, gutters etc. before winter starts\n*Insulate your home\n*Seal leaking / draughty windows and doors\n*Make sure you have enough fuel in to keep the house heated\n*Dress warmly\n*If you can’t afford to heat the whole house, heat the room you are in and your bedroom", marks: 8, permittedMarks: [0,4,8], parts: [{"id":"part-1","verbatim":"Point 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Point 2","marks":4,"permittedMarks":[0,4]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Winter weather",
+          "pages": [
+                18
+          ],
+          "regions": [
+                {
+                      "p": 18,
+                      "r": [
+                            0.26545,
+                            0.17815,
+                            0.7913,
+                            0.42993
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2015 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2015, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2015 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2015-cl-q9-a-3", topicId: "lca-childcare-community-care-4-0", conceptId: "lca-childcare-community-care-staying-healthy",
+    section: "Q9", questionRef: "2015 CL Q9(a) — Staying healthy",
+    questionText: "Suggest ways that older people can deal with the challenges of winter weather. Give two points under each heading below.",
+    practiceFocus: "Staying healthy",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Try to get out regularly for a walk – watch for breaks in the weather and steer clear of icy mornings etc.\n*Get the flu injection\n*Eat healthy food – at least one hot meal a day and sip hot drinks regularly", marks: 8, permittedMarks: [0,4,8], parts: [{"id":"part-1","verbatim":"Point 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Point 2","marks":4,"permittedMarks":[0,4]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Winter weather",
+          "pages": [
+                18
+          ],
+          "regions": [
+                {
+                      "p": 18,
+                      "r": [
+                            0.26545,
+                            0.17815,
+                            0.7913,
+                            0.42993
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2015 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2015, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2015 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2015-cl-q9-b", topicId: "lca-childcare-community-care-4-0", conceptId: "lca-childcare-community-care-hypothermia",
+    section: "Q9", questionRef: "2015 CL Q9(b)",
+    questionText: "Identify three of the warning signs of hypothermia.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Cold feet and hands\n*Sleepy\n*Angry or confused\n*Puffy or swollen face\n*Pale skin\n*Shivering\n*Slow heartbeat\n*Slower speech or slurring words\n*Slow shallow breathing\n*Trouble walking\n*Blacking out", marks: 12, permittedMarks: [0,4,8,12], parts: [{"id":"part-1","verbatim":"Sign 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Sign 2","marks":4,"permittedMarks":[0,4]},{"id":"part-3","verbatim":"Sign 3","marks":4,"permittedMarks":[0,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2015, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2015 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2015-cl-q9-c", topicId: "lca-childcare-community-care-4-0", conceptId: "lca-childcare-community-care-prevention",
+    section: "Q9", questionRef: "2015 CL Q9(c)",
+    questionText: "Suggest four practical ways to avoid hypothermia.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Heat the home (21C)\n*Set the timer to come on before you get up\n*Dress warmly on cold days even if staying indoors\n*Wear a hat, scarf and gloves when going out on chilly days\n*Wear several layers\n*Stay dry\n*Don’t stay out in the cold or wind for too long\n*Keep active\n*If you live alone ask a neighbour / friend to check on you regularly", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Way 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Way 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Way 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Way 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2015, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2015 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2015-cl-q9-d", topicId: "lca-childcare-community-care-4-0", conceptId: "lca-childcare-community-care-good-neighbour",
+    section: "Q9", questionRef: "2015 CL Q9(d)",
+    questionText: "Discuss how to be a good neighbour to older people in wintertime. Give four points.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Check on them regularly, especially in bad weather\n*Offer to give them a lift to the shops or walk with them\n*Let them know if bad weather is due\n*Help them to get stocked up with wood for the fire\n*Remind them to order heating oil etc.\n*See if any jobs need doing\n*Clear leaves, snow etc. away from their doorways\n*Be on the lookout for signs that something might be wrong e.g. curtains drawn during daytime", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Point 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Point 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Point 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Point 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2015, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2015 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2015-cl-q10-a", topicId: "lca-childcare-community-care-4-0", conceptId: "lca-childcare-community-care-ageing",
+    section: "Q10", questionRef: "2015 CL Q10(a)",
+    questionText: "Identify four reasons why everyday tasks can become more challenging as people get older.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Strength decreases and the older person may not have the stamina to manage household tasks e.g. cleaning\n*Memory declines and may result in forgetting to turn off appliances, take medication etc.\n*Illnesses can restrict a person’s ability to perform self-care\n*arthritis can make it difficult to perform small, precise movements of the hands and arms e.g. open jars\n*Vision loss occurs and can make it difficult to read instructions", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Reason 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Reason 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Reason 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Reason 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2015, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2015 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2015-cl-q10-b", topicId: "lca-childcare-community-care-4-0", conceptId: "lca-childcare-community-care-mental-health",
+    section: "Q10", questionRef: "2015 CL Q10(b)",
+    questionText: "State four reasons why mental health is important.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*To be able to manage the ups and downs of life\n*To be able to make good life choices\n*To maintain physical health and well-being\n*To prevent excessive anxiety and stress\n*To be able to reach our potential\n*To avoid accidents related to mental health problems\n*To prevent absenteeism from school or work", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Reason 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Reason 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Reason 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Reason 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2015, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2015 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2015-cl-q10-c", topicId: "lca-childcare-community-care-4-0", conceptId: "lca-childcare-community-care-mental-activity",
+    section: "Q10", questionRef: "2015 CL Q10(c)",
+    questionText: "Suggest four practical ways to keep the mind active as a person gets older.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Pursuing a hobby\n*Learning a new skill\n*Becoming a volunteer\n*Read newspapers, magazines and books\n*Keep up a social life\n*Engage in stimulating conversations\n*Learn a language\n*Do a cross word puzzle\n*Play a game that challenges the brain e.g. chess", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Way 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Way 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Way 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Way 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2015, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2015 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2015-cl-q10-d", topicId: "lca-childcare-community-care-4-0", conceptId: "lca-childcare-community-care-will",
+    section: "Q10", questionRef: "2015 CL Q10(d)",
+    questionText: "Give two reasons for making a will.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*To give instructions about how you would like your estate to be distributed\n*To avoid probate\n*To avoid problems for those left behind\n*Peace of mind\n*To ensure your wishes are carried out", marks: 8, permittedMarks: [0,4,8], parts: [{"id":"part-1","verbatim":"Reason 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Reason 2","marks":4,"permittedMarks":[0,4]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Will",
+          "pages": [
+                21
+          ],
+          "regions": [
+                {
+                      "p": 21,
+                      "r": [
+                            0.30241,
+                            0.07126,
+                            0.82659,
+                            0.22684
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2015 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2015, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2015 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2015-cl-q10-e", topicId: "lca-childcare-community-care-4-0", conceptId: "lca-childcare-community-care-will-information",
+    section: "Q10", questionRef: "2015 CL Q10(e)",
+    questionText: "Identify four items of information found in a will.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*The name and address of the person making the will\n*Revocation clause cancelling any other Wills made previously\n*Bequest clause directs who receives specific property or assets and how they will be distributed.\n*Signature of person making the will\n*Date\n*Signatures of witnesses", marks: 8, permittedMarks: [0,2,4,6,8], parts: [{"id":"part-1","verbatim":"Item 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Item 2","marks":2,"permittedMarks":[0,2]},{"id":"part-3","verbatim":"Item 3","marks":2,"permittedMarks":[0,2]},{"id":"part-4","verbatim":"Item 4","marks":2,"permittedMarks":[0,2]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2015, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2015 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2015-cl-q10-f", topicId: "lca-childcare-community-care-4-0", conceptId: "lca-childcare-community-care-will-advice",
+    section: "Q10", questionRef: "2015 CL Q10(f)",
+    questionText: "Suggest two ways to get help or advice on making a will.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Call into a Citizens information centre\n*Meet with your solicitor\n*Engage in conversation with someone else who has recently made a will\n*Check online\n*Read a books on the subject", marks: 8, permittedMarks: [0,4,8], parts: [{"id":"part-1","verbatim":"Way 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Way 2","marks":4,"permittedMarks":[0,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2014, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2014 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2014-cl-q1-a", topicId: "lca-childcare-community-care-0-0", conceptId: "lca-childcare-community-care-uniform-items",
+    section: "Q1", questionRef: "2014 CL Q1(a)",
+    questionText: "List six items that could be part of a school uniform for a child starting primary school.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Skirt\n*Trousers\n*Blouse\n*Shirt\n*Jumper\n*Blazer\n*Socks\n*Track suit bottoms\n*Track suit top / hoodie\n*Shoes\n*Runners\n*Scarf\n*etc.", marks: 12, permittedMarks: [0,2,4,6,8,10,12], parts: [{"id":"part-1","verbatim":"Item 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Item 2","marks":2,"permittedMarks":[0,2]},{"id":"part-3","verbatim":"Item 3","marks":2,"permittedMarks":[0,2]},{"id":"part-4","verbatim":"Item 4","marks":2,"permittedMarks":[0,2]},{"id":"part-5","verbatim":"Item 5","marks":2,"permittedMarks":[0,2]},{"id":"part-6","verbatim":"Item 6","marks":2,"permittedMarks":[0,2]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2014, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2014 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2014-cl-q1-b", topicId: "lca-childcare-community-care-0-0", conceptId: "lca-childcare-community-care-uniform-advantages",
+    section: "Q1", questionRef: "2014 CL Q1(b) — Advantages",
+    questionText: "Identify two advantages and two disadvantages of school uniforms for primary school children.",
+    practiceFocus: "Advantages",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Students don’t have to stop to think about what they will wear each morning\n*Removes the focus / pressure away from always having to wear the latest fashions\n*All students are equal when it comes to their clothes as they are wearing the same uniform\n*It gives students a sense of pride and identity\n*The students can be identified in public as coming from a particular school", marks: 6, permittedMarks: [0,3,6], parts: [{"id":"part-1","verbatim":"Advantage 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Advantage 2","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2014, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2014 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2014-cl-q1-b-2", topicId: "lca-childcare-community-care-0-0", conceptId: "lca-childcare-community-care-uniform-disadvantages",
+    section: "Q1", questionRef: "2014 CL Q1(b) — Disadvantages",
+    questionText: "Identify two advantages and two disadvantages of school uniforms for primary school children.",
+    practiceFocus: "Disadvantages",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Students often don’t like the uniform and don’t want to wear it\n*It can be boring having to wear the same clothes every day\n*It can look untidy if not worn properly or cared for properly\n*Can be a barrier for students who want to express their individuality / creativity\n*It can work out very expensive if buying all at once\n*Students don’t like the colour of the uniform\n*Too warm to wear in hot weather", marks: 6, permittedMarks: [0,3,6], parts: [{"id":"part-1","verbatim":"Disadvantage 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Disadvantage 2","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2014, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2014 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2014-cl-q1-c", topicId: "lca-childcare-community-care-0-0", conceptId: "lca-childcare-community-care-choosing-uniforms",
+    section: "Q1", questionRef: "2014 CL Q1(c)",
+    questionText: "Identify four factors a parent / carer should consider when purchasing a school uniform for a child starting primary school.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*The specific requirements of the school\n*Size - big enough to allow for some growth\n*Enough of the essential items that soil easily so that there can be one item in the wash while the other item is being worn\n*The care label needs to be checked so that it’s clear how the garment is cared for\n*The materials that the item is made from, e.g. there might be a choice of two jumpers, one wool and one acrylic. Each item would provide a different level of warmth but would be laundered in a different way.", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Factor 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Factor 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Factor 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Factor 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2014, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2014 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2014-cl-q1-d", topicId: "lca-childcare-community-care-0-0", conceptId: "lca-childcare-community-care-uniform-care",
+    section: "Q1", questionRef: "2014 CL Q1(d)",
+    questionText: "Suggest four tips that could be given to parents / carers on caring for school uniforms.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Take off uniform as soon as the child gets home and place on a hanger\n*Repair or sew loose buttons immediately\n*Follow the washing instructions carefully\n*Remove stains as they occur\n*Avoid using a clothes drier if possible as it can cause shrinkage\n*Wash colours separately\n*Close zips and buttons before washing to avoid tears and snags", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Tip 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Tip 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Tip 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Tip 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2014, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2014 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2014-cl-q1-e", topicId: "lca-childcare-community-care-0-0", conceptId: "lca-childcare-community-care-care-labels",
+    section: "Q1", questionRef: "2014 CL Q1(e)",
+    questionText: "Shown below are three symbols found on care labels on clothing. Explain the meaning of each.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "symbol-1", kind: "criterion", verbatim: "*Hand wash only", marks: 4, permittedMarks: [0,4] },
+    { id: "symbol-2", kind: "criterion", verbatim: "Do not iron", marks: 4, permittedMarks: [0,4] },
+    { id: "symbol-3", kind: "criterion", verbatim: "Do not dry in the tumble drier", marks: 4, permittedMarks: [0,4] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Care symbols",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.18817,
+                            0.72565,
+                            0.30409,
+                            0.94062
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2014 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2014, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2014 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2014-cl-q2-a", topicId: "lca-childcare-community-care-0-0", conceptId: "lca-childcare-community-care-childhood-illness",
+    section: "Q2", questionRef: "2014 CL Q2(a)",
+    questionText: "Name four common childhood illnesses / infectious diseases.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Chickenpox\n*Croup\n*Diarrhoea\n*Measles\n*German measles\n*Meningitis\n*Mumps\n*Conjunctivitis\n*Influenza\n*Scabies\n*Whooping cough\n*Cold sores\n*Glandular fever, etc.", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Illness 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Illness 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Illness 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Illness 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2014, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2014 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2014-cl-q2-b", topicId: "lca-childcare-community-care-0-0", conceptId: "lca-childcare-community-care-immunisation",
+    section: "Q2", questionRef: "2014 CL Q2(b)",
+    questionText: "Give two reasons why a parent / carer should have a child immunised.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Vaccines can protect children against certain diseases\n*A child could become very ill and end up in hospital if not vaccinated against certain diseases.\n*A child could end up with a disability as a result of getting specific diseases\n*A child could spread the disease to others", marks: 8, permittedMarks: [0,4,8], parts: [{"id":"part-1","verbatim":"Reason 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Reason 2","marks":4,"permittedMarks":[0,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2014, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2014 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2014-cl-q2-c", topicId: "lca-childcare-community-care-0-0", conceptId: "lca-childcare-community-care-signs",
+    section: "Q2", questionRef: "2014 CL Q2(c)",
+    questionText: "Identify four signs / symptoms that a child is unwell.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Fever / temperature\n*Flushed looking\n*Rash\n*Feels hot\n*Dehydration – e.g. dry mouth and gums\n*Off food\n*Pale\n*Cold\n*Diarrhoea\n*Vomiting\n*Crying\n*Irritable\n*Listless\n*Quiet\n*Drowsy, etc.\n*Sneezing / runny nose", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Sign 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Sign 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Sign 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Sign 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2014, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2014 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2014-cl-q2-d", topicId: "lca-childcare-community-care-0-0", conceptId: "lca-childcare-community-care-body-temperature",
+    section: "Q2", questionRef: "2014 CL Q2(d)",
+    questionText: "What temperature is normal body temperature?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*37 °C", marks: 4, permittedMarks: [0,4] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2014, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2014 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2014-cl-q2-e", topicId: "lca-childcare-community-care-0-0", conceptId: "lca-childcare-community-care-cooling",
+    section: "Q2", questionRef: "2014 CL Q2(e)",
+    questionText: "Describe four practical measures that a parent / carer could take to help reduce a child’s temperature.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Make sure the child drinks plenty of fluids to keep him / her hydrated\n*Keep the child cool and make sure clothing is lightweight if the child is running a fever\n*Use a medication suitable for children to help to reduce a fever\n*Make sure the child gets plenty of rest", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Measure 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Measure 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Measure 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Measure 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2014, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2014 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2014-cl-q2-f", topicId: "lca-childcare-community-care-0-0", conceptId: "lca-childcare-community-care-thermometer",
+    section: "Q2", questionRef: "2014 CL Q2(f)",
+    questionText: "Shown below are three different types of thermometers. Select the thermometer (A, B or C) that you consider to be the most suitable for a young child and give three reasons for your selection.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "for either A, B or C e.g.\n*Easy to use\n*Easy to read\n*Gives a quick reading\n*Cheaper to purchase than other types\n*Easy to clean\n*Gives a more accurate reading\n*Can be used in different parts of the body to record the temperature\n*More comfortable for the child when using\n*Can be used while child is sleeping\n*Safe-won’t break easily", marks: 12, permittedMarks: [0,4,8,12], parts: [{"id":"part-1","verbatim":"Reason 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Reason 2","marks":4,"permittedMarks":[0,4]},{"id":"part-3","verbatim":"Reason 3","marks":4,"permittedMarks":[0,4]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Thermometers A, B and C",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.19489,
+                            0.08789,
+                            0.91227,
+                            0.27078
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2014 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2014, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2014 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2014-cl-q3-a", topicId: "lca-childcare-community-care-1-0", conceptId: "lca-childcare-community-care-play-reasons",
+    section: "Q3", questionRef: "2014 CL Q3(a)",
+    questionText: "Give four reasons why it is important for children to play.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Provides the opportunity to meet and socialise with friends\n*It helps children to develop and practice skills, learn new things\n*It’s enjoyable and great fun / feels good\n*It supports language development by learning new words, engaging in conversation\n*It’s a way to let of steam / frustration\n*It can provides exercise for children, especially outdoor play\n*It helps to develop the imagination and practice creativity", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Reason 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Reason 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Reason 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Reason 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2014, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2014 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2014-cl-q3-b", topicId: "lca-childcare-community-care-1-0", conceptId: "lca-childcare-community-care-play-types",
+    section: "Q3", questionRef: "2014 CL Q3(b)",
+    questionText: "Name four different types of play.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Exploratory\n*Pretend\n*Physical\n*Social\n*Constructive\n*Fantasy\n*Locomotor\n*Active / energetic\n*Creative\n*Dramatic\n*Language\n*Intellectual", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Type 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Type 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Type 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Type 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2014, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2014 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2014-cl-q3-c", topicId: "lca-childcare-community-care-1-0", conceptId: "lca-childcare-community-care-age",
+    section: "Q3", questionRef: "2014 CL Q3(c)",
+    questionText: "Outline four reasons why it is important to consider the age of a child when selecting toys and games for him / her.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*They need to be developmentally appropriate / match the child’s ability and skill level\n*They need to be sufficiently stimulating for the child\n*They need to be safe for the child, e.g. no small parts that could be swallowed by younger children\n*Different aged children have different interests\n*Children need to be old enough to understand how the toy / game works, understand rules, etc.", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Reason 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Reason 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Reason 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Reason 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2014, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2014 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2014-cl-q3-d", topicId: "lca-childcare-community-care-1-0", conceptId: "lca-childcare-community-care-suitability",
+    section: "Q3", questionRef: "2014 CL Q3(d)",
+    questionText: "Suggest four ways that a parent / carer could find information about the age suitability of a toy / game for a child.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Look for the age suitability written on the box\n*Read magazine reviews\n*Talk to others, e.g. other parents, preschool leaders, etc.\n*Do an internet search for reviews\n*Talk to an assistant in a toy shop\n*Watch other children playing with the toy /game", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Way 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Way 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Way 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Way 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2014, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2014 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2014-cl-q3-e", topicId: "lca-childcare-community-care-1-0", conceptId: "lca-childcare-community-care-play-value-1",
+    section: "Q3", questionRef: "2014 CL Q3(e) — Photograph 1",
+    questionText: "Outline the educational / developmental value of each item in the photographs below. Give two points for each.",
+    practiceFocus: "Photograph 1",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Helps hand-eye co-ordination when using\n*Develops the imagination; children visualise ideas\n*Helps children to be creative; come up with their own creations/inventions\n*Supports social development; children build together", marks: 6, permittedMarks: [0,3,6], parts: [{"id":"part-1","verbatim":"Point 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Point 2","marks":3,"permittedMarks":[0,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Photograph 1",
+          "pages": [
+                7
+          ],
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.18985,
+                            0.44537,
+                            0.42001,
+                            0.59264
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2014 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2014, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2014 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2014-cl-q3-e-2", topicId: "lca-childcare-community-care-1-0", conceptId: "lca-childcare-community-care-play-value-2",
+    section: "Q3", questionRef: "2014 CL Q3(e) — Photograph 2",
+    questionText: "Outline the educational / developmental value of each item in the photographs below. Give two points for each.",
+    practiceFocus: "Photograph 2",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Helps children identify where they are from\n*Supports learning the names of countries, seas, etc.\n*Give a sense of size and distance", marks: 6, permittedMarks: [0,3,6], parts: [{"id":"part-1","verbatim":"Point 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Point 2","marks":3,"permittedMarks":[0,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Photograph 2",
+          "pages": [
+                7
+          ],
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.19153,
+                            0.65796,
+                            0.42001,
+                            0.81116
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2014 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2014, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2014 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2014-cl-q4-a", topicId: "lca-childcare-community-care-1-0", conceptId: "lca-childcare-community-care-water-play",
+    section: "Q4", questionRef: "2014 CL Q4(a)",
+    questionText: "State four reasons why children enjoy water play.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*It encourages children to be spontaneous\n*A child can do so many different things with water\n*There’s a great sense of freedom, e.g. to get wet without getting into trouble\n*Children love to strip off and play with water when the weather is good\n*Children like playing with others, turn taking, etc.\n*Children love water fights, e.g. being chased\n*Children love to splash, e.g. jump in puddles", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Reason 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Reason 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Reason 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Reason 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Water play",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.28057,
+                            0.0652,
+                            0.81634,
+                            0.30356
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2014 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2014, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2014 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2014-cl-q4-b", topicId: "lca-childcare-community-care-1-0", conceptId: "lca-childcare-community-care-indoor-water",
+    section: "Q4", questionRef: "2014 CL Q4(b) — Indoor",
+    questionText: "Describe two different indoor and outdoor play activities involving water.",
+    practiceFocus: "Indoor",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Bath time, e.g. involving bubbles and toys such as floating ducks or washable dolls, etc.\n*Paddling pool with equipment added for pouring water, e.g. jugs and containers", marks: 8, permittedMarks: [0,4,8], parts: [{"id":"part-1","verbatim":"Activity 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Activity 2","marks":4,"permittedMarks":[0,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2014, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2014 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2014-cl-q4-b-2", topicId: "lca-childcare-community-care-1-0", conceptId: "lca-childcare-community-care-outdoor-water",
+    section: "Q4", questionRef: "2014 CL Q4(b) — Outdoor",
+    questionText: "Describe two different indoor and outdoor play activities involving water.",
+    practiceFocus: "Outdoor",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Painting with water, e.g. buckets of water and large paint brushes used to paint walls\n*Fire-fighter, e.g. fire station created using Wendy house, buckets of water, hose pipes, etc.", marks: 8, permittedMarks: [0,4,8], parts: [{"id":"part-1","verbatim":"Activity 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Activity 2","marks":4,"permittedMarks":[0,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2014, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2014 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2014-cl-q4-c", topicId: "lca-childcare-community-care-1-0", conceptId: "lca-childcare-community-care-physical-development",
+    section: "Q4", questionRef: "2014 CL Q4(c) — Physical development",
+    questionText: "Explain how water play can support a child’s development. Give two different points for each area of development named below.",
+    practiceFocus: "Physical development",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Gross – motor skills by running, dodging, jumping, etc. during water play\n*Hand – eye co-ordination using water and equipment, e.g. pouring, squeezing, etc.", marks: 8, permittedMarks: [0,4,8], parts: [{"id":"part-1","verbatim":"Point 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Point 2","marks":4,"permittedMarks":[0,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2014, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2014 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2014-cl-q4-c-2", topicId: "lca-childcare-community-care-1-0", conceptId: "lca-childcare-community-care-intellectual-development",
+    section: "Q4", questionRef: "2014 CL Q4(c) — Cognitive / Intellectual development",
+    questionText: "Explain how water play can support a child’s development. Give two different points for each area of development named below.",
+    practiceFocus: "Cognitive / Intellectual development",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "* Role-play using water, e.g. being in a car wash\n*Learning how different items float or sink in the water\n*Experimenting, e.g. mixing things with the water, e.g. colouring, washing-up liquid\n*Watching water evaporate, melt, etc.\n*Measuring water in measuring jugs\n*Learning new vocabulary, e.g. names of equipment used such as sieve, funnel", marks: 8, permittedMarks: [0,4,8], parts: [{"id":"part-1","verbatim":"Point 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Point 2","marks":4,"permittedMarks":[0,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2014, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2014 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2014-cl-q4-c-3", topicId: "lca-childcare-community-care-1-0", conceptId: "lca-childcare-community-care-emotional-development",
+    section: "Q4", questionRef: "2014 CL Q4(c) — Emotional development",
+    questionText: "Explain how water play can support a child’s development. Give two different points for each area of development named below.",
+    practiceFocus: "Emotional development",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Fun and enjoyment playing with water\n*Letting off steam by running around\n*Role playing different scenarios with water and equipment", marks: 8, permittedMarks: [0,4,8], parts: [{"id":"part-1","verbatim":"Point 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Point 2","marks":4,"permittedMarks":[0,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2014, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2014 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2014-cl-q4-d", topicId: "lca-childcare-community-care-1-0", conceptId: "lca-childcare-community-care-water-safety",
+    section: "Q4", questionRef: "2014 CL Q4(d)",
+    questionText: "Discuss water play safety for young children. Give two developed points.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Children need to be supervised at all times as it is possible to drown in just a couple of centimetres of water. Adults supervising children during water play should avoid distractions such as using their mobile phone.\n*If playing outdoors make sure children are protected from the sun’s rays. Make sure sunscreen has been applied and that children are wearing protective clothing, hats, etc.\n*Make sure that water play equipment is clean and safe to use. Use plastic toys and avoid glass items that can break or metal items that can rust\n*Avoid children falling by making sure areas don’t become slippery especially where bubble play is involved.", marks: 8, permittedMarks: [0,4,8], parts: [{"id":"part-1","verbatim":"Point 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Point 2","marks":4,"permittedMarks":[0,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2014, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2014 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2014-cl-q5-a", topicId: "lca-childcare-community-care-2-0", conceptId: "lca-childcare-community-care-sitter-skills",
+    section: "Q5", questionRef: "2014 CL Q5(a)",
+    questionText: "Identify six skills that may be required when babysitting.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Reading a story\n*Playing with a child\n*Making a snack\n*Being firm with a child\n*Changing a nappy\n*Getting a child ready for bed\n*Heating a baby bottle\n*Giving a baby a bottle\n*Comforting a crying child\n*Recognising a sick child / responding appropriately", marks: 12, permittedMarks: [0,2,4,6,8,10,12], parts: [{"id":"part-1","verbatim":"Skill 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Skill 2","marks":2,"permittedMarks":[0,2]},{"id":"part-3","verbatim":"Skill 3","marks":2,"permittedMarks":[0,2]},{"id":"part-4","verbatim":"Skill 4","marks":2,"permittedMarks":[0,2]},{"id":"part-5","verbatim":"Skill 5","marks":2,"permittedMarks":[0,2]},{"id":"part-6","verbatim":"Skill 6","marks":2,"permittedMarks":[0,2]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2014, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2014 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2014-cl-q5-b", topicId: "lca-childcare-community-care-2-0", conceptId: "lca-childcare-community-care-developing-skills",
+    section: "Q5", questionRef: "2014 CL Q5(b)",
+    stem: "Identify six skills that may be required when babysitting.",
+    questionText: "Outline three different ways that a babysitter could develop these skills.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Attend a babysitting or childcare course\n*Reading childcare books\n*Watching childcare videos / YouTube clips\n*Getting help and advice e.g. from own parents\n*Through practice", marks: 12, permittedMarks: [0,4,8,12], parts: [{"id":"part-1","verbatim":"Way 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Way 2","marks":4,"permittedMarks":[0,4]},{"id":"part-3","verbatim":"Way 3","marks":4,"permittedMarks":[0,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2014, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2014 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2014-cl-q5-c", topicId: "lca-childcare-community-care-2-0", conceptId: "lca-childcare-community-care-finding-jobs",
+    section: "Q5", questionRef: "2014 CL Q5(c)",
+    questionText: "Suggest four ways that a babysitter could find babysitting jobs.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Responding to families who advertise\n*Placing an advertisement in a local shop window\n*Placing an advertisement in a local newsletter\n*Word of mouth through friends\n*Creating a flyer and distributing it around the neighbourhood", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Way 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Way 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Way 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Way 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2014, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2014 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2014-cl-q5-d", topicId: "lca-childcare-community-care-2-0", conceptId: "lca-childcare-community-care-seeking-jobs",
+    section: "Q5", questionRef: "2014 CL Q5(d) — Looking for a babysitting job",
+    questionText: "What factors should a babysitter consider to ensure their own personal safety? State two different factors for each situation identified below.",
+    practiceFocus: "Looking for a babysitting job",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Be careful about giving out personal details when advertising\n*Approach families you know for babysitting jobs\n*Look for references from previous babysitters and check them out", marks: 6, permittedMarks: [0,3,6], parts: [{"id":"part-1","verbatim":"Factor 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Factor 2","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2014, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2014 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2014-cl-q5-d-2", topicId: "lca-childcare-community-care-2-0", conceptId: "lca-childcare-community-care-first-time",
+    section: "Q5", questionRef: "2014 CL Q5(d) — Babysitting for the first time for a new family",
+    questionText: "What factors should a babysitter consider to ensure their own personal safety? State two different factors for each situation identified below.",
+    practiceFocus: "Babysitting for the first time for a new family",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Make a pre-visit to the family before starting to babysit for them\n*Bring a parent or older friend with you to the pre-visit\n*Ask lots of questions so that you are comfortable accepting the babysitting job", marks: 6, permittedMarks: [0,3,6], parts: [{"id":"part-1","verbatim":"Factor 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Factor 2","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2014, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2014 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2014-cl-q5-d-3", topicId: "lca-childcare-community-care-2-0", conceptId: "lca-childcare-community-care-during-session",
+    section: "Q5", questionRef: "2014 CL Q5(d) — During the babysitting session",
+    questionText: "What factors should a babysitter consider to ensure their own personal safety? State two different factors for each situation identified below.",
+    practiceFocus: "During the babysitting session",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Be careful about answering the door, do not open it to strangers\n*Know what to do in an emergency, e.g. if a fire was to break out\n*Check that exterior doors are locked\n*Be careful not to give identifying information if the phone rings", marks: 6, permittedMarks: [0,3,6], parts: [{"id":"part-1","verbatim":"Factor 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Factor 2","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2014, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2014 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2014-cl-q5-d-4", topicId: "lca-childcare-community-care-2-0", conceptId: "lca-childcare-community-care-returning-home",
+    section: "Q5", questionRef: "2014 CL Q5(d) — On the way home after the babysitting session",
+    questionText: "What factors should a babysitter consider to ensure their own personal safety? State two different factors for each situation identified below.",
+    practiceFocus: "On the way home after the babysitting session",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Ensure that you know beforehand how you are going to get home\n*Ensure that your family / friends know that you are babysitting and your location\n*Phone or text home to say that you are on your way\n*Never walk home late at night on your own. Where possible agree a lift home with the family or a pick up from your own family\n*Organise a taxi and make sure you have the money to pay for it", marks: 6, permittedMarks: [0,3,6], parts: [{"id":"part-1","verbatim":"Factor 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Factor 2","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2014, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2014 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2014-cl-q6-a", topicId: "lca-childcare-community-care-2-0", conceptId: "lca-childcare-community-care-antenatal-topics",
+    section: "Q6", questionRef: "2014 CL Q6(a)",
+    questionText: "List six topics that are generally covered at antenatal classes.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Health during pregnancy\n*Growth and development of the baby during pregnancy\n*Recognising that labour has started\n*When to go to the hospital\n*Stages of labour\n*Delivery options\n*Pain relief options\n*Interventions during labour\n*Role of partners during labour\n*Breastfeeding options and advice\n*Baby care", marks: 12, permittedMarks: [0,2,4,6,8,10,12], parts: [{"id":"part-1","verbatim":"Topic 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Topic 2","marks":2,"permittedMarks":[0,2]},{"id":"part-3","verbatim":"Topic 3","marks":2,"permittedMarks":[0,2]},{"id":"part-4","verbatim":"Topic 4","marks":2,"permittedMarks":[0,2]},{"id":"part-5","verbatim":"Topic 5","marks":2,"permittedMarks":[0,2]},{"id":"part-6","verbatim":"Topic 6","marks":2,"permittedMarks":[0,2]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Antenatal class",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.28309,
+                            0.06342,
+                            0.70058,
+                            0.27482
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2014 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2014, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2014 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2014-cl-q6-b", topicId: "lca-childcare-community-care-2-0", conceptId: "lca-childcare-community-care-local-classes",
+    section: "Q6", questionRef: "2014 CL Q6(b)",
+    questionText: "Suggest two ways that expectant parents can find information about local antenatal classes.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Searching on the internet\n*Suggestions from a GP\n*The hospital where the birth may take place\n*Recommendation from another couple", marks: 8, permittedMarks: [0,4,8], parts: [{"id":"part-1","verbatim":"Way 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Way 2","marks":4,"permittedMarks":[0,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2014, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2014 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2014-cl-q6-c", topicId: "lca-childcare-community-care-2-0", conceptId: "lca-childcare-community-care-reassurance",
+    section: "Q6", questionRef: "2014 CL Q6(c)",
+    questionText: "Identify two ways that antenatal classes can be reassuring for first-time parents.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Opportunity to meet other couples who are at the same stage of pregnancy\n*Access to information and resources\n*Opportunity to ask questions", marks: 8, permittedMarks: [0,4,8], parts: [{"id":"part-1","verbatim":"Way 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Way 2","marks":4,"permittedMarks":[0,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2014, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2014 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2014-cl-q6-d", topicId: "lca-childcare-community-care-2-0", conceptId: "lca-childcare-community-care-attending-classes",
+    section: "Q6", questionRef: "2014 CL Q6(d)",
+    questionText: "Give two reasons why an expectant mother’s partner might also consider attending the antenatal classes.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*To be as involved as possible\n*To understand what to expect\n*To prepare for labour and birth\n*To be as supportive as possible", marks: 8, permittedMarks: [0,4,8], parts: [{"id":"part-1","verbatim":"Reason 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Reason 2","marks":4,"permittedMarks":[0,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2014, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2014 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2014-cl-q6-e", topicId: "lca-childcare-community-care-2-0", conceptId: "lca-childcare-community-care-sources",
+    section: "Q6", questionRef: "2014 CL Q6(e)",
+    questionText: "In addition to attending antenatal classes, identify four further sources of information on pregnancy and birth.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*GP\n*Obstetrician\n*Midwife\n*Books\n*Videos\n*The internet\n*Other couples", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Source 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Source 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Source 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Source 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2014, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2014 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2014-cl-q6-f", topicId: "lca-childcare-community-care-2-0", conceptId: "lca-childcare-community-care-preparation",
+    section: "Q6", questionRef: "2014 CL Q6(f)",
+    questionText: "Suggest four practical ways that expectant parents can prepare for the birth of their baby.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Learn about the birth process\n*Practice breathing techniques\n*Have bag packed for the hospital\n*Prepare a sleeping area for the baby at home\n*Have essential equipment sourced and ready\n*Have essential baby clothing and nappies ready\n*Have some meals pre prepared and in freezer for when parents come home\n*Have a rota of help from family and friends in place", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Way 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Way 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Way 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Way 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2014, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2014 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2014-cl-q7-a", topicId: "lca-childcare-community-care-3-0", conceptId: "lca-childcare-community-care-disabilities",
+    section: "Q7", questionRef: "2014 CL Q7(a)",
+    questionText: "State four common causes of disabilities.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Industrial accidents, e.g. falls /crushes\n*Drug overdose\n*Sporting accidents, e.g. spinal injury\n*Motor vehicle accidents, e.g. brain injury\n*Illnesses, e.g. resulting in amputation, motor problems, etc\n*Cancer\n*Strokes\n*Heart conditions\n*Exposure to infection / disease during pregnancy\n*Injury at birth\n*Inherited (genetically transmitted)", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Cause 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Cause 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Cause 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Cause 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2014, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2014 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2014-cl-q7-b", topicId: "lca-childcare-community-care-3-0", conceptId: "lca-childcare-community-care-mobility",
+    section: "Q7", questionRef: "2014 CL Q7(b)",
+    questionText: "Give four examples of disabilities where mobility (getting around, movement, etc.) may be affected.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Arthritis\n*Back problems/pain\n*Cerebral Palsy\n*Heart disease\n*Muscular dystrophy\n*Multiple Sclerosis\n*Diabetes\n*Parkinson’s disease\n*Cerebral Palsy\n*Spina bifida", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Example 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Example 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Example 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Example 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2014, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2014 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2014-cl-q7-c", topicId: "lca-childcare-community-care-3-0", conceptId: "lca-childcare-community-care-meals",
+    section: "Q7", questionRef: "2014 CL Q7(c) — Preparing and eating meals",
+    questionText: "Outline the challenges that may be experienced by a person who has a mobility impairment. Give four different examples for each area identified below.",
+    practiceFocus: "Preparing and eating meals",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Difficulty getting to a supermarket or getting around the supermarket, reaching for foods, carrying foods home, etc. in preparation for making a meal\n*Unable to do things that require co-ordination, e.g. peeling and chopping\n*Difficulty lifting heavy pots / pans on cooker or in / out of oven\n*Safety issues\n*Difficulty using a knife and fork and cutting up food when eating\n*Difficulty getting food from the plate to the mouth without spilling\n*Slow at eating or messy eating", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Example 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Example 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Example 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Example 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2014, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2014 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2014-cl-q7-c-2", topicId: "lca-childcare-community-care-3-0", conceptId: "lca-childcare-community-care-washing-and-dressing",
+    section: "Q7", questionRef: "2014 CL Q7(c) — Washing and dressing themselves",
+    questionText: "Outline the challenges that may be experienced by a person who has a mobility impairment. Give four different examples for each area identified below.",
+    practiceFocus: "Washing and dressing themselves",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Difficulty getting in /out of shower\n*Needing help when washing\n*Hard to bend down, e.g. to put on socks and shoes\n*Hard to do up laces\n*Difficulty getting clothes over their head\n*Difficulty with buttons, zips and hooks", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Example 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Example 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Example 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Example 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2014, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2014 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2014-cl-q7-d", topicId: "lca-childcare-community-care-3-0", conceptId: "lca-childcare-community-care-mobility-1",
+    section: "Q7", questionRef: "2014 CL Q7(d) — Item 1",
+    questionText: "Describe how each item shown below can support a person’s mobility.",
+    practiceFocus: "Item 1",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Helps a person to get around. Can be used to get out and about, e.g. travel on foot paths and in shopping centres, etc.", marks: 4, permittedMarks: [0,4] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Item 1",
+          "pages": [
+                15
+          ],
+          "regions": [
+                {
+                      "p": 15,
+                      "r": [
+                            0.24361,
+                            0.37055,
+                            0.47209,
+                            0.53207
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2014 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2014, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2014 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2014-cl-q7-d-2", topicId: "lca-childcare-community-care-3-0", conceptId: "lca-childcare-community-care-mobility-2",
+    section: "Q7", questionRef: "2014 CL Q7(d) — Item 2",
+    questionText: "Describe how each item shown below can support a person’s mobility.",
+    practiceFocus: "Item 2",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Specially designed to fit with wheelchair and moves as one with the wheelchair\n*Makes shopping easier as the person can push their own trolley", marks: 4, permittedMarks: [0,4] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Item 2",
+          "pages": [
+                15
+          ],
+          "regions": [
+                {
+                      "p": 15,
+                      "r": [
+                            0.24361,
+                            0.56888,
+                            0.47041,
+                            0.73278
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2014 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2014, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2014 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2014-cl-q7-d-3", topicId: "lca-childcare-community-care-3-0", conceptId: "lca-childcare-community-care-mobility-3",
+    section: "Q7", questionRef: "2014 CL Q7(d) — Item 3",
+    questionText: "Describe how each item shown below can support a person’s mobility.",
+    practiceFocus: "Item 3",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Allows the user to get up and sit down with greater ease with the help of an electric motor\n* When the motor is activated it will gently raise the user from a seated position to a standing position", marks: 4, permittedMarks: [0,4] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Item 3",
+          "pages": [
+                15
+          ],
+          "regions": [
+                {
+                      "p": 15,
+                      "r": [
+                            0.23185,
+                            0.77197,
+                            0.44521,
+                            0.93587
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2014 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2014, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2014 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2014-cl-q8-a", topicId: "lca-childcare-community-care-3-0", conceptId: "lca-childcare-community-care-inclusion",
+    section: "Q8", questionRef: "2014 CL Q8(a)",
+    questionText: "State four of the benefits of children with special needs attending school in the local community.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Students have better opportunities to improve communication skills and interact with their peers\n*Students get to know local children and make friends in their community\n*They feel less isolated\n*Helps to break down stereotyping\n*It can be more motivating\n*They have wider opportunities to expand their areas of interest, e.g. through subject choices, clubs, etc.\n*It helps to breakdown the misconceptions of other students\n*Helps everyone to accept and value individual differences", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Benefit 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Benefit 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Benefit 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Benefit 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2014, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2014 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2014-cl-q8-b", topicId: "lca-childcare-community-care-3-0", conceptId: "lca-childcare-community-care-school-transport",
+    section: "Q8", questionRef: "2014 CL Q8(b) — Transport",
+    questionText: "Outline how a child with special needs may be supported to attend his / her local school. Give two points under each heading below.",
+    practiceFocus: "Transport",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*A school transport scheme operates for children with special educational needs arising from a diagnosed disability\n*In some cases escorts are also provided\n*Ensures that the student has a reliable and accessible means of getting to/from school every day", marks: 8, permittedMarks: [0,4,8], parts: [{"id":"part-1","verbatim":"Point 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Point 2","marks":4,"permittedMarks":[0,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2014, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2014 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2014-cl-q8-b-2", topicId: "lca-childcare-community-care-3-0", conceptId: "lca-childcare-community-care-school-building",
+    section: "Q8", questionRef: "2014 CL Q8(b) — School Building",
+    questionText: "Outline how a child with special needs may be supported to attend his / her local school. Give two points under each heading below.",
+    practiceFocus: "School Building",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Entrances are accessible with ramps and automatic doors\n*Grab handles, etc available where needed\n*Disability toilets are available\n*Desk heights, work station heights, etc meet needs\n*Signage caters for all learners, e.g. Braille signage, signage with large font, correct height, etc.", marks: 8, permittedMarks: [0,4,8], parts: [{"id":"part-1","verbatim":"Point 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Point 2","marks":4,"permittedMarks":[0,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2014, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2014 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2014-cl-q8-b-3", topicId: "lca-childcare-community-care-3-0", conceptId: "lca-childcare-community-care-assistive-technology",
+    section: "Q8", questionRef: "2014 CL Q8(b) — Assistive Technology",
+    questionText: "Outline how a child with special needs may be supported to attend his / her local school. Give two points under each heading below.",
+    practiceFocus: "Assistive Technology",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Grant aid is available to schools to purchase assistive technology for students with physical/communicative disabilities to support learning, completion of homework, etc.\n*Assistive technology might include:\n*FM radio systems and classroom hearing supports for children with hearing impairments\n*Braille equipment, audio equipment, etc. for students with a visual impairment\n*Laptops with modified software, joysticks, etc. for students with physical disabilities", marks: 8, permittedMarks: [0,4,8], parts: [{"id":"part-1","verbatim":"Point 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Point 2","marks":4,"permittedMarks":[0,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2014, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2014 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2014-cl-q8-c", topicId: "lca-childcare-community-care-3-0", conceptId: "lca-childcare-community-care-special-needs-assistant",
+    section: "Q8", questionRef: "2014 CL Q8(c)",
+    questionText: "Identify four ways that a Special Needs Assistant (SNA) can support a student with special needs.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Helping student become a more independent learner\n*Supporting inclusion in the school and encouraging social skills, making friends, etc.\n*Supporting student with their physical needs, e.g. getting on / off buses\n*Assisting with toileting\n*Assisting with feeding\n*Keeping student focussed and on task\n*Repeating a teachers instructions, etc.\n*Ensuring that student gets to different classes, etc. and has everything he / she needs", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Way 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Way 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Way 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Way 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2014, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2014 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2014-cl-q8-d", topicId: "lca-childcare-community-care-3-0", conceptId: "lca-childcare-community-care-exams",
+    section: "Q8", questionRef: "2014 CL Q8(d)",
+    questionText: "Discuss the special arrangements (reasonable accommodation) that can be put in place for students with special needs for examinations. Give three points.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Using a scribe that a candidate can dictate an answer to\n*A paper that is read to a candidate\n*Print that is enlarged on an exam paper to make it easier to see and read\n*Where writing is an issue candidates answers to questions can be recorded on tape\n*Using a word -processor\n*Braille versions of questions on exam papers can be organised for students with a visual impairment\n*Modified questions, e.g. instead of visual material", marks: 12, permittedMarks: [0,4,8,12], parts: [{"id":"part-1","verbatim":"Point 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Point 2","marks":4,"permittedMarks":[0,4]},{"id":"part-3","verbatim":"Point 3","marks":4,"permittedMarks":[0,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2014, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2014 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2014-cl-q9-a", topicId: "lca-childcare-community-care-4-0", conceptId: "lca-childcare-community-care-ageing",
+    section: "Q9", questionRef: "2014 CL Q9(a)",
+    questionText: "Identify four physical changes that take place as part of the ageing process.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Skin becomes less elastic and more lined and wrinkled\n*Hair thins\n*Hair goes grey\n*Metabolism slows down\n*Height reduces\n*Hearing is affected and some sounds become harder to hear\n*Vision changes, e.g. reading glasses needed\n*Bone density reduces", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Change 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Change 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Change 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Change 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2014, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2014 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2014-cl-q9-b", topicId: "lca-childcare-community-care-4-0", conceptId: "lca-childcare-community-care-attitudes",
+    section: "Q9", questionRef: "2014 CL Q9(b)",
+    questionText: "Outline four attitudes / feelings that older people sometimes have about themselves or others as they get older.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Can be negative, e.g.\n*Feelings of incompetence or worthlessness\n*Sense of being a burden\n*Adverse to taking risk\n*Depression, e.g. due to partner, peers or friends dying, ill health, etc.\n*Frustration, e.g. due to mental loss\n*Mind set e.g. set in their ways, they are right and everyone else is wrong\n*Fear / concern, e.g. about crime, finances, etc.\n\nCan be positive, e.g.\n*Age is just a number; it does not define who you are or what you can do\n*Able to be themselves, not worried what others think\n*Family reared so it’s time to focus on themselves\n*Time to do what they want\n*Live for the moment and don’t put things off\n*Enjoy each day and don’t look back", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Attitude 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Attitude 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Attitude 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Attitude 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2014, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2014 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2014-cl-q9-c", topicId: "lca-childcare-community-care-4-0", conceptId: "lca-childcare-community-care-fall-risks",
+    section: "Q9", questionRef: "2014 CL Q9(c)",
+    questionText: "Give four reasons why the risk of falling increases with age.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Eye sight may be affected\n* Blood pressure can drop suddenly affecting balance\n*Balance and co-ordination are not as good as they used to be\n*Reflexes and reaction time isn’t as quick\n*Muscle strength declines and joint flexibility changes especially in the legs\n*Limited or slow movement, e.g. where there is a lack of exercise taken\n*Some medications cause disorientation, dizziness, light headedness, etc.", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Reason 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Reason 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Reason 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Reason 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2014, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2014 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2014-cl-q9-d", topicId: "lca-childcare-community-care-4-0", conceptId: "lca-childcare-community-care-prevention",
+    section: "Q9", questionRef: "2014 CL Q9(d)",
+    questionText: "Suggest four practical ways that the risk of falling can be reduced for older people.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Exercise regularly to help improve balance and co-ordination\n*Use handrail going down stairs\n*Be careful not to carry items that restrict the view of steps\n*Make sure areas are well lit, e.g. hallways, stairs, etc.\n*Wear suitable shoes, e.g. with non slip soles\n*Wear clothes that fit properly, e.g. no long trailing trousers, coats, etc.\n*Don’t leave clutter on the floor where it can cause an accident\n*Be careful around pets in case you stumble on them\n*Secure rugs with non slip backing or remove rugs with curling edges\n*Use a rail / grab bar for support in the shower\n*Take your time when answering the door / phone, don’t rush.", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Way 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Way 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Way 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Way 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2014, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2014 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2014-cl-q9-e", topicId: "lca-childcare-community-care-4-0", conceptId: "lca-childcare-community-care-effects",
+    section: "Q9", questionRef: "2014 CL Q9(e)",
+    questionText: "Discuss the effects that a fall can have on an older person. Give four points.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Fear of falling again might prevent a person from engaging in certain activities again.\n*The older person may stay at home thinking that this is a safer option\n*The older person may not want to engage in exercise such as walking which may in fact have the effect of making the older person more at risk of falling again\n*Loss of independence, e.g. needing help with certain tasks, e.g. domestic chores\n*Reduced social interaction and loneliness because of fear of going out", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Point 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Point 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Point 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Point 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2014, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2014 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2014-cl-q10-a", topicId: "lca-childcare-community-care-4-0", conceptId: "lca-childcare-community-care-talents",
+    section: "Q10", questionRef: "2014 CL Q10(a)",
+    questionText: "Identify four different types of experience, skills or talents that an older person might have.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "* Experience / skills from previous employment\n*Able to speak a second language\n*Cooking skills\n*Craft skills\n*Gardening skills\n*DIY skills\n*Childcare\n*Sports skills\n*Music/singing\n*Drama\n*History of the area", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Type 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Type 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Type 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Type 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Older people",
+          "pages": [
+                20
+          ],
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0.27536,
+                            0.07981,
+                            0.76342,
+                            0.28872
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2014 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2014, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2014 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2014-cl-q10-b", topicId: "lca-childcare-community-care-4-0", conceptId: "lca-childcare-community-care-sharing",
+    section: "Q10", questionRef: "2014 CL Q10(b)",
+    stem: "Identify four different types of experience, skills or talents that an older person might have.",
+    questionText: "Suggest four practical ways that these experiences, skills or talents might be shared with others.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Within the family, e.g. passed from grandparent to grandchild\n*Through active retirement groups\n*Through volunteering\n*Helping out neighbours\n*Helping out in schools in classrooms, etc.\n*Writing about their skills and experiences", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Way 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Way 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Way 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Way 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2014, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2014 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2014-cl-q10-c", topicId: "lca-childcare-community-care-4-0", conceptId: "lca-childcare-community-care-community",
+    section: "Q10", questionRef: "2014 CL Q10(c)",
+    questionText: "Identify four reasons why it is important for an older person to be actively involved in his / her community.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*To feel valued\n*To prevent boredom\n*To have social contact with other people and have friends\n*To prevent loneliness and isolation\n*To avoid depression\n*Valuable skills, experience wisdom, etc. to give to others\n*Positive health benefits, exercise, etc.", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Reason 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Reason 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Reason 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Reason 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2014, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2014 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2014-cl-q10-d", topicId: "lca-childcare-community-care-4-0", conceptId: "lca-childcare-community-care-campaigns",
+    section: "Q10", questionRef: "2014 CL Q10(d)",
+    questionText: "Voluntary groups that are set up to support older people sometimes run awareness raising campaigns. Identify four topics / themes the voluntary groups might support or promote.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Visiting older people especially during winter time\n*Helping older people out, e.g. maintenance, shopping, etc.\n*Highlighting the difficulty some older people have to make ends meet, e.g. budget submissions to government\n*Influencing policy and anti age discrimination\n*Positive ageing – highlighting the positive aspects of ageing and older peoples contribution to their communities\n*Fundraising campaigns to help those experiencing poverty\n*Access to quality services", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Topic 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Topic 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Topic 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Topic 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-29"}, kind: "question",
+    year: 2014, level: "common",
+    paperFileid: "LB846CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Childcare/Community Care 2014 Common Level — © State Examinations Commission.",
+    id: "lca-childcare-community-care-2014-cl-q10-e", topicId: "lca-childcare-community-care-4-0", conceptId: "lca-childcare-community-care-national-organisations",
+    section: "Q10", questionRef: "2014 CL Q10(e)",
+    questionText: "Name three national organisations that support or promote the needs and interests of older people.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "*Active Retirement Ireland\n*Age and Opportunity\n*Friends of the Elderly\n*Age Action Ireland\n*Irish Association of Older People\n*St Vincent de Paul", marks: 12, permittedMarks: [0,4,8,12], parts: [{"id":"part-1","verbatim":"Organisation 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Organisation 2","marks":4,"permittedMarks":[0,4]},{"id":"part-3","verbatim":"Organisation 3","marks":4,"permittedMarks":[0,4]}] },
+    ],
+  } as SecCard,
 ];
