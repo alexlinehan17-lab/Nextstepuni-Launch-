@@ -1,0 +1,174 @@
+{
+  "year": 2010,
+  "fileid": "LB846CLP000EV.pdf",
+  "paperSha256": "ae7c4847f5182617fd812f688eb8be196f8bc5c5229baba63cc36da63d982d33",
+  "schemeSha256": "d596455b822fe7bbe5d06494e333e9f702ff44abc8f6dffb35c3e1eb4abb8e4f",
+  "directionsPage": 1,
+  "attempt": "Answer four questions from four different sections. Choose at most one question per pair (Q1 or Q2, Q3 or Q4, Q5 or Q6, Q7 or Q8, Q9 or Q10). Each question carries 60 marks.",
+  "choiceReview": {
+    "1a": "All four fixtures are compulsory. For each fixture keep both details of the risk with the prevention measure.",
+    "1b": "The definition is separate. The named example and its description must agree.",
+    "1c": "Calling the ambulance and giving the number share the first four marks. Two further points are required.",
+    "3a": "Six different skills are required across all three photos. Allow two per photo.",
+    "3b": "Show all three photographs to make the exclusion of visible equipment clear.",
+    "4b": "Health and development have separate sets of three reasons.",
+    "4c": "The two movement sizes and their corresponding examples are priced separately for each category.",
+    "5b": "Two methods with an advantage and a disadvantage for each. Keep all six parts under the same instruction.",
+    "6c": "The three numbers name stages, not optional questions. Match all three diagrams in printed order.",
+    "6d": "The five true or false judgements share one table. Printed ticks read by column on scheme page 14 give True, False, False, True, True.",
+    "7a": "Help and support refer to the same four sources. Give the situation when asking the follow-up.",
+    "9f": "Four factors in total across restrictions or discouragement, mental or physical."
+  },
+  "pagesByQuestion": [
+    [
+      2,
+      3,
+      3
+    ],
+    [
+      4,
+      4,
+      4,
+      4,
+      5,
+      5,
+      5
+    ],
+    [
+      6,
+      6,
+      7,
+      7,
+      7
+    ],
+    [
+      8,
+      8,
+      8,
+      9,
+      9
+    ],
+    [
+      10,
+      10,
+      11,
+      11,
+      11
+    ],
+    [
+      12,
+      12,
+      12,
+      13,
+      13
+    ],
+    [
+      14,
+      14,
+      14,
+      15,
+      15
+    ],
+    [
+      16,
+      16,
+      16,
+      16,
+      16,
+      17
+    ],
+    [
+      18,
+      18,
+      18,
+      19,
+      19,
+      19
+    ],
+    [
+      20,
+      20,
+      20,
+      20,
+      21,
+      21,
+      21
+    ]
+  ],
+  "marksByQuestion": [
+    [
+      32,
+      16,
+      12
+    ],
+    [
+      12,
+      8,
+      8,
+      12,
+      4,
+      8,
+      8
+    ],
+    [
+      18,
+      9,
+      12,
+      12,
+      9
+    ],
+    [
+      12,
+      18,
+      6,
+      12,
+      12
+    ],
+    [
+      8,
+      20,
+      8,
+      12,
+      12
+    ],
+    [
+      12,
+      12,
+      9,
+      15,
+      12
+    ],
+    [
+      24,
+      12,
+      8,
+      8,
+      8
+    ],
+    [
+      4,
+      4,
+      12,
+      12,
+      12,
+      16
+    ],
+    [
+      12,
+      8,
+      12,
+      4,
+      12,
+      12
+    ],
+    [
+      4,
+      12,
+      4,
+      12,
+      8,
+      12,
+      8
+    ]
+  ]
+}
