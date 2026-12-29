@@ -60,7 +60,7 @@ async function install(dir, args) {
 test('all three tool consumers resolve the fixed upstream tar', () => {
   for (const consumer of ['node-gyp', '@capacitor/cli', 'firebase-tools']) {
     const toolRequire = createRequire(require.resolve(`${consumer}/package.json`));
-    assert.equal(toolRequire('tar/package.json').version, '8.0.5');
+    assert.equal(toolRequire('tar/package.json').version, '8.1.6');
   }
 });
 

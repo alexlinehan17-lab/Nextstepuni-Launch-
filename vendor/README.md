@@ -23,10 +23,11 @@ the pinned upstream pull request.
 
 ## tar 8 / node-gyp compatibility (2 December 2026)
 
-The root override pins official `tar@8.0.5`. Upstream's 8.0.0 release fixes the
+The root override pins official `tar@8.1.6`. Upstream's 8.0.0 release fixes the
 symlink containment advisories affecting tar 7, but removes its Node writable
 extraction stream: https://github.com/isaacs/node-tar/releases/tag/v8.0.0
-The latest parser corrections are in https://github.com/isaacs/node-tar/releases/tag/v8.0.5.
+This pin includes the fixes in [8.1.4](https://github.com/advisories/GHSA-q6pp-gp3x-fc7h)
+and [8.1.5](https://github.com/advisories/GHSA-qxp6-2fh7-hvwj).
 
 `node-gyp-13.0.1-nextstepuni.1.tgz` is a private local compatibility build,
 not an upstream release or a fork of the security-sensitive tar implementation.
@@ -34,7 +35,8 @@ Its MIT licence and all 109 upstream files remain. Only `lib/install.js` and
 `package.json` differ from npm `node-gyp@13.0.1`. The two-line source change in
 `node-gyp-tar8.patch` passes the existing checksummed download iterable through
 tar 8's `input` option. Filtering, strip count, warnings, checksum verification
-and failure cleanup are unchanged. Metadata pins tar8.0.5 and records provenance.
+and failure cleanup are unchanged. The packaged dependency still names tar 8.0.5.
+The root override sets the installed version for all three consumers.
 The existing file-based extraction remains unchanged. Capacitor and Firebase
 already use compatible file-based promise APIs.
 
