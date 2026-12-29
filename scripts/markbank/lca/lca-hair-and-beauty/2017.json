@@ -1,0 +1,139 @@
+{
+  "year": 2017,
+  "fileid": "LB850CLP000EV.pdf",
+  "paperSha256": "de34350dbc2889601541361fdf371bd76d2fbaaee4ccffd4e392cf156273bda4",
+  "schemeSha256": "921d24395066f936fcd9f0cff1c96d9275db32a9c93f1ba410465f6573f3060d",
+  "directionsPage": 1,
+  "attempt": "One of each pair (Q1 or Q2, Q3 or Q4, Q5 or Q6, Q7 or Q8). Each question carries 60 marks.",
+  "choiceReview": {
+    "1a": "Choose is the career decision, four reasons.",
+    "1d": "All four duty headings are required, two duties per heading.",
+    "1e": "Two linked challenge and reason pairs, four marks for each challenge and each reason.",
+    "2b": "Both photographs are compulsory. Each has a hazard, a risk and an action. Either eliminating or reducing the risk answers the last prompt.",
+    "3c": "Both name and purpose are assessed for the same items.",
+    "4a": "Select describes what the client does, give three ways.",
+    "4d": "Answer under all four headings for this hairstyle. Two points earn six marks per heading.",
+    "6a": "One design from A to D. Two marks for selection plus four reasons worth 3, 3, 2 and 2. Carry all four photographs.",
+    "6b": "Carry the designs and the first selection instruction into the materials prompt.",
+    "7c": "Other products excludes deodorant. Carry 7(b).",
+    "8e": "Both name and three ways to care for the condition use the same picture.",
+    "8f": "Two points. Other options means alternatives to tanning.",
+    "2c": "Four items in total across either kind of salon."
+  },
+  "pagesByQuestion": [
+    [
+      2,
+      2,
+      2,
+      3,
+      3
+    ],
+    [
+      4,
+      4,
+      5,
+      5,
+      5
+    ],
+    [
+      6,
+      6,
+      7,
+      7,
+      7
+    ],
+    [
+      8,
+      8,
+      8,
+      9
+    ],
+    [
+      10,
+      10,
+      10,
+      11,
+      11
+    ],
+    [
+      12,
+      13,
+      13,
+      13,
+      13
+    ],
+    [
+      14,
+      14,
+      14,
+      15,
+      15
+    ],
+    [
+      16,
+      16,
+      16,
+      16,
+      17,
+      17
+    ]
+  ],
+  "marksByQuestion": [
+    [
+      12,
+      8,
+      8,
+      16,
+      16
+    ],
+    [
+      12,
+      16,
+      12,
+      12,
+      8
+    ],
+    [
+      12,
+      12,
+      12,
+      12,
+      12
+    ],
+    [
+      12,
+      12,
+      12,
+      24
+    ],
+    [
+      12,
+      12,
+      12,
+      12,
+      12
+    ],
+    [
+      12,
+      12,
+      12,
+      12,
+      12
+    ],
+    [
+      12,
+      12,
+      12,
+      12,
+      12
+    ],
+    [
+      12,
+      12,
+      6,
+      12,
+      12,
+      6
+    ]
+  ]
+}

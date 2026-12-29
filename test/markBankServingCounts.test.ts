@@ -23,7 +23,7 @@ describe('Mark Bank advertised card totals', () => {
     const id = 'lca-hair-and-beauty';
     expect(isShownDeck(id)).toBe(true);
     const cards = await loadCards(id, 'common');
-    const years = [2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026];
+    const years = [2014, 2015, 2016, 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026];
     expect([...new Set(cards.map(card => card.year))].sort()).toEqual(years);
     for (const year of years) {
       const review = JSON.parse(readFileSync(`scripts/markbank/lca/${id}/${year}.json`, 'utf8')) as {
