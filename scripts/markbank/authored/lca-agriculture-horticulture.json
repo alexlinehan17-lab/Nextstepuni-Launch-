@@ -1,0 +1,4767 @@
+[
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q1-a",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2026 CL Q1(a)",
+    "topicId": "lca-agriculture-horticulture-1-0",
+    "conceptId": "lca-agriculture-horticulture-living-non-living-soil",
+    "questionText": "Name a living and a non-living part of a soil.",
+    "kind": "question",
+    "totalMarks": 10,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Living: worms / insects / microbes / bugs / germs / bacteria / fauna / flora Non-living: water / air / dead leaves / clay / stones / sand / loam / peat / chalk / silt",
+        "marks": 10,
+        "permittedMarks": [
+          0,
+          5,
+          10
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Living",
+            "marks": 5,
+            "permittedMarks": [
+              0,
+              5
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Non-living",
+            "marks": 5,
+            "permittedMarks": [
+              0,
+              5
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      3
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q1-b",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2026 CL Q1(b) — Tool",
+    "topicId": "lca-agriculture-horticulture-1-0",
+    "conceptId": "lca-agriculture-horticulture-dibber-tool",
+    "questionText": "Identify the tool shown in the photograph.",
+    "practiceFocus": "Tool",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Garden tool",
+      "pages": [
+        2
+      ],
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0.77686,
+            0.29145,
+            0.90824,
+            0.4576
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Agriculture/Horticulture 2026 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 5,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Dibber / dibble / dibbler",
+        "marks": 5,
+        "permittedMarks": [
+          0,
+          5
+        ]
+      }
+    ],
+    "schemePages": [
+      3
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q1-b-2",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2026 CL Q1(b) — Use",
+    "topicId": "lca-agriculture-horticulture-1-0",
+    "conceptId": "lca-agriculture-horticulture-dibber-use",
+    "questionText": "State a use for this tool.",
+    "stem": "Identify the tool shown in the photograph.",
+    "practiceFocus": "Use",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Garden tool",
+      "pages": [
+        2
+      ],
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0.77686,
+            0.29145,
+            0.90824,
+            0.4576
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Agriculture/Horticulture 2026 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 5,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Planting bulbs / make holes for planting (seeds or seedlings) / measuring depth / draw planting lines",
+        "marks": 5,
+        "permittedMarks": [
+          0,
+          5
+        ]
+      }
+    ],
+    "schemePages": [
+      3
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q1-c",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2026 CL Q1(c)",
+    "topicId": "lca-agriculture-horticulture-1-0",
+    "conceptId": "lca-agriculture-horticulture-fertiliser-elements",
+    "questionText": "Name two of the three main elements in this fertiliser.",
+    "stem": "An example of a common commercial fertiliser is 10:10:20.",
+    "kind": "question",
+    "totalMarks": 10,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "1. Nitrogen or N / Phosphorous or P / Potassium or K",
+        "marks": 10,
+        "permittedMarks": [
+          0,
+          5,
+          10
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Element 1",
+            "marks": 5,
+            "permittedMarks": [
+              0,
+              5
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Element 2",
+            "marks": 5,
+            "permittedMarks": [
+              0,
+              5
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      3
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q1-d",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2026 CL Q1(d) — Meaning",
+    "topicId": "lca-agriculture-horticulture-1-1",
+    "conceptId": "lca-agriculture-horticulture-hard-landscaping-meaning",
+    "questionText": "Why do you think some garden features are described as ‘hard’?",
+    "practiceFocus": "Meaning",
+    "kind": "question",
+    "totalMarks": 5,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Non-plant feature / structural / inanimate elements of garden design or explained / made of solid materials such as concrete / stone / wood or metal / plastic / fabric",
+        "marks": 5,
+        "permittedMarks": [
+          0,
+          5
+        ]
+      }
+    ],
+    "schemePages": [
+      3
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q1-d-2",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2026 CL Q1(d) — Example",
+    "topicId": "lca-agriculture-horticulture-1-1",
+    "conceptId": "lca-agriculture-horticulture-hard-landscaping-example",
+    "questionText": "Name one example of this type of ‘hard’ feature commonly found in gardens.",
+    "stem": "Why do you think some garden features are described as ‘hard’?",
+    "practiceFocus": "Example",
+    "kind": "question",
+    "totalMarks": 5,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Any valid example – e.g. patio / deck / garden furniture / pots or containers / barbeque / fences or gates / ornaments / bird box / water feature / rocks",
+        "marks": 5,
+        "permittedMarks": [
+          0,
+          5
+        ]
+      }
+    ],
+    "schemePages": [
+      3
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q1-e",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2026 CL Q1(e)",
+    "topicId": "lca-agriculture-horticulture-1-1",
+    "conceptId": "lca-agriculture-horticulture-spring-flowers",
+    "questionText": "Identify the spring flowers shown in the photographs below.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Spring flowers",
+      "pages": [
+        2
+      ],
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0.16128,
+            0.69121,
+            0.84003,
+            0.8361
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Agriculture/Horticulture 2026 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 10,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "entry-1",
+        "kind": "criterion",
+        "verbatim": "Daffodil",
+        "marks": 5,
+        "permittedMarks": [
+          0,
+          5
+        ],
+        "contextNote": "Left"
+      },
+      {
+        "id": "entry-2",
+        "kind": "criterion",
+        "verbatim": "Tulip",
+        "marks": 5,
+        "permittedMarks": [
+          0,
+          5
+        ],
+        "contextNote": "Right"
+      }
+    ],
+    "schemePages": [
+      3
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q1-f",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2026 CL Q1(f)",
+    "topicId": "lca-agriculture-horticulture-1-1",
+    "conceptId": "lca-agriculture-horticulture-lawn-moss",
+    "questionText": "Name two ways gardeners can remove moss from lawns.",
+    "kind": "question",
+    "totalMarks": 10,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Improve drainage / aerate / add sand / moss killer (iron sulphate) / manual raking / scarify / add fertiliser / trim trees and shrubs to remove shade / add lime / manual removal / reseed the lawn",
+        "marks": 10,
+        "permittedMarks": [
+          0,
+          5,
+          10
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Method 1",
+            "marks": 5,
+            "permittedMarks": [
+              0,
+              5
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Method 2",
+            "marks": 5,
+            "permittedMarks": [
+              0,
+              5
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      4
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q1-g",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2026 CL Q1(g)",
+    "topicId": "lca-agriculture-horticulture-1-2",
+    "conceptId": "lca-agriculture-horticulture-health-and-wellbeing",
+    "questionText": "State two ways in which they can contribute to our health and wellbeing.",
+    "stem": "Flowers, fruit and vegetables are important for our health and wellbeing.",
+    "kind": "question",
+    "totalMarks": 10,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "1. Flowers – aesthetics / gardening as exercise / produces oxygen / source of vitamins and minerals / reduce anxiety / other valid answer 2. Fruit / Vegetables – source of vitamins + minerals / fibre / provides nutrition (sustenance) / used for growth / other valid answer",
+        "marks": 10,
+        "permittedMarks": [
+          0,
+          5,
+          10
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Way 1",
+            "marks": 5,
+            "permittedMarks": [
+              0,
+              5
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Way 2",
+            "marks": 5,
+            "permittedMarks": [
+              0,
+              5
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      4
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q1-h",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2026 CL Q1(h) — Structure",
+    "topicId": "lca-agriculture-horticulture-1-2",
+    "conceptId": "lca-agriculture-horticulture-cloche-structure",
+    "questionText": "Identify the structure labelled X in the photograph.",
+    "practiceFocus": "Structure",
+    "kind": "question",
+    "totalMarks": 5,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Cloche / plant protector",
+        "marks": 5,
+        "permittedMarks": [
+          0,
+          5
+        ]
+      }
+    ],
+    "schemePages": [
+      4
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    },
+    "questionFigureKey": "lca-agriculture-horticulture-2026-cl-q1-h-p3",
+    "questionFigureIncludesPrompt": false,
+    "labelKey": [
+      {
+        "letter": "X",
+        "meaning": "Cloche / plant protector",
+        "askedInThisQuestion": true
+      }
+    ]
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q1-h-2",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2026 CL Q1(h) — Use",
+    "topicId": "lca-agriculture-horticulture-1-2",
+    "conceptId": "lca-agriculture-horticulture-cloche-use",
+    "questionText": "State the main use for this structure in gardens.",
+    "stem": "Identify the structure labelled X in the photograph.",
+    "practiceFocus": "Use",
+    "kind": "question",
+    "totalMarks": 5,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "To extend growing season / protection (of plants) against poor weather / protect against frost / damage from animals / warms the soil before planting",
+        "marks": 5,
+        "permittedMarks": [
+          0,
+          5
+        ]
+      }
+    ],
+    "schemePages": [
+      4
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    },
+    "questionFigureKey": "lca-agriculture-horticulture-2026-cl-q1-h-p3",
+    "questionFigureIncludesPrompt": false
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q1-i",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2026 CL Q1(i) — Pest",
+    "topicId": "lca-agriculture-horticulture-1-2",
+    "conceptId": "lca-agriculture-horticulture-slug-pest",
+    "questionText": "Name the garden pest shown in the photograph.",
+    "practiceFocus": "Pest",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Garden pest",
+      "pages": [
+        3
+      ],
+      "regions": [
+        {
+          "p": 3,
+          "r": [
+            0.68412,
+            0.48872,
+            0.91092,
+            0.59727
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Agriculture/Horticulture 2026 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 5,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Slug",
+        "marks": 5,
+        "permittedMarks": [
+          0,
+          5
+        ]
+      }
+    ],
+    "schemePages": [
+      4
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q1-i-2",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2026 CL Q1(i) — Effect",
+    "topicId": "lca-agriculture-horticulture-1-2",
+    "conceptId": "lca-agriculture-horticulture-slug-effect",
+    "questionText": "State one way this pest can affect flowers or fruit or vegetables.",
+    "stem": "Name the garden pest shown in the photograph.",
+    "practiceFocus": "Effect",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Garden pest",
+      "pages": [
+        3
+      ],
+      "regions": [
+        {
+          "p": 3,
+          "r": [
+            0.68412,
+            0.48872,
+            0.91092,
+            0.59727
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Agriculture/Horticulture 2026 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 5,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Eats or damage the leaves or roots or plant / makes holes",
+        "marks": 5,
+        "permittedMarks": [
+          0,
+          5
+        ]
+      }
+    ],
+    "schemePages": [
+      4
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q1-j",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2026 CL Q1(j) — Organisation",
+    "topicId": "lca-agriculture-horticulture-1-3",
+    "conceptId": "lca-agriculture-horticulture-forestry-support-organisation",
+    "questionText": "Name an organisation that supports forestry in Ireland.",
+    "practiceFocus": "Organisation",
+    "kind": "question",
+    "totalMarks": 5,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Coillte / Teagasc / OPW / Irish timber growers association / Greenbelt / DAFM / Irish Forestry owners / Irish Forestry and Forest Producers / Bord na Móna / Society of Irish Foresters (SIF) / IFA Farm Forestry / Tree council of Ireland / Native Woodland Trust / An Taisce / other valid example",
+        "marks": 5,
+        "permittedMarks": [
+          0,
+          5
+        ]
+      }
+    ],
+    "schemePages": [
+      4
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q1-j-2",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2026 CL Q1(j) — Support",
+    "topicId": "lca-agriculture-horticulture-1-3",
+    "conceptId": "lca-agriculture-horticulture-forestry-support-support",
+    "questionText": "State one way in which this organisation supports forestry.",
+    "stem": "Name an organisation that supports forestry in Ireland.",
+    "practiceFocus": "Support",
+    "kind": "question",
+    "totalMarks": 5,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "To manage the state forest / plant new woodlands / enhance biodiversity / provide advice / provides grants or money",
+        "marks": 5,
+        "permittedMarks": [
+          0,
+          5
+        ]
+      }
+    ],
+    "schemePages": [
+      4
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q1-k",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2026 CL Q1(k)",
+    "topicId": "lca-agriculture-horticulture-1-3",
+    "conceptId": "lca-agriculture-horticulture-tree-leaves",
+    "questionText": "Identify the trees from the leaves A and B shown in the photographs.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Leaves A and B",
+      "pages": [
+        4
+      ],
+      "regions": [
+        {
+          "p": 4,
+          "r": [
+            0.22513,
+            0.09145,
+            0.78962,
+            0.2791
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Agriculture/Horticulture 2026 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 10,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "entry-1",
+        "kind": "criterion",
+        "verbatim": "(Horse) chestnut",
+        "marks": 5,
+        "permittedMarks": [
+          0,
+          5
+        ],
+        "contextNote": "A"
+      },
+      {
+        "id": "entry-2",
+        "kind": "criterion",
+        "verbatim": "Birch",
+        "marks": 5,
+        "permittedMarks": [
+          0,
+          5
+        ],
+        "contextNote": "B"
+      }
+    ],
+    "schemePages": [
+      5
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q1-l",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2026 CL Q1(l) — Effect",
+    "topicId": "lca-agriculture-horticulture-1-3",
+    "conceptId": "lca-agriculture-horticulture-wind-and-trees-effect",
+    "questionText": "What effect can strong wind have on trees?",
+    "practiceFocus": "Effect",
+    "kind": "question",
+    "totalMarks": 5,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Damage the tree or description / uproot or fall down / kill / break branches / bend branches / lose leaves or leaves blown off",
+        "marks": 5,
+        "permittedMarks": [
+          0,
+          5
+        ]
+      }
+    ],
+    "schemePages": [
+      5
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q1-l-2",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2026 CL Q1(l) — Protection",
+    "topicId": "lca-agriculture-horticulture-1-3",
+    "conceptId": "lca-agriculture-horticulture-wind-and-trees-protection",
+    "questionText": "How can young trees be protected against wind?",
+    "practiceFocus": "Protection",
+    "kind": "question",
+    "totalMarks": 5,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Stake / tie / windbreak or behind fence / sheltered location",
+        "marks": 5,
+        "permittedMarks": [
+          0,
+          5
+        ]
+      }
+    ],
+    "schemePages": [
+      5
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q1-m",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2026 CL Q1(m) — Plant",
+    "topicId": "lca-agriculture-horticulture-1-4",
+    "conceptId": "lca-agriculture-horticulture-clover-plant",
+    "questionText": "Identify the plant shown in the photograph.",
+    "practiceFocus": "Plant",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Grassland plant",
+      "pages": [
+        4
+      ],
+      "regions": [
+        {
+          "p": 4,
+          "r": [
+            0.61792,
+            0.58052,
+            0.9042,
+            0.71045
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Agriculture/Horticulture 2026 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 5,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "(White) Clover",
+        "marks": 5,
+        "permittedMarks": [
+          0,
+          5
+        ]
+      }
+    ],
+    "schemePages": [
+      5
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q1-m-2",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2026 CL Q1(m) — Importance",
+    "topicId": "lca-agriculture-horticulture-1-4",
+    "conceptId": "lca-agriculture-horticulture-clover-importance",
+    "questionText": "Why is this an important plant in grassland?",
+    "stem": "Identify the plant shown in the photograph.",
+    "practiceFocus": "Importance",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Grassland plant",
+      "pages": [
+        4
+      ],
+      "regions": [
+        {
+          "p": 4,
+          "r": [
+            0.61792,
+            0.58052,
+            0.9042,
+            0.71045
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Agriculture/Horticulture 2026 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 5,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Adds protein or add more nutrients / fix nitrogen / palatable / nutritious / increase biodiversity / feed insects / good yield of plants or animals / easily digestible / fertilise the grass",
+        "marks": 5,
+        "permittedMarks": [
+          0,
+          5
+        ]
+      }
+    ],
+    "schemePages": [
+      5
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q1-n",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2026 CL Q1(n)",
+    "topicId": "lca-agriculture-horticulture-1-4",
+    "conceptId": "lca-agriculture-horticulture-topping-grass",
+    "questionText": "State two benefits of topping grass.",
+    "kind": "question",
+    "totalMarks": 10,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Higher yields / promotes tillering (spreads out) / seed heads removed / grass grows better / controls weeds / improves quality (uniformity)",
+        "marks": 10,
+        "permittedMarks": [
+          0,
+          5,
+          10
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Benefit 1",
+            "marks": 5,
+            "permittedMarks": [
+              0,
+              5
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Benefit 2",
+            "marks": 5,
+            "permittedMarks": [
+              0,
+              5
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      5
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q1-o",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2026 CL Q1(o) — Meaning",
+    "topicId": "lca-agriculture-horticulture-1-4",
+    "conceptId": "lca-agriculture-horticulture-silage-effluent-meaning",
+    "questionText": "What is silage effluent?",
+    "practiceFocus": "Meaning",
+    "kind": "question",
+    "totalMarks": 5,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "(Acidic) liquid released from silage crops which contains pollutants or enriched with nutrients and water / mixture of juices from grass and acid / run off",
+        "marks": 5,
+        "permittedMarks": [
+          0,
+          5
+        ]
+      }
+    ],
+    "schemePages": [
+      6
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q1-o-2",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2026 CL Q1(o) — Prevention",
+    "topicId": "lca-agriculture-horticulture-1-4",
+    "conceptId": "lca-agriculture-horticulture-silage-effluent-prevention",
+    "questionText": "State how a farmer can prevent leakage of effluent on farms.",
+    "stem": "What is silage effluent?",
+    "practiceFocus": "Prevention",
+    "kind": "question",
+    "totalMarks": 5,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Store silage on a concrete base / check base for cracks or damage / do not overfill the pit / ensure drains or pipes are kept clear to allow effluent into storage / correct cover on drainage channels / wrap (seal) bales correctly / ensure drains or pipes to remove effluent are not damaged (cracked)",
+        "marks": 5,
+        "permittedMarks": [
+          0,
+          5
+        ]
+      }
+    ],
+    "schemePages": [
+      6
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q1-p",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2026 CL Q1(p)",
+    "topicId": "lca-agriculture-horticulture-1-5",
+    "conceptId": "lca-agriculture-horticulture-culling",
+    "questionText": "State two reasons why animals are culled on farms.",
+    "kind": "question",
+    "totalMarks": 10,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Age / infertility / poor health / mastitis / injury or persistent lameness / low productivity / low milk yield / disease or named (notifiable) disease / dangerous",
+        "marks": 10,
+        "permittedMarks": [
+          0,
+          5,
+          10
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Reason 1",
+            "marks": 5,
+            "permittedMarks": [
+              0,
+              5
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Reason 2",
+            "marks": 5,
+            "permittedMarks": [
+              0,
+              5
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      6
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q1-q",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2026 CL Q1(q) — Photograph",
+    "topicId": "lca-agriculture-horticulture-1-5",
+    "conceptId": "lca-agriculture-horticulture-cattle-breeds-photograph",
+    "questionText": "Identify the breed of animal shown in the photograph.",
+    "practiceFocus": "Photograph",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Cattle breed",
+      "pages": [
+        5
+      ],
+      "regions": [
+        {
+          "p": 5,
+          "r": [
+            0.63775,
+            0.36615,
+            0.90538,
+            0.49347
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Agriculture/Horticulture 2026 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 5,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Charolais",
+        "marks": 5,
+        "permittedMarks": [
+          0,
+          5
+        ]
+      }
+    ],
+    "schemePages": [
+      6
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q1-q-2",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2026 CL Q1(q) — Another breed",
+    "topicId": "lca-agriculture-horticulture-1-5",
+    "conceptId": "lca-agriculture-horticulture-cattle-breeds-another-breed",
+    "questionText": "State another common breed of cattle found in Ireland.",
+    "stem": "Identify the breed of animal shown in the photograph.",
+    "practiceFocus": "Another breed",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Cattle breed",
+      "pages": [
+        5
+      ],
+      "regions": [
+        {
+          "p": 5,
+          "r": [
+            0.63775,
+            0.36615,
+            0.90538,
+            0.49347
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Agriculture/Horticulture 2026 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 5,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Other valid example",
+        "marks": 5,
+        "permittedMarks": [
+          0,
+          5
+        ]
+      }
+    ],
+    "schemePages": [
+      6
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q1-r",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2026 CL Q1(r) — Risk",
+    "topicId": "lca-agriculture-horticulture-1-5",
+    "conceptId": "lca-agriculture-horticulture-winter-housing-risk",
+    "questionText": "State one risk associated with housing animals over winter.",
+    "practiceFocus": "Risk",
+    "kind": "question",
+    "totalMarks": 5,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "To get sick or develop pneumonia / injury / lameness / spread of external parasites such as lice and mites / safety of farmer / other valid risk",
+        "marks": 5,
+        "permittedMarks": [
+          0,
+          5
+        ]
+      }
+    ],
+    "schemePages": [
+      6
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q1-r-2",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2026 CL Q1(r) — Prevention",
+    "topicId": "lca-agriculture-horticulture-1-5",
+    "conceptId": "lca-agriculture-horticulture-winter-housing-prevention",
+    "questionText": "How could this risk stated above be reduced?",
+    "stem": "State one risk associated with housing animals over winter.",
+    "practiceFocus": "Prevention",
+    "kind": "question",
+    "totalMarks": 5,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Good ventilation / stocking rate or avoid overcrowding / have a hoof care plan / isolate sick animals / dose or vaccinate animals before housing / keep shed clean (disinfect / power hose) / animals in secure pens or escape route for farmer / other valid answer",
+        "marks": 5,
+        "permittedMarks": [
+          0,
+          5
+        ]
+      }
+    ],
+    "schemePages": [
+      6
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q2-a",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2026 CL Q2(a)",
+    "topicId": "lca-agriculture-horticulture-1-0",
+    "conceptId": "lca-agriculture-horticulture-photosynthesis",
+    "questionText": "The process by which plants make food using water and carbon dioxide is called",
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Photosynthesis",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          3
+        ]
+      }
+    ],
+    "schemePages": [
+      7
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q2-b",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2026 CL Q2(b)",
+    "topicId": "lca-agriculture-horticulture-1-0",
+    "conceptId": "lca-agriculture-horticulture-soil-improvers",
+    "questionText": "Write each function from column C into column B to match a word in column A. See shaded example.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Materials and functions",
+      "pages": [
+        6
+      ],
+      "regions": [
+        {
+          "p": 6,
+          "r": [
+            0.1428,
+            0.30285,
+            0.92739,
+            0.481
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Agriculture/Horticulture 2026 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "entry-1",
+        "kind": "criterion",
+        "verbatim": "Perlite Improved drainage",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ],
+        "contextNote": "Perlite"
+      },
+      {
+        "id": "entry-2",
+        "kind": "criterion",
+        "verbatim": "Compost Adds organic matter",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ],
+        "contextNote": "Compost"
+      },
+      {
+        "id": "entry-3",
+        "kind": "criterion",
+        "verbatim": "Vermiculite Water retention",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ],
+        "contextNote": "Vermiculite"
+      }
+    ],
+    "schemePages": [
+      7
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q2-c",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2026 CL Q2(c) — Tool",
+    "topicId": "lca-agriculture-horticulture-1-0",
+    "conceptId": "lca-agriculture-horticulture-power-tool",
+    "questionText": "Name the power tool shown in the photograph commonly used in gardens.",
+    "practiceFocus": "Tool",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Power tool",
+      "pages": [
+        6
+      ],
+      "regions": [
+        {
+          "p": 6,
+          "r": [
+            0.7661,
+            0.47981,
+            0.91899,
+            0.66271
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Agriculture/Horticulture 2026 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Strimmer / grass trimmer / (brush) whacker / cutter",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          3
+        ]
+      }
+    ],
+    "schemePages": [
+      7
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q2-c-2",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2026 CL Q2(c) — Power types",
+    "topicId": "lca-agriculture-horticulture-1-0",
+    "conceptId": "lca-agriculture-horticulture-power-sources",
+    "questionText": "Complete the table below by stating one advantage and one disadvantage for each type of power used in power tools.",
+    "stem": "Such tools are powered by either petrol or battery or electricity.",
+    "practiceFocus": "Power types",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Types of power",
+      "pages": [
+        6
+      ],
+      "regions": [
+        {
+          "p": 6,
+          "r": [
+            0.1344,
+            0.66627,
+            0.92739,
+            0.85986
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Agriculture/Horticulture 2026 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "entry-1",
+        "kind": "criterion",
+        "verbatim": "Petrol No electric leads / no restricting cable / more powerful / keeps going longer than battery operated",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "contextNote": "Petrol · Advantage"
+      },
+      {
+        "id": "entry-2",
+        "kind": "criterion",
+        "verbatim": "Pollution / heavy / noisy / expensive / hard to start",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "contextNote": "Petrol · Disadvantage"
+      },
+      {
+        "id": "entry-3",
+        "kind": "criterion",
+        "verbatim": "Battery Clean / powerful / no leads / no restricting cable / no storage of fuel / easy to start",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "contextNote": "Battery · Advantage"
+      },
+      {
+        "id": "entry-4",
+        "kind": "criterion",
+        "verbatim": "Run time is limited / limited power",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "contextNote": "Battery · Disadvantage"
+      },
+      {
+        "id": "entry-5",
+        "kind": "criterion",
+        "verbatim": "Electricity Environmentally friendly / suitable for small gardens / quiet operation / cost effective / no storage of fuel / easy to start",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "contextNote": "Electricity · Advantage"
+      },
+      {
+        "id": "entry-6",
+        "kind": "criterion",
+        "verbatim": "Limited range and power / power leads / struggle with heavy duty tasks",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "contextNote": "Electricity · Disadvantage"
+      }
+    ],
+    "schemePages": [
+      7
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q2-d",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2026 CL Q2(d) — Plant",
+    "topicId": "lca-agriculture-horticulture-1-0",
+    "conceptId": "lca-agriculture-horticulture-cuttings-plant",
+    "questionText": "Name the plant shown in the photograph, from which cuttings are taken.",
+    "stem": "Taking a cutting is an important way of propagating new plants.",
+    "practiceFocus": "Plant",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Plant for cuttings",
+      "pages": [
+        7
+      ],
+      "regions": [
+        {
+          "p": 7,
+          "r": [
+            0.69941,
+            0.09335,
+            0.89564,
+            0.2595
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Agriculture/Horticulture 2026 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Geranium",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      8
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q2-d-2",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2026 CL Q2(d) — Plant part",
+    "topicId": "lca-agriculture-horticulture-1-0",
+    "conceptId": "lca-agriculture-horticulture-cuttings-parts",
+    "questionText": "Name a plant part used for cuttings.",
+    "practiceFocus": "Plant part",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Stem / leaf / root",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      8
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q2-d-3",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2026 CL Q2(d) — Cover",
+    "topicId": "lca-agriculture-horticulture-1-0",
+    "conceptId": "lca-agriculture-horticulture-cuttings-cover",
+    "questionText": "State one reason for carrying this out.",
+    "stem": "Cuttings are usually covered after planting.",
+    "practiceFocus": "Cover",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Prevents plant from drying out or explained / protects the plant / maintain correct environment for growth",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      8
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q2-d-4",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2026 CL Q2(d) — Transplanting",
+    "topicId": "lca-agriculture-horticulture-1-0",
+    "conceptId": "lca-agriculture-horticulture-cuttings-transplant",
+    "questionText": "How would you know when a cutting is ready to be transplanted?",
+    "practiceFocus": "Transplanting",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Roots are well established or described / new leaves have grown",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      8
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q2-d-5",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2026 CL Q2(d) — Other methods",
+    "topicId": "lca-agriculture-horticulture-1-0",
+    "conceptId": "lca-agriculture-horticulture-plant-propagation",
+    "questionText": "List two other methods of plant propagation.",
+    "stem": "Taking a cutting is an important way of propagating new plants.",
+    "practiceFocus": "Other methods",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Layering / division / grafting / budding / tissue culture / sowing seeds / cloning",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          2,
+          4
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Method 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Method 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      8
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q3-a",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2026 CL Q3(a)",
+    "topicId": "lca-agriculture-horticulture-1-1",
+    "conceptId": "lca-agriculture-horticulture-summer-colour",
+    "questionText": "A common flower grown for summer colour is a",
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Any relevant example - e.g. Petunia, Carnation, Busy Lizzie, Pansey, Sweet Pea",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          3
+        ]
+      }
+    ],
+    "schemePages": [
+      9
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q3-b-i",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2026 CL Q3(b)(i)",
+    "topicId": "lca-agriculture-horticulture-1-1",
+    "conceptId": "lca-agriculture-horticulture-garden-design-aspect",
+    "questionText": "(i) Aspect refers to the direction a garden is facing",
+    "stem": "Indicate whether the following statements are true or false, by placing a tick (✓) in the correct box for each statement.",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "True",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      9
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q3-b-ii",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2026 CL Q3(b)(ii)",
+    "topicId": "lca-agriculture-horticulture-1-1",
+    "conceptId": "lca-agriculture-horticulture-garden-design-annual",
+    "questionText": "(ii) An annual plant completes its life cycle in 2 years",
+    "stem": "Indicate whether the following statements are true or false, by placing a tick (✓) in the correct box for each statement.",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "False",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      9
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q3-b-iii",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2026 CL Q3(b)(iii)",
+    "topicId": "lca-agriculture-horticulture-1-1",
+    "conceptId": "lca-agriculture-horticulture-garden-design-trellis",
+    "questionText": "(iii) A trellis is a structure on which plants grow",
+    "stem": "Indicate whether the following statements are true or false, by placing a tick (✓) in the correct box for each statement.",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "True",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      9
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q3-c",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2026 CL Q3(c)",
+    "topicId": "lca-agriculture-horticulture-1-1",
+    "conceptId": "lca-agriculture-horticulture-tree-uses",
+    "questionText": "Complete the table below, by naming three trees and state a use for each of them in the garden.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Trees and uses",
+      "pages": [
+        8
+      ],
+      "regions": [
+        {
+          "p": 8,
+          "r": [
+            0.14112,
+            0.41211,
+            0.90891,
+            0.86461
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Agriculture/Horticulture 2026 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 9,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Any relevant answer Visual / privacy / wind break / boundary / habitat (biodiversity) / food / shade / carbon sink or reference to climate change / prevents soil erosion / timber or related products / tree house for children / produces flowers / decoration / helps the environment",
+        "marks": 9,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Tree 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Use 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Tree 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Use 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-5",
+            "verbatim": "Tree 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-6",
+            "verbatim": "Use 3",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      9
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q3-d",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2026 CL Q3(d)",
+    "topicId": "lca-agriculture-horticulture-1-1",
+    "conceptId": "lca-agriculture-horticulture-garden-plan",
+    "questionText": "Complete the garden plan below for this house and garden by drawing in the most suitable location for each of the following items using the key provided.",
+    "stem": "The photograph shows a new house with a grassed garden.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "House, key and garden plan",
+      "pages": [
+        9
+      ],
+      "regions": [
+        {
+          "p": 9,
+          "r": [
+            0.08736,
+            0.12233,
+            0.95763,
+            0.89074
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Agriculture/Horticulture 2026 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "orderedSplit",
+      "notation": "3 + 3 + 2 + 2 + 2"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Any valid location for each of the items",
+        "marks": null
+      }
+    ],
+    "schemePages": [
+      10
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q4-a",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2026 CL Q4(a)",
+    "topicId": "lca-agriculture-horticulture-1-2",
+    "conceptId": "lca-agriculture-horticulture-hardening-off",
+    "questionText": "In horticulture, the process of gradually exposing young plants to harsher conditions is called",
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Hardening off or explained",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          3
+        ]
+      }
+    ],
+    "schemePages": [
+      11
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q4-b",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2026 CL Q4(b)",
+    "topicId": "lca-agriculture-horticulture-1-2",
+    "conceptId": "lca-agriculture-horticulture-growing-conditions",
+    "questionText": "Complete the sentences below using the most suitable word from the following list.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Word list and sentences",
+      "pages": [
+        10
+      ],
+      "regions": [
+        {
+          "p": 10,
+          "r": [
+            0.1344,
+            0.20903,
+            0.90723,
+            0.40618
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Agriculture/Horticulture 2026 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "entry-1",
+        "kind": "criterion",
+        "verbatim": "greenhouse / net",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ],
+        "contextNote": "Growing season"
+      },
+      {
+        "id": "entry-2",
+        "kind": "criterion",
+        "verbatim": "pollinators (predators - wasps and hoverflies)",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ],
+        "contextNote": "Wasps, bees and hoverflies"
+      },
+      {
+        "id": "entry-3",
+        "kind": "criterion",
+        "verbatim": "pesticides",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ],
+        "contextNote": "Biodiversity"
+      }
+    ],
+    "schemePages": [
+      11
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q4-c",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2026 CL Q4(c) — Crop",
+    "topicId": "lca-agriculture-horticulture-1-2",
+    "conceptId": "lca-agriculture-horticulture-autumn-crops",
+    "questionText": "Name a flower or fruit or vegetable suitable for harvesting in Autumn.",
+    "stem": "Answer the questions in relation to a flower or fruit or vegetable you have studied.",
+    "practiceFocus": "Crop",
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Any valid example, e.g. Sunflower, Dahlia, Aster Any valid example, e.g. Apples, Pears, Plums Any valid example, e.g. Potatoes, Carrots, Parsnips, Beetroot, Turnips, Brassicas, Pumpkins, salad",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          3
+        ],
+        "contextNote": "Choose one crop. The examples are grouped by flower, fruit and vegetable."
+      }
+    ],
+    "schemePages": [
+      11
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q4-c-2",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2026 CL Q4(c) — Harvest",
+    "topicId": "lca-agriculture-horticulture-1-2",
+    "conceptId": "lca-agriculture-horticulture-harvesting-method",
+    "questionText": "How is the flower or fruit or vegetable named above harvested?",
+    "stem": "Answer the questions in relation to a flower or fruit or vegetable you have studied. Name a flower or fruit or vegetable suitable for harvesting in Autumn.",
+    "practiceFocus": "Harvest",
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Any valid answer",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          3
+        ]
+      }
+    ],
+    "schemePages": [
+      11
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q4-c-3",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2026 CL Q4(c) — Safety",
+    "topicId": "lca-agriculture-horticulture-1-2",
+    "conceptId": "lca-agriculture-horticulture-harvesting-risk",
+    "questionText": "State one health and safety risk surrounding the harvesting of this crop.",
+    "stem": "Answer the questions in relation to a flower or fruit or vegetable you have studied. Name a flower or fruit or vegetable suitable for harvesting in Autumn.",
+    "practiceFocus": "Safety",
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Any valid relevant answer Sharp blades / moving parts on machines / back injury when digging / falls from a height",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          3
+        ]
+      }
+    ],
+    "schemePages": [
+      11
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q4-d",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2026 CL Q4(d) — Selection",
+    "topicId": "lca-agriculture-horticulture-1-2",
+    "conceptId": "lca-agriculture-horticulture-selecting-produce",
+    "questionText": "What advice would you provide to customers who are buying flowers or fruit or vegetables to ensure they select the best produce? Place a tick (✓) in one box to indicate which produce, flowers or fruit or vegetables you are providing the advice for.",
+    "practiceFocus": "Selection",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Choice of produce",
+      "pages": [
+        11
+      ],
+      "regions": [
+        {
+          "p": 11,
+          "r": [
+            0.22681,
+            0.21615,
+            0.44521,
+            0.30998
+          ]
+        },
+        {
+          "p": 11,
+          "r": [
+            0.47041,
+            0.10926,
+            0.68042,
+            0.25891
+          ]
+        },
+        {
+          "p": 11,
+          "r": [
+            0.6821,
+            0.07245,
+            0.91059,
+            0.31473
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Agriculture/Horticulture 2026 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Upright / not drooping / beginning to open / no mould / fresh In season / not bruised or damaged / firm to touch / good colour / smells fresh In season / not bruised or damaged / firm to touch / good colour / smell fresh",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          2,
+          4
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ],
+        "contextNote": "Use the column for the produce you chose. The scheme lists flowers first, then fruit, then vegetables."
+      }
+    ],
+    "schemePages": [
+      12
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q4-d-2",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2026 CL Q4(d) — Shelf life",
+    "topicId": "lca-agriculture-horticulture-1-2",
+    "conceptId": "lca-agriculture-horticulture-shelf-life",
+    "questionText": "How can the shelf life of your flower or fruit or vegetable be extended?",
+    "stem": "What advice would you provide to customers who are buying flowers or fruit or vegetables to ensure they select the best produce?",
+    "practiceFocus": "Shelf life",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Chilled or temperature control / packaging / hygiene / remove diseased or rotting material / clean fruit and vegetables / store in a dark place (potatoes) / remove lower leaves when placing flowers into water / provide water to flowers / change water / remove lower section of stem / add flower food / keep flowers cool / appropriate storage or described",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      12
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q4-d-3",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2026 CL Q4(d) — Label",
+    "topicId": "lca-agriculture-horticulture-1-2",
+    "conceptId": "lca-agriculture-horticulture-produce-labels",
+    "questionText": "Name two pieces of information that can be found on the label of flowers or fruit or vegetables.",
+    "practiceFocus": "Label",
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "orderedSplit",
+      "notation": "2 + 1"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Country of origin / weight / nutritional value / quantity / manufacturers information (code) / producer or grower / variety / use by or best before date / traceability / reference to Bord Bia or Irish Product / organic / Fairtrade / care instructions",
+        "marks": null
+      }
+    ],
+    "schemePages": [
+      12
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q4-d-4",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2026 CL Q4(d) — Challenges",
+    "topicId": "lca-agriculture-horticulture-1-2",
+    "conceptId": "lca-agriculture-horticulture-producer-challenges",
+    "questionText": "State any two challenges.",
+    "stem": "Irish producers of flowers or fruit or vegetables are facing many challenges.",
+    "practiceFocus": "Challenges",
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "orderedSplit",
+      "notation": "2 + 1"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Climate / labour shortages / rising costs of inputs / retail or consumer demands / traceability / fuel costs or reference to money / fertiliser costs / market change (finding consumers) / maintain quality / pests or diseases or named example / imports / price / regulations (in shops)",
+        "marks": null
+      }
+    ],
+    "schemePages": [
+      12
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q5-a",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2026 CL Q5(a)",
+    "topicId": "lca-agriculture-horticulture-1-3",
+    "conceptId": "lca-agriculture-horticulture-benefits-of-trees",
+    "questionText": "State a benefit of growing trees.",
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Air quality / absorbing pollutants / releasing oxygen / absorb carbon dioxide / wildlife habitats / carbon sink / soil erosion / health and wellbeing / produce timber or named product / fuel / privacy / shelter / good for the environment or explained",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          3
+        ]
+      }
+    ],
+    "schemePages": [
+      13
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q5-b",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2026 CL Q5(b)",
+    "topicId": "lca-agriculture-horticulture-1-3",
+    "conceptId": "lca-agriculture-horticulture-forestry-terms",
+    "questionText": "Match each word in column A with a description from column B to give an answer in column C. See shaded example.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Words and descriptions",
+      "pages": [
+        12
+      ],
+      "regions": [
+        {
+          "p": 12,
+          "r": [
+            0.1344,
+            0.21971,
+            0.92739,
+            0.44774
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Agriculture/Horticulture 2026 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "entry-1",
+        "kind": "criterion",
+        "verbatim": "2 + d",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ],
+        "contextNote": "Coniferous"
+      },
+      {
+        "id": "entry-2",
+        "kind": "criterion",
+        "verbatim": "3 + a",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ],
+        "contextNote": "Deciduous"
+      },
+      {
+        "id": "entry-3",
+        "kind": "criterion",
+        "verbatim": "4 + b",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ],
+        "contextNote": "Native species"
+      }
+    ],
+    "schemePages": [
+      13
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q5-c",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2026 CL Q5(c) — Activities",
+    "topicId": "lca-agriculture-horticulture-1-3",
+    "conceptId": "lca-agriculture-horticulture-measuring-trees",
+    "questionText": "What activities are being completed in the pictures A and B below?",
+    "practiceFocus": "Activities",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Activities A and B",
+      "pages": [
+        12
+      ],
+      "regions": [
+        {
+          "p": 12,
+          "r": [
+            0.15624,
+            0.47625,
+            0.89547,
+            0.68052
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Agriculture/Horticulture 2026 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "entry-1",
+        "kind": "criterion",
+        "verbatim": "Finding girth of tree / circumstance / width / thickness",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ],
+        "contextNote": "A"
+      },
+      {
+        "id": "entry-2",
+        "kind": "criterion",
+        "verbatim": "Finding height of tree / how tall",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ],
+        "contextNote": "B"
+      }
+    ],
+    "schemePages": [
+      13
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q5-c-2",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2026 CL Q5(c) — Reasons",
+    "topicId": "lca-agriculture-horticulture-1-3",
+    "conceptId": "lca-agriculture-horticulture-measuring-trees-reasons",
+    "questionText": "Why might these activities be carried out?",
+    "stem": "What activities are being completed in the pictures A and B below?",
+    "practiceFocus": "Reasons",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Activities A and B",
+      "pages": [
+        12
+      ],
+      "regions": [
+        {
+          "p": 12,
+          "r": [
+            0.15624,
+            0.47625,
+            0.89547,
+            0.68052
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Agriculture/Horticulture 2026 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "entry-1",
+        "kind": "criterion",
+        "verbatim": "A: Age of the tree",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "contextNote": "A"
+      },
+      {
+        "id": "entry-2",
+        "kind": "criterion",
+        "verbatim": "B: To see if tree is ready for cutting and sale",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "contextNote": "B"
+      }
+    ],
+    "schemePages": [
+      13
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q5-c-3",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2026 CL Q5(c) — PPE",
+    "topicId": "lca-agriculture-horticulture-1-3",
+    "conceptId": "lca-agriculture-horticulture-forestry-ppe",
+    "questionText": "Name one piece of personal protective equipment (PPE) you would recommend foresters wear to ensure health and safety.",
+    "practiceFocus": "PPE",
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Head or mask protection / goggles / hearing protection / gloves / cut resistant clothing / Hi Vis jacket / steel tip boots / other valid answer",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          3
+        ]
+      }
+    ],
+    "schemePages": [
+      13
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q5-d",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2026 CL Q5(d) — Species",
+    "topicId": "lca-agriculture-horticulture-1-3",
+    "conceptId": "lca-agriculture-horticulture-commercial-species",
+    "questionText": "Name the most common tree species grown commercially in Irish forests.",
+    "practiceFocus": "Species",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "(Sitka) spruce",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      14
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q5-d-2",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2026 CL Q5(d) — Products",
+    "topicId": "lca-agriculture-horticulture-1-3",
+    "conceptId": "lca-agriculture-horticulture-forestry-products",
+    "questionText": "Name two major forestry products and list one use for each product.",
+    "practiceFocus": "Products",
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Name: Lumber / pulp / paper / wood for energy / any relevant product Use: Any valid relevant use",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Product 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Use 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Product 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Use 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      14
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q5-d-3",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2026 CL Q5(d) — Age",
+    "topicId": "lca-agriculture-horticulture-1-3",
+    "conceptId": "lca-agriculture-horticulture-tree-age",
+    "questionText": "Estimate the age of the tree shown.",
+    "stem": "The picture below shows the cross section of a tree.",
+    "practiceFocus": "Age",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Cross section of a tree",
+      "pages": [
+        13
+      ],
+      "regions": [
+        {
+          "p": 13,
+          "r": [
+            0.19321,
+            0.36105,
+            0.86019,
+            0.60808
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Agriculture/Horticulture 2026 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Age: 12 years",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      14
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q5-d-4",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2026 CL Q5(d) — Rings",
+    "topicId": "lca-agriculture-horticulture-1-3",
+    "conceptId": "lca-agriculture-horticulture-ring-width",
+    "questionText": "Suggest a reason why some rings are wide and others are narrow.",
+    "stem": "The picture below shows the cross section of a tree.",
+    "practiceFocus": "Rings",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Cross section of a tree",
+      "pages": [
+        13
+      ],
+      "regions": [
+        {
+          "p": 13,
+          "r": [
+            0.19321,
+            0.36105,
+            0.86019,
+            0.60808
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Agriculture/Horticulture 2026 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Weather conditions (qualified) Narrow rings show drought / Wide rings show warm or wet years / rainfall",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      14
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q6-a",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2026 CL Q6(a)",
+    "topicId": "lca-agriculture-horticulture-1-4",
+    "conceptId": "lca-agriculture-horticulture-noxious-weeds",
+    "questionText": "Name a noxious weed often found in grassland.",
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Ragwort / (spear) thistle / creeping thistle / wild oat / black grass / broad leaved dock / curled dock / buttercups / other valid example",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          3
+        ]
+      }
+    ],
+    "schemePages": [
+      15
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q6-b-i",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2026 CL Q6(b)(i)",
+    "topicId": "lca-agriculture-horticulture-1-4",
+    "conceptId": "lca-agriculture-horticulture-grassland-herbicide",
+    "questionText": "(i) RoundupTM is a selective weed killer",
+    "stem": "Indicate whether the following statements are true or false, by placing a tick (✓) in the correct box for each statement.",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "False",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      15
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q6-b-ii",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2026 CL Q6(b)(ii)",
+    "topicId": "lca-agriculture-horticulture-1-4",
+    "conceptId": "lca-agriculture-horticulture-grassland-lime",
+    "questionText": "(ii) Lime is added to lower the pH of soil",
+    "stem": "Indicate whether the following statements are true or false, by placing a tick (✓) in the correct box for each statement.",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "False",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      15
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q6-b-iii",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2026 CL Q6(b)(iii)",
+    "topicId": "lca-agriculture-horticulture-1-4",
+    "conceptId": "lca-agriculture-horticulture-grassland-venation",
+    "questionText": "(iii) Grass leaves have branched veins",
+    "stem": "Indicate whether the following statements are true or false, by placing a tick (✓) in the correct box for each statement.",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "False",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      15
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q6-c",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2026 CL Q6(c) — Calculation",
+    "topicId": "lca-agriculture-horticulture-1-4",
+    "conceptId": "lca-agriculture-horticulture-germination-rate",
+    "questionText": "Find the % germination of the seeds by inserting the correct figures into the formula.",
+    "stem": "A farmer wants to reseed an area of grassland. He carries out a germination rate trial in seed trays before starting reseeding. 200 seeds were sown and 175 germinated.",
+    "practiceFocus": "Calculation",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Calculation",
+      "pages": [
+        14
+      ],
+      "regions": [
+        {
+          "p": 14,
+          "r": [
+            0.1428,
+            0.49525,
+            0.95091,
+            0.60451
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Agriculture/Horticulture 2026 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "175 / 200 × 100 / 1 = 87.5%",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          3
+        ]
+      }
+    ],
+    "schemePages": [
+      15
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q6-c-2",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2026 CL Q6(c) — Advice",
+    "topicId": "lca-agriculture-horticulture-1-4",
+    "conceptId": "lca-agriculture-horticulture-reseed-advice",
+    "questionText": "Would you advise the farmer to use these seeds for reseeding the grassland?",
+    "stem": "A farmer wants to reseed an area of grassland. He carries out a germination rate trial in seed trays before starting reseeding. 200 seeds were sown and 175 germinated.",
+    "practiceFocus": "Advice",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Advise: Yes",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      15
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q6-c-3",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2026 CL Q6(c) — Reason",
+    "topicId": "lca-agriculture-horticulture-1-4",
+    "conceptId": "lca-agriculture-horticulture-reseed-reason",
+    "questionText": "Give a reason for your answer.",
+    "stem": "A farmer wants to reseed an area of grassland. He carries out a germination rate trial in seed trays before starting reseeding. 200 seeds were sown and 175 germinated. Would you advise the farmer to use these seeds for reseeding the grassland?",
+    "practiceFocus": "Reason",
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Reason: Good germination rate / produces a viable crop / other valid answer",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      15
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q6-c-4",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2026 CL Q6(c) — Other activity",
+    "topicId": "lca-agriculture-horticulture-1-4",
+    "conceptId": "lca-agriculture-horticulture-reseeding-activities",
+    "questionText": "State one other activity the farmer may need to complete to finish reseeding the grassland.",
+    "stem": "A farmer wants to reseed an area of grassland. He carries out a germination rate trial in seed trays before starting reseeding. 200 seeds were sown and 175 germinated.",
+    "practiceFocus": "Other activity",
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Roll the fields / weed control / pick stones / harrowing / add fertiliser / other valid answer",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          3
+        ]
+      }
+    ],
+    "schemePages": [
+      15
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q6-d",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2026 CL Q6(d) — Species",
+    "topicId": "lca-agriculture-horticulture-1-4",
+    "conceptId": "lca-agriculture-horticulture-forage-grass",
+    "questionText": "Name a species of grass that is conserved for farm animal feed.",
+    "practiceFocus": "Species",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "(Italian) ryegrass or IRG / (perennial) ryegrass or PRG / other valid answer",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      16
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q6-d-2",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2026 CL Q6(d) — Method",
+    "topicId": "lca-agriculture-horticulture-1-4",
+    "conceptId": "lca-agriculture-horticulture-conservation-method",
+    "questionText": "State one way by which grass can be conserved.",
+    "practiceFocus": "Method",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Silage or fermentation / hay or dry / haylage",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      16
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q6-d-3",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2026 CL Q6(d) — Weather",
+    "topicId": "lca-agriculture-horticulture-1-4",
+    "conceptId": "lca-agriculture-horticulture-conservation-weather",
+    "questionText": "Ideal weather conditions for harvesting.",
+    "stem": "State one way by which grass can be conserved. Discuss the grass conservation method stated above, under the following headings:",
+    "practiceFocus": "Weather",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Dry / windy / sunny / good / nice / fine",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      16
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q6-d-4",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2026 CL Q6(d) — Machinery",
+    "topicId": "lca-agriculture-horticulture-1-4",
+    "conceptId": "lca-agriculture-horticulture-conservation-machinery",
+    "questionText": "Machinery used.",
+    "stem": "State one way by which grass can be conserved. Discuss the grass conservation method stated above, under the following headings:",
+    "practiceFocus": "Machinery",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Mower / (forage) harvester / bailer / wrapper / bale lifter / tractor / trailer / tedder / rake / hay bob",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      16
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q6-d-5",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2026 CL Q6(d) — Storage",
+    "topicId": "lca-agriculture-horticulture-1-4",
+    "conceptId": "lca-agriculture-horticulture-conservation-storage",
+    "questionText": "Method of storage.",
+    "stem": "State one way by which grass can be conserved. Discuss the grass conservation method stated above, under the following headings:",
+    "practiceFocus": "Storage",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Hay – in bales / stacked in dry shed Silage – In a pit or bales / well sealed",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      16
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q6-d-6",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2026 CL Q6(d) — Another method",
+    "topicId": "lca-agriculture-horticulture-1-4",
+    "conceptId": "lca-agriculture-horticulture-alternative-conservation",
+    "questionText": "Name another method of grass conservation.",
+    "stem": "State one way by which grass can be conserved.",
+    "practiceFocus": "Another method",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Hay or dry / silage or fermentation / haylage. Must be another method than stated above.",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      16
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q7-a",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2026 CL Q7(a)",
+    "topicId": "lca-agriculture-horticulture-1-5",
+    "conceptId": "lca-agriculture-horticulture-notifiable-disease",
+    "questionText": "Name a notifiable disease of animals.",
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Swine fever / avian flu / foot and mouth / brucellosis / tuberculosis or TB / bovine spongiform encephalopathy or BSE or madcow (disease) / blue tongue / BVD / Rabies / other valid answer",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          3
+        ]
+      }
+    ],
+    "schemePages": [
+      17
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q7-b",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2026 CL Q7(b)",
+    "topicId": "lca-agriculture-horticulture-1-5",
+    "conceptId": "lca-agriculture-horticulture-food-nutrients",
+    "questionText": "Match each word in column A with a description from column B to give an answer in column C. See shaded example.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Foods and nutrients",
+      "pages": [
+        16
+      ],
+      "regions": [
+        {
+          "p": 16,
+          "r": [
+            0.1344,
+            0.21971,
+            0.92739,
+            0.45487
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Agriculture/Horticulture 2026 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "entry-1",
+        "kind": "criterion",
+        "verbatim": "2 + d",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ],
+        "contextNote": "Red meat"
+      },
+      {
+        "id": "entry-2",
+        "kind": "criterion",
+        "verbatim": "3 + a",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ],
+        "contextNote": "Milk"
+      },
+      {
+        "id": "entry-3",
+        "kind": "criterion",
+        "verbatim": "4 + b",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ],
+        "contextNote": "Cream"
+      }
+    ],
+    "schemePages": [
+      17
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q7-c",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2026 CL Q7(c) — Waste",
+    "topicId": "lca-agriculture-horticulture-1-5",
+    "conceptId": "lca-agriculture-horticulture-animal-waste",
+    "questionText": "Named animal waste:",
+    "stem": "Animals produce waste material. Answer the questions below in relation to a named animal waste.",
+    "practiceFocus": "Waste",
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Named animal waste: Slurry / FYM / dung / urine / faeces",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          3
+        ]
+      }
+    ],
+    "schemePages": [
+      17
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q7-c-2",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2026 CL Q7(c) — Storage",
+    "topicId": "lca-agriculture-horticulture-1-5",
+    "conceptId": "lca-agriculture-horticulture-waste-storage",
+    "questionText": "Storage of the named waste:",
+    "stem": "Animals produce waste material. Answer the questions below in relation to a named animal waste.",
+    "practiceFocus": "Storage",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Storage of the named waste: in a tank / in a field / other valid answer",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      17
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q7-c-3",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2026 CL Q7(c) — Disposal",
+    "topicId": "lca-agriculture-horticulture-1-5",
+    "conceptId": "lca-agriculture-horticulture-waste-disposal",
+    "questionText": "Disposal of the named waste:",
+    "stem": "Animals produce waste material. Answer the questions below in relation to a named animal waste.",
+    "practiceFocus": "Disposal",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Disposal of the named waste: Spread on land / biodigester or described",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      17
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q7-c-4",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2026 CL Q7(c) — Safety symbol",
+    "topicId": "lca-agriculture-horticulture-1-5",
+    "conceptId": "lca-agriculture-horticulture-waste-symbols",
+    "questionText": "Identify one safety symbol which should be displayed on the farm in relation to the named animal waste by placing a tick (✓) in the correct box.",
+    "stem": "Animals produce waste material. Answer the questions below in relation to a named animal waste.",
+    "practiceFocus": "Safety symbol",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Safety symbols",
+      "pages": [
+        16
+      ],
+      "regions": [
+        {
+          "p": 16,
+          "r": [
+            0.13272,
+            0.69715,
+            0.90387,
+            0.85986
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Agriculture/Horticulture 2026 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Skull and crossbones ✓ / Exclamation mark ✓",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ],
+        "contextNote": "One tick is requested. The scheme shows both accepted symbols."
+      }
+    ],
+    "schemePages": [
+      17
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q7-d",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2026 CL Q7(d) — Mucus",
+    "topicId": "lca-agriculture-horticulture-1-5",
+    "conceptId": "lca-agriculture-horticulture-newborn-mucus",
+    "questionText": "Clearing mucus from the nose and mouth.",
+    "stem": "Caring for animals immediately after birth is crucial to their survival. The following is a list of activities which need to be completed. Outline a reason why each one is necessary.",
+    "practiceFocus": "Mucus",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Newborn animals",
+      "pages": [
+        17
+      ],
+      "regions": [
+        {
+          "p": 17,
+          "r": [
+            0.22513,
+            0.0867,
+            0.80138,
+            0.18052
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Agriculture/Horticulture 2026 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Easier to breath / animal stimulation",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      18
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q7-d-2",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2026 CL Q7(d) — Licking",
+    "topicId": "lca-agriculture-horticulture-1-5",
+    "conceptId": "lca-agriculture-horticulture-newborn-licking",
+    "questionText": "Mother licking the new-born animal.",
+    "stem": "Caring for animals immediately after birth is crucial to their survival. The following is a list of activities which need to be completed. Outline a reason why each one is necessary.",
+    "practiceFocus": "Licking",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Newborn animals",
+      "pages": [
+        17
+      ],
+      "regions": [
+        {
+          "p": 17,
+          "r": [
+            0.22513,
+            0.0867,
+            0.80138,
+            0.18052
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Agriculture/Horticulture 2026 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Bonding / improves circulation / heat / cleaning",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      18
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q7-d-3",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2026 CL Q7(d) — Navel",
+    "topicId": "lca-agriculture-horticulture-1-5",
+    "conceptId": "lca-agriculture-horticulture-newborn-navel",
+    "questionText": "Navel dipped in Iodine solution.",
+    "stem": "Caring for animals immediately after birth is crucial to their survival. The following is a list of activities which need to be completed. Outline a reason why each one is necessary.",
+    "practiceFocus": "Navel",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Newborn animals",
+      "pages": [
+        17
+      ],
+      "regions": [
+        {
+          "p": 17,
+          "r": [
+            0.22513,
+            0.0867,
+            0.80138,
+            0.18052
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Agriculture/Horticulture 2026 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Prevent infection or named infection / dry",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      18
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q7-d-4",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2026 CL Q7(d) — Colostrum",
+    "topicId": "lca-agriculture-horticulture-1-5",
+    "conceptId": "lca-agriculture-horticulture-newborn-colostrum",
+    "questionText": "Feeding colostrum.",
+    "stem": "Caring for animals immediately after birth is crucial to their survival. The following is a list of activities which need to be completed. Outline a reason why each one is necessary.",
+    "practiceFocus": "Colostrum",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Newborn animals",
+      "pages": [
+        17
+      ],
+      "regions": [
+        {
+          "p": 17,
+          "r": [
+            0.22513,
+            0.0867,
+            0.80138,
+            0.18052
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Agriculture/Horticulture 2026 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Antibodies (in colostrum prevents disease) / heat / nutrition / laxative",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      18
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q7-d-5",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2026 CL Q7(d) — Tagging",
+    "topicId": "lca-agriculture-horticulture-1-5",
+    "conceptId": "lca-agriculture-horticulture-newborn-tagging",
+    "questionText": "Tagging.",
+    "stem": "Caring for animals immediately after birth is crucial to their survival. The following is a list of activities which need to be completed. Outline a reason why each one is necessary.",
+    "practiceFocus": "Tagging",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Newborn animals",
+      "pages": [
+        17
+      ],
+      "regions": [
+        {
+          "p": 17,
+          "r": [
+            0.22513,
+            0.0867,
+            0.80138,
+            0.18052
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Agriculture/Horticulture 2026 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Traceability and identification / testing for BVD / it is illegal not to tag",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      18
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-agriculture-horticulture-2026-cl-q7-d-6",
+    "subjectId": "lca-agriculture-horticulture",
+    "year": 2026,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2026 CL Q7(d) — Feeding",
+    "topicId": "lca-agriculture-horticulture-1-5",
+    "conceptId": "lca-agriculture-horticulture-replacement-colostrum",
+    "questionText": "If an animal cannot produce colostrum, suggest how a farmer can feed the young animal.",
+    "stem": "Caring for animals immediately after birth is crucial to their survival.",
+    "practiceFocus": "Feeding",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Source from another animal / freeze excess (from another animal) and defrost when needed / colostrum replacer or formulae / fostering / bottle feed / stomach tube / other valid answer",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      18
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  }
+]
