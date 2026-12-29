@@ -1,0 +1,153 @@
+{
+  "year": 2011,
+  "fileid": "LB850CLP000EV.pdf",
+  "paperSha256": "10cf1ab20d53cca1b43c987c602694c78af4723bff51aca0d512f056db7edf12",
+  "schemeSha256": "f1ec2fb9e3a0efcec441c18f8fda8583f1e464f9b6415cdd51299bbe64e503c0",
+  "directionsPage": 1,
+  "attempt": "One of each pair (Q1 or Q2, Q3 or Q4, Q5 or Q6, Q7 or Q8). Each question carries 60 marks.",
+  "choiceReview": {
+    "1a": "Four tasks in each of two named settings, independent twelve-mark groups.",
+    "2c": "Two examples per kind of communication with eight marks per kind.",
+    "2d": "Therapist or stylist may conduct the consultation. Four reasons in one response.",
+    "3b": "Two four-mark definitions, retaining the comparison question.",
+    "3f": "Identification and use of the same pictured equipment, separately marked.",
+    "4a": "Products or equipment qualify for the same four places.",
+    "4c": "The two named hairstyle descriptions earn six each.",
+    "4d": "Two points before swimming and two after.",
+    "5e": "Two advantages and two disadvantages have separate allowances.",
+    "6d": "A four-mark purpose is required for each of the three named products.",
+    "7b": "Choose describes the client decision. Give four reasons.",
+    "7h": "Sun beds or tanning beds refer to the same two-reason question.",
+    "8b": "Separate product name and benefits from the same photograph."
+  },
+  "pagesByQuestion": [
+    [
+      2,
+      2,
+      3,
+      3,
+      3
+    ],
+    [
+      4,
+      4,
+      4,
+      5,
+      5
+    ],
+    [
+      6,
+      6,
+      6,
+      6,
+      7,
+      7,
+      7
+    ],
+    [
+      8,
+      8,
+      8,
+      9,
+      9
+    ],
+    [
+      10,
+      10,
+      10,
+      11,
+      11,
+      11
+    ],
+    [
+      12,
+      12,
+      12,
+      13,
+      13
+    ],
+    [
+      14,
+      14,
+      14,
+      14,
+      15,
+      15,
+      15,
+      15
+    ],
+    [
+      16,
+      16,
+      16,
+      17,
+      17,
+      17
+    ]
+  ],
+  "marksByQuestion": [
+    [
+      24,
+      8,
+      12,
+      4,
+      12
+    ],
+    [
+      12,
+      8,
+      16,
+      12,
+      12
+    ],
+    [
+      8,
+      8,
+      8,
+      8,
+      12,
+      8,
+      8
+    ],
+    [
+      12,
+      12,
+      12,
+      16,
+      8
+    ],
+    [
+      12,
+      12,
+      4,
+      4,
+      16,
+      12
+    ],
+    [
+      12,
+      12,
+      12,
+      12,
+      12
+    ],
+    [
+      4,
+      12,
+      8,
+      8,
+      4,
+      12,
+      4,
+      8
+    ],
+    [
+      12,
+      12,
+      8,
+      8,
+      12,
+      8
+    ]
+  ]
+}
