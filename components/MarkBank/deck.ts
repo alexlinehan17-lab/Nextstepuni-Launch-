@@ -2059,6 +2059,7 @@ export const HAND_BUILT: SecCard[] = [
  * resolve or drags every deck into one chunk, which is the thing this avoids.
  */
 const DECKS: Record<string, Partial<Record<Level, () => Promise<{ CARDS: SecCard[] }>>>> = {
+  'lca-childcare-community-care': { common: () => import('./cards/lca-childcare-community-care/common') },
   'lca-hair-and-beauty': { common: () => import('./cards/lca-hair-and-beauty/common') },
   dcg: {
     higher: () => import('./cards/dcg/higher'),
