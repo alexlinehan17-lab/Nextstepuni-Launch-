@@ -1,3 +1,4 @@
+import { reviewedConstructionRows } from './helpers/printedRows';
 import partialCreditReview from '../scripts/markbank/authoring/reviews/construction-mixed-credit-20261202.json';
 /**
  * @license
@@ -99,7 +100,7 @@ for (const paper of CONSTRUCTION_REVIEWED_PAPERS) {
           expect(row.permittedMarks).toEqual(partialCredit.beforePermittedMarks);
           row.permittedMarks = partialCredit.afterPermittedMarks;
         }
-        expect(card.rows).toEqual(expectedRows);
+        expect(card.rows).toEqual(reviewedConstructionRows(card.id, expectedRows));
         expect(card.questionBonus).toEqual(source.questionBonus);
         expect(card.stem).toBe(boundary?.correctionAfter.set.stem === null ? undefined : source.stem || undefined);
         expect(card.sourceMaterial?.label).toBe(sourceBoundary ? 'OFFICIAL QUESTION PAGE' : source.sourceMaterial?.label);

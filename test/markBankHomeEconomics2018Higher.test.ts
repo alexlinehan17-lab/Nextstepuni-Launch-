@@ -40,7 +40,7 @@ describe('2018 Higher Home Economics: independently swept original sources', () 
     expect(get('sa-q5').questionText).toContain('Name two products');
     expect(get('sa-q8').rows.map(r => r.verbatim)).toEqual(['Psychrophiles — -5°C to 20°C', 'Mesophiles — 20°C to 45°C', 'Thermophiles — 45°C to 75°C']);
     expect(get('sa-q9').rows).toHaveLength(9);
-    expect(get('sa-q9').rows[7].contextNote).toContain('shrink resistant');
+    expect(get('sa-q9').rows[7].printedAnswer).toContain('shrink resistant');
     expect(get('sa-q9').rows[8].verbatim).toBe('Proban; Provatex; etc.');
     expect(get('sa-q11').questionText).toContain('Name two saving schemes');
     expect(get('sa-q12').rows[1].verbatim).toContain('€13,000');
@@ -60,10 +60,10 @@ describe('2018 Higher Home Economics: independently swept original sources', () 
     expect(get('sb-q1b').rows[0].group?.claimMax).toBe(3);
     expect(get('sb-q1b').rows[0].openList).toBeUndefined();
     expect(get('sb-q1c').rows.map(r => r.marks)).toEqual([6, 6, 6]);
-    expect(get('sb-q1c').rows[2].contextNote).toContain('arachidonic acid');
+    expect(get('sb-q1c').rows[2].printedAnswer).toContain('arachidonic acid');
     expect(get('sb-q2a').rows.map(r => r.marks)).toEqual([9, 12, 9]);
     expect(get('sb-q2b').rows[0].group?.options).toHaveLength(8);
-    expect(get('sb-q2b').rows[1].contextNote).toContain('fermented soya milk');
+    expect(get('sb-q2b').rows[1].printedAnswer).toContain('fermented soya milk');
     expect(get('sb-q2c').answerVariants).toHaveLength(3);
     expect(get('sb-q2c').rows.map(r => r.marks)).toEqual([2, 10]);
     expect(get('sb-q3a').rows.map(r => r.marks)).toEqual([4, 16]);
@@ -76,9 +76,9 @@ describe('2018 Higher Home Economics: independently swept original sources', () 
   });
   it('keeps exact refrigeration, conflict and paired flooring tariffs', () => {
     expect(get('sb-q4b').rows.map(r => r.marks)).toEqual([12, 6, 4]);
-    expect(get('sb-q4b').rows[0].contextNote).toContain('returns to the compressor');
+    expect(get('sb-q4b').rows[0].printedAnswer).toContain('returns to the compressor');
     expect(get('sb-q5b').rows.map(r => r.marks)).toEqual([12, 12]);
-    expect(get('sb-q5c').rows[0].contextNote).toContain('Attachment of Earnings Order');
+    expect(get('sb-q5c').rows[0].printedAnswer).toContain('Attachment of Earnings Order');
     expect(get('sc-q1aii').rows.map(r => r.marks)).toEqual([9, 9]);
     expect(get('sc-q1aiii').rows[0].contextNote).toContain('No separate importance/regulation quota');
     expect(get('sc-q1bii').rows.map(r => r.marks)).toEqual([4, 2, 4, 2, 4, 2]);
@@ -88,13 +88,18 @@ describe('2018 Higher Home Economics: independently swept original sources', () 
     expect(get('sc-q1ci').rows[0].contextNote).toContain('ANY THREE sources');
     expect(get('sc-q1ci').rows[0].contextNote).toContain('no required mix of energy-source types or internal mark split');
     expect(get('sc-q1cii').rows[0].contextNote).toContain('No fixed climate/acid-rain/smog quota');
+    const emissions = get('sc-q1cii').rows[0];
+    expect(emissions.noteBeforeAnswer).toBe(true);
+    expect(emissions.contextNote).toContain('Acid rain does not have one fixed pH.');
+    expect(emissions.printedAnswer?.split('\n')).toHaveLength(3);
+    expect(emissions.printedAnswer).toContain('acidic precipitation with a Ph of 4.1');
   });
   it('keeps original unsplit fibre tariffs, paired programme profiles and leisure quotas', () => {
     expect(get('sc-q2bi').rows[0].contextNote).toContain('does not allocate separate marks');
     expect(get('sc-q2bii').rows[0].contextNote).toContain('No separate example allocation');
     expect(get('sc-q2cii').answerVariants).toHaveLength(3);
     expect(get('sc-q2cii').rows.map(r => r.marks)).toEqual([2, 4]);
-    expect(get('sc-q2cii').answerVariants?.find(v => v.label === 'shortening')?.rows[1].contextNote).toContain('pin fold in position');
+    expect(get('sc-q2cii').answerVariants?.find(v => v.label === 'shortening')?.rows[1].printedAnswer).toContain('pin fold in position');
     expect(get('sc-q3ai').rows.map(r => r.marks)).toEqual([4, 4, 4, 4, 4]);
     expect(get('sc-q3ai').rows[0].group?.options).toHaveLength(7);
     expect(get('sc-q3ai').rows[1].printedAnswer).toContain('work (60%)');

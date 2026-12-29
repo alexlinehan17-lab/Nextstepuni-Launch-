@@ -481,8 +481,8 @@ export const CARDS: SecCard[] = [
     questionText: "(i) Feature 1:\n(ii) Feature 2:",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "q3-d-i-ii-1", kind: "criterion", verbatim: "(i) Feature 1: — Any other valid answer.", marks: 4, contextNote: "Music slows down – storm is ending\nMusic gets quieter – storm is getting quieter\nTexture decreases/becomes thinner to single notes on Clarinet – last drops of rain\nClarinet plays a simple 4 note motif, pauses, storm is slowing down\nOctave leap on Bell/Chime/Celeste/Piano at end announces the end of the storm\nCadence at end gives a feeling of storm being finished\nOctave leap at end gives a feeling of storm being finished\nUp to 4 marks for each musical feature.\n1 mark for making link to rainstorm ending and 3 marks for description of musical\nFully correct = 4 marks\nNot fully correct = 3 marks\nGeneral statement= 2 marks\nSome merit = 1 mark", permittedMarks: [0,1,2,3,4] },
-    { id: "q3-d-i-ii-2", kind: "criterion", verbatim: "(ii) Feature 2: — Any other valid answer.", marks: 4, contextNote: "Music slows down – storm is ending\nMusic gets quieter – storm is getting quieter\nTexture decreases/becomes thinner to single notes on Clarinet – last drops of rain\nClarinet plays a simple 4 note motif, pauses, storm is slowing down\nOctave leap on Bell/Chime/Celeste/Piano at end announces the end of the storm\nCadence at end gives a feeling of storm being finished\nOctave leap at end gives a feeling of storm being finished", permittedMarks: [0,1,2,3,4] },
+    { id: "q3-d-i-ii-1", kind: "criterion", verbatim: "(i) Feature 1: — Any other valid answer.", marks: 4, contextNote: "Up to 4 marks for each musical feature.\n1 mark for making link to rainstorm ending and 3 marks for description of musical\nFully correct = 4 marks\nNot fully correct = 3 marks\nGeneral statement= 2 marks\nSome merit = 1 mark", printedAnswer: "Music slows down – storm is ending\nMusic gets quieter – storm is getting quieter\nTexture decreases/becomes thinner to single notes on Clarinet – last drops of rain\nClarinet plays a simple 4 note motif, pauses, storm is slowing down\nOctave leap on Bell/Chime/Celeste/Piano at end announces the end of the storm\nCadence at end gives a feeling of storm being finished\nOctave leap at end gives a feeling of storm being finished", permittedMarks: [0,1,2,3,4] },
+    { id: "q3-d-i-ii-2", kind: "criterion", verbatim: "(ii) Feature 2: — Any other valid answer.", marks: 4, permittedMarks: [0,1,2,3,4] },
     ],
     audioMaterial: {
           "kind": "source-audio",
@@ -867,7 +867,7 @@ export const CARDS: SecCard[] = [
     questionText: "With reference to the graphic score, describe one way the music in this excerpt reflects the graphics.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "q4-c-i-1", kind: "criterion", verbatim: "Description: — Any valid answers.", marks: 4, contextNote: "Flutes play the long notes Blue horizontal lines with beats 2 & 3 green vertical lines played by strings underneath.\nAt the highest point the flutes add ornamentation curved line. This is repeated slightly shorter and then the music comes to a complete stop/silence exclamation mark.\nAccordion plays a short melody. Bodhrán accompanies dots beside melody line.\nThe large ‘blob’ is played as a long, loud note from all instruments with pizzicato from strings.\nThis is repeated to create call and answer graphic is repeated three times.\nAccordion plays a short melody rising in pitch. First solo but then bodhrán enters dots added\nThen there are rising scalic passages (sequences) from strings overlapping each other shown with ‘swirls’. Change of tonality.\nVoice re-enters as notes are sustained underneath.\nBlack Line: Road map of score\nCould represent rising pitch of excerpt/ Rising dynamics/ The role of the accordion throughout.\nReference to graphic and instruments/elements/features needed for up to 4 marks.\nFully correct = 4 marks\nNot fully correct = 3 marks\nGeneral statement= 2 marks\nSome merit = 1 mark", permittedMarks: [0,1,2,3,4] },
+    { id: "q4-c-i-1", kind: "criterion", verbatim: "Description: — Any valid answers.", marks: 4, contextNote: "Reference to graphic and instruments/elements/features needed for up to 4 marks.\nFully correct = 4 marks\nNot fully correct = 3 marks\nGeneral statement= 2 marks\nSome merit = 1 mark", printedAnswer: "Flutes play the long notes Blue horizontal lines with beats 2 & 3 green vertical lines played by strings underneath.\nAt the highest point the flutes add ornamentation curved line. This is repeated slightly shorter and then the music comes to a complete stop/silence exclamation mark.\nAccordion plays a short melody. Bodhrán accompanies dots beside melody line.\nThe large ‘blob’ is played as a long, loud note from all instruments with pizzicato from strings.\nThis is repeated to create call and answer graphic is repeated three times.\nAccordion plays a short melody rising in pitch. First solo but then bodhrán enters dots added\nThen there are rising scalic passages (sequences) from strings overlapping each other shown with ‘swirls’. Change of tonality.\nVoice re-enters as notes are sustained underneath.\nBlack Line: Road map of score\nCould represent rising pitch of excerpt/ Rising dynamics/ The role of the accordion throughout.", permittedMarks: [0,1,2,3,4] },
     ],
     audioMaterial: {
           "kind": "source-audio",
@@ -949,8 +949,8 @@ export const CARDS: SecCard[] = [
     questionText: "Identify two rhythmic features of the music in this excerpt.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "q5-b-i-1", kind: "criterion", verbatim: "Feature 1: — Any valid answer", marks: 3, contextNote: "Dotted rhythm\nSyncopation\nSwing rhythm\nUp to 3 marks for each feature.\nExamples: Not exhaustive", permittedMarks: [0,1,2,3] },
-    { id: "q5-b-i-2", kind: "criterion", verbatim: "Feature 2: — Any valid answer", marks: 3, contextNote: "Dotted rhythm\nSyncopation\nSwing rhythm", permittedMarks: [0,1,2,3] },
+    { id: "q5-b-i-1", kind: "criterion", verbatim: "Feature 1: — Any valid answer", marks: 3, contextNote: "Up to 3 marks for each feature.\nExamples: Not exhaustive", printedAnswer: "Dotted rhythm\nSyncopation\nSwing rhythm", permittedMarks: [0,1,2,3] },
+    { id: "q5-b-i-2", kind: "criterion", verbatim: "Feature 2: — Any valid answer", marks: 3, permittedMarks: [0,1,2,3] },
     ],
     audioMaterial: {
           "kind": "source-audio",
@@ -1322,8 +1322,8 @@ export const CARDS: SecCard[] = [
     questionText: "Describe two features of the music played on the double bass in this excerpt.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "q1-e-1", kind: "criterion", verbatim: "Feature 1: — Any other valid feature of the double bass", marks: 4, contextNote: "Played pizzicato/plucked\nWalking Bass\nMainly step movement\nScalic/scale passages\nPlays on every beat\nSome chromatic/blues notes\nRepeated notes\nDescending scale (at end)\nMoving up and down the scale= Allow 3 marks\nFully correct statement= 4 marks.\nStatement not fully correct = 3 marks.\nGeneral statement of the music of the double bass =3 marks.\nGeneral statement of overall music (not the D.Bass)= 2 marks.\nSome merit/ reference to mood= 1 mark", permittedMarks: [0,1,2,3,4] },
-    { id: "q1-e-2", kind: "criterion", verbatim: "Feature 2: — Any other valid feature of the double bass", marks: 4, contextNote: "Played pizzicato/plucked\nWalking Bass\nMainly step movement\nScalic/scale passages\nPlays on every beat\nSome chromatic/blues notes\nRepeated notes\nDescending scale (at end)", permittedMarks: [0,1,2,3,4] },
+    { id: "q1-e-1", kind: "criterion", verbatim: "Feature 1: — Any other valid feature of the double bass", marks: 4, contextNote: "Moving up and down the scale= Allow 3 marks\nFully correct statement= 4 marks.\nStatement not fully correct = 3 marks.\nGeneral statement of the music of the double bass =3 marks.\nGeneral statement of overall music (not the D.Bass)= 2 marks.\nSome merit/ reference to mood= 1 mark", printedAnswer: "Played pizzicato/plucked\nWalking Bass\nMainly step movement\nScalic/scale passages\nPlays on every beat\nSome chromatic/blues notes\nRepeated notes\nDescending scale (at end)", permittedMarks: [0,1,2,3,4] },
+    { id: "q1-e-2", kind: "criterion", verbatim: "Feature 2: — Any other valid feature of the double bass", marks: 4, permittedMarks: [0,1,2,3,4] },
     ],
     audioMaterial: {
           "kind": "source-audio",
@@ -1432,8 +1432,8 @@ export const CARDS: SecCard[] = [
     questionText: "With reference to musical features, describe two differences between Excerpt 2 and Excerpt 3.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "q2-b-1", kind: "criterion", verbatim: "Difference 1: — Any other valid features heard in the excerpts.", marks: 4, contextNote: "Orchestration/Instrumentation\nTempo\nDynamics\nUse of processing effects\nDifferent hamonies\nReference to mood = 1 mark\nMust refer to both excerpts or use a clear comparative term i.e. slower, quieter etc.\nFully correct = 4\nNot fully correct = 3\nGeneral statement =2\nSome merit = 1", permittedMarks: [0,1,2,3,4] },
-    { id: "q2-b-2", kind: "criterion", verbatim: "Difference 2: — Any other valid features heard in the excerpts.", marks: 4, contextNote: "Orchestration/Instrumentation\nTempo\nDynamics\nUse of processing effects\nDifferent hamonies", permittedMarks: [0,1,2,3,4] },
+    { id: "q2-b-1", kind: "criterion", verbatim: "Difference 1: — Any other valid features heard in the excerpts.", marks: 4, contextNote: "Reference to mood = 1 mark\nMust refer to both excerpts or use a clear comparative term i.e. slower, quieter etc.\nFully correct = 4\nNot fully correct = 3\nGeneral statement =2\nSome merit = 1", printedAnswer: "Orchestration/Instrumentation\nTempo\nDynamics\nUse of processing effects\nDifferent hamonies", permittedMarks: [0,1,2,3,4] },
+    { id: "q2-b-2", kind: "criterion", verbatim: "Difference 2: — Any other valid features heard in the excerpts.", marks: 4, permittedMarks: [0,1,2,3,4] },
     ],
     audioMaterial: {
           "kind": "source-audio",
@@ -1569,7 +1569,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe the texture of the music in this excerpt.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "q3-b-1", kind: "criterion", verbatim: "Answer: — Any valid answers", marks: 4, contextNote: "Repeated Harp Arpeggio/broken chord pattern (quintuplets)/accompaniment.\nSolo W.W. and Brass motifs/short melodies/dialogue/call and answer/ Solo instruments entering one after another; French Horn, Bass Clarinet, Oboe, Clarinet, Flute.\nSustained notes on strings\nTimpani roll\nAnswer must show accurate description of the layers heard in the music.\nSpecific reference to ‘-phonic’ term not necessary once accurate description of what is heard is given.\nFully correct = 4\nNot fully correct = 3\nGeneral statement =2\nSome merit = 1", permittedMarks: [0,1,2,3,4] },
+    { id: "q3-b-1", kind: "criterion", verbatim: "Answer: — Any valid answers", marks: 4, contextNote: "Answer must show accurate description of the layers heard in the music.\nSpecific reference to ‘-phonic’ term not necessary once accurate description of what is heard is given.\nFully correct = 4\nNot fully correct = 3\nGeneral statement =2\nSome merit = 1", printedAnswer: "Repeated Harp Arpeggio/broken chord pattern (quintuplets)/accompaniment.\nSolo W.W. and Brass motifs/short melodies/dialogue/call and answer/ Solo instruments entering one after another; French Horn, Bass Clarinet, Oboe, Clarinet, Flute.\nSustained notes on strings\nTimpani roll", permittedMarks: [0,1,2,3,4] },
     ],
     audioMaterial: {
           "kind": "source-audio",
@@ -1788,8 +1788,8 @@ export const CARDS: SecCard[] = [
     questionText: "Describe two musical features of the backing vocals in this excerpt.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "q4-b-ii-1", kind: "criterion", verbatim: "Feature 1: — Any valid answer", marks: 4, contextNote: "Sing long sustained oohs/humming under main vocals.\nSing a harmony line with text alongside main vocals.\nSing block chords\nUse of reverb on backing vocals\nSing close harmonies\nRepeated pattern\nSing a motif/riff in between lines of main vocals (Allow lilting)\nMelisma\nSing in imitation\nReference to tenor voice only = 1 mark\nReference to bass voice only = 1 mark\nReference to tenor and bass= 2 marks\nFully correct = 4\nNot fully correct = 3\nGeneral statement =2\nSome merit = 1", permittedMarks: [0,1,2,3,4] },
-    { id: "q4-b-ii-2", kind: "criterion", verbatim: "Feature 2: — Any valid answer", marks: 4, contextNote: "Sing long sustained oohs/humming under main vocals.\nSing a harmony line with text alongside main vocals.\nSing block chords\nUse of reverb on backing vocals\nSing close harmonies\nRepeated pattern\nSing a motif/riff in between lines of main vocals (Allow lilting)\nMelisma\nSing in imitation", permittedMarks: [0,1,2,3,4] },
+    { id: "q4-b-ii-1", kind: "criterion", verbatim: "Feature 1: — Any valid answer", marks: 4, contextNote: "Reference to tenor voice only = 1 mark\nReference to bass voice only = 1 mark\nReference to tenor and bass= 2 marks\nFully correct = 4\nNot fully correct = 3\nGeneral statement =2\nSome merit = 1", printedAnswer: "Sing long sustained oohs/humming under main vocals.\nSing a harmony line with text alongside main vocals.\nSing block chords\nUse of reverb on backing vocals\nSing close harmonies\nRepeated pattern\nSing a motif/riff in between lines of main vocals (Allow lilting)\nMelisma\nSing in imitation", permittedMarks: [0,1,2,3,4] },
+    { id: "q4-b-ii-2", kind: "criterion", verbatim: "Feature 2: — Any valid answer", marks: 4, permittedMarks: [0,1,2,3,4] },
     ],
     audioMaterial: {
           "kind": "source-audio",
@@ -2051,7 +2051,7 @@ export const CARDS: SecCard[] = [
     questionText: "All of the artists in this question were winners or nominees of an award in the RTÉ Choice Music Prize Competition.\nDescribe two musical features that you feel are important in a song to make it worthy of winning this award.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "q5-c-i-1", kind: "criterion", verbatim: "Feature 1: — Any valid answer", marks: 4, contextNote: "Answer could include description of\n• Balance\n• Intonation/tuning\n• Diction\n• Use of pitches/rhythms\n• Use of dynamics\n• Processing effects\n• Structure of the song\nJust stating a feature with no description= 2 marks\nReference to lyrics = 2 marks\nReference to mood = 1 mark", permittedMarks: [0,1,2,3,4] },
+    { id: "q5-c-i-1", kind: "criterion", verbatim: "Feature 1: — Any valid answer", marks: 4, contextNote: "Just stating a feature with no description= 2 marks\nReference to lyrics = 2 marks\nReference to mood = 1 mark", printedAnswer: "Answer could include description of\n• Balance\n• Intonation/tuning\n• Diction\n• Use of pitches/rhythms\n• Use of dynamics\n• Processing effects\n• Structure of the song", permittedMarks: [0,1,2,3,4] },
     { id: "q5-c-i-2", kind: "criterion", verbatim: "Feature 2: — Any valid answer", marks: 4, permittedMarks: [0,1,2,3,4] },
     ],
   } as SecCard,
@@ -2065,7 +2065,7 @@ export const CARDS: SecCard[] = [
     questionText: "Give an account of the time allocated to Irish artists and performers on a variety of local or national media.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "q5-c-ii-1", kind: "criterion", verbatim: "Answer: — Must demonstrate an understanding of research that was undertaken as per L.O. for full marks.", marks: 4, contextNote: "Eg: Less Irish artists than International\nOnly one form of medie needed for full marks\nMedia includes but is not limited to (TV, Radio, Newspapers etc)", permittedMarks: [0,1,2,3,4] },
+    { id: "q5-c-ii-1", kind: "criterion", verbatim: "Answer: — Must demonstrate an understanding of research that was undertaken as per L.O. for full marks.", marks: 4, contextNote: "Only one form of medie needed for full marks\nMedia includes but is not limited to (TV, Radio, Newspapers etc)", printedAnswer: "Eg: Less Irish artists than International", permittedMarks: [0,1,2,3,4] },
     ],
   } as SecCard,
   {
@@ -2106,8 +2106,8 @@ export const CARDS: SecCard[] = [
     questionText: "Describe two ways in which this arrangement of the song is different to the arrangement that you heard in Excerpt 1.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "q6-b-1", kind: "criterion", verbatim: "Difference 1: — Any other valid difference heard in the excerpts.", marks: 4, contextNote: "Instrumentation\nCorrect description of difference in dynamics\nStyle\nUse of ornamentation\nDifferent harmonies\nReference to mood = 1 mark\nFully correct = 4\nNot fully correct = 3\nGeneral statement =2\nSome merit = 1", permittedMarks: [0,1,2,3,4] },
-    { id: "q6-b-2", kind: "criterion", verbatim: "Difference 2: — Any other valid difference heard in the excerpts.", marks: 4, contextNote: "Instrumentation\nCorrect description of difference in dynamics\nStyle\nUse of ornamentation\nDifferent harmonies", permittedMarks: [0,1,2,3,4] },
+    { id: "q6-b-1", kind: "criterion", verbatim: "Difference 1: — Any other valid difference heard in the excerpts.", marks: 4, contextNote: "Reference to mood = 1 mark\nFully correct = 4\nNot fully correct = 3\nGeneral statement =2\nSome merit = 1", printedAnswer: "Instrumentation\nCorrect description of difference in dynamics\nStyle\nUse of ornamentation\nDifferent harmonies", permittedMarks: [0,1,2,3,4] },
+    { id: "q6-b-2", kind: "criterion", verbatim: "Difference 2: — Any other valid difference heard in the excerpts.", marks: 4, permittedMarks: [0,1,2,3,4] },
     ],
     audioMaterial: {
           "kind": "source-audio",
@@ -2762,7 +2762,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe what happens in the music at the underlined word in line 3.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "q3-d-1", kind: "criterion", verbatim: "Answer: — Any valid answer", marks: 4, contextNote: "modulation; change of key; pitch gets higher; chord changes;\naccented/emphasis; vibrato\nUp to 4 marks for a correct identification of a change which occurs in the music.\nUp to 3 marks for a not fully correct statement\nUp to 2 marks for generally correct statement\n1 mark for an answer of some merit", permittedMarks: [0,1,2,3,4] },
+    { id: "q3-d-1", kind: "criterion", verbatim: "Answer: — Any valid answer", marks: 4, contextNote: "Up to 4 marks for a correct identification of a change which occurs in the music.\nUp to 3 marks for a not fully correct statement\nUp to 2 marks for generally correct statement\n1 mark for an answer of some merit", printedAnswer: "modulation; change of key; pitch gets higher; chord changes;\naccented/emphasis; vibrato", permittedMarks: [0,1,2,3,4] },
     ],
     audioMaterial: {
           "kind": "source-audio",
@@ -3305,7 +3305,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
     { id: "q1-a-i-ii-excerpt-1-1", kind: "point", verbatim: "Film title: — Keep On Marching!", marks: 4 },
-    { id: "q1-a-i-ii-excerpt-1-2", kind: "criterion", verbatim: "Reason: — Any other valid feature", marks: 4, contextNote: "steady 4/4 time\nbrass instruments\nfanfare-like introduction\npercussion\nwoodwind instruments/piccolo\nsnare drum rolls\nbass drum\nmajor key\nCorrect reference to dynamics\nrepeated/repetition\nAny 1 of the following (or similar) with qualifying link: up to 4\nMusical feature = 2 + qualifying link up to 2. Accept mood as a link.\nCorrect statement with no reference to the music = 1\nFully correct = 4\nNot fully correct = 3\nGeneral statement = 2\nSome Merit = 1", permittedMarks: [0,1,2,3,4] },
+    { id: "q1-a-i-ii-excerpt-1-2", kind: "criterion", verbatim: "Reason: — Any other valid feature", marks: 4, contextNote: "Any 1 of the following (or similar) with qualifying link: up to 4\nMusical feature = 2 + qualifying link up to 2. Accept mood as a link.\nCorrect statement with no reference to the music = 1\nFully correct = 4\nNot fully correct = 3\nGeneral statement = 2\nSome Merit = 1", printedAnswer: "steady 4/4 time\nbrass instruments\nfanfare-like introduction\npercussion\nwoodwind instruments/piccolo\nsnare drum rolls\nbass drum\nmajor key\nCorrect reference to dynamics\nrepeated/repetition", permittedMarks: [0,1,2,3,4] },
     ],
     audioMaterial: {
           "kind": "source-audio",
@@ -3330,7 +3330,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
     { id: "q1-a-i-ii-excerpt-2-1", kind: "point", verbatim: "Film title: — A Love Story", marks: 4 },
-    { id: "q1-a-i-ii-excerpt-2-2", kind: "criterion", verbatim: "Reason: — Any other valid feature", marks: 4, contextNote: "melody on strings (violin)\nslow-moderate tempo\nexpressive\nrising and falling dynamics\nlong flowing melody\nsuspensions\npitch rises dramatically\nsustained notes\nplayed vibrato\ndim and rit at the end\nAny 1 of the following (or similar): up to 4\nMark as above\nMusical feature = 2 + qualifying link up to 2. Accept mood as a link.\nCorrect statement with no reference to the music = 1\nFully correct = 4\nNot fully correct = 3\nGeneral statement = 2\nSome Merit = 1", permittedMarks: [0,1,2,3,4] },
+    { id: "q1-a-i-ii-excerpt-2-2", kind: "criterion", verbatim: "Reason: — Any other valid feature", marks: 4, contextNote: "Any 1 of the following (or similar): up to 4\nMark as above\nMusical feature = 2 + qualifying link up to 2. Accept mood as a link.\nCorrect statement with no reference to the music = 1\nFully correct = 4\nNot fully correct = 3\nGeneral statement = 2\nSome Merit = 1", printedAnswer: "melody on strings (violin)\nslow-moderate tempo\nexpressive\nrising and falling dynamics\nlong flowing melody\nsuspensions\npitch rises dramatically\nsustained notes\nplayed vibrato\ndim and rit at the end", permittedMarks: [0,1,2,3,4] },
     ],
     audioMaterial: {
           "kind": "source-audio",
@@ -3355,7 +3355,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
     { id: "q1-a-i-ii-excerpt-3-1", kind: "point", verbatim: "Film title: — Haunted House", marks: 4 },
-    { id: "q1-a-i-ii-excerpt-3-2", kind: "criterion", verbatim: "Reason: — Any other valid feature", marks: 4, contextNote: "high pitched violin\nrepeated pattern of notes\nmore violins join in\npitch rises\ndynamics get gradually louder\ntexture\nchromaticism\ndischords/dissonance\nglissando\nsudden loud chord\nmuted trumpet/Brass\npitch drops\nrising chromatic tremolo scale;\nsudden abrupt ending\ntremolo\npizz on lower strings\nTonal ambiguity (minor = 1 mark)\nGets faster\nAny 1 of the following (or similar): up to 4\nMark as above\nMusical feature = 2 + qualifying link up to 2. Accept mood as a link.\nCorrect statement with no reference to the music = 1\nFully correct = 4\nNot fully correct = 3\nGeneral statement = 2\nSome Merit = 1", permittedMarks: [0,1,2,3,4] },
+    { id: "q1-a-i-ii-excerpt-3-2", kind: "criterion", verbatim: "Reason: — Any other valid feature", marks: 4, contextNote: "Any 1 of the following (or similar): up to 4\nMark as above\nMusical feature = 2 + qualifying link up to 2. Accept mood as a link.\nCorrect statement with no reference to the music = 1\nFully correct = 4\nNot fully correct = 3\nGeneral statement = 2\nSome Merit = 1", printedAnswer: "high pitched violin\nrepeated pattern of notes\nmore violins join in\npitch rises\ndynamics get gradually louder\ntexture\nchromaticism\ndischords/dissonance\nglissando\nsudden loud chord\nmuted trumpet/Brass\npitch drops\nrising chromatic tremolo scale;\nsudden abrupt ending\ntremolo\npizz on lower strings\nTonal ambiguity (minor = 1 mark)\nGets faster", permittedMarks: [0,1,2,3,4] },
     ],
     audioMaterial: {
           "kind": "source-audio",
@@ -3382,7 +3382,7 @@ export const CARDS: SecCard[] = [
     { id: "q1-b-i-ii-iii-1", kind: "criterion", verbatim: "Answer: — Naming the advertisement = 2 marks", marks: 2, contextNote: "If the music used in the advertisement cannot be identified, the candidate cannot get any marks for parts (ii) and (iii). If the ad cannot be found - give marks for naming the ad only", permittedMarks: [0,2] },
     { id: "q1-b-i-ii-iii-2", kind: "criterion", verbatim: "Feature 1: — Valid Description", marks: 3, contextNote: "Candidates can get full marks for correct features if the piece of music can be identified from their answer.\nMood/lyrics without reference to the music = 1\nIn open questions mark the overall quality of the statement as below.\nFully correct = 3\nNot fully correct/General statement = 2\nSome Merit = 1", permittedMarks: [0,1,2,3] },
     { id: "q1-b-i-ii-iii-3", kind: "criterion", verbatim: "Feature 2: — Valid Description", marks: 3, permittedMarks: [0,1,2,3] },
-    { id: "q1-b-i-ii-iii-4", kind: "criterion", verbatim: "Answer: — Answer must reference the music, the message in the ad and how it promotes the product.", marks: 4, contextNote: "May include: style/genre, mood, lyrics, tempo, dynamics, instruments.\nCandidates who do not answer part (i) can still get full marks for (ii) and (iii) if the piece of music in the advertisement can be identified at this point (but they still cannot get any marks for (i)).\nIn open questions mark the overall quality of the statement as below.\nFully correct = 4\nNot fully correct = 3\nGeneral statement = 2\nSome Merit = 1", permittedMarks: [0,1,2,3,4] },
+    { id: "q1-b-i-ii-iii-4", kind: "criterion", verbatim: "Answer: — Answer must reference the music, the message in the ad and how it promotes the product.", marks: 4, contextNote: "Candidates who do not answer part (i) can still get full marks for (ii) and (iii) if the piece of music in the advertisement can be identified at this point (but they still cannot get any marks for (i)).\nIn open questions mark the overall quality of the statement as below.\nFully correct = 4\nNot fully correct = 3\nGeneral statement = 2\nSome Merit = 1", printedAnswer: "May include: style/genre, mood, lyrics, tempo, dynamics, instruments.", permittedMarks: [0,1,2,3,4] },
     ],
   } as SecCard,
   {
@@ -3511,8 +3511,8 @@ export const CARDS: SecCard[] = [
     questionText: "Describe two ways in which this arrangement of the song is different to the arrangement you heard in Excerpt 2.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "q2-c-1", kind: "criterion", verbatim: "1st difference: — Any other valid answer", marks: 3, contextNote: "lower key/pitch\nslower tempo\nfreer rhythm\nsolo vocal\npiano accompaniment/keyboard\nmore ornamentation\nmodal/different tonality\nAny 2 of the following (or similar): 3+3\nWhere only one excerpt is referenced = 2m\nmajor to minor = 2m\nbass / deeper voice = 1m\nminor = 0\nlyrics = 0m\nFully correct = 3\nNot fully correct/General statement = 2\nSome Merit = 1", permittedMarks: [0,1,2,3] },
-    { id: "q2-c-2", kind: "criterion", verbatim: "2nd difference: — Any other valid answer", marks: 3, contextNote: "lower key/pitch\nslower tempo\nfreer rhythm\nsolo vocal\npiano accompaniment/keyboard\nmore ornamentation\nmodal/different tonality", permittedMarks: [0,1,2,3] },
+    { id: "q2-c-1", kind: "criterion", verbatim: "1st difference: — Any other valid answer", marks: 3, contextNote: "Any 2 of the following (or similar): 3+3\nWhere only one excerpt is referenced = 2m\nmajor to minor = 2m\nbass / deeper voice = 1m\nminor = 0\nlyrics = 0m\nFully correct = 3\nNot fully correct/General statement = 2\nSome Merit = 1", printedAnswer: "lower key/pitch\nslower tempo\nfreer rhythm\nsolo vocal\npiano accompaniment/keyboard\nmore ornamentation\nmodal/different tonality", permittedMarks: [0,1,2,3] },
+    { id: "q2-c-2", kind: "criterion", verbatim: "2nd difference: — Any other valid answer", marks: 3, permittedMarks: [0,1,2,3] },
     ],
     audioMaterial: {
           "kind": "source-audio",
@@ -4215,9 +4215,9 @@ export const CARDS: SecCard[] = [
     questionText: "(i) Lead guitar:\n(ii) Bass guitar:\n(iii) Vocals:",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "q1-c-1", kind: "criterion", verbatim: "(i) Lead guitar: — any valid answer", marks: 4, contextNote: "(improvised) solo/motifs/riffs/licks\nvibrato/note bends/slides\nshort melodic ideas\ndistortion/reverb/echo\n(ornamented) melody\nrepeated notes\n(block) chords", permittedMarks: [0,1,2,3,4] },
-    { id: "q1-c-2", kind: "criterion", verbatim: "(ii) Bass guitar: — any valid answer", marks: 4, contextNote: "repeated (pedal) notes\naccented (notes/rhythm)\noctave leaps/leaps\nsyncopated/off-beat rhythm\nostinato", permittedMarks: [0,1,2,3,4] },
-    { id: "q1-c-3", kind: "criterion", verbatim: "(iii) Vocals: — any valid answer", marks: 4, contextNote: "a repeated phrase/pattern (ostinato)\nsinging in harmony/parts\nhomophonic texture\nfalsetto/high pitch\nsyncopated rhythm\nstep movement\ndescending movement\nlegato\nstaccato\nreverb/echo\nreference to lyrics alone = 0", permittedMarks: [0,1,2,3,4] },
+    { id: "q1-c-1", kind: "criterion", verbatim: "(i) Lead guitar: — any valid answer", marks: 4, printedAnswer: "(improvised) solo/motifs/riffs/licks\nvibrato/note bends/slides\nshort melodic ideas\ndistortion/reverb/echo\n(ornamented) melody\nrepeated notes\n(block) chords", permittedMarks: [0,1,2,3,4] },
+    { id: "q1-c-2", kind: "criterion", verbatim: "(ii) Bass guitar: — any valid answer", marks: 4, printedAnswer: "repeated (pedal) notes\naccented (notes/rhythm)\noctave leaps/leaps\nsyncopated/off-beat rhythm\nostinato", permittedMarks: [0,1,2,3,4] },
+    { id: "q1-c-3", kind: "criterion", verbatim: "(iii) Vocals: — any valid answer", marks: 4, contextNote: "reference to lyrics alone = 0", printedAnswer: "a repeated phrase/pattern (ostinato)\nsinging in harmony/parts\nhomophonic texture\nfalsetto/high pitch\nsyncopated rhythm\nstep movement\ndescending movement\nlegato\nstaccato\nreverb/echo", permittedMarks: [0,1,2,3,4] },
     ],
     audioMaterial: {
           "kind": "source-audio",
@@ -4682,8 +4682,8 @@ export const CARDS: SecCard[] = [
     questionText: "(i) Similarity:\n(ii) Difference:",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "q3-e-i-ii-1", kind: "criterion", verbatim: "(i) Similarity: — Any valid answer.", marks: 4, contextNote: "Both excerpts are (performed) in the same key.\nSame tonality (major).\nVocals same pitch/register\nSame melody/song\nPercussion in both;\nBoth excerpts have a 4/4 metre.\nRepeated notes\nLong notes in accompaniment\nAccept texture if relevant valid description included.\nReference to lyrics alone = 0 marks", permittedMarks: [0,1,2,3,4] },
-    { id: "q3-e-i-ii-2", kind: "criterion", verbatim: "(ii) Difference: — Any valid answer", marks: 4, contextNote: "Excerpt 5\nsolo (male) voice with backing vocals\nGuitar/bass guitar/drums/accordion/ mandolin/keyboard\nFaster\nLouder\nEnds with voice\nNo ornamentation\nTrad/popular style\nExcerpt 6\nsolo (female) voice only\nOrchestral instruments (Violins/strings/clarinet/harp/chimes etc)\nSlower\nQuieter\nEnds with clarinet\nornamentation\nClassical/popular style\nAccept texture if relevant valid description included\nReference to mood must be backed up with musical features for full marks", permittedMarks: [0,1,2,3,4] },
+    { id: "q3-e-i-ii-1", kind: "criterion", verbatim: "(i) Similarity: — Any valid answer.", marks: 4, contextNote: "Accept texture if relevant valid description included.\nReference to lyrics alone = 0 marks", printedAnswer: "Both excerpts are (performed) in the same key.\nSame tonality (major).\nVocals same pitch/register\nSame melody/song\nPercussion in both;\nBoth excerpts have a 4/4 metre.\nRepeated notes\nLong notes in accompaniment", permittedMarks: [0,1,2,3,4] },
+    { id: "q3-e-i-ii-2", kind: "criterion", verbatim: "(ii) Difference: — Any valid answer", marks: 4, contextNote: "Accept texture if relevant valid description included\nReference to mood must be backed up with musical features for full marks", printedAnswer: "Excerpt 5\nsolo (male) voice with backing vocals\nGuitar/bass guitar/drums/accordion/ mandolin/keyboard\nFaster\nLouder\nEnds with voice\nNo ornamentation\nTrad/popular style\nExcerpt 6\nsolo (female) voice only\nOrchestral instruments (Violins/strings/clarinet/harp/chimes etc)\nSlower\nQuieter\nEnds with clarinet\nornamentation\nClassical/popular style", permittedMarks: [0,1,2,3,4] },
     ],
     audioMaterial: {
           "kind": "source-audio",
@@ -5070,8 +5070,8 @@ export const CARDS: SecCard[] = [
     questionText: "Describe two ways in which the music reflects the panic of finding a bee in your car.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "q6-c-1", kind: "criterion", verbatim: "Answer 1: — Any valid answer.", marks: 4, contextNote: "Dissonant/Clashing chords.\nRushing scales.\nSudden changes in dynamic.\nTremolo strings.\nCymbal crashes.\nSudden pauses.\nLoud tutti accents\nAccelerando\nRepeated pattern/motif;\nHigh pitch\nSyncopation\nPercussion\nSudden changes in pitch\nFast tempo\nReference to instrumental effects/how instruments are used\nReference to mood= 1\nReference to mood and musical feature = 2", permittedMarks: [0,1,2,3,4] },
-    { id: "q6-c-2", kind: "criterion", verbatim: "Answer 2: — Any valid answer.", marks: 4, contextNote: "Dissonant/Clashing chords.\nRushing scales.\nSudden changes in dynamic.\nTremolo strings.\nCymbal crashes.\nSudden pauses.\nLoud tutti accents\nAccelerando\nRepeated pattern/motif;\nHigh pitch\nSyncopation\nPercussion\nSudden changes in pitch\nFast tempo\nReference to instrumental effects/how instruments are used", permittedMarks: [0,1,2,3,4] },
+    { id: "q6-c-1", kind: "criterion", verbatim: "Answer 1: — Any valid answer.", marks: 4, contextNote: "Reference to mood= 1\nReference to mood and musical feature = 2", printedAnswer: "Dissonant/Clashing chords.\nRushing scales.\nSudden changes in dynamic.\nTremolo strings.\nCymbal crashes.\nSudden pauses.\nLoud tutti accents\nAccelerando\nRepeated pattern/motif;\nHigh pitch\nSyncopation\nPercussion\nSudden changes in pitch\nFast tempo\nReference to instrumental effects/how instruments are used", permittedMarks: [0,1,2,3,4] },
+    { id: "q6-c-2", kind: "criterion", verbatim: "Answer 2: — Any valid answer.", marks: 4, permittedMarks: [0,1,2,3,4] },
     ],
     audioMaterial: {
           "kind": "source-audio",

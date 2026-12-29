@@ -65,7 +65,7 @@ describe('2012 Ordinary Home Economics: independently swept original sources', (
     ] as const) expect([get(left).totalMarks, get(right).totalMarks]).toEqual(marks);
     expect(get('sb-q2c-consumption').questionText).toContain('fortified food products');
     expect(get('sc-q1bii-difference').rows.map(r => r.marks)).toEqual([4, 4]);
-    expect(get('sc-q1bii-procedure').rows[0].contextNote).toContain('An Bórd Pleanála');
+    expect(get('sc-q1bii-procedure').rows[0].printedAnswer).toContain('An Bórd Pleanála');
   });
   it('keeps chart and heading quotas, flexible third method and complete menu guidance', () => {
     expect(get('sb-q1a').rows.map(r => r.marks)).toEqual([4, 4, 4, 4, 4, 4]);
@@ -73,9 +73,9 @@ describe('2012 Ordinary Home Economics: independently swept original sources', (
     expect(get('sb-q1c').rows.map(r => r.marks)).toEqual([4, 4, 4]);
     expect(get('sb-q1c').rows[2].contextNote).toContain('EITHER heading');
     expect(get('sb-q1d').rows).toHaveLength(5);
-    expect(get('sb-q1d').rows[4].contextNote).toContain('home produce');
+    expect(get('sb-q1d').rows[4].printedAnswer).toContain('home produce');
     expect(get('sb-q3b').rows.map(r => r.marks)).toEqual([6, 6, 6]);
-    expect(get('sb-q3b').rows[1].contextNote).toContain('Cheese Salad Filled Brown Roll');
+    expect(get('sb-q3b').rows[1].printedAnswer).toContain('Cheese Salad Filled Brown Roll');
     expect(get('sb-q5aii').stem).toContain('four functions of the modern family');
   });
   it('keeps elective profiles, required headings and linked education programmes', () => {

@@ -61,7 +61,7 @@ describe('2018 Ordinary Home Economics: independently swept original sources', (
     expect(get('sb-q1aii').rows.map(r => r.marks)).toEqual([2, 3]);
     expect(get('sb-q1aii').rows[1].contextNote).toContain('SAME accompaniment');
     expect(get('sb-q1b').rows.map(r => r.marks)).toEqual([8, 12, 6]);
-    expect(get('sb-q1b').rows[2].contextNote).toContain('blood plasma');
+    expect(get('sb-q1b').rows[2].printedAnswer).toContain('blood plasma');
     expect(get('sb-q1d').rows.map(r => r.marks)).toEqual([10, 10]);
     expect(get('sb-q2a').rows.map(r => r.marks)).toEqual([8, 8, 4]);
     expect(get('sb-q2a').rows[2].contextNote).toContain('no10/10 split');
@@ -73,12 +73,12 @@ describe('2018 Ordinary Home Economics: independently swept original sources', (
     expect(get('sb-q3a').rows.map(r => r.marks)).toEqual([8, 8, 4]);
     expect(get('sb-q3b').rows[0].group?.options).toHaveLength(6);
     expect(get('sb-q3b').rows[1].contextNote).toContain('SAME THREE selected cereals');
-    expect(get('sb-q3b').rows[1].contextNote).toContain('cornflakes');
+    expect(get('sb-q3b').rows[1].printedAnswer).toContain('cornflakes');
     expect(get('sb-q3ci').totalMarks).toBe(6);
     expect(get('sb-q3cii').totalMarks).toBe(12);
     expect(get('sb-q4bi').totalMarks).toBe(5);
     expect(get('sb-q4bii').totalMarks).toBe(15);
-    expect(get('sb-q4c').rows[0].contextNote).toContain('€2,000');
+    expect(get('sb-q4c').rows[0].printedAnswer).toContain('€2,000');
     expect(get('sb-q5c-definition').totalMarks).toBe(5);
     expect(get('sb-q5c-ways').totalMarks).toBe(10);
     expect(get('sb-q5c-definition').questionText).toBe('Explain generation conflict.');
@@ -89,7 +89,7 @@ describe('2018 Ordinary Home Economics: independently swept original sources', (
     expect(get('sc-q1ai').rows.map(r => r.marks)).toEqual([6, 6, 6]);
     expect(get('sc-q1aii').rows.map(r => r.marks)).toEqual([4, 4, 4, 4]);
     expect(get('sc-q1aii').rows.map(r => r.verbatim)).toEqual(['Screening', 'Chlorination', 'Fluoridation', 'Testing']);
-    expect(get('sc-q1ci').rows[0].contextNote).toContain('ergonomics');
+    expect(get('sc-q1ci').rows[0].printedAnswer).toContain('ergonomics');
     expect(get('sc-q1cii').rows.map(r => r.marks)).toEqual([6, 9]);
     expect(get('sc-q1cii').rows[0].group?.options).toHaveLength(7);
     expect(get('sc-q1cii').rows[1].contextNote).toContain('bedside lockers are accepted names only');

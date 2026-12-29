@@ -86,16 +86,16 @@ describe('2014 Higher Home Economics: independently swept original sources', () 
     expect(energy.answerVariants?.at(-1)?.label).toContain('non-renewable');
   });
   it('keeps complete design/education continuations, source gaps and family headings', () => {
-    expect(get('sc-q2aii').rows[0].contextNote).toContain('Pattern -');
+    expect(get('sc-q2aii').rows[0].printedAnswer).toContain('Pattern -');
     expect(get('sc-q2bii').rows[0].contextNote).toContain('ONE finish');
     expect(get('sc-q2bii').rows[0].contextNote).toContain('no name mark');
     expect(get('sc-q2cii').rows[1].contextNote).toContain('no name/work pairing');
     expect(get('sc-q3aiii').rows.map(r => r.marks)).toEqual([4, 6]);
     expect(get('sc-q3aiii').rows[0].group?.options).toContain('DARE');
-    expect(get('sc-q3aiii').rows[1].contextNote).toContain('receive on-going support in college');
+    expect(get('sc-q3aiii').rows[1].printedAnswer).toContain('receive on-going support in college');
     expect(get('sc-q3b').rows.map(r => r.marks)).toEqual([10, 10, 10]);
     expect([get('sb-q5bi').totalMarks, get('sb-q5bii').totalMarks]).toEqual([15, 10]);
-    expect(get('sb-q5bii').rows[0].contextNote).toContain('2 different state interventions');
+    expect(get('sb-q5bii').rows[0].printedAnswer).toContain('2 different state interventions');
   });
   it('preserves twenty original Atlas identities and maps every canonical topic', () => {
     expect(anchors.q.map(q => q.n)).toEqual(Array.from({ length: 20 }, (_, i) => String(i + 1)));

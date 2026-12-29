@@ -1044,6 +1044,17 @@ def build_sitting(year, level, shipped=None, survey=None):
                 'gridHead': grid.head,
                 'bands': [b.as_json() for b in grid.bands],
             }
+            # A blank printed cell is distinct from a heading shared over
+            # several ranges. Match the range itself before applying the label.
+            if 'bandLabels' in printed:
+                by_range = {b['printed']: b for b in rubric['bands']}
+                for interval, label in printed['bandLabels'].items():
+                    band = by_range[interval]
+                    band['label'] = label
+                    if not label:
+                        band['unlabelled'] = True
+            if 'gridHead' in printed:
+                rubric['gridHead'] = printed['gridHead']
             if other_way:
                 rubric['otherWay'] = other_way
             if grid.no_zero:

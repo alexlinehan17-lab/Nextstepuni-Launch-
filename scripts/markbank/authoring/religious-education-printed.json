@@ -155,5 +155,19 @@
   },
   "re-2026-ol-g-b": {
     "direction": "Note: Allow descriptive answers with implicit reference to how religious belief is expressed through the features of a sacred space."
+  },
+  "re-2010-hl-j-b": {
+    "bandLabels": {
+      "15 > 10": "",
+      "3 > 0": ""
+    }
+  },
+  "re-2011-ol-a-2-b": {
+    "bandLabels": {
+      "13 > 11": "Good"
+    }
+  },
+  "re-2024-ol-b-a": {
+    "gridHead": "(20M x 2) · 20 Marks"
   }
 }

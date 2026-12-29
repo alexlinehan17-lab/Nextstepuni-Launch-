@@ -47,7 +47,7 @@ describe('2024 Ordinary Home Economics full source review', () => {
   });
   it('preserves the food-choice pool and the exact required-heading quotas', () => {
     expect(get('sb-q1a').rows[0].parts).toHaveLength(5);
-    for (const text of ['Emotions', 'Cooking skills', 'Time', 'Money', 'Likes and dislikes', 'Food availability', 'Work patterns']) expect(get('sb-q1a').rows[0].contextNote).toContain(text);
+    for (const text of ['Emotions', 'Cooking skills', 'Time', 'Money', 'Likes and dislikes', 'Food availability', 'Work patterns']) expect(get('sb-q1a').rows[0].printedAnswer).toContain(text);
     expect(get('sb-q1a').questionFigure?.alt).toContain('seven factors');
     expect(get('sb-q1d').rows.map(r => r.marks)).toEqual([5, 5, 10]);
     expect(get('sb-q1d').rows[0].permittedMarks).toEqual([0, 3, 4, 5]);
@@ -64,9 +64,9 @@ describe('2024 Ordinary Home Economics full source review', () => {
       expect(c.rows[i].parts?.map(p => p.permittedMarks)).toEqual([[0, 1, 2], [0, 1, 2]]);
       expect(c.rows[i + 1].permittedMarks).toEqual([0, 2]);
     }
-    expect(c.rows[0].contextNote).toContain('Porridge with milk');
-    expect(c.rows[2].contextNote).toContain('Strawberry yoghurt');
-    expect(c.rows[4].contextNote).toContain('Vegetarian Lasagne');
+    expect(c.rows[0].printedAnswer).toContain('Porridge with milk');
+    expect(c.rows[2].printedAnswer).toContain('Strawberry yoghurt');
+    expect(c.rows[4].printedAnswer).toContain('Vegetarian Lasagne');
   });
   it('keeps both sportswear images and the asymmetric design-principle tariff', () => {
     const a = get('sc-q2ai'), b = get('sc-q2aii');
@@ -74,7 +74,7 @@ describe('2024 Ordinary Home Economics full source review', () => {
     expect(b.questionFigure).toEqual(a.questionFigure);
     expect(a.rows.map(r => r.marks)).toEqual([6, 6, 6]);
     expect(b.rows.map(r => r.permittedMarks)).toEqual([[0, 2, 4], [0, 2, 3]]);
-    expect(b.rows[0].contextNote).toContain('contrasting zip');
+    expect(b.rows[0].printedAnswer).toContain('contrasting zip');
   });
   it('keeps open fibre and milk profiles whole with all models and existing progress aliases', () => {
     const fibre = get('sc-q2b-linen');
@@ -83,6 +83,13 @@ describe('2024 Ordinary Home Economics full source review', () => {
     for (const name of ['cotton', 'wool', 'silk']) expect(CARD_ID_ALIASES[`he-2024-ol-sc-q2b-${name}`]).toBe(fibre.id);
     const milk = get('sc-q4aii-pasteurisation');
     expect(milk.answerVariants).toHaveLength(6);
+    for (const { rows } of [milk, ...(milk.answerVariants ?? [])]) {
+      expect(rows[0].contextNote).toContain('Accept Spray Drying and Roller Drying');
+      expect(rows[2].printedAnswer).toMatch(/storage instructions; etc\.$/);
+    }
+    expect(milk.rows[1].noteBeforeAnswer).toBe(true);
+    expect(milk.rows[1].contextNote).toContain('not a validated domestic preservation recipe');
+    expect(milk.rows[1].printedAnswer).toMatch(/^milk heated to 72°C; for 15-25 seconds;/);
     for (const v of milk.answerVariants ?? []) expect(v.rows.map(r => r.marks)).toEqual([2, 12, 4]);
     expect(milk.answerVariants?.[2].rows[1].contextNote).toContain('at least 135°C');
     expect(milk.answerVariants?.[5].rows[0].contextNote).toContain('Spray Drying and Roller Drying');
@@ -90,10 +97,10 @@ describe('2024 Ordinary Home Economics full source review', () => {
     expect(get('sc-q4ai').rows.map(r => r.marks)).toEqual([5, 5, 10]);
   });
   it('retains the parenting and dairy guidance that continues onto the next scheme page', () => {
-    expect(get('sc-q3ci').rows[1].contextNote).toContain('increased need for childcare');
-    expect(get('sc-q3ci').rows[2].contextNote).toContain('shorter working week/day');
-    for (const name of ['Milk', 'Cheese', 'Yoghurt', 'Cream']) expect(get('sc-q4aiii').rows[0].contextNote).toContain(name);
-    expect(get('sc-q1aiii').rows[2].contextNote).toContain('hot press tank');
+    expect(get('sc-q3ci').rows[1].printedAnswer).toContain('increased need for childcare');
+    expect(get('sc-q3ci').rows[2].printedAnswer).toContain('shorter working week/day');
+    for (const name of ['Milk', 'Cheese', 'Yoghurt', 'Cream']) expect(get('sc-q4aiii').rows[0].printedAnswer).toContain(name);
+    expect(get('sc-q1aiii').rows[2].printedAnswer).toContain('hot press tank');
   });
   it('keeps complete Atlas crops, including bottom-page marks and all scheme continuations', () => {
     expect(anchors.q.map(q => q.n)).toEqual(['1', '2', '3', '4', '5', '6', '7', '8', '9']);

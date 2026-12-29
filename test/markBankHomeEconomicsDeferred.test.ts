@@ -56,14 +56,14 @@ describe('Home Economics 2022 deferred Section A', () => {
     expect(card('q1').rows[0].parts?.map(p => p.permittedMarks)).toEqual([[0, 2], [0, 2]]);
     expect(card('q1-mycoprotein').rows[0].permittedMarks).toEqual([0, 1, 2]);
     expect(card('q3').rows[0].permittedMarks).toEqual([0, 1, 2, 3, 4]);
-    expect(card('q3-factors').rows[0].contextNote).toContain('pregnancy/lactation');
+    expect(card('q3-factors').rows[0].printedAnswer).toContain('pregnancy/lactation');
     expect(card('q5').rows[0].contextNote).toContain('not another name for ferrous/ferric');
     expect(card('q6').rows[0].contextNote).toContain('impaired insulin action');
     expect(card('q6-meal-factors').questionText).toContain('planning meals for a person');
-    expect(card('q8-effects').rows[0].contextNote).toContain('rancidity');
+    expect(card('q8-effects').rows[0].printedAnswer).toContain('rancidity');
     expect(card('q10-components').rows[0].parts?.map(p => p.permittedMarks)).toEqual(Array(3).fill([0, 1]));
     expect(card('q13').rows[0].contextNote).toContain('2022 examination, not current benefits advice');
-    expect(card('q14').rows[0].contextNote).toContain('income maximisation');
+    expect(card('q14').rows[0].printedAnswer).toContain('income maximisation');
   });
   it('uses the 2022 deferred archive and maps all nineteen tasks to fourteen Atlas questions', () => {
     const file = 'LC098ALP014EV-deferred.pdf';
@@ -101,8 +101,8 @@ describe('Home Economics 2022 deferred Section B', () => {
     expect(card('1a').questionFigure?.alt).toContain('nutrient information 37%');
     expect(card('1a').questionFigure?.alt).toContain('origin 3%');
     expect(card('1a').rows.map(r => r.permittedMarks)).toEqual(Array(4).fill([0, 1, 2, 3, 4, 5]));
-    expect(card('1a').rows[0].contextNote).toContain('Irish made products');
-    expect(card('1a').rows[0].contextNote?.split('\n\n')).toHaveLength(6);
+    expect(card('1a').rows[0].printedAnswer).toContain('Irish made products');
+    expect(card('1a').rows[0].printedAnswer?.split('\n\n')).toHaveLength(6);
     expect(card('1b').rows.map(r => r.marks)).toEqual([12, 16]);
     expect(card('1b').rows[0].contextNote).toContain('hydroxyl (–OH) groups');
     expect(card('1c').rows[1].contextNote).toContain('not universal');
@@ -112,20 +112,20 @@ describe('Home Economics 2022 deferred Section B', () => {
       expect(v.rows.map(r => r.marks)).toEqual([2, 12, 8]);
       expect(tariffReconciles({ ...card('2b'), rows: v.rows })).toBe(true);
     }
-    expect(card('2b').answerVariants?.[5].rows[2].contextNote).toContain('moisture removed');
+    expect(card('2b').answerVariants?.[5].rows[2].printedAnswer).toContain('moisture removed');
     expect(card('2c').rows[0].contextNote).toContain('Authority of Ireland, not “Association”');
     expect(card('2c').rows[1].contextNote).toContain('no model role descriptions');
   });
   it('keeps paired egg uses, exact partial credit and the reserved family headings', () => {
     expect(card('3b').rows.map(r => r.parts?.map(p => p.permittedMarks))).toEqual(Array(3).fill(Array(3).fill([0, 2])));
     expect(card('3b').rows[0].contextNote).toContain('later heating sets the foam');
-    expect(card('3b').rows[0].contextNote).toContain('hollandaise sauce');
+    expect(card('3b').rows[0].printedAnswer).toContain('hollandaise sauce');
     expect(card('4b').questionText).toContain('Discuss four');
     expect(card('4b').rows[0].parts?.map(p => p.permittedMarks)).toEqual(Array(4).fill([0, 3, 4, 5]));
     expect(card('4c').rows.map(r => r.marks)).toEqual([4, 6]);
     expect(card('5a').rows[0].parts?.map(p => p.permittedMarks)).toEqual(Array(3).fill([0, 2, 4, 6]));
     expect(card('5b').rows.map(r => r.marks)).toEqual([4, 4, 4, 8]);
-    expect(card('5c').rows[0].contextNote).toContain('sharing the same house');
+    expect(card('5c').rows[0].printedAnswer).toContain('sharing the same house');
   });
   it('links every card to its 2022 deferred question and all canonical Atlas topics', () => {
     const file = 'LC098ALP039EV-deferred.pdf';
@@ -177,11 +177,11 @@ describe('Home Economics deferred source boundaries', () => {
   };
   it('retains exact housing/design/electricity scoring and labels the MCB error', () => {
     expect(getC('1ai').questionText).toContain('nineteenth century');
-    expect(getC('1ai').rows[0].contextNote).toContain('small living space and outdoor areas');
+    expect(getC('1ai').rows[0].printedAnswer).toContain('small living space and outdoor areas');
     expect(getC('1aiii').rows[0].parts?.map(p => p.permittedMarks)).toEqual(Array(3).fill([0, 3, 5]));
     expect(getC('1bi').rows.map(r => r.permittedMarks)).toEqual(Array(3).fill([0, 2, 4]));
     expect(getC('1bii').rows.map(r => r.parts?.map(p => p.permittedMarks))).toEqual(Array(3).fill(Array(3).fill([0, 2])));
-    expect(getC('1bii').rows[0].contextNote).toContain('Rhythm:');
+    expect(getC('1bii').rows[0].printedAnswer).toContain('Rhythm:');
     expect(getC('1ci').rows[1].contextNote).toContain('An RCBO combines overcurrent and residual-current protection');
     expect(getC('1cii').rows.map(r => r.parts?.map(p => p.permittedMarks))).toEqual(Array(3).fill([[0, 3], [0, 3]]));
     expect(getC('1cii').rows[0].contextNote).toContain('no model reduction descriptions');
@@ -194,13 +194,13 @@ describe('Home Economics deferred source boundaries', () => {
     expect(getC('2aii').rows.map(r => r.permittedMarks)).toEqual(Array(3).fill([0, 3, 5]));
     expect(getC('2b').answerVariants?.map(v => v.label)).toEqual(['Cotton', 'Linen', 'Wool', 'Silk', 'Another valid natural fabric']);
     for (const variant of getC('2b').answerVariants ?? []) expect(variant.rows.map(r => r.marks)).toEqual([6, 4, 5]);
-    expect(getC('2b').answerVariants?.[3].rows[2].contextNote).toContain('burns as black beads');
+    expect(getC('2b').answerVariants?.[3].rows[2].printedAnswer).toContain('burns as black beads');
     expect(getC('2ci').rows[0].parts?.map(p => p.permittedMarks)).toEqual(Array(3).fill([0, 2, 3]));
   });
   it('preserves the full social-studies continuations and corrects core source errors', () => {
-    expect(getC('3aiii').rows[0].contextNote).toContain('Social contact:');
+    expect(getC('3aiii').rows[0].printedAnswer).toContain('Social contact:');
     expect(getC('3bii').rows.map(r => r.permittedMarks)).toEqual([[0, 1, 2], [0, 2, 4, 6, 8]]);
-    expect(getC('3bii').rows[1].contextNote).toContain('Night classes-');
+    expect(getC('3bii').rows[1].printedAnswer).toContain('Night classes-');
     expect(getC('3bii').rows[1].contextNote).toContain('not current eligibility or funding advice');
     expect(getC('3ci').questionText).toContain('Analyse the key requirements');
     expect(getC('3cii').rows[1].contextNote).toContain('not a complete model evaluation');
@@ -208,11 +208,11 @@ describe('Home Economics deferred source boundaries', () => {
     expect(getC('4aii').rows.map(r => r.marks)).toEqual([12, 4, 4]);
     expect(getC('4aii').rows[0].contextNote).toContain('heading says “9 points”');
     expect(getC('4bi').rows.map(r => r.parts?.map(p => p.permittedMarks))).toEqual(Array(2).fill([[0, 3], [0, 1, 2], [0, 1, 2]]));
-    expect(getC('4bi').rows[0].contextNote).toContain('Discount Electrical Stores');
-    expect(getC('4bii').rows[0].contextNote).toContain('Outputs / Evaluation:');
+    expect(getC('4bi').rows[0].printedAnswer).toContain('Discount Electrical Stores');
+    expect(getC('4bii').rows[0].printedAnswer).toContain('Outputs / Evaluation:');
     expect(getC('4ci').questionText).toContain('Describe three different');
     expect(getC('4cii').rows[0].contextNote).toContain('marriage creates no entitlement to sex');
-    expect(getC('4cii').rows[0].contextNote).toContain('Family Home Protection Act 1976');
+    expect(getC('4cii').rows[0].printedAnswer).toContain('Family Home Protection Act 1976');
   });
   it('keeps all 17 Section B tasks and the full choice profiles at their published tariffs', () => {
     const b = CARDS.filter(c => c.id.startsWith('he-2023-hl-deferred-sb-'));
@@ -225,18 +225,19 @@ describe('Home Economics deferred source boundaries', () => {
     };
     expect(getB('2a').rows.map(r => r.marks)).toEqual([8, 6, 8]);
     expect(getB('2a').rows[0].contextNote).toContain('ESPGHAN, 2024');
-    expect(getB('2a').rows[0].contextNote).toContain('gluten in a baby’s diet before 6 months');
+    expect(getB('2a').rows[0].printedAnswer).toContain('gluten in a baby’s diet before 6 months');
     expect(getB('2a').rows[2].contextNote).toContain('most people with coeliac disease tolerate avenin');
     expect(getB('2b').rows.map(r => r.permittedMarks)).toEqual(Array(4).fill([0, 2, 4]));
     expect(getB('2c').rows.map(r => r.parts?.map(p => p.permittedMarks))).toEqual(Array(2).fill([[0, 2, 4], [0, 2]]));
-    expect(getB('2c').rows[0].contextNote).toContain('Cesar salad');
+    expect(getB('2c').rows[0].printedAnswer).toContain('Cesar salad');
     expect(getB('3a').answerVariants).toHaveLength(4);
-    expect(getB('3a').answerVariants?.[0].rows[1].contextNote).toContain('1.5 cm head space');
+    expect(getB('3a').answerVariants?.[0].rows[1].printedAnswer).toContain('1.5 cm head space');
     expect(getB('3a').answerVariants?.[0].rows[2].contextNote).not.toContain('usually fruit');
-    expect(getB('3a').answerVariants?.[1].rows[2].contextNote).toContain('usually fruit');
-    expect(getB('3a').answerVariants?.[1].rows[2].contextNote).toContain('vacuum on cooling');
+    expect(getB('3a').answerVariants?.[0].rows[2].printedAnswer).not.toContain('usually fruit');
+    expect(getB('3a').answerVariants?.[1].rows[2].printedAnswer).toContain('usually fruit');
+    expect(getB('3a').answerVariants?.[1].rows[2].printedAnswer).toContain('vacuum on cooling');
     expect(getB('3b').answerVariants).toHaveLength(5);
-    expect(getB('3b').answerVariants?.[3].rows[2].contextNote).toContain('biodegradable');
+    expect(getB('3b').answerVariants?.[3].rows[2].printedAnswer).toContain('biodegradable');
     expect(getB('4b').rows.map(r => r.marks)).toEqual([6, 12, 6]);
     expect(getB('4c').answerVariants).toHaveLength(6);
     expect(getB('4c').answerVariants?.[0].rows[0].permittedMarks).toEqual([0, 1, 2]);
@@ -268,12 +269,12 @@ describe('Home Economics deferred source boundaries', () => {
     expect(b('a').questionFigure?.includesPrompt).toBe(false);
     expect(b('a').stem).toContain('evening meal');
     expect(b('a').rows.map(r => r.permittedMarks)).toEqual(Array(3).fill([0, 1, 2, 3, 4, 5, 6]));
-    expect(b('a').rows[2].contextNote).toContain('rice puddings, risottos, curries');
+    expect(b('a').rows[2].printedAnswer).toContain('rice puddings, risottos, curries');
     expect(b('b').rows.map(r => r.parts?.map(p => p.permittedMarks))).toEqual(Array(3).fill([[0, 2], [0, 2]]));
     expect(b('c').rows.map(r => r.parts?.map(p => p.permittedMarks))).toEqual(Array(3).fill([[0, 2, 3], [0, 2, 3]]));
     expect(b('d').rows[0].contextNote).toContain('no model descriptions');
     expect(b('e').rows.map(r => r.marks)).toEqual([4, 4, 12]);
-    expect(b('e').rows[0].contextNote).toContain('consider food miles');
+    expect(b('e').rows[0].printedAnswer).toContain('consider food miles');
     expect(b('e').rows[1].contextNote).toContain('At least one point');
     expect(bcAnchors.q.map(q => q.n)).toEqual(['1', '2', '3', '4', '5', '6', '7', '8', '9']);
     expect(bcAnchors.q[0].region.map(r => r.p)).toEqual([8, 9]);
@@ -310,8 +311,8 @@ describe('Home Economics deferred source boundaries', () => {
     expect(get('q6').rows[0].printedAnswer).toContain('Horticulture: Mushrooms; potatoes; vegetables; fruit.');
     expect(get('q6').rows[0].printedAnswer).toContain('Prepared consumer foods: Cooked meat; pizza; sauces; bakery; confectionary.');
     expect(get('q8').rows.map(r => r.permittedMarks)).toEqual([[0, 2, 4], [0, 2]]);
-    expect(get('q8').rows[0].contextNote).toContain('market value and/or a longer shelf life');
-    expect(get('q10').rows[0].contextNote).toContain('access to funds');
+    expect(get('q8').rows[0].printedAnswer).toContain('market value and/or a longer shelf life');
+    expect(get('q10').rows[0].printedAnswer).toContain('access to funds');
     expect(get('q11').rows.map(r => r.permittedMarks)).toEqual(Array(2).fill([0, 2, 3]));
     expect(get('q12').rows[0].contextNote).toContain('“Current” refers to this 2023 examination');
     expect(get('q14').rows.map(r => r.verbatim)).toEqual(['Cause', 'Effect', 'Reduction measure']);
@@ -399,7 +400,7 @@ describe('Home Economics 2022 deferred Section C', () => {
     expect(card('2aii').rows.map(r => r.marks)).toEqual([9, 6]);
     expect(card('2b').answerVariants).toHaveLength(2);
     expect(card('2b').rows.map(r => r.marks)).toEqual([1, 6, 4, 4]);
-    expect(card('2b').rows[2].contextNote).toContain('damaged by hot concentrated alkalis');
+    expect(card('2b').rows[2].printedAnswer).toContain('damaged by hot concentrated alkalis');
     expect(card('2cii').rows[0].contextNote).toContain('no model discussions');
   });
   it('keeps the full poverty ask, reserved headings and unequal expenditure tariffs', () => {
@@ -416,8 +417,8 @@ describe('Home Economics 2022 deferred Section C', () => {
     expect(card('4aii').rows[1].contextNote).toContain('not a general direct effect');
     expect(card('4bi').rows.map(r => r.permittedMarks)).toEqual(Array(4).fill([0, 2, 3, 4, 5]));
     expect(card('4bi').rows[0].contextNote).toContain('facultatively anaerobic');
-    expect(card('4bi').rows[0].contextNote).toContain('Light:');
-    expect(card('4bii').rows[0].contextNote).toContain('aspergillus');
+    expect(card('4bi').rows[0].printedAnswer).toContain('Light:');
+    expect(card('4bii').rows[0].printedAnswer).toContain('aspergillus');
     expect(card('4cii').rows.map(r => r.permittedMarks)).toEqual([[0, 3, 5], [0, 3, 5], [0, 2, 4], [0, 2, 4]]);
   });
 });

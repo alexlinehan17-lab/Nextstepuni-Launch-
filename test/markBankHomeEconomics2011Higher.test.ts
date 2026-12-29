@@ -57,8 +57,8 @@ describe('2011 Higher Home Economics: independently swept original sources', () 
     const milk = get('sb-q1c');
     expect(milk.answerVariants).toHaveLength(7);
     expect(milk.rows.map(r => r.marks)).toEqual([2, 6, 4]);
-    expect(milk.answerVariants?.find(v => v.id === 'uht')?.rows[1].contextNote).toContain('132ºC');
-    expect(milk.answerVariants?.find(v => v.id === 'dried')?.rows[2].contextNote).toContain('Some amino acids destroyed.');
+    expect(milk.answerVariants?.find(v => v.id === 'uht')?.rows[1].printedAnswer).toContain('132ºC');
+    expect(milk.answerVariants?.find(v => v.id === 'dried')?.rows[2].printedAnswer).toContain('Some amino acids destroyed.');
     expect(get('sb-q2a').rows.map(r => r.marks)).toEqual([12, 6, 12]);
     expect(get('sb-q2b').rows.map(r => r.marks)).toEqual([3, 3, 3, 3]);
     expect(get('sb-q3b').rows.map(r => r.marks)).toEqual([2, 10, 4, 4]);
@@ -82,8 +82,8 @@ describe('2011 Higher Home Economics: independently swept original sources', () 
     expect(energy.answerVariants).toHaveLength(6);
     expect(energy.rows.map(r => r.marks)).toEqual([3, 8, 4]);
     expect(energy.rows[1].contextNote).toContain('visibly clipped');
-    expect(energy.answerVariants?.find(v => v.id === 'source-4')?.rows[1].contextNote).toContain('CO2 than');
-    expect(energy.answerVariants?.find(v => v.id === 'source-5')?.rows[2].contextNote).toContain('danger of depletion');
+    expect(energy.answerVariants?.find(v => v.id === 'source-4')?.rows[1].printedAnswer).toContain('CO2 than');
+    expect(energy.answerVariants?.find(v => v.id === 'source-5')?.rows[2].printedAnswer).toContain('danger of depletion');
   });
   it('preserves all twenty physical IDs and joins every task to canonical Atlas topics', () => {
     expect(anchors.q.map(q => q.n)).toEqual(Array.from({ length: 20 }, (_, i) => String(i + 1)));

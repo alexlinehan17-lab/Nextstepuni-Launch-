@@ -86,7 +86,7 @@ describe('LCVP 2025: original task boundaries and allocations', () => {
     expect(get('b2iii').rows[0].group?.claimMax).toBe(3);
     expect(get('b2iii').rows[0].group?.options).toHaveLength(9);
     expect(get('b3ii').totalMarks).toBe(1);
-    expect(get('b3ii').rows[0].contextNote).toContain('Relocate the schools outside the town');
+    expect(get('b3ii').rows[0].printedAnswer).toContain('Relocate the schools outside the town');
     const plan = get('b3ii-2');
     expect(plan.totalMarks).toBe(5);
     expect(plan.rows[0]).toMatchObject({ verbatim: 'The scheme prints no answer for this part.', marks: 5, unprinted: true });
@@ -108,7 +108,7 @@ describe('LCVP 2025: original task boundaries and allocations', () => {
     expect(get('c2d').rows.slice(0, 3).map(r => r.parts?.map(p => p.verbatim))).toEqual(Array(3).fill(['Source', 'Description']));
     expect(get('c2d-2').rows.slice(0, 3).map(r => [r.verbatim, r.marks])).toEqual(Array(3).fill(['Reason', 1]));
     for (const suffix of ['c2d', 'c2d-2']) expect(get(suffix).rows.at(-1)).toMatchObject({ verbatim: 'The scheme prints no answer for this part.', marks: 0, unprinted: true });
-    expect(get('c2d').rows[0].contextNote).toContain('Self-assessment/aptitude tests');
+    expect(get('c2d').rows[0].printedAnswer).toContain('Self-assessment/aptitude tests');
   });
 
   it('keeps coherent visited-business and challenge profiles, with the complete eight-cell table', () => {
@@ -122,7 +122,7 @@ describe('LCVP 2025: original task boundaries and allocations', () => {
     expect(challenge.rows.map(r => r.marks)).toEqual([1, 1, 1]);
     expect(get('c4d-2').rows.map(r => r.marks)).toEqual([2, 2, 2]);
     expect(get('c4d-2').rows.map(r => r.permittedMarks)).toEqual([[0, 1, 2], [0, 1, 2], [0, 1, 2]]);
-    const profiles = challenge.rows[0].contextNote!.split('Way(s) to overcome 2m (1+1) ')[1].split(/ (?=[1-8]\. )/);
+    const profiles = challenge.rows[0].printedAnswer!.split(/\n(?=[1-8]\. )/);
     expect(profiles).toHaveLength(8);
     expect(profiles.map(p => p.split(' ')[0])).toEqual(['1.', '2.', '3.', '4.', '5.', '6.', '7.', '8.']);
     expect(profiles[0]).toContain('Funding cashflow/securing funding/managing debt');
@@ -146,9 +146,9 @@ describe('LCVP 2025: original task boundaries and allocations', () => {
     expect(['c6c', 'c6c-2'].map(s => get(s).rows[0].verbatim)).toEqual(['Advantages', 'Disadvantages']);
     expect(['c6c', 'c6c-2'].map(s => get(s).totalMarks)).toEqual([4, 4]);
     expect(['c6c', 'c6c-2'].map(s => get(s).rows[0].parts?.map(p => p.permittedMarks))).toEqual([[[0, 1, 2], [0, 1, 2]], [[0, 1, 2], [0, 1, 2]]]);
-    expect(get('c6c').rows[0].contextNote).toContain('Saving money/fuel cost/childcare cost/lunch costs');
-    expect(get('c6c-2').rows[0].contextNote).toContain('Cost of equipment and infrastructure/potential energy bill');
-    expect(get('c3d').rows[0].contextNote).toContain('€9.45');
+    expect(get('c6c').rows[0].printedAnswer).toContain('Saving money/fuel cost/childcare cost/lunch costs');
+    expect(get('c6c-2').rows[0].printedAnswer).toContain('Cost of equipment and infrastructure/potential energy bill');
+    expect(get('c3d').rows[0].printedAnswer).toContain('€9.45');
     expect(get('c7ai').rows[0].permittedMarks).toEqual([0, 1, 2]);
     expect(get('c7aii').rows[0].group?.claimMax).toBe(1);
     expect(get('c7aii').rows[0].group?.perOption).toBe(2);

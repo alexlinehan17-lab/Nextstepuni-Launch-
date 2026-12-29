@@ -69,7 +69,7 @@ describe('LCVP 2018: source asks, preserved identities and approved marketing gu
     expect(['a8', 'a8-2'].map(s => get(s).totalMarks)).toEqual([2, 4]);
     expect(get('a8').rows[0].group?.options).toHaveLength(2);
     expect(get('a8-2').rows[0].parts?.map(p => p.permittedMarks)).toEqual([[0, 1, 2], [0, 1, 2]]);
-    expect(get('a8-2').rows[0].contextNote).toContain('creating hyperlinks');
+    expect(get('a8-2').rows[0].printedAnswer).toContain('creating hyperlinks');
     expect(get('a8-2').questionText).toBe('How can he ensure that IT development continues to be beneficial?');
   });
 
@@ -112,7 +112,7 @@ describe('LCVP 2018: source asks, preserved identities and approved marketing gu
     expect(get('c1c').rows.map(r => r.marks)).toEqual([1, 1]);
     expect(get('c1c-2').rows.filter(r => !r.unprinted).map(r => r.marks)).toEqual([3, 3]);
     expect(get('c1c-2').rows.at(-1)).toMatchObject({ verbatim: 'The scheme prints no answer for this part.', marks: 0, unprinted: true });
-    for (const name of ['Local Enterprise Office/LEO/CEB', 'Enterprise Ireland', 'Local Area Partnerships', 'ETB’s/SOLAS/FAS', 'Leader Plus', 'Teagasc', 'Udaras Na Gaeltacha', 'Failte Ireland', 'IDA Ireland', 'Intertrade Ireland', 'Bord Bia', 'Glas']) expect(get('c1c').rows[0].contextNote).toContain(name);
+    for (const name of ['Local Enterprise Office/LEO/CEB', 'Enterprise Ireland', 'Local Area Partnerships', 'ETB’s/SOLAS/FAS', 'Leader Plus', 'Teagasc', 'Udaras Na Gaeltacha', 'Failte Ireland', 'IDA Ireland', 'Intertrade Ireland', 'Bord Bia', 'Glas']) expect(get('c1c').rows[0].printedAnswer).toContain(name);
     expect(['c1d', 'c1d-2', 'c1d-3'].map(s => get(s).totalMarks)).toEqual([3, 3, 3]);
     expect(['c1d', 'c1d-2', 'c1d-3'].map(s => get(s).rows[0].group?.options.length)).toEqual([8, 8, 4]);
   });

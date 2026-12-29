@@ -1,0 +1,13 @@
+{
+  "schemes": {
+    "markingschemes/2011/LC008ALP000EV.pdf": "0d3f80d48f85e1d0c1eb56a648bc7f7e984e155c6aa9b556ac9ffd03e6b57aa2",
+    "markingschemes/2021/LC008GLP000EV.pdf": "105752c04519a9fa28c71ca40caa1f801c24ce8ef9e678194edcf5c41b678554",
+    "markingschemes/2022/LC008ALP000EV.pdf": "f2f726db69ca9b74f3e22b9c3450f79ee1f9b75c680755e5a8a43cb82a3447c5"
+  },
+  "reviews": {
+    "clas-2011-hl-t1iia": {"scheme":"markingschemes/2011/LC008ALP000EV.pdf","pages":[3,4],"before":"ffcc5075a40b01df5dba03e3a9c2c57cb32709f479c9dd6689a939908b3c692b","rows":{"line-up":{"answer":[50,487],"note":"40 marks Line-up 10, Progress 20, Conclusion 10.\nN.B Candidates may make valid points other than those listed in these notes"}}},
+    "clas-2011-hl-t2iiia": {"scheme":"markingschemes/2011/LC008ALP000EV.pdf","pages":[5],"before":"ec875b195f1a440e505dbb35b73b9e5f91d1507f3ee47189a363bd5384439b2e","rows":{"developed-point":{"answer":[30,285],"note":"10 marks One developed point\nN.B Candidates may make valid points other than those listed in these notes"}}},
+    "clas-2021-ol-t8iid": {"scheme":"markingschemes/2021/LC008GLP000EV.pdf","pages":[24],"before":"5128e4814f7f6487028662be3017c979f6a627ed9d0baf6359c96f709bf8edda","rows":{"points":{"answer":[22,793],"note":"(10, 10.) (20 marks)\nIn discursive questions examiners look for developed points in candidates’ answers and award marks to the degree in which these points are developed. These points must be individual and substantial.\n\nExaminers will approach the marking of a candidate’s work with an open mind in the understanding that a candidate may present material, argument or views which are not set out in the marking scheme but which are equally valid.\n\nExaminers will make use of the full range of marks available for each question or sub-question."}}},
+    "clas-2022-hl-t10ivc": {"scheme":"markingschemes/2022/LC008ALP000EV.pdf","pages":[3,8,34,35],"before":"0e084cf5d795049fa452d0e34ed095351659ff4dd0deccc989a26eb82eae36f1","rows":{"reasons":{"answer":[23,847],"note":"(9, 8, 8.) (25 marks)\nIn discursive questions examiners look for developed points in candidates’ answers and award marks to the degree in which these points are developed. These points must be individual and substantial.\n\nExaminers will approach the marking of a candidate’s work with an open mind in the understanding that a candidate may present material, argument or views which are not set out in the marking scheme but which are equally valid.\n\nExaminers will make use of the full range of marks available for each question or sub-question."}}}
+  }
+}

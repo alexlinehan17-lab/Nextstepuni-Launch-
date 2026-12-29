@@ -44,9 +44,9 @@ describe('2021 Higher Home Economics full source review', () => {
       expect(get(id).rows.map(r => r.permittedMarks)).toEqual(Array(6).fill([0, 1]));
     }
     expect(get('sa-q6').rows[0].parts?.map(p => p.permittedMarks)).toEqual([[0, 2, 3], [0, 2, 3]]);
-    expect(get('sa-q6').rows[0].contextNote).toContain('easy to control portion sizes');
-    expect(get('sa-q9').rows[1].contextNote).toContain('Dextrinisation');
-    expect(get('sa-q11').rows[0].contextNote).toContain('Charity shops');
+    expect(get('sa-q6').rows[0].printedAnswer).toContain('easy to control portion sizes');
+    expect(get('sa-q9').rows[1].printedAnswer).toContain('Dextrinisation');
+    expect(get('sa-q11').rows[0].printedAnswer).toContain('Charity shops');
   });
   it('restores eggs and the whole four-stage HACCP task, including the continued preparation row', () => {
     expect(get('sb-q2a').totalMarks).toBe(20);
@@ -55,12 +55,13 @@ describe('2021 Higher Home Economics full source review', () => {
     expect(c.totalMarks).toBe(24);
     expect(c.taskGroups?.map(g => g.marks)).toEqual([6, 6, 6, 6]);
     expect(c.rows.map(r => r.marks)).toEqual(Array(4).fill([1, 2, 3]).flat());
-    const table = c.rows[0].contextNote!;
+    const table = c.rows[0].printedAnswer!;
     for (const stage of ['Purchase', 'Transportation', 'Storage', 'Preparation', 'Cooking', 'Serving', 'Reheating / hot holding']) expect(table).toContain(`${stage} — hazards:`);
     expect(table).toContain('before and after handling food');
     expect(table).toContain('Ensure that containers used for storage are absolutely clean');
     expect(table).toContain('Hold cooked food for a maximum of 90 minutes');
-    expect(table).toContain('not a general requirement to exceed 100°C');
+    expect(c.rows[0].noteBeforeAnswer).toBe(true);
+    expect(c.rows[0].contextNote).toContain('not a general requirement to exceed 100°C');
   });
   it('enforces the printed heading quotas and unequal marking steps', () => {
     expect(get('sb-q1a').rows.map(r => r.marks)).toEqual([10, 10]);
@@ -81,12 +82,12 @@ describe('2021 Higher Home Economics full source review', () => {
     expect(get('sc-q2ai').questionFigure?.alt).toContain('four athleisure outfits');
     expect(get('sc-q2b').answerVariants?.map(v => v.label)).toEqual(['Cotton', 'Linen', 'Wool', 'Silk', 'Another natural-fibre fabric']);
     for (const v of get('sc-q2b').answerVariants ?? []) expect(v.rows.map(r => r.marks)).toEqual([3, 6, 3, 3]);
-    expect(get('sc-q2b').answerVariants?.[0].rows[2].contextNote).toContain('weakened by sun');
-    expect(get('sc-q2b').answerVariants?.[3].rows[3].contextNote).toContain('cushion covers');
+    expect(get('sc-q2b').answerVariants?.[0].rows[2].printedAnswer).toContain('weakened by sun');
+    expect(get('sc-q2b').answerVariants?.[3].rows[3].printedAnswer).toContain('cushion covers');
     expect(get('sc-q4aii').answerVariants).toHaveLength(7);
     expect(get('sc-q4aii').answerVariants?.find(v => v.label === 'UHT')?.rows[1].contextNote).toContain('at least 135°C');
     for (const v of get('sc-q4aii').answerVariants ?? []) expect(v.rows.map(r => r.marks)).toEqual([2, 8, 4, 4]);
-    expect(get('sc-q4aii').rows[3].contextNote).toContain('storage instructions');
+    expect(get('sc-q4aii').rows[3].printedAnswer).toContain('storage instructions');
     expect(get('sb-q1d').rows[0].contextNote).toContain('does not turn it into haem iron');
     expect(get('sc-q4ci').rows[0].contextNote).toContain('desk research uses secondary/existing data');
   });

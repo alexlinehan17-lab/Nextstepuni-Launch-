@@ -1,3 +1,4 @@
+import { reviewedLcvpRows } from './helpers/lcvpRows';
 import { readFileSync } from 'node:fs';
 import { beforeAll, describe, expect, it } from 'vitest';
 import { expectFiledAndGetArchiveIds } from './atlasFilingAssertions';
@@ -36,7 +37,7 @@ describe('LCVP 2019: complete original tasks and unresolved ICT allocation', () 
       const emitted = get(source.id.replace('lcvp-2019-cl-', ''));
       expect(emitted.questionText, source.id).toBe(source.questionText);
       expect(emitted.stem ?? '', source.id).toBe(source.stem ?? '');
-      expect(emitted.rows, source.id).toEqual(source.rows);
+      expect(emitted.rows, source.id).toEqual(reviewedLcvpRows(source));
       expect(emitted.tariffModel, source.id).toEqual(source.tariffModel);
       expect(emitted.totalMarks, source.id).toBe(source.totalMarks);
       expect(emitted.conceptId, source.id).toBe(source.conceptId);
@@ -67,8 +68,8 @@ describe('LCVP 2019: complete original tasks and unresolved ICT allocation', () 
     expect(['a2', 'a3', 'a4', 'a8'].map(s => get(s).rows[0].group?.options.length)).toEqual([6, 4, 5, 7]);
     expect(get('a6').rows[0].parts).toHaveLength(4);
     expect(get('a7').rows[0].parts).toHaveLength(6);
-    expect(get('a6').rows[0].contextNote).toContain('Assessments to ensure the required standards are reached');
-    expect(get('a7').rows[0].contextNote).toContain('Allows them to change career');
+    expect(get('a6').rows[0].printedAnswer).toContain('Assessments to ensure the required standards are reached');
+    expect(get('a7').rows[0].printedAnswer).toContain('Allows them to change career');
     for (const suffix of ['a6', 'a7']) expect(get(suffix).rows[0].contextNote).toContain('Etc.');
     expect(get('a5i').rows[0].verbatim).toBe('2 / 3 / 4 years');
     expect(get('a5ii').rows[0].verbatim).toBe('Level 8 NFQ / a degree');
@@ -84,7 +85,7 @@ describe('LCVP 2019: complete original tasks and unresolved ICT allocation', () 
     for (const suffix of ['b3i', 'b3ii']) expect(get(suffix).stem).toContain('One of the local schools is interested in using the land.');
     expect(get('b3ii').rows[0].parts).toHaveLength(3);
     for (const heading of ['Product / service', 'Financial details', 'Management/People', 'Marketing']) {
-      expect(get('b3ii').rows[0].contextNote).toContain(heading);
+      expect(get('b3ii').rows[0].printedAnswer).toContain(heading);
     }
     expect(get('b3ii').stem).toContain(get('b3i').questionText);
   });
@@ -115,7 +116,7 @@ describe('LCVP 2019: complete original tasks and unresolved ICT allocation', () 
     for (const row of get('c5d').rows) expect(row.permittedMarks).toEqual([0, 1]);
     expect(get('c5d-2').rows[0].parts?.map(p => p.permittedMarks)).toEqual([[0, 1], [0, 1], [0, 1]]);
     expect(get('c5d-2').rows[0]).toMatchObject({ verbatim: 'The scheme prints no answer for this part.', unprinted: true });
-    expect(get('c5d').rows[0].contextNote).toContain('Finding a suitable location');
+    expect(get('c5d').rows[0].printedAnswer).toContain('Finding a suitable location');
     expect(get('c5d').rows[0].contextNote).toContain('no completed solution examples');
   });
 
@@ -126,13 +127,14 @@ describe('LCVP 2019: complete original tasks and unresolved ICT allocation', () 
     expect(get('c4b').rows[0].group?.claimMax).toBe(4);
     expect(get('c4b').rows[0].group?.perOption).toBe(2);
     expect(get('c4b').rows[0].contextNote).toContain('2 or 0 marks');
-    const work = get('c4d').rows[0].contextNote ?? '';
-    for (const value of ['YES or NO', 'Problem solving', 'Time management', 'Motivation', 'Organisation skills']) expect(work).toContain(value);
+    expect(get('c4d').rows[0].contextNote).toContain('YES or NO');
+    const work = get('c4d').rows[0].printedAnswer;
+    for (const value of ['Problem solving', 'Time management', 'Motivation', 'Organisation skills']) expect(work).toContain(value);
     expect(get('c6a').rows[0].group?.options).toHaveLength(13);
     expect(get('c6a').rows[0].group?.options[11]).toBe('Production of portfolio items/reports/printing');
-    expect(get('c6c').rows[0].contextNote).toContain('Provide free WiFi to attract customers');
-    expect(get('c6c').rows[0].contextNote).toContain('Powerpoint keynote presentations');
-    expect(get('c6d').rows[0].contextNote).toContain('Negative/bad reviews of the business from customers/service/bad ratings');
+    expect(get('c6c').rows[0].printedAnswer).toContain('Provide free WiFi to attract customers');
+    expect(get('c6c').rows[0].printedAnswer).toContain('Powerpoint keynote presentations');
+    expect(get('c6d').rows[0].printedAnswer).toContain('Negative/bad reviews of the business from customers/service/bad ratings');
   });
 
   it('holds the entire contradictory ICT task without converting unassessed responses to zero marks', () => {

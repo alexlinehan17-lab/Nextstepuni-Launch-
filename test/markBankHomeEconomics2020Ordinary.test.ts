@@ -63,7 +63,7 @@ describe('2020 Ordinary Home Economics: independent 78-page original sweep', () 
   it('preserves the iron quotas, source menu columns and flexible fish roman pool', () => {
     expect(get('sb-q1ai').rows[0].parts).toHaveLength(4);
     expect(get('sb-q1ai').rows[0].parts?.[0].permittedMarks).toEqual([0, 2, 4, 6]);
-    expect(get('sb-q1ai').rows[0].contextNote).toContain('Animal welfare:');
+    expect(get('sb-q1ai').rows[0].printedAnswer).toContain('Animal welfare:');
     expect(get('sb-q1b').rows.map(r => r.marks)).toEqual([8, 12, 4]);
     expect(get('sb-q1d').rows.map(r => r.marks)).toEqual([5, 5, 10]);
     expect(get('sb-q2ai').totalMarks).toBe(4);
@@ -89,8 +89,8 @@ describe('2020 Ordinary Home Economics: independent 78-page original sweep', () 
     expect(get('sb-q4c').rows[2].contextNote).toContain('ONE required reference to care');
     expect(get('sb-q4c').rows[3].contextNote).toContain('ONE required reference to cleaning');
     expect(get('sb-q5ai').rows[0].permittedMarks).toEqual([0, 2, 3, 5]);
-    expect(get('sb-q5c').rows[1].contextNote).toContain('Judicial Separation:');
-    expect(get('sb-q5c').rows[1].contextNote).toContain('Family Law Act 2019');
+    expect(get('sb-q5c').rows[1].printedAnswer).toContain('Judicial Separation:');
+    expect(get('sb-q5c').rows[1].printedAnswer).toContain('Family Law Act 2019');
   });
   it('preserves coherent elective choices, cross-page profiles and visible name-only gaps', () => {
     expect(get('sc-q1aiii').taskGroups?.map(g => g.marks)).toEqual([5, 5]);
@@ -116,7 +116,7 @@ describe('2020 Ordinary Home Economics: independent 78-page original sweep', () 
     expect(get('sc-q3bii').rows[0].printedAnswer).toContain('Early Start Programme');
     expect(get('sc-q3bii').rows[0].printedAnswer).toContain('School-age childcare');
     expect(get('sc-q3ci').rows.map(r => r.marks)).toEqual([6, 6, 6]);
-    expect(get('sc-q3ci').rows[2].contextNote).toContain('Home School Community Liaison Scheme');
+    expect(get('sc-q3ci').rows[2].printedAnswer).toContain('Home School Community Liaison Scheme');
     expect(get('sc-q3cii').rows[0].parts).toHaveLength(3);
   });
   it('preserves seventeen original Atlas IDs and restores the three elective groups', () => {

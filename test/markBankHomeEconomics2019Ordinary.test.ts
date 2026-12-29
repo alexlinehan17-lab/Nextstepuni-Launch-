@@ -36,7 +36,7 @@ describe('2019 Ordinary Home Economics: independently swept original sources', (
     expect(get('sa-q3').rows[0].permittedMarks).toEqual([0, 1, 2]);
     expect(get('sa-q3').rows[1].contextNote).toContain('ANY TWO different dishes');
     expect(get('sa-q5').rows.map(r => r.verbatim)).toEqual(['Citrus fruit', 'Dried fruit', 'Stone fruit']);
-    expect(get('sa-q5').rows[2].contextNote).toContain('avocado');
+    expect(get('sa-q5').rows[2].printedAnswer).toContain('avocado');
     expect(get('sa-q7').rows.map(r => r.marks)).toEqual([4, 2]);
     expect(get('sa-q7').rows[1].contextNote).toContain('SAME TWO');
     expect(get('sa-q10').rows.map(r => r.marks)).toEqual([4, 2]);
@@ -78,14 +78,14 @@ describe('2019 Ordinary Home Economics: independently swept original sources', (
     expect([get('sb-q4bi').totalMarks, get('sb-q4bii').totalMarks]).toEqual([12, 8]);
     expect([get('sb-q5ai').totalMarks, get('sb-q5aii').totalMarks]).toEqual([16, 4]);
     expect(get('sb-q5aii').rows[0].permittedMarks).toEqual([0, 1, 2, 4]);
-    expect(get('sb-q5aii').rows[0].contextNote).toContain('Emotional');
+    expect(get('sb-q5aii').rows[0].printedAnswer).toContain('Emotional');
     expect(get('sb-q5c').rows[0].parts?.[0].permittedMarks).toEqual([0, 2, 5]);
-    expect(get('sb-q5c').rows[0].contextNote).toContain('both sides');
+    expect(get('sb-q5c').rows[0].printedAnswer).toContain('both sides');
   });
   it('keeps housing continuations, exact heating tariffs and matched lighting details', () => {
     expect(get('sc-q1aii').rows.map(r => r.marks)).toEqual([5, 5, 5, 5]);
     expect(get('sc-q1aiii').rows[0].parts?.[0].permittedMarks).toEqual([0, 3]);
-    expect(get('sc-q1aiii').rows[0].contextNote).toContain('€65.00');
+    expect(get('sc-q1aiii').rows[0].printedAnswer).toContain('€65.00');
     expect(get('sc-q1bii').taskGroups?.map(g => g.marks)).toEqual([6, 6]);
     expect(get('sc-q1bii').rows[1].contextNote).toContain('without detailed model accounts');
     expect(get('sc-q1ci').rows.map(r => r.marks)).toEqual([3, 4, 4, 4]);
@@ -98,15 +98,15 @@ describe('2019 Ordinary Home Economics: independently swept original sources', (
     const fabric = get('sc-q2b');
     expect(fabric.answerVariants?.map(v => v.label)).toEqual(['Viscose', 'Nylon', 'Acetate', 'tri-acetate', 'Polyester', 'Acrylic', 'Another valid manufactured fabric']);
     for (const v of fabric.answerVariants ?? []) expect(v.rows.map(r => r.marks)).toEqual([6, 3, 6]);
-    expect(fabric.answerVariants?.[0].rows[0].contextNote).toContain('spinneret');
-    expect(fabric.answerVariants?.[1].rows[1].contextNote).toContain('mildew resistant');
+    expect(fabric.answerVariants?.[0].rows[0].printedAnswer).toContain('spinneret');
+    expect(fabric.answerVariants?.[1].rows[1].printedAnswer).toContain('mildew resistant');
     expect(fabric.answerVariants?.[2].rows[0].contextNote).toContain('no production model');
     expect(fabric.rows[2].contextNote).toContain('no requirement to describe both');
     expect(get('sc-q2cii').rows[0].contextNote).toContain('ONE selected pattern-envelope');
     expect(get('sc-q3ai').rows[0].parts?.[0].permittedMarks).toEqual([0, 3]);
     expect(get('sc-q3bii').rows.map(r => r.marks)).toEqual([5, 5, 5]);
     expect(get('sc-q3cii').answerVariants).toHaveLength(6);
-    expect(get('sc-q3cii').answerVariants?.[2].rows[1].contextNote).toContain('job opportunities');
+    expect(get('sc-q3cii').answerVariants?.[2].rows[1].printedAnswer).toContain('job opportunities');
     expect(get('sc-q3cii').answerVariants?.[4].rows[1].contextNote).toContain('accepted by name only');
   });
   it('preserves twenty original Atlas identities and maps every canonical topic', () => {

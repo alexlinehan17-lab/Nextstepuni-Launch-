@@ -141,16 +141,16 @@ describe('LCVP 2016: complete source tasks and original Atlas identities', () =>
 
   it('retains full optional pools and exact definition, agenda, presentation and business allocations', () => {
     expect(get('c1aii').rows[0].parts?.map(p => p.permittedMarks)).toEqual([[0, 2], [0, 2]]);
-    expect(get('c1b').rows[0].contextNote).toContain('Future-focused');
+    expect(get('c1b').rows[0].printedAnswer).toContain('Future-focused');
     expect(get('c1b').rows[0].contextNote).toContain('List is not exhaustive');
-    expect(get('c2b').rows[0].contextNote).toContain('Advertising the enterprise');
+    expect(get('c2b').rows[0].printedAnswer).toContain('Advertising the enterprise');
     expect(get('c2d').rows[0].contextNote).toContain('No repetition of points');
     expect(get('c5b').rows.map(r => r.marks)).toEqual([1, 6, 1]);
     expect(get('c5b').rows[1].group?.options).toHaveLength(7);
     expect([get('c5di').totalMarks, get('c5dii').totalMarks]).toEqual([2, 6]);
     expect([get('c6a').totalMarks, get('c6a-2').totalMarks]).toEqual([1, 3]);
     expect(get('c6a-2').rows[0].parts?.map(p => p.permittedMarks)).toEqual([[0, 2], [0, 1]]);
-    expect(get('c6b').rows[0].contextNote).toContain('Business owner has links');
+    expect(get('c6b').rows[0].printedAnswer).toContain('Business owner has links');
     expect(get('c6d').rows[0].printedAnswer).toContain('Safe Pass');
     for (const row of get('c6d').rows) expect(row.parts?.map(p => p.permittedMarks)).toEqual([[0, 2], [0, 1]]);
     for (const letter of ['b', 'c', 'd']) expect(get(`c6${letter}`).stem).toContain(get('c6a').questionText);

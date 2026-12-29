@@ -1,3 +1,4 @@
+import { reviewedConstructionRows } from './helpers/printedRows';
 import fs from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { beforeAll, describe, expect, it } from 'vitest';
@@ -69,7 +70,7 @@ describe('Construction Studies 2024 Higher source-reviewed Q1–Q10 and alternat
       if (card.kind !== 'question') throw new Error(`Expected a question card: ${card.id}`);
       const binding = review.bindings.find(b => b.cardId === card.id)!;
       expect(card.totalMarks).toBe(source.totalMarks);
-      expect(card.rows).toEqual(source.rows);
+      expect(card.rows).toEqual(reviewedConstructionRows(card.id, source.rows));
       expect(card.questionBonus).toEqual(source.questionBonus);
       expect(card.stem).toBe(source.stem || undefined);
       expect(card.sourceMaterial?.label).toBe(source.sourceMaterial?.label);

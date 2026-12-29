@@ -141,8 +141,8 @@ describe('LCVP 2017: complete original tasks, component tariffs and unchanged At
     ].sort());
     for (const part of letter.parts!) expect(part).toMatchObject({ marks: 1, permittedMarks: [0, 1] });
     expect(letter.contextNote).toContain('together receive ONE mark');
-    expect(get('c3d').rows[0].contextNote).toContain('Word of mouth');
-    expect(get('c4d').rows[0].contextNote).toContain('Communication/interpersonal skills are improved.');
+    expect(get('c3d').rows[0].printedAnswer).toContain('Word of mouth');
+    expect(get('c4d').rows[0].printedAnswer).toContain('Communication/interpersonal skills are improved.');
     expect(get('c5d').rows[0].printedAnswer).toContain('Team-player');
     expect(get('c5c').rows[0].group?.options).toHaveLength(9);
   });

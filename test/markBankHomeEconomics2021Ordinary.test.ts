@@ -58,8 +58,8 @@ describe('2021 Ordinary Home Economics full source review', () => {
     const menu = get('sb-q2b');
     expect(menu.rows.map(r => r.marks)).toEqual([6, 6, 6]);
     for (const r of menu.rows) expect(r.parts?.map(p => p.verbatim)).toEqual(['First course', 'Second course', 'Beverage']);
-    expect(menu.rows[0].contextNote).toContain('Pancakes with blueberry sauce');
-    expect(menu.rows[2].contextNote).toContain('Chicken and broccoli bake with mashed potato');
+    expect(menu.rows[0].printedAnswer).toContain('Pancakes with blueberry sauce');
+    expect(menu.rows[2].printedAnswer).toContain('Chicken and broccoli bake with mashed potato');
     expect(get('sb-q3a').rows.map(r => r.marks)).toEqual([8, 8, 4]);
     expect(get('sb-q2a').rows[0].contextNote).toContain('avoid raw/undercooked eggs');
     expect(get('sb-q1c').rows[1].contextNote).toContain('cell membranes');
@@ -81,13 +81,13 @@ describe('2021 Ordinary Home Economics full source review', () => {
     expect(get('sa-q14').questionFigure?.alt).toContain('iron with two dots');
     for (const id of ['sc-q1ai', 'sc-q1aii', 'sc-q1aiii']) expect(get(id).questionFigure?.alt).toContain('roof 25%');
     for (const id of ['sc-q2ai', 'sc-q2aii']) expect(get(id).questionFigure?.alt).toContain('red lace dress');
-    expect(get('sc-q2ai').rows[2].contextNote).toContain('single button detail');
+    expect(get('sc-q2ai').rows[2].printedAnswer).toContain('single button detail');
     expect(get('sc-q2bi').answerVariants?.map(v => v.label)).toEqual(['Linen', 'Cotton', 'Wool', 'Silk', 'Another natural fabric']);
     for (const v of get('sc-q2bi').answerVariants ?? []) expect(v.rows.map(r => r.marks)).toEqual([3, 6]);
-    expect(get('sc-q2bi').rows[0].contextNote).toContain('Lacemaking');
-    expect(get('sc-q2cii').rows[0].contextNote).toContain('sponsorship deals');
-    expect(get('sc-q3ci').rows[1].contextNote).toContain('problems paying rent');
-    expect(get('sc-q3ci').rows[2].contextNote).toContain('black economy');
+    expect(get('sc-q2bi').rows[0].printedAnswer).toContain('Lacemaking');
+    expect(get('sc-q2cii').rows[0].printedAnswer).toContain('sponsorship deals');
+    expect(get('sc-q3ci').rows[1].printedAnswer).toContain('problems paying rent');
+    expect(get('sc-q3ci').rows[2].printedAnswer).toContain('black economy');
   });
   it('retains every scheme continuation under distinct B/C question IDs', () => {
     expect(anchors.q.map(q => q.n)).toEqual(['1', '2', '3', '4', '5', '6', '7', '8', '9']);

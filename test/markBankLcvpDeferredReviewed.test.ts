@@ -3,7 +3,7 @@ import { beforeAll, describe, expect, it } from 'vitest';
 import { CARDS } from '../components/MarkBank/cards/lcvp/common';
 import { topicForVaultFocus } from '../components/PaperTrail/vaultDeepLink';
 import { askInTopic, askRecord, asksForQuestion, atlasLinkForCard, loadAtlasModel } from '../components/PaperTrail/atlasModel';
-import { tariffReconciles } from '../types/markBank';
+import { isPointCard, tariffReconciles } from '../types/markBank';
 import { LCVP_DEFERRED_ADDED_IDS } from './fixtures/lcvpDeferredReviewed';
 
 interface Binding {
@@ -31,7 +31,7 @@ describe.each(years)('LCVP %i deferred: separately read source asks', year => {
   const filings = read<Record<string, [string[], string]>>(year, 'filings.json');
 
   it('has every paper-counted task once, with its own identity and printed marks', () => {
-    const cards = CARDS.filter(card => card.year === year && card.id.includes('-deferred-'));
+    const cards = CARDS.filter(isPointCard).filter(card => card.year === year && card.id.includes('-deferred-'));
     expect(census.count).toBe(counted[year]);
     expect(cards).toHaveLength(census.count);
     expect(bindings.map(b => b.sourceAskId).sort()).toEqual(census.rows.map(r => r.sourceAskId).sort());
@@ -39,6 +39,24 @@ describe.each(years)('LCVP %i deferred: separately read source asks', year => {
     expect(new Set(bindings.map(b => b.cardId)).size).toBe(census.count);
     expect(cards.reduce((sum, c) => sum + c.totalMarks, 0)).toBe(census.offeredMarks);
     expect(census.offeredMarks).toBe(year === 2022 ? 230 : 235);
+    if (year === 2022 || year === 2023) {
+      const pair = year === 2022 ? 'b3i' : 'c6b';
+      const [first, second] = ['', '-2'].map(suffix =>
+        cards.find(c => c.id === `lcvp-${year}-cl-deferred-${pair}${suffix}`)!.rows[0].printedAnswer);
+      const [left, right] = year === 2022
+        ? ['You can shop at any time.', 'Dealing with returns is more complex']
+        : ['Skills – Planning', 'Qualities - Risk taker'];
+      expect(first).toContain(left);
+      expect(first).not.toContain(right);
+      expect(second).toContain(right);
+      expect(second).not.toContain(left);
+    }
+    if (year === 2023) {
+      const row = cards.find(c => c.id === 'lcvp-2023-cl-deferred-b3iii')!.rows[0];
+      expect(row.printedAnswer).toMatch(/^Advantages\n1\. Workers are happier/);
+      expect(row.printedAnswer).toContain('\nDisadvantages\n1. Extra cost');
+      expect(row.contextNote).not.toMatch(/Advantages$/);
+    }
     for (const b of bindings) {
       const card = cards.find(c => c.id === b.cardId)!;
       expect(card.conceptId, b.cardId).toBe(b.conceptId);

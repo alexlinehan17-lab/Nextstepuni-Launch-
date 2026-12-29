@@ -33,7 +33,7 @@ describe('2011 Ordinary Home Economics: independently swept original sources', (
     expect(c.rows.map(r => r.marks)).toEqual([5, 1]);
     expect(c.rows[0].permittedMarks).toEqual([0, 5]);
     expect(c.rows[0].contextNote).toContain('does not assign those prices to individual dishes');
-    for (const word of ['Bread', 'Sponge cake', 'Muffins']) expect(c.rows[0].contextNote).toContain(word);
+    for (const word of ['Bread', 'Sponge cake', 'Muffins']) expect(c.rows[0].printedAnswer).toContain(word);
     expect(c.rows[1].contextNote).toContain('ONE');
     expect(get('sa-q11').totalMarks).toBe(2);
     expect(get('sa-q11-uses').totalMarks).toBe(4);

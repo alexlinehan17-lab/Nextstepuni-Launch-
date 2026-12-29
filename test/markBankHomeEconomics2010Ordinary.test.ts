@@ -55,8 +55,8 @@ describe('2010 Ordinary Home Economics: independently swept original sources', (
     expect(c.rows[1].parts).toBeUndefined();
     expect(c.rows[1].contextNote).toContain('TWO suitable foods');
     expect(c.rows[2].parts?.map(p => p.permittedMarks)).toEqual([[0, 4], [0, 4], [0, 4]]);
-    expect(c.rows[2].contextNote).toContain('jam making:');
-    expect(c.rows[2].contextNote).toContain('skim, pot, cover, label and store.');
+    expect(c.rows[2].printedAnswer).toContain('jam making:');
+    expect(c.rows[2].printedAnswer).toContain('skim, pot, cover, label and store.');
     expect(get('sb-q2c').taskGroups?.map(g => g.marks)).toEqual([8, 8]);
     expect(get('sb-q5a').rows.map(r => r.marks)).toEqual([5, 5, 5]);
     expect(get('sb-q5a').rows[2].contextNote).toContain('physical OR psychological');
@@ -76,8 +76,8 @@ describe('2010 Ordinary Home Economics: independently swept original sources', (
     expect(get('sc-q3bi').rows.map(r => r.marks)).toEqual([3, 3, 3, 9]);
     expect(get('sc-q3c').rows[0].parts).toHaveLength(5);
     expect(get('sc-q3c').rows[0].contextNote).toContain('Choose THREE of the four');
-    expect(get('sc-q3c').rows[0].contextNote).toContain('pension entitlements');
-    expect(get('sc-q3c').rows[0].contextNote).toContain('career breaks / job sharing');
+    expect(get('sc-q3c').rows[0].printedAnswer).toContain('pension entitlements');
+    expect(get('sc-q3c').rows[0].printedAnswer).toContain('career breaks / job sharing');
   });
   it('preserves all20 original Atlas IDs and maps every emitted task to canonical topics', () => {
     expect(anchors.q.map(q => q.n)).toEqual(Array.from({ length: 20 }, (_, i) => String(i + 1)));

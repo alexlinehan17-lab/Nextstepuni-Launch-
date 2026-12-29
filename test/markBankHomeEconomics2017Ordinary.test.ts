@@ -92,19 +92,19 @@ describe('2017 Ordinary Home Economics: independently reviewed original sources'
     expect(insulation.taskGroups?.map(g => g.marks)).toEqual([5, 5, 5]);
     expect(insulation.rows.map(r => r.marks)).toEqual([2, 3, 2, 3, 2, 3]);
     expect(insulation.rows.filter(r => r.group).map(r => r.group?.options.length)).toEqual([4, 2, 2]);
-    expect(insulation.rows[5].contextNote).toContain('low emissivity');
+    expect(insulation.rows[5].printedAnswer).toContain('low emissivity');
     expect(get('sc-q1bii').rows.map(r => r.marks)).toEqual([8, 4, 3]);
     expect(get('sc-q1bii').rows[2].contextNote).toContain('SAME furnishing 2');
     expect(get('sc-q1cii').rows[0].group?.options).toHaveLength(7);
     expect(get('sc-q1ci').topicId).toBe('home-economics-3-5');
     expect(get('sc-q2ai').rows.map(r => r.marks)).toEqual([6, 6, 6]);
-    expect(get('sc-q2ai').rows[2].contextNote).toContain('pearls contrast');
+    expect(get('sc-q2ai').rows[2].printedAnswer).toContain('pearls contrast');
     expect(get('sc-q2aii').answerVariants).toHaveLength(2);
     expect(get('sc-q2bi').taskGroups?.map(g => g.marks)).toEqual([4, 4]);
     expect(get('sc-q2bii').answerVariants).toHaveLength(2);
-    expect(get('sc-q2bii').rows[1].contextNote).toContain('burning feathers or hair');
+    expect(get('sc-q2bii').rows[1].printedAnswer).toContain('burning feathers or hair');
     expect(get('sc-q2ci').answerVariants).toHaveLength(7);
-    expect(get('sc-q2ci').answerVariants?.find(v => v.label === 'Helen Cody')?.rows[1].contextNote).toContain('evening wear');
+    expect(get('sc-q2ci').answerVariants?.find(v => v.label === 'Helen Cody')?.rows[1].printedAnswer).toContain('evening wear');
   });
   it('keeps both poverty asks, complete linked alternatives and unequal preschool names', () => {
     expect(get('sc-q3ai-definition').totalMarks).toBe(6);

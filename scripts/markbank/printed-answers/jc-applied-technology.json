@@ -1,0 +1,14 @@
+{
+  "schemes": {
+    "markingschemes/2022/JC125CLP000EV.pdf": "9879a9bb9f293b058e7bd263f2f7fa18a984844db13633029801403fa4c3012e",
+    "markingschemes/2026/JC125CLP000EV.pdf": "d37c07bcfac947cbadf161fc30f7c6b8b7b6f59060c995e2dbde7c20db8d5059"
+  },
+  "reviews": {
+    "jc-applied-technology-2022-cl-q1-c": {"scheme":"markingschemes/2022/JC125CLP000EV.pdf","pages":[4,5,6,7],"before":"fbb27762a980be43efc3feb42545041db5a5bc441a693930bb8e411f3e1a02da","rows":{"effectiveness-design-change":{"answer":[0,77]}}},
+    "jc-applied-technology-2022-cl-q1-d": {"scheme":"markingschemes/2022/JC125CLP000EV.pdf","pages":[4,5,6,7],"before":"9424974ba993a8501b1b05a80694e19763940661b5a3432fea3764b3e587ce90","rows":{"any-valid-process":{"answer":[0,55]}}},
+    "jc-applied-technology-2026-cl-q2-c-ii": {"scheme":"markingschemes/2026/JC125CLP000EV.pdf","pages":[10,11,12,13,14],"before":"f96c46d03dee80c68d1cacc463e54c47c0a899f9b153117b041ba0a6a6eaa2c9","rows":{"heat":{"answer":[0,39]}}},
+    "jc-applied-technology-2026-cl-q3-b-iv": {"scheme":"markingschemes/2026/JC125CLP000EV.pdf","pages":[15,16,17],"before":"e29048425a87e7f9b6b85347b3898edbbbcc11e86ea4cfa67635e179a6decec8","rows":{"1st-process":{"answer":[0,54]}}},
+    "jc-applied-technology-2026-cl-q4-b-iii": {"scheme":"markingschemes/2026/JC125CLP000EV.pdf","pages":[18,19,20],"before":"ea430d70f91d0a6967e298b08f7140983f3b8a7e01cdc8a3365dfe5faafe0c49","rows":{"correct-use-tap-t":{"answer":[0,57]}}},
+    "jc-applied-technology-2026-cl-q4-c-ii": {"scheme":"markingschemes/2026/JC125CLP000EV.pdf","pages":[18,19,20],"before":"e6270c325e5967cc60db193a1696b34ecd9d80b58ee4f3b340165eefda679887","rows":{"2-x-process":{"answer":[0,14]}}}
+  }
+}

@@ -3645,7 +3645,7 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
                           setPicks({});
                           setSchemeInteracted(false);
                         }}
-                        className={`min-h-9 shrink-0 whitespace-nowrap rounded-lg border px-3 text-[13px] font-semibold transition-colors ${selected ? 'border-[var(--outline-strong)] bg-[var(--surface-paper)] text-[var(--ink-primary)] shadow-sm' : 'border-transparent text-[var(--ink-muted)] hover:text-[var(--ink-secondary)]'}`}
+                        className={`min-h-9 min-w-0 max-w-full shrink-0 whitespace-normal [overflow-wrap:anywhere] rounded-lg border px-3 text-[13px] font-semibold transition-colors ${selected ? 'border-[var(--outline-strong)] bg-[var(--surface-paper)] text-[var(--ink-primary)] shadow-sm' : 'border-transparent text-[var(--ink-muted)] hover:text-[var(--ink-secondary)]'}`}
                       >
                         {variant.label}
                       </button>
@@ -3859,8 +3859,9 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
                         <section aria-label="Published answer guidance">
                           {assessmentCard.rows.map(row => (
                             <p key={row.id} dir="auto" style={{ margin: '0 0 14px', font: `400 13.5px/1.5 ${SANS}`, color: INK_2, whiteSpace: 'pre-line', overflowWrap: 'anywhere' }}>
+                              {row.noteBeforeAnswer && row.contextNote && <span style={{ display: 'block', marginBottom: 6, color: MUTED }}>{row.contextNote}</span>}
                               {row.printedAnswer && <span className="mb-printed-answer" style={{ display: 'block', marginBottom: 6 }}>{row.printedAnswer}</span>}
-                              {row.contextNote && <span style={{ display: 'block', marginBottom: 6, color: MUTED }}>{row.contextNote}</span>}
+                              {!row.noteBeforeAnswer && row.contextNote && <span style={{ display: 'block', marginBottom: 6, color: MUTED }}>{row.contextNote}</span>}
                               {row.verbatim}{row.accepts?.length ? ` or ${row.accepts.join(' or ')}` : ''}
                             </p>
                           ))}
@@ -3871,6 +3872,7 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
                         const taskGroup = assessmentCard.taskGroups?.find(group => group.rowIds[0] === id);
                         const routeHead = routeHeadAt(assessmentCard.rows, i);
                         const unitLimit = conditionalUnitLimit(assessmentCard, row, rowClaims);
+                        const displayedRow = row.noteBeforeAnswer ? { ...row, contextNote: undefined } : row;
                         return (
                           <React.Fragment key={id}>
                           {taskGroup && (
@@ -3879,6 +3881,11 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
                             </h3>
                           )}
                           {routeHead && <RouteHeading head={routeHead} taken={routeTaken} onSelectAll={claimRoute} />}
+                          {row.noteBeforeAnswer && row.contextNote && (
+                            <p className="mb-scheme-sub mb-answer-context" dir="auto" style={{ whiteSpace: printedLines(row.contextNote) }}>
+                              {row.contextNote}
+                            </p>
+                          )}
                           {row.printedAnswer && (
                             <p className="mb-criterion-name mb-printed-answer" dir="auto" style={{ whiteSpace: 'pre-line', margin: '14px 0 6px' }}>
                               {row.printedAnswer}
@@ -3887,8 +3894,8 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
                           {unitLimit && <p className="mb-scheme-sub mb-condition-limit">
                             Only {unitLimit.maximumPositiveWithoutAll} units may receive marks until all question requirements are addressed. Set another credited unit to 0 before awarding marks here.
                           </p>}
-                          {isNoticeRow(row, assessmentCard.rows) ? <SchemeNotice row={row} /> : <MarkRowView
-                            row={assessmentCard.conditionalMarks ? { ...row, permittedMarks: conditionalPermittedMarks(assessmentCard, row, rowClaims) } : row} id={id} index={i}
+                          {isNoticeRow(row, assessmentCard.rows) ? <SchemeNotice row={displayedRow} /> : <MarkRowView
+                            row={assessmentCard.conditionalMarks ? { ...displayedRow, permittedMarks: conditionalPermittedMarks(assessmentCard, row, rowClaims) } : displayedRow} id={id} index={i}
                             wholeResponse={wholeResponseAssessment}
                             keepLines={assessmentCard.subjectId === 'history'}
                             claim={claimOf(id)}
