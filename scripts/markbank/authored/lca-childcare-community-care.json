@@ -1,0 +1,4408 @@
+[
+  {
+    "id": "lca-childcare-community-care-2026-cl-q1-a",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2026,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2026 CL Q1(a)",
+    "topicId": "lca-childcare-community-care-0-0",
+    "conceptId": "lca-childcare-community-care-hunger-signs",
+    "questionText": "Identify three signs a baby may be hungry.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Opening and closing their mouth; sucking on hands or fingers; turning their head looking for milk; smacking or licking lips; becoming more awake and active; making small sounds or fussing; rooting against your chest or shoulder; crying; agitated; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Sign 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Sign 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Sign 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      4
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2026-cl-q1-b",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2026,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2026 CL Q1(b)",
+    "topicId": "lca-childcare-community-care-0-0",
+    "conceptId": "lca-childcare-community-care-bottle-equipment",
+    "questionText": "Name four items of equipment needed for bottle feeding.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Baby bottles; bottle teats; bottle caps; steriliser; bottle brush; measuring scoop; kettle for boiling water; clean bibs; muslin cloths; bottle warmer; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Item 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Item 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Item 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Item 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      4
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2026-cl-q1-c",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2026,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2026 CL Q1(c)",
+    "topicId": "lca-childcare-community-care-0-0",
+    "conceptId": "lca-childcare-community-care-sterilising-equipment",
+    "questionText": "Outline three reasons why bottle feeding equipment should be sterilised before use.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "To kill harmful germs and bacteria; to reduce the risk of infections; to help prevent stomach bugs and diarrhoea; milk can leave bacteria inside bottles and teats; sterilising helps keep feeding equipment safe and clean; babies under 12 months are more vulnerable to illness; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Reason 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Reason 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Reason 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      4
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2026-cl-q1-d",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2026,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2026 CL Q1(d)",
+    "topicId": "lca-childcare-community-care-0-0",
+    "conceptId": "lca-childcare-community-care-feeding-satiety",
+    "questionText": "Describe three ways a baby might indicate that they are full and have had enough milk.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Bottle feeding",
+      "pages": [
+        5
+      ],
+      "regions": [
+        {
+          "p": 5,
+          "r": [
+            0.23655,
+            0.06461,
+            0.76375,
+            0.2766
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2026 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Turning their head away from the bottle or breast; slowing down or stopping sucking; pushing the bottle or breast away; closing their mouth; becoming relaxed or sleepy; letting milk dribble out of their mouth; losing interest in feeding; falling asleep after feeding; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Way 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Way 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Way 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      5
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2026-cl-q1-e",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2026,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2026 CL Q1(e)",
+    "topicId": "lca-childcare-community-care-0-0",
+    "conceptId": "lca-childcare-community-care-checking-feeds",
+    "questionText": "Discuss the importance of checking a bottle that has been prepared for bottle feeding. Give three points.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "To make sure the milk is not too hot; to help prevent burns to the baby’s mouth; to check the correct amount of formula has been used; to ensure the bottle is clean and safe; to make sure the teat is not damaged or blocked; to help prevent illness or infection; to ensure the milk is suitable for the baby to drink; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Point 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      5
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2026-cl-q2-a",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2026,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2026 CL Q2(a)",
+    "topicId": "lca-childcare-community-care-0-0",
+    "conceptId": "lca-childcare-community-care-signs-of-illness",
+    "questionText": "Suggest four signs that a child may be unwell.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "High temperature or fever; unusual crying or irritability; being very sleepy or difficult to wake; loss of appetite; vomiting; diarrhoea; coughing; trouble breathing; rash or changes to the skin; pulling at ears or signs of pain; pale skin or looking flushed; lack of energy or interest in play; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Sign 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Sign 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Sign 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Sign 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      6
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2026-cl-q2-b",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2026,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2026 CL Q2(b)",
+    "topicId": "lca-childcare-community-care-0-0",
+    "conceptId": "lca-childcare-community-care-temperature-monitoring",
+    "questionText": "Identify three reasons why it is important to monitor a child’s temperature when they are unwell.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Monitoring a child’s temperature",
+      "pages": [
+        6
+      ],
+      "regions": [
+        {
+          "p": 6,
+          "r": [
+            0.24596,
+            0.30499,
+            0.7535,
+            0.54869
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2026 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "To check if the child has a fever; to help monitor changes in their condition; to identify if the illness may be getting worse; to decide if medical advice may be needed; to help keep the child safe and comfortable; to monitor how well treatment or medication is working; to reduce the risk of complications from a high temperature; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Reason 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Reason 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Reason 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      6
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2026-cl-q2-c",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2026,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2026 CL Q2(c)",
+    "topicId": "lca-childcare-community-care-0-0",
+    "conceptId": "lca-childcare-community-care-high-temperature",
+    "questionText": "Outline three actions to take if a child develops a high temperature.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Keep the child comfortable; avoid over dressing them; offer plenty of fluids to prevent dehydration; monitor their temperature regularly; allow the child to rest; give appropriate medication if advised and suitable for the child’s age; watch for changes in breathing, behaviour, or alertness; seek medical advice if the temperature stays high or the child becomes more unwell; seek urgent medical help if the child has difficulty breathing, a seizure, or is difficult to wake; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Action 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Action 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Action 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      7
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2026-cl-q2-d",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2026,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2026 CL Q2(d)",
+    "topicId": "lca-childcare-community-care-0-0",
+    "conceptId": "lca-childcare-community-care-hygiene-in-illness",
+    "questionText": "Describe three hygiene practices to follow when caring for an unwell child.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Wash hands regularly before and after caring for the child; use tissues for coughs and sneezes and dispose of them safely; clean and disinfect surfaces and toys regularly; wear gloves if dealing with bodily fluids; keep feeding and eating equipment clean; avoid sharing cups, towels, or utensils; change and wash bedding or clothing if soiled; dispose of nappies and waste hygienically; encourage good personal hygiene where appropriate; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Practice 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Practice 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Practice 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      7
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2026-cl-q2-e",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2026,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2026 CL Q2(e)",
+    "topicId": "lca-childcare-community-care-0-0",
+    "conceptId": "lca-childcare-community-care-comfort-in-illness",
+    "questionText": "Discuss three ways to keep an unwell child comfortable at home.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Allow the child to rest and sleep as needed; offer plenty of fluids; keep the room at a comfortable temperature; provide quiet activities and comfort items; give cuddles and reassurance; dress the child in light comfortable clothing; offer small amounts of food if they feel like eating; monitor their symptoms and temperature; follow medical advice or guidance given by a healthcare professional; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Way 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Way 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Way 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      7
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2026-cl-q3-a",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2026,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2026 CL Q3(a)",
+    "topicId": "lca-childcare-community-care-1-0",
+    "conceptId": "lca-childcare-community-care-toy-selection",
+    "questionText": "List four factors to consider when purchasing a toy for a pre-school child.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Children at play",
+      "pages": [
+        8
+      ],
+      "regions": [
+        {
+          "p": 8,
+          "r": [
+            0.23554,
+            0.19656,
+            0.7609,
+            0.39276
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2026 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Safety and non-toxic materials; age appropriate; no small parts that could choke; strong and durable; easy to clean; supports learning and development; encourages imagination and creativity; helps movement and coordination; simple to use; colourful and attractive; suitable for the child’s interests; encourages social play and sharing; battery free or safe battery use; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Factor 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Factor 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Factor 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Factor 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      8
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2026-cl-q3-b",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2026,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2026 CL Q3(b) — Toy",
+    "topicId": "lca-childcare-community-care-1-0",
+    "conceptId": "lca-childcare-community-care-suitable-toy",
+    "questionText": "Give one example of a suitable toy for a pre-school child.",
+    "practiceFocus": "Toy",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Building blocks; shape sorters; wooden puzzles; toy kitchen sets; dolls and soft toys; ride on toys; chunky crayons and colouring sets; musical instruments; toy animals; stacking cups; play dough; toy cars and trucks; dress up costumes; picture books; Duplo bricks; etc.",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          4
+        ]
+      }
+    ],
+    "schemePages": [
+      8
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2026-cl-q3-b-2",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2026,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2026 CL Q3(b) — Development",
+    "topicId": "lca-childcare-community-care-1-0",
+    "conceptId": "lca-childcare-community-care-toy-development",
+    "questionText": "Identify two ways this toy supports development.",
+    "stem": "Give one example of a suitable toy for a pre-school child.",
+    "practiceFocus": "Development",
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "E.g. supports fine motor skills; develops hand eye coordination; encourages creativity and imagination; builds problem solving skills; supports language and communication; encourages social skills and sharing; develops concentration and attention; supports emotional expression; encourages movement and physical activity; builds confidence and independence; supports early maths and sorting skills; develops listening skills; encourages curiosity and exploration; etc.",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Way 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Way 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      8,
+      9
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2026-cl-q3-c",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2026,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2026 CL Q3(c)",
+    "topicId": "lca-childcare-community-care-1-0",
+    "conceptId": "lca-childcare-community-care-toy-safety",
+    "questionText": "Suggest three safety checks a parent or carer should carry out on a toy before giving it to a pre-school child.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Check for sharp edges or points; make sure there are no small parts that could choke; check that the toy is strong and not broken; make sure batteries are secure and covered; check for loose strings or cords; ensure paint and materials are non-toxic; check the age recommendation on the label; make sure the toy is clean and hygienic; check for loose pieces that could come off; ensure there are no pinch points that could trap fingers; check that soft toys have secure eyes and stitching; make sure the toy is suitable for the child’s stage of development; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Check 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Check 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Check 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      9
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2026-cl-q3-d",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2026,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2026 CL Q3(d) — Meaning",
+    "topicId": "lca-childcare-community-care-1-0",
+    "conceptId": "lca-childcare-community-care-non-toxic-meaning",
+    "questionText": "Explain the term non-toxic.",
+    "practiceFocus": "Meaning",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Non-toxic means something is safe to use and will not cause harm, poisoning, or illness if touched or used properly.",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          2,
+          4
+        ]
+      }
+    ],
+    "schemePages": [
+      9
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2026-cl-q3-d-2",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2026,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2026 CL Q3(d) — Reasons",
+    "topicId": "lca-childcare-community-care-1-0",
+    "conceptId": "lca-childcare-community-care-toy-materials",
+    "questionText": "Give two reasons why toys should be non-toxic.",
+    "practiceFocus": "Reasons",
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "To protect children from poisoning; to prevent skin irritation or allergic reactions; because young children often put toys in their mouths; to protect children’s health and wellbeing; to reduce the risk of breathing in harmful chemicals; to ensure toys are safe for everyday play; to meet toy safety standards and regulations; etc.",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Reason 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Reason 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      9
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2026-cl-q3-e",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2026,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2026 CL Q3(e)",
+    "topicId": "lca-childcare-community-care-1-0",
+    "conceptId": "lca-childcare-community-care-cleaning-toys",
+    "questionText": "Discuss the importance of cleaning toys. Give three points.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Helps prevent the spread of germs and illness; keeps toys safe and hygienic; removes dirt, dust, and bacteria; protects children with allergies or asthma; helps toys last longer; creates a healthier play environment; teaches children good hygiene habits; reduces unpleasant smells; helps identify broken or damaged toys during cleaning; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Point 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      9
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2026-cl-q4-a",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2026,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2026 CL Q4(a)",
+    "topicId": "lca-childcare-community-care-1-0",
+    "conceptId": "lca-childcare-community-care-language-stages",
+    "questionText": "Name three stages/milestones in early language development.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Babies cry to communicate needs; babies begin cooing and making sounds; babbling starts with simple sounds like “ba ba”; responds to familiar voices and sounds; understands simple words and instructions; says first words such as “mama” or “dada”; begins naming familiar people and objects; starts joining two words together; vocabulary grows quickly; asks simple questions; uses short sentences; begins conversations and storytelling; speech becomes clearer and easier to understand; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Stage 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Stage 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Stage 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      10
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2026-cl-q4-b",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2026,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2026 CL Q4(b)",
+    "topicId": "lca-childcare-community-care-1-0",
+    "conceptId": "lca-childcare-community-care-language-comprehension",
+    "questionText": "Give three examples of how toddlers show they understand language before they start to use words.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "A toddler at play",
+      "pages": [
+        10
+      ],
+      "regions": [
+        {
+          "p": 10,
+          "r": [
+            0.28662,
+            0.25439,
+            0.74913,
+            0.49109
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2026 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Follows simple instructions; points to familiar objects or people; responds to their name; waves goodbye when asked; looks at objects when they are named; brings items when requested; nods or shakes head; reacts to familiar words or routines; points to body parts when asked; uses facial expressions to respond to questions or tone of voice; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Example 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Example 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Example 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      10
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2026-cl-q4-c",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2026,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2026 CL Q4(c)",
+    "topicId": "lca-childcare-community-care-1-0",
+    "conceptId": "lca-childcare-community-care-language-activities",
+    "questionText": "List four activities that help to support language development in toddlers.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Reading picture books together; singing songs and nursery rhymes; playing naming games; using puppets and storytelling; encouraging pretend play; playing with toy animals or dolls; doing action songs with movement; looking at family photos and talking about them; playing turn taking games; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Activity 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Activity 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Activity 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Activity 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      11
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2026-cl-q4-d",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2026,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2026 CL Q4(d)",
+    "topicId": "lca-childcare-community-care-1-0",
+    "conceptId": "lca-childcare-community-care-conversation",
+    "questionText": "Outline three reasons why talking to children regularly helps their language skills.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Helps children learn new words; supports listening and understanding; encourages communication skills; helps children learn sentence structure; builds confidence in speaking; develops social interaction skills; encourages children to express thoughts and feelings; improves attention and concentration; supports clear pronunciation; strengthens relationships and emotional security; helps children learn through everyday experiences; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Reason 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Reason 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Reason 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      11
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2026-cl-q4-e",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2026,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2026 CL Q4(e)",
+    "topicId": "lca-childcare-community-care-1-0",
+    "conceptId": "lca-childcare-community-care-language-concerns",
+    "questionText": "Discuss what parents or carers should do if they are concerned about a child’s language development. Give three points.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Talk to the child regularly and encourage communication; observe and note the child’s language skills and behaviour; speak to the child’s teacher or early years practitioner; visit a GP or public health nurse for advice; seek support from a speech and language therapist; continue reading, singing, and playing language games at home; respond patiently and positively to the child’s attempts to communicate; avoid comparing the child too much with others; follow professional advice and support plans; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Point 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      11
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2026-cl-q5-a",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2026,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2026 CL Q5(a)",
+    "topicId": "lca-childcare-community-care-2-0",
+    "conceptId": "lca-childcare-community-care-afterschool-reasons",
+    "questionText": "Give four reasons why parents use afterschool services for their children.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Afterschool services",
+      "pages": [
+        12
+      ],
+      "regions": [
+        {
+          "p": 12,
+          "r": [
+            0.25839,
+            0.19632,
+            0.76426,
+            0.38741
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2026 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "To support working parents or carers; to provide supervision after school hours; to give children a safe environment; to support social interaction with other children; to help with homework and learning; to provide structured activities and play; to support children’s emotional wellbeing; to help children build independence and confidence; to provide routine and consistency for children; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Reason 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Reason 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Reason 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Reason 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      12
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2026-cl-q5-b",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2026,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2026 CL Q5(b)",
+    "topicId": "lca-childcare-community-care-2-0",
+    "conceptId": "lca-childcare-community-care-afterschool-selection",
+    "questionText": "Suggest three factors parents might consider when choosing afterschool services.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Location and ease of access; cost and affordability; opening hours and flexibility; staff qualifications and experience; safety and security measures; reputation and recommendations; range of activities provided; homework support available; child to staff ratio; cleanliness and hygiene; communication with parents; atmosphere and environment; policies on behaviour and wellbeing; availability of places; suitability for the child’s age and needs; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Factor 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Factor 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Factor 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      12
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2026-cl-q5-c",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2026,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2026 CL Q5(c)",
+    "topicId": "lca-childcare-community-care-2-0",
+    "conceptId": "lca-childcare-community-care-afterschool-activities",
+    "questionText": "Name three clubs or themed activities an afterschool service might offer.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Sports clubs; arts and crafts; drama club; music and singing activities; dance classes; homework club; LEGO® and construction activities; science club; cooking and baking activities; gardening club; reading club; computer and coding activities; outdoor play and nature activities; mindfulness and wellbeing activities; board games and puzzles; language clubs; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Activity 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Activity 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Activity 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      13
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2026-cl-q5-d",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2026,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2026 CL Q5(d)",
+    "topicId": "lca-childcare-community-care-2-0",
+    "conceptId": "lca-childcare-community-care-homework-support",
+    "questionText": "Outline three ways an afterschool service can support children’s homework.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Provides a quiet space for homework; offers help and guidance from staff; encourages good study habits; supports time management skills; provides access to books and learning materials; encourages independence and responsibility; gives children routine and structure; offers encouragement and praise; helps children stay focused and organised; supports children who may need extra help with learning; supports parents who are working; reduces stress around homework time at home; helps parents feel supported with their child’s learning; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Way 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Way 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Way 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      13
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2026-cl-q5-e",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2026,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2026 CL Q5(e)",
+    "topicId": "lca-childcare-community-care-2-0",
+    "conceptId": "lca-childcare-community-care-afterschool-quality",
+    "questionText": "Discuss the features of a high-quality afterschool programme. Give three points.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Qualified and caring staff; safe and secure environment; good child to staff ratios; clear routines and structure; a variety of fun and educational activities; inclusive and welcoming atmosphere; support for children’s wellbeing; opportunities for play and social interaction; healthy snacks and hygiene practices; good communication with parents; support for homework and learning; age appropriate activities and resources; positive behaviour management; clean and organised environment; opportunities for children’s voice and choice; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Point 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      13
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2026-cl-q6-a",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2026,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2026 CL Q6(a)",
+    "topicId": "lca-childcare-community-care-2-0",
+    "conceptId": "lca-childcare-community-care-babysitting-readiness",
+    "questionText": "Identify four factors a teenager should consider before babysitting for the first time.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Babysitting",
+      "pages": [
+        14
+      ],
+      "regions": [
+        {
+          "p": 14,
+          "r": [
+            0.272,
+            0.10368,
+            0.75535,
+            0.33302
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2026 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Age and level of maturity; ability to handle responsibility; confidence with children; basic safety knowledge; emergency contact numbers; first aid awareness; understanding of the child’s needs and routines; ability to stay calm in emergencies; hours and expectations of the job; transport to and from the home; support from parents or guardians; knowing household rules; ability to communicate with parents; comfort level with being alone in the house; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Factor 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Factor 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Factor 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Factor 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      14
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2026-cl-q6-b",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2026,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2026 CL Q6(b)",
+    "topicId": "lca-childcare-community-care-2-0",
+    "conceptId": "lca-childcare-community-care-babysitting-advice",
+    "questionText": "Give three examples of useful sources of information on babysitting.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Parents or guardians; babysitting courses; first aid courses; childcare books and leaflets; school or teacher advice; reputable childcare websites; family support services; experienced babysitters; public health nurse information; online safety and childcare videos; community or youth groups; children’s organisations and training programmes; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Source 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Source 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Source 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      14
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2026-cl-q6-c",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2026,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2026 CL Q6(c)",
+    "topicId": "lca-childcare-community-care-2-0",
+    "conceptId": "lca-childcare-community-care-babysitting-work",
+    "questionText": "Suggest three ways a teenager might find babysitting work.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Through family and friends; recommendations from neighbours; local community noticeboards; word of mouth; social media community groups; asking parents in the local area; through school or youth groups; church or community organisations; leaving contact details with trusted families or family friends; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Way 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Way 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Way 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      15
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2026-cl-q6-d",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2026,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2026 CL Q6(d)",
+    "topicId": "lca-childcare-community-care-2-0",
+    "conceptId": "lca-childcare-community-care-babysitting-conduct",
+    "questionText": "Outline an appropriate code of behaviour for a babysitter. Give three points.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Be responsible and reliable; arrive on time; follow parents’ instructions; speak respectfully to children and parents; use appropriate language and behaviour; avoid using phones excessively; respect family privacy and house rules; stay calm in emergencies; be honest and trustworthy; encourage positive behaviour in children; avoid inviting friends to the house; communicate clearly with parents about any issues or concerns; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Point 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      15
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2026-cl-q6-e",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2026,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2026 CL Q6(e)",
+    "topicId": "lca-childcare-community-care-2-0",
+    "conceptId": "lca-childcare-community-care-parents-responsibilities",
+    "questionText": "Discuss responsibilities that parents have when hiring a babysitter. Give three points.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Choose a responsible and suitable babysitter; provide clear instructions and routines; give emergency contact numbers; explain any medical needs or allergies; provide information about safety rules in the home; ensure the babysitter knows how to contact them; leave enough food and supplies for the children; explain bedtime routines and expectations; discuss house rules and behaviour expectations; ensure the babysitter feels comfortable and prepared; return home at the agreed time; pay the babysitter fairly and on time; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Point 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      15
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2026-cl-q7-a",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2026,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2026 CL Q7(a) — Meaning",
+    "topicId": "lca-childcare-community-care-3-0",
+    "conceptId": "lca-childcare-community-care-mental-health-meaning",
+    "questionText": "Explain the term mental health.",
+    "practiceFocus": "Meaning",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Mental health is about how a person thinks, feels and copes with life; it affects emotions, behaviour and relationships; good mental health helps a person manage stress and daily challenges; etc.",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          2,
+          4
+        ]
+      }
+    ],
+    "schemePages": [
+      16
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2026-cl-q7-a-2",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2026,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2026 CL Q7(a) — Conditions",
+    "topicId": "lca-childcare-community-care-3-0",
+    "conceptId": "lca-childcare-community-care-mental-health-conditions",
+    "questionText": "Name two mental health conditions that can affect young adults.",
+    "practiceFocus": "Conditions",
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Anxiety; depression; eating disorders; bipolar disorder; obsessive compulsive disorder (OCD); post traumatic stress disorder (PTSD); self harm; addiction; panic disorders; stress related conditions; etc.",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          4,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Condition 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Condition 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      16
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2026-cl-q7-b",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2026,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2026 CL Q7(b)",
+    "topicId": "lca-childcare-community-care-3-0",
+    "conceptId": "lca-childcare-community-care-mental-health-signs",
+    "questionText": "Identify three signs a young adult might be struggling with their mental health.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Feeling sad or low for long periods; changes in sleep patterns; loss of interest in hobbies or activities; avoiding friends or family; feeling anxious or worried often; changes in eating habits; low energy or tiredness; difficulty concentrating; mood swings or anger; talking about hopelessness or self-harm; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Sign 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Sign 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Sign 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      16
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2026-cl-q7-c",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2026,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2026 CL Q7(c)",
+    "topicId": "lca-childcare-community-care-3-0",
+    "conceptId": "lca-childcare-community-care-mental-health-management",
+    "questionText": "Suggest three ways a young adult can manage their mental health.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Talking to someone they trust; getting regular sleep; eating healthy meals; exercising regularly; taking breaks and relaxing; spending time with supportive people; avoiding drugs and alcohol; practising mindfulness or breathing exercises; asking for professional help if needed; taking part in hobbies or activities they enjoy; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Way 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Way 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Way 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      17
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2026-cl-q7-d",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2026,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2026 CL Q7(d)",
+    "topicId": "lca-childcare-community-care-3-0",
+    "conceptId": "lca-childcare-community-care-community-support",
+    "questionText": "Outline three ways community groups or clubs can support positive mental health for young adults.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Providing a sense of belonging; helping young adults make friends; reducing loneliness and isolation; encouraging teamwork and communication; building confidence and self esteem; offering support and encouragement; providing safe spaces to talk; encouraging healthy activities and routines; helping young adults learn new skills; creating opportunities for fun and relaxation; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Way 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Way 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Way 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      17
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2026-cl-q7-e",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2026,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2026 CL Q7(e)",
+    "topicId": "lca-childcare-community-care-3-0",
+    "conceptId": "lca-childcare-community-care-mental-health-stigma",
+    "questionText": "Why is it important to reduce stigma around mental health? Discuss three points.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Young adults",
+      "pages": [
+        17
+      ],
+      "regions": [
+        {
+          "p": 17,
+          "r": [
+            0.14129,
+            0.32779,
+            0.90605,
+            0.55024
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2026 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Encourages people to ask for help; helps people feel accepted and supported; reduces fear and shame about mental health problems; improves understanding and awareness; encourages open conversations; helps prevent discrimination and bullying; supports recovery and wellbeing; makes it easier to access support services; promotes kindness and empathy; helps create healthier communities; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Point 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      17
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2026-cl-q8-a",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2026,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2026 CL Q8(a)",
+    "topicId": "lca-childcare-community-care-3-0",
+    "conceptId": "lca-childcare-community-care-employment-barriers",
+    "questionText": "Identify three challenges a person with a disability might experience when seeking employment.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Disability and employment",
+      "pages": [
+        18
+      ],
+      "regions": [
+        {
+          "p": 18,
+          "r": [
+            0.13844,
+            0.30986,
+            0.9032,
+            0.47506
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2026 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Difficulty accessing suitable workplaces; discrimination during recruitment; lack of understanding from employers; limited transport options; reduced access to training opportunities; negative attitudes or stereotypes; lack of workplace supports or adjustments; communication barriers; lower confidence due to past experiences; fewer job opportunities in some areas; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Challenge 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Challenge 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Challenge 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      18
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2026-cl-q8-b",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2026,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2026 CL Q8(b)",
+    "topicId": "lca-childcare-community-care-3-0",
+    "conceptId": "lca-childcare-community-care-employment-effects",
+    "questionText": "Outline three ways these challenges can affect a person with a disability.",
+    "stem": "Identify three challenges a person with a disability might experience when seeking employment.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Disability and employment",
+      "pages": [
+        18
+      ],
+      "regions": [
+        {
+          "p": 18,
+          "r": [
+            0.13844,
+            0.30986,
+            0.9032,
+            0.47506
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2026 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Lower confidence and self-esteem; increased stress or anxiety; financial difficulties; feelings of isolation or exclusion; reduced independence; limited career opportunities; frustration and disappointment; difficulty developing new skills; reduced social interaction; negative impact on mental health; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Effect 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Effect 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Effect 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      18
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2026-cl-q8-c",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2026,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2026 CL Q8(c)",
+    "topicId": "lca-childcare-community-care-3-0",
+    "conceptId": "lca-childcare-community-care-new-job",
+    "questionText": "Describe three steps a person with a disability can take to feel more confident when starting a new job.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Learning about the workplace before starting; asking questions when unsure; practising job tasks and skills; getting support from a mentor or colleague; preparing for the first day in advance; focusing on personal strengths and abilities; taking part in training opportunities; communicating needs clearly; setting small achievable goals; building positive relationships with co-workers; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Step 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Step 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Step 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      18
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2026-cl-q8-d",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2026,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2026 CL Q8(d)",
+    "topicId": "lca-childcare-community-care-3-0",
+    "conceptId": "lca-childcare-community-care-inclusive-workplace",
+    "questionText": "Outline three reasons why it is important for workplaces to be inclusive.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Creates equal opportunities for everyone; helps people feel valued and respected; improves teamwork and communication; increases employee confidence and wellbeing; encourages diversity of ideas and skills; reduces discrimination and exclusion; helps create a positive work environment; improves staff morale and motivation; supports fairness and equality; can improve business success and reputation; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Reason 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Reason 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Reason 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      19
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2026-cl-q8-e",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2026,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2026 CL Q8(e)",
+    "topicId": "lca-childcare-community-care-3-0",
+    "conceptId": "lca-childcare-community-care-employment-support",
+    "questionText": "Discuss how people with a disability can be supported in the workplace. Give three points.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Providing accessible workplaces and equipment; making reasonable adjustments to support individual needs; offering flexible working hours where possible; providing clear communication and instructions; giving equal opportunities for training and promotion; encouraging a respectful and inclusive workplace culture; offering mentoring or workplace support programmes; providing disability awareness training for staff; listening to the employee’s needs and concerns; supporting independence and confidence in the workplace; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Point 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      19
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2026-cl-q9-a",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2026,
+    "level": "common",
+    "section": "Q9",
+    "questionRef": "2026 CL Q9(a)",
+    "topicId": "lca-childcare-community-care-4-0",
+    "conceptId": "lca-childcare-community-care-independence-benefits",
+    "questionText": "Give three reasons why independence is important to older people.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Helps maintain dignity and self-respect; increases confidence and self-esteem; allows older people to make their own choices; supports a sense of control over daily life; encourages social interaction and involvement; helps maintain physical and mental wellbeing; reduces feelings of dependence on others; promotes active living and participation; supports personal identity and routine; can improve overall quality of life; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Reason 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Reason 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Reason 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      20
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2026-cl-q9-b",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2026,
+    "level": "common",
+    "section": "Q9",
+    "questionRef": "2026 CL Q9(b)",
+    "topicId": "lca-childcare-community-care-4-0",
+    "conceptId": "lca-childcare-community-care-independence-challenges",
+    "questionText": "Identify four challenges that can make it harder for some older people to stay independent.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Older people",
+      "pages": [
+        20
+      ],
+      "regions": [
+        {
+          "p": 20,
+          "r": [
+            0.20312,
+            0.40796,
+            0.79634,
+            0.63112
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2026 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Poor physical/mental health; reduced mobility; memory loss or dementia; loneliness or isolation; difficulty accessing transport; financial difficulties; lack of support services; problems using technology; unsafe housing conditions; loss of confidence after illness or injury; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Challenge 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Challenge 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Challenge 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Challenge 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      20
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2026-cl-q9-c",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2026,
+    "level": "common",
+    "section": "Q9",
+    "questionRef": "2026 CL Q9(c)",
+    "topicId": "lca-childcare-community-care-4-0",
+    "conceptId": "lca-childcare-community-care-community-activities",
+    "questionText": "Suggest three activities older people can get involved in to stay active in the community.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Joining social clubs or community groups; taking part in exercise classes; volunteering in the community; attending coffee mornings or day centres; joining walking groups; taking part in arts and crafts activities; attending religious or cultural events; joining book clubs or gardening groups; taking part in bingo or quiz nights; attending lifelong learning or hobby classes; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Activity 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Activity 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Activity 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      21
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2026-cl-q9-d",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2026,
+    "level": "common",
+    "section": "Q9",
+    "questionRef": "2026 CL Q9(d)",
+    "topicId": "lca-childcare-community-care-4-0",
+    "conceptId": "lca-childcare-community-care-support-at-home",
+    "questionText": "Outline three ways that family members or neighbours can support older people to stay independent at home.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Helping with shopping or errands; providing transport to appointments or activities; checking in regularly; helping with household tasks when needed; encouraging social activities and hobbies; supporting healthy eating and routines; helping with technology or communication devices; making the home safer and easier to move around in; offering emotional support and companionship; respecting the older person’s choices and independence; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Way 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Way 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Way 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      21
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2026-cl-q9-e",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2026,
+    "level": "common",
+    "section": "Q9",
+    "questionRef": "2026 CL Q9(e) — Organisation",
+    "topicId": "lca-childcare-community-care-4-0",
+    "conceptId": "lca-childcare-community-care-independent-living-organisation",
+    "questionText": "Identify one organisation that supports older people to live independently.",
+    "practiceFocus": "Organisation",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "ALONE; Active Retirement Ireland; Friends of the Elderly; Third Age Centre; Irish Senior Citizens Parliament etc.",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          4
+        ]
+      }
+    ],
+    "schemePages": [
+      21
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2026-cl-q9-e-2",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2026,
+    "level": "common",
+    "section": "Q9",
+    "questionRef": "2026 CL Q9(e) — Supports",
+    "topicId": "lca-childcare-community-care-4-0",
+    "conceptId": "lca-childcare-community-care-independent-living-supports",
+    "questionText": "Discuss two supports they offer.",
+    "stem": "Identify one organisation that supports older people to live independently.",
+    "practiceFocus": "Supports",
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "e.g. befriending services; companionship; help for older people to age at home independently; social programmes; home visitation services; advocacy and support for older people to protect their rights and independence; etc.",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Support 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Support 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      21
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2026-cl-q10-a",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2026,
+    "level": "common",
+    "section": "Q10",
+    "questionRef": "2026 CL Q10(a)",
+    "topicId": "lca-childcare-community-care-4-0",
+    "conceptId": "lca-childcare-community-care-weather-types",
+    "questionText": "Identify four types of weather that can affect older people.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Extreme cold weather; heatwaves or very hot weather; icy or snowy conditions; heavy rain or flooding; strong winds or storms; very humid weather; sudden temperature changes; foggy conditions; prolonged bad weather; drought or water shortages; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Type 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Type 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Type 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Type 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      22
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2026-cl-q10-b",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2026,
+    "level": "common",
+    "section": "Q10",
+    "questionRef": "2026 CL Q10(b)",
+    "topicId": "lca-childcare-community-care-4-0",
+    "conceptId": "lca-childcare-community-care-weather-risks",
+    "questionText": "Outline three ways weather conditions can present health or safety risks for older people.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Weather conditions",
+      "pages": [
+        22
+      ],
+      "regions": [
+        {
+          "p": 22,
+          "r": [
+            0.13541,
+            0.30344,
+            0.9042,
+            0.50974
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Childcare / Community Care 2026 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Icy conditions can increase the risk of slips and falls; hot weather can cause dehydration or heat exhaustion; cold weather can increase the risk of hypothermia; storms and strong winds can make travel unsafe; heavy rain or flooding can prevent access to services or medication; sudden temperature changes can worsen health conditions; power cuts during storms can affect heating and medical equipment; fog or snow can make driving and walking dangerous; extreme weather can increase stress and anxiety for older people; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Risk 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Risk 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Risk 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      22
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2026-cl-q10-c",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2026,
+    "level": "common",
+    "section": "Q10",
+    "questionRef": "2026 CL Q10(c)",
+    "topicId": "lca-childcare-community-care-4-0",
+    "conceptId": "lca-childcare-community-care-weather-wellbeing",
+    "questionText": "Explain three ways the weather can impact the emotional wellbeing of older people.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Bad weather can increase feelings of loneliness and isolation; long periods indoors can lead to boredom or sadness; dark winter days can affect mood and energy levels; extreme weather can cause stress and worry; storms may create fear or anxiety; difficulty getting out can reduce social contact; cancelled activities can lead to disappointment; lack of sunlight can affect emotional wellbeing; weather related health worries can increase anxiety; pleasant weather can improve mood and encourage social interaction; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Effect 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Effect 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Effect 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      23
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2026-cl-q10-d",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2026,
+    "level": "common",
+    "section": "Q10",
+    "questionRef": "2026 CL Q10(d)",
+    "topicId": "lca-childcare-community-care-4-0",
+    "conceptId": "lca-childcare-community-care-severe-weather-support",
+    "questionText": "Give three examples of supports that a local community might offer to older people during severe weather.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Checking on older neighbours regularly; delivering food or medication; providing transport when safe; helping with heating or emergency supplies; sharing weather warnings and safety advice; organising phone support or befriending services; clearing snow or ice from paths; offering warm community spaces; helping with technology to stay connected; emergency response services for vulnerable older people; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Support 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Support 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Support 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      23
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-childcare-community-care-2026-cl-q10-e",
+    "subjectId": "lca-childcare-community-care",
+    "year": 2026,
+    "level": "common",
+    "section": "Q10",
+    "questionRef": "2026 CL Q10(e)",
+    "topicId": "lca-childcare-community-care-4-0",
+    "conceptId": "lca-childcare-community-care-winter-preparation",
+    "questionText": "Discuss ways older people can prepare for the winter. Give three points.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Keeping the home warm and well insulated; stocking up on food and medication; checking heating systems are working properly; wearing warm clothing and proper footwear; keeping emergency contact numbers nearby; getting flu or winter vaccines if advised; preparing torches and batteries for power cuts; keeping paths clear and safe; arranging regular check ins with family or neighbours; following weather forecasts and safety advice; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Point 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      23
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  }
+]
