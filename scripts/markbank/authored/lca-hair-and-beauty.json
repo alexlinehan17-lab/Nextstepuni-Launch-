@@ -56593,5 +56593,3943 @@
       "humanReviewedBy": "agent-verified",
       "humanReviewedAt": "2026-12-29"
     }
+  },
+  {
+    "id": "lca-hair-and-beauty-2010-cl-q1-a",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2010,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2010 CL Q1(a)",
+    "topicId": "lca-hair-and-beauty-0-0",
+    "conceptId": "lca-hair-and-beauty-voucher",
+    "questionText": "What is a gift voucher?",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*A substitute for cash which is gifted to someone and can be exchanged for goods or services in certain shops",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          4
+        ]
+      }
+    ],
+    "schemePages": [
+      3
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2010-cl-q1-b",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2010,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2010 CL Q1(b) — Salon (that sells gift vouchers) · Advantage",
+    "topicId": "lca-hair-and-beauty-0-0",
+    "conceptId": "lca-hair-and-beauty-voucher-salon-that-sells-gift-vouchers-advantage",
+    "questionText": "State one advantage and one disadvantage of gift vouchers for each of the following:",
+    "practiceFocus": "Salon (that sells gift vouchers) · Advantage",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Helps to increase turnover/sales at key times e.g. Christmas\n*Person using the card will often add extra money to it when making a purchase\n*New customers brought to the salon\n*Many vouchers are never redeemed as they get lost\n*Cuts down on returned items/unwanted gifts especially after Christmas",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          4
+        ]
+      }
+    ],
+    "schemePages": [
+      3
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2010-cl-q1-b-2",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2010,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2010 CL Q1(b) — Salon (that sells gift vouchers) · Disadvantage",
+    "topicId": "lca-hair-and-beauty-0-0",
+    "conceptId": "lca-hair-and-beauty-voucher-salon-that-sells-gift-vouchers-disadvantage",
+    "questionText": "State one advantage and one disadvantage of gift vouchers for each of the following:",
+    "practiceFocus": "Salon (that sells gift vouchers) · Disadvantage",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Cost of issuing/printing\n*Services and goods not redeemed until later so reduced turnover at other times in the year\n*Risk of fraudulent vouchers",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          4
+        ]
+      }
+    ],
+    "schemePages": [
+      3
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2010-cl-q1-b-3",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2010,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2010 CL Q1(b) — Customer (that purchases a gift voucher) · Advantage",
+    "topicId": "lca-hair-and-beauty-0-0",
+    "conceptId": "lca-hair-and-beauty-voucher-customer-that-purchases-a-gift-voucher-advantage",
+    "questionText": "State one advantage and one disadvantage of gift vouchers for each of the following:",
+    "practiceFocus": "Customer (that purchases a gift voucher) · Advantage",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Helps to remove the stress of not knowing what to but for someone who seems to have everything\n* Easy to buy, saves time",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          4
+        ]
+      }
+    ],
+    "schemePages": [
+      3
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2010-cl-q1-b-4",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2010,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2010 CL Q1(b) — Customer (that purchases a gift voucher) · Disadvantage",
+    "topicId": "lca-hair-and-beauty-0-0",
+    "conceptId": "lca-hair-and-beauty-voucher-customer-that-purchases-a-gift-voucher-disadvantage",
+    "questionText": "State one advantage and one disadvantage of gift vouchers for each of the following:",
+    "practiceFocus": "Customer (that purchases a gift voucher) · Disadvantage",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Customer may not like the fact that the person they are gifting it to knows how much they have spent",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          4
+        ]
+      }
+    ],
+    "schemePages": [
+      3
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2010-cl-q1-b-5",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2010,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2010 CL Q1(b) — Client (that receives a gift voucher) · Advantage",
+    "topicId": "lca-hair-and-beauty-0-0",
+    "conceptId": "lca-hair-and-beauty-voucher-client-that-receives-a-gift-voucher-advantage",
+    "questionText": "State one advantage and one disadvantage of gift vouchers for each of the following:",
+    "practiceFocus": "Client (that receives a gift voucher) · Advantage",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Can choose what they want to spend it on\n*Can add money to it to make a bigger purchase\n*Avoids unwanted gifts sitting in a cupboard",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          4
+        ]
+      }
+    ],
+    "schemePages": [
+      3
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2010-cl-q1-b-6",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2010,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2010 CL Q1(b) — Client (that receives a gift voucher) · Disadvantage",
+    "topicId": "lca-hair-and-beauty-0-0",
+    "conceptId": "lca-hair-and-beauty-voucher-client-that-receives-a-gift-voucher-disadvantage",
+    "questionText": "State one advantage and one disadvantage of gift vouchers for each of the following:",
+    "practiceFocus": "Client (that receives a gift voucher) · Disadvantage",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*May feel its impersonal\n*Has to be used within a certain amount of time (expiry date)\n*If they loose it there is no comeback its like losing cash.\n*May not be a salon that they would have chosen to use\n*If shop ownership changes or shop closes down they lose the value of any unspent money on the voucher",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          4
+        ]
+      }
+    ],
+    "schemePages": [
+      3
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2010-cl-q1-c",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2010,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2010 CL Q1(c)",
+    "topicId": "lca-hair-and-beauty-0-0",
+    "conceptId": "lca-hair-and-beauty-voucher-details",
+    "questionText": "Identify four items of information that are usually found on a gift voucher.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Name of shop\n*address\n*Value (€) or\n*Description of services\n*Expiry date\n*Number\n* Signature\n*Logo\n*Name of person receiving/giving voucher",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Item 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Item 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Item 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Item 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      4
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2010-cl-q1-d",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2010,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2010 CL Q1(d)",
+    "topicId": "lca-hair-and-beauty-0-0",
+    "conceptId": "lca-hair-and-beauty-forged-vouchers",
+    "questionText": "Outline three measures that a salon can take to protect against receiving counterfeit (forged) gift vouchers.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Keep a record/log of all vouchers sold e.g. No, amount, who they were sold to\n*Sign and date all vouchers\n*Have vouchers professionally printed\n*Train staff on what to check for before accepting\n*Store securely to avoid them being stolen and copied",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          4,
+          8,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Measure 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Measure 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Measure 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      4
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2010-cl-q1-e",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2010,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2010 CL Q1(e) — Gift card",
+    "topicId": "lca-hair-and-beauty-0-0",
+    "conceptId": "lca-hair-and-beauty-gift-comparison-gift-card",
+    "questionText": "Explain how a gift card differs from a gift voucher.",
+    "practiceFocus": "Gift card",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*A gift card is a prepaid card that looks like a credit card\n*A gift card is an electronic card that can be used to purchase goods/services up to a certain value",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          4
+        ]
+      }
+    ],
+    "schemePages": [
+      4
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2010-cl-q1-e-2",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2010,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2010 CL Q1(e) — Gift voucher",
+    "topicId": "lca-hair-and-beauty-0-0",
+    "conceptId": "lca-hair-and-beauty-gift-comparison-gift-voucher",
+    "questionText": "Explain how a gift card differs from a gift voucher.",
+    "practiceFocus": "Gift voucher",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*A gift voucher is a paper alternative to a gift card",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          4
+        ]
+      }
+    ],
+    "schemePages": [
+      4
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2010-cl-q2-a",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2010,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2010 CL Q2(a)",
+    "topicId": "lca-hair-and-beauty-0-0",
+    "conceptId": "lca-hair-and-beauty-customer-care",
+    "questionText": "Explain the term customer care.",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Providing a good level of service to a customer",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          4
+        ]
+      }
+    ],
+    "schemePages": [
+      5
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2010-cl-q2-b",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2010,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2010 CL Q2(b)",
+    "topicId": "lca-hair-and-beauty-0-0",
+    "conceptId": "lca-hair-and-beauty-care-reasons",
+    "questionText": "Identify two reasons why customer care is important to a business.",
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*If a customer is happy they will return again (Repeat business)\n* If a customer is happy they will recommend the business to friends and colleagues\n*If a customer is not treated well it is likely that they will tell people about their negative experience",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          4,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Reason 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Reason 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      5
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2010-cl-q2-c",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2010,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2010 CL Q2(c)",
+    "topicId": "lca-hair-and-beauty-0-0",
+    "conceptId": "lca-hair-and-beauty-care-examples",
+    "questionText": "Give four examples of good customer care in a salon.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Always greet/acknowledge a client on arrival\n*Offer to take his/her coat\n*Offer a seat\n*Offer refreshments\n*Offer a magazine or newspaper\n*Indicate if there is going to be any delay / how long before they will receive their booked service\n*Check that they are comfortable during the service e.g. while colour is processing\n*Always listen attentively to client\n*When they are paying check that they were happy with the service\n*Offer to make a future appointment for them\n*Thank them for their business\n*Check if they need a taxi called",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Example 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Example 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Example 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Example 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      5
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2010-cl-q2-d",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2010,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2010 CL Q2(d)",
+    "topicId": "lca-hair-and-beauty-0-0",
+    "conceptId": "lca-hair-and-beauty-choosing-a-salon",
+    "questionText": "A young couple has just moved to a new town. Suggest four factors that they might consider when selecting a new hairdressing salon.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Physical appearance of local salons e.g. state of repair, hygiene\n*Range of services on offer to suit the couple\n*Cost of services\n*Comparison with other salons\n*Opening hours e.g. they might need a late night service\n*Brands of products used\n*Recommendations from neighbours etc\n*Experience /skill of stylists\n*Trial visit to salon to check out",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Factor 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Factor 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Factor 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Factor 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      5
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2010-cl-q2-e",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2010,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2010 CL Q2(e)",
+    "topicId": "lca-hair-and-beauty-0-0",
+    "conceptId": "lca-hair-and-beauty-complaint",
+    "questionText": "A client phones a salon to say that he / she is unhappy with a haircut received earlier that day. Describe how the receptionist should deal with the complaint.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Listen without interruption\n*Acknowledge the complaint\n*Once they have finished recap on the issue to let them know that you understood the reason for their complaint and that you have been listening\n*Apologise to the customer\n*Be polite and helpful\n*Offer to try to put things right\n*Find out what would make the client happy\n*Invite client to come back to the salon for a consultation",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Step 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Step 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Step 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Step 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      6
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2010-cl-q2-f",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2010,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2010 CL Q2(f)",
+    "topicId": "lca-hair-and-beauty-0-0",
+    "conceptId": "lca-hair-and-beauty-other-complaints",
+    "questionText": "Describe four other complaints that a receptionist might have to deal with in a hairdressing salon.",
+    "stem": "A client phones a salon to say that he / she is unhappy with a haircut received earlier that day.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Client unhappy with hair colour\n*Client unhappy with perm e.g. condition of hair\n*Colour / bleach on client’s clothes\n*Clients clothes getting wet during shampoo service\n*Client kept waiting\n*Cost of service too high\n*Difference between service requested and those carried out or charged for\n*Coat gone missing",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Complaint 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Complaint 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Complaint 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Complaint 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      6
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2010-cl-q3-a",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2010,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2010 CL Q3(a)",
+    "topicId": "lca-hair-and-beauty-1-0",
+    "conceptId": "lca-hair-and-beauty-purchasing-hairspray",
+    "questionText": "Identify four factors that should be considered when purchasing hairspray.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Strength of spray e.g. strong, extra strength etc.\n*Type of container: aerosol can that sprays continuously or pump that sprays in small bursts\n*Suitability for hair type e.g. fine, frizzy etc.\n*Size of can\n*Cost\n*Brand\n*Scent\n*Special features e.g. UV protection",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Factor 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Factor 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Factor 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Factor 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      7
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2010-cl-q3-b",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2010,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2010 CL Q3(b) — Advantages",
+    "topicId": "lca-hair-and-beauty-1-0",
+    "conceptId": "lca-hair-and-beauty-hairspray-advantages",
+    "questionText": "State two advantages and two disadvantages of using hairspray.",
+    "practiceFocus": "Advantages",
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Holds a style in place\n*Quick and easy to use\n*Reduces the effect of static electricity\n*Applied to dry hair",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Advantage 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Advantage 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      7
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2010-cl-q3-b-2",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2010,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2010 CL Q3(b) — Disadvantages",
+    "topicId": "lca-hair-and-beauty-1-0",
+    "conceptId": "lca-hair-and-beauty-hairspray-disadvantages",
+    "questionText": "State two advantages and two disadvantages of using hairspray.",
+    "practiceFocus": "Disadvantages",
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Builds up on hair\n*Aerosol cans are bad for the environment",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Disadvantage 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Disadvantage 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      7
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2010-cl-q3-c",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2010,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2010 CL Q3(c)",
+    "topicId": "lca-hair-and-beauty-1-0",
+    "conceptId": "lca-hair-and-beauty-applying-hairspray",
+    "questionText": "Describe how hairspray should be applied.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Follow instructions on can\n*Spray in well ventilated area\n*Check with client before spraying in case they suffer from asthma\n*Instruct client to close eyes or protect eyes with your hand or a shield\n*Spray at least 10 cms away from hair\n*Spray evenly",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Step 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Step 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Step 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Step 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      7
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2010-cl-q3-d",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2010,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2010 CL Q3(d)",
+    "topicId": "lca-hair-and-beauty-1-0",
+    "conceptId": "lca-hair-and-beauty-storing-hairspray",
+    "questionText": "Outline two factors that are important when storing hairspray.",
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Hair spray is flammable so needs to be kept way from naked flame\n*Store in cool dry place\n* Store away from direct sunlight",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          4,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Factor 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Factor 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      8
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2010-cl-q3-e",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2010,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2010 CL Q3(e) — Types",
+    "topicId": "lca-hair-and-beauty-1-0",
+    "conceptId": "lca-hair-and-beauty-finishing-types",
+    "questionText": "Name two different types of finishing products that are suitable for men’s hair styling.",
+    "practiceFocus": "Types",
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Gel\n*Wax\n*Gloss\n* Cream",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          4,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Type 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Type 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      8
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2010-cl-q3-e-2",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2010,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2010 CL Q3(e) — Result / effect",
+    "topicId": "lca-hair-and-beauty-1-0",
+    "conceptId": "lca-hair-and-beauty-finishing-effect",
+    "questionText": "Describe one result / effect that could be achieved by using one of the products you have named.",
+    "stem": "Name two different types of finishing products that are suitable for men’s hair styling.",
+    "practiceFocus": "Result / effect",
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*e.g. Gel: enables a style to be sculpted e.g. can stiffen hair to stand up",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          8
+        ]
+      }
+    ],
+    "schemePages": [
+      8
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2010-cl-q4-a",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2010,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2010 CL Q4(a) — Advantages",
+    "topicId": "lca-hair-and-beauty-1-0",
+    "conceptId": "lca-hair-and-beauty-permanent-colour-advantages",
+    "questionText": "State two advantages and two disadvantages of permanent hair colour.",
+    "practiceFocus": "Advantages",
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Accentuates a hair style\n*Conceals greying\n*Gives an image boost\n*Makes a fashion statement",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Advantage 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Advantage 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      9
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2010-cl-q4-a-2",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2010,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2010 CL Q4(a) — Disadvantages",
+    "topicId": "lca-hair-and-beauty-1-0",
+    "conceptId": "lca-hair-and-beauty-permanent-colour-disadvantages",
+    "questionText": "State two advantages and two disadvantages of permanent hair colour.",
+    "practiceFocus": "Disadvantages",
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Roots need to be touched up every four weeks or so\n*Roots unsightly if left to grow out\n*Can be costly to maintain\n*Can go wrong if not professionally done",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Disadvantage 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Disadvantage 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      9
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2010-cl-q4-b",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2010,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2010 CL Q4(b)",
+    "topicId": "lca-hair-and-beauty-1-0",
+    "conceptId": "lca-hair-and-beauty-colour-factors",
+    "questionText": "Identify four factors that should be considered when selecting hair colour for a client.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Current colour of the hair\n*Length of hair\n*Porosity of hair\n*Density of hair\n*Condition of hair\n*Texture of hair\n* Percentage of grey\n*Age of client\n*Occupation\n*Lifestyle\n*Skin tone\n*Eye colour\n*Fashion/dress sense\n*What the client wishes\n*Clients availability to have the roots touched up regularly",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Factor 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Factor 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Factor 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Factor 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      9
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2010-cl-q4-c",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2010,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2010 CL Q4(c) — Strand test",
+    "topicId": "lca-hair-and-beauty-1-0",
+    "conceptId": "lca-hair-and-beauty-colour-test-strand-test",
+    "questionText": "The following tests are often carried out before hair colour is applied. Explain each one.",
+    "practiceFocus": "Strand test",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Colour is placed on a single strand of hair\n*To predetermine the mixture and\n*processing time\n*To ensure client gets the colour they are looking for",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          6,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 6,
+            "permittedMarks": [
+              0,
+              6
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 6,
+            "permittedMarks": [
+              0,
+              6
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      10
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2010-cl-q4-c-2",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2010,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2010 CL Q4(c) — Skin / patch test (allergy test)",
+    "topicId": "lca-hair-and-beauty-1-0",
+    "conceptId": "lca-hair-and-beauty-colour-test-skin-patch-test-allergy-test",
+    "questionText": "The following tests are often carried out before hair colour is applied. Explain each one.",
+    "practiceFocus": "Skin / patch test (allergy test)",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*A test that is carried out to find out if a clients skin reacts to chemicals in the colour\n*A small amount of colour is mixed and dabbed behind the ear or in the fold of the arm\n*Excess is wiped away\n*Colour is left to dry\n*Client reports any discomfort over the next 24-48 hours",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          6,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 6,
+            "permittedMarks": [
+              0,
+              6
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 6,
+            "permittedMarks": [
+              0,
+              6
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      10
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2010-cl-q4-d",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2010,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2010 CL Q4(d)",
+    "topicId": "lca-hair-and-beauty-1-0",
+    "conceptId": "lca-hair-and-beauty-maintaining-colour",
+    "questionText": "Describe a routine for maintaining and prolonging permanent hair colour.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Avoid sun or keep hair covered with a hat or scarf\n*Avoid chlorine in swimming pools or wear a swimming cap\n*Use shampoos and conditioners specially formulated for coloured hair",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          4,
+          8,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Point 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      10
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2010-cl-q5-a",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2010,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2010 CL Q5(a)",
+    "topicId": "lca-hair-and-beauty-2-0",
+    "conceptId": "lca-hair-and-beauty-walking-shoes",
+    "questionText": "Identify four factors that should be considered when purchasing a pair of shoes for walking.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Good fit\n*Comfortable\n*Good support\n*Flexible: needs to be able to bend when taking steps\n*Good shock absorption\n*Arch support\n*Provides cushioning\n*Light weight",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Factor 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Factor 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Factor 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Factor 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      11
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2010-cl-q5-b",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2010,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2010 CL Q5(b) — Tired feet · Materials / equipment",
+    "topicId": "lca-hair-and-beauty-2-0",
+    "conceptId": "lca-hair-and-beauty-foot-tired-feet-materials-equipment",
+    "questionText": "Describe the materials / equipment and routine to treat each of the following:",
+    "practiceFocus": "Tired feet · Materials / equipment",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Basin or foot spa\n*Foot reviving product or appropriate essential oils to add to water\n*Towel\n*Fresh clean socks or tights",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Item 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Item 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      11
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2010-cl-q5-b-2",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2010,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2010 CL Q5(b) — Tired feet · Routine",
+    "topicId": "lca-hair-and-beauty-2-0",
+    "conceptId": "lca-hair-and-beauty-foot-tired-feet-routine",
+    "questionText": "Describe the materials / equipment and routine to treat each of the following:",
+    "practiceFocus": "Tired feet · Routine",
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*A footbath will relieve the feet.\n* Place water in a basin or foot spa(can be warm or cool water).\n*Add a foot reviving product or essential oil e.g. peppermint oil.\n*Sit with feet in water for a few minutes and relax\n*Dry feet thoroughly afterwards.\n*Put on a fresh pair of socks or tights if needed.\n*Change shoes if possible.",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Step 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Step 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      11
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2010-cl-q5-b-3",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2010,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2010 CL Q5(b) — Foot odour · Materials / equipment",
+    "topicId": "lca-hair-and-beauty-2-0",
+    "conceptId": "lca-hair-and-beauty-foot-foot-odour-materials-equipment",
+    "questionText": "Describe the materials / equipment and routine to treat each of the following:",
+    "practiceFocus": "Foot odour · Materials / equipment",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Antibacterial soap\n*Talcum powder or foot powder\n*Foot deodorant\n*Insoles",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Item 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Item 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      11
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2010-cl-q5-b-4",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2010,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2010 CL Q5(b) — Foot odour · Routine",
+    "topicId": "lca-hair-and-beauty-2-0",
+    "conceptId": "lca-hair-and-beauty-foot-foot-odour-routine",
+    "questionText": "Describe the materials / equipment and routine to treat each of the following:",
+    "practiceFocus": "Foot odour · Routine",
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Wash feet daily\n*Use antibacterial soap\n*Dry feet thoroughly especially between toes\n*Wear clean socks every day and change twice a day if necessary\n*Alternate the wearing of shoes (every second day) to allow to dry out. Leave shoes outside in open air to dry out if possible\n*Sprinkle talcum powder or antibacterial foot powder into shoes to help to keep feet dry\n*Use washable insoles in shoes and change every day\n*Use foot deodorant if necessary",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Step 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Step 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      11
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2010-cl-q5-b-5",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2010,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2010 CL Q5(b) — Hard skin on the feet · Materials / equipment",
+    "topicId": "lca-hair-and-beauty-2-0",
+    "conceptId": "lca-hair-and-beauty-foot-hard-skin-on-the-feet-materials-equipment",
+    "questionText": "Describe the materials / equipment and routine to treat each of the following:",
+    "practiceFocus": "Hard skin on the feet · Materials / equipment",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Basin of water\n*Foot cream\n*Pumice stone",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Item 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Item 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      12
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2010-cl-q5-b-6",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2010,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2010 CL Q5(b) — Hard skin on the feet · Routine",
+    "topicId": "lca-hair-and-beauty-2-0",
+    "conceptId": "lca-hair-and-beauty-foot-hard-skin-on-the-feet-routine",
+    "questionText": "Describe the materials / equipment and routine to treat each of the following:",
+    "practiceFocus": "Hard skin on the feet · Routine",
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Soak feet in warm water\n*Dry feet\n*While skin is soft rub with a pumice stone to remove dead skin\n*Apply foot cream\n*Carry out above routine regularly to avoid the build up of dead skin",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Step 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Step 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      12
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2010-cl-q5-c",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2010,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2010 CL Q5(c)",
+    "topicId": "lca-hair-and-beauty-2-0",
+    "conceptId": "lca-hair-and-beauty-shoes",
+    "questionText": "Outline four effects that wearing the shoe below might have on the feet if worn regularly to work.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Shoe",
+      "pages": [
+        11
+      ],
+      "regions": [
+        {
+          "p": 11,
+          "r": [
+            0.41178,
+            0.30143,
+            0.58483,
+            0.41152
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hair and Beauty 2010 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Foot can be forced into a narrow area\n*Awkward gait\n*Ingrown toenails\n*Bunions\n*Toe deformities\n*Heel pain\n*Ankle twisting\n*Blisters etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Effect 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Effect 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Effect 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Effect 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      12
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2010-cl-q5-d",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2010,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2010 CL Q5(d)",
+    "topicId": "lca-hair-and-beauty-2-0",
+    "conceptId": "lca-hair-and-beauty-chiropodist",
+    "questionText": "What is a chiropodist?",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*A person who specialises in the care and treatment of foot conditions",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          4
+        ]
+      }
+    ],
+    "schemePages": [
+      12
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2010-cl-q5-e",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2010,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2010 CL Q5(e)",
+    "topicId": "lca-hair-and-beauty-2-0",
+    "conceptId": "lca-hair-and-beauty-chiropody",
+    "questionText": "Identify two services provided by a chiropodist.",
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Removal of ingrown toe nails Treatment of:\n* corns,\n*calluses,\n*verruca,\n* fungal infections\n*Management of foot problems caused by e.g. rheumatoid arthritis etc.",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          4,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Service 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Service 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      12
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2010-cl-q6-a",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2010,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2010 CL Q6(a) — Eye shadow",
+    "topicId": "lca-hair-and-beauty-2-0",
+    "conceptId": "lca-hair-and-beauty-eye-purpose-eye-shadow",
+    "questionText": "State one purpose of each of the following eye make-up products.",
+    "practiceFocus": "Eye shadow",
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Helps eyes stand out more\n*Adds depth and dimension to the eyes\n*Compliments eye colour\n*Compliments clothes colour\n*Draws attention to the eyes",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          3
+        ]
+      }
+    ],
+    "schemePages": [
+      13
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2010-cl-q6-a-2",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2010,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2010 CL Q6(a) — Mascara",
+    "topicId": "lca-hair-and-beauty-2-0",
+    "conceptId": "lca-hair-and-beauty-eye-purpose-mascara",
+    "questionText": "State one purpose of each of the following eye make-up products.",
+    "practiceFocus": "Mascara",
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Makes eyelashes look:\n*darker\n*thicker and\n*longer",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          3
+        ]
+      }
+    ],
+    "schemePages": [
+      13
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2010-cl-q6-a-3",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2010,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2010 CL Q6(a) — Eye liner",
+    "topicId": "lca-hair-and-beauty-2-0",
+    "conceptId": "lca-hair-and-beauty-eye-purpose-eye-liner",
+    "questionText": "State one purpose of each of the following eye make-up products.",
+    "practiceFocus": "Eye liner",
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Frames and defines the contour of the eyes",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          3
+        ]
+      }
+    ],
+    "schemePages": [
+      13
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2010-cl-q6-a-4",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2010,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2010 CL Q6(a) — Eye brow pencil",
+    "topicId": "lca-hair-and-beauty-2-0",
+    "conceptId": "lca-hair-and-beauty-eye-purpose-eye-brow-pencil",
+    "questionText": "State one purpose of each of the following eye make-up products.",
+    "practiceFocus": "Eye brow pencil",
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Adds emphasis to the eyebrow\n*Darkens the eyebrow\n*Fills in any gaps in the eyebrow\n*Can change the shape of the eyebrow",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          3
+        ]
+      }
+    ],
+    "schemePages": [
+      13
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2010-cl-q6-b",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2010,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2010 CL Q6(b)",
+    "topicId": "lca-hair-and-beauty-2-0",
+    "conceptId": "lca-hair-and-beauty-application",
+    "questionText": "Indicate on the drawing of the eye area where each of the products listed should be applied. Draw a line from each product to the correct eye area.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Eye area and products",
+      "pages": [
+        12
+      ],
+      "regions": [
+        {
+          "p": 12,
+          "r": [
+            0.16296,
+            0.52257,
+            0.73922,
+            0.75178
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hair and Beauty 2010 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Eye shadow\nMascara\nEye liner\nEye brow pencil",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Eye shadow",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Mascara",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Eye liner",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Eye brow pencil",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ],
+        "contextNote": "4 @ 3 marks each"
+      }
+    ],
+    "schemePages": [
+      13
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    },
+    "figureKey": "lca-hair-and-beauty-2010-cl-q6-b-s13"
+  },
+  {
+    "id": "lca-hair-and-beauty-2010-cl-q6-c",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2010,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2010 CL Q6(c)",
+    "topicId": "lca-hair-and-beauty-2-0",
+    "conceptId": "lca-hair-and-beauty-removing-eye-makeup",
+    "questionText": "Give two reasons why eye make-up should be removed before going to bed.",
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "* To avoid make-up getting into eyes\n*To avoid the risk of eye infection\n*To avoid getting make-up on bed clothes\n*To allow skin to breath\n*To prevent eyelashes from getting brittle and breaking off\n*To save time in the morning",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          4,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Reason 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Reason 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      13
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2010-cl-q6-d",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2010,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2010 CL Q6(d)",
+    "topicId": "lca-hair-and-beauty-2-0",
+    "conceptId": "lca-hair-and-beauty-storing-eye-makeup",
+    "questionText": "Suggest four factors that should be considered when storing and caring for eye-make.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "* Put lids back on products after using to prevent them from drying out\n* Put lids back on products after using to stop dust and dirt getting into containers\n*Keep out of direct sunlight to prevent damage taking place e.g. products melting\n*Don’t share products with others:avoids spreading infection\n*Wash hands before using to avoid contaminating\n*Don’t use if you have an eye infection such as conjunctivitis to avoid contaminating products\n*Discard products if colour changes or an odour develops\n*Observe the shelf life/expiry dates\n*Don’t keep mascara for long lengths as germs build up in the container\n*Don’t over pump mascara as it dries out\n*Keep pencil products sharpened and store in a container where they can stand up\n*Keep products in a container ideally with sections for each type of product to keep them neat and easy to find\n*Where you have more than one of the same product don’t open all of them at the same time:use and finish one before opening a new one.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Factor 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Factor 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Factor 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Factor 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      14
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2010-cl-q6-e",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2010,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2010 CL Q6(e)",
+    "topicId": "lca-hair-and-beauty-2-0",
+    "conceptId": "lca-hair-and-beauty-eyelash-tinting",
+    "questionText": "What is eyelash tinting?",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Process where eyelashes are dyed usually to make them look darker, longer, thicker or more attractive.",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          4
+        ]
+      }
+    ],
+    "schemePages": [
+      14
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2010-cl-q6-f",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2010,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2010 CL Q6(f)",
+    "topicId": "lca-hair-and-beauty-2-0",
+    "conceptId": "lca-hair-and-beauty-tinting-benefits",
+    "questionText": "State two advantages of eyelash tinting.",
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Darkens eyelashes without the need for mascara\n*Accentuates the eyelashes\n*Saves time when doing make-up\n*Natural looking",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          4,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Advantage 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Advantage 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      14
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2010-cl-q6-g",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2010,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2010 CL Q6(g)",
+    "topicId": "lca-hair-and-beauty-2-0",
+    "conceptId": "lca-hair-and-beauty-tinting-duration",
+    "questionText": "How long does eyelash tinting normally last?",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*4 weeks approx.",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          4
+        ]
+      }
+    ],
+    "schemePages": [
+      14
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2010-cl-q7-a",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2010,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2010 CL Q7(a) — Diet",
+    "topicId": "lca-hair-and-beauty-3-0",
+    "conceptId": "lca-hair-and-beauty-heart-diet",
+    "questionText": "Outline the effect(s) that each of the following can have on the heart:",
+    "practiceFocus": "Diet",
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Poor diet can lead to overweight /obesity which are common risk factors for heart disease\n*Some foods increase the risk of coronary heart disease others protect against it",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          4,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      15
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2010-cl-q7-a-2",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2010,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2010 CL Q7(a) — Exercise",
+    "topicId": "lca-hair-and-beauty-3-0",
+    "conceptId": "lca-hair-and-beauty-heart-exercise",
+    "questionText": "Outline the effect(s) that each of the following can have on the heart:",
+    "practiceFocus": "Exercise",
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Inactivity is a major risk factor for heart disease\n*Exercise helps to improve heart health and lowers risk to the heart\n*The heart becomes stronger as a result of exercise so it can pump more blood through the body",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          4,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      15
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2010-cl-q7-a-3",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2010,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2010 CL Q7(a) — Stress",
+    "topicId": "lca-hair-and-beauty-3-0",
+    "conceptId": "lca-hair-and-beauty-heart-stress",
+    "questionText": "Outline the effect(s) that each of the following can have on the heart:",
+    "practiceFocus": "Stress",
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Stress increases the heart rate\n*The rate of blood flow speeds up increasing blood pressure\n*There is a link between high levels of stress hormones in the body and heart failure",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          4,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      15
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2010-cl-q7-a-4",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2010,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2010 CL Q7(a) — Smoking",
+    "topicId": "lca-hair-and-beauty-3-0",
+    "conceptId": "lca-hair-and-beauty-heart-smoking",
+    "questionText": "Outline the effect(s) that each of the following can have on the heart:",
+    "practiceFocus": "Smoking",
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Smoking can lead to heart attack or heart failure\n*Smoking leads to inadequate blood supply due to the effects of carbon monoxide discharged from tobacco smoke",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          4,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      15
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2010-cl-q7-b",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2010,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2010 CL Q7(b)",
+    "topicId": "lca-hair-and-beauty-3-0",
+    "conceptId": "lca-hair-and-beauty-heart-statements",
+    "questionText": "Indicate with a tick (✓) whether each of the following statements is true or false.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Statements about heart disease",
+      "pages": [
+        15
+      ],
+      "regions": [
+        {
+          "p": 15,
+          "r": [
+            0.14784,
+            0.07601,
+            0.89043,
+            0.3171
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hair and Beauty 2010 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "statement-1",
+        "kind": "criterion",
+        "verbatim": "TRUE",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          3
+        ],
+        "contextNote": "1. Heart disease is the biggest cause of death in Ireland for both men and women."
+      },
+      {
+        "id": "statement-2",
+        "kind": "criterion",
+        "verbatim": "FALSE",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          3
+        ],
+        "contextNote": "2. Heart disease is caused by the widening of the coronary arteries."
+      },
+      {
+        "id": "statement-3",
+        "kind": "criterion",
+        "verbatim": "FALSE",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          3
+        ],
+        "contextNote": "3. Having high blood pressure reduces the risk of getting heart disease."
+      },
+      {
+        "id": "statement-4",
+        "kind": "criterion",
+        "verbatim": "TRUE",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          3
+        ],
+        "contextNote": "4. Children of parents with heart disease are more likely to develop heart disease."
+      }
+    ],
+    "schemePages": [
+      16
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2010-cl-q7-c",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2010,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2010 CL Q7(c)",
+    "topicId": "lca-hair-and-beauty-3-0",
+    "conceptId": "lca-hair-and-beauty-cholesterol",
+    "questionText": "What is cholesterol?",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*A fat which is produced by the liver\n*When there are high levels of cholesterol in the blood the blood vessels become blocked leading to increased risk of heart disease or stroke",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          4
+        ]
+      }
+    ],
+    "schemePages": [
+      16
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2010-cl-q7-d",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2010,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2010 CL Q7(d)",
+    "topicId": "lca-hair-and-beauty-3-0",
+    "conceptId": "lca-hair-and-beauty-checking-cholesterol",
+    "questionText": "How is a person’s cholesterol level checked?",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*A small sample of blood is drawn and analyzed in a laboratory  Blood test carried out by a doctor or in the hospital",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          4
+        ]
+      }
+    ],
+    "schemePages": [
+      16
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2010-cl-q7-e",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2010,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2010 CL Q7(e)",
+    "topicId": "lca-hair-and-beauty-3-0",
+    "conceptId": "lca-hair-and-beauty-lowering-cholesterol",
+    "questionText": "Describe a routine that could be followed to help lower cholesterol.",
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Try to maintain a healthy weight\n*Take regular exercise\n*Eat a diet that contains low cholesterol foods\n*Eat a diet low in saturated fat\n*Eat lean meat and skinless poultry\n*Avoid fried foods",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          4,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      16
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2010-cl-q8-a",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2010,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2010 CL Q8(a)",
+    "topicId": "lca-hair-and-beauty-3-0",
+    "conceptId": "lca-hair-and-beauty-mask-benefits",
+    "questionText": "Outline four benefits of using a face mask as part of a skin care routine.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Improves the complexion/adds radiance\n*Skin is clear and more fresh looking\n*Refreshes tired skin\n*Has a deep cleansing action on the skin\n*Helps to unblock pores\n*Helps to remove black heads\n*Improves blood flow to the face\n*Exfoliates the skin\n*Removes dead cells\n* Some hydrate the skin",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Benefit 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Benefit 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Benefit 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Benefit 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      17
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2010-cl-q8-b",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2010,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2010 CL Q8(b)",
+    "topicId": "lca-hair-and-beauty-3-0",
+    "conceptId": "lca-hair-and-beauty-buying-masks",
+    "questionText": "Suggest four factors that a teenager might consider when purchasing a face mask.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Type of mask e.g. gel, paste, mud, sheet\n*Skin type\n*How it is removed: wash, peel etc\n*Skin condition\n*Purpose e.g. hydrating, exfoliating\n*Brand\n*Perfume/scent\n*Easy to follow instructions\n*Texture e.g. thick, grainy etc.\n*Length of time to be left on\n*Ingredients\n*Allergies\n*Cost\n*Size f container/number of times it can be used",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Factor 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Factor 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Factor 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Factor 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      17
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2010-cl-q8-c",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2010,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2010 CL Q8(c)",
+    "topicId": "lca-hair-and-beauty-3-0",
+    "conceptId": "lca-hair-and-beauty-packaging",
+    "questionText": "Identify four items of information you would expect to find on the packaging of a face mask.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Instructions:\n* How to apply etc.\n*Length of time to be left on\n*Size e.g.no of mls\n*Ingredients\n*Suitability for different types of skins\n*Type of mask e.g. mud, gel etc\n*Brand name",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Item 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Item 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Item 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Item 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      17
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2010-cl-q8-d",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2010,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2010 CL Q8(d) — Clothes",
+    "topicId": "lca-hair-and-beauty-3-0",
+    "conceptId": "lca-hair-and-beauty-face-mask-protection-clothes",
+    "questionText": "Describe how to protect the clothes and hair before applying a face mask.",
+    "practiceFocus": "Clothes",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Cover clothes e.g. with bath towel\n*Tuck tissues around the neck line",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          4
+        ]
+      }
+    ],
+    "schemePages": [
+      18
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2010-cl-q8-d-2",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2010,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2010 CL Q8(d) — Hair",
+    "topicId": "lca-hair-and-beauty-3-0",
+    "conceptId": "lca-hair-and-beauty-face-mask-protection-hair",
+    "questionText": "Describe how to protect the clothes and hair before applying a face mask.",
+    "practiceFocus": "Hair",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Tie hair back and use hair band\n*Cover hair with a shower cap to prevent hair falling into face",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          4
+        ]
+      }
+    ],
+    "schemePages": [
+      18
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2010-cl-q8-e",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2010,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2010 CL Q8(e)",
+    "topicId": "lca-hair-and-beauty-3-0",
+    "conceptId": "lca-hair-and-beauty-bad-reaction",
+    "questionText": "Indicate two signs / symptoms that might suggest that the skin is reacting badly to a face mask.",
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Burning or hot sensation\n*Reddening skin\n*Rash\n*Itchy skin\n*Swelling",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          4,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Sign 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Sign 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      18
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
+  },
+  {
+    "id": "lca-hair-and-beauty-2010-cl-q8-f",
+    "subjectId": "lca-hair-and-beauty",
+    "year": 2010,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2010 CL Q8(f)",
+    "topicId": "lca-hair-and-beauty-3-0",
+    "conceptId": "lca-hair-and-beauty-adverse-routine",
+    "questionText": "Describe the routine that should be followed if there is an adverse (bad) reaction to a face mask.",
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "*Remove product immediately\n*Bath face in cool water to cool skin down\n*If reaction continues to worsen seek immediate medical help",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          4,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      18
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-29"
+    }
   }
 ]

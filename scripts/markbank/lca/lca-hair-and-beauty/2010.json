@@ -1,0 +1,142 @@
+{
+  "year": 2010,
+  "fileid": "LB850CLP000EV.pdf",
+  "paperSha256": "3baedae8d3c471ed782c0ad11e1743f93d16afbd36baff2e33b2502f8545a7ec",
+  "schemeSha256": "eb1dcd905889c8fbda0dae55e6aa36bab81522c5eb1465134b7e454f969ef54b",
+  "directionsPage": 1,
+  "attempt": "One of each pair (Q1 or Q2, Q3 or Q4, Q5 or Q6, Q7 or Q8). Each question carries 60 marks.",
+  "choiceReview": {
+    "1b": "The three parties each earn a separate advantage and disadvantage.",
+    "1e": "One point for each side of the comparison.",
+    "2f": "Other complaints use the haircut context from 2e.",
+    "3e": "Two products stay together. Separately marked effect refers to one named product.",
+    "4c": "Both tests earn marks separately. Patch and allergy refer to the same test.",
+    "5b": "Three conditions with independent materials and routine marks.",
+    "6a": "Four products each need a purpose.",
+    "6b": "The printed drawing is a single matching task. The scheme arrows show the answers.",
+    "7a": "One marked explanation for each of four factors.",
+    "7b": "Tick one column for each of the four rows. Visual key checked against scheme ticks."
+  },
+  "pagesByQuestion": [
+    [
+      2,
+      2,
+      3,
+      3,
+      3
+    ],
+    [
+      4,
+      4,
+      4,
+      4,
+      5,
+      5
+    ],
+    [
+      6,
+      6,
+      6,
+      7,
+      7
+    ],
+    [
+      8,
+      8,
+      9,
+      9
+    ],
+    [
+      10,
+      10,
+      11,
+      11,
+      11
+    ],
+    [
+      12,
+      12,
+      12,
+      13,
+      13,
+      13,
+      13
+    ],
+    [
+      14,
+      15,
+      15,
+      15,
+      15
+    ],
+    [
+      16,
+      16,
+      16,
+      17,
+      17,
+      17
+    ]
+  ],
+  "marksByQuestion": [
+    [
+      4,
+      24,
+      12,
+      12,
+      8
+    ],
+    [
+      4,
+      8,
+      12,
+      12,
+      12,
+      12
+    ],
+    [
+      12,
+      12,
+      12,
+      8,
+      16
+    ],
+    [
+      12,
+      12,
+      24,
+      12
+    ],
+    [
+      12,
+      24,
+      12,
+      4,
+      8
+    ],
+    [
+      12,
+      12,
+      8,
+      12,
+      4,
+      8,
+      4
+    ],
+    [
+      32,
+      12,
+      4,
+      4,
+      8
+    ],
+    [
+      12,
+      12,
+      12,
+      8,
+      8,
+      8
+    ]
+  ]
+}
