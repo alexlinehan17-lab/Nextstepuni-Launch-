@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 7.1 requests a round launcher icon before adaptive masks existed. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="oval">
+            <size android:width="48dp" android:height="48dp" />
+            <solid android:color="@color/ic_launcher_background" />
+        </shape>
+    </item>
+    <item
+        android:width="38.1dp"
+        android:height="44.1dp"
+        android:left="8.6dp"
+        android:top="1.5dp"
+        android:gravity="left|top"
+        android:drawable="@drawable/starguy" />
+</layer-list>
