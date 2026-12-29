@@ -1,0 +1,172 @@
+{
+  "year": 2011,
+  "fileid": "LB846CLP000EV.pdf",
+  "paperSha256": "24156a373db6c44ec4f4c874f74d846147cea30ab977276bf6d17ed2643054d6",
+  "schemeSha256": "44fac63a62a83562a64e7a07270fa59695d86e015a1723dea6747bf3101d683c",
+  "directionsPage": 1,
+  "attempt": "Answer four questions from four different sections. Choose at most one question per pair (Q1 or Q2, Q3 or Q4, Q5 or Q6, Q7 or Q8, Q9 or Q10). Each question carries 60 marks.",
+  "choiceReview": {
+    "1e": "Advantages and disadvantages are separately priced for each bib. Show the relevant image with both prompts.",
+    "2c": "One nightwear design from the three shown. Give three reasons about the same choice.",
+    "2d": "Brand name and designer label refer to the same discussion.",
+    "3e": "Pop up books and books with flaps share two reasons.",
+    "3f": "Comics or magazines give a choice of medium within one response.",
+    "6c": "The five considerations have separate marks. Three continue on the next scheme page.",
+    "7b": "Illness or accident describe how the four disabilities could have been acquired.",
+    "10f": "Other countries or cultures form the context for the discussion."
+  },
+  "pagesByQuestion": [
+    [
+      2,
+      2,
+      2,
+      3,
+      3,
+      3
+    ],
+    [
+      4,
+      4,
+      5,
+      5
+    ],
+    [
+      6,
+      6,
+      6,
+      7,
+      7,
+      7
+    ],
+    [
+      8,
+      8,
+      8,
+      9,
+      9,
+      9
+    ],
+    [
+      10,
+      10,
+      10,
+      11,
+      11,
+      11
+    ],
+    [
+      12,
+      12,
+      12
+    ],
+    [
+      14,
+      14,
+      14,
+      14,
+      15,
+      15,
+      15
+    ],
+    [
+      16,
+      16,
+      16,
+      16,
+      17,
+      17
+    ],
+    [
+      18,
+      18,
+      18,
+      19,
+      19
+    ],
+    [
+      20,
+      20,
+      20,
+      20,
+      21,
+      21
+    ]
+  ],
+  "marksByQuestion": [
+    [
+      8,
+      8,
+      16,
+      8,
+      16,
+      4
+    ],
+    [
+      12,
+      24,
+      12,
+      12
+    ],
+    [
+      12,
+      12,
+      12,
+      8,
+      8,
+      8
+    ],
+    [
+      4,
+      8,
+      12,
+      12,
+      12,
+      12
+    ],
+    [
+      12,
+      8,
+      12,
+      12,
+      8,
+      8
+    ],
+    [
+      12,
+      8,
+      40
+    ],
+    [
+      4,
+      12,
+      12,
+      4,
+      12,
+      8,
+      8
+    ],
+    [
+      4,
+      12,
+      12,
+      8,
+      12,
+      12
+    ],
+    [
+      12,
+      8,
+      12,
+      12,
+      16
+    ],
+    [
+      4,
+      12,
+      12,
+      8,
+      16,
+      8
+    ]
+  ]
+}
