@@ -1,0 +1,169 @@
+{
+  "year": 2012,
+  "fileid": "LB846CLP000EV.pdf",
+  "paperSha256": "49549a2ca11970e323277bfc17a99e9ad0556b2c4adaffcf1839c30ba05f58e3",
+  "schemeSha256": "82c093ba5c9472f8d77a3eb090183721b2fa07a2f2f66c812bda033ba2e71f9b",
+  "directionsPage": 1,
+  "attempt": "Answer four questions from four different sections. Choose at most one question per pair (Q1 or Q2, Q3 or Q4, Q5 or Q6, Q7 or Q8, Q9 or Q10). Each question carries 60 marks.",
+  "choiceReview": {
+    "1c": "All four safety areas belong to the same routine. The printed examples continue on the following page.",
+    "2a": "Both kinds of nappy are compulsory. The two advantages and two disadvantages have separate allowances.",
+    "2c": "The answer picks one of the three changing units. Keep all labelled images and the four reasons for that choice.",
+    "4f": "The CE mark in the scheme is an image. Transcribe the two letters displayed there.",
+    "7c": "Other means distinct from 7(b). Supply the example entrance and previous question.",
+    "8b": "Match all three rows against the one bank of letters. Keep the complete table and price the matches individually.",
+    "8c": "All three effects are needed. The emotional effect is printed on the next scheme page.",
+    "8d": "The exclusion is explicit. Give four methods or tools apart from speech.",
+    "10f": "Assumptions or myths describe the same two examples."
+  },
+  "pagesByQuestion": [
+    [
+      2,
+      2,
+      2,
+      3,
+      3
+    ],
+    [
+      4,
+      4,
+      5,
+      5
+    ],
+    [
+      6,
+      6,
+      6,
+      7,
+      7
+    ],
+    [
+      8,
+      8,
+      8,
+      9,
+      9,
+      9
+    ],
+    [
+      10,
+      10,
+      10,
+      11,
+      11
+    ],
+    [
+      12,
+      12,
+      12,
+      12,
+      12,
+      13,
+      13
+    ],
+    [
+      14,
+      14,
+      15,
+      15,
+      15
+    ],
+    [
+      16,
+      16,
+      16,
+      17
+    ],
+    [
+      18,
+      18,
+      18,
+      18,
+      19,
+      19
+    ],
+    [
+      20,
+      20,
+      20,
+      21,
+      21,
+      21
+    ]
+  ],
+  "marksByQuestion": [
+    [
+      8,
+      12,
+      16,
+      12,
+      12
+    ],
+    [
+      16,
+      20,
+      12,
+      12
+    ],
+    [
+      12,
+      12,
+      12,
+      12,
+      12
+    ],
+    [
+      12,
+      12,
+      12,
+      8,
+      12,
+      4
+    ],
+    [
+      12,
+      12,
+      8,
+      16,
+      12
+    ],
+    [
+      4,
+      8,
+      8,
+      12,
+      8,
+      8,
+      12
+    ],
+    [
+      12,
+      12,
+      12,
+      12,
+      12
+    ],
+    [
+      12,
+      12,
+      24,
+      12
+    ],
+    [
+      12,
+      8,
+      4,
+      12,
+      12,
+      12
+    ],
+    [
+      12,
+      12,
+      12,
+      8,
+      8,
+      8
+    ]
+  ]
+}
