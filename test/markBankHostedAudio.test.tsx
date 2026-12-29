@@ -81,8 +81,9 @@ describe('hosted SEC listening recordings and videos', () => {
     expect(HOSTED_AUDIO).toContain('audio/2012/LC011ZLPO17EV.mp3');
     expect(audioPlaybackUrl({ canonicalUrl: hosted, playbackUrl: hosted })).toBe(storageUrl('audio/2012/LC011ZLPO17EV.mp3'));
     const pinned = HOSTED_AUDIO_MISSING[0];
-    const [, year, file] = /^audio\/(\d{4})\/(.+)$/.exec(pinned)!;
-    const sec = `https://www.examinations.ie/archive/exampapers/${year}/${file}`;
+    const [, year, stem, deferred, ext] = /^(?:audio|video)\/(\d{4})\/([A-Za-z0-9]+)(-deferred)?\.(\w+)$/.exec(pinned)!;
+    const sec = `https://www.examinations.ie/archive/${deferred ? 'deferredexams' : 'exampapers'}/${year}/${stem}.${ext}`;
+    expect(secAudioStoragePath(sec)).toBe(pinned);
     expect(hostedAudioPath(sec)).toBeNull();
     expect(audioPlaybackUrl({ canonicalUrl: sec, playbackUrl: sec })).toBe(sec);
   });
@@ -146,7 +147,12 @@ describe('hosted SEC listening recordings and videos', () => {
   });
 
   it('says from the start that a recording has no copy, and links to the SEC recording', () => {
-    const source = ATLAS_SOURCES.find(s => !hostedAudioPath(s.canonicalUrl))!;
+    // Every Atlas recording has had a copy since 26 Dec 2026, so this one is made up: no such paper exists.
+    const unhosted = 'https://www.examinations.ie/archive/exampapers/1900/LC000ZLP000EV.mp3';
+    const source: CardAudioMaterial = {
+      ...ATLAS_SOURCES[0], canonicalUrl: unhosted, playbackUrl: unhosted, secFileid: 'LC000ZLP000EV.mp3',
+    };
+    expect(hostedAudioPath(unhosted)).toBeNull();
     const onAvailabilityChange = vi.fn();
     const { container } = render(<AudioSourcePlayer source={source} onAvailabilityChange={onAvailabilityChange} />);
     expect(container.querySelector('audio')).toBeNull();
