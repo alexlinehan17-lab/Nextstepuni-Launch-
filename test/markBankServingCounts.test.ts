@@ -15,12 +15,13 @@ describe('Mark Bank advertised card totals', () => {
       .toEqual(expect.arrayContaining([
         ['lca-hair-and-beauty', 'common'],
         ['lca-childcare-community-care', 'common'],
+        ['lca-agriculture-horticulture', 'common'],
       ]));
     for (const { subjectId, level } of decks) {
       const cards = await loadCards(subjectId, level);
       expect(deckSize(subjectId, level), `${subjectId}/${level}`).toBe(cards.length);
     }
-  }, 180_000); // A cold run imports all 124 decks and their picture maps.
+  }, 180_000); // A cold run imports all decks and their picture maps.
 
   it('shows the 2010 Hair and Beauty matching key only in the marked copy', async () => {
     const id = 'lca-hair-and-beauty';
@@ -31,10 +32,34 @@ describe('Mark Bank advertised card totals', () => {
     expect(eye?.figure).toMatchObject({ solution: true, candId: `${id}-2010-cl-q6-b-s13` });
   });
 
+  it('shows the printed X on both Agriculture prompts before marking', async () => {
+    const id = 'lca-agriculture-horticulture';
+    const cards = await loadCards(id, 'common');
+    const parts = cards.filter(card => card.questionRef.startsWith('2026 CL Q1(h)'));
+    expect(parts).toHaveLength(2);
+    for (const card of parts) {
+      expect('questionFigure' in card && card.questionFigure).toMatchObject({ candId: `${id}-2026-cl-q1-h-p3`, includesPrompt: false });
+      expect(card.figure).toBeUndefined();
+    }
+  });
+
+  it.each([
+    { part: '2023-cl-q3-d', page: 9, keyPage: 9 },
+    { part: '2024-cl-q6-d', page: 15, keyPage: 16 },
+  ])('keeps the Agriculture marking key separate from the paper for $part', async ({ part, page, keyPage }) => {
+    const id = 'lca-agriculture-horticulture';
+    const cards = await loadCards(id, 'common');
+    const card = cards.find(c => c.id === `${id}-${part}`);
+    expect(card?.sourceMaterial?.pages).toEqual([page]);
+    expect(card?.figure).toMatchObject({ solution: true, candId: `${id}-${part}-s${keyPage}` });
+  });
+
   it.each([
     { id: 'lca-hair-and-beauty', questions: 8, years: [2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026] },
     { id: 'lca-childcare-community-care', questions: 10, years: [2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026] },
-  ])('covers both choices in every $id section with the printed part totals', async ({ id, questions, years }) => {
+    { id: 'lca-agriculture-horticulture', questions: 7, years: [2023, 2024, 2025, 2026] },
+  ])('covers every choice on each $id paper with the printed part totals', async ({ id, questions, years }) => {
+    const agriculture = id === 'lca-agriculture-horticulture';
     expect(isShownDeck(id)).toBe(true);
     const cards = await loadCards(id, 'common');
     expect([...new Set(cards.map(card => card.year))].sort()).toEqual(years);
@@ -48,7 +73,7 @@ describe('Mark Bank advertised card totals', () => {
       expect(marks).toHaveLength(questions);
       expect(review.pagesByQuestion).toHaveLength(questions);
       const sitting = cards.filter(card => card.year === year);
-      expect(sitting.reduce((sum, card) => sum + card.totalMarks, 0)).toBe(questions * 60); // answer four for 240
+      expect(sitting.reduce((sum, card) => sum + card.totalMarks, 0)).toBe(agriculture ? 360 : questions * 60);
       for (const card of sitting) {
         if (card.sourceMaterial) {
           expect(card.sourceMaterial.displayInline, card.id).toBe(true);
@@ -58,14 +83,20 @@ describe('Mark Bank advertised card totals', () => {
       let counted = 0;
       marks.forEach((tariffs, index) => {
         expect(tariffs).toHaveLength(review.pagesByQuestion[index].length);
-        expect(tariffs.reduce((sum, tariff) => sum + tariff, 0)).toBe(60);
+        const available = agriculture ? (index === 0 ? 180 : 30) : 60;
+        expect(tariffs.reduce((sum, tariff) => sum + tariff, 0)).toBe(available);
         tariffs.forEach((tariff, offset) => {
           const ref = `${year} CL Q${index + 1}(${String.fromCharCode(97 + offset)})`;
           const part = sitting.filter(card => card.questionRef.startsWith(ref));
           expect(part.length, ref).toBeGreaterThan(0);
           expect(part.reduce((sum, card) => sum + card.totalMarks, 0), ref).toBe(tariff);
+          // Q1 mixes six modules. The 2023 growing medium question at (d) is in Basic Horticulture.
+          const shortModule = year === 2023 && offset === 3 ? 0 : Math.floor(offset / 3);
+          const topic = agriculture
+            ? `${id}-1-${index === 0 ? shortModule : index - 1}`
+            : `${id}-${Math.floor(index / 2)}-0`;
           expect(part.every(card => card.subjectId === id && card.level === 'common'
-            && card.topicId === `${id}-${Math.floor(index / 2)}-0`), ref).toBe(true);
+            && card.topicId === topic), ref).toBe(true);
           counted += part.length;
         });
       });
