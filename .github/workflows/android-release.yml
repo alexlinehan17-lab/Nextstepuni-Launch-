@@ -26,6 +26,10 @@ jobs:
 
       - run: npm ci
 
+      # Callable tests load Firebase Admin from functions/node_modules.
+      - run: npm ci
+        working-directory: functions
+
       - name: Lint
         run: npm run lint
 
@@ -40,9 +44,6 @@ jobs:
 
       - name: Audit web dependencies
         run: npm audit --audit-level=high
-
-      - run: npm ci
-        working-directory: functions
 
       - name: Build Cloud Functions
         run: npm run build
