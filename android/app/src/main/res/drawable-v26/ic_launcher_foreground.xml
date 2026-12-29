@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The shared 512 x 593 Starguy file has extra transparent space on the right.
+     Match the Apple mark inside Android's 72 dp viewport on a 108 dp layer. -->
+<inset xmlns:android="http://schemas.android.com/apk/res/android"
+    android:drawable="@drawable/starguy"
+    android:insetLeft="28.6%"
+    android:insetTop="18.8%"
+    android:insetRight="18.5%"
+    android:insetBottom="19.9%" />
