@@ -1,0 +1,167 @@
+{
+  "year": 2023,
+  "fileid": "LB846CLP000EV.pdf",
+  "paperSha256": "a13943879ce39a0cac29768437cb40f8a56625b4bd3f5cb72c76b11510ebdab7",
+  "schemeSha256": "131175889b96b52958ecdbed4f46377c03f2c558b4b0cc025e8b598aae287469",
+  "directionsPage": 1,
+  "attempt": "Answer four questions from four different sections. Choose at most one question per pair (Q1 or Q2, Q3 or Q4, Q5 or Q6, Q7 or Q8, Q9 or Q10). Each question carries 60 marks.",
+  "choiceReview": {
+    "1a": "Keep both labelled cots. The choice of A or B carries no extra mark. Give three reasons for one cot.",
+    "3b": "Four items in total, accepting equipment and/or materials.",
+    "3e": "Protect both clothing and surroundings. Either can supply the third point.",
+    "4b": "Two examples per heading. The two areas earn separate marks.",
+    "6b": "Qualifications and/or experience count towards four in total.",
+    "6c": "Two qualities, each paired with a separately marked explanation.",
+    "6e": "At least one merit and one challenge. The remaining two places are open.",
+    "7a": "Both sources ask for four causes and print 12 marks. The scheme also prints three at three. Use the printed question total and show the conflict.",
+    "7c": "Name and mechanism carry separate marks. Show the aid for both.",
+    "7d": "Three other aids or devices. Retain the photograph from (c) as the excluded example.",
+    "7e": "Two advantages and two disadvantages have separate allowances.",
+    "10d": "The two sides of the comparison have six marks each.",
+    "10e": "Other excludes the home carer in (c). Keep that context and both name and description marks per support."
+  },
+  "pagesByQuestion": [
+    [
+      2,
+      2,
+      3,
+      3,
+      3
+    ],
+    [
+      4,
+      4,
+      4,
+      5,
+      5
+    ],
+    [
+      6,
+      6,
+      6,
+      7,
+      7
+    ],
+    [
+      8,
+      8,
+      8,
+      9,
+      9
+    ],
+    [
+      10,
+      10,
+      11,
+      11,
+      11
+    ],
+    [
+      12,
+      12,
+      12,
+      13,
+      13
+    ],
+    [
+      14,
+      14,
+      15,
+      15,
+      15
+    ],
+    [
+      16,
+      16,
+      16,
+      17,
+      17
+    ],
+    [
+      18,
+      18,
+      19,
+      19,
+      19
+    ],
+    [
+      20,
+      20,
+      20,
+      21,
+      21
+    ]
+  ],
+  "marksByQuestion": [
+    [
+      12,
+      12,
+      12,
+      12,
+      12
+    ],
+    [
+      12,
+      12,
+      12,
+      12,
+      12
+    ],
+    [
+      12,
+      12,
+      12,
+      12,
+      12
+    ],
+    [
+      12,
+      12,
+      12,
+      12,
+      12
+    ],
+    [
+      12,
+      12,
+      12,
+      12,
+      12
+    ],
+    [
+      12,
+      12,
+      12,
+      12,
+      12
+    ],
+    [
+      12,
+      12,
+      12,
+      12,
+      12
+    ],
+    [
+      12,
+      12,
+      12,
+      12,
+      12
+    ],
+    [
+      12,
+      12,
+      12,
+      12,
+      12
+    ],
+    [
+      12,
+      12,
+      12,
+      12,
+      12
+    ]
+  ]
+}
