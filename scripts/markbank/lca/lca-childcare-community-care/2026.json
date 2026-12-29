@@ -1,0 +1,165 @@
+{
+  "year": 2026,
+  "fileid": "LB846CLP000EV.pdf",
+  "paperSha256": "c87c8cccb45963a482f5cf63c4535ca843b9b883c694aa5bdc3298a9f2e4a351",
+  "schemeSha256": "eddd54e3432007173f52897dc07f52766fcd37450c0cc22978d9f9b1169df733",
+  "directionsPage": 3,
+  "attempt": "Answer four questions from four different sections. Choose at most one question per pair (Q1 or Q2, Q3 or Q4, Q5 or Q6, Q7 or Q8, Q9 or Q10). Each question carries 60 marks.",
+  "choiceReview": {
+    "3b": "The two ways refer to the toy chosen in the first task. Carry the toy prompt forward.",
+    "3c": "Parent or carer describes who checks the toy. Three checks in total.",
+    "3d": "The meaning and the reasons have separate allowances.",
+    "4e": "Parents or carers share the same three points.",
+    "5c": "Clubs or themed activities count towards the same set of examples.",
+    "7a": "A meaning and two named conditions earn separate marks.",
+    "7d": "Community groups or clubs are alternatives for the same response.",
+    "8b": "The effects refer to the challenges in 8(a). Keep its question and photograph.",
+    "9d": "Family or neighbours can provide the support. One set of ways.",
+    "9e": "The two supports refer to the organisation in the first task.",
+    "10b": "Health or safety risks are acceptable within the same set."
+  },
+  "pagesByQuestion": [
+    [
+      4,
+      4,
+      4,
+      5,
+      5
+    ],
+    [
+      6,
+      6,
+      7,
+      7,
+      7
+    ],
+    [
+      8,
+      8,
+      9,
+      9,
+      9
+    ],
+    [
+      10,
+      10,
+      11,
+      11,
+      11
+    ],
+    [
+      12,
+      12,
+      13,
+      13,
+      13
+    ],
+    [
+      14,
+      14,
+      15,
+      15,
+      15
+    ],
+    [
+      16,
+      16,
+      16,
+      17,
+      17
+    ],
+    [
+      18,
+      18,
+      19,
+      19,
+      19
+    ],
+    [
+      20,
+      20,
+      21,
+      21,
+      21
+    ],
+    [
+      22,
+      22,
+      23,
+      23,
+      23
+    ]
+  ],
+  "marksByQuestion": [
+    [
+      12,
+      12,
+      12,
+      12,
+      12
+    ],
+    [
+      12,
+      12,
+      12,
+      12,
+      12
+    ],
+    [
+      12,
+      12,
+      12,
+      12,
+      12
+    ],
+    [
+      12,
+      12,
+      12,
+      12,
+      12
+    ],
+    [
+      12,
+      12,
+      12,
+      12,
+      12
+    ],
+    [
+      12,
+      12,
+      12,
+      12,
+      12
+    ],
+    [
+      12,
+      12,
+      12,
+      12,
+      12
+    ],
+    [
+      12,
+      12,
+      12,
+      12,
+      12
+    ],
+    [
+      12,
+      12,
+      12,
+      12,
+      12
+    ],
+    [
+      12,
+      12,
+      12,
+      12,
+      12
+    ]
+  ]
+}

@@ -1008,7 +1008,7 @@ def papers_inventory(subject):
     only (gitignored), so a deleted or swapped paper would silently shrink
     the census — this pins their names and sizes."""
     import hashlib
-    if subject == 'lca-hair-and-beauty':
+    if subject in ('lca-hair-and-beauty', 'lca-childcare-community-care'):
         from lca_census import reviewed_sittings
         rows = [f"{p['year']}:{p['fileid']}:{p['paperSha256']}:{p['schemeSha256']}"
                 for p in reviewed_sittings(subject)]

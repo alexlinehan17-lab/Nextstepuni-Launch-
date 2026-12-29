@@ -12,33 +12,43 @@ describe('Mark Bank advertised card totals', () => {
     // Junior Cycle deck joins the loop below when its build registers it (cards/juniorDecks.ts).
     expect(decks.filter(deck => !isJuniorDeck(deck.subjectId) && !deck.subjectId.startsWith('lca-'))).toHaveLength(99);
     expect(decks.filter(d => d.subjectId.startsWith('lca-')).map(d => [d.subjectId, d.level]))
-      .toContainEqual(['lca-hair-and-beauty', 'common']);
+      .toEqual(expect.arrayContaining([
+        ['lca-hair-and-beauty', 'common'],
+        ['lca-childcare-community-care', 'common'],
+      ]));
     for (const { subjectId, level } of decks) {
       const cards = await loadCards(subjectId, level);
       expect(deckSize(subjectId, level), `${subjectId}/${level}`).toBe(cards.length);
     }
   }, 180_000); // A cold run imports all 124 decks and their picture maps.
 
-  it('covers both choices in every Hair and Beauty section while retaining the printed part totals', async () => {
+  it('shows the 2010 Hair and Beauty matching key only in the marked copy', async () => {
     const id = 'lca-hair-and-beauty';
-    expect(isShownDeck(id)).toBe(true);
     const cards = await loadCards(id, 'common');
-    const years = [2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026];
-    expect([...new Set(cards.map(card => card.year))].sort()).toEqual(years);
     // The paper has no arrows. Only the marked copy should show the connections.
     const eye = cards.find(card => card.id === `${id}-2010-cl-q6-b`);
     expect(eye?.sourceMaterial?.pages).toEqual([12]);
     expect(eye?.figure).toMatchObject({ solution: true, candId: `${id}-2010-cl-q6-b-s13` });
+  });
+
+  it.each([
+    { id: 'lca-hair-and-beauty', questions: 8, years: [2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026] },
+    { id: 'lca-childcare-community-care', questions: 10, years: [2023, 2024, 2025, 2026] },
+  ])('covers both choices in every $id section with the printed part totals', async ({ id, questions, years }) => {
+    expect(isShownDeck(id)).toBe(true);
+    const cards = await loadCards(id, 'common');
+    expect([...new Set(cards.map(card => card.year))].sort()).toEqual(years);
     for (const year of years) {
       const review = JSON.parse(readFileSync(`scripts/markbank/lca/${id}/${year}.json`, 'utf8')) as {
         pagesByQuestion: number[][];
         marksByQuestion?: number[][];
       };
-      const marks = year >= 2023 ? Array.from({ length: 8 }, () => [12, 12, 12, 12, 12]) : review.marksByQuestion!;
-      expect(marks).toHaveLength(8);
-      expect(review.pagesByQuestion).toHaveLength(8);
+      const marks = id === 'lca-hair-and-beauty' && year >= 2023
+        ? Array.from({ length: questions }, () => [12, 12, 12, 12, 12]) : review.marksByQuestion!;
+      expect(marks).toHaveLength(questions);
+      expect(review.pagesByQuestion).toHaveLength(questions);
       const sitting = cards.filter(card => card.year === year);
-      expect(sitting.reduce((sum, card) => sum + card.totalMarks, 0)).toBe(480); // answer one of each pair for 240
+      expect(sitting.reduce((sum, card) => sum + card.totalMarks, 0)).toBe(questions * 60); // answer four for 240
       for (const card of sitting) {
         if (card.sourceMaterial) {
           expect(card.sourceMaterial.displayInline, card.id).toBe(true);
