@@ -63,7 +63,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2021-HL-paper-p006-i0",
           "src": "/exam-figures/maths/markbank/maths-2021-HL-paper-p006-i0.png",
           "srcHash": "bd7841d0e83e2c8057cefd1659077544",
-          "alt": "The marking scheme's printed worked solution for 2021 HL Paper 1 Q1(a), typeset as the State Examinations Commission set it. It reads: Detailed marking notes Note: The model solutions for each question are not intended to be exhaustive – there may be other correct solutions. Any Examiner unsure of the validity of the approach adopted by a particular candidate to a particular question should contact his / her Advising Examiner. (a) (4−2i) (2 + 4i) = (4−2i)/(2 + 4i) × (2−4i)/(2−4i) = (8−16i−4i−8)/(2² + 4²) = (−20i)/20 = 0 −1i ∴k = −1 OR (4−2i) (2 + 4i",
+          "alt": "2021 HL Paper 1 Q1(a). (4−2i)/(2+4i) = (4−2i)/(2+4i) × (2−4i)/(2−4i) = (8−16i−4i−8)/(2²+4²) = −20i/20 = 0 − 1i. ∴ k = −1. OR (4−2i)/(2+4i) = −i(2+4i)/(2+4i) = 0 − 1i. ∴ k = −1. OR 4 − 2i = ki(2 + 4i). Re: 4 = −4k ∴ k = −1 or Im: −2i = 2ki ∴ k = −1",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -115,7 +115,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2021-HL-paper-p007-i0",
           "src": "/exam-figures/maths/markbank/maths-2021-HL-paper-p007-i0.png",
           "srcHash": "7756d74457e5086fc5404acf26a17c58",
-          "alt": "The marking scheme's printed worked solution for 2021 HL Paper 1 Q1(b), typeset as the State Examinations Commission set it. It reads: −5 + 12i = (a + bi)² a² + 2abi−b² Re: a²−b² = −5 Im: 2ab = 12 ∴ b = 6/a a² − (/a) 6 = −5 a⁴ + 5a²−36 = 0 (a² + 9)(a²−4) = 0 ∴a = ±2 and b = ±3 Answer: 2 + 3i, −2 −3i OR r = √5² + 12² = 13 tan 𝜃 = − 12/5 so cos 𝜃 = − 5/13 (−5 + 12i) 1/2 = [13(cos(𝜃+ 2n𝜋) + isin(𝜃+ 2n𝜋))] = √13 (cos (/2 𝜃 + n𝜋) + i sin (/2 𝜃 + n𝜋)) 2 sin² (/2) 𝜃 = 1 − cos 𝜃 = 1 + 5/13 So sin (/2) 𝜃 = 3/√13 3/√13 and so cos (/2) 𝜃 = 2/√13 2/√13 n = 0: √",
+          "alt": "2021 HL Paper 1 Q1(b). −5 + 12i = (a + bi)². a² + 2abi − b². Re: a² − b² = −5. Im: 2ab = 12 ∴ b = 6/a. a² − (6/a)² = −5. a⁴ + 5a² − 36 = 0. (a² + 9)(a² − 4) = 0. ∴ a = ±2 and b = ±3. Answer: 2 + 3i, −2 − 3i. OR r = √(5² + 12²) = 13. tan θ = −12/5 so cos θ = −5/13. (−5 + 12i)^(1/2) = [13(cos(θ + 2nπ) + i sin(θ + 2nπ))]^(1/2) = √13 (cos(θ/2 + nπ) + i sin(θ/2 + nπ)). 2 sin²(θ/2) = 1 − cos θ = 1 + 5/13. So sin(θ/2) = 3/√13 and so cos(θ/2) = 2/√13. n = 0: √13 (cos(θ/2) + i sin(θ/2)) = √13 (2/√13 + i 3/√13) = 2 + 3i. n = 1: √13 (cos(θ/2 + π) + i sin(θ/2 + π)) = √13 (−2/√13 − i 3/√13) = −2 − 3i",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -165,7 +165,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2021-HL-paper-p008-i0",
           "src": "/exam-figures/maths/markbank/maths-2021-HL-paper-p008-i0.png",
           "srcHash": "b4dccdfabae7bec59de52e26175176fa",
-          "alt": "The marking scheme's printed worked solution for 2021 HL Paper 1 Q1(c), typeset as the State Examinations Commission set it. It reads: z³ = r(cos𝜃+ i sin𝜃) z = (r(cos𝜃 + isin𝜃)) 1/3 = 2 (cos (𝜋+2n𝜋)/3 + isin )/3 𝜋+2n𝜋 n = 0: z = 2 (cos 𝜋/3 + isin 𝜋/3) = 1 + √3i n = 1: z = 2 (cos 3𝜋/3 + isin )/3 3𝜋 = −2 n = 2: z = 2 (cos 5𝜋/3 + isin )/3 5𝜋 = 1 − √3i",
+          "alt": "2021 HL Paper 1 Q1(c). z³ = r(cos θ + i sin θ). z = (r(cos θ + i sin θ))^(1/3) = 2(cos((π+2nπ)/3) + i sin((π+2nπ)/3)). n = 0: z = 2(cos(π/3) + i sin(π/3)) = 1 + √3i. n = 1: z = 2(cos(3π/3) + i sin(3π/3)) = −2. n = 2: z = 2(cos(5π/3) + i sin(5π/3)) = 1 − √3i",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -312,7 +312,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2021-HL-paper-p011-i0",
           "src": "/exam-figures/maths/markbank/maths-2021-HL-paper-p011-i0.png",
           "srcHash": "22d83fffc25cd98448b47e8495bd7788",
-          "alt": "The marking scheme's printed worked solution for 2021 HL Paper 1 Q3(a), typeset as the State Examinations Commission set it. It reads: xz = 2√2 yz = 8√6 xy = 4√3 ⇒x²y²z² = (2√2)(8√6)( 4√3) ⇒x²y²z² = 384 ⇒xyz = √384 = 8√6 [cm³] OR y = 4√3/x and z = 2√2/x ⇒ x/(4√3 ) (2√2 and ) = 8√6 x ⇒ (4√3/x ) (2√2/x ) = 8√6 ⇒x = 1 cm ⇒y = 4√3 cm ⇒z = 2√2 cm ∴xyz = 8√6 [cm³]",
+          "alt": "2021 HL Paper 1 Q3(a). xz = 2√2. yz = 8√6. xy = 4√3. ⇒ x²y²z² = (2√2)(8√6)(4√3) ⇒ x²y²z² = 384 ⇒ xyz = √384 = 8√6 [cm³]. OR y = 4√3/x and z = 2√2/x ⇒ (4√3/x)(2√2/x) = 8√6 ⇒ x = 1 cm ⇒ y = 4√3 cm ⇒ z = 2√2 cm. ∴ xyz = 8√6 [cm³]",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -448,7 +448,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2021-HL-paper-p013-i0",
           "src": "/exam-figures/maths/markbank/maths-2021-HL-paper-p013-i0.png",
           "srcHash": "f0db7d16f00e881f70f297b3fe3c1595",
-          "alt": "The marking scheme's printed worked solution for 2021 HL Paper 1 Q4(a), typeset as the State Examinations Commission set it. It reads: P(1):2³⁽¹−1) + 3 = 7, which is div. by 7 P(k): Assume 2^(3k−1) + 3 is div. by 7 2^(3k−1) + 3 = 7M 2^(3k−1) = 7M−3 P(k + 1): 2^(3k + 2) + 3 = 2³(2^(3k−1)) + 3 = 8(7M−3) + 3 = 56M−21 P(k + 1) is divisible by 7 True for n = 1 and, if true for n = k, then true for n = k + 1. Therefore, true for all n ≥ 1. OR P(k + 1): 2^(3k + 2) + 3 = 2³(2^(3k−1)) + 3 = (7 + 1)(2^(3k−1)) + 3 = (7.2^(3k−1) ) + (2^(3k−1) + 3) Both divisibl",
+          "alt": "2021 HL Paper 1 Q4(a). P(1): 2^(3(1)−1) + 3 = 7, which is div. by 7. P(k): Assume 2^(3k−1) + 3 is div. by 7. 2^(3k−1) + 3 = 7M. 2^(3k−1) = 7M − 3. P(k + 1): 2^(3k+2) + 3 = 2³(2^(3k−1)) + 3 = 8(7M − 3) + 3 = 56M − 21. P(k + 1) is divisible by 7. True for n = 1 and, if true for n = k, then true for n = k + 1. Therefore, true for all n ≥ 1. OR P(k + 1): 2^(3k+2) + 3 = 2³(2^(3k−1)) + 3 = (7 + 1)(2^(3k−1)) + 3 = (7.2^(3k−1)) + (2^(3k−1) + 3). Both divisible by 7. True for n = 1 and, if true for n = k, then true for n = k + 1. Therefore, true for all n ≥ 1.",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -662,7 +662,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2021-HL-paper-p016-i0",
           "src": "/exam-figures/maths/markbank/maths-2021-HL-paper-p016-i0.png",
           "srcHash": "d0aa4c55c7f78b531ae835c04e787802",
-          "alt": "The marking scheme's printed worked solution for 2021 HL Paper 1 Q5(b), typeset as the State Examinations Commission set it. It reads: h′(x) = 4cos2x h′ (𝜋/6) = 4cos2 (𝜋/6) = 4 cos (𝜋/3) = 2 = m_T h (𝜋/6) = 2sin2 (𝜋/6) = 2 sin (𝜋/3) = √3 (𝜋/6 , √3) m = 2 y − √3 = 2 (x − 𝜋/6) x = 0 ⇒ y − √3 = 2 (− 𝜋/6) y = √3 − 𝜋/3 = 0·6848 … ∴k = 0·68 [2 D.P.] OR Finds (/6 𝜋 , √3) and slope = 2, then: y = mx + c implies √3 = 2 (/6) 𝜋 + k y i.e. = k mx = (+ c)/√3 − implies 𝜋 3 √3 = 2 ( 𝜋 6) + k i.e. k = √3 − 𝜋/3 = 0·6848 … = 0·68 [2 D.P.]",
+          "alt": "2021 HL Paper 1 Q5(b). h′(x) = 4cos2x. h′(π/6) = 4cos2(π/6) = 4 cos(π/3) = 2 = m_T. h(π/6) = 2sin2(π/6) = 2 sin(π/3) = √3. (π/6, √3) m = 2. y − √3 = 2(x − π/6). x = 0 ⇒ y − √3 = 2(−π/6). y = √3 − π/3 = 0·6848 … ∴ k = 0·68 [2 D.P.] OR Finds (π/6, √3) and slope = 2, then: y = mx + c implies √3 = 2(π/6) + k i.e. k = √3 − π/3 = 0·6848 … = 0·68 [2 D.P.]",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -834,7 +834,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2021-HL-paper-p019-i0",
           "src": "/exam-figures/maths/markbank/maths-2021-HL-paper-p019-i0.png",
           "srcHash": "ee6d6ca7aa4b7d2730758736c23a2c3b",
-          "alt": "The marking scheme's printed worked solution for 2021 HL Paper 1 Q7(a)(i), typeset as the State Examinations Commission set it. It reads: Swing Length of (cm) Arc 45 81/2 729/20 6561/200 59049/2000 (cm) 2 20/OR 200 2000 Answers as decimals: 40∙5, 32∙805, and 29∙5245",
+          "alt": "2021 HL Paper 1 Q7(a)(i). Swing 1, 2, 3, 4, 5. Length of Arc (cm) 45, 81/2, 729/20, 6561/200, 59049/2000. OR Answers as decimals: 40·5, 32·805, and 29·5245",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -963,7 +963,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2021-HL-paper-p020-i0",
           "src": "/exam-figures/maths/markbank/maths-2021-HL-paper-p020-i0.png",
           "srcHash": "3d893363a5715e32fdb1a75015d5eec5",
-          "alt": "The marking scheme's printed worked solution for 2021 HL Paper 1 Q7(a)(iv), typeset as the State Examinations Commission set it. It reads: 45(0·9)^(n−1) = 2 (0·9)ⁿ^−¹ = 2/45 n − 1 = log₀_·₉ (/45) n−1 = 29·5510 … n = 30·5510 … ∴p = 31",
+          "alt": "2021 HL Paper 1 Q7(a)(iv). 45(0·9)^(n−1) = 2. (0·9)^(n−1) = 2/45. n − 1 = log₀·₉(2/45). n − 1 = 29·5510 … n = 30·5510 … ∴ p = 31",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -1006,7 +1006,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2021-HL-paper-p020-i1",
           "src": "/exam-figures/maths/markbank/maths-2021-HL-paper-p020-i1.png",
           "srcHash": "872535b52b30943279af91747f3e9af0",
-          "alt": "The marking scheme's printed worked solution for 2021 HL Paper 1 Q7(b)(i), typeset as the State Examinations Commission set it. It reads: (i) l = 2𝜋r (/360°) 𝜃 [degrees] 2𝜋(100) (/360°) 𝜃 = 45 𝜃 = (45 × 360°)/200𝜋 = 25·7831 … ° = 26 [°] [∈ℕ] OR l = r𝜃 [radians] 100𝜃= 45 𝜃= 0·45 radians 𝜃 = 0·45 ( )/𝜋 180 ° = 25·7831 … ° = 26 [°] [∈ℕ]",
+          "alt": "2021 HL Paper 1 Q7(b)(i). l = 2πr(θ/360°) [degrees]. 2π(100)(θ/360°) = 45. θ = (45 × 360°)/(200π) = 25·7831 … ° = 26 [°] [∈ ℕ]. OR l = rθ [radians]. 100θ = 45. θ = 0·45 radians. θ = 0·45 (180/π)° = 25·7831 … ° = 26 [°] [∈ ℕ]",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -1092,7 +1092,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2021-HL-paper-p021-i1",
           "src": "/exam-figures/maths/markbank/maths-2021-HL-paper-p021-i1.png",
           "srcHash": "11596b8c1d7d11970c48dd642675da4f",
-          "alt": "The marking scheme's printed worked solution for 2021 HL Paper 1 Q7(b)(iii), typeset as the State Examinations Commission set it. It reads: (iii) [Half total distance and half accumulated angle occur at same point]: Distance: S_∞ = 45/(1−0·9) = 450 cm Half = 225 [cm] OR (26(1 − 0·9ⁿ))/(1 − 0·9) = 260°/2 1 − 0·9ⁿ = 1/2 −0·9ⁿ = − 1/2 n = 6·5788 … (45(1 − 0·9⁶^·⁵⁷⁸⁸))/(1 − 0·9) = 224·9996 … = 225 [cm] [∈ℕ] OR Half accumulated angle = 260°/2 = 130° So distance = 2𝜋(100) (/360°) 130° = 226∙89 … = 227 [cm] [∈ℕ]",
+          "alt": "2021 HL Paper 1 Q7(b)(iii). [Half total distance and half accumulated angle occur at same point]: Distance: S_∞ = 45/(1−0·9) = 450 cm. Half = 225 [cm]. OR 26(1 − 0·9ⁿ)/(1 − 0·9) = 260°/2. 1 − 0·9ⁿ = 1/2. −0·9ⁿ = −1/2. n = 6·5788 … 45(1 − 0·9^(6·5788))/(1 − 0·9) = 224·9996 … = 225 [cm] [∈ ℕ]. OR Half accumulated angle = 260°/2 = 130°. So distance = 2π(100)(130°/360°) = 226·89 … = 227 [cm] [∈ ℕ]",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -1436,7 +1436,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2021-HL-paper-p025-i2",
           "src": "/exam-figures/maths/markbank/maths-2021-HL-paper-p025-i2.png",
           "srcHash": "9a15720fdcc2d4a2684e2632118214a5",
-          "alt": "The marking scheme's printed worked solution for 2021 HL Paper 1 Q9(a)(iii), typeset as the State Examinations Commission set it. It reads: T(10) = 75e⁽−0·081)(10) + 20 T(10) = 53·364 ∴ Decrease 95 −53·364 = 41·636 = 42° C",
+          "alt": "2021 HL Paper 1 Q9(a)(iii). T(10) = 75e^((−0·081)(10)) + 20. T(10) = 53·364. ∴ Decrease 95 − 53·364 = 41·636 = 42° C",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -1479,7 +1479,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2021-HL-paper-p026-i0",
           "src": "/exam-figures/maths/markbank/maths-2021-HL-paper-p026-i0.png",
           "srcHash": "7c48e7eeeec19dd33264190811f82ed6",
-          "alt": "The marking scheme's printed worked solution for 2021 HL Paper 1 Q9(b), typeset as the State Examinations Commission set it. It reads: 82 = 75e⁽−0·081)(t) + 20 62 = 75e^(−0.·081t) 62/75 = e−0·081t ln (/75) 62 = −0·081t t = 2·3500 … mins t = 2 mins 21 secs [nearest sec]",
+          "alt": "2021 HL Paper 1 Q9(b). 82 = 75e^((−0·081)(t)) + 20. 62 = 75e^(−0·081t). 62/75 = e^(−0·081t). ln(62/75) = −0·081t. t = 2·3500 … mins. t = 2 mins 21 secs [nearest sec]",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -1620,7 +1620,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2021-HL-paper-p028-i0",
           "src": "/exam-figures/maths/markbank/maths-2021-HL-paper-p028-i0.png",
           "srcHash": "2369c68c016f77b7966ac06ab3fc9878",
-          "alt": "The marking scheme's printed worked solution for 2021 HL Paper 1 Q10(a)(i), typeset as the State Examinations Commission set it. It reads: V(t) = 60 + 41t−3t² = 0 (−t + 15)(3t + 4) = 0 t = 15 days OR/(−41±√41²−4(−3)(60)) t = (−41±√41²−4(−3)(60))/(2(−3)) (2(−3))/(−41±√2401) = (−41±√2401)/(−6) = 15, as t > 0",
+          "alt": "2021 HL Paper 1 Q10(a)(i). V(t) = 60 + 41t − 3t² = 0. (−t + 15)(3t + 4) = 0. t = 15 days. OR t = (−41±√(41²−4(−3)(60)))/(2(−3)) = (−41±√2401)/(−6) = 15, as t > 0",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -1749,7 +1749,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2021-HL-paper-p028-i3",
           "src": "/exam-figures/maths/markbank/maths-2021-HL-paper-p028-i3.png",
           "srcHash": "1ade24bb2732074328621ecd2b8c7532",
-          "alt": "The marking scheme's printed worked solution for 2021 HL Paper 1 Q10(a)(iv), typeset as the State Examinations Commission set it. It reads: (a) (iv) V ( )/6 41 = 60 + 41 ( )/6 41 − 3 ( )/6 41 = 200∙0833 … = 200 [litres] [nearest litre]",
+          "alt": "2021 HL Paper 1 Q10(a)(iv). V(41/6) = 60 + 41(41/6) − 3(41/6)² = 200·0833 … = 200 [litres] [nearest litre]",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -1964,7 +1964,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2021-HL-paper-p034-i0",
           "src": "/exam-figures/maths/markbank/maths-2021-HL-paper-p034-i0.png",
           "srcHash": "780f42c66ddceb4ba4038071d978b0fd",
-          "alt": "The marking scheme's printed worked solution for 2021 HL Paper 2 Q1(a), typeset as the State Examinations Commission set it. It reads: Detailed marking notes Note: The model solutions for each question are not intended to be exhaustive – there may be other correct solutions. Any Examiner unsure of the validity of the approach adopted by a particular candidate to a particular question should contact his / her Advising Examiner. 11 × 0·15¹ × 0·85¹⁰ = 0 ∙3248 … = 0 ∙325 [3 D.P.] OR 11 × 3/20 × (17/20) 10 = 0·3248 … = 0 ∙325 [3 D.P.]",
+          "alt": "2021 HL Paper 2 Q1(a). 11 × 0·15¹ × 0·85¹⁰ = 0·3248 … = 0·325 [3 D.P.] OR 11 × 3/20 × (17/20)¹⁰ = 0·3248 … = 0·325 [3 D.P.]",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -2104,7 +2104,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2021-HL-paper-p037-i0",
           "src": "/exam-figures/maths/markbank/maths-2021-HL-paper-p037-i0.png",
           "srcHash": "9f84dd8093c948e61ae49bca9e0e77fd",
-          "alt": "The marking scheme's printed worked solution for 2021 HL Paper 2 Q2(i), typeset as the State Examinations Commission set it. It reads: Q2 (c) Model |AC| = (Solution – 30)/(√12² + 9²) = Marks 15 |AD| = 2/3 (15) = 10 OR (2 ,/(2 + 1) 2 + 1 ) = D(12, 8) |AD| = √(12 −8)² + (8 −2)² = 10 OR Let D be (x, y). Then ( ,/(3−1) 3x−1 × 4 (3y−1 × 2)/(3−1) ) = (16, 11) So D = (x, y) = (12, 8) |AD| = √8² + 6² = 10",
+          "alt": "2021 HL Paper 2 Q2(c)(i). |AC| = √(12² + 9²) = 15. |AD| = 2/3 (15) = 10 OR ((2 × 16 + 1 × 4)/(2 + 1), (2 × 11 + 1 × 2)/(2 + 1)) = D(12, 8). |AD| = √((12 − 8)² + (8 − 2)²) = 10 OR Let D be (x, y). Then ((3x − 1 × 4)/(3 − 1), (3y − 1 × 2)/(3 − 1)) = (16, 11). So D = (x, y) = (12, 8). |AD| = √(8² + 6²) = 10",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -2146,7 +2146,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2021-HL-paper-p036-i0",
           "src": "/exam-figures/maths/markbank/maths-2021-HL-paper-p036-i0.png",
           "srcHash": "4844f60ad0498e6ad1b6ff96094baa35",
-          "alt": "The marking scheme's printed worked solution for 2021 HL Paper 2 Q2(a), typeset as the State Examinations Commission set it. It reads: 3k − 6 (2k )/3 + 2 = 0 ⇒3k−4k−4 + 2 = 0 ⇒k = −2",
+          "alt": "2021 HL Paper 2 Q2(a). 3k − 6((2k + 2)/3) + 2 = 0 ⇒ 3k − 4k − 4 + 2 = 0 ⇒ k = −2",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -2188,7 +2188,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2021-HL-paper-p036-i1",
           "src": "/exam-figures/maths/markbank/maths-2021-HL-paper-p036-i1.png",
           "srcHash": "e08a2a66dac17c4e1fe1b8c0346a9746",
-          "alt": "The marking scheme's printed worked solution for 2021 HL Paper 2 Q2(b), typeset as the State Examinations Commission set it. It reads: s−2t−8 = 0 so s = 2t + 8 |4s + 3t + 6| √4² + 3² = 1 (|8t + 32 + 3t + 6|)/5 = 1 |11t + 38| = 5 11t + 38 = 5 11t + 38 = −5 ∴ t = −3 or ∴ t = − 43/11 ∴ s = 2 or ∴ s = 2/11 OR |4s + 3t + 6| √4² + 3² = 1 |4s + 3t + 6| = 5 4s + 3t = −1 4s + 3t = −11 Intersection of either with s−2t = 8: s = 2, t = −3 or s = 2/11 , t = − 43/11",
+          "alt": "2021 HL Paper 2 Q2(b). s − 2t − 8 = 0 so s = 2t + 8. |4s+3t+6|/√(4²+3²) = 1. |8t+32+3t+6|/5 = 1. |11t + 38| = 5. 11t + 38 = 5 or 11t + 38 = −5. ∴ t = −3 or ∴ t = −43/11. ∴ s = 2 or ∴ s = 2/11. OR |4s+3t+6|/√(4²+3²) = 1. |4s + 3t + 6| = 5. 4s + 3t = −1 or 4s + 3t = −11. Intersection of either with s − 2t = 8: s = 2, t = −3 or s = 2/11, t = −43/11",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -2231,7 +2231,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2021-HL-paper-p037-i1",
           "src": "/exam-figures/maths/markbank/maths-2021-HL-paper-p037-i1.png",
           "srcHash": "ee5b316798d66eb4df86ac862048dff9",
-          "alt": "The marking scheme's printed worked solution for 2021 HL Paper 2 Q2(c)(ii), typeset as the State Examinations Commission set it.",
+          "alt": "2021 HL Paper 2 Q2(c)(ii). |AB| = 33 ⇒ B is (37, 2). The translation CB⃗: x increases by 21. x_E = 16 + ⅓(21) = 23. The translation CB⃗: y decreases by 9. y_E = 11 − ⅓(9) = 8. So E = (23, 8). OR ((2 × 16 + 1 × 37)/(2 + 1), (2 × 11 + 1 × 2)/(2 + 1)) = E(23, 8). OR DE and AB parallel ∴ equation DE: y = 8. Then x coordinate by translation or ratio or equation BC ∩ DE = 23",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -2273,7 +2273,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2021-HL-paper-p038-i0",
           "src": "/exam-figures/maths/markbank/maths-2021-HL-paper-p038-i0.png",
           "srcHash": "d5681fc80e0108a623c09331cb47509e",
-          "alt": "The marking scheme's printed worked solution for 2021 HL Paper 2 Q3(a), typeset as the State Examinations Commission set it. It reads: (a) |DB| = 1/2 (4√3) = 2√3 |CD| = √4² + 2² = √20 or 2√5 Radius = |CB| 2 + (2√3) 2 = 4√2 = √(2√5)",
+          "alt": "2021 HL Paper 2 Q3(a). |DB| = ½(4√3) = 2√3. |CD| = √(4² + 2²) = √20 or 2√5. Radius = |CB| = √((2√5)² + (2√3)²) = 4√2",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -2358,7 +2358,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2021-HL-paper-p039-i0",
           "src": "/exam-figures/maths/markbank/maths-2021-HL-paper-p039-i0.png",
           "srcHash": "9b0f53b97cdbb4da7d3ebcbd2c7e1f1f",
-          "alt": "The marking scheme's printed worked solution for 2021 HL Paper 2 Q3(b)(ii), typeset as the State Examinations Commission set it. It reads: (b) (ii) Accept any point on the line y = (4x + 11)/3 for which x > 4. Slope of the two centres: (13−1)/(7 + 2) = 4/3 For example: (7 + 1, 13 + 4/3) = (8, 14 1/3) OR (−2, 1) →(7, 13) given by x: +9, y: +12 So (7, 13) →(7 + 9, 13 + 12) = (16, 25) OR Any circle that touches c at that point must be on l (i.e. line through the two centres). Slope of the two centres: (13−1)/(7 + 2) = 4/3 y − 1 = 4/3 (x + 2) l: 4x−3y + 11 ",
+          "alt": "2021 HL Paper 2 Q3(b)(ii). Accept any point on the line y = (4x+11)/3 for which x > 4. Slope of the two centres: (13−1)/(7+2) = 4/3. For example: (7 + 1, 13 + 4/3) = (8, 14 ⅓). OR (−2, 1) → (7, 13) given by x: +9, y: +12. So (7, 13) → (7 + 9, 13 + 12) = (16, 25). OR Any circle that touches c at that point must be on l (i.e. line through the two centres). Slope of the two centres: (13−1)/(7+2) = 4/3. y − 1 = 4/3 (x + 2). l: 4x − 3y + 11 = 0. now sub x = 10 ⇒ y = 17. One centre = (10, 17).",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -2451,7 +2451,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2021-HL-paper-p040-i1",
           "src": "/exam-figures/maths/markbank/maths-2021-HL-paper-p040-i1.png",
           "srcHash": "6ab9df1326de79e46b24065287f28844",
-          "alt": "The marking scheme's printed worked solution for 2021 HL Paper 2 Q4(a)(ii), typeset as the State Examinations Commission set it. It reads: cos2A = cos²A−sin²A ⇒ cos𝜃 = cos² ^𝜃/2 − sin² ^𝜃/2 using a right-angled triangle cos 𝜃/2 = 2/√5 2/√5 cos𝜃 = (/√5) 2 2 − (/√5) 1 2 = 3/5 OR 2−sin^(2𝜃) cos𝜃= cos^(2𝜃) = (1 − sin² ^𝜃/2) − sin² ^𝜃/2 = 1 − 2sin² ^𝜃/2 = 1 − 2 (/√5) 1 2 = 3/5",
+          "alt": "2021 HL Paper 2 Q4(a)(ii). cos2A = cos²A − sin²A ⇒ cos θ = cos²(θ/2) − sin²(θ/2). using a right-angled triangle cos(θ/2) = 2/√5. cos θ = (2/√5)² − (1/√5)² = 3/5. OR cos θ = cos²(θ/2) − sin²(θ/2) = (1 − sin²(θ/2)) − sin²(θ/2) = 1 − 2sin²(θ/2) = 1 − 2(1/√5)² = 3/5",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -2493,7 +2493,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2021-HL-paper-p041-i0",
           "src": "/exam-figures/maths/markbank/maths-2021-HL-paper-p041-i0.png",
           "srcHash": "693b1dfc9ce39527658a18976d716172",
-          "alt": "The marking scheme's printed worked solution for 2021 HL Paper 2 Q4(b), typeset as the State Examinations Commission set it. It reads: tan(angle) = −√3, so reference angle = 60° 150° ≤B + 150° ≤510° In Quad’s 2 or 4, so angles are 30° or 480° B + 150 = 300 or B + 150 = 480 B = 150° or B = 330° So OR tan(B + 150) = (tan B + tan 150)/(1−tan B tan 150) = tan B− ¹/√3 ¹/√3 = − √3 = √3/¹ = − √3 = 1 + ( ¹/√3) tan B = − √3 So tan B − 1/√3 1/√3 = − √3 − tan B So 2 tan B = − 2/√3 2/√3 , i.e. tan B = − 1/√3 1/√3 Reference angle = 30° In Quad’s 2 or 4, so B = 1",
+          "alt": "2021 HL Paper 2 Q4(b). tan(angle) = −√3, so reference angle = 60°. 150° ≤ B + 150° ≤ 510°. In Quad’s 2 or 4, so angles are 300° or 480°. B + 150 = 300 or B + 150 = 480. So B = 150° or B = 330°. OR tan(B + 150) = (tan B + tan 150)/(1−tan B tan 150) = (tan B − 1/√3)/(1+(1/√3) tan B) = −√3. So tan B − 1/√3 = −√3 − tan B. So 2 tan B = −2/√3, i.e. tan B = −1/√3. Reference angle = 30°. In Quad’s 2 or 4, so B = 150° or B = 330°",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -2621,7 +2621,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2021-HL-paper-p043-i0",
           "src": "/exam-figures/maths/markbank/maths-2021-HL-paper-p043-i0.png",
           "srcHash": "85d11e10b8692d9801d8bf02a1ff87c5",
-          "alt": "The marking scheme's printed worked solution for 2021 HL Paper 2 Q5(b), typeset as the State Examinations Commission set it. It reads: 60 × 1∙75 = 105 km travelled by van until 10: 45. 105 + 60t = 95t So t = 3 hours 10: 45 + 3 hr = 13: 45 OR 95 × (t−1∙75) = 60t ⇒ t = 4 3/4 hours 9: 00 + 4 3/4 hr = 13: 45 OR Let distance travelled = x km x/60 − x/95 = 7/4 x = 285 km ⇒ t = 285/95 = 3 hours 10: 45 + 3 hr = 13: 45 OR 1∙75 × 60/(95−60) = 3 hours. 10: 45 + 3 = 13: 45 OR Dist A (km) Dist B (km) Time 10: 45 1·75 × 60 = 105 105 + 60 11: 45 = 165 12: 45 165 +",
+          "alt": "2021 HL Paper 2 Q5(b). 60 × 1·75 = 105 km travelled by van until 10:45. 105 + 60t = 95t. So t = 3 hours. 10:45 + 3 hr = 13:45. OR 95 × (t − 1·75) = 60t ⇒ t = 4 ¾ hours. 9:00 + 4 ¾ hr = 13:45. OR Let distance travelled = x km. x/60 − x/95 = 7/4. x = 285 km ⇒ t = 285/95 = 3 hours. 10:45 + 3 hr = 13:45. OR (1·75×60)/(95−60) = 3 hours. 10:45 + 3 = 13:45. OR Time, Dist A (km), Dist B (km). 10:45, 1·75 × 60 = 105, 0. 11:45, 105 + 60 = 165, 95. 12:45, 165 + 60 = 225, 95 + 95 = 190. 13:45, 225 + 60 = 285, 190 + 95 = 285. Ans: 13:45",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -2791,7 +2791,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2021-HL-paper-p046-i1",
           "src": "/exam-figures/maths/markbank/maths-2021-HL-paper-p046-i1.png",
           "srcHash": "2c343e0f2122f07c9d0e95b1ef11baee",
-          "alt": "The marking scheme's printed worked solution for 2021 HL Paper 2 Q7(b), typeset as the State Examinations Commission set it.",
+          "alt": "2021 HL Paper 2 Q7(b). 4·8 − 1·2 = 3·6 hours. Let x be the speed at swimming, so: T_run + T_swim = 28/(5·6x) + 4/x = 3·6. (28+4(5·6))/(5·6x) = 3·6. 50·4 = 20·16x. x = 2·5 [km/h]. OR 4·8 − 1·2 = 3·6 hours. T_run = 28/4 × T_swim/5·6, so T_run + T_swim = (28/4 × T_swim/5·6) + T_swim = 9/4 × T_swim = 3·6. So T_swim = 8/5 i.e. Speed_swim = 4 ÷ (8/5) = 2·5 [km/h]",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -2834,7 +2834,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2021-HL-paper-p046-i2",
           "src": "/exam-figures/maths/markbank/maths-2021-HL-paper-p046-i2.png",
           "srcHash": "fadd0c7dd9b03c511159e971a2142a63",
-          "alt": "The marking scheme's printed worked solution for 2021 HL Paper 2 Q7(c), typeset as the State Examinations Commission set it. It reads: 30² = 28² + 4²−2(28)(4) cos C cos C = (28² + 4²−30²)/2(28)(4) cos C = − 100/224 C = 116·51 … = 116·5 [1 D.P.]",
+          "alt": "2021 HL Paper 2 Q7(c). 30² = 28² + 4² − 2(28)(4) cos C. cos C = (28²+4²−30²)/(2(28)(4)). cos C = −100/224. C = 116·51 … = 116·5 [1 D.P.]",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -3059,7 +3059,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2021-HL-paper-p048-i1",
           "src": "/exam-figures/maths/markbank/maths-2021-HL-paper-p048-i1.png",
           "srcHash": "86e37416f7477f1ee6a10fd5681a7e43",
-          "alt": "The marking scheme's printed worked solution for 2021 HL Paper 2 Q8(a)(ii), typeset as the State Examinations Commission set it. It reads: P(165 < x < 210) P (/36 165−176 < z < )/36 210−176 = P(−0∙31 < z < 0∙94) [2 D.P.] = P(z < 0·94) −P(z > −0·31) P(z < 0∙94) = 0∙8264 P(z < −0∙31) = 1 −P(z < 0∙31) = 1 −0·6217 = 0∙3783 So answer = 0∙8264 −0∙3783 = 0∙4481 = 44∙81% of 1st years got the Distinction.",
+          "alt": "2021 HL Paper 2 Q8(a)(ii). P(165 < x < 210). P((165−176)/36 < z < (210−176)/36) = P(−0·31 < z < 0·94) [2 D.P.] = P(z < 0·94) − P(z > −0·31). P(z < 0·94) = 0·8264. P(z < −0·31) = 1 − P(z < 0·31) = 1 − 0·6217 = 0·3783. So answer = 0·8264 − 0·3783 = 0·4481 = 44·81% of 1st years got the Distinction.",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -3102,7 +3102,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2021-HL-paper-p049-i0",
           "src": "/exam-figures/maths/markbank/maths-2021-HL-paper-p049-i0.png",
           "srcHash": "4052ef4fc77d5dbf04ba39b1736f474a",
-          "alt": "The marking scheme's printed worked solution for 2021 HL Paper 2 Q8(b)(i), typeset as the State Examinations Commission set it. It reads: (b) (i) T = (19∙8−21)/5∙2 = −1∙787 … (i) T = (/√60) 5∙2/√60) = −1∙787 …",
+          "alt": "2021 HL Paper 2 Q8(b)(i). T = (19·8−21)/(5·2/√60) = −1·787 …",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -3196,7 +3196,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2021-HL-paper-p050-i0",
           "src": "/exam-figures/maths/markbank/maths-2021-HL-paper-p050-i0.png",
           "srcHash": "ad20225e5e012a0f0644d20a858326f9",
-          "alt": "The marking scheme's printed worked solution for 2021 HL Paper 2 Q8(c)(i), typeset as the State Examinations Commission set it. It reads: Assuming no replacement: 18/23 × 17/22 × 16/21 × 5/20 = 0·11518 … = 0·1152 [4 D.P.] OR Assuming replacement: (/23) 18 3 × 5/23 = 0∙10420 … = 0∙1042 [4 D.P.]",
+          "alt": "2021 HL Paper 2 Q8(c)(i). Assuming no replacement: 18/23 × 17/22 × 16/21 × 5/20 = 0·11518 … = 0·1152 [4 D.P.] OR Assuming replacement: (18/23)³ × 5/23 = 0·10420 … = 0·1042 [4 D.P.]",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -3497,7 +3497,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2021-HL-paper-p053-i0",
           "src": "/exam-figures/maths/markbank/maths-2021-HL-paper-p053-i0.png",
           "srcHash": "fa07ecbe124586d0ae2ea1176b12042f",
-          "alt": "The marking scheme's printed worked solution for 2021 HL Paper 2 Q9(b)(iv), typeset as the State Examinations Commission set it. It reads: (b) (iv) Accept any value of t satisfying t = (1 + 8n)/480 or t = (3 + 8n)/480 , as long as in the correct form. V(t) = 110√2 sin120𝜋t = 110 So sin120𝜋t = 1/√2 1/√2 So 120𝜋t = 𝜋/4 , i.e. t = 1/480 [seconds] or 120𝜋t = 3𝜋/4 = > t = 3/480 [seconds]",
+          "alt": "2021 HL Paper 2 Q9(b)(iv). Accept any value of t satisfying t = (1+8n)/480 or t = (3+8n)/480, as long as in the correct form. V(t) = 110√2 sin120πt = 110. So sin120πt = 1/√2. So 120πt = π/4, i.e. t = 1/480 [seconds] or 120πt = 3π/4 => t = 3/480 [seconds]",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -3586,7 +3586,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2021-HL-paper-p054-i0",
           "src": "/exam-figures/maths/markbank/maths-2021-HL-paper-p054-i0.png",
           "srcHash": "8d3b945fd0a979e6bfd56fdc456e69d8",
-          "alt": "The marking scheme's printed worked solution for 2021 HL Paper 2 Q10(a)(i), typeset as the State Examinations Commission set it. It reads: P(2 from the 1st 9 are O⁻) × P(10th is O⁻) = (⁹ 2) (/100) 8 2 (/100) 92 7 × 8/100 = 0∙01028 … = 0∙0103 [4 D.P.]",
+          "alt": "2021 HL Paper 2 Q10(a)(i). P(2 from the 1st 9 are O⁻) × P(10th is O⁻) = ⁹C₂(8/100)²(92/100)⁷ × 8/100 = 0·01028 … = 0·0103 [4 D.P.]",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -3633,7 +3633,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2021-HL-paper-p054-i1",
           "src": "/exam-figures/maths/markbank/maths-2021-HL-paper-p054-i1.png",
           "srcHash": "e2ac38add1383e948efe3f42447b170e",
-          "alt": "The marking scheme's printed worked solution for 2021 HL Paper 2 Q10(a)(ii), typeset as the State Examinations Commission set it. It reads: 1 −P(none are O⁻) (ii) = 1 − (/100) 92 = 0·34091 … = 0·3409 [4 D.P.] OR P(1 or 2 or 3 or 4 or 5 are O⁻) = (⁵ 1) (/100) 8 (/100) 92 + (⁵ 2) (/100) 8 (/100) 92 +(⁵ 3) (/100) 8 (/100) 92 + (⁵ 4) (/100) 8 (/100) 92 + (/100) 8 = 0·34091 … = 0·3409 [4 D.P.]",
+          "alt": "2021 HL Paper 2 Q10(a)(ii). 1 − P(none are O⁻) = 1 − (92/100)⁵ = 0·34091 … = 0·3409 [4 D.P.] OR P(1 or 2 or 3 or 4 or 5 are O⁻) = ⁵C₁(8/100)¹(92/100)⁴ + ⁵C₂(8/100)²(92/100)³ + ⁵C₃(8/100)³(92/100)² + ⁵C₄(8/100)⁴(92/100)¹ + (8/100)⁵ = 0·34091 … = 0·3409 [4 D.P.]",
           "attribution": "SEC Leaving Certificate Mathematics 2021 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -3802,7 +3802,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2022-HL-paper-p006-i0",
           "src": "/exam-figures/maths/markbank/maths-2022-HL-paper-p006-i0.png",
           "srcHash": "8f7c6ee7247afdd42badb37dc022c74f",
-          "alt": "The marking scheme's printed worked solution for 2022 HL Paper 1 Q1(a), typeset as the State Examinations Commission set it. It reads: Detailed marking notes Note: The model solutions for each question are not intended to be exhaustive – there may be other correct solutions. Any Examiner unsure of the validity of the approach adopted by a particular candidate to a particular question should contact his / her Advising Examiner. Where “work of merit” is referred to in the Marking Notes, example(s) are given to demonstrate the standard of work that is ",
+          "alt": "2022 HL Paper 1 Q1(a). b² − 4ac = 0. m² − 4(3)(3) = 0. m² = 36. m = ±6. OR (3x − 3)(x − 1) = 0 so m = 6. Or (3x + 3)(x + 1) = 0 so m = −6. OR Differentiates: 6x − m = 0. So x = m/6. 3(m²/36) − m²/6 + 3 = 0. m² = 36. m = ±6. OR x² − (m/3)x + 1 = 0. Equal roots, α and α: 2α = m/3 so α = m/6. α² = 1 so m²/36 = 1. So m = ±6",
           "attribution": "SEC Leaving Certificate Mathematics 2022 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -3886,7 +3886,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2022-HL-paper-p008-i0",
           "src": "/exam-figures/maths/markbank/maths-2022-HL-paper-p008-i0.png",
           "srcHash": "c57bf206c2e867d1938131cfba29619d",
-          "alt": "The marking scheme's printed worked solution for 2022 HL Paper 1 Q1(c)(i), typeset as the State Examinations Commission set it. It reads: 3(−1)² + 2(−1) + 5 = 3 −2 + 5 = 6 ≠ 0 (x + 1)(ax + b) + c = ax² + (a + b)x + b + c = 3x² + 2x + 5 So a = 3, 3 + b = 2, so b = −1 −1 + c = 5, so c = 6. OR x + 1 (3x − 1)/(√3x² + 2x + 5) (3x² + 3x)/(−x + ) 5 (−x − 1)/6 Remainder = 6 OR 3x −1 (x 3x² −x)/(1 3x −1) So remainder = 5 −(−1) = 6",
+          "alt": "2022 HL Paper 1 Q1(c)(i), (ii). (i) 3(−1)² + 2(−1) + 5 = 3 − 2 + 5 = 6 ≠ 0. (ii) (x + 1)(ax + b) + c = ax² + (a + b)x + b + c = 3x² + 2x + 5. So a = 3, 3 + b = 2, so b = −1. −1 + c = 5, so c = 6. OR Long division of 3x² + 2x + 5 by x + 1. Quotient 3x − 1. Rows 3x² + 3x, −x + 5, −x − 1, 6. Remainder = 6 OR Table columns 3x, −1. Row x: 3x², −x. Row 1: 3x, −1. So remainder = 5 − (−1) = 6",
           "attribution": "SEC Leaving Certificate Mathematics 2022 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -3971,7 +3971,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2022-HL-paper-p009-i1",
           "src": "/exam-figures/maths/markbank/maths-2022-HL-paper-p009-i1.png",
           "srcHash": "696891f191adb645a48a257f17695497",
-          "alt": "The marking scheme's printed worked solution for 2022 HL Paper 1 Q2(b)(i), typeset as the State Examinations Commission set it.",
+          "alt": "2022 HL Paper 1 Q2(b)(i). ∫₀²(ax² + bx + c) dx = 538. [ax³/3 + bx²/2 + cx] from x = 0 to x = 2 = 538. a(2³)/3 + b(2²)/2 + c(2) = 538. 4a + 3b + 3c = 807",
           "attribution": "SEC Leaving Certificate Mathematics 2022 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -4014,7 +4014,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2022-HL-paper-p010-i0",
           "src": "/exam-figures/maths/markbank/maths-2022-HL-paper-p010-i0.png",
           "srcHash": "1b696882cf94d82b2080cf15f40344f3",
-          "alt": "The marking scheme's printed worked solution for 2022 HL Paper 1 Q2(b)(ii), typeset as the State Examinations Commission set it. It reads: (2) − (1): 24a + 6b = 72 ...(4) (3) − (2): 48a + 6b = −216 ...(5) (5) − (4): 24a = −288 So a = −12 (4): 24(−12) + 6b = 72 6b = 360 so b = 60 (1): 4(−12) + 3(60) + 3c = 807 3c = 675 so c = 225 OR Eq1: a = (807 − 3b − 3c)/4 Eq2: 7(807 −3b−3c) + 9b + 3c = 879 c = (795 − 2b)/3 Eq3: 19(807 −3b−(795 −2b)) + 15b + 795 −2b = 663 −6b = −360 b = 60 Back substitution: c = (795 − 2(60))/3 c = 225 a = (807 − 3(60) − 3(225))/4 a =",
+          "alt": "2022 HL Paper 1 Q2(b)(ii). (2) − (1): 24a + 6b = 72 …(4). (3) − (2): 48a + 6b = −216 …(5). (5) − (4): 24a = −288. So a = −12. (4): 24(−12) + 6b = 72. 6b = 360 so b = 60. (1): 4(−12) + 3(60) + 3c = 807. 3c = 675 so c = 225. OR Eq1: a = (807 − 3b − 3c)/4. Eq2: 7(807 − 3b − 3c) + 9b + 3c = 879. c = (795 − 2b)/3. Eq3: 19(807 − 3b − (795 − 2b)) + 15b + 795 − 2b = 663. −6b = −360. b = 60. Back substitution: c = (795 − 2(60))/3. c = 225. a = (807 − 3(60) − 3(225))/4. a = −12",
           "attribution": "SEC Leaving Certificate Mathematics 2022 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -4144,7 +4144,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2022-HL-paper-p011-i2",
           "src": "/exam-figures/maths/markbank/maths-2022-HL-paper-p011-i2.png",
           "srcHash": "bbea60a03a32d66b163fabf50500f895",
-          "alt": "The marking scheme's printed worked solution for 2022 HL Paper 1 Q3(a)(iii), typeset as the State Examinations Commission set it. It reads: (iii) Radius = √80 ÷ 2 = √20 2 = 20𝜋 square units Area = 𝜋(√20) OR Centre = (6 + 2i−2 + 6i)/2 = 2 + 4i Radius = 2/(√(6 − 2)² + (2 − 4)²) = √20 2 = 20𝜋 square units Area = 𝜋(√20) (Accept without units)",
+          "alt": "2022 HL Paper 1 Q3(a)(iii). Radius = √80 ÷ 2 = √20. Area = π(√20)² = 20π square units. OR Centre = (6+2i−2+6i)/2 = 2 + 4i. Radius = √((6 − 2)² + (2 − 4)²) = √20. Area = π(√20)² = 20π square units. (Accept without units)",
           "attribution": "SEC Leaving Certificate Mathematics 2022 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -4199,7 +4199,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2022-HL-paper-p012-i0",
           "src": "/exam-figures/maths/markbank/maths-2022-HL-paper-p012-i0.png",
           "srcHash": "5c9d1e49e46a4d5107880d55dec25cb3",
-          "alt": "The marking scheme's printed worked solution for 2022 HL Paper 1 Q3(b), typeset as the State Examinations Commission set it. It reads: (b) tan A = 1/√3 1/√3 , so A = 30°, so 𝜃 = 330° √3/2 r = √1² + (√3) 9 = 2⁹(cos 9(330) + isin 9(330)) (√3 −i) = 512(cos 2970 + isin 2970) = 0 + 512i a = 0, b = 512",
+          "alt": "2022 HL Paper 1 Q3(b). tan A = 1/√3, so A = 30°, so θ = 330°. r = √(1² + (√3)²) = 2. (√3 − i)⁹ = 2⁹(cos 9(330) + i sin 9(330)) = 512(cos 2970 + i sin 2970) = 0 + 512i. a = 0, b = 512",
           "attribution": "SEC Leaving Certificate Mathematics 2022 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -4412,7 +4412,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2022-HL-paper-p015-i1",
           "src": "/exam-figures/maths/markbank/maths-2022-HL-paper-p015-i1.png",
           "srcHash": "c66f493f3c282997ce8ce9cbcf00270e",
-          "alt": "The marking scheme's printed worked solution for 2022 HL Paper 1 Q5(b)(i), typeset as the State Examinations Commission set it. It reads: (b) (i) x + 1 (2x² − 23x + 63)/(√2x³ − 21x² + 40x + 63) (2x³ + 2x²)/(−23x²) + 40x + 63 (−23x² − 23x)/(63x + ) 63 (63x + 63)/0 (x + 1)(2x²−23x + 63) = 0 (x + 1)(2x−9)(x−7) = 0 x = −1, 4∙5, or 7 OR 2x² −23x 2x³ −23x² 63x 2x² −23x (x + 1)(2x²−23x + 63) = 0 (x + 1)(2x−9)(x−7) = 0 x = −1, 4∙5, or 7",
+          "alt": "2022 HL Paper 1 Q5(b)(i). (2x³ − 21x² + 40x + 63) ÷ (x + 1) = 2x² − 23x + 63. 2x³ + 2x². −23x² + 40x + 63. −23x² − 23x. 63x + 63. 63x + 63. 0. (x + 1)(2x² − 23x + 63) = 0. (x + 1)(2x − 9)(x − 7) = 0. x = −1, 4·5, or 7. OR Table: 2x², −23x, 63. x: 2x³, −23x², 63x. 1: 2x², −23x, 63. (x + 1)(2x² − 23x + 63) = 0. (x + 1)(2x − 9)(x − 7) = 0. x = −1, 4·5, or 7",
           "attribution": "SEC Leaving Certificate Mathematics 2022 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -4455,7 +4455,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2022-HL-paper-p016-i0",
           "src": "/exam-figures/maths/markbank/maths-2022-HL-paper-p016-i0.png",
           "srcHash": "02d73216d26da8823627918326476767",
-          "alt": "The marking scheme's printed worked solution for 2022 HL Paper 1 Q5(b)(ii), typeset as the State Examinations Commission set it. It reads: (b) (ii) f′(x) = 6x² (− 42x + )/(42±√42²−4(6)(40)) 40 < 42±√804 0 Roots: (42±√42²−4(6)(40))/2(6) = 42±√804/12 = 1∙137 … or = 5∙862 … So: 1∙14 < x < 5∙86 [2 D.P.]",
+          "alt": "2022 HL Paper 1 Q5(b)(ii). f′(x) = 6x² − 42x + 40 < 0. Roots: (42±√(42²−4(6)(40)))/(2(6)) = (42±√804)/12 = 1·137 … or = 5·862 … So: 1·14 < x < 5·86 [2 D.P.]",
           "attribution": "SEC Leaving Certificate Mathematics 2022 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -4551,7 +4551,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2022-HL-paper-p018-i0",
           "src": "/exam-figures/maths/markbank/maths-2022-HL-paper-p018-i0.png",
           "srcHash": "7e360b636f12df3e587bc9e6891ff90c",
-          "alt": "The marking scheme's printed worked solution for 2022 HL Paper 1 Q6(b), typeset as the State Examinations Commission set it. It reads: A = l × w = 4x × x = 4x² When A = 225, 4x² = 225, so x² = 225/4 , i.e. x = 15/2 dA/dx = 8x = 8 ( )/2 15 = 60 cm²/cm Accept without unit OR l = 4x so x = l/4 A = l × l/4 = 1/4 l² dl/dx = 4 and dA/dl = 1/2 l dA/dx = dA/dl × dl/dx dA/dx = 1/2 l × 4 When A = 225, 1/4 l² = 225, so l = 30 dA/dx = 1/2 (30)(4) = 60 cm²/cm Accept without unit",
+          "alt": "2022 HL Paper 1 Q6(b). A = l × w = 4x × x = 4x². When A = 225, 4x² = 225, so x² = 225/4, i.e. x = 15/2. dA/dx = 8x = 8(15/2) = 60 cm²/cm. Accept without unit. OR l = 4x so x = l/4. A = l × l/4 = ¼l². dl/dx = 4 and dA/dl = ½l. dA/dx = dA/dl × dl/dx. dA/dx = ½l × 4. When A = 225, ¼l² = 225, so l = 30. dA/dx = ½(30)(4) = 60 cm²/cm. Accept without unit",
           "attribution": "SEC Leaving Certificate Mathematics 2022 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -4636,7 +4636,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2022-HL-paper-p020-i0",
           "src": "/exam-figures/maths/markbank/maths-2022-HL-paper-p020-i0.png",
           "srcHash": "323f06d0654983d9837030a19b8d3e11",
-          "alt": "The marking scheme's printed worked solution for 2022 HL Paper 1 Q7(a), typeset as the State Examinations Commission set it. It reads: (a) h(4) = 2(4³) −28∙5(4²) + 105(4) + 70 = 162 BPM (b) h′(x) = 3(2x²) −2(28 ∙5x) + 105 = 6x²−57x + 105",
+          "alt": "2022 HL Paper 1 Q7(a), (b). (a) h(4) = 2(4³) − 28·5(4²) + 105(4) + 70 = 162 BPM. (b) h′(x) = 3(2x²) − 2(28·5x) + 105 = 6x² − 57x + 105",
           "attribution": "SEC Leaving Certificate Mathematics 2022 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -4808,7 +4808,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2022-HL-paper-p022-i0",
           "src": "/exam-figures/maths/markbank/maths-2022-HL-paper-p022-i0.png",
           "srcHash": "14cdb1bd11eb5becaa0d0f73b3a4064c",
-          "alt": "The marking scheme's printed worked solution for 2022 HL Paper 1 Q7(f), typeset as the State Examinations Commission set it. It reads: b′(x) = h′(x) k′(x) = 0∙9 h′(x)",
+          "alt": "2022 HL Paper 1 Q7(f)(i), (ii). b′(x) = h′(x). k′(x) = 0·9 h′(x)",
           "attribution": "SEC Leaving Certificate Mathematics 2022 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -4895,7 +4895,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2022-HL-paper-p023-i0",
           "src": "/exam-figures/maths/markbank/maths-2022-HL-paper-p023-i0.png",
           "srcHash": "d22edaf81913aa388af4a216d4293b49",
-          "alt": "The marking scheme's printed worked solution for 2022 HL Paper 1 Q8(a), typeset as the State Examinations Commission set it. It reads: (a), 12 42 102 132 102 42 12 42 102 Appropriate graph through the 9 points",
+          "alt": "2022 HL Paper 1 Q8(a), (b). (a) 12, 42, 102, 132, 102, 42, 12, 42, 102. (b) Appropriate graph through the 9 points",
           "attribution": "SEC Leaving Certificate Mathematics 2022 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -5036,7 +5036,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2022-HL-paper-p024-i1",
           "src": "/exam-figures/maths/markbank/maths-2022-HL-paper-p024-i1.png",
           "srcHash": "094a904356e2a66c103355fa32d0afd9",
-          "alt": "The marking scheme's printed worked solution for 2022 HL Paper 1 Q8(e), typeset as the State Examinations Commission set it. It reads: 60 cos (/3 𝜋 t) = 72 − 110 = −38 cos (/3 𝜋 t) = − 38/60 Ref angle = cos^(−1)( 60) = 0∙8849 … radians 1st time: Quadrant 2 2nd time: Quadrant 3 𝜋/3 t₂ = 𝜋 + 0∙8849 … radians t = (3(𝜋+0∙8849… ))/𝜋 = 3∙845 … = 3∙85 mins [2 DP] OR cos (/3 𝜋 t) = − 38/60 𝜋/3 t₁ = cos^−¹ (− 38/60) t₁ = 2.15494 … t = 6 −2.15494 t = 3.85 mins",
+          "alt": "2022 HL Paper 1 Q8(e). 60 cos((π/3)t) = 72 − 110 = −38. cos((π/3)t) = −38/60. Ref angle = cos⁻¹(38/60) = 0·8849 … radians. 1st time: Quadrant 2. 2nd time: Quadrant 3. (π/3)t₂ = π + 0·8849 … radians. t = 3(π+0·8849…)/π = 3·845 … = 3·85 mins [2 DP]. OR cos((π/3)t) = −38/60. (π/3)t₁ = cos⁻¹(−38/60). t₁ = 2.15494 … t = 6 − 2.15494. t = 3.85 mins",
           "attribution": "SEC Leaving Certificate Mathematics 2022 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -5079,7 +5079,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2022-HL-paper-p025-i0",
           "src": "/exam-figures/maths/markbank/maths-2022-HL-paper-p025-i0.png",
           "srcHash": "437b92bf8f45dbc1c491d410b47eed69",
-          "alt": "The marking scheme's printed worked solution for 2022 HL Paper 1 Q8(f), typeset as the State Examinations Commission set it.",
+          "alt": "2022 HL Paper 1 Q8(f). ⅛ ∫₀⁸ (72 − 60 cos((π/3)t)) dt = ⅛ (72t − (3×60 sin((π/3)t))/π) from t = 0 to t = 8 = ⅛ (72(8) − (180 sin(8π/3))/π − (−(180 sin 0)/π)) = 72 − 6·20 … = 65·8 m [1 DP]",
           "attribution": "SEC Leaving Certificate Mathematics 2022 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -5165,7 +5165,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2022-HL-paper-p026-i1",
           "src": "/exam-figures/maths/markbank/maths-2022-HL-paper-p026-i1.png",
           "srcHash": "78103f475df96c61891e3c691a83c9c0",
-          "alt": "The marking scheme's printed worked solution for 2022 HL Paper 1 Q9(b), typeset as the State Examinations Commission set it. It reads: 15(0 ∙6^t) = 1 0 ∙ 6^t = 1/15 ln 0 ∙ 6^t = t ln 0 ∙ 6 = ln 1/15 t = ln ¹/15 = 5∙30 … = 5∙3 t = 15/(ln 0∙6) = 5∙30 … = 5∙3 [days] OR t = log₀_.₆ 1/15 = 5.30 … = 5.3 [days] [1 DP]",
+          "alt": "2022 HL Paper 1 Q9(b). 15(0·6^t) = 1. 0·6^t = 1/15. ln 0·6^t = t ln 0·6 = ln(1/15). t = ln(1/15)/ln 0·6 = 5·30 … = 5·3 [days]. OR t = log₀.₆(1/15) = 5.30 … = 5.3 [days] [1 DP]",
           "attribution": "SEC Leaving Certificate Mathematics 2022 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -5510,7 +5510,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2022-HL-paper-p028-i2",
           "src": "/exam-figures/maths/markbank/maths-2022-HL-paper-p028-i2.png",
           "srcHash": "27e8def0815c648fd17c0dbf24348de8",
-          "alt": "The marking scheme's printed worked solution for 2022 HL Paper 1 Q10(c)(i), typeset as the State Examinations Commission set it. It reads: (c) (i) P′(t) = (−0∙12)/(t + 1) P′(1) = (−0∙12)/(1 + 1) = −0∙06 (ii) The proportion decreases [as t goes up]",
+          "alt": "2022 HL Paper 1 Q10(c)(i), (ii). (i) P′(t) = −0·12/(t + 1). P′(1) = −0·12/(1 + 1) = −0·06. (ii) The proportion decreases [as t goes up]",
           "attribution": "SEC Leaving Certificate Mathematics 2022 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -5553,7 +5553,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2022-HL-paper-p029-i0",
           "src": "/exam-figures/maths/markbank/maths-2022-HL-paper-p029-i0.png",
           "srcHash": "5cc632e48390509825795eeedf2ee68e",
-          "alt": "The marking scheme's printed worked solution for 2022 HL Paper 1 Q10(d), typeset as the State Examinations Commission set it. It reads: [P′′(t) = 0 at all points of inflection] P′′(t) = −0∙12(−(t + 1)^(−2)) = 0∙12/((t + 1)2) = 0 ⇒ 0 ∙ 12 = 0, contradiction. [So, no points of inflection] OR P′′(t) = 0.12/((t + 1)2) ≠ 0 [as 0∙12 ≠ 0] [So, no points of inflection]",
+          "alt": "2022 HL Paper 1 Q10(d). [P′′(t) = 0 at all points of inflection] P′′(t) = −0·12(−(t + 1)⁻²) = 0·12/(t+1)² = 0 ⇒ 0·12 = 0, contradiction. [So, no points of inflection] OR P′′(t) = 0.12/(t+1)² ≠ 0 [as 0·12 ≠ 0] [So, no points of inflection]",
           "attribution": "SEC Leaving Certificate Mathematics 2022 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -5639,7 +5639,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2022-HL-paper-p029-i2",
           "src": "/exam-figures/maths/markbank/maths-2022-HL-paper-p029-i2.png",
           "srcHash": "fdba12569a1bd8026c44d1a5000965e4",
-          "alt": "The marking scheme's printed worked solution for 2022 HL Paper 1 Q10(e)(ii), typeset as the State Examinations Commission set it. It reads: (e) (ii) c = (log₁₀ 80−log₁₀ 47)/(log₁₀(24 + 1)) = 0∙1652 … = 0∙165 [3 DP] OR 80 = 47(24 + 1)^c (24 + 1)^c = 80/47 ln 25^c = ln 80/47 c = ln⁸⁰/47 = 0∙1652 … = 0∙165 c = 47/(ln 25) = 0∙1652 … = 0∙165 [3 DP] OR 80 = 47(24 + 1)^c (24 + 1)^c = 80/47 c = log₂₅ 80/47 = 0∙1652 … = 0∙165 [3 DP]",
+          "alt": "2022 HL Paper 1 Q10(e)(ii). c = (log₁₀ 80−log₁₀ 47)/log₁₀(24+1) = 0·1652 … = 0·165 [3 DP]. OR 80 = 47(24 + 1)^c. (24 + 1)^c = 80/47. ln 25^c = ln(80/47). c = ln(80/47)/ln 25 = 0·1652 … = 0·165 [3 DP]. OR 80 = 47(24 + 1)^c. (24 + 1)^c = 80/47. c = log₂₅(80/47) = 0·1652 … = 0·165 [3 DP]",
           "attribution": "SEC Leaving Certificate Mathematics 2022 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -5682,7 +5682,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2022-HL-paper-p034-i0",
           "src": "/exam-figures/maths/markbank/maths-2022-HL-paper-p034-i0.png",
           "srcHash": "f4d270bdc49f5ac43173e85c197cc42d",
-          "alt": "The marking scheme's printed worked solution for 2022 HL Paper 2 Q1(a)(i), typeset as the State Examinations Commission set it. It reads: Detailed marking notes Note: The model solutions for each question are not intended to be exhaustive – there may be other correct solutions. Any Examiner unsure of the validity of the approach adopted by a particular candidate to a particular question should contact his / her Advising Examiner. Where steps are listed in the Marking Notes, unless otherwise specified, it is to be taken that they can be independently co",
+          "alt": "2022 HL Paper 2 Q1(a)(i). Age (years), ≤ 23, ≥ 24, Total. Under. 12 785, 2922, 15 707. Post. 1353, 5654, 7007. Total 14 138, 8576, 22 714",
           "attribution": "SEC Leaving Certificate Mathematics 2022 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -5725,7 +5725,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2022-HL-paper-p035-i0",
           "src": "/exam-figures/maths/markbank/maths-2022-HL-paper-p035-i0.png",
           "srcHash": "7c41ce8d4df3176a528d9f662070ffd1",
-          "alt": "The marking scheme's printed worked solution for 2022 HL Paper 2 Q1(a)(ii), typeset as the State Examinations Commission set it. It reads: Conclusion: They are not independent Justification: Based on independent iff P(O). P(U) = P(O∩U): P(O) = 8576/22714 or 4288/11357 or 0∙377.. P(U) = 15707/22714 = 0∙6915.. P(O) × P(U) = 0∙261 … P(O ∩ U) = 2922/22714 = 0∙1286 ≠ P(O). P(U) OR Based on independent iff P(O) = P(O|U): P(O) = 8576/22714 or 4288/11357 or 0∙377.. P(O|U) = 2922/15707 = 0 ∙ 186.. OR Based on independent iff P(U) = P(U|O): P(U) = 15707/22714 = 0",
+          "alt": "2022 HL Paper 2 Q1(a)(ii). Conclusion: They are not independent. Justification: Based on independent iff P(O).P(U) = P(O ∩ U): P(O) = 8576/22714 or 4288/11357 or 0·377.. P(U) = 15707/22714 = 0·6915.. P(O) × P(U) = 0·261 … P(O ∩ U) = 2922/22714 = 0·1286 ≠ P(O).P(U). OR Based on independent iff P(O) = P(O|U): P(O) = 8576/22714 or 4288/11357 or 0·377.. P(O|U) = 2922/15707 = 0·186.. OR Based on independent iff P(U) = P(U|O): P(U) = 15707/22714 = 0·691. P(U|O) = 2922/8576 = 0·3407. OR Relatively few of the undergraduates are 24 or older, compared to the university overall. OR Over half the students in the university are undergraduates, but only about one third of students aged 24 or older are undergrads",
           "attribution": "SEC Leaving Certificate Mathematics 2022 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -5767,7 +5767,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2022-HL-paper-p035-i1",
           "src": "/exam-figures/maths/markbank/maths-2022-HL-paper-p035-i1.png",
           "srcHash": "e9af51765a4f4c2e91788dd02ed6512f",
-          "alt": "The marking scheme's printed worked solution for 2022 HL Paper 2 Q1(b), typeset as the State Examinations Commission set it. It reads: (b) 1/7 × 1/7 or 7/7 × 1/7 × 1/7 = 1/49 or 7 × (/7 1 × 1/7 ×",
+          "alt": "2022 HL Paper 2 Q1(b). 1/7 × 1/7 or 7/7 × 1/7 × 1/7 = 1/49 or 7 × (1/7 × 1/7 × 1/7) = 1/49",
           "attribution": "SEC Leaving Certificate Mathematics 2022 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -5809,7 +5809,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2022-HL-paper-p036-i0",
           "src": "/exam-figures/maths/markbank/maths-2022-HL-paper-p036-i0.png",
           "srcHash": "147874efe3e46a0e17cd3a303628be0b",
-          "alt": "The marking scheme's printed worked solution for 2022 HL Paper 2 Q1(c), typeset as the State Examinations Commission set it.",
+          "alt": "2022 HL Paper 2 Q1(c). g/(b+g) = 3/5 ⇒ 3b − 2g = 0 or b = (2/3)g. (g+4)/(b+g+8) = 4/7 ⇒ −4b + 3g = 4. 9b − 6g = 0. −8b + 6g = 8. b = 8. 3b = 2g ⇒ 2g = 24 ⇒ g = 12. OR x students in class: g/x = 3/5 so g = (3/5)x. x + 8 in class: (g+4)/(x+8) = 4/7 so 7g + 28 = 4x + 32. Sub 1st into 2nd: 7((3/5)x) + 28 = 4x + 32. Solve: x = 20, so g = 12 and b = 8. OR Trial and Improvement: 2 boys and 3 girls becomes 6 boys and 7 girls, so P = 7/13 (not correct). 4,6 becomes 8, 10, so P = 10/18 (not correct). 8,12 becomes 12, 16, so P = 16/28 = 4/7. So b = 8, g = 12",
           "attribution": "SEC Leaving Certificate Mathematics 2022 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -5859,7 +5859,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2022-HL-paper-p037-i0",
           "src": "/exam-figures/maths/markbank/maths-2022-HL-paper-p037-i0.png",
           "srcHash": "adf6f1b3a1a8eb3264749f79eb6df5b8",
-          "alt": "The marking scheme's printed worked solution for 2022 HL Paper 2 Q2(a), typeset as the State Examinations Commission set it. It reads: (a) C = (/(4 + 1) 1(8) + 4(−1) , )/(4 + 1) 1(−4) + 4(3) C = (/5 4 , 8/5) OR x: 9 steps back [8 to −1] So x_C = 8 − 4/5 (9) = 4/5 y: 7 steps up [−4 to 3] So y_C = −4 + 4/5 (7) = 8/5 C = (/5 4 , 8/5)",
+          "alt": "2022 HL Paper 2 Q2(a). C = ((1(8)+4(−1))/(4+1), (1(−4)+4(3))/(4+1)). C = (4/5, 8/5). OR x: 9 steps back [8 to −1]. So x_C = 8 − 4/5 (9) = 4/5. y: 7 steps up [−4 to 3]. So y_C = −4 + 4/5 (7) = 8/5. C = (4/5, 8/5)",
           "attribution": "SEC Leaving Certificate Mathematics 2022 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -5943,7 +5943,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2022-HL-paper-p038-i0",
           "src": "/exam-figures/maths/markbank/maths-2022-HL-paper-p038-i0.png",
           "srcHash": "4d69f5319640e619753b52bb565525b0",
-          "alt": "The marking scheme's printed worked solution for 2022 HL Paper 2 Q2(c), typeset as the State Examinations Commission set it. It reads: (c) tan 30° = (−2−m₂)/(1 + (−2)m₂) So 1/√3 1/√3 = (−2−m₂)/(1−2m₂) 1 −2m₂ = −2√3 −√3m₂ m₂ = (1 + 2√3)/(2−√3) m₂ = (1 + 2√3)/(2−√3) × (2 + √3)/(2 + √3) (2 + √3)/(2 + √3) m₂ = 8 + 5√3 OR 1/√3 1/√3 = (−(−2−m₂))/(1 + (−2)m₂) 1 −2m₂ = 2√3 + √3m₂ 1−2√3 m₂ = 2 + √3 m₂ = (1−2√3)/(2 + √3) × (2−√3)/(2−√3) (2−√3)/(2−√3) m₂ = 8 −5√3",
+          "alt": "2022 HL Paper 2 Q2(c). tan 30° = (−2−m₂)/(1+(−2)m₂). So 1/√3 = (−2−m₂)/(1−2m₂). 1 − 2m₂ = −2√3 − √3m₂. m₂ = (1+2√3)/(2−√3). m₂ = (1+2√3)/(2−√3) × (2+√3)/(2+√3). m₂ = 8 + 5√3. OR 1/√3 = −(−2−m₂)/(1+(−2)m₂). 1 − 2m₂ = 2√3 + √3m₂. m₂ = (1−2√3)/(2+√3). m₂ = (1−2√3)/(2+√3) × (2−√3)/(2−√3). m₂ = 8 − 5√3",
           "attribution": "SEC Leaving Certificate Mathematics 2022 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -5985,7 +5985,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2022-HL-paper-p039-i0",
           "src": "/exam-figures/maths/markbank/maths-2022-HL-paper-p039-i0.png",
           "srcHash": "9a0d267399c1057bb11ab6dfc4352373",
-          "alt": "The marking scheme's printed worked solution for 2022 HL Paper 2 Q3(a), typeset as the State Examinations Commission set it. It reads: Centre = (1, −4) Radius = √(−1)² + (4)²−k = 5√3 17 −k = 75 k = −58 OR x²−2x + 1 + y² + 8y + 16 + k−17 = 0 r² = 17 −k = (5√3) 2 = −58 k = 17 −(5√3)",
+          "alt": "2022 HL Paper 2 Q3(a). Centre = (1, −4). Radius = √((−1)² + (4)² − k) = 5√3. 17 − k = 75. k = −58. OR x² − 2x + 1 + y² + 8y + 16 + k − 17 = 0. r² = 17 − k = (5√3)². k = 17 − (5√3)² = −58",
           "attribution": "SEC Leaving Certificate Mathematics 2022 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -6069,7 +6069,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2022-HL-paper-p040-i0",
           "src": "/exam-figures/maths/markbank/maths-2022-HL-paper-p040-i0.png",
           "srcHash": "fab15372a515fdc1ec6286521313f6f0",
-          "alt": "The marking scheme's printed worked solution for 2022 HL Paper 2 Q3(c), typeset as the State Examinations Commission set it. It reads: Centre = (r, −r) 2 = r² (1 −r)² + (−8 −(−r)) 1 −2r + r² + 64 −16r + r² = r² r²−18r + 65 = 0 (r−13)(r−5) = 0 r = 13 or r = 5 Answers: (x−13)² + (y + 13)² = 169 (x−5)² + (y + 5)² = 25 OR x² + y² + 2gx + 2fy + c = 0 1² + (−8)² + 2g(1) + 2f(−8) + c = 0 2g−16f + c = −65 f = −g and |g| = r = √g² + f²−c g² = g² + g²−c ⇒g² = c 2g−16(−g) + g² = −65 g² + 18g + 65 = 0 (g + 13)(g + 5) = 0 g = −13 or g = −5 f = 13 or f = 5 r = 13",
+          "alt": "2022 HL Paper 2 Q3(c). Centre = (r, −r). (1 − r)² + (−8 − (−r))² = r². 1 − 2r + r² + 64 − 16r + r² = r². r² − 18r + 65 = 0. (r − 13)(r − 5) = 0. r = 13 or r = 5. Answers: (x − 13)² + (y + 13)² = 169. (x − 5)² + (y + 5)² = 25. OR x² + y² + 2gx + 2fy + c = 0. 1² + (−8)² + 2g(1) + 2f(−8) + c = 0. 2g − 16f + c = −65. f = −g and |g| = r = √(g² + f² − c). g² = g² + g² − c ⇒ g² = c. 2g − 16(−g) + g² = −65. g² + 18g + 65 = 0. (g + 13)(g + 5) = 0. g = −13 or g = −5. f = 13 or f = 5. r = 13 and 5. Answers: x² + y² − 26x + 26y + 169 = 0. x² + y² − 10x + 10y + 25 = 0",
           "attribution": "SEC Leaving Certificate Mathematics 2022 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -6111,7 +6111,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2022-HL-paper-p041-i0",
           "src": "/exam-figures/maths/markbank/maths-2022-HL-paper-p041-i0.png",
           "srcHash": "83d1dab0c2144a09c7e7a940b3f4f328",
-          "alt": "The marking scheme's printed worked solution for 2022 HL Paper 2 Q4(a)(i), typeset as the State Examinations Commission set it.",
+          "alt": "2022 HL Paper 2 Q4(a)(i). tan(A + (−B)) = (tan A+tan(−B))/(1−tan A tan(−B)) = (tan A−tan B)/(1+tan A tan B). OR (tan A−tan B)/(1+tan A tan B) = (sin A/cos A − sin B/cos B)/(1 + (sin A/cos A) × (sin B/cos B)) = (sin A cos B−cos A sin B)/(cos A cos B+sin A sin B) = sin(A−B)/cos(A−B) = tan(A − B). OR tan(A − B) = sin(A−B)/cos(A−B) = (sin A cos B−cos A sin B)/(cos A cos B+sin A sin B) = ((sin A cos B)/(cos A cos B) − (cos A sin B)/(cos A cos B))/((cos A cos B)/(cos A cos B) + (sin A sin B)/(cos A cos B)) = (sin A/cos A − sin B/cos B)/(1/1 + (sin A sin B)/(cos A cos B)) = (tan A−tan B)/(1+tan A tan B)",
           "attribution": "SEC Leaving Certificate Mathematics 2022 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -6153,7 +6153,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2022-HL-paper-p043-i0",
           "src": "/exam-figures/maths/markbank/maths-2022-HL-paper-p043-i0.png",
           "srcHash": "b8839d0f832c0d862f40ede5c3cfed64",
-          "alt": "The marking scheme's printed worked solution for 2022 HL Paper 2 Q4(b), typeset as the State Examinations Commission set it. It reads: Sine Rule: 180−45 = 67∙5° sin x 67∙5 = (10√2−√2)/(sin 45) sin 67∙5 sin/(10√2−√2) sin/(10√2−√2) sin 45 67∙5 x = (10√2−√2 sin 67∙5)/(sin 45) = 10 OR Cosine Rule: (10√2 −√2) = x² + x²−2(x)(x) cos 45° (2 −√2)x² = 100(2 −√2) x = 10 [as x > 0] OR Drop a perpendicular/(5√2−√2) from C: cos 67∙5 = (5√2−√2)/x x = (5√2−√2)/(cos 67∙5) = 10",
+          "alt": "2022 HL Paper 2 Q4(b). Sine Rule: (180−45)/2 = 67·5°. x/sin 67·5 = 10√(2−√2)/sin 45. x = (10√(2−√2) sin 67·5)/sin 45 = 10. OR Cosine Rule: (10√(2 − √2))² = x² + x² − 2(x)(x) cos 45°. (2 − √2)x² = 100(2 − √2). x = 10 [as x > 0]. OR Drop a perpendicular from C: cos 67·5 = 5√(2−√2)/x. x = 5√(2−√2)/cos 67·5 = 10",
           "attribution": "SEC Leaving Certificate Mathematics 2022 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -6202,7 +6202,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2022-HL-paper-p044-i0",
           "src": "/exam-figures/maths/markbank/maths-2022-HL-paper-p044-i0.png",
           "srcHash": "557d2b5d3fa68cb10fdd846a367b3c49",
-          "alt": "The marking scheme's printed worked solution for 2022 HL Paper 2 Q5(a)(i), typeset as the State Examinations Commission set it. It reads: (a) (i) p̂ = 135/400 = 0∙3375 (ii) 0∙3375 ± 1/√400 1/√400 = 0∙3375 ± 0∙05 = [0∙2875, 0∙3875]",
+          "alt": "2022 HL Paper 2 Q5(a)(i), (ii). (i) p̂ = 135/400 = 0·3375. (ii) 0·3375 ± 1/√400 = 0·3375 ± 0·05 = [0·2875, 0·3875]",
           "attribution": "SEC Leaving Certificate Mathematics 2022 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -6245,7 +6245,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2022-HL-paper-p044-i1",
           "src": "/exam-figures/maths/markbank/maths-2022-HL-paper-p044-i1.png",
           "srcHash": "fd75ffd3a78cefb3770d4c82e5389c15",
-          "alt": "The marking scheme's printed worked solution for 2022 HL Paper 2 Q5(a)(iii), typeset as the State Examinations Commission set it.",
+          "alt": "2022 HL Paper 2 Q5(a)(iii). p̂ ± 1·96 √(p̂(1−p̂)/n) = 0·3375 ± 1·96 √(0·3375(1−0·3375)/400) = 0·3375 ± 0·04633 … = [0·2912, 0·3838] [4 D.P.]",
           "attribution": "SEC Leaving Certificate Mathematics 2022 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -6287,7 +6287,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2022-HL-paper-p044-i2",
           "src": "/exam-figures/maths/markbank/maths-2022-HL-paper-p044-i2.png",
           "srcHash": "7807683f7e28da828b7ac1d1bd42ff28",
-          "alt": "The marking scheme's printed worked solution for 2022 HL Paper 2 Q5(b), typeset as the State Examinations Commission set it.",
+          "alt": "2022 HL Paper 2 Q5(b). Null Hypothesis: Average [mean] amount has not changed. Alternative Hypothesis: Average [mean] amount has changed. Conclusion: The average amount has changed. Calculations & Reason: z = (x bar−μ)/(σ/√n) = (22·16−20·79)/(8·12/√500) = 3·7726 …, which is greater than 1·96. OR 20·79 ± 1·96 (8·12/√500) = [20·07.., 21·50..], and 22·16 lies outside this. OR 22·16 ± 1·96 (8·12/√500) = [21·44.., 22·87...], and 20·79 lies outside this",
           "attribution": "SEC Leaving Certificate Mathematics 2022 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -6415,7 +6415,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2022-HL-paper-p046-i1",
           "src": "/exam-figures/maths/markbank/maths-2022-HL-paper-p046-i1.png",
           "srcHash": "4ca279d5fd977fc5803212f404dbafd5",
-          "alt": "The marking scheme's printed worked solution for 2022 HL Paper 2 Q6(c), typeset as the State Examinations Commission set it. It reads: Most of proof may be given as construction Join P to O to Q. The angle at the centre ( |∠POQ| ) must be twice |∠PRQ|, so must be > 180°. So, the point O has to be outside the triangle PQR. OR Assume that O is inside the triangle PQR. Then |∠POQ| < 180°, where ∠POQ is the angle in the triangle POQ. But |∠PRQ| is half this angle, so |∠PRQ| < 90°, a contradiction. OR Assume that O is inside the triangle PQR. Join P to O",
+          "alt": "2022 HL Paper 2 Q6(c). Most of proof may be given as construction. Join P to O to Q. The angle at the centre ( |∠POQ| ) must be twice |∠PRQ|, so must be > 180°. So, the point O has to be outside the triangle PQR. OR Assume that O is inside the triangle PQR. Then |∠POQ| < 180°, where ∠POQ is the angle in the triangle POQ. But |∠PRQ| is half this angle, so |∠PRQ| < 90°, a contradiction. OR Assume that O is inside the triangle PQR. Join P to O and continue until you hit the circle k, on the minor arc between R and Q. Label this point S. Then |∠PRS| = 90°, as [PS] is a diameter. But |PRS| > |∠PRQ|, a contradiction. OR The line through R perpendicular to PR intersects k on the arc joining P to Q that doesn’t contain R. Label this point T. Join T to P. The centre is the midpoint of [TP], which is outside the triangle PQR.",
           "attribution": "SEC Leaving Certificate Mathematics 2022 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -6680,7 +6680,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2022-HL-paper-p049-i1",
           "src": "/exam-figures/maths/markbank/maths-2022-HL-paper-p049-i1.png",
           "srcHash": "69793c552820a846f7bd700467efb468",
-          "alt": "The marking scheme's printed worked solution for 2022 HL Paper 2 Q7(e), typeset as the State Examinations Commission set it. It reads: (e) |EB| |EC| = = 15/(√15² + 30²) = 15√5 ΔEOB is similar to ΔEBC, so |EO|/|EB| = |EB|/|EC| |EO| = 15²/15√5 = 3√5 [cm] OR |∠EBO| = |∠BCE| and tan BCE = 1/2 sin EBO = |EO|/15 and sin EBO = sin BCE = 1/(√1² + 2²) 1/(√1² + 2²) = 1/√5 1/√5 So |EO| = 15/√5 15/√5 = 3√5 [cm]",
+          "alt": "2022 HL Paper 2 Q7(e). |EB| = 15. |EC| = √(15² + 30²) = 15√5. ΔEOB is similar to ΔEBC, so |EO|/|EB| = |EB|/|EC|. |EO| = 15²/(15√5) = 3√5 [cm]. OR |∠EBO| = |∠BCE| and tan BCE = 1/2. sin EBO = |EO|/15 and sin EBO = sin BCE = 1/√(1²+2²) = 1/√5. So |EO| = 15/√5 = 3√5 [cm]",
           "attribution": "SEC Leaving Certificate Mathematics 2022 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -6724,7 +6724,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2022-HL-paper-p050-i0",
           "src": "/exam-figures/maths/markbank/maths-2022-HL-paper-p050-i0.png",
           "srcHash": "bbd56808aa70400f4706970f26c63f4c",
-          "alt": "The marking scheme's printed worked solution for 2022 HL Paper 2 Q8(a)(i), typeset as the State Examinations Commission set it. It reads: G and H plotted and labelled correctly Reasonable line of best fit drawn",
+          "alt": "2022 HL Paper 2 Q8(a)(i), (ii). (i) G and H plotted and labelled correctly. (ii) Reasonable line of best fit drawn",
           "attribution": "SEC Leaving Certificate Mathematics 2022 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -7024,7 +7024,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2022-HL-paper-p054-i0",
           "src": "/exam-figures/maths/markbank/maths-2022-HL-paper-p054-i0.png",
           "srcHash": "1cb3c70b98aad0ac29e388cc45332b03",
-          "alt": "The marking scheme's printed worked solution for 2022 HL Paper 2 Q9(c)(i), typeset as the State Examinations Commission set it. It reads: |P₁O| = √10² + 10² = 14∙142 … km ≈14 142 m T = (14 142)/343 = 41∙2 … secs = 41 [secs] [∈ ℕ] OR cos 45° = 10/|P₁O| So |P₁O| = 10/(cos 45°) = 14∙142 … km, etc.",
+          "alt": "2022 HL Paper 2 Q9(c)(i). |P₁O| = √(10² + 10²) = 14·142 … km ≈ 14 142 m. T = 14 142/343 = 41·2 … secs = 41 [secs] [∈ ℕ]. OR cos 45° = 10/|P₁O|. So |P₁O| = 10/(cos 45°) = 14·142 … km, etc.",
           "attribution": "SEC Leaving Certificate Mathematics 2022 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -7436,7 +7436,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2022-HL-paper-p058-i0",
           "src": "/exam-figures/maths/markbank/maths-2022-HL-paper-p058-i0.png",
           "srcHash": "94284cc2f3f867d775b672d109d10f75",
-          "alt": "The marking scheme's printed worked solution for 2022 HL Paper 2 Q10(e), typeset as the State Examinations Commission set it. It reads: Windy: 5265/6000 = 0∙8775 So z = 1∙16 or 1∙17 So Time = 254 + 1∙16(38) = 298∙08 Or Time = 254 + 1∙17(38) = 298∙46 Sunny: z = (298∙08−247)/29 = 1∙76137 … Or z = (298∙46−247)/29 = 1∙77448 … Taking z = 1∙76, there are 0∙9608 of runners are faster than Sorcha, so position = 0∙9608 × 2000 = 1921∙6 , i.e. 1921th or 1922th Taking z = 1∙77, position = 0∙9616 × 2000 = 1923∙2 , i.e. 1923th or 1924th Taking z = 1∙78, position =",
+          "alt": "2022 HL Paper 2 Q10(e). Windy: 5265/6000 = 0·8775. So z = 1·16 or 1·17. So Time = 254 + 1·16(38) = 298·08. Or Time = 254 + 1·17(38) = 298·46. Sunny: z = (298·08−247)/29 = 1·76137 … Or z = (298·46−247)/29 = 1·77448 … Taking z = 1·76, there are 0·9608 of runners are faster than Sorcha, so position = 0·9608 × 2000 = 1921·6, i.e. 1921th or 1922th. Taking z = 1·77, position = 0·9616 × 2000 = 1923·2, i.e. 1923th or 1924th. Taking z = 1·78, position = 0·9625 × 2000 = 1925th",
           "attribution": "SEC Leaving Certificate Mathematics 2022 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -7478,7 +7478,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2023-HL-paper-p006-i0",
           "src": "/exam-figures/maths/markbank/maths-2023-HL-paper-p006-i0.png",
           "srcHash": "891e4a02ae1566bc43f6a2f25004caa8",
-          "alt": "The marking scheme's printed worked solution for 2023 HL Paper 1 Q1(a), typeset as the State Examinations Commission set it. It reads: Detailed marking notes Note: The model solutions for each question are not intended to be exhaustive – there may be other correct solutions. Any Examiner unsure of the validity of the approach adopted by a particular candidate to a particular question should contact his / her Advising Examiner. Method 1: 5 + 3m = 11 5 + 3m = −11 3m = 6 3m = −16 m = 2 m = − 16/3 OR Method 2: (5 + 3m)² = 11² 25 + 30m + 9m² = 121 9m² + ",
+          "alt": "2023 HL Paper 1 Q1(a). Method 1: 5 + 3m = 11. 3m = 6. m = 2. 5 + 3m = −11. 3m = −16. m = −16/3. OR Method 2: (5 + 3m)² = 11². 25 + 30m + 9m² = 121. 9m² + 30m − 96 = 0. 3m² + 10m − 32 = 0. (3m + 16)(m − 2) = 0. m = −16/3, m = 2",
           "attribution": "SEC Leaving Certificate Mathematics 2023 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -7520,7 +7520,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2023-HL-paper-p007-i0",
           "src": "/exam-figures/maths/markbank/maths-2023-HL-paper-p007-i0.png",
           "srcHash": "bf042a4a8f287e54b09163227f7e390f",
-          "alt": "The marking scheme's printed worked solution for 2023 HL Paper 1 Q1(b), typeset as the State Examinations Commission set it. It reads: j + k = hk k−hk = −j k(1 −h) = −j k = − j/(1−ℎ) or k = j/(ℎ−1) Mathematics – Higher Level",
+          "alt": "2023 HL Paper 1 Q1(b). j + k = hk k−hk = −j k(1 −h) = −j k = − j/(1−ℎ) or k = j/(ℎ−1)",
           "attribution": "SEC Leaving Certificate Mathematics 2023 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -7562,7 +7562,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2023-HL-paper-p008-i0",
           "src": "/exam-figures/maths/markbank/maths-2023-HL-paper-p008-i0.png",
           "srcHash": "43c8fefaff1e925b457e98f4d1d5392d",
-          "alt": "The marking scheme's printed worked solution for 2023 HL Paper 1 Q1(c), typeset as the State Examinations Commission set it. It reads: Method 1 x² − px + 1 ⁄ (x + p)/(x³ + 0x² − 2x − 3r) (x³ − px² + x)/(px² − 3x −) 3r (px² − p²x + p)/((p² − 3)x − 3r) − p p² p² − = 3 3 = 0 −3r −3r − − p = 0/(−√3) = 0 p² p = = −√3 3 [p < 0] (−3r)/√3 = − 3r (−√3) = 0 r = ^√³/3 OR Method 2 (x²−px + 1)(x + k) = x³−2x−3r x³−px² + x + kx²−pkx + k = x³−2x−3r x³ + (k−p)x² + (1 −pk)x + k = x³−2x−3r 1 −pk = −2 k−p = 0 k = −3r k = p 1 − p² = −2 r = − k/3 p² = 3 p = −√3 [p < 0] ",
+          "alt": "2023 HL Paper 1 Q1(c). Method 1. (x³ + 0x² − 2x − 3r) ÷ (x² − px + 1), quotient x + p. x³ − px² + x. px² − 3x − 3r. px² − p²x + p. (p² − 3)x − 3r − p. p² − 3 = 0. p² = 3. p = −√3 [p < 0]. −3r − p = 0. −3r − (−√3) = 0. √3 = 3r. r = √3/3. OR Method 2. (x² − px + 1)(x + k) = x³ − 2x − 3r. x³ − px² + x + kx² − pkx + k = x³ − 2x − 3r. x³ + (k − p)x² + (1 − pk)x + k = x³ − 2x − 3r. k − p = 0. k = p. 1 − pk = −2. 1 − p² = −2. p² = 3. p = −√3 [p < 0]. k = −3r. r = −k/3 = −(−√3)/3 = √3/3. OR Method 3. Table: x, −3r. x²: x³, −3rx². −px: −px², +3rpx. +1: x, −3r. −p − 3r = 0. p = −3r. r = −p/3. 1 + 3rp = −2. rp = −1. (−p/3)(p) = −1. p² = 3. p = −√3 [p < 0]. r = √3/3",
           "attribution": "SEC Leaving Certificate Mathematics 2023 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -7604,7 +7604,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2023-HL-paper-p009-i0",
           "src": "/exam-figures/maths/markbank/maths-2023-HL-paper-p009-i0.png",
           "srcHash": "13768e6a4696b533b69a53fcded82528",
-          "alt": "The marking scheme's printed worked solution for 2023 HL Paper 1 Q2(a), typeset as the State Examinations Commission set it. It reads: f′(x) = 2x + b f′(3) = 2(3) + b = 0 b = −6 f(3) = (3)²−6(3) + c = −1 9 −18 + c = −1 c = 8 OR x² + bx + c = (x + b/2) 2 − b²/4 + c − b/2 = 3 so b = −6 − b²/4 + c = −1 so c = 8 OR f(x) = (x−3)²−1 = x²−6x + 8",
+          "alt": "2023 HL Paper 1 Q2(a). f′(x) = 2x + b. f′(3) = 2(3) + b = 0. b = −6. f(3) = (3)² − 6(3) + c = −1. 9 − 18 + c = −1. c = 8. OR x² + bx + c = (x + b/2)² − b²/4 + c. −b/2 = 3 so b = −6. −b²/4 + c = −1 so c = 8. OR f(x) = (x − 3)² − 1 = x² − 6x + 8",
           "attribution": "SEC Leaving Certificate Mathematics 2023 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -7693,7 +7693,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2023-HL-paper-p010-i0",
           "src": "/exam-figures/maths/markbank/maths-2023-HL-paper-p010-i0.png",
           "srcHash": "61c23b464fc610f5be10d2c82d439baa",
-          "alt": "The marking scheme's printed worked solution for 2023 HL Paper 1 Q2(c), typeset as the State Examinations Commission set it. It reads: g(x) -1 -5 -4 -3 -2 -1 -2 g(x) -5 -4 -3 -2 -1 -1 -2 Mathematics – Higher Level",
+          "alt": "2023 HL Paper 1 Q2(c). Two graphs show g(x) in grey, from (−2, 4) through (−1, 1) to (2, 3). The first black graph goes from (−2, 2) down to (−1, −1) then curves up to (2, 1). The second goes from (−5, 4) down to (−4, 1) then curves up to (−1, 3).",
           "attribution": "SEC Leaving Certificate Mathematics 2023 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -7735,7 +7735,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2023-HL-paper-p011-i0",
           "src": "/exam-figures/maths/markbank/maths-2023-HL-paper-p011-i0.png",
           "srcHash": "c2a0b4d4811b2fafcf574f54b2c2db7c",
-          "alt": "The marking scheme's printed worked solution for 2023 HL Paper 1 Q3(a), typeset as the State Examinations Commission set it. It reads: Q3 (a) Model Assume that (Solution –)/√2 is 30 rational. Marks (a) Assume/√2 = a b where that √2 a, is b rational. ∈ ℤ, b ≠ 0 and √2 = a/b where a, b ∈ ℤ, b ≠ 0 and HCF(a , b) = 1 2 = a²/b² 2b² = a² ⇒a² is even If a² is even, then a is even. ∴a = 2k, where k∈ℤ 2b² = (2k)² 2b² = 4k² b² = 2k² ∴b² is even If b² is even, then b is even. If both a and b are even, then they have 2 as a common factor. This contradicts the a",
+          "alt": "2023 HL Paper 1 Q3(a). Assume that √2 is rational. √2 = a/b where a, b ∈ ℤ, b ≠ 0 and HCF(a, b) = 1. 2 = a²/b². 2b² = a² ⇒ a² is even. If a² is even, then a is even. ∴ a = 2k, where k ∈ ℤ. 2b² = (2k)². 2b² = 4k². b² = 2k². ∴ b² is even. If b² is even, then b is even. If both a and b are even, then they have 2 as a common factor. This contradicts the assumption that HCF(a, b) = 1.",
           "attribution": "SEC Leaving Certificate Mathematics 2023 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -7819,7 +7819,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2023-HL-paper-p012-i0",
           "src": "/exam-figures/maths/markbank/maths-2023-HL-paper-p012-i0.png",
           "srcHash": "d683b2594187e9c342d4b8f4c5ee8290",
-          "alt": "The marking scheme's printed worked solution for 2023 HL Paper 1 Q3(c)(i), typeset as the State Examinations Commission set it. It reads: Any valid explanation, for example: the power you need to raise 6 to, to get m. log₆m > 1 Mathematics – Higher Level",
+          "alt": "2023 HL Paper 1 Q3(c)(i), (ii). (i) Any valid explanation, for example: the power you need to raise 6 to, to get m. (ii) log₆ m > 1",
           "attribution": "SEC Leaving Certificate Mathematics 2023 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -7862,7 +7862,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2023-HL-paper-p013-i0",
           "src": "/exam-figures/maths/markbank/maths-2023-HL-paper-p013-i0.png",
           "srcHash": "e0d2af527f2e7d9bfcd5a5bb925817a0",
-          "alt": "The marking scheme's printed worked solution for 2023 HL Paper 1 Q4(a), typeset as the State Examinations Commission set it. It reads: Method 1 (1 + i)² + (3 −2i)(1 + i) + p = 0 1 + 2i + i² + 3 + i−2(i)² + p = 0 5 + 3i + p = 0 p = −5 −3i Method 2 Let the second root = z₂ Sum of roots: 1 + i + z₂ = −3 + 2i z₂ = −4 + i Product of roots: (1 + i)(−4 + i) = p p = −5 −3i Method 3 z = (−(3−2i)±√(3−2i)²−4p)/2 2z 2z + = 3 −(3 − 2i − = 2i) ± (√(3 − − 4p)/(±√(3 − 2i)² − 4p) 2i)² [2z + 3 −2i]² = (3 −2i)²−4p z = 1 + i satisfies this equation [2(1 + i) + 3 −2i]² ",
+          "alt": "2023 HL Paper 1 Q4(a). Method 1. (1 + i)² + (3 − 2i)(1 + i) + p = 0. 1 + 2i + i² + 3 + i − 2(i)² + p = 0. 5 + 3i + p = 0. p = −5 − 3i. Method 2. Let the second root = z₂. Sum of roots: 1 + i + z₂ = −3 + 2i. z₂ = −4 + i. Product of roots: (1 + i)(−4 + i) = p. p = −5 − 3i. Method 3. z = (−(3−2i)±√((3−2i)²−4p))/2. 2z = −(3 − 2i) ± √((3 − 2i)² − 4p). 2z + 3 − 2i = ±√((3 − 2i)² − 4p). [2z + 3 − 2i]² = (3 − 2i)² − 4p. z = 1 + i satisfies this equation. [2(1 + i) + 3 − 2i]² = (3 − 2i)² − 4p. 5² = (3 − 2i)² − 4p. 4p = −20 − 12i. p = (−20−12i)/4 = −5 − 3i. Method 4. (z² + (3 − 2i)z + p) ÷ (z − 1 − i), quotient z + (4 − i). z² − (1 + i)z. (4 − i)z + p. (4 − i)z − 5 − 3i. p + 5 + 3i. p + 5 + 3i = 0. p = −5 − 3i",
           "attribution": "SEC Leaving Certificate Mathematics 2023 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -8075,7 +8075,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2023-HL-paper-p017-i0",
           "src": "/exam-figures/maths/markbank/maths-2023-HL-paper-p017-i0.png",
           "srcHash": "253e63cd3351e7b95044cf1b8955025a",
-          "alt": "The marking scheme's printed worked solution for 2023 HL Paper 1 Q5(c)(i), typeset as the State Examinations Commission set it. It reads: (i) g(f(3)) = g(✓) = w (ii) Injective: no element of C is used more than once or no two elements in B go to the same element, or any other valid reason. Not surjective: one element of C is not used, or Range ≠ Codomain, or #B < #C, or any other valid reason. Mathematics – Higher Level",
+          "alt": "2023 HL Paper 1 Q5(c)(i), (ii). (i) g(f(3)) = g(globe) = w. (ii) Injective: no element of C is used more than once or no two elements in B go to the same element, or any other valid reason. Not surjective: one element of C is not used, or Range ≠ Codomain, or #B < #C, or any other valid reason.",
           "attribution": "SEC Leaving Certificate Mathematics 2023 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -8118,7 +8118,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2023-HL-paper-p018-i0",
           "src": "/exam-figures/maths/markbank/maths-2023-HL-paper-p018-i0.png",
           "srcHash": "991abad7a18200e668e7dfa02728bd4a",
-          "alt": "The marking scheme's printed worked solution for 2023 HL Paper 1 Q6(a)(i), typeset as the State Examinations Commission set it. It reads: x + 4 = x²−2 (a)(i) x²−x−6 = 0 (x−3)(x + 2) = 0 x = 3, x = −2 Mathematics – Higher Level",
+          "alt": "2023 HL Paper 1 Q6(a)(i). x + 4 = x²−2 (a)(i) x²−x−6 = 0 (x−3)(x + 2) = 0 x = 3, x = −2",
           "attribution": "SEC Leaving Certificate Mathematics 2023 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -8161,7 +8161,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2023-HL-paper-p019-i0",
           "src": "/exam-figures/maths/markbank/maths-2023-HL-paper-p019-i0.png",
           "srcHash": "eb87127c6e8f2201c8b0c93e9f73b3fb",
-          "alt": "The marking scheme's printed worked solution for 2023 HL Paper 1 Q6(a)(ii), typeset as the State Examinations Commission set it.",
+          "alt": "2023 HL Paper 1 Q6(a)(ii). Method 1. f(x) − g(x) = x + 4 − (x² − 2) = −x² + x + 6. Area = ∫₋₁²(−x² + x + 6) dx = [−x³/3 + x²/2 + 6x]₋₁² = (−(2)³/3 + 2²/2 + 6(2)) − (−(−1)³/3 + (−1)²/2 + 6(−1)) = 33/2 [units²]. OR Method 2. Area₁ = ∫₋₁²(x + 4) dx = [x²/2 + 4x]₋₁² = [((2)²/2 + (8)) − ((−1)²/2 + (−4))] = 27/2. Area₂ = ∫₋₁²(x² − 2) dx = [x³/3 − 2x]₋₁² = [((2)³/3 − 2(2)) − ((−1)³/3 − 2(−1))] = |−3|. Area = 27/2 + 3 = 33/2 [units²]. OR Method 3. x intercept of g(x): x² − 2 = 0 → x = √2. A₁ = |∫ from −1 to √2 (x² − 2)dx| = (4√2+5)/3. A₂ = ∫ from √2 to 2 (x² − 2)dx = (4√2−4)/3. A₃ = ∫₋₁²(x + 4)dx = 27/2. Total Area = (4√2+5)/3 + 27/2 − ((4√2−4)/3) = 33/2 [units²]",
           "attribution": "SEC Leaving Certificate Mathematics 2023 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -8289,7 +8289,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2023-HL-paper-p020-i2",
           "src": "/exam-figures/maths/markbank/maths-2023-HL-paper-p020-i2.png",
           "srcHash": "407416a6a0badc913b1257971de87072",
-          "alt": "The marking scheme's printed worked solution for 2023 HL Paper 1 Q7(b), typeset as the State Examinations Commission set it. It reads: v′(t) = 2t²−12t + 13 v′(5) = 2(5)²−12(5) + 13 = 3 [km/hr/min] Mathematics – Higher Level",
+          "alt": "2023 HL Paper 1 Q7(b). v′(t) = 2t²−12t + 13 v′(5) = 2(5)²−12(5) + 13 = 3 [km/hr/min]",
           "attribution": "SEC Leaving Certificate Mathematics 2023 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -8332,7 +8332,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2023-HL-paper-p021-i0",
           "src": "/exam-figures/maths/markbank/maths-2023-HL-paper-p021-i0.png",
           "srcHash": "e3daad3e69a383f78f7655b596631090",
-          "alt": "The marking scheme's printed worked solution for 2023 HL Paper 1 Q7(c), typeset as the State Examinations Commission set it. It reads: Maximum speed when v′(t) = 0 2t² − −(−12) 12t + 13 ± (= 0)/(√(−12)² − 4(2)(13)) 2(2) t = 4 · 58 or t = 1 · 42 Maximum at t = 1 ∙42 [as coefficient of t³ > 0 and domain of interest is [0, 4], with local min at t = 4 ∙58] OR [v′′(t) = 4t−12 v′′(1.42) < 0 ⇒maximum at t = 1.42] Mathematics – Higher Level",
+          "alt": "2023 HL Paper 1 Q7(c). Maximum speed when v′(t) = 0 2t² − −(−12) 12t + 13 ± (= 0)/(√(−12)² − 4(2)(13)) 2(2) t = 4 · 58 or t = 1 · 42 Maximum at t = 1 ∙42 [as coefficient of t³ > 0 and domain of interest is [0, 4], with local min at t = 4 ∙58] OR [v′′(t) = 4t−12 v′′(1.42) < 0 ⇒maximum at t = 1.42]",
           "attribution": "SEC Leaving Certificate Mathematics 2023 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -8376,7 +8376,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2023-HL-paper-p022-i0",
           "src": "/exam-figures/maths/markbank/maths-2023-HL-paper-p022-i0.png",
           "srcHash": "e47d902bb7ccfcdf5e93c782a6368d43",
-          "alt": "The marking scheme's printed worked solution for 2023 HL Paper 1 Q7(d), typeset as the State Examinations Commission set it. It reads: 1/(5 − 0) [∫ 0 5 (2/3 t³ − 6t² + 13t + 109) dt ] = 1/5 [t⁴/6 − 2t³ + 13t²/2 + 109t] 5 0 = 1/5 [((5)⁴/6 − 2(5)³ + 13(5)²/2 + 109(5)) − (0)] = 112 · 333 …. km/hr = 112 · 33 km/hr [2 d.p.] Mathematics – Higher Level",
+          "alt": "2023 HL Paper 1 Q7(d). 1/(5 − 0) [∫ 0 5 (2/3 t³ − 6t² + 13t + 109) dt ] = 1/5 [t⁴/6 − 2t³ + 13t²/2 + 109t] 5 0 = 1/5 [((5)⁴/6 − 2(5)³ + 13(5)²/2 + 109(5)) − (0)] = 112 · 333 …. km/hr = 112 · 33 km/hr [2 d.p.]",
           "attribution": "SEC Leaving Certificate Mathematics 2023 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -8420,7 +8420,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2023-HL-paper-p023-i0",
           "src": "/exam-figures/maths/markbank/maths-2023-HL-paper-p023-i0.png",
           "srcHash": "fff3e9da624c2cdfaaa68c79ea0b25cf",
-          "alt": "The marking scheme's printed worked solution for 2023 HL Paper 1 Q7(e), typeset as the State Examinations Commission set it. It reads: Answer: B Justification: v′(1) > 0: Function is increasing so the slope is positive. v′′(1) < 0: Rate of increase is slowing. OR The slope is decreasing. Mathematics – Higher Level",
+          "alt": "2023 HL Paper 1 Q7(e). Answer: B Justification: v′(1) > 0: Function is increasing so the slope is positive. v′′(1) < 0: Rate of increase is slowing. OR The slope is decreasing.",
           "attribution": "SEC Leaving Certificate Mathematics 2023 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -8506,7 +8506,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2023-HL-paper-p024-i1",
           "src": "/exam-figures/maths/markbank/maths-2023-HL-paper-p024-i1.png",
           "srcHash": "f8235f045f74cf7e2cdff35b91555d45",
-          "alt": "The marking scheme's printed worked solution for 2023 HL Paper 1 Q7(g), typeset as the State Examinations Commission set it. It reads: (g) (120 km/hr for 2 minutes:)/2 Distance = 120 × 2/60 = 4km 10 −4 = 6 km remaining to get to B Average Speed: 10/(total time) = 100 total time = 1/10 hrs = 6 minutes ⇒4 minutes remaining to get to B (Average speed for last 6 km:)/1 Avg Speed = 6 ÷ (/15) 1 = 90 km/hr (120 + v)/2 = 90, where v is the speed at B v = 60 km/hr Decelerates from 120 to 60 over 4 minutes. So, deceleration = 15 km/hr per minute OR Average sp",
+          "alt": "2023 HL Paper 1 Q7(g). 120 km/hr for 2 minutes: Distance = 120 × 2/60 = 4km. 10 − 4 = 6 km remaining to get to B. Average Speed: 10/total time = 100. total time = 1/10 hrs = 6 minutes ⇒ 4 minutes remaining to get to B. Average speed for last 6 km: Avg Speed = 6 ÷ (1/15) = 90 km/hr. (120+v)/2 = 90, where v is the speed at B. v = 60 km/hr. Decelerates from 120 to 60 over 4 minutes. So, deceleration = 15 km/hr per minute. OR Average speed for last 6 km: (120+v)/2, where v is the speed at B. Distance = ((120 + v)/2) × time. 6 = ((120 + v)/2) × 4/60. v = 60. Decelerates from 120 to 60 over 4 minutes. Deceleration = 15 km/hr per minute. OR Average speed for the last 6km: ¼ ∫₀⁴(120 − at)dt = 90. ¼[120t − ½at²]₀⁴ = 90. ¼[120(4) − ½a(4)²] = 90. 120 − 2a = 90. a = 15kmh⁻¹ per minute",
           "attribution": "SEC Leaving Certificate Mathematics 2023 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -8689,7 +8689,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2023-HL-paper-p026-i0",
           "src": "/exam-figures/maths/markbank/maths-2023-HL-paper-p026-i0.png",
           "srcHash": "fda2d8458f4d61bce8be488d9bbdd1f4",
-          "alt": "The marking scheme's printed worked solution for 2023 HL Paper 1 Q8(d)(i), typeset as the State Examinations Commission set it. It reads: A(1 · 0011)³⁶ + A(1 · 0011)³⁵ + ⋯ … + A(1 · 0011)² + A(1 · 0011) OR = A[(1 · 0011)³⁶ + (1 · 0011)³⁵ + ⋯ … + (1 · 0011)² + (1 · 0011)] A[1·0011 + (1 · 0011)² + ⋯ … + (1 · 0011)³⁵ + (1 · 0011)³⁶] a = 1 · 0011, r = 1 · 0011, n = 36 A [1 ]/(1 − 1 · 0011) = 12000 12000 A = 1 · 0011(1 −1 · 0011³⁶) 1 −1 · 0011 A = €326 · 60 [2 D.P.]",
+          "alt": "2023 HL Paper 1 Q8(d)(i), (ii). (i) A(1·0011)³⁶ + A(1·0011)³⁵ + … … + A(1·0011)² + A(1·0011) OR = A[(1·0011)³⁶ + (1·0011)³⁵ + … … + (1·0011)² + (1·0011)]. (ii) A[1·0011 + (1·0011)² + … … + (1·0011)³⁵ + (1·0011)³⁶]. a = 1·0011, r = 1·0011, n = 36. A[(1·0011 (1 − 1·0011³⁶))/(1 − 1·0011)] = 12000. A = 12000/[(1·0011(1 − 1·0011³⁶))/(1 − 1·0011)]. A = €326·60 [2 D.P.]",
           "attribution": "SEC Leaving Certificate Mathematics 2023 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -8816,7 +8816,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2023-HL-paper-p027-i0",
           "src": "/exam-figures/maths/markbank/maths-2023-HL-paper-p027-i0.png",
           "srcHash": "bcaf982ffd9b51c0874d87b0e45dbdec",
-          "alt": "The marking scheme's printed worked solution for 2023 HL Paper 1 Q9(a)(i), typeset as the State Examinations Commission set it. It reads: (i) 2⁰, 2¹, 2², 2³, 2⁴ (i) (ii) OR 1, 2, 4, 8, 16 2¹⁰ and 3¹² have no common factors 2¹⁰ will have 11 factors 3¹² will have 13 factors So 2¹⁰ × 3¹² will have (11)(13) = 143 factors",
+          "alt": "2023 HL Paper 1 Q9(a)(i)–(iii). (i) 2⁰, 2¹, 2², 2³, 2⁴ OR 1, 2, 4, 8, 16. (ii) 8. (iii) 2¹⁰ and 3¹² have no common factors. 2¹⁰ will have 11 factors. 3¹² will have 13 factors. So 2¹⁰ × 3¹² will have (11)(13) = 143 factors",
           "attribution": "SEC Leaving Certificate Mathematics 2023 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -8945,7 +8945,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2023-HL-paper-p029-i0",
           "src": "/exam-figures/maths/markbank/maths-2023-HL-paper-p029-i0.png",
           "srcHash": "516fc85ab056706ad3f4e9edf67272c0",
-          "alt": "The marking scheme's printed worked solution for 2023 HL Paper 1 Q9(c)(ii), typeset as the State Examinations Commission set it. It reads: y-intercept: (c)(ii) y = − 12/p2 (0) + 24/p y = 24/p (0, )/p 24 height = 24/p x-intercept: 0 = − 12/p2 x + 24/p 12/p² x = 24/p 12/p x = 24 x = 2p (2p, 0) base = 2p Area = 1/2 (2p) ( )/p 24 = 24 units² OR x intercept (2p, 0) ∫ 0 2p (− 12/p² x + 24/p ) dx = (− 12x²/2p² + 24x/p ) 0 2p = −24 + 48 = 24 [units²] Mathematics – Higher Level",
+          "alt": "2023 HL Paper 1 Q9(c)(ii). y-intercept: y = −(12/p²)(0) + 24/p. y = 24/p. (0, 24/p). height = 24/p. x-intercept: 0 = −(12/p²)x + 24/p. (12/p²)x = 24/p. (12/p)x = 24. x = 2p. (2p, 0). base = 2p. Area = ½(2p)(24/p) = 24 units². OR x intercept (2p, 0). ∫ from 0 to 2p (−(12/p²)x + 24/p) dx = (−12x²/(2p²) + 24x/p) from 0 to 2p = −24 + 48 = 24 [units²]",
           "attribution": "SEC Leaving Certificate Mathematics 2023 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -9207,7 +9207,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2023-HL-paper-p038-i0",
           "src": "/exam-figures/maths/markbank/maths-2023-HL-paper-p038-i0.png",
           "srcHash": "274211ad1e2d148a3090c168ee0eea43",
-          "alt": "The marking scheme's printed worked solution for 2023 HL Paper 2 Q1(a), typeset as the State Examinations Commission set it. It reads: Detailed marking notes Note: The model solutions for each question are not intended to be exhaustive – there may be other correct solutions. Any Examiner unsure of the validity of the approach adopted by a particular candidate to a particular question should contact his / her Advising Examiner. (a) P(€6, €9, €6) = [/12 5 × 3/12 × 5/12] = 75/1728 = 25/576 = 0 · 04340…. = 0 · 0434 [4 d.p.]",
+          "alt": "2023 HL Paper 2 Q1(a). P(€6, €9, €6) = [5/12 × 3/12 × 5/12] = 75/1728 = 25/576 = 0·04340.... = 0·0434 [4 d.p.]",
           "attribution": "SEC Leaving Certificate Mathematics 2023 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -9255,7 +9255,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2023-HL-paper-p038-i1",
           "src": "/exam-figures/maths/markbank/maths-2023-HL-paper-p038-i1.png",
           "srcHash": "f20acd60dcc444392d7588ead757e10b",
-          "alt": "The marking scheme's printed worked solution for 2023 HL Paper 2 Q1(b), typeset as the State Examinations Commission set it. It reads: Success = getting a 9 P(success) = 1/4 Failure = not getting a 9 P(failure) = 3/4 2 successes in first 7 spins and then success = (7 2) (1/4) 2 (3/4) 5 × 1/4 = 0 · 07786 … = 0 · 0779 [4 d.p.] Mathematics – Higher Level",
+          "alt": "2023 HL Paper 2 Q1(b). Success = getting a 9 P(success) = 1/4 Failure = not getting a 9 P(failure) = 3/4 2 successes in first 7 spins and then success = (7 2) (1/4) 2 (3/4) 5 × 1/4 = 0 · 07786 … = 0 · 0779 [4 d.p.]",
           "attribution": "SEC Leaving Certificate Mathematics 2023 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -9299,7 +9299,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2023-HL-paper-p039-i0",
           "src": "/exam-figures/maths/markbank/maths-2023-HL-paper-p039-i0.png",
           "srcHash": "0a1183a72eb79946814497eac35edcd8",
-          "alt": "The marking scheme's printed worked solution for 2023 HL Paper 2 Q1(c), typeset as the State Examinations Commission set it. It reads: Will get less than €16 unless 9, 9, so: 1 − P(9, 9) = 1 − 1/4 × 1/4 = 135/144 or 15/16 = 0 ∙9375 OR P(0,0) 4/12 × 4/12 P(0 first) 4 P(0,6) 4/12 12 × 12 5/12 P(0 first) 4/12 P(0,9) 4/12 × 3/12 P(6,0) 5/12 × 4/12 P(6 first) 5 P(6,6) 5/12 12 × 12 5/12 P(6 first) 5/12 P(6,9) 5/12 × 3/12 P(9,0) 3/12 × 4/12 P(9,0) 1/12 P(9,6) 3/12 × 5/12 P(9,6) 5/48 TOTAL = 15/16 = 15/16 = 0 ∙9375 Mathematics – Higher Level",
+          "alt": "2023 HL Paper 2 Q1(c). Will get less than €16 unless 9, 9, so: 1 − P(9, 9) = 1 − 1/4 × 1/4 = 135/144 or 15/16 = 0·9375. OR P(0,0) 4/12 × 4/12. P(0,6) 4/12 × 5/12. P(0,9) 4/12 × 3/12. P(0 first) 4/12. P(6,0) 5/12 × 4/12. P(6,6) 5/12 × 5/12. P(6,9) 5/12 × 3/12. P(6 first) 5/12. P(9,0) 3/12 × 4/12. P(9,0) 1/12. P(9,6) 3/12 × 5/12. P(9,6) 5/48. TOTAL = 15/16 = 15/16 = 0·9375",
           "attribution": "SEC Leaving Certificate Mathematics 2023 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -9425,7 +9425,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2023-HL-paper-p042-i0",
           "src": "/exam-figures/maths/markbank/maths-2023-HL-paper-p042-i0.png",
           "srcHash": "0886e63318abe142e40fef34ba67b760",
-          "alt": "The marking scheme's printed worked solution for 2023 HL Paper 2 Q3(a), typeset as the State Examinations Commission set it. It reads: Method 1 (4, 6), (−3, −1), (0, 1). −1 (4, −5), (−3, −12), (0, 0) AREA = 1/2 |4(−12) − (−3)(−5)| = 1/2 |−63| = 31· 5 OR Method 2 Uses any one of the following formulae: 1. Area = 1/2 absinc 2. Area = 1/2 × base × perpendicular height Mathematics – Higher Level",
+          "alt": "2023 HL Paper 2 Q3(a). Method 1. (4, 6), (−3, −1), (0, 11). ↓ −11. (4, −5), (−3, −12), (0, 0). AREA = ½ |4(−12) − (−3)(−5)| = ½ |−63| = 31·5. OR Method 2. Uses any one of the following formulae: 1. Area = ½ absinc. 2. Area = ½ × base × perpendicular height",
           "attribution": "SEC Leaving Certificate Mathematics 2023 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -9511,7 +9511,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2023-HL-paper-p044-i0",
           "src": "/exam-figures/maths/markbank/maths-2023-HL-paper-p044-i0.png",
           "srcHash": "d0516234997b7af0b832eef1d3d8abfa",
-          "alt": "The marking scheme's printed worked solution for 2023 HL Paper 2 Q3(b)(ii), typeset as the State Examinations Commission set it.",
+          "alt": "2023 HL Paper 2 Q3(b)(ii). Slope AB = (l−k)/(5−(−1)) = (l−k)/6. Perpendicular slope = −6/(l−k). Slope of 3x + 2y − 14 = 0 is −3/2. −6/(l−k) = −3/2 so l − k = 4 … Eqn 1 or Slope AB = 2/3, then (−1,k) and (5,l) ∈ y = mx + c, also gives l − k = 4 … Eqn 1. (2,(k+l)/2) → 3(2) + 2((k+l)/2) − 14 = 0. k + l = 8 … Eqn 2. l + k = 8. l − k = 4. 2l = 12 ….. l = 6, k = 2. OR Slope AB = (l−k)/6 and perpendicular = −6/(l−k). Eqn of perp bisector: y − (k+l)/2 = −6/(l−k) (x − 2). 2y − k − l + (12/(l−k))x − 24/(l−k) = 0 or (12/(l−k))x + 2y − k − l − 24/(l−k) = 0. Equating coefficients: x: 12/(l−k) = 3 so 4 = l − k … Eqn 1. Const.: −k − l − 24/(l−k) = −14. −k − l − 24/4 = −14. So k + l = 8 … Eqn 2. Solve for l = 6, k = 2",
           "attribution": "SEC Leaving Certificate Mathematics 2023 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -9554,7 +9554,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2023-HL-paper-p045-i0",
           "src": "/exam-figures/maths/markbank/maths-2023-HL-paper-p045-i0.png",
           "srcHash": "275d6d42f67bc888188c68650dc8f024",
-          "alt": "The marking scheme's printed worked solution for 2023 HL Paper 2 Q4(ii), typeset as the State Examinations Commission set it. It reads: (ii) (|h − 4(−3) + 7|)/(√(1)² + (−4)²) (− 4(−3) + 7|)/(√(1)² + (−4)²) = 5 |h + 19| = 5√17 h + 19 = 5√17 or h + 19 = −5√17 h = 5√17 −19 or h = −5√17 −19 OR (h + 19)² = 425 h² + 38h−64 = 0 h = 5√17 −19 or h = −5√17 −19 Mathematics – Higher Level",
+          "alt": "2023 HL Paper 2 Q4(a)(ii). |h − 4(−3) + 7|/√((1)² + (−4)²) = 5. |h + 19| = 5√17. h + 19 = 5√17 or h + 19 = −5√17. h = 5√17 − 19 or h = −5√17 − 19 OR (h + 19)² = 425. h² + 38h − 64 = 0. h = 5√17 − 19 or h = −5√17 − 19",
           "attribution": "SEC Leaving Certificate Mathematics 2023 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -9639,7 +9639,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2023-HL-paper-p046-i0",
           "src": "/exam-figures/maths/markbank/maths-2023-HL-paper-p046-i0.png",
           "srcHash": "ac25204fbb24ef8c486a5c8438a77490",
-          "alt": "The marking scheme's printed worked solution for 2023 HL Paper 2 Q4(b), typeset as the State Examinations Commission set it. It reads: Centre = (h, k) k = (3 − 5)/2 = −1 (x−h)² + (y + 1)² = (√20) x² + y²−2hx + h² + 2y + 1 = 20 (8,1) is on the circle… (8)² + (1)²−2h(8) + h² + 2(1) + 1 = 20 h²−16h + 48 = 0 (h−4)(h−12) = 0 h = 4, h = 12 s: (x−4)² + (y + 1)² = 20 OR (a, 3): a² + 2ga + 6f + c = −9 (a, −5): a² + 2ga−10f + c = −25 f = 1 So: (8, 1): 16g + 2f + c = −65 16g + c = −67 … Eqn A So: √g² + f²−c = √20 g²−c = 19 … Eqn B So: From A and B: g² + 16g + ",
+          "alt": "2023 HL Paper 2 Q4(b). Centre = (h, k). k = (3 − 5)/2 = −1. (x − h)² + (y + 1)² = (√20)². x² + y² − 2hx + h² + 2y + 1 = 20. (8,1) is on the circle… (8)² + (1)² − 2h(8) + h² + 2(1) + 1 = 20. h² − 16h + 48 = 0. (h − 4)(h − 12) = 0. h = 4, h = 12 crossed out. s: (x − 4)² + (y + 1)² = 20. OR (a, 3): a² + 2ga + 6f + c = −9. (a, −5): a² + 2ga − 10f + c = −25. So: f = 1. (8, 1): 16g + 2f + c = −65. So: 16g + c = −67 … Eqn A. √(g² + f² − c) = √20. So: g² − c = 19 … Eqn B. From A and B: g² + 16g + 48 = 0 so g = −4. So c = −3. And eqn is x² + y² − 8x + 2y − 3 = 0",
           "attribution": "SEC Leaving Certificate Mathematics 2023 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -9682,7 +9682,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2023-HL-paper-p047-i0",
           "src": "/exam-figures/maths/markbank/maths-2023-HL-paper-p047-i0.png",
           "srcHash": "57dc0dfb81c8b1ca7eb82e372cce9abc",
-          "alt": "The marking scheme's printed worked solution for 2023 HL Paper 2 Q5(a)(i), typeset as the State Examinations Commission set it. It reads: (ii) Mean (0 + 3 + 2 + 2 + 4 + 5 + 1)/7 = 17/7 = 2 · 42 … = 2.4 [1 d.p.] Standard deviation = 1 · 59. . = 1.6 [1 d.p.] (ii)r = −0 · 76204 … r = −0 · 762 [3 d.p.] (iii) Any valid explanation, for example: If the number of red cubes increases then there will be less green cubes",
+          "alt": "2023 HL Paper 2 Q5(a)(i)–(iii). (i) Mean (0 + 3 + 2 + 2 + 4 + 5 + 1)/7 = 17/7 = 2·42 … = 2.4 [1 d.p.] Standard deviation = 1·59.. = 1.6 [1 d.p.] (ii) r = −0·76204 … r = −0·762 [3 d.p.] (iii) Any valid explanation, for example: If the number of red cubes increases then there will be less green cubes",
           "attribution": "SEC Leaving Certificate Mathematics 2023 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -9725,7 +9725,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2023-HL-paper-p047-i1",
           "src": "/exam-figures/maths/markbank/maths-2023-HL-paper-p047-i1.png",
           "srcHash": "f3a67845a496b9868386f3398003b4dd",
-          "alt": "The marking scheme's printed worked solution for 2023 HL Paper 2 Q5(b), typeset as the State Examinations Commission set it. It reads: 3 faces: 2 faces: 1 face: no faces: Mathematics – Higher Level",
+          "alt": "2023 HL Paper 2 Q5(b). 3 faces: 8. 2 faces: 24. 1 face: 22. no faces: 6",
           "attribution": "SEC Leaving Certificate Mathematics 2023 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -9811,7 +9811,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2023-HL-paper-p048-i1",
           "src": "/exam-figures/maths/markbank/maths-2023-HL-paper-p048-i1.png",
           "srcHash": "d9144406a0a7a09a2693b045c7f7b84e",
-          "alt": "The marking scheme's printed worked solution for 2023 HL Paper 2 Q6(b)(i), typeset as the State Examinations Commission set it. It reads: 1. |∠EHD| = |∠DBC| = 𝜃 … alternate angles |∠EFD| = |∠EHD| … both = 𝜃 2. |∠FED| = |∠HED| …rectangle & straight angle |∠FDE| = |∠HDE| … angles in tri. sum to 180** 3. |ED| = |ED| … common side Conclusion: So FED≡HED … by ASA |FE| = |EH| OR 1. |∠EHD| = |∠DBC| = 𝜃 … alternate angles |∠EFD| = |∠EHD| … both = 𝜃 |FD| = |DH| … isosceles triangle 2. |∠FED| = |∠HED| = 90° …rectangle & straight 3. |ED| = |ED| … common side Conc",
+          "alt": "2023 HL Paper 2 Q6(b)(i). 1. |∠EHD| = |∠DBC| = θ … alternate angles. |∠EFD| = |∠EHD| … both = θ. 2. |∠FED| = |∠HED| … rectangle & straight angle. |∠FDE| = |∠HDE| … angles in tri. sum to 180**. 3. |ED| = |ED| … common side. Conclusion: So FED ≡ HED … by ASA. |FE| = |EH|. OR 1. |∠EHD| = |∠DBC| = θ … alternate angles. |∠EFD| = |∠EHD| … both = θ. |FD| = |DH| … isosceles triangle. 2. |∠FED| = |∠HED| = 90° … rectangle & straight angle. 3. |ED| = |ED| … common side. Conclusion: So FED ≡ HED … by RHS. |FE| = |EH|. Or similar",
           "attribution": "SEC Leaving Certificate Mathematics 2023 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -9855,7 +9855,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2023-HL-paper-p049-i0",
           "src": "/exam-figures/maths/markbank/maths-2023-HL-paper-p049-i0.png",
           "srcHash": "5338d954e8e0a723dc6887e51aa8df40",
-          "alt": "The marking scheme's printed worked solution for 2023 HL Paper 2 Q6(b)(ii), typeset as the State Examinations Commission set it. It reads: (b) (ii) |FE| = 1/2 |AB| = 10 |FG| = 40 tan 𝜃= |AG| |FG| = 90 𝜃= 66 · 037. . ° 𝜃= 66° [nearest degree] OR |FE| = 1/2 |AB| = 10 Triangles FED and BCD are similar So |ED| = 90/4 = 22.5 tan 𝜃 = |ED|/|FE| = 22.5/10 𝜃= 66 · 037. . ° 𝜃= 66° [nearest degree] OR |FE| = 1/2 |AB| = 10 Triangles FED and BCD are similar So |DC| = 90 x 3/4 = 67.5 tan 𝜃 = |CD|/|BC| = 67.5/30 𝜃= 66 · 037. . ° 𝜃= 66° [nearest degree] Mathematics – H",
+          "alt": "2023 HL Paper 2 Q6(b)(ii). |FE| = ½|AB| = 10. |FG| = 40. tan θ = |AG|/|FG| = 90/40. θ = 66·037..° θ = 66° [nearest degree]. OR |FE| = ½|AB| = 10. Triangles FED and BCD are similar. So |ED| = 90/4 = 22.5. tan θ = |ED|/|FE| = 22.5/10. θ = 66·037..° θ = 66° [nearest degree]. OR |FE| = ½|AB| = 10. Triangles FED and BCD are similar. So |DC| = 90 x ¾ = 67.5. tan θ = |CD|/|BC| = 67.5/30. θ = 66·037..° θ = 66° [nearest degree]",
           "attribution": "SEC Leaving Certificate Mathematics 2023 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -9898,7 +9898,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2023-HL-paper-p050-i0",
           "src": "/exam-figures/maths/markbank/maths-2023-HL-paper-p050-i0.png",
           "srcHash": "b4c9475d684586ffdea4f99498f70ee1",
-          "alt": "The marking scheme's printed worked solution for 2023 HL Paper 2 Q7(a), typeset as the State Examinations Commission set it. It reads: |AC|² + 9² = 70² |AC|² = 70²−9² |AC|² = 4819 |AC| = √4819 Gradient = 9/√4819 9/√4819 × 100 = 12.96.. =13% [nearest percent]",
+          "alt": "2023 HL Paper 2 Q7(a). |AC|² + 9² = 70². |AC|² = 70² − 9². |AC|² = 4819. |AC| = √4819. Gradient = 9/√4819 × 100 = 12.96.. =13% [nearest percent]",
           "attribution": "SEC Leaving Certificate Mathematics 2023 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -9941,7 +9941,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2023-HL-paper-p050-i1",
           "src": "/exam-figures/maths/markbank/maths-2023-HL-paper-p050-i1.png",
           "srcHash": "de29837732deaa38101ac0c678f6de8e",
-          "alt": "The marking scheme's printed worked solution for 2023 HL Paper 2 Q7(b), typeset as the State Examinations Commission set it. It reads: | < POR| = 5° |RO|/(sin 87) = 20/(sin 5) |RO| = (20 sin 87)/(sin 5) |RO| = 229 · 16 m tan 17 = |HO|/(229 · 16) |HO| = 229 · 16 tan 17 |HO| = 70 [m] Mathematics – Higher Level",
+          "alt": "2023 HL Paper 2 Q7(b). | < POR| = 5° |RO|/(sin 87) = 20/(sin 5) |RO| = (20 sin 87)/(sin 5) |RO| = 229 · 16 m tan 17 = |HO|/(229 · 16) |HO| = 229 · 16 tan 17 |HO| = 70 [m]",
           "attribution": "SEC Leaving Certificate Mathematics 2023 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -10072,7 +10072,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2023-HL-paper-p051-i2",
           "src": "/exam-figures/maths/markbank/maths-2023-HL-paper-p051-i2.png",
           "srcHash": "a549fad793747af92326f006a28439d5",
-          "alt": "The marking scheme's printed worked solution for 2023 HL Paper 2 Q7(e)(ii), typeset as the State Examinations Commission set it. It reads: (e) (ii) V′(t) = −0 · 4 [(− sin 𝜋/2 t) (/2)] 𝜋 V′(0 · 5) = 0 · 4 (𝜋/2) [sin 𝜋/2 (0 · 5)] = 0 · 4442.. = 0 · 444 litres/sec [3 d.p.] Mathematics – Higher Level",
+          "alt": "2023 HL Paper 2 Q7(e)(ii). V′(t) = −0·4 [(−sin((π/2)t))(π/2)]. V′(0·5) = 0·4(π/2)[sin((π/2)(0·5))] = 0·4442.. = 0·444 litres/sec [3 d.p.]",
           "attribution": "SEC Leaving Certificate Mathematics 2023 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -10116,7 +10116,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2023-HL-paper-p052-i0",
           "src": "/exam-figures/maths/markbank/maths-2023-HL-paper-p052-i0.png",
           "srcHash": "73c4f10987b016dcc212d5fbb5504873",
-          "alt": "The marking scheme's printed worked solution for 2023 HL Paper 2 Q7(f), typeset as the State Examinations Commission set it. It reads: Form: a + bcos(ct) Maximum = 3 · 6 Minimum = 1 · 3 Range = [3 · 6, 1 · 3] Mid-line = 1/2 (3 · 6 + 1 · 3) = 2 · 45 = a b = 1/2 (3 · 6 − 1 · 3) = 1 · 15 Period = 2 seconds 2𝜋/c = 2 c = 𝜋 E(t) = 2 · 45 −1 · 15 cos 𝜋t Mathematics – Higher Level",
+          "alt": "2023 HL Paper 2 Q7(f). Form: a + bcos(ct) Maximum = 3 · 6 Minimum = 1 · 3 Range = [3 · 6, 1 · 3] Mid-line = 1/2 (3 · 6 + 1 · 3) = 2 · 45 = a b = 1/2 (3 · 6 − 1 · 3) = 1 · 15 Period = 2 seconds 2𝜋/c = 2 c = 𝜋 E(t) = 2 · 45 −1 · 15 cos 𝜋t",
           "attribution": "SEC Leaving Certificate Mathematics 2023 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -10163,7 +10163,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2023-HL-paper-p054-i0",
           "src": "/exam-figures/maths/markbank/maths-2023-HL-paper-p054-i0.png",
           "srcHash": "6ac7ce0df753ba83135349d0dbd4fbd7",
-          "alt": "The marking scheme's printed worked solution for 2023 HL Paper 2 Q8(ii), typeset as the State Examinations Commission set it. It reads: H₀: 𝜇= 3 · 87 H₁: 𝜇≠3 · 87 We reject null hypothesis. Galway players do take a different average number of attempts. Confidence Interval: 3 · 6518 ≤ 𝜇≤3 · 8282 3 · 87 is NOT within the confidence interval OR 3·74−3·87 Test statistic: z = 0·36/√64 0·36/√64 = −2 · 89 −2 · 89 < −1 · 96 so test statistic is in the critical zone of rejection OR 3·74−3·87 Test statistic: z = 0·36/√64 0·36/√64 = −2 · 89 P(z ≤ −2 · 89) = 0 ·",
+          "alt": "2023 HL Paper 2 Q8(b)(ii). H₀: μ = 3·87. H₁: μ ≠ 3·87. We reject null hypothesis. Galway players do take a different average number of attempts. Confidence Interval: 3·6518 ≤ μ ≤ 3·8282. 3·87 is NOT within the confidence interval OR Test statistic: z = (3·74 − 3·87)/(0·36/√64) = −2·89. −2·89 < −1·96 so test statistic is in the critical zone of rejection OR Test statistic: z = (3·74 − 3·87)/(0·36/√64) = −2·89. P(z ≤ −2·89) = 0·9981. p-value: 2 × P(z < −2·89) = 2(0.0019) = 0·0038. 0·0038 < 0·05",
           "attribution": "SEC Leaving Certificate Mathematics 2023 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -10211,7 +10211,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2023-HL-paper-p053-i0",
           "src": "/exam-figures/maths/markbank/maths-2023-HL-paper-p053-i0.png",
           "srcHash": "81b2924f5d30f33702d7f0da6985ce89",
-          "alt": "The marking scheme's printed worked solution for 2023 HL Paper 2 Q8(a), typeset as the State Examinations Commission set it. It reads: (a) z = (x − 𝜇)/𝜎 = (3 · 5 − 3 · 87)/(0 · 36) = −1 · 03 P(x < 3 · 5) = P(z < −1 · 03) = 1 −P(z < 1 · 03) = 1 −0 · 8485 = 0 · 1515 (b) (i) x̅ ± 1 · 96 𝜎/√n 𝜎/√n 3 · 74 − 1 · 96 (0 (· 36)/√64 ) = 3 · 6518 3 · 74 + 1 · 96 (0 (· 36)/√64 ) = 3 · 8282 C.I. : 3 · 6518 ≤ 𝜇≤3 · 8282 Mathematics – Higher Level",
+          "alt": "2023 HL Paper 2 Q8(a). z = (x − μ)/σ = (3·5 − 3·87)/0·36 = −1·03. P(x < 3·5) = P(z < −1·03) = 1 − P(z < 1·03) = 1 − 0·8485 = 0·1515",
           "attribution": "SEC Leaving Certificate Mathematics 2023 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -10254,7 +10254,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2023-HL-paper-p055-i0",
           "src": "/exam-figures/maths/markbank/maths-2023-HL-paper-p055-i0.png",
           "srcHash": "c24f579cf727f8b9df0653c6fb09c1ae",
-          "alt": "The marking scheme's printed worked solution for 2023 HL Paper 2 Q8(c), typeset as the State Examinations Commission set it.",
+          "alt": "2023 HL Paper 2 Q8(c). p̂ + 1·96 √(p̂(1 − p̂)/n) = 0·435. 0·35 + 1·96 √(0·35(1−0·35)/n) = 0·435. √(0·2275/n) = (0·435 − 0·35)/1·96. 0·2275/n = (0·085/1·96)². 0·2275/(0·085/1·96)² = n. n = 120.963. n = 121",
           "attribution": "SEC Leaving Certificate Mathematics 2023 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -10299,7 +10299,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2023-HL-paper-p058-i0",
           "src": "/exam-figures/maths/markbank/maths-2023-HL-paper-p058-i0.png",
           "srcHash": "8db20540f6fc6063e2ccfc8ea703c01c",
-          "alt": "The marking scheme's printed worked solution for 2023 HL Paper 2 Q9(a)(i), typeset as the State Examinations Commission set it. It reads: (a) (i) Square: l = l²/√140 = = 140 11.83.. l = 11.8 cm [1 d.p.] Mathematics – Higher Level",
+          "alt": "2023 HL Paper 2 Q9(a)(i). (a) (i) Square: l = l²/√140 = = 140 11.83.. l = 11.8 cm [1 d.p.]",
           "attribution": "SEC Leaving Certificate Mathematics 2023 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -10342,7 +10342,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2023-HL-paper-p059-i0",
           "src": "/exam-figures/maths/markbank/maths-2023-HL-paper-p059-i0.png",
           "srcHash": "dc7d0258bb50171ca05349b41736384f",
-          "alt": "The marking scheme's printed worked solution for 2023 HL Paper 2 Q9(a)(ii), typeset as the State Examinations Commission set it. It reads: (a) (ii) Hexagon: 140/6 area of one triangle 1/2 x² sin 60 = 140/6 x² = 140/(3sin 60) x = √ 3sin 140 60 = √ 280/3√3 280/3√3 x = 7 · 34 … = 7.3 [cm] [1 d.p.] OR Hexagon: 140/6 area of one triangle Let h = perpendicular height of one triangle h² + (1/2 x) 2 = x² h² = 3/4 x² h = √3/2 x 1/2 × x × √3/2 x = 140/6 x² = 280/3√3 x = 7.34 … . = 7.3 [cm] [1 d.p.] OR Total Area = area of two identical trapeziums 140 = 2 ( )/2 x ",
+          "alt": "2023 HL Paper 2 Q9(a)(ii). Hexagon: 140/6 area of one triangle. ½ x² sin 60 = 140/6. x² = 140/(3sin 60). x = √(140/(3sin 60)) = √(280/(3√3)). x = 7·34 … = 7.3 [cm] [1 d.p.] OR Hexagon: 140/6 area of one triangle. Let h = perpendicular height of one triangle. h² + (½x)² = x². h² = ¾x². h = (√3/2)x. ½ × x × (√3/2)x = 140/6. x² = 280/(3√3). x = 7.34 …. = 7.3 [cm] [1 d.p.] OR Total Area = area of two identical trapeziums. 140 = 2((x+2x)/2)(√3/2)x …….. h calculated above. 140 = (3√3/2)x². x² = 280/(3√3). x = 7.34 …. = 7.3 [cm] [1 d.p.]",
           "attribution": "SEC Leaving Certificate Mathematics 2023 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -10428,7 +10428,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2023-HL-paper-p060-i1",
           "src": "/exam-figures/maths/markbank/maths-2023-HL-paper-p060-i1.png",
           "srcHash": "4ecb1dbebf328de7d01f85c493660bbb",
-          "alt": "The marking scheme's printed worked solution for 2023 HL Paper 2 Q9(b)(ii), typeset as the State Examinations Commission set it. It reads: (b) (ii) cos 𝛼 = 8/|AC| = 7/8 so |AC| = 64/7 (|AC| 8)/2 64 8√15 7 |CD| = √( )/7 64 2 − 8² = 8√15/7 Area = 2 [/2 1 (8) (/7 8√15 )] = 64√15/7 = 35.410… =35.41 cm² [2 d.p.] OR 𝛼= 28 · 955° |AC| = 64/7 Area = 2 [/2 1 (8) ( )/7 64 sin 28 · 96] = 35 · 410.. = 35.41 cm² [2 d.p.], OR 𝛼= 28 · 955° tan 28.955 = |CD|/8 |CD| = 4.426 Area = 2[ 1/2 × 8 × 4.426] = 35.410 … = 35.41 cm² [2 d.p.] Mathematics – Higher Level",
+          "alt": "2023 HL Paper 2 Q9(b)(ii). cos α = 8/|AC| = 7/8 so |AC| = 64/7. |CD| = √((64/7)² − 8²) = 8√15/7. Area = 2[½(8)(8√15/7)] = 64√15/7 = 35.410… =35.41 cm² [2 d.p.] OR α = 28·955°. |AC| = 64/7. Area = 2[½(8)(64/7) sin 28·96] = 35·410.. = 35.41 cm² [2 d.p.], OR α = 28·955°. tan 28.955 = |CD|/8. |CD| = 4.426. Area = 2[½ × 8 × 4.426] = 35.410 … = 35.41 cm² [2 d.p.]",
           "attribution": "SEC Leaving Certificate Mathematics 2023 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -10472,7 +10472,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2023-HL-paper-p062-i0",
           "src": "/exam-figures/maths/markbank/maths-2023-HL-paper-p062-i0.png",
           "srcHash": "de4e3f746ce390cb1c2327f50ad329ed",
-          "alt": "The marking scheme's printed worked solution for 2023 HL Paper 2 Q9(c)(ii), typeset as the State Examinations Commission set it.",
+          "alt": "2023 HL Paper 2 Q9(c)(ii). Method 1. P = (−1, 0) Tangent at P: x = −1. Q = (−1/√2, 1/√2) Slope of tangent at Q = 1. Tangent at Q: y − 1/√2 = 1(x − −1/√2). y = x + √2. At x = −1: y = −1 + √2. Centre = (−1, −1 + √2) Radius = −1 + √2. OR Method 2. Triangle with r, P, 1 and 22·5°. r = tan 22·5°. tan 45° = (2 tan 22·5°)/(1 − tan² 22·5°). 1 = 2r/(1 − r²). r² + 2r − 1 = 0. r = (−2 ± √(2² − 4(1)(−1)))/(2(1)). r = −1 + √2. Centre = (−1, −1 + √2) Radius = −1 + √2. OR Method 3. Let (−1, k) be centre of s. (−1, 0) to (−1, k) = (−1/√2, 1/√2) to (−1, k). k = √((−1 − (−1/√2))² + (k − (1/√2))²). k = √((3 − 2√2)/2 + (2k² − 2√2k + 1)/2). 2k² = 4 − 2√2 − 2√2k + 2k². 2√2k = 4 − 2√2. k = (4 − 2√2)/(2√2) = −1 + √2. Centre = (−1, −1 + √2) Radius = −1 + √2",
           "attribution": "SEC Leaving Certificate Mathematics 2023 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -10558,7 +10558,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2023-HL-paper-p063-i1",
           "src": "/exam-figures/maths/markbank/maths-2023-HL-paper-p063-i1.png",
           "srcHash": "68bf434b55add9ac6ab96c02eb22cf14",
-          "alt": "The marking scheme's printed worked solution for 2023 HL Paper 2 Q10(a)(ii), typeset as the State Examinations Commission set it. It reads: Large cone: R = 15, L = 50 (a)(ii) Small cone: r = 12, l = 40 Surface area = 𝜋RL−𝜋rl + 𝜋r² = 𝜋(15)(50) −𝜋(12)(40) + 𝜋(12)² = 750𝜋−480𝜋+ 144𝜋= 414𝜋 1300 · 61. . = 1300.6 cm² [1d.p.] Mathematics – Higher Level",
+          "alt": "2023 HL Paper 2 Q10(a)(ii). Large cone: R = 15, L = 50 (a)(ii) Small cone: r = 12, l = 40 Surface area = 𝜋RL−𝜋rl + 𝜋r² = 𝜋(15)(50) −𝜋(12)(40) + 𝜋(12)² = 750𝜋−480𝜋+ 144𝜋= 414𝜋 1300 · 61. . = 1300.6 cm² [1d.p.]",
           "attribution": "SEC Leaving Certificate Mathematics 2023 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -10731,7 +10731,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2023-HL-paper-p065-i2",
           "src": "/exam-figures/maths/markbank/maths-2023-HL-paper-p065-i2.png",
           "srcHash": "5991ed679f6cd5e7821a92036be419d4",
-          "alt": "The marking scheme's printed worked solution for 2023 HL Paper 2 Q10(b)(iii), typeset as the State Examinations Commission set it. It reads: 1 + 2 + 3 = 6 1 + 2 + 4 = 7 1 + 2 + 5 = 8 1 + 2 + 6 = 9 1 + 3 + 4 = 8 1 + 3 + 5 = 9 2 + 3 + 4 = 9 7 possible combinations with 6 possible arrangements of each So 7 × 6 or 7 × 3! = 42 Mathematics – Higher Level",
+          "alt": "2023 HL Paper 2 Q10(b)(iii). 1 + 2 + 3 = 6 1 + 2 + 4 = 7 1 + 2 + 5 = 8 1 + 2 + 6 = 9 1 + 3 + 4 = 8 1 + 3 + 5 = 9 2 + 3 + 4 = 9 7 possible combinations with 6 possible arrangements of each So 7 × 6 or 7 × 3! = 42",
           "attribution": "SEC Leaving Certificate Mathematics 2023 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -10773,7 +10773,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2024-HL-paper-p005-i0",
           "src": "/exam-figures/maths/markbank/maths-2024-HL-paper-p005-i0.png",
           "srcHash": "43a95bc0e99eb82ea4e145e8ab9bfb6f",
-          "alt": "The marking scheme's printed worked solution for 2024 HL Paper 1 Q1(a), typeset as the State Examinations Commission set it. It reads: Detailed marking notes Note: The model solutions for each question are not intended to be exhaustive – there may be other correct solutions. Any Examiner unsure of the validity of the approach adopted by a particular candidate to a particular question should contact his / her Advising Examiner. (n−3)² = (√3n + 1) n² −6n + 9 = 3n + 1 n² −9n + 8 = 0 (n−8)(n−1) = 0 n = 8, n = 1 Answer: n = 8[as n = 1 gives −2 = √4 ]",
+          "alt": "2024 HL Paper 1 Q1(a). (n − 3)² = (√(3n + 1))². n² − 6n + 9 = 3n + 1. n² − 9n + 8 = 0. (n − 8)(n − 1) = 0. n = 8, n = 1. Answer: n = 8 [as n = 1 gives −2 = √4 ]",
           "attribution": "SEC Leaving Certificate Mathematics 2024 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -10815,7 +10815,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2024-HL-paper-p005-i1",
           "src": "/exam-figures/maths/markbank/maths-2024-HL-paper-p005-i1.png",
           "srcHash": "9fe8446be707f4a9a3310eb81b2dabdd",
-          "alt": "The marking scheme's printed worked solution for 2024 HL Paper 1 Q1(b), typeset as the State Examinations Commission set it. It reads: (b) 4/(2tt + 1) − 7/12tt = (4(12tt) − 7(2tt + 1))/(2tt + 1)(12tt) = 48t−14t−7 (2t + 1)(12t) 34t−7 (2t + 1)(12t) = Mathematics, Higher Level",
+          "alt": "2024 HL Paper 1 Q1(b). 4/(2t + 1) − 7/(12t) = (4(12t) − 7(2t + 1))/((2t + 1)(12t)) = (48t − 14t − 7)/((2t + 1)(12t)) = (34t − 7)/((2t + 1)(12t))",
           "attribution": "SEC Leaving Certificate Mathematics 2024 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -10857,7 +10857,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2024-HL-paper-p006-i0",
           "src": "/exam-figures/maths/markbank/maths-2024-HL-paper-p006-i0.png",
           "srcHash": "af0c2c30e3a93e4e63a6caa0d131d379",
-          "alt": "The marking scheme's printed worked solution for 2024 HL Paper 1 Q1(c), typeset as the State Examinations Commission set it. It reads: 1: x + 2y = 143 2x(-2): 4: (−2yy − 6ww = 148)/(xx − 6ww = 291) 3: 4x + 5w = 4 4x(4): 5: (4xx − 24ww = 1164)/(29ww = −1160) So w = −40 4: x−6(−40) = 291 So x = 51 1: 51 + 2y = 143 y = 46 So Mathematics, Higher Level",
+          "alt": "2024 HL Paper 1 Q1(c). 1: x + 2y = 143. 2x(−2): −2y − 6w = 148. 4: x − 6w = 291. 3: 4x + 5w = 4. 4x(4): 4x − 24w = 1164. 5: 29w = −1160. So w = −40. 4: x − 6(−40) = 291. So x = 51. 1: 51 + 2y = 143. So y = 46",
           "attribution": "SEC Leaving Certificate Mathematics 2024 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -10900,7 +10900,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2024-HL-paper-p007-i0",
           "src": "/exam-figures/maths/markbank/maths-2024-HL-paper-p007-i0.png",
           "srcHash": "cc45a0b1db0b34e79de14b9f20826c14",
-          "alt": "The marking scheme's printed worked solution for 2024 HL Paper 1 Q2(a), typeset as the State Examinations Commission set it. It reads: Method 1 z = −12 ± √(12)² −4(1)(261) 2(1) = (−12 ± √−900)/2 = (−12 ± 30ii)/2 = −6 + 15i and −6 −15i Accept as −6 ± 15i Method 2 Let z = x + y (where y ≠ 0), (x + y)² + 12(x + y) + 261 = 0 x² −y² + 2x + 12x + 12y + 261 = 0 Im: 2x + 12y = 0 y(2x + 12) = 0 ∴x = −6 Re: x² −y² + 12x + 261 = 0 36 −y² −72 + 261 = 0 y² = 225 y = ±15 z = −6 ± 15i Method 3 Let z = x + y Sum of the roots = -12 x + y + x−y = −12 2x = −12, ∴x = −",
+          "alt": "2024 HL Paper 1 Q2(a). Method 1. z = (−12 ± √((12)² − 4(1)(261)))/(2(1)) = (−12 ± √(−900))/2 = (−12 ± 30i)/2 = −6 + 15i and −6 − 15i. Accept as −6 ± 15i. Method 2. Let z = x + yi (where y ≠ 0), (x + yi)² + 12(x + yi) + 261 = 0. x² − y² + 2xyi + 12x + 12yi + 261 = 0. Im: 2xy + 12y = 0. y(2x + 12) = 0 ∴ x = −6. Re: x² − y² + 12x + 261 = 0. 36 − y² − 72 + 261 = 0. y² = 225. y = ±15. z = −6 ± 15i. Method 3. Let z = x + yi. Sum of the roots = −12. x + yi + x − yi = −12. 2x = −12, ∴ x = −6. Product of the roots = 261. (x + yi)(x − yi) = 261. x² + y² − 261 = 0. 36 + y² − 261 = 0. y² = 225. y = ±15. z = −6 ± 15i",
           "attribution": "SEC Leaving Certificate Mathematics 2024 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -10943,7 +10943,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2024-HL-paper-p008-i0",
           "src": "/exam-figures/maths/markbank/maths-2024-HL-paper-p008-i0.png",
           "srcHash": "26586c580d0dbc59be37f17c9750e08e",
-          "alt": "The marking scheme's printed worked solution for 2024 HL Paper 1 Q2(b), typeset as the State Examinations Commission set it. It reads: 2 = 2 r = √1² + (√3) 𝜃 = 300° (oooo − 60°) or 𝜃 = 5𝜋/3 (oooo − 𝜋/3) 9 = [2(cos 300 + isin 300)]₉ (1 + √3i) = 2⁹(cos 9(300) + isin 9(300)) = 512(−1 + 0i) = −512 Mathematics, Higher Level",
+          "alt": "2024 HL Paper 1 Q2(b). r = √(1² + (√3)²) = 2. θ = 300° (or −60°) or θ = 5π/3 (or −π/3). (1 + √3i)⁹ = [2(cos 300 + i sin 300)]⁹ = 2⁹(cos 9(300) + i sin 9(300)) = 512(−1 + 0i) = −512",
           "attribution": "SEC Leaving Certificate Mathematics 2024 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -11071,7 +11071,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2024-HL-paper-p010-i1",
           "src": "/exam-figures/maths/markbank/maths-2024-HL-paper-p010-i1.png",
           "srcHash": "2303b139e5791c013ae3d92dbd7b1eaf",
-          "alt": "The marking scheme's printed worked solution for 2024 HL Paper 1 Q3(b)(i), typeset as the State Examinations Commission set it. It reads: Co-ordinates of the point of contact f(2) = −21, so point is (2, −21) Slope of the tangent at x = 2 f′(x) = 6x² −18x + 5 f’(2) = −7 ... slope of tangent Equation of the tangent at x = 2 y−(−21) = −7(x−2) or equivalent Mathematics, Higher Level",
+          "alt": "2024 HL Paper 1 Q3(b)(i). Co-ordinates of the point of contact f(2) = −21, so point is (2, −21) Slope of the tangent at x = 2 f′(x) = 6x² −18x + 5 f’(2) = −7 ... slope of tangent Equation of the tangent at x = 2 y−(−21) = −7(x−2) or equivalent",
           "attribution": "SEC Leaving Certificate Mathematics 2024 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -11156,7 +11156,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2024-HL-paper-p011-i1",
           "src": "/exam-figures/maths/markbank/maths-2024-HL-paper-p011-i1.png",
           "srcHash": "96602e975bfb48ee2d12c369a5b0bf8d",
-          "alt": "The marking scheme's printed worked solution for 2024 HL Paper 1 Q3(c), typeset as the State Examinations Commission set it. It reads: (c) Slope of ll = 1/2 Lines drawn parallel to l and touching the graph of p(x) at x≈2 · 2 and x≈6 · 8 Mathematics, Higher Level",
+          "alt": "2024 HL Paper 1 Q3(c). Slope of l = 1/2. Lines drawn parallel to l and touching the graph of p(x) at x ≈ 2·2 and x ≈ 6·8",
           "attribution": "SEC Leaving Certificate Mathematics 2024 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -11198,7 +11198,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2024-HL-paper-p012-i0",
           "src": "/exam-figures/maths/markbank/maths-2024-HL-paper-p012-i0.png",
           "srcHash": "ac2eea95066d79b42d02e4b75b71c62e",
-          "alt": "The marking scheme's printed worked solution for 2024 HL Paper 1 Q4(a), typeset as the State Examinations Commission set it. It reads: f(x + h) = (x + h)² −7(x + h) −10 = x² + 2hx + h² −7x−7h−10 −f(x) = −x² + 7x + 10 f(x + h) −f(x) = 2hx + h² −7h (ff(xx + h) − ff(xx))/h = 2hxx/h + h²/h − 7h/h = 2x + h−7 h→0 lim (ff(xx + h) − ff(xx))/h = 2xx + 0 − 7 f′(x) = 2x−7",
+          "alt": "2024 HL Paper 1 Q4(a). f(x + h) = (x + h)² − 7(x + h) − 10 = x² + 2hx + h² − 7x − 7h − 10. −f(x) = −x² + 7x + 10. f(x + h) − f(x) = 2hx + h² − 7h. (f(x + h) − f(x))/h = 2hx/h + h²/h − 7h/h = 2x + h − 7. lim as h → 0 of (f(x + h) − f(x))/h = 2x + 0 − 7. f′(x) = 2x − 7",
           "attribution": "SEC Leaving Certificate Mathematics 2024 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -11282,7 +11282,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2024-HL-paper-p012-i2",
           "src": "/exam-figures/maths/markbank/maths-2024-HL-paper-p012-i2.png",
           "srcHash": "c6aed2e489b2830bdd020c2100448bcc",
-          "alt": "The marking scheme's printed worked solution for 2024 HL Paper 1 Q4(c), typeset as the State Examinations Commission set it. It reads: Answer: False Justification: Any correct justfication, for example, sketch of cubic with local min at (0, 5) and y-values below 5; or states: (0, 5) is only a local min. There might be points away from x = 0 that are below 5. Mathematics, Higher Level",
+          "alt": "2024 HL Paper 1 Q4(c). Answer: False Justification: Any correct justfication, for example, sketch of cubic with local min at (0, 5) and y-values below 5; or states: (0, 5) is only a local min. There might be points away from x = 0 that are below 5.",
           "attribution": "SEC Leaving Certificate Mathematics 2024 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -11409,7 +11409,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2024-HL-paper-p013-i2",
           "src": "/exam-figures/maths/markbank/maths-2024-HL-paper-p013-i2.png",
           "srcHash": "4d190d124a298a0fd9ef75b55bdb8045",
-          "alt": "The marking scheme's printed worked solution for 2024 HL Paper 1 Q5(c)(i), typeset as the State Examinations Commission set it. It reads: F₁(x) = 2024 x²⁰²³ F₂(x) = 2024 × 2023 x²⁰²² Index = 2024 −n At n = 2024, answer is a constant (x⁰) So at n = 2025 answer is 0 Answer: n = 2025 Mathematics, Higher Level",
+          "alt": "2024 HL Paper 1 Q5(c)(i), (ii). (i) F₁(x) = 2024 x²⁰²³. F₂(x) = 2024 × 2023 x²⁰²². (ii) Index = 2024 − n. At n = 2024, answer is a constant (x⁰). So at n = 2025 answer is 0. Answer: n = 2025",
           "attribution": "SEC Leaving Certificate Mathematics 2024 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -11494,7 +11494,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2024-HL-paper-p014-i1",
           "src": "/exam-figures/maths/markbank/maths-2024-HL-paper-p014-i1.png",
           "srcHash": "9ca3eae13925d5d023c7064c850970b0",
-          "alt": "The marking scheme's printed worked solution for 2024 HL Paper 1 Q6(b)(i), typeset as the State Examinations Commission set it. It reads: (b)(i) f(1∙2) = e^(9(1∙2)) = e^(10·8) = 49020 ∙8 … = 4·9 × 10⁴[1 D. P. ] Mathematics, Higher Level",
+          "alt": "2024 HL Paper 1 Q6(b)(i). (b)(i) f(1∙2) = e^(9(1∙2)) = e^(10·8) = 49020 ∙8 … = 4·9 × 10⁴[1 D. P. ]",
           "attribution": "SEC Leaving Certificate Mathematics 2024 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -11538,7 +11538,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2024-HL-paper-p015-i0",
           "src": "/exam-figures/maths/markbank/maths-2024-HL-paper-p015-i0.png",
           "srcHash": "d5fc5847df57cdc2ef74667dc03324c4",
-          "alt": "The marking scheme's printed worked solution for 2024 HL Paper 1 Q6(b)(ii), typeset as the State Examinations Commission set it. It reads: (b) (ii) ln Method/√xx = 3·5 1 ... LPC ln/√xx √xx = = ee³^·⁵ 3·5 ... ... HPC LPC x = (e^(3·5))² = e⁷ ln Method/√xx = 3·5 2 ... LPC 1/2 ln xx = 3·5 ... HPC ln x = 7 x = e⁷",
+          "alt": "2024 HL Paper 1 Q6(b)(ii). Method 1. ln √x = 3·5 … LPC. √x = e^(3·5) … HPC. x = (e^(3·5))² = e⁷. Method 2. ln √x = 3·5 … LPC. ½ ln x = 3·5 … HPC. ln x = 7. x = e⁷",
           "attribution": "SEC Leaving Certificate Mathematics 2024 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -11585,7 +11585,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2024-HL-paper-p015-i1",
           "src": "/exam-figures/maths/markbank/maths-2024-HL-paper-p015-i1.png",
           "srcHash": "0887766d86e7d1f7c75195c1bd538343",
-          "alt": "The marking scheme's printed worked solution for 2024 HL Paper 1 Q6(b)(iii), typeset as the State Examinations Commission set it. It reads: g(f(x)) = ln √e^(9x) (iii) = ln(ee⁹^x^x) 1/2 = ln ee 9xx/2 = 9xx/2 or 4∙5xx Mathematics, Higher Level",
+          "alt": "2024 HL Paper 1 Q6(b)(iii). g(f(x)) = ln √(e^(9x)) = ln (e^(9x))^(1/2) = ln e^(9x/2) = 9x/2 or 4·5x",
           "attribution": "SEC Leaving Certificate Mathematics 2024 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -11627,7 +11627,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2024-HL-paper-p016-i0",
           "src": "/exam-figures/maths/markbank/maths-2024-HL-paper-p016-i0.png",
           "srcHash": "ef3827536f1e1dc81d052036c6c179e5",
-          "alt": "The marking scheme's printed worked solution for 2024 HL Paper 1 Q7(a), typeset as the State Examinations Commission set it. It reads: 20% of 40000 = 8000 40% of 14000 = 5600 Gross tax = 13600 Net Pay = 54000 −(13600 −1775) = 54000 −11 825 = [€]42 175 Mathematics, Higher Level",
+          "alt": "2024 HL Paper 1 Q7(a). 20% of 40000 = 8000 40% of 14000 = 5600 Gross tax = 13600 Net Pay = 54000 −(13600 −1775) = 54000 −11 825 = [€]42 175",
           "attribution": "SEC Leaving Certificate Mathematics 2024 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -11671,7 +11671,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2024-HL-paper-p017-i0",
           "src": "/exam-figures/maths/markbank/maths-2024-HL-paper-p017-i0.png",
           "srcHash": "59c7d312a0939ab6aa085ad91451d629",
-          "alt": "The marking scheme's printed worked solution for 2024 HL Paper 1 Q7(b)(i), typeset as the State Examinations Commission set it.",
+          "alt": "2024 HL Paper 1 Q7(b)(i), (ii). (i) 1647·75/1·00279, 1647·75/(1·00279)², and 1647·75/(1·00279)³. (ii) Method 1: 1647·75/1·00279 + 1647·75/(1·00279)² + … 1647·75/(1·00279)³⁰⁰. Sₙ = [(1647·75/1·00279)[1 − (1/1·00279)³⁰⁰]]/[1 − 1/1·00279] = €334562.61 …. = €334563 [nearest euro]. Method 2: 1647·75 = P (0·00279(1·00279)³⁰⁰)/((1·00279)³⁰⁰ − 1). P = 1647·75[(1·00279)³⁰⁰ − 1]/(0·00279(1·00279)³⁰⁰) = €334 562.61 = €334563 [nearest euro]",
           "attribution": "SEC Leaving Certificate Mathematics 2024 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -11714,7 +11714,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2024-HL-paper-p018-i0",
           "src": "/exam-figures/maths/markbank/maths-2024-HL-paper-p018-i0.png",
           "srcHash": "1a62ffa39da09071ffaea1656ab54748",
-          "alt": "The marking scheme's printed worked solution for 2024 HL Paper 1 Q7(c)(i), typeset as the State Examinations Commission set it. It reads: (i) dddd/dddd = 5000(0 · 04)ee⁰^·⁰⁴^t^t = 200e^(0·04t) t = 3 · 5: dddd/dddd = 5000(0 · 04)ee⁰^·⁰⁴⁽³^·⁵^) = 200e^(0·14) = 230 · 05 = 230 [nearest € per year]",
+          "alt": "2024 HL Paper 1 Q7(c)(i). dF/dt = 5000(0·04)e^(0·04t) = 200e^(0·04t). t = 3·5: dF/dt = 5000(0·04)e^(0·04(3·5)) = 200e^(0·14) = 230·05 = 230 [nearest € per year]",
           "attribution": "SEC Leaving Certificate Mathematics 2024 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -11758,7 +11758,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2024-HL-paper-p018-i1",
           "src": "/exam-figures/maths/markbank/maths-2024-HL-paper-p018-i1.png",
           "srcHash": "af53733b10f9c11d87bb951935326a7e",
-          "alt": "The marking scheme's printed worked solution for 2024 HL Paper 1 Q7(c)(ii), typeset as the State Examinations Commission set it. It reads: (c) (ii) 1/5 ∫ 0 5 (5000ee⁰^·⁰⁴^t^t)dddd = 1/5 (5000) [ee⁰^·⁰⁴^t^t/(0 · 04) ] 5 0 = 1000 (ee⁰^·⁰⁴⁽⁵^)/(0 · 04) − ee⁰^·⁰⁴⁽⁰^)/(0 · 04) ) = €5535 ∙06.. = €5535 [nearest euro] Mathematics, Higher Level",
+          "alt": "2024 HL Paper 1 Q7(c)(ii). 1/5 ∫₀⁵ (5000e^(0·04t)) dt = 1/5 (5000) [e^(0·04t)/(0·04)]₀⁵ = 1000(e^(0·04(5))/(0·04) − e^(0·04(0))/(0·04)) = €5535·06.. = €5535 [nearest euro]",
           "attribution": "SEC Leaving Certificate Mathematics 2024 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -11802,7 +11802,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2024-HL-paper-p019-i0",
           "src": "/exam-figures/maths/markbank/maths-2024-HL-paper-p019-i0.png",
           "srcHash": "c929f08682fe5e6824021149639f79b5",
-          "alt": "The marking scheme's printed worked solution for 2024 HL Paper 1 Q7(c)(iii), typeset as the State Examinations Commission set it. It reads: e^(0·04) = 1 · 04081… AER = 4 · 08% [2DP] OR F(0) = 5000e^(0.04(0)) = 5000 F(1) = 5000e^(0.04(1)) = 5204.053 … F(1) −F(0) = 204.053 … AER = (204.053 …)/5000 × 100 = 4 ∙08% [2DP] OR (5204 ∙ 053 …)/5000 = 1 ∙ 04081 … AER = 4 · 08% [2DP] Mathematics, Higher Level",
+          "alt": "2024 HL Paper 1 Q7(c)(iii). e^(0·04) = 1 · 04081… AER = 4 · 08% [2DP] OR F(0) = 5000e^(0.04(0)) = 5000 F(1) = 5000e^(0.04(1)) = 5204.053 … F(1) −F(0) = 204.053 … AER = (204.053 …)/5000 × 100 = 4 ∙08% [2DP] OR (5204 ∙ 053 …)/5000 = 1 ∙ 04081 … AER = 4 · 08% [2DP]",
           "attribution": "SEC Leaving Certificate Mathematics 2024 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -11845,7 +11845,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2024-HL-paper-p021-i0",
           "src": "/exam-figures/maths/markbank/maths-2024-HL-paper-p021-i0.png",
           "srcHash": "c55691d610b20dc3219ea14bc9c8b170",
-          "alt": "The marking scheme's printed worked solution for 2024 HL Paper 1 Q8(b), typeset as the State Examinations Commission set it. It reads: Max = 21 + 19(1) = 40 Min = 21 −19(1) = 2 OR S′(t) = −(19) ( 2𝜋/365) sin 2𝜋/365 S′(t) = 0 −(19) ( 2𝜋/365) sin 2𝜋/365 = 0 2𝜋/365 = 0 2𝜋/365 = 𝜋 Max ⇒ = tt SS(0) = 0 ⇒ tt = 365/2 = 40 Min = SS (365/2 = 2",
+          "alt": "2024 HL Paper 1 Q8(b). Max = 21 + 19(1) = 40. Min = 21 − 19(1) = 2. OR S′(t) = −(19)(2π/365) sin(2πt/365). S′(t) = 0. −(19)(2π/365) sin(2πt/365) = 0. 2πt/365 = 0 ⇒ t = 0. Max = S(0) = 40. 2πt/365 = π ⇒ t = 365/2. Min = S(365/2) = 2",
           "attribution": "SEC Leaving Certificate Mathematics 2024 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -11932,7 +11932,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2024-HL-paper-p021-i2",
           "src": "/exam-figures/maths/markbank/maths-2024-HL-paper-p021-i2.png",
           "srcHash": "3c86a914cdbbc727400fd23a069de0f5",
-          "alt": "The marking scheme's printed worked solution for 2024 HL Paper 1 Q8(d), typeset as the State Examinations Commission set it. It reads: Graph L Any valid justification, for example: −2 ∙4 + 0 · 03t is linear with a positive slope and so it will make the trigonometric function S(t) go upwards over time Mathematics, Higher Level",
+          "alt": "2024 HL Paper 1 Q8(d). Graph L Any valid justification, for example: −2 ∙4 + 0 · 03t is linear with a positive slope and so it will make the trigonometric function S(t) go upwards over time",
           "attribution": "SEC Leaving Certificate Mathematics 2024 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -11976,7 +11976,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2024-HL-paper-p022-i0",
           "src": "/exam-figures/maths/markbank/maths-2024-HL-paper-p022-i0.png",
           "srcHash": "3ada25be2470efe07ef5a75e4d29c691",
-          "alt": "The marking scheme's printed worked solution for 2024 HL Paper 1 Q8(e), typeset as the State Examinations Commission set it. It reads: (e) CC′(tt) = 0∙03 − 38𝜋/365 sin (2𝜋/365) = 0 0∙03 = 38𝜋/365 sin (2𝜋/365) (0 · 03(365))/38𝜋 = sin (2𝜋/365) sin^−¹ (0/38𝜋 · 03(365) ) = 2𝜋/365 0 · 09185 = 2𝜋/365 t = 5 · 336 = 5 [days] [∈ℕ] Mathematics, Higher Level",
+          "alt": "2024 HL Paper 1 Q8(e). C′(t) = 0·03 − (38π/365) sin(2πt/365) = 0. 0·03 = (38π/365) sin(2πt/365). (0·03(365))/(38π) = sin(2πt/365). sin⁻¹((0·03(365))/(38π)) = 2πt/365. 0·09185 = 2πt/365. t = 5·336 = 5 [days] [∈ ℕ]",
           "attribution": "SEC Leaving Certificate Mathematics 2024 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -12068,7 +12068,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2024-HL-paper-p023-i1",
           "src": "/exam-figures/maths/markbank/maths-2024-HL-paper-p023-i1.png",
           "srcHash": "9540565b07a31b5961e38a640634cf95",
-          "alt": "The marking scheme's printed worked solution for 2024 HL Paper 1 Q9(b)(i), typeset as the State Examinations Commission set it. It reads: CC = 𝜋(yy)²/3 (3(8) − yy) = 36𝜋 [ yy²/3 (24 − yy) = 36yy] yy/3 (24 − yy) = 36 yy/3 (24 − yy) = 36 24y−y² = 108 y² −24y + 108 = 0 (y−6)(y−18) = 0 y = 6, y = 18 Ans: y = 6 [as y ≤ 8]",
+          "alt": "2024 HL Paper 1 Q9(b)(i), (ii). (i) C = π(y)²/3 (3(8) − y) = 36πy. [y²/3 (24 − y) = 36y] y/3 (24 − y) = 36. (ii) y/3 (24 − y) = 36. 24y − y² = 108. y² − 24y + 108 = 0. (y − 6)(y − 18) = 0. y = 6, y = 18. Ans: y = 6 [as y ≤ 8]",
           "attribution": "SEC Leaving Certificate Mathematics 2024 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -12155,7 +12155,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2024-HL-paper-p024-i0",
           "src": "/exam-figures/maths/markbank/maths-2024-HL-paper-p024-i0.png",
           "srcHash": "a4ff0c9bc755d1070d1f3b15bda55968",
-          "alt": "The marking scheme's printed worked solution for 2024 HL Paper 1 Q9(d), typeset as the State Examinations Commission set it. It reads: (d) dddd/dddd = 450 VV = 𝜋/12 xx³ dddd/dddd = 𝜋/4 xx² dddd/dddd = 4/𝜋xx² dddd/dddd = dddd/dddd × dddd/dddd dddd/dddd = 4/𝜋xx² × 450 = 1800/𝜋xx² At xx = 20 dddd/dddd = 1800/𝜋(20)2 = 1 · 4 [cm/sec]",
+          "alt": "2024 HL Paper 1 Q9(d). dV/dt = 450. V = (π/12)x³. dV/dx = (π/4)x². dx/dV = 4/(πx²). dx/dt = dx/dV × dV/dt. dx/dt = 4/(πx²) × 450 = 1800/(πx²). At x = 20 dx/dt = 1800/(π(20)²) = 1·4 [cm/sec]",
           "attribution": "SEC Leaving Certificate Mathematics 2024 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -12240,7 +12240,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2024-HL-paper-p025-i0",
           "src": "/exam-figures/maths/markbank/maths-2024-HL-paper-p025-i0.png",
           "srcHash": "4f2d865bb7962c83de3baaad068fb63d",
-          "alt": "The marking scheme's printed worked solution for 2024 HL Paper 1 Q10(a)(i), typeset as the State Examinations Commission set it. It reads: W(15) = 0 · 667(15) + 1 · 5(15)² −0 · 025(15)³ (a)(i) = 263.13 = 263 [mm] [∈ℕ]",
+          "alt": "2024 HL Paper 1 Q10(a)(i). W(15) = 0·667(15) + 1·5(15)² − 0·025(15)³ = 263.13 = 263 [mm] [∈ ℕ]",
           "attribution": "SEC Leaving Certificate Mathematics 2024 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -12326,7 +12326,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2024-HL-paper-p025-i2",
           "src": "/exam-figures/maths/markbank/maths-2024-HL-paper-p025-i2.png",
           "srcHash": "3e1dfed7073c5eb303c843e2321a569a",
-          "alt": "The marking scheme's printed worked solution for 2024 HL Paper 1 Q10(b), typeset as the State Examinations Commission set it. It reads: 1 · 1 + 2 · 73x−0 · 078x² > 24 0.078x² −2.73x + 22 · 9 < 0 Roots: xx = (2·73±√(2·73)²−4(0.078)(22·9))/2(0·078) = 21 · 06 or 13 ∙94 So 14 ≤ x ≤ 21 Mathematics, Higher Level",
+          "alt": "2024 HL Paper 1 Q10(b). 1·1 + 2·73x − 0·078x² > 24. 0.078x² − 2.73x + 22·9 < 0. Roots: x = (2·73 ± √((2·73)² − 4(0.078)(22·9)))/(2(0·078)) = 21·06 or 13·94. So 14 ≤ x ≤ 21",
           "attribution": "SEC Leaving Certificate Mathematics 2024 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -12456,7 +12456,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2024-HL-paper-p027-i1",
           "src": "/exam-figures/maths/markbank/maths-2024-HL-paper-p027-i1.png",
           "srcHash": "da97748049de3315e8c1d2de47de8e54",
-          "alt": "The marking scheme's printed worked solution for 2024 HL Paper 1 Q10(d), typeset as the State Examinations Commission set it. It reads: Answer: Option 1 Option 1: 0∙9p−r Option 2: 0·9(p−r)OR 0·9p−0·9r Mathematics, Higher Level",
+          "alt": "2024 HL Paper 1 Q10(d). Answer: Option 1 Option 1: 0∙9p−r Option 2: 0·9(p−r)OR 0·9p−0·9r",
           "attribution": "SEC Leaving Certificate Mathematics 2024 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -12499,7 +12499,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2024-HL-paper-p031-i0",
           "src": "/exam-figures/maths/markbank/maths-2024-HL-paper-p031-i0.png",
           "srcHash": "5ebe46d834c51340cd62466f4f8ab818",
-          "alt": "The marking scheme's printed worked solution for 2024 HL Paper 2 Q1(a)(i), typeset as the State Examinations Commission set it. It reads: Detailed marking notes Note: The model solutions for each question are not intended to be exhaustive – there may be other correct solutions. Any Examiner unsure of the validity of the approach adopted by a particular candidate to a particular question should contact his / her Advising Examiner. Mode = 34 so a = 4 Range = 49 … 69 −20 = 49 So b = 0 and c = 9 (iii) Median = (\"4dd\"+45)/2 = 43·5 \"4d\" + 45 = 87 “4d” = 42 S",
+          "alt": "2024 HL Paper 2 Q1(a)(i)–(iii). (i) Mode = 34 so a = 4. (ii) Range = 49 … 69 − 20 = 49. So b = 0 and c = 9. (iii) Median = (“4d” + 45)/2 = 43·5. “4d” + 45 = 87. “4d” = 42. So d = 2",
           "attribution": "SEC Leaving Certificate Mathematics 2024 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -12534,7 +12534,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2024-HL-paper-p031-i1",
           "src": "/exam-figures/maths/markbank/maths-2024-HL-paper-p031-i1.png",
           "srcHash": "a699ce0bca707df98db0a83977f1e2d2",
-          "alt": "The marking scheme's printed worked solution for 2024 HL Paper 2 Q1(b), typeset as the State Examinations Commission set it. It reads: A valid description, for example: Everyone improved but the stronger swimmers improved to a greater extent than the weaker swimmers. r = 0∙91451 … = 0∙9145 [4 D.P.] Mathematics – Higher Level",
+          "alt": "2024 HL Paper 2 Q1(b), (c). (b) A valid description, for example: Everyone improved but the stronger swimmers improved to a greater extent than the weaker swimmers. (c) r = 0·91451 … = 0·9145 [4 D.P.]",
           "attribution": "SEC Leaving Certificate Mathematics 2024 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -12702,7 +12702,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2024-HL-paper-p032-i3",
           "src": "/exam-figures/maths/markbank/maths-2024-HL-paper-p032-i3.png",
           "srcHash": "f3efc4bfb84dd618c5ab29fbb37108ec",
-          "alt": "The marking scheme's printed worked solution for 2024 HL Paper 2 Q2(d), typeset as the State Examinations Commission set it. It reads: If it is raining I am more likely to wear a coat than if it isn’t Mathematics – Higher Level",
+          "alt": "2024 HL Paper 2 Q2(d). If it is raining I am more likely to wear a coat than if it isn’t",
           "attribution": "SEC Leaving Certificate Mathematics 2024 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -12744,7 +12744,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2024-HL-paper-p033-i0",
           "src": "/exam-figures/maths/markbank/maths-2024-HL-paper-p033-i0.png",
           "srcHash": "bc1218bb1fcf13d009f67427ff98a429",
-          "alt": "The marking scheme's printed worked solution for 2024 HL Paper 2 Q3(a), typeset as the State Examinations Commission set it. It reads: (a) Area of AAAAAA = 1/2 (10)(13) sin 110 = 61∙08. . Area of A = 2(61∙08 … ) = 122∙16 … = 122 [cm²] [nearest cm²] OR Area of A = (10)(13) sin 110 = 122∙16 … = 122 [cm²] [nearest cm²]",
+          "alt": "2024 HL Paper 2 Q3(a). Area of ABC = 1/2 (10)(13) sin 110 = 61·08.. Area of ABCD = 2(61·08 …) = 122·16 … = 122 [cm²] [nearest cm²]. OR Area of ABCD = (10)(13) sin 110 = 122·16 … = 122 [cm²] [nearest cm²]",
           "attribution": "SEC Leaving Certificate Mathematics 2024 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -12786,7 +12786,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2024-HL-paper-p033-i1",
           "src": "/exam-figures/maths/markbank/maths-2024-HL-paper-p033-i1.png",
           "srcHash": "b4165921dd3df11a0b5f4c694a83b7e3",
-          "alt": "The marking scheme's printed worked solution for 2024 HL Paper 2 Q3(b), typeset as the State Examinations Commission set it. It reads: (b) Reference/√3 angle in 1st and 4^t^h quadrants cos−1 √3/2 = 30° or 330° 2X = 30°, 330°, 390°, 690° X = 15°, 165°, 195°, 345°",
+          "alt": "2024 HL Paper 2 Q3(b). Reference angle in 1st and 4th quadrants. cos⁻¹(√3/2) = 30° or 330°. 2X = 30°, 330°, 390°, 690°. X = 15°, 165°, 195°, 345°",
           "attribution": "SEC Leaving Certificate Mathematics 2024 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -12828,7 +12828,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2024-HL-paper-p033-i2",
           "src": "/exam-figures/maths/markbank/maths-2024-HL-paper-p033-i2.png",
           "srcHash": "235c817bd29b4390eb56995d824819c9",
-          "alt": "The marking scheme's printed worked solution for 2024 HL Paper 2 Q3(c), typeset as the State Examinations Commission set it. It reads: (c) (sin 𝜃)/45 = (sin 25)/15√3 25/15√3 sin 𝜃 = 45(0.4226)/15√3 45(0.4226)/15√3 = 0.73196 sin 𝜃= 0.73196 … 47.05° angle in 1st and 2nd quadrants 𝜃= 47.05° or 𝜃= 132.95° 𝜃= 47° or 𝜃= 133° [nearest degree] Mathematics – Higher Level",
+          "alt": "2024 HL Paper 2 Q3(c). (sin θ)/45 = (sin 25)/(15√3). sin θ = 45(0.4226)/(15√3) = 0.73196. sin θ = 0.73196 … 47.05° angle in 1st and 2nd quadrants. θ = 47.05° or θ = 132.95°. θ = 47° or θ = 133° [nearest degree]",
           "attribution": "SEC Leaving Certificate Mathematics 2024 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -12913,7 +12913,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2024-HL-paper-p034-i1",
           "src": "/exam-figures/maths/markbank/maths-2024-HL-paper-p034-i1.png",
           "srcHash": "5ad3a4a10106a88c8742b76e9671223c",
-          "alt": "The marking scheme's printed worked solution for 2024 HL Paper 2 Q4(b), typeset as the State Examinations Commission set it. It reads: Any valid proof, for example: Construction: Draw a line through B parallel to D. Where this cuts A and C, label X and Y, respectively. Proof: |A| = |B| ... given |∠X| = |∠B| ... alternate |∠X| = |∠C| ... vertically opposite So ΔX≡ΔY ... ASA Therefore |BX| = |B| ... congruency But D is a parallelogram, as the opposite sides are parallel. So |B| = |D| ... opposite sides of a parallelogram Similarly, |B| = |E|. So |D| =",
+          "alt": "2024 HL Paper 2 Q4(b). Any valid proof, for example: Construction: Draw a line through B parallel to DF. Where this cuts AD and CF, label X and Y, respectively. Proof: |AB| = |BC| … given. |∠XAB| = |∠BCY| … alternate. |∠XBA| = |∠CBY| … vertically opposite. So ΔXBA ≡ ΔYBC … ASA. Therefore |BX| = |BY| … congruency. But DEBX is a parallelogram, as the opposite sides are parallel. So |BX| = |DE| … opposite sides of a parallelogram. Similarly, |BY| = |EF|. So |DE| = |EF|.",
           "attribution": "SEC Leaving Certificate Mathematics 2024 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -12956,7 +12956,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2024-HL-paper-p035-i0",
           "src": "/exam-figures/maths/markbank/maths-2024-HL-paper-p035-i0.png",
           "srcHash": "6d9f15f04293d0ef5d6b65f0623e9374",
-          "alt": "The marking scheme's printed worked solution for 2024 HL Paper 2 Q5(a)(i), typeset as the State Examinations Commission set it. It reads: Q5 Model Solution – 30 Marks x² + y² + 4x−6y + 5 = 0 f = −3 g = 2, Centre = (−2, 3) r = √g² + f² −c = √(2)² + (−3)² −5 = 2√2",
+          "alt": "2024 HL Paper 2 Q5(a)(i). x² + y² + 4x − 6y + 5 = 0. g = 2, f = −3. Centre = (−2, 3). r = √(g² + f² − c) = √((2)² + (−3)² − 5) = 2√2",
           "attribution": "SEC Leaving Certificate Mathematics 2024 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -12999,7 +12999,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2024-HL-paper-p035-i1",
           "src": "/exam-figures/maths/markbank/maths-2024-HL-paper-p035-i1.png",
           "srcHash": "bef6a4131235275dfb9d2b7f919d00ec",
-          "alt": "The marking scheme's printed worked solution for 2024 HL Paper 2 Q5(a)(ii), typeset as the State Examinations Commission set it. It reads: Centre of c = (2, −1) Radius of c = √72 = 6√2 = (Distance between centres)/(√(2 − (−2))² + (−1 − 3)²) = = (√(2 −)/(√16 + 16) (−2))² + (−1 − 3)² = = √16/4√2 + 16 = Difference/6√2 − between/2√2 radii = = 6√2/4√2 − 2√2 4√2 = 4√2 Therefore, circles touch internally Mathematics – Higher Level",
+          "alt": "2024 HL Paper 2 Q5(a)(ii). Centre of c = (2, −1). Radius of c = √72 = 6√2. Distance between centres = √((2 − (−2))² + (−1 − 3)²) = √(16 + 16) = 4√2. Difference between radii = 6√2 − 2√2 = 4√2. 4√2 = 4√2. Therefore, circles touch internally",
           "attribution": "SEC Leaving Certificate Mathematics 2024 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -13041,7 +13041,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2024-HL-paper-p036-i0",
           "src": "/exam-figures/maths/markbank/maths-2024-HL-paper-p036-i0.png",
           "srcHash": "71f31bb22eca7ce3032d1ef741ec15bf",
-          "alt": "The marking scheme's printed worked solution for 2024 HL Paper 2 Q5(b), typeset as the State Examinations Commission set it. It reads: Q5 Model Solution – 30 Marks Centre = (9, k) So distance from (7,10) to (9, k) = distance from (12,8) to (9, kk)/(√(9 − 7)² + (kk − 10)²) = √(12 − 9)² + (8 − kk)² 4 + k² −20k + 100 = 9 + 64 −16k + k² 4k = 31 kk = 31/4 So, centre = (9, 31/4 ) Radius = √(9 − 7)² + ( 31/4 − 10) 2 = √145/4 Eqn: (xx − 9)² + (yy − 31/4 ) 2 = 145/16 OR Centre = (−g, −f) = (9, k) ∴ g = −9 … E A (7,10): 7² + 10² + 2g(7) + 2f(10) + c = 0 … E B",
+          "alt": "2024 HL Paper 2 Q5(b). Centre = (9, k). So distance from (7,10) to (9,k) = distance from (12,8) to (9,k). √((9 − 7)² + (k − 10)²) = √((12 − 9)² + (8 − k)²). 4 + k² − 20k + 100 = 9 + 64 − 16k + k². 4k = 31. k = 31/4. So, centre= (9, 31/4). Radius = √((9 − 7)² + (31/4 − 10)²) = √145/4. Eqn: (x − 9)² + (y − 31/4)² = 145/16. OR Centre = (−g, −f) = (9, k) ∴ g = −9 … Eqn A. (7,10): 7² + 10² + 2g(7) + 2f(10) + c = 0 … Eqn B. So: 20f + c = −23. (12,8): 12² + 8² + 2g(12) + 2f(8) + c = 0....Eqn C. So: 16f + c = 8. From B and C: f = −31/4, c = 132. Eqn: x² + y² − 18x − (31/2)y + 132 = 0. OR Method 3. Consider the chord joining (7,10) and (12,8). Midpoint =(19/2, 9), Slope = −2/5. Therefore Eq. of line perpendicular to chord passing through the point (19/2, 9): y − 9 = (5/2)(x − 19/2). (9, k) ∈ y − 9 = (5/2)(x − 19/2). k − 9 = (5/2)(9 − 19/2). k = 31/4. So, centre= (9, 31/4). Radius = √((9 − 7)² + (31/4 − 10)²) = √145/4. Eqn: (x − 9)² + (y − 31/4)² = 145/16",
           "attribution": "SEC Leaving Certificate Mathematics 2024 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -13089,7 +13089,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2024-HL-paper-p037-i0",
           "src": "/exam-figures/maths/markbank/maths-2024-HL-paper-p037-i0.png",
           "srcHash": "385cb4c8f6482bbe0ded974e88134bfa",
-          "alt": "The marking scheme's printed worked solution for 2024 HL Paper 2 Q6(a), typeset as the State Examinations Commission set it. It reads: (1, 13) →+5 and−2 →(6, 11) (6, 11) →+3(5) and 3(−2) →B(21, 5) OR (1, 13) →+5 and−2 →(6, 11) (1, 13) →+4(5) and 4(−2) →B(21, 5) OR B = (x₂, y₂), m: n = 1: 3 (6, 11) = ( (1(xx₂) + 3(1))/(1 + 3) , (1(yy₂) + 3(13))/(1 + 3) ) 6 = (xx₂ + 3)/4 and 11 = (yy₂ + 39)/4 x₂ = 21 and y₂ = 5 B = (21, 5)",
+          "alt": "2024 HL Paper 2 Q6(a). (1, 13) → +5 and −2 → (6, 11). (6, 11) → +3(5) and 3(−2) → B(21, 5). OR (1, 13) → +5 and −2 → (6, 11). (1, 13) → +4(5) and 4(−2) → B(21, 5). OR B = (x₂, y₂), m:n = 1:3. (6, 11) = ((1(x₂)+3(1))/(1+3), (1(y₂)+3(13))/(1+3)). 6 = (x₂+3)/4 and 11 = (y₂+39)/4. x₂ = 21 and y₂ = 5. B = (21, 5)",
           "attribution": "SEC Leaving Certificate Mathematics 2024 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -13131,7 +13131,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2024-HL-paper-p037-i1",
           "src": "/exam-figures/maths/markbank/maths-2024-HL-paper-p037-i1.png",
           "srcHash": "cae6560340a1755b260f2836b179eb58",
-          "alt": "The marking scheme's printed worked solution for 2024 HL Paper 2 Q6(b), typeset as the State Examinations Commission set it.",
+          "alt": "2024 HL Paper 2 Q6(b). (4/3)x − y − 11 = 0. Perpendicular distance: = |(4/3)(5) + (−1)(−2) − 11|/√((4/3)² + (−1)²) = |−7|/5 = 1·4 [units]",
           "attribution": "SEC Leaving Certificate Mathematics 2024 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -13220,7 +13220,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2024-HL-paper-p039-i0",
           "src": "/exam-figures/maths/markbank/maths-2024-HL-paper-p039-i0.png",
           "srcHash": "ca8d745c4c6b95282c686567ccdb4b7e",
-          "alt": "The marking scheme's printed worked solution for 2024 HL Paper 2 Q7(a)(i), typeset as the State Examinations Commission set it. It reads: (a) (i) zz = (50 − 48·2)/10·6 = 0·1698 P(z < 0·17) = 0∙5675 o 56·75% (a)(ii) Oldest 10% ∴90% less than ‘A’ years old So, z = 1·28 (or 1·29) 1·28 = (AA − 48·2)/10·6 A = 61·768 Using z = 1·29, A = 61·874 A = 62 [nearest whole number]",
+          "alt": "2024 HL Paper 2 Q7(a)(i). z = (50 − 48·2)/10·6 = 0·1698. P(z < 0·17) = 0·5675 or 56·75%",
           "attribution": "SEC Leaving Certificate Mathematics 2024 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -13263,7 +13263,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2024-HL-paper-p039-i1",
           "src": "/exam-figures/maths/markbank/maths-2024-HL-paper-p039-i1.png",
           "srcHash": "ab40836d1d4ddd41f4294959adc5d59d",
-          "alt": "The marking scheme's printed worked solution for 2024 HL Paper 2 Q7(b)(i), typeset as the State Examinations Commission set it. It reads: (b) (i) 2 successes: (⁶ 2) ( 1/5) 2 ( 4/5) 4 = 768/3125 = 0·24576 Mathematics – Higher Level",
+          "alt": "2024 HL Paper 2 Q7(b)(i). 2 successes: (6 choose 2)(1/5)²(4/5)⁴ = 768/3125 = 0·24576",
           "attribution": "SEC Leaving Certificate Mathematics 2024 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -13307,7 +13307,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2024-HL-paper-p040-i0",
           "src": "/exam-figures/maths/markbank/maths-2024-HL-paper-p040-i0.png",
           "srcHash": "5e70deafea5f111079a289a368619510",
-          "alt": "The marking scheme's printed worked solution for 2024 HL Paper 2 Q7(b)(ii), typeset as the State Examinations Commission set it. It reads: (b)(ii) (nn 0) (1/5) 0 (4/5) nn = 0· 0047 0·8ⁿ = 0·0047 nn = (llll 0·0047)/(llll 0·8) n = 24 ∙021.. n = 24",
+          "alt": "2024 HL Paper 2 Q7(b)(ii). (n choose 0)(1/5)⁰(4/5)ⁿ = 0·0047. 0·8ⁿ = 0·0047. n = (ln 0·0047)/(ln 0·8). n = 24·021.. n = 24",
           "attribution": "SEC Leaving Certificate Mathematics 2024 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -13350,7 +13350,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2024-HL-paper-p040-i1",
           "src": "/exam-figures/maths/markbank/maths-2024-HL-paper-p040-i1.png",
           "srcHash": "d09f399d2e658435f5b4683ed65e0224",
-          "alt": "The marking scheme's printed worked solution for 2024 HL Paper 2 Q7(c), typeset as the State Examinations Commission set it. It reads: (c) Booked: (0∙45) ( 1/3) + (0∙55) ( 2/5) = 37/100 Booked on new system: (0∙55) ( 2/5) = 11/50 Probability = (11/50) = 22 = 59% [∈ ℕ] Probability = 50)/37 ( (11 100) = 22/37 = 59% [∈ ℕ] ( 37/100) 37 Mathematics – Higher Level",
+          "alt": "2024 HL Paper 2 Q7(c). Booked: (0·45)(1/3) + (0·55)(2/5) = 37/100. Booked on new system: (0·55)(2/5) = 11/50. Probability = (11/50)/(37/100) = 22/37 = 59% [∈ ℕ]",
           "attribution": "SEC Leaving Certificate Mathematics 2024 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -13393,7 +13393,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2024-HL-paper-p041-i0",
           "src": "/exam-figures/maths/markbank/maths-2024-HL-paper-p041-i0.png",
           "srcHash": "71f2ef6e288172c0b4cc45a817f1f7f9",
-          "alt": "The marking scheme's printed worked solution for 2024 HL Paper 2 Q7(d), typeset as the State Examinations Commission set it. It reads: Null Hypothesis: p = 0·75 or similar (for example, “in 2024, PK Hotels were rated the best hotel chain in Europe by 75% of their customers”) Alternative Hypothesis: P ≠ 0·75 or similar Calculations: Conf Int: 0·765 ± 1/√1000 1/√1000 = 0∙765 ± 0∙0316… So 0∙7334 < p < 0∙7966 Conclusion: Fail to reject H₀ or there is not enough evidence to conclude that this percentage has changed. Accept: the percentage has not changed",
+          "alt": "2024 HL Paper 2 Q7(d). Null Hypothesis: p = 0·75 or similar (for example, “in 2024, PK Hotels were rated the best hotel chain in Europe by 75% of their customers”). Alternative Hypothesis: P ≠ 0·75 or similar. Calculations: Conf Int: 0·765 ± 1/√1000 = 0·765 ± 0·0316... So 0·7334 < p < 0·7966. Conclusion: Fail to reject H₀ or there is not enough evidence to conclude that this percentage has changed. Accept: the percentage has not changed, or similar. Reason: 0·75 is within the interval. Note: accept the margin of error based on 1·96 √((0·75)(0·25)/1000) = 0·0268... or 1·96 √((0·765)(0·235)/1000) = 0·0262...",
           "attribution": "SEC Leaving Certificate Mathematics 2024 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -13479,7 +13479,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2024-HL-paper-p042-i1",
           "src": "/exam-figures/maths/markbank/maths-2024-HL-paper-p042-i1.png",
           "srcHash": "7e236fc171c93b85716e65ff24c11c02",
-          "alt": "The marking scheme's printed worked solution for 2024 HL Paper 2 Q8(b), typeset as the State Examinations Commission set it. It reads: r² = 6² + 11² r = √36 + 121 = √157 Vol = 4/3 𝜋(√157) 3 = 8240∙20 … = 8240·2 [cm³] [1 DP] Mathematics – Higher Level",
+          "alt": "2024 HL Paper 2 Q8(b). r² = 6² + 11². r = √(36 + 121) = √157. Vol = 4/3 π(√157)³ = 8240·20 … = 8240·2 [cm³] [1 DP]",
           "attribution": "SEC Leaving Certificate Mathematics 2024 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -13522,7 +13522,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2024-HL-paper-p043-i0",
           "src": "/exam-figures/maths/markbank/maths-2024-HL-paper-p043-i0.png",
           "srcHash": "fdee2468decfd8a35a21a32a2f28aba3",
-          "alt": "The marking scheme's printed worked solution for 2024 HL Paper 2 Q8(c)(i), typeset as the State Examinations Commission set it. It reads: (i)Any valid reason given, for example: Opposite angles in a cyclic quadrilateral sum to 180° OR Angle at the circumference standing on the diameter is 90° (ii)|∠C| = |∠D| … both 90° |∠E| = 90 −|∠E| |∠D| = 90 −|∠E| So |∠E| = |∠D| So |∠C| = |∠E| ... angles in Δ add to 180° OR |∠C| = |∠D| … both 90° |∠C| = |∠C| … isosceles ΔACB |∠C| = |∠C| … both standing on arc C So |∠C| = |∠C| So |∠E| = |∠E| ... angles in Δ add to 18",
+          "alt": "2024 HL Paper 2 Q8(c)(i), (ii). (i) Any valid reason given, for example: Opposite angles in a cyclic quadrilateral sum to 180° OR Angle at the circumference standing on the diameter is 90°. (ii) |∠CEB| = |∠DEB| … both 90°. |∠ECB| = 90 − |∠EDB|. |∠DBE| = 90 − |∠EDB|. So |∠ECB| = |∠DBE|. So |∠CBE| = |∠EDB| … angles in Δ add to 180° OR |∠CEB| = |∠DEB| … both 90°. |∠CAB| = |∠CBE| … isosceles ΔACB. |∠CAB| = |∠CDB| … both standing on arc CB. So |∠CBE| = |∠CDB|. So |∠EBD| = |∠ECB| … angles in Δ add to 180°",
           "attribution": "SEC Leaving Certificate Mathematics 2024 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -13566,7 +13566,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2024-HL-paper-p043-i1",
           "src": "/exam-figures/maths/markbank/maths-2024-HL-paper-p043-i1.png",
           "srcHash": "499f0f77b4f80b64068b50b2280e99c3",
-          "alt": "The marking scheme's printed worked solution for 2024 HL Paper 2 Q8(c)(iii), typeset as the State Examinations Commission set it. It reads: (c)(iii) rr/(20 − h) = h/rr r² = h(20 −h) r² = 20h−h²",
+          "alt": "2024 HL Paper 2 Q8(c)(iii). r/(20 − h) = h/r. r² = h(20 − h). r² = 20h − h²",
           "attribution": "SEC Leaving Certificate Mathematics 2024 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -13697,7 +13697,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2024-HL-paper-p045-i1",
           "src": "/exam-figures/maths/markbank/maths-2024-HL-paper-p045-i1.png",
           "srcHash": "8f154a07fa248cdb63e8bf94edda7a3a",
-          "alt": "The marking scheme's printed worked solution for 2024 HL Paper 2 Q9(a)(ii), typeset as the State Examinations Commission set it. It reads: (a−1)² + (8 −17)² = 144 (a)(ii) (aa aa − − 1 1)² = (= 63)/√63 (as aa > 0) = 1 + √63",
+          "alt": "2024 HL Paper 2 Q9(a)(ii). (a − 1)² + (8 − 17)² = 144. (a − 1)² = 63. a − 1 = √63 (as a > 0) = 1 + √63",
           "attribution": "SEC Leaving Certificate Mathematics 2024 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -13741,7 +13741,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2024-HL-paper-p045-i2",
           "src": "/exam-figures/maths/markbank/maths-2024-HL-paper-p045-i2.png",
           "srcHash": "6c001ae406df04ffef29fa96eac4e40a",
-          "alt": "The marking scheme's printed worked solution for 2024 HL Paper 2 Q9(a)(iii), typeset as the State Examinations Commission set it. It reads: (a)(iii) |PPPP| |PPPP| −radius = √(10 = − (1)² + )/√202 − (6 12 − 17)² = 2∙2126 = √202 … Shortest distance = 2∙2126 … × 100 = 221∙26 … = 221 [m] [nearest m]",
+          "alt": "2024 HL Paper 2 Q9(a)(iii). |PC| = √((10 − 1)² + (6 − 17)²) = √202. |PC| − radius = √202 − 12 = 2·2126 … Shortest distance = 2·2126 … × 100 = 221·26 … = 221 [m] [nearest m]",
           "attribution": "SEC Leaving Certificate Mathematics 2024 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -13784,7 +13784,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2024-HL-paper-p045-i3",
           "src": "/exam-figures/maths/markbank/maths-2024-HL-paper-p045-i3.png",
           "srcHash": "9d0b655a1bc5515eb63e6f8b2b706439",
-          "alt": "The marking scheme's printed worked solution for 2024 HL Paper 2 Q9(b), typeset as the State Examinations Commission set it. It reads: x = 13 Mathematics – Higher Level",
+          "alt": "2024 HL Paper 2 Q9(b). Worked solution. x = 13",
           "attribution": "SEC Leaving Certificate Mathematics 2024 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -13827,7 +13827,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2024-HL-paper-p046-i0",
           "src": "/exam-figures/maths/markbank/maths-2024-HL-paper-p046-i0.png",
           "srcHash": "2cac4037b01b314f4793d012afd51a7d",
-          "alt": "The marking scheme's printed worked solution for 2024 HL Paper 2 Q9(c), typeset as the State Examinations Commission set it. It reads: (c) Step 1: Slope of ww = 1/3 Step 2: ⊥ slope = −3 S 3: y−6 = −3(x−10) S 4: 3x + y = 36 3x + y = 36(× 3) x−3y = 9 9x + 3y = 108 x−3y = 9 10x = 117 x = 11∙7 S 5: 11∙7 −3y = 9 y = 0∙9 (11∙7, 0∙9) Mathematics – Higher Level",
+          "alt": "2024 HL Paper 2 Q9(c). Step 1: Slope of w = 1/3. Step 2: ⊥ slope = −3. Step 3: y − 6 = −3(x − 10). Step 4: 3x + y = 36. 3x + y = 36 (× 3). x − 3y = 9. 9x + 3y = 108. x − 3y = 9. 10x = 117. x = 11·7. Step 5: 11·7 − 3y = 9. y = 0·9. (11·7, 0·9)",
           "attribution": "SEC Leaving Certificate Mathematics 2024 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -13871,7 +13871,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2024-HL-paper-p047-i0",
           "src": "/exam-figures/maths/markbank/maths-2024-HL-paper-p047-i0.png",
           "srcHash": "4b3c5dd4478cab0ffd43723ceabe6041",
-          "alt": "The marking scheme's printed worked solution for 2024 HL Paper 2 Q9(d), typeset as the State Examinations Commission set it. It reads: y² + (3y)² = (12)² 10y² = 144 xx yy = = 9 √14∙4 + (= 3∙8)/3√14∙4 = … 20∙4 … 3yy (20∙4, 3∙8) [1 DP] OR x² = 3² + 1² xx² xx = = 10/√10 3 1200m = 12 units Factor increase = 12/√10 12/√10 = 3 ∙ 794.. x = 3 × 3 ∙794 + 9 = 20.38.. y = 3.794.. (20∙4, 3∙8) [1 DP] OR Slope of line ww = 1/3 Angle between line w and the x−a = tan^−¹ ¹/3 = 18.435 Then, sin 18.435 = yy/12 y = 3.794 … x = 3.794 × 3 + 9 = 20.384 …. (20∙4, 3∙8) [1 D",
+          "alt": "2024 HL Paper 2 Q9(d). Triangle 12, 3y, y. y² + (3y)² = (12)². 10y² = 144. y = √14·4 = 3·8 … x = 9 + 3√14·4 = 20·4 … (20·4, 3·8) [1 DP]. OR Triangle x, 3, 1. x² = 3² + 1². x² = 10. x = √10. 1200m = 12 units. Factor increase = 12/√10 = 3·794.. x = 3 × 3·794 + 9 = 20.38.. y = 3.794.. (20·4, 3·8) [1 DP]. OR Triangle 12, y. Slope of line w = 1/3. Angle between line w and the x − axis = tan⁻¹(1/3) = 18.435. Then, sin 18.435 = y/12. y = 3.794 … x = 3.794 × 3 + 9 = 20.384 …. (20·4, 3·8) [1 DP]",
           "attribution": "SEC Leaving Certificate Mathematics 2024 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -13958,7 +13958,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2024-HL-paper-p048-i1",
           "src": "/exam-figures/maths/markbank/maths-2024-HL-paper-p048-i1.png",
           "srcHash": "7b716f0169237265125420a4fa1fe24e",
-          "alt": "The marking scheme's printed worked solution for 2024 HL Paper 2 Q10(a)(ii), typeset as the State Examinations Commission set it. It reads: (a)(ii) cos ∠BBBBBB = 90/120 ∠BBBBBB = cos^−¹ ⁹⁰/120 = 41·40 … ° = 41·4° [1",
+          "alt": "2024 HL Paper 2 Q10(a)(ii). cos ∠BOT = 90/120. ∠BOT = cos⁻¹(90/120) = 41·40 …° = 41·4° [1 DP]",
           "attribution": "SEC Leaving Certificate Mathematics 2024 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -14002,7 +14002,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2024-HL-paper-p048-i2",
           "src": "/exam-figures/maths/markbank/maths-2024-HL-paper-p048-i2.png",
           "srcHash": "8fd156a9726590aff85a896da4f0824b",
-          "alt": "The marking scheme's printed worked solution for 2024 HL Paper 2 Q10(a)(iii), typeset as the State Examinations Commission set it. It reads: |∠B′| = 180 −2(41·4) = 97·2° sin 41·4 = 20/|OOOO| |OOOO| = 20/(sin 41·4) = 30·24 … Area AB′A′ = Area B′ −Area A′ = 97·2/360 𝜋(120)² − 97·2/360 𝜋(30·24)² = 11438·84 … = 11 439 [cm²] [∈ℕ] Mathematics – Higher Level",
+          "alt": "2024 HL Paper 2 Q10(a)(iii). |∠BOB′| = 180 − 2(41·4) = 97·2°. sin 41·4 = 20/|OA|. |OA| = 20/(sin 41·4) = 30·24 … Area ABB′A′ = Area BOB′ − Area AOA′ = (97·2/360)π(120)² − (97·2/360)π(30·24)² = 11438·84 … = 11 439 [cm²] [∈ ℕ]",
           "attribution": "SEC Leaving Certificate Mathematics 2024 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -14045,7 +14045,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2024-HL-paper-p049-i0",
           "src": "/exam-figures/maths/markbank/maths-2024-HL-paper-p049-i0.png",
           "srcHash": "6f14fa872f13602fb079d5652b52b82b",
-          "alt": "The marking scheme's printed worked solution for 2024 HL Paper 2 Q10(b), typeset as the State Examinations Commission set it. It reads: Method 1: 180² = x² + x² −2x² cos 105 180² = x²(2 −2 cos 105) xx = 180/(√2 − 2 cos 105) 180/(√2 − 2 cos 105) = 113.44 … = 113∙4 [cm] [1 DP] OR Method 2: |∠OOOO′EE| = (180 − 105)/2 = 37·5° x² = x² + 180² −2(x)(180) cos 37·5 2(x)(180) cos 37·5 = 180² xx = 32400/(360 cos 37·5) = 113.44… = 113∙4 [cm] [1 DP]",
+          "alt": "2024 HL Paper 2 Q10(b). Method 1: 180² = x² + x² − 2x² cos 105. 180² = x²(2 − 2 cos 105). x = 180/√(2 − 2 cos 105) = 113.44 … = 113·4 [cm] [1 DP]. OR Method 2: |∠OE′E| = (180 − 105)/2 = 37·5°. x² = x² + 180² − 2(x)(180) cos 37·5. 2(x)(180) cos 37·5 = 180². x = 32400/(360 cos 37·5) = 113.44... = 113·4 [cm] [1 DP]",
           "attribution": "SEC Leaving Certificate Mathematics 2024 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -14090,7 +14090,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2024-HL-paper-p049-i1",
           "src": "/exam-figures/maths/markbank/maths-2024-HL-paper-p049-i1.png",
           "srcHash": "a6e7c6f4899627ed8fe34655796ead12",
-          "alt": "The marking scheme's printed worked solution for 2024 HL Paper 2 Q10(c)(i), typeset as the State Examinations Commission set it. It reads: (i) 3⁵ = 243 (c)(i) Mathematics – Higher Level",
+          "alt": "2024 HL Paper 2 Q10(c)(i). (i) 3⁵ = 243 (c)(i)",
           "attribution": "SEC Leaving Certificate Mathematics 2024 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -14133,7 +14133,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2024-HL-paper-p050-i0",
           "src": "/exam-figures/maths/markbank/maths-2024-HL-paper-p050-i0.png",
           "srcHash": "35e6b43692600d7929b1dde359d4b0f3",
-          "alt": "The marking scheme's printed worked solution for 2024 HL Paper 2 Q10(c)(ii), typeset as the State Examinations Commission set it. It reads: (ii) 1 × 3³ × 2 = 54 (iii) 3 × 2 × 2 × 2 × 2 = 48 Mathematics – Higher Level",
+          "alt": "2024 HL Paper 2 Q10(c)(ii), (iii). (ii) 1 × 3³ × 2 = 54. (iii) 3 × 2 × 2 × 2 × 2 = 48",
           "attribution": "SEC Leaving Certificate Mathematics 2024 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -14259,7 +14259,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2025-HL-paper-p008-i0",
           "src": "/exam-figures/maths/markbank/maths-2025-HL-paper-p008-i0.png",
           "srcHash": "341db889fc09ea7c146785b595d8e70a",
-          "alt": "The marking scheme's printed worked solution for 2025 HL Paper 1 Q1(c), typeset as the State Examinations Commission set it. It reads: Method 1 2xx + (2xx² − 9xx + 10)/(3√4xx³ − 12xx² − 7xx + 30) (4xx³ + 6xx²)/(−18xx²) − 7xx (−18xx² − 27xx)/(20xx + 30) (20xx + 30)/0 2x² −9x + 10 = 0 (2x + 3)(2x−5)(x−2) = 0 xx = − 3/2 and xx = 5/2 and xx = 2 Method 2 −9x 2x² 20x 2x 4x³ −18x² −27x 6x² 2x² −9x + 10 = 0 (2x + 3)(2x−5)(x−2) = 0 xx = − 3/2 and xx = 5/2 and xx = 2 Method 3 (2x + 3)(ax² + b + c) = 4x³ −12x² −7x + 30 (2x + 3)(2x² + b + 10) = 4x³ −12x² −7x + ",
+          "alt": "2025 HL Paper 1 Q1(c). Method 1. (4x³ − 12x² − 7x + 30) ÷ (2x + 3), quotient 2x² − 9x + 10. 4x³ + 6x². −18x² − 7x. −18x² − 27x. 20x + 30. 20x + 30. 0. 2x² − 9x + 10 = 0. (2x + 3)(2x − 5)(x − 2) = 0. x = −3/2 and x = 5/2 and x = 2. Method 2. Table: 2x², −9x, 10. 2x: 4x³, −18x², 20x. 3: 6x², −27x, 30. 2x² − 9x + 10 = 0. (2x + 3)(2x − 5)(x − 2) = 0. x = −3/2 and x = 5/2 and x = 2. Method 3. (2x + 3)(ax² + bx + c) = 4x³ − 12x² − 7x + 30. (2x + 3)(2x² + bx + 10) = 4x³ − 12x² − 7x + 30. 20x + 3bx = −7x. (20 + 3b)x = −7x. 20 + 3b = −7. b = −9. 2x² − 9x + 10 = 0. (2x + 3)(2x − 5)(x − 2) = 0. x = −3/2 and x = 5/2 and x = 2",
           "attribution": "SEC Leaving Certificate Mathematics 2025 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -14469,7 +14469,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2025-HL-paper-p011-i1",
           "src": "/exam-figures/maths/markbank/maths-2025-HL-paper-p011-i1.png",
           "srcHash": "31f5db76a098107efc55dda2ddad15a5",
-          "alt": "The marking scheme's printed worked solution for 2025 HL Paper 1 Q3(b), typeset as the State Examinations Commission set it. It reads: Method 1 [By the quotient rule:] gg′(xx) = (2xx − 7)(0) − 3(2)/((2xx − 7)²) = − 6/((2xx − 7)²) ≠0 [for all x in the domain of g(x)] [So, the function has no turning points] Method 2 [By the chain rule] g(x) = 3(2x−7)^(−1) g′(x) = −3(2x−7)^(−2)(2) = −6(2x−7)^(−2) < 0[for all x in the domain of g(x)] [So, the function has no turning points] Method 3 gg′(xx) = − 6/((2xx − 7)²) < 0[for all x in the domain of g(x)] [So g(",
+          "alt": "2025 HL Paper 1 Q3(b). Method 1. [By the quotient rule:] g′(x) = ((2x − 7)(0) − 3(2))/(2x − 7)² = −6/(2x − 7)² ≠ 0 [for all x in the domain of g(x)] [So, the function has no turning points]. Method 2. [By the chain rule] g(x) = 3(2x − 7)⁻¹. g′(x) = −3(2x − 7)⁻²(2) = −6(2x − 7)⁻² < 0 [for all x in the domain of g(x)] [So, the function has no turning points]. Method 3. g′(x) = −6/(2x − 7)² < 0 [for all x in the domain of g(x)] [So g(x) is a decreasing function and therefore has no turning points]",
           "attribution": "SEC Leaving Certificate Mathematics 2025 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -14638,7 +14638,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2025-HL-paper-p014-i1",
           "src": "/exam-figures/maths/markbank/maths-2025-HL-paper-p014-i1.png",
           "srcHash": "e67a8853a53391e2852156202e215ae9",
-          "alt": "The marking scheme's printed worked solution for 2025 HL Paper 1 Q4(c), typeset as the State Examinations Commission set it. It reads: z⁶ = −64i so z = (−64i) Reference angle: 𝜃 = −90° or 270° or 3𝜋/2 or − 𝜋/2 Modulus: r = 64 General polar form: zz = [64 (cos ( 3𝜋/2 + 2nnnn) + ii sin ( 3𝜋/2 + 2nnnn))] De Moivre’s Theorem: zz = 64 1/6 [cos ( 𝜋/4 + nnnn/3 ) + ii sin ( 𝜋/4 + nnnn/3 ) ] (ANY TWO OF:)/(nn = 00: 2 (cos) ( 𝜋 4) + ii sin ( 𝜋 4)) = √2 + √2ii nn = 00: 2 (cos ( 𝜋/4) + ii sin ( 𝜋/4)) = √2 + √2ii nn = 11: 2 (cos ( 𝜋/4 + 𝜋/3) + ii si",
+          "alt": "2025 HL Paper 1 Q4(c). z⁶ = −64i so z = (−64i)^(1/6). Reference angle: θ = −90° or 270° or 3π/2 or −π/2. Modulus: r = 64. General polar form: z = [64(cos(3π/2 + 2nπ) + i sin(3π/2 + 2nπ))]^(1/6). De Moivre’s Theorem: z = 64^(1/6) [cos(π/4 + nπ/3) + i sin(π/4 + nπ/3)]. ANY TWO OF: n = 0: 2(cos(π/4) + i sin(π/4)) = √2 + √2i. n = 1: 2(cos(π/4 + π/3) + i sin(π/4 + π/3)) = (−√6+√2)/2 + ((√6+√2)/2)i. n = 2: 2(cos(π/4 + 2π/3) + i sin(π/4 + 2π/3)) = (−√6−√2)/2 + ((√6−√2)/2)i. n = 3: 2(cos(π/4 + π) + i sin(π/4 + π)) = −√2 − √2i. n = 4: 2(cos(π/4 + 4π/3) + i sin(π/4 + 4π/3)) = (√6−√2)/2 + ((−√6−√2)/2)i. n = 5: 2(cos(π/4 + 5π/3) + i sin(π/4 + 5π/3)) = (√6+√2)/2 + ((−√6+√2)/2)i",
           "attribution": "SEC Leaving Certificate Mathematics 2025 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -14680,7 +14680,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2025-HL-paper-p015-i0",
           "src": "/exam-figures/maths/markbank/maths-2025-HL-paper-p015-i0.png",
           "srcHash": "b58e9c683bc8a868db0aebe6d48de2b9",
-          "alt": "The marking scheme's printed worked solution for 2025 HL Paper 1 Q5(a), typeset as the State Examinations Commission set it. It reads: Method 1 5x² + 20x−12 = 5 [xx² + 4xx − 12/5 ] = 5 [(xx² + 4xx + 2²) − 12/5 − 2²] = 5 [(xx + 2)² − 32/5 ] ∴g(x) = 5(x + 2)² −32 Method 2 5x² + 20x−12 = a(x + h)² + k = a(x² + 2xh + h²) + k = ax² + 2ah + ah² + k Equating coefficients of like terms: a = 5 2ah = 20 2(5)(h) = 20 h = 10 ah² + k = −12 5(2)² + k = −12 k = −32 ∴g(x) = 5(x + 2)² −32 Method 3 f′(x) = 10x + 20 f′(x) = 0 10x + 20 = 0 x = −2 [axis of symmetry] f(−",
+          "alt": "2025 HL Paper 1 Q5(a). Method 1. 5x² + 20x − 12 = 5[x² + 4x − 12/5] = 5[(x² + 4x + 2²) − 12/5 − 2²] = 5[(x + 2)² − 32/5] ∴ g(x) = 5(x + 2)² − 32. Method 2. 5x² + 20x − 12 = a(x + h)² + k = a(x² + 2xh + h²) + k = ax² + 2axh + ah² + k. Equating coefficients of like terms: a = 5. 2ah = 20. 2(5)(h) = 20. h = 10. ah² + k = −12. 5(2)² + k = −12. k = −32. ∴ g(x) = 5(x + 2)² − 32. Method 3. f′(x) = 10x + 20. f′(x) = 0. 10x + 20 = 0. x = −2 [axis of symmetry]. f(−2) = −32. ∴ g(x) = 5(x + 2)² − 32",
           "attribution": "SEC Leaving Certificate Mathematics 2025 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -14848,7 +14848,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2025-HL-paper-p018-i0",
           "src": "/exam-figures/maths/markbank/maths-2025-HL-paper-p018-i0.png",
           "srcHash": "78e5b3d1537ab5de695eb2a2354887cd",
-          "alt": "The marking scheme's printed worked solution for 2025 HL Paper 1 Q6(b)(i), typeset as the State Examinations Commission set it. It reads: (b)(i) Method 1 One solution ⇒b² −4a = 0 (−4r)² −4(6m)(54m) = 0 16r² −1296m² = 0 r² −81m² = 0 (r−9m)(r + 9m) = 0 r = 9m [ r, m > 0] Method 2 One solution ⇒2 equal roots {α, α} Sum of roots: Product of roots: 2𝛼= 4r 𝛼² = 54m 6m 6m = 9 [r, m > 0, ⇒𝛼> 0] 𝛼= ±3 𝛼= 3 2(3) = 4rr/6mm 4r = 36m r = 9m",
+          "alt": "2025 HL Paper 1 Q6(b)(i). Method 1. One solution ⇒ b² − 4ac = 0. (−4r)² − 4(6m)(54m) = 0. 16r² − 1296m² = 0. r² − 81m² = 0. (r − 9m)(r + 9m) = 0. r = 9m [r, m > 0]. Method 2. One solution ⇒ 2 equal roots {α, α}. Product of roots: α² = 54m/(6m) = 9. α = ±3. Sum of roots: 2α = 4r/(6m) [r, m > 0, ⇒ α > 0]. α = 3. 2(3) = 4r/(6m). 4r = 36m. r = 9m",
           "attribution": "SEC Leaving Certificate Mathematics 2025 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -14890,7 +14890,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2025-HL-paper-p019-i0",
           "src": "/exam-figures/maths/markbank/maths-2025-HL-paper-p019-i0.png",
           "srcHash": "58ccfadf0992ff473719e137d1ffcbea",
-          "alt": "The marking scheme's printed worked solution for 2025 HL Paper 1 Q6(b)(ii), typeset as the State Examinations Commission set it. It reads: (b)(ii) Method 1 xx = (−bb ± √0)/2aa = 4(9mm)/2(6mm) = 3 Method 2 6mx² −36m + 54m = 0 x² −6x + 9 = 0 (x−3)² = 0 x = 3 Method 3 One solution, 𝛼⇒h′(𝛼) = 0 h′(𝛼) = 12m−4r 12m−4r = 0 12m−36m = 0 𝛼−3 = 0 𝛼= 3 Method 4 Sum of roots: Product of roots: 𝛼² = 54mm/6mm 2𝛼 = 4rr/6mm = 9 [r, m > 0, ⇒𝛼> 0] 𝛼= ±3 𝛼= 3",
+          "alt": "2025 HL Paper 1 Q6(b)(ii). Method 1. x = (−b ± √0)/(2a) = 4(9m)/(2(6m)) = 3. Method 2. 6mx² − 36mx + 54m = 0. x² − 6x + 9 = 0. (x − 3)² = 0. x = 3. Method 3. One solution, α ⇒ h′(α) = 0. h′(α) = 12mα − 4r. 12mα − 4r = 0. 12mα − 36m = 0. α − 3 = 0. α = 3. Method 4. Product of roots: α² = 54m/(6m) = 9. α = ±3. Sum of roots: 2α = 4r/(6m) [r, m > 0, ⇒ α > 0]. α = 3",
           "attribution": "SEC Leaving Certificate Mathematics 2025 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -15018,7 +15018,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2025-HL-paper-p021-i0",
           "src": "/exam-figures/maths/markbank/maths-2025-HL-paper-p021-i0.png",
           "srcHash": "f849be184e8e22d271f55211081396a3",
-          "alt": "The marking scheme's printed worked solution for 2025 HL Paper 1 Q7(a)(iv), typeset as the State Examinations Commission set it. It reads: (a)(iv) Method 1 SS(nn) = nn/2 (2(15 ∙ 8) + (nn − 1)6 ∙ 2) = n(15 ∙8) + n(3 ∙1n) −n(3 ∙1) = 3 ∙1n² + 12 ∙7n Method 2 Sₙ−Sₙ₋₁ = Tₙ 3.1n² + 12.7n−(3.1(n−1)² + 12.7(n−1)) = 3.1n² + 12.7n−3.1n² −6.5n + 9.6 = 6.2n + 9.6 = Tₙ Method 3 The cumulative amount of silk required increases in a quadratic pattern S(1) S(2) S(3) 15.8 37.8 2228.2 6.2 Sₙ = an² + b + c aa = 6.2/2 = 3.1 S₁ = 3.1(1)² + b(1) + c = 15.8 b + c = 12.7 S₂ = ",
+          "alt": "2025 HL Paper 1 Q7(a)(iv). Method 1. S(n) = n/2 (2(15·8) + (n − 1)6·2) = n(15·8) + n(3·1n) − n(3·1) = 3·1n² + 12·7n. Method 2. Sₙ − Sₙ₋₁ = Tₙ. 3.1n² + 12.7n − (3.1(n − 1)² + 12.7(n − 1)) = 3.1n² + 12.7n − 3.1n² − 6.5n + 9.6 = 6.2n + 9.6 = Tₙ. Method 3. The cumulative amount of silk required increases in a quadratic pattern. S(1) 15.8, S(2) 37.8, S(3) 66. Differences 22, 28.2, then 6.2. Sₙ = an² + bn + c. a = 6.2/2 = 3.1. S₁ = 3.1(1)² + b(1) + c = 15.8. b + c = 12.7. S₂ = 3.1(2)² + b(2) + c = 37.8. 2b + c = 25.4. b = 12.7 and c = 0. Sₙ = 3·1n² + 12·7n. Method 4. In an arithmetic series the partial sums form a quadratic pattern. 15·8, 37·8 and 66 form a quadratic pattern. Verify S(1) = 15·8, S(2) = 37·8, S(3) = 66. S(1) = 3·1(1)² + 12·7(1) = 15·8. S(2) = 3·1(2)² + 12·7(2) = 37·8. S(3) = 3·1(3)² + 12·7(3) = 66",
           "attribution": "SEC Leaving Certificate Mathematics 2025 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -15061,7 +15061,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2025-HL-paper-p022-i0",
           "src": "/exam-figures/maths/markbank/maths-2025-HL-paper-p022-i0.png",
           "srcHash": "9b7f1dd9612fb124f06fac8838349ad7",
-          "alt": "The marking scheme's printed worked solution for 2025 HL Paper 1 Q7(a)(v), typeset as the State Examinations Commission set it. It reads: (a)(v) 10 m = 1000 cm 3·1n² + 12·7n = 1000 3·1nn² −12·7 + 12·7nn ± (− 1000 = 0)/(√(12·7)² − 4(3·1)(−1000)) 2(3·1) n = 16·02 … [as n > 0] k = 17 [as k∈ℕ]",
+          "alt": "2025 HL Paper 1 Q7(a)(v). 10 m = 1000 cm. 3·1n² + 12·7n = 1000. 3·1n² + 12·7n − 1000 = 0. n = (−12·7 ± √((12·7)² − 4(3·1)(−1000)))/(2(3·1)). n = 16·02 … [as n > 0]. k = 17 [as k ∈ ℕ]",
           "attribution": "SEC Leaving Certificate Mathematics 2025 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -15229,7 +15229,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2025-HL-paper-p024-i1",
           "src": "/exam-figures/maths/markbank/maths-2025-HL-paper-p024-i1.png",
           "srcHash": "d1028dd76c6d36518a363bc57cd04932",
-          "alt": "The marking scheme's printed worked solution for 2025 HL Paper 1 Q8(b), typeset as the State Examinations Commission set it. It reads: Method 1 Cost according to Jacob: 95/1.183 = €80.30 … Actual cost: 80∙30 + 1∙02 = €81∙32 … Actual rate: dd = 95/(81 ∙ 32) = 1∙1682 … (or 1∙1681 … if an actual cost with more decimal places is used) d = 1∙168 [3D. P. ] Method 2 95/dd − 95/1·183 = 1·02 95(1·183) −95d = 1·02(1·183)d 112·385 = 1·20666 d + 95 d dd = 112·385/96·20666 = 1·1681 … d = 1∙168[3 D. P. ]",
+          "alt": "2025 HL Paper 1 Q8(b). Method 1. Cost according to Jacob: 95/1.183 = €80.30 … Actual cost: 80·30 + 1·02 = €81·32 … Actual rate: d = 95/81·32 = 1·1682 … (or 1·1681 … if an actual cost with more decimal places is used) d = 1·168 [3 D.P.]. Method 2. 95/d − 95/1·183 = 1·02. 95(1·183) − 95d = 1·02(1·183)d. 112·385 = 1·20666 d + 95 d. d = 112·385/96·20666 = 1·1681 … d = 1·168 [3 D.P.]",
           "attribution": "SEC Leaving Certificate Mathematics 2025 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -15271,7 +15271,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2025-HL-paper-p025-i0",
           "src": "/exam-figures/maths/markbank/maths-2025-HL-paper-p025-i0.png",
           "srcHash": "264b73d0de821668d2d14859b899c04c",
-          "alt": "The marking scheme's printed worked solution for 2025 HL Paper 1 Q8(c), typeset as the State Examinations Commission set it. It reads: (c) (d) Time = 2/6 + 8/12 = 1 hour |S|² = 8² + 2² |S| = √68 Time = 2√17/6 = 1∙37 … hours = 82 minutes [nearest minute] [= 1 hr 22 mins ]",
+          "alt": "2025 HL Paper 1 Q8(c), (d). (c) Time = 2/6 + 8/12 = 1 hour. (d) |SF|² = 8² + 2². |SF| = √68. Time = 2√17/6 = 1·37 … hours = 82 minutes [nearest minute] [= 1 hr 22 mins]",
           "attribution": "SEC Leaving Certificate Mathematics 2025 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -15356,7 +15356,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2025-HL-paper-p026-i0",
           "src": "/exam-figures/maths/markbank/maths-2025-HL-paper-p026-i0.png",
           "srcHash": "1cff1a8edde45d864931e542b1528f90",
-          "alt": "The marking scheme's printed worked solution for 2025 HL Paper 1 Q8(e)(ii), typeset as the State Examinations Commission set it. It reads: (e)(ii) Method 1 6√xx² xx + 4 − 1/12 = 0 12x−6√x₂ + 4 = 0 2x = √x² + 4 4x² = x² + 4 3x² = 4 xx² = 4/3 xx = 2/√3 2/√3 = 1.1547 … = 1.155 [km][3 D. P. ] Method 2 6√xx² xx + 4 = 1/12 xx²/(36(xx² + 4)) = 1/144 144x² = 36x² + 144 108x² = 144 xx² = 144/108 = 4/3 xx = 2/√3 2/√3 = 1·1547 … = 1.155 [km][3 D. P. ]",
+          "alt": "2025 HL Paper 1 Q8(e)(ii). Method 1. x/(6√(x² + 4)) − 1/12 = 0. 12x − 6√(x² + 4) = 0. 2x = √(x² + 4). 4x² = x² + 4. 3x² = 4. x² = 4/3. x = 2/√3 = 1.1547 … = 1.155 [km][3 D. P. ] Method 2. x/(6√(x² + 4)) = 1/12. x²/(36(x² + 4)) = 1/144. 144x² = 36x² + 144. 108x² = 144. x² = 144/108 = 4/3. x = 2/√3 = 1·1547 … = 1.155 [km][3 D. P. ]",
           "attribution": "SEC Leaving Certificate Mathematics 2025 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -15484,7 +15484,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2025-HL-paper-p029-i0",
           "src": "/exam-figures/maths/markbank/maths-2025-HL-paper-p029-i0.png",
           "srcHash": "b86cf080b143f8c3125d62c0252c890e",
-          "alt": "The marking scheme's printed worked solution for 2025 HL Paper 1 Q9(a)(ii), typeset as the State Examinations Commission set it. It reads: (a)(ii) dddd/dddd = 0·1cc − 8·5 At t = 7: c = 78 + 9 ln(7²) = 113·02 … dddd/dddd = (0·1cc − 8·5) = (0·1(113·02 … ) −8·5) = 2·80 … = 2∙8 [1 D. P. ]",
+          "alt": "2025 HL Paper 1 Q9(a)(ii), (iii). (ii) dF/dc = 0·1c − 8·5. (iii) At t = 7: c = 78 + 9 ln(7²) = 113·02 … dF/dc = (0·1c − 8·5) = (0·1(113·02 …) − 8·5) = 2·80 … = 2·8 [1 D.P.]",
           "attribution": "SEC Leaving Certificate Mathematics 2025 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -15570,7 +15570,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2025-HL-paper-p030-i0",
           "src": "/exam-figures/maths/markbank/maths-2025-HL-paper-p030-i0.png",
           "srcHash": "98fe4949a3c6b58fa2abc02d2ea6d98c",
-          "alt": "The marking scheme's printed worked solution for 2025 HL Paper 1 Q9(a)(v), typeset as the State Examinations Commission set it. It reads: (a)(v) dddd/dddd = dddd/dddd × dddd/dddd = (2·8) × (18/tt ) = (2·8) × (18/7 ) = 7·2 or 36/5 [(litres/10000 km) / minute]",
+          "alt": "2025 HL Paper 1 Q9(a)(v). dF/dt = dF/dc × dc/dt = (2·8) × (18/t) = (2·8) × (18/7) = 7·2 or 36/5 [(litres/10000 km) / minute]",
           "attribution": "SEC Leaving Certificate Mathematics 2025 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -15655,7 +15655,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2025-HL-paper-p032-i0",
           "src": "/exam-figures/maths/markbank/maths-2025-HL-paper-p032-i0.png",
           "srcHash": "7cd2fcf3d5177a4b5319366de2e14be4",
-          "alt": "The marking scheme's printed worked solution for 2025 HL Paper 1 Q9(b)(iii), typeset as the State Examinations Commission set it. It reads: (b)(iii) 1/(8−4) [∫ 4 8 (−tt² + 24tt − 48∙4)dddd ] = 1/4 [(− tt³/3 + 12tt² − 48·4tt)] ^t^t^=⁸ tt = 4 1 ⎢ ⎡(− 8³/3 + 12(8²) − 48∙4(8)) = 1/4 × ⎢ ⎢ 3 4³ 4 ⎣ ⎢ − (− 4³/3 + 12(4²) − 48∙4(4))⎦ = 1/4 × [ 3152/15 − (− 344/15 )] 58∙26 … = = 58∙3 [km/hour] [1 D.P.]",
+          "alt": "2025 HL Paper 1 Q9(b)(iii). 1/(8−4) [∫₄⁸ (−t² + 24t − 48·4)dt] = ¼[(−t³/3 + 12t² − 48·4t)] from t = 4 to t = 8 = ¼ × [(−8³/3 + 12(8²) − 48·4(8)) − (−4³/3 + 12(4²) − 48·4(4))] = ¼ × [3152/15 − (−344/15)] = 58·26 … = 58·3 [km/hour] [1 D.P.]",
           "attribution": "SEC Leaving Certificate Mathematics 2025 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -15740,7 +15740,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2025-HL-paper-p033-i1",
           "src": "/exam-figures/maths/markbank/maths-2025-HL-paper-p033-i1.png",
           "srcHash": "4af8473f2c644887c38dc28fbda0073d",
-          "alt": "The marking scheme's printed worked solution for 2025 HL Paper 1 Q10(b), typeset as the State Examinations Commission set it. It reads: (0, 2000), (2000,0), (0, −2000), (−2000,0) (1, 1) in P2 (2, 2) in P4 (3, 3) in P6 (4, 4) in P8 ∴n = 8",
+          "alt": "2025 HL Paper 1 Q10(b), (c). (b) (0, 2000), (2000, 0), (0, −2000), (−2000, 0). (c) (1, 1) in P2. (2, 2) in P4. (3, 3) in P6. (4, 4) in P8. ∴ n = 8",
           "attribution": "SEC Leaving Certificate Mathematics 2025 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -15824,7 +15824,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2025-HL-paper-p034-i0",
           "src": "/exam-figures/maths/markbank/maths-2025-HL-paper-p034-i0.png",
           "srcHash": "1018f68e10bdf51c0add7182aa15aa54",
-          "alt": "The marking scheme's printed worked solution for 2025 HL Paper 1 Q10(d)(ii), typeset as the State Examinations Commission set it. It reads: (d) (ii) QQ(nn) = ((nn + 1)²)/((2nn + 1)²) ((tt−1)/2 + 1) 2 = 2/2 (2(t−1 2 ) + 1) ((tt−1 + 2)/2 ) 2 (t−1 + 1)² ((t + 1)2 = 22/tt² ) t² + 2t + 1 = 4t²",
+          "alt": "2025 HL Paper 1 Q10(d)(ii). Q(n) = (n+1)²/(2n+1)² = ((t−1)/2+1)²/(2((t−1)/2)+1)² = ((t−1+2)/2)²/(t−1+1)² = ((t+1)²/2²)/t² = (t²+2t+1)/(4t²)",
           "attribution": "SEC Leaving Certificate Mathematics 2025 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -15866,7 +15866,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2025-HL-paper-p035-i0",
           "src": "/exam-figures/maths/markbank/maths-2025-HL-paper-p035-i0.png",
           "srcHash": "c218720d0a21ede3d1d0747fb4d532e1",
-          "alt": "The marking scheme's printed worked solution for 2025 HL Paper 1 Q10(d)(iii), typeset as the State Examinations Commission set it. It reads: Method 1 tt→∞ lim (tt² + 2tt + 1)/4tt² = tt→∞ lim ( tt²/4tt² + 2tt/4tt² + 1/4tt²) = tt→∞ lim ( 1/4 + 1/2tt + 1/4tt²) = 1/4 + 0 + 0 = 1/4 Method 2 t² + 2t + 1 4t² t→∞ = lim tt2 tt2 + 2tt tt2 + 1/tt2 = tt→∞ lim (4tt2/tt2 ) = lim (1 + ²)/(tt + ) 1/tt2 = tt→∞ lim (tt + tt2)/4 1 + ² = (1 + 0 + 0)/4 = 1/4",
+          "alt": "2025 HL Paper 1 Q10(d)(iii). Method 1. lim t→∞ (t² + 2t + 1)/(4t²) = lim t→∞ (t²/(4t²) + 2t/(4t²) + 1/(4t²)) = lim t→∞ (1/4 + 1/(2t) + 1/(4t²)) = 1/4 + 0 + 0 = 1/4. Method 2. lim t→∞ (t²+2t+1)/(4t²) = lim t→∞ (t²/t² + 2t/t² + 1/t²)/(4t²/t²) = lim t→∞ (1+2/t+1/t²)/4 = (1+0+0)/4 = 1/4",
           "attribution": "SEC Leaving Certificate Mathematics 2025 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -15909,7 +15909,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2025-HL-paper-p036-i0",
           "src": "/exam-figures/maths/markbank/maths-2025-HL-paper-p036-i0.png",
           "srcHash": "53e3e76c69c2546710c0f087aa5a2377",
-          "alt": "The marking scheme's printed worked solution for 2025 HL Paper 1 Q10(e)(i), typeset as the State Examinations Commission set it. It reads: H(1) = 4 P(1): H(1) = (1 + 1)² = 4 which is true P(k): Assume true for n = k, so H(k) = (k + 1)² P(k + 1): Prove for n = k + 1 To prove: H(k + 1) = ((k + 1) + 1)² H(k + 1) = H(k) + 2k + 3 = (k + 1)² + 2k + 3 [by P(k)] = k² + 4k + 4 = (k + 2)² 2 . = ((k + 1) + 1) ∴P(k + 1) is true [So true for n = k + 1 if true for n = k.] Therefore, true for all n∈ℕ.",
+          "alt": "2025 HL Paper 1 Q10(e)(i), (ii). (i) H(1) = 4. (ii) P(1): H(1) = (1 + 1)² = 4 which is true. P(k): Assume true for n = k, so H(k) = (k + 1)². P(k + 1): Prove for n = k + 1. To prove: H(k + 1) = ((k + 1) + 1)². H(k + 1) = H(k) + 2k + 3 = (k + 1)² + 2k + 3 [by P(k)] = k² + 4k + 4 = (k + 2)² = ((k + 1) + 1)². ∴ P(k + 1) is true [So true for n = k + 1 if true for n = k.] Therefore, true for all n ∈ ℕ.",
           "attribution": "SEC Leaving Certificate Mathematics 2025 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -15951,7 +15951,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2025-HL-paper-p041-i0",
           "src": "/exam-figures/maths/markbank/maths-2025-HL-paper-p041-i0.png",
           "srcHash": "c698ec35ac02bee25a71f173571de03d",
-          "alt": "The marking scheme's printed worked solution for 2025 HL Paper 2 Q1(a), typeset as the State Examinations Commission set it. It reads: Note: The model solutions for each question are not intended to be exhaustive – there may be other correct solutions. Any Examiner unsure of the validity of the approach adopted by a particular candidate to a particular question should contact his / her Advising Examiner. Method 1 3(p) −2(5) + 28 = 0 3p + 18 = 0 3p = −18 p = −6 Method 2 mm = 3/2 and (0, 14) is a point on the line (14 − 5)/(0 − pp) = 3/2 −3p = 18 p = ",
+          "alt": "2025 HL Paper 2 Q1(a). Method 1. 3(p) − 2(5) + 28 = 0. 3p + 18 = 0. 3p = −18. p = −6. Method 2. m = 3/2 and (0, 14) is a point on the line. (14 − 5)/(0 − p) = 3/2. −3p = 18. p = −6",
           "attribution": "SEC Leaving Certificate Mathematics 2025 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -15993,7 +15993,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2025-HL-paper-p042-i0",
           "src": "/exam-figures/maths/markbank/maths-2025-HL-paper-p042-i0.png",
           "srcHash": "20637a75985c45145c508a8c1fc8e66f",
-          "alt": "The marking scheme's printed worked solution for 2025 HL Paper 2 Q1(b), typeset as the State Examinations Commission set it. It reads: Method 1 mm_l_l = − 1/3 mm_h = 2/5 tan 𝜃 = ± − 1/3 − 2/5 tan 𝜃 = ± (3 5)/(1 (2) 1 + (− 3) 5) 1 + (− 1/3) (2/5) tan 𝜃 = ± (−11)/13 𝜃= 40∙2 … ° = 40[°][∈ℕ] Method 2 mm_l_l = − 1/3 mm_h = 2/5 tan^(−1) (−1 3) = 161 ∙56 …⁰ tan^−¹ (2/5) = 21 ∙ 80 …⁰ 𝛼= 161 ∙56 …⁰ −21 ∙80 …⁰ = 139 ∙76 … ° 𝜃= 180⁰ −139 ∙76 …⁰ = 40∙24 … ° = 40[°][∈ℕ] Method 3 𝜃 = tan^−¹ 1/3 + tan^−¹ 2/5 = 40 ∙2 … = 40[°][∈ℕ]",
+          "alt": "2025 HL Paper 2 Q1(b). Method 1. m_l = −1/3. m_h = 2/5. tan θ = ±(−1/3 − 2/5)/(1 + (−1/3)(2/5)). tan θ = ±(−11/13). θ = 40·2 …° = 40[°] [∈ ℕ]. Method 2. m_l = −1/3. m_h = 2/5. tan⁻¹(−1/3) = 161·56 …° tan⁻¹(2/5) = 21·80 …° α = 161·56 …° − 21·80 …° = 139·76 …° θ = 180° − 139·76 …° = 40·24 …° = 40[°] [∈ ℕ]. Method 3. θ = tan⁻¹(1/3) + tan⁻¹(2/5) = 40·2 … = 40[°] [∈ ℕ]",
           "attribution": "SEC Leaving Certificate Mathematics 2025 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -16035,7 +16035,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2025-HL-paper-p043-i0",
           "src": "/exam-figures/maths/markbank/maths-2025-HL-paper-p043-i0.png",
           "srcHash": "ca9ff7f7661e16089d23d2f8b56fcdd3",
-          "alt": "The marking scheme's printed worked solution for 2025 HL Paper 2 Q1(c), typeset as the State Examinations Commission set it. It reads: Method 1: [First 2 possible lines A in 1st quadrant:] aa = 3, bb = 2: area = 1/2 (2)(3) = 3 aa = 6, bb = 4: area = 1/2 (4)(6) = 12. So a = 6, b = 4, ora = −6, b = −4. Equations: yy = − 2/3 xx + 4 and yy = − 2/3 xx − 4 [2x + 3y = 12 and 2x + 3y = −12] Method 2: Area: 1/2 aaaa = 12 a = 24 aa = 24/bb Slope: − bb/aa = − 2/3 2a = 3b 2 (24/bb ) = 3bb 48 = 3b² b² = 16 b = ±4 Equations: yy = − 2/3 xx + 4 and yy = − 2/3 xx − ",
+          "alt": "2025 HL Paper 2 Q1(c). Method 1: [First 2 possible lines AB in 1st quadrant:] Graph with y-intercepts 2 and 4 and x-intercepts 3 and 6. a = 3, b = 2: area = ½(2)(3) = 3. a = 6, b = 4: area = ½(4)(6) = 12. So a = 6, b = 4, or a = −6, b = −4. Equations: y = −(2/3)x + 4 and y = −(2/3)x − 4. [2x + 3y = 12 and 2x + 3y = −12]. Method 2: Area: ½ab = 12. ab = 24. a = 24/b. Slope: −b/a = −2/3. 2a = 3b. 2(24/b) = 3b. 48 = 3b². b² = 16. b = ±4. Equations: y = −(2/3)x + 4 and y = −(2/3)x − 4",
           "attribution": "SEC Leaving Certificate Mathematics 2025 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -16119,7 +16119,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2025-HL-paper-p046-i0",
           "src": "/exam-figures/maths/markbank/maths-2025-HL-paper-p046-i0.png",
           "srcHash": "1ca9a80561d6feef0a027af9924502c8",
-          "alt": "The marking scheme's printed worked solution for 2025 HL Paper 2 Q2(b), typeset as the State Examinations Commission set it. It reads: Method 1: Centre: (−14, 23) (−14, 23) y = k (−14, k) Point of tangency on circle: (−14, k) (−14)² + k² + 28(−14) −46k + k = 0 ...• k² −45k−196 = 0 (k−49)(k + 4) = 0 k = 49 or k = −4 Method 2: Centre = (−14, 23) Radius = √725 −k Tangent: 0 + y−k = 0 Perp distance tangent to centre = radius: (|0 + 1(23)−kk|)/(√02 + 12) = √725 − kk ... (|0 + 1(23)−kk|)/(√02 + 12) = √725 − kk ... (23 −k)² = 725 −k 529 −46k + k² −725 + k ",
+          "alt": "2025 HL Paper 2 Q2(b). Method 1: Centre: (−14, 23). Diagram of circle touching y = k at (−14, k). Point of tangency on circle: (−14, k). (−14)² + k² + 28(−14) − 46k + k = 0 …①. k² − 45k − 196 = 0. (k − 49)(k + 4) = 0. k = 49 or k = −4. Method 2: Centre = (−14, 23) Radius = √(725 − k). Tangent: 0 + y − k = 0. Perp distance tangent to centre = radius: |0+1(23)−k|/√(0²+1²) = √(725 − k) …①. (23 − k)² = 725 − k. 529 − 46k + k² − 725 + k = 0. k² − 45k − 196 = 0. (k − 49)(k + 4) = 0. k = 49 or k = −4. Method 3. Radius = √(725 − k) Centre = (−14, 23). 23 + √(725 − k) = k. 725 − k = (k − 23)². k² − 45k − 196 = 0. (k − 49)(k + 4) = 0. k = 49 or k = −4",
           "attribution": "SEC Leaving Certificate Mathematics 2025 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -16203,7 +16203,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2025-HL-paper-p047-i1",
           "src": "/exam-figures/maths/markbank/maths-2025-HL-paper-p047-i1.png",
           "srcHash": "7a62c7509bd84a57d4a3de25252fbb0f",
-          "alt": "The marking scheme's printed worked solution for 2025 HL Paper 2 Q3(a)(ii), typeset as the State Examinations Commission set it. It reads: (a)(ii) PP(AA ∪ CC) = (60 + 16 + 41)/240 = 117/240 PP(AA) = 60/240 PP(CC) = 76/240 PP(AA ∩ CC) = 19/240 PP(AA) + PP(CC) − PP(AA ∩ CC) = (60 + 76 − 19)/240 = 117/240 = [P(A∪C)]",
+          "alt": "2025 HL Paper 2 Q3(a)(ii). P(A ∪ C) = (60 + 16 + 41)/240 = 117/240. P(A) = 60/240. P(C) = 76/240. P(A ∩ C) = 19/240. P(A) + P(C) − P(A ∩ C) = (60 + 76 − 19)/240 = 117/240 = [P(A ∪ C)]",
           "attribution": "SEC Leaving Certificate Mathematics 2025 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -16246,7 +16246,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2025-HL-paper-p048-i0",
           "src": "/exam-figures/maths/markbank/maths-2025-HL-paper-p048-i0.png",
           "srcHash": "a53bfe00e82e029eb371a3a02eb71101",
-          "alt": "The marking scheme's printed worked solution for 2025 HL Paper 2 Q3(a)(iii), typeset as the State Examinations Commission set it. It reads: (a)(iii) Answer: YES Justification: Method 1 [Does P(A∩B) = P(A) × P(B)?] PP(AA ∩ BB) = (18 + 6)/240 = 24/240 = 1/10 PP(AA) = 1/4 and PP(BB) = 96/240 = 2/5 PP(AA) × PP(BB) = 1/4 × 2/5 = 1/10 = [P(A∩B)] Method 2 [Is P(A|B) = P(A)?] P(A|B) = P(A∩B) P(B) = 24/96 = 1/4 = [P(A)] Method 3 [Is P(B|A) = P(B)?] PP(BB) = (18 + 6 + 16 + 56)/240 = 2/5 P(B|A) = P(B∩A) P(A) = (18 + 6)/60 = 2/5 = [P(B)]",
+          "alt": "2025 HL Paper 2 Q3(a)(iii). Answer: YES. Justification: Method 1. [Does P(A ∩ B) = P(A) × P(B)?] P(A ∩ B) = (18 + 6)/240 = 24/240 = 1/10. P(A) = 1/4 and P(B) = 96/240 = 2/5. P(A) × P(B) = 1/4 × 2/5 = 1/10 = [P(A ∩ B)]. Method 2. [Is P(A|B) = P(A)?] P(A|B) = P(A ∩ B)/P(B) = 24/96 = 1/4 = [P(A)]. Method 3. [Is P(B|A) = P(B)?] P(B) = (18 + 6 + 16 + 56)/240 = 2/5. P(B|A) = P(B ∩ A)/P(A) = (18 + 6)/60 = 2/5 = [P(B)]",
           "attribution": "SEC Leaving Certificate Mathematics 2025 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -16331,7 +16331,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2025-HL-paper-p050-i0",
           "src": "/exam-figures/maths/markbank/maths-2025-HL-paper-p050-i0.png",
           "srcHash": "f638c39195440c48e2c17ed232025864",
-          "alt": "The marking scheme's printed worked solution for 2025 HL Paper 2 Q4(a)(i), typeset as the State Examinations Commission set it. It reads: Median = (xx + 18)/2 (xx + 18)/2 = 17 ∙ 5 x + 18 = 35 x = 17 QQ₃ = (19 + 22)/2 = 20 ∙5 I = Q₃ −Q₁ = 20 ∙5 −13 = 7 ∙5",
+          "alt": "2025 HL Paper 2 Q4(a)(i), (ii). (i) Median = (x + 18)/2. (x + 18)/2 = 17·5. x + 18 = 35. x = 17. (ii) Q₃ = (19 + 22)/2 = 20·5. IQR = Q₃ − Q₁ = 20·5 − 13 = 7·5",
           "attribution": "SEC Leaving Certificate Mathematics 2025 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -16415,7 +16415,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2025-HL-paper-p051-i0",
           "src": "/exam-figures/maths/markbank/maths-2025-HL-paper-p051-i0.png",
           "srcHash": "b8b2ab5b02d2a481e84502859db65b44",
-          "alt": "The marking scheme's printed worked solution for 2025 HL Paper 2 Q4(c), typeset as the State Examinations Commission set it. It reads: 27(4) + 33(5) + 39(9) + 45(k) + 51(4) + 57(2) = 40·4 4 + 5 + 9 + k + 4 + 2 (942 + 45kk)/(kk + 24) = 40·4 942 + 45k = 40.4k + 969.6 4.6k = 27.6 k = 6",
+          "alt": "2025 HL Paper 2 Q4(c). (27(4)+33(5)+39(9)+45(k)+51(4)+57(2))/(4+5+9+k+4+2) = 40·4. (942 + 45k)/(k + 24) = 40·4. 942 + 45k = 40.4k + 969.6. 4.6k = 27.6. k = 6",
           "attribution": "SEC Leaving Certificate Mathematics 2025 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -16499,7 +16499,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2025-HL-paper-p052-i1",
           "src": "/exam-figures/maths/markbank/maths-2025-HL-paper-p052-i1.png",
           "srcHash": "c9467e91e095e1e0ca6e12b554adc02e",
-          "alt": "The marking scheme's printed worked solution for 2025 HL Paper 2 Q5(b)(i), typeset as the State Examinations Commission set it. It reads: (b)(i) kk = |XXQQ′|/|XXXX| = 12/8 = 1 ∙5",
+          "alt": "2025 HL Paper 2 Q5(b)(i). k = |XQ′|/|XQ| = 12/8 = 1·5",
           "attribution": "SEC Leaving Certificate Mathematics 2025 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -16541,7 +16541,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2025-HL-paper-p053-i0",
           "src": "/exam-figures/maths/markbank/maths-2025-HL-paper-p053-i0.png",
           "srcHash": "8e15ae7220212f7186e0a9cb8467f9a4",
-          "alt": "The marking scheme's printed worked solution for 2025 HL Paper 2 Q5(b)(ii), typeset as the State Examinations Commission set it. It reads: (b)(ii) Method 1 |XP′| = 1.5 × 3 = 4 ∙5 So, |P′Q| = 3∙5 Area = |P′Q| |P| × 20 = 3 · 5 × 20 = 14[cm²] Method 2 |P| = 8 −3 = 5 |P′Q′| = 5 × 1∙5 = 7 ∙5 |P′Q| = 7∙5 −4 = 3 ∙5 Area = |P′Q| |P| × 20 = (3 · 5)/5 × 20 = 14[cm²] Method 3 |P| = 8 −3 = 5 |P′| = |XP′| −|X| = 3(1∙5) −3 = 1∙5 Area P = |P||P| sin∠S = 5|P| sin∠S = 20 ∴ |P| sin∠S = 4 Area P′Q = Area P−Area P′Y = 20 −1∙5|P| sin∠S = 20 −1∙5(4) = 14[cm²]",
+          "alt": "2025 HL Paper 2 Q5(b)(ii). Method 1. |XP′| = 1.5 × 3 = 4·5. So, |P′Q| = 3·5. Area = |P′Q|/|PQ| × 20 = (3·5/5) × 20 = 14[cm²]. Method 2. |PQ| = 8 − 3 = 5. |P′Q′| = 5 × 1·5 = 7·5. |P′Q| = 7·5 − 4 = 3·5. Area = |P′Q|/|PQ| × 20 = (3·5/5) × 20 = 14[cm²]. Method 3. |PQ| = 8 − 3 = 5. |PP′| = |XP′| − |XP| = 3(1·5) − 3 = 1·5. Area PQRS= |PQ||PS|sin ∠SPQ = 5|PS|sin ∠SPQ = 20 ∴ |PS|sin ∠SPQ = 4. Area P′QRY = Area PQRS − Area PP′YS = 20 − 1·5|PS|sin ∠SPQ = 20 − 1·5(4) = 14[cm²]",
           "attribution": "SEC Leaving Certificate Mathematics 2025 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -16710,7 +16710,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2025-HL-paper-p056-i0",
           "src": "/exam-figures/maths/markbank/maths-2025-HL-paper-p056-i0.png",
           "srcHash": "f2b3aa34abc7d4f740907211e1b74969",
-          "alt": "The marking scheme's printed worked solution for 2025 HL Paper 2 Q7(a)(i), typeset as the State Examinations Commission set it. It reads: r = 1 [cm]; d = 10 [cm]; h = 3 [cm] rr = 1/14 × 90 = 6·42 … = 6∙4 [m] [1 D.P.] dd = 10/14 × 90 = 64·28 … = 64∙3 [m] [1 D.P.] h = 3/14 × 90 = 19·28 … = 19∙3 [m] [1 D.P.]",
+          "alt": "2025 HL Paper 2 Q7(a)(i), (ii). (i) r = 1 [cm], d = 10 [cm], h = 3 [cm]. (ii) r = 1/14 × 90 = 6·42 … = 6·4 [m] [1 D.P.] d = 10/14 × 90 = 64·28 … = 64·3 [m] [1 D.P.] h = 3/14 × 90 = 19·28 … = 19·3 [m] [1 D.P.]",
           "attribution": "SEC Leaving Certificate Mathematics 2025 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -16752,7 +16752,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2025-HL-paper-p056-i1",
           "src": "/exam-figures/maths/markbank/maths-2025-HL-paper-p056-i1.png",
           "srcHash": "85023eddddee5084c5a9ae39666385f4",
-          "alt": "The marking scheme's printed worked solution for 2025 HL Paper 2 Q7(b), typeset as the State Examinations Commission set it.",
+          "alt": "2025 HL Paper 2 Q7(b). (2/3)πx³ + πx²(7x) + (1/3)πx²(4x) = 6738 …①. 9πx³ = 6738. x³ = 6738/(9π). x = ∛(6738/(9π)) = 6·19 … Total length = 12(6·19 …) = 74·39 … = 74·4 [m][1 D. P. ]",
           "attribution": "SEC Leaving Certificate Mathematics 2025 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -16794,7 +16794,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2025-HL-paper-p057-i0",
           "src": "/exam-figures/maths/markbank/maths-2025-HL-paper-p057-i0.png",
           "srcHash": "c26af75924a585d55285dd8d2c21cc48",
-          "alt": "The marking scheme's printed worked solution for 2025 HL Paper 2 Q7(c)(i), typeset as the State Examinations Commission set it. It reads: (c)(i) (x−20)² + y² = 178 (7 −20)² + (3)² = 178 169 + 9 = 178 … True",
+          "alt": "2025 HL Paper 2 Q7(c)(i), (ii). (i) (x − 20)² + y² = 178. (ii) (7 − 20)² + (3)² = 178. 169 + 9 = 178 … True",
           "attribution": "SEC Leaving Certificate Mathematics 2025 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -16880,7 +16880,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2025-HL-paper-p058-i0",
           "src": "/exam-figures/maths/markbank/maths-2025-HL-paper-p058-i0.png",
           "srcHash": "ed964da7c2e8e3425f15c80301edfe08",
-          "alt": "The marking scheme's printed worked solution for 2025 HL Paper 2 Q7(c)(iv), typeset as the State Examinations Commission set it. It reads: (c)(iv) Method 1 |∠CCCCCC| = 2 tan^−¹ ( 3/13) = 25 ∙9 … = 26 [°][∈ℕ] Method 2 1/2 (√178)(√178 ) sin ∠CCBBBB = 39 sin ∠CCCCCC = 78/178 |∠CCCCCC| = sin^−¹ ( 78/178) |∠C| = 25∙9 … = 26[°][∈ℕ] Method 3 6² = 178 + 178 −2(178) cos∠C cos ∠CCCCCC = 320/356 |∠C| = 25 ∙9 … = 26[°][∈ℕ]",
+          "alt": "2025 HL Paper 2 Q7(c)(iv). Method 1. |∠CBD| = 2 tan⁻¹(3/13) = 25·9 … = 26 [°][∈ ℕ]. Method 2. 1/2 (√178)(√178) sin ∠CBD = 39. sin ∠CBD = 78/178. |∠CBD| = sin⁻¹(78/178). |∠CBD| = 25·9 … = 26[°][∈ ℕ]. Method 3. 6² = 178 + 178 − 2(178) cos ∠CBD. cos ∠CBD = 320/356. |∠CBD| = 25·9 … = 26[°][∈ ℕ]",
           "attribution": "SEC Leaving Certificate Mathematics 2025 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -16923,7 +16923,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2025-HL-paper-p059-i0",
           "src": "/exam-figures/maths/markbank/maths-2025-HL-paper-p059-i0.png",
           "srcHash": "468e1d6261bacc053553a50c39ed7a43",
-          "alt": "The marking scheme's printed worked solution for 2025 HL Paper 2 Q7(c)(v), typeset as the State Examinations Commission set it. It reads: (c)(v) Method 1 Area sector CCCCCC = 26/360 𝜋(√178) 2 = 40 ∙3869 … Sector −∆C = 40·3869 … −39 = 1·3869 … Sector −∆A = 23·4837 −21 = 2·4837 Total shaded area = 1·3869 … + 2·4837 … = 3 ∙87[km²][2 D. P. ] Method 2 Area sector CCCCCC = 26/360 𝜋(√178) 2 = 40 ∙3869 … Total shaded area: 40·3869 … + 23·4837 −39 −21 = 3∙87 [km₂] [2 D.P.] Method 3 |∠CCCCCC| = 13𝜋/90 Area of sector CCCCCC = 1/2 (√178) 2 13𝜋/90 = 40∙3869 … T",
+          "alt": "2025 HL Paper 2 Q7(c)(v). Method 1. Area sector CBD = (26/360)π(√178)² = 40·3869 … Sector − ΔCBD = 40·3869 … − 39 = 1·3869 … Sector − ΔADC = 23·4837 − 21 = 2·4837. Total shaded area = 1·3869 … + 2·4837 … = 3·87[km²][2 D. P. ] Method 2. Area sector CBD = (26/360)π(√178)² = 40·3869 … Total shaded area: 40·3869 … + 23·4837 − 39 − 21 = 3·87 [km²] [2 D.P.] Method 3. |∠CBD| = 13π/90. Area of sector CBD = ½(√178)²(13π/90) = 40·3869 … Total shaded area: 40·3869 … + 23·4837 − 39 − 21 = 3·87 [km²] [2 D.P.]",
           "attribution": "SEC Leaving Certificate Mathematics 2025 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -17092,7 +17092,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2025-HL-paper-p061-i1",
           "src": "/exam-figures/maths/markbank/maths-2025-HL-paper-p061-i1.png",
           "srcHash": "69093afd0b24e7a93bdd75159485a08c",
-          "alt": "The marking scheme's printed worked solution for 2025 HL Paper 2 Q8(b), typeset as the State Examinations Commission set it. It reads: (b) tan AA = 17·5/15 AA = tan^−¹ (17·5/15 ) = 49 ∙39 … % Error = (52−49∙39…)/49∙4 × 100 = 2∙60…/49∙4 × 100 = 5∙26 … = 5∙3 [%] [1 DP]",
+          "alt": "2025 HL Paper 2 Q8(b). tan A = 17·5/15. A = tan⁻¹(17·5/15) = 49·39 … % Error = (52 − 49·39…)/49·4 × 100 = (2·60…)/49·4 × 100 = 5·26 … = 5·3 [%] [1 DP]",
           "attribution": "SEC Leaving Certificate Mathematics 2025 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -17135,7 +17135,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2025-HL-paper-p062-i0",
           "src": "/exam-figures/maths/markbank/maths-2025-HL-paper-p062-i0.png",
           "srcHash": "15865218d1918417d23c76a126389363",
-          "alt": "The marking scheme's printed worked solution for 2025 HL Paper 2 Q8(c)(i), typeset as the State Examinations Commission set it. It reads: (c)(i) Angle opposite x: 180 −35 = 145° Angle opposite 10: 35 −22 = 13° Sine rule: xx/(sin 145) = 10/(sin 13) xx = (10 sin 145⁰)/(sin 13⁰) = 25.5[m][1 D. P. ]",
+          "alt": "2025 HL Paper 2 Q8(c)(i). Angle opposite x: 180 − 35 = 145°. Angle opposite 10: 35 − 22 = 13°. Sine rule: x/(sin 145) = 10/(sin 13). x = (10 sin 145°)/(sin 13°) = 25.5[m][1 D.P.]",
           "attribution": "SEC Leaving Certificate Mathematics 2025 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -17178,7 +17178,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2025-HL-paper-p063-i0",
           "src": "/exam-figures/maths/markbank/maths-2025-HL-paper-p063-i0.png",
           "srcHash": "ca5cf6bafcda25e0b695473bd2aea115",
-          "alt": "The marking scheme's printed worked solution for 2025 HL Paper 2 Q8(c)(ii), typeset as the State Examinations Commission set it. It reads: (c)(ii) Method 1 Let y = h−1 ∙25 sin 22⁰ = yy/(25 ∙ 5) y = 25 ∙5 × sin 22⁰ = 9 ∙55 … h = 9 ∙55 … + 1 ∙25 = 10 ∙80 … = 10 ∙8 [m][1 D. P. ] Method 2 Let p be the length of the side opposite 22⁰ 10/(sin 13⁰) = pp/(sin 22⁰) p = 16.652 … Let y = h−1 ∙25 sin 35⁰ = yy/(16.652 …) y = 9 ∙551 … h = 9 ∙551 … + 1 ∙25 = 10 ∙80 … = 10 ∙8 [m][1 D. P. ]",
+          "alt": "2025 HL Paper 2 Q8(c)(ii). Method 1. Let y = h − 1·25. sin 22° = y/25·5. y = 25·5 × sin 22° = 9·55 … h = 9·55 … + 1·25 = 10·80 … = 10·8 [m][1 D.P.]. Method 2. Let p be the length of the side opposite 22°. 10/(sin 13°) = p/(sin 22°). p = 16.652 … Let y = h − 1·25. sin 35° = y/(16.652 …). y = 9·551 … h = 9·551 … + 1·25 = 10·80 … = 10·8 [m][1 D.P.]",
           "attribution": "SEC Leaving Certificate Mathematics 2025 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -17221,7 +17221,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2025-HL-paper-p065-i0",
           "src": "/exam-figures/maths/markbank/maths-2025-HL-paper-p065-i0.png",
           "srcHash": "edbb06cebfb015c508a67ea4d3c2a9a3",
-          "alt": "The marking scheme's printed worked solution for 2025 HL Paper 2 Q9(a)(iii), typeset as the State Examinations Commission set it. It reads: 0∙0663 + 0∙0728 = 0∙1391 0∙0663/0∙1391 = 0 ∙ 47663 = 0 ∙4766 [4 D. P. ]",
+          "alt": "2025 HL Paper 2 Q9(a)(iii), (iv). (iii) 0·0663 + 0·0728 = 0·1391. (iv) 0·0663/0·1391 = 0·47663 = 0·4766 [4 D.P.]",
           "attribution": "SEC Leaving Certificate Mathematics 2025 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -17263,7 +17263,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2025-HL-paper-p065-i1",
           "src": "/exam-figures/maths/markbank/maths-2025-HL-paper-p065-i1.png",
           "srcHash": "e96959b0bf6e295bf45bec252027b8e0",
-          "alt": "The marking scheme's printed worked solution for 2025 HL Paper 2 Q9(b), typeset as the State Examinations Commission set it. It reads: Method 1 P(not having diabetes) = 1 −0∙067 = 0 ∙933 P(0) = (5 0)(0∙933)⁵ = 0 ∙706981 … P(1) = (5 1)(0∙933)⁴(0∙067) = 0 ∙253846 … P(2 or more) = 1 −(0 ∙706981 … + 0 ∙253846 … ) = 1 −0 ∙960828 … = 0 ∙03917 … = 0 ∙0392 [4 D. P. ] Method 2 P(not having diabetes) = 1 −0∙067 = 0 ∙933 P(2) = (5 2)(0∙067)²(0∙933)³ P(3) = (5 3)(0∙067)³(0∙933)² P(4) = (5 4)(0∙067)⁴(0∙933) P(5) = (5 5)(0∙067)⁵ P(2) + P(3) + P(4) + P(5) = 0 ∙039",
+          "alt": "2025 HL Paper 2 Q9(b). Method 1. P(not having diabetes) = 1 − 0·067 = 0·933. P(0) = ⁵C₀(0·933)⁵ = 0·706981 … P(1) = ⁵C₁(0·933)⁴(0·067) = 0·253846 … P(2 or more) = 1 − (0·706981 … + 0·253846 …) = 1 − 0·960828 … = 0·03917 … = 0·0392 [4 D. P. ] Method 2. P(not having diabetes) = 1 − 0·067 = 0·933. P(2) = ⁵C₂(0·067)²(0·933)³. P(3) = ⁵C₃(0·067)³(0·933)². P(4) = ⁵C₄(0·067)⁴(0·933). P(5) = ⁵C₅(0·067)⁵. P(2) + P(3) + P(4) + P(5) = 0·0392 [4 D. P. ]",
           "attribution": "SEC Leaving Certificate Mathematics 2025 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -17390,7 +17390,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2025-HL-paper-p067-i0",
           "src": "/exam-figures/maths/markbank/maths-2025-HL-paper-p067-i0.png",
           "srcHash": "31597e808362bb77a14f8255432b1a57",
-          "alt": "The marking scheme's printed worked solution for 2025 HL Paper 2 Q9(d), typeset as the State Examinations Commission set it. It reads: Accept a solution that counts one combination of people in X, or a solution that counts all possible combinations for the people in X. One combination: Method 1 (16 2 )(12 2 )(14 2 )… (² 2) = 8∙1729 … × 10¹⁰ = 8∙173 × 10¹⁰ [3 D.P.] Method 2 16!/28 = 8∙173 × 10¹⁰ [3 D.P.] Method 3 15 × 13 × 11 × … × 3 × 1 × (8!) = 8∙173 × 10¹⁰ [3 D.P.] All possible combinations: Method 1 (24 2 )(12 2 )(14 2 )… (² 8 )(16 2) = 6∙0109 … ",
+          "alt": "2025 HL Paper 2 Q9(d). Accept a solution that counts one combination of people in X, or a solution that counts all possible combinations for the people in X. One combination: Method 1. ¹⁶C₂ ¹⁴C₂ ¹²C₂ … ²C₂ = 8·1729 … × 10¹⁰ = 8·173 × 10¹⁰ [3 D.P.] Method 2. 16!/2⁸ = 8·173 × 10¹⁰ [3 D.P.] Method 3. 15 × 13 × 11 × … × 3 × 1 × (8!) = 8·173 × 10¹⁰ [3 D.P.] All possible combinations: Method 1. ²⁴C₈ ¹⁶C₂ ¹⁴C₂ ¹²C₂ … ²C₂ = 6·0109 … × 10¹⁶ = 6·011 × 10¹⁶ [3 D.P.] Method 2. ²⁴C₈ 16!/2⁸ = 6·011 × 10¹⁶ [3 D.P.] Method 3. ²⁴C₈ × 15 × 13 × 11 × … × 3 × 1 × (8!) = 6·011 × 10¹⁶ [3 D.P.]",
           "attribution": "SEC Leaving Certificate Mathematics 2025 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -17474,7 +17474,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2025-HL-paper-p068-i1",
           "src": "/exam-figures/maths/markbank/maths-2025-HL-paper-p068-i1.png",
           "srcHash": "3caa84a845930095ae659e9670e29d0e",
-          "alt": "The marking scheme's printed worked solution for 2025 HL Paper 2 Q10(a)(ii), typeset as the State Examinations Commission set it. It reads: (a)(ii) zz = (xx − 𝜇)/𝜎 zz = (420 − 400)/60 = 1/3 = 0∙33 1 −P(z < 0∙33) = 1 −0∙6293 = 0.3707 = 0.37 [2 D. P. ] or accept: 1 −P(z < 0∙34) = 1 −0∙6331 = 0.3669 = 0.37 [2 D. P. ]",
+          "alt": "2025 HL Paper 2 Q10(a)(ii). z = (x − μ)/σ. z = (420 − 400)/60 = 1/3 = 0·33. 1 − P(z < 0·33) = 1 − 0·6293 = 0.3707 = 0.37 [2 D.P.] or accept: 1 − P(z < 0·34) = 1 − 0·6331 = 0.3669 = 0.37 [2 D.P.]",
           "attribution": "SEC Leaving Certificate Mathematics 2025 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -17517,7 +17517,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2025-HL-paper-p069-i0",
           "src": "/exam-figures/maths/markbank/maths-2025-HL-paper-p069-i0.png",
           "srcHash": "b013aa6d361efba0404714f26b974a97",
-          "alt": "The marking scheme's printed worked solution for 2025 HL Paper 2 Q10(b), typeset as the State Examinations Commission set it. It reads: (b) xx̅ ± 1.96 ss/√nn ss/√nn 387 ± 1∙96 (66∙2 ) √2161 = 387 ± 2∙79 … 384∙2 < 𝜇< 389∙8 [1 D.P.]",
+          "alt": "2025 HL Paper 2 Q10(b). x bar ± 1.96 s/√n. 387 ± 1·96 (66·2/√2161) = 387 ± 2·79 … 384·2 < μ < 389·8 [1 D.P.]",
           "attribution": "SEC Leaving Certificate Mathematics 2025 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []
@@ -17561,7 +17561,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2025-HL-paper-p069-i1",
           "src": "/exam-figures/maths/markbank/maths-2025-HL-paper-p069-i1.png",
           "srcHash": "8b19ca1a2208166b08a42990db9ccefa",
-          "alt": "The marking scheme's printed worked solution for 2025 HL Paper 2 Q10(c)(i), typeset as the State Examinations Commission set it. It reads: zz = (403 − 400)/(70 ∙ 6) (70 ∙ 6)/√2724 (70 ∙ 6)/√2724 = 2∙217 … = 2 ∙22 [2 D. P. ] p-value: P(z < 2∙22) = 0∙9868 p = 2(1 −0∙9868) = 0.0264 Conclusion: the mean score for country Y is significantly different to 400",
+          "alt": "2025 HL Paper 2 Q10(c)(i), (ii). (i) z = (403 − 400)/(70·6/√2724) = 2·217 … = 2·22 [2 D.P.] (ii) p-value: P(z < 2·22) = 0·9868. p = 2(1 − 0·9868) = 0.0264. Conclusion: the mean score for country Y is significantly different to 400",
           "attribution": "SEC Leaving Certificate Mathematics 2025 Higher Level — © State Examinations Commission",
           "solution": true,
           "lettersVisible": []

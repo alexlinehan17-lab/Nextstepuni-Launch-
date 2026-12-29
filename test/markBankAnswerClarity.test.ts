@@ -631,6 +631,8 @@ describe('answer clarity: priced answers are rows, not prose', () => {
       && !/\be\.g\./.test(row.verbatim));
     expect(tariffWording.length).toBeGreaterThan(80);
     expect(tariffWording.filter(({ row }) => !(row.contextNote ?? '').includes('The scheme prints no answer here')).map(({ card }) => card.id)).toEqual([]);
+    const reason = rows.find(({ row }) => row.verbatim === 'Reasons given for selecting phrase');
+    expect(reason?.row.printedAnswer).toBe('Examples: If it is true that masked and armed men blocked roads, it is objective; If it is true that workers were threatened at workplaces such as H & W, it is objective; If it is not true that such things happened, it is biased.');
     // A six-mark answer with a printed partial ("Green ribbons (ribbons = 3m)") is a stepped row: the partial is its note.
     // So is a row that prints a count and the price of each ("Any TWO ... @ 3M each"): 0, 3 or 6.
     expect(rows.filter(({ row }) => row.kind === 'criterion').map(({ row }) => [row.verbatim, row.marks, row.permittedMarks, row.contextNote]).sort()).toEqual([
@@ -679,7 +681,7 @@ describe('answer clarity: priced answers are rows, not prose', () => {
       ['Oriental rugs', 8, [0, 4, 8], 'Rugs ONLY = 4M'],
       ['Primary or secondary?', 10, [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10], 'Mark quality of answer on its merits.\nExcellent = 9-10 mks\nVery good = 7-8 mks\nGood = 5-6 mks\nFair = 3-4 mks\nWeak = 0-2 mk'],
       ['Private/ family houses', 6, [0, 3, 6], '„Houses‟ only = 3M'],
-      ['Reasons given for selecting phrase', 8, [0, 4, 8], 'Examples: If it is true that masked and armed men blocked roads, it is objective; If it is true that workers were threatened at workplaces such as H & W, it is objective; If it is not true that such things happened, it is biased. — Mark quality of explanation on its merits. — Max = 10M'],
+      ['Reasons given for selecting phrase', 8, [0, 4, 8], 'Mark quality of explanation on its merits. — Max = 10M'],
       ['Residents and foreign-owned businesses in the town', 5, [0, 3, 5], 'TWO groups = 5m, ONE group = 3m'],
       ['Spenser’s preoccupations as a poet and as a colonist\nAs a poet: Spenser appreciates wit and invention, but more so the poet’s skill in the ornaments of poetry He believes that the purpose of poetry is to adorn and beautify virtue as opposed to the praise of vice', 5, [0, 1, 2, 3, 4, 5], undefined],
       ['Swastika', 8, [0, 4, 8], 'Germanic cross = 4M'],

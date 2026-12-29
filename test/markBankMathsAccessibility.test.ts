@@ -29,6 +29,24 @@ describe('Maths question presentation', () => {
     expect(indexed.get('maths-2021-OL-paper-p008-i1.png')?.description).toContain('€560');
   });
 
+  it('keeps the complete worked description through the last alternative and out of the page footer', () => {
+    const indexed = new Map(captions.map(item => [item.file, item.description]));
+    const solution = (id: string) => {
+      const card = byId.get(id);
+      if (!card || !('mathematicsScale' in card) || !card.mathematicsScale || !card.figure) throw new Error(id);
+      const { alt, src } = card.figure;
+      expect(alt, id).toBe(indexed.get(src.split('/').at(-1)!));
+      return alt;
+    };
+    expect(solution('maths-2021-hl-p1-q1-a')).toMatch(/Im: −2i = 2ki ∴ k = −1$/);
+    expect(solution('maths-2021-hl-p1-q7-b-i')).toContain('θ = 0·45 (180/π)°');
+    expect(solution('maths-2021-hl-p2-q2-i')).toContain('|AD| = √(8² + 6²) = 10');
+    expect(solution('maths-2023-hl-p1-q1-b')).toMatch(/k = j\/\(ℎ−1\)$/);
+    expect(solution('maths-2022-hl-p2-q5-b')).toContain('z = (x bar−μ)/(σ/√n)');
+    expect(solution('maths-2025-hl-p2-q10-b')).toContain('x bar ± 1.96 s/√n');
+    expect(solution('maths-2024-hl-p2-q9-b')).toMatch(/x = 13$/);
+  });
+
   it('never ships the old hard-cut question-crop description', () => {
     const figures = ALL.flatMap(card =>
       'questionFigure' in card && card.questionFigure

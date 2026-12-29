@@ -3013,7 +3013,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss, using three examples, the future role of space exploration in society.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "valid-examples-discussed", kind: "criterion", verbatim: "Three valid examples discussed", marks: 9, contextNote: "Different examples and discussion from one or more of the following headings:\nImprove our knowledge of the Universe / potential colonisation of other planets / creates jobs / space tourism / improves international relations / to obtain resources / advancements in climate science / development of new technologies / other valid examples\n1m for example, 2m for discussion", permittedMarks: [0,1,2,3,4,5,6,7,8,9] },
+    { id: "valid-examples-discussed", kind: "criterion", verbatim: "Three valid examples discussed", marks: 9, contextNote: "1m for example, 2m for discussion", printedAnswer: "Different examples and discussion from one or more of the following headings:\nImprove our knowledge of the Universe / potential colonisation of other planets / creates jobs / space tourism / improves international relations / to obtain resources / advancements in climate science / development of new technologies / other valid examples", permittedMarks: [0,1,2,3,4,5,6,7,8,9] },
     ],
   } as SecCard,
   {

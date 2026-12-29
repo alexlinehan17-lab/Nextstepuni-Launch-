@@ -89,7 +89,7 @@ describe('2014 Ordinary Home Economics: independently swept original sources', (
     expect(get('sc-q2cii').rows[0].group?.options).toHaveLength(8);
     expect(get('sc-q3aii').rows.map(r => r.marks)).toEqual([5, 5, 5, 5]);
     expect(get('sc-q3bi').rows.map(r => r.marks)).toEqual([5, 5, 10]);
-    expect(get('sc-q3cii').rows[1].contextNote).toContain('Focus Ireland');
+    expect(get('sc-q3cii').rows[1].printedAnswer).toContain('Focus Ireland');
   });
   it('preserves twenty original Atlas identities, continuation pages and every canonical topic', () => {
     expect(anchors.q.map(q => q.n)).toEqual(Array.from({ length: 20 }, (_, i) => String(i + 1)));

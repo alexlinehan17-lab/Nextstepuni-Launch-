@@ -48,8 +48,9 @@ describe('LCVP 2021: complete original tasks and contextual source pools', () =>
     }
     expect(['a6i', 'a6i-2'].map(s => get(s).totalMarks)).toEqual([2, 2]);
     for (const suffix of ['a6i', 'a6i-2']) expect(get(suffix).rows.at(-1)).toMatchObject({ verbatim: 'The scheme prints no answer for this part.', marks: 0, unprinted: true });
-    expect(get('a6i').rows[0].contextNote).toContain('Ability to work under pressure.');
-    expect(get('a6i-2').rows[0].contextNote).toContain('Dependable');
+    expect(get('a6i').rows[0].printedAnswer).toContain('Ability to work under pressure.');
+    expect(get('a6i').rows[0].printedAnswer).not.toContain('|');
+    expect(get('a6i-2').rows[0].printedAnswer).toContain('Dependable');
     expect(get('a6ii').stem).toContain(get('a6i').questionText);
     expect(get('a6ii').rows[0].contextNote).toContain('SAME skill or quality');
     expect(get('a5').rows[0].group?.perOption).toBe(2);
@@ -61,7 +62,7 @@ describe('LCVP 2021: complete original tasks and contextual source pools', () =>
   it('keeps complete case definitions/marketing sections and restores matching challenge-solution marks', () => {
     expect(get('b1').rows[0].parts).toHaveLength(3);
     expect(get('b1').questionText).toBe('Explain three of the following terms\n(i) Market research\n(ii) To invest\n(iii) Diversification\n(iv) Unique selling point');
-    for (const name of ['Market research:', 'To invest:', 'Diversification:', 'Unique selling point:']) expect(get('b1').rows[0].contextNote).toContain(name);
+    for (const name of ['Market research:', 'To invest:', 'Diversification:', 'Unique selling point:']) expect(get('b1').rows[0].printedAnswer).toContain(name);
     for (const name of ['Market Research Results:', 'Advertising/Promotion:', 'Marketing Budget:', 'Marketing Personnel:', 'Product:', 'Price', 'Place:']) expect(get('b2ii').rows[0].contextNote).toContain(name);
     expect(get('b2ii').rows[0].contextNote).toContain('Situated in a historic town');
     expect(['b3i', 'b3i-2'].map(s => get(s).totalMarks)).toEqual([2, 2]);
@@ -92,8 +93,10 @@ describe('LCVP 2021: complete original tasks and contextual source pools', () =>
     expect(['c3b', 'c3b-2'].map(s => get(s).rows[0].group?.options.length)).toEqual([6, 9]);
     expect(get('c3c').rows.map(r => r.marks)).toEqual([1, 1, 1, 5]);
     expect(get('c3c').rows[3].parts).toHaveLength(5);
-    const guide = get('c3c').rows[3].contextNote;
-    for (const phrase of ['Questionnaire', 'Male', 'Female', '12-15', '16-18', '>18', 'Any further comments']) expect(guide).toContain(phrase);
+    expect(get('c3c').rows[0].printedAnswer).toBe('Questionnaire');
+    expect(get('c3c').rows[2].printedAnswer).toBe('Please answer the following questions by ticking the boxes.');
+    const guide = get('c3c').rows[3].printedAnswer;
+    for (const phrase of ['Male', 'Female', '12-15', '16-18', '>18', 'Any further comments']) expect(guide).toContain(phrase);
     expect(guide).toContain('Q.1 Male');
     expect(guide).toContain('Q.2 What age are you? 12-15');
     expect(guide).toContain('Q.6 What facilities');
@@ -108,14 +111,15 @@ describe('LCVP 2021: complete original tasks and contextual source pools', () =>
     expect(get('c4a').rows[0].contextNote).toContain('underlines');
     expect(get('c4b').rows[0].parts?.map(p => p.permittedMarks)).toEqual([[0, 2], [0, 2]]);
     expect(get('c5b').rows.map(r => r.parts?.map(p => p.verbatim))).toEqual(Array(3).fill(['Entrepreneur', 'Business manager']));
-    expect(get('c5b').rows[0].contextNote).toContain('long term → Focused on now and getting the job done/ short term');
-    expect(get('c5b').rows[0].contextNote).toContain('Long working hours/difficult to take holidays → set holidays/hours of work');
+    expect(get('c5b').rows[0].printedAnswer).toContain('long term\nFocused on now and getting the job done/ short term');
+    expect(get('c5b').rows[0].printedAnswer).toContain('Long working hours/difficult to take holidays\nHas set holidays/hours of work');
+    expect(get('c5b').rows[0].printedAnswer).toContain('Ensures legal compliance\nImplements and abides by legislation\n\nLong working hours');
   });
 
   it('retains all four enterprise-skill pools and the explicit all-or-nothing leadership reasons', () => {
     const c = get('c5c');
     expect(c.rows[0].parts).toHaveLength(3);
-    for (const phrase of ['Communication skills', 'Time management skills', 'Decision-making skills', 'Creative skills', 'validity of a potential opportunity', 'Thinking of novel ways']) expect(c.rows[0].contextNote).toContain(phrase);
+    for (const phrase of ['Communication skills', 'Time management skills', 'Decision-making skills', 'Creative skills', 'validity of a potential opportunity', 'Thinking of novel ways']) expect(c.rows[0].printedAnswer).toContain(phrase);
     expect(get('c6a').rows[0].parts?.map(p => p.permittedMarks)).toEqual([[0, 2], [0, 2]]);
     expect(get('c7a').rows[0].group?.perOption).toBe(2);
     expect(get('c7a').rows[0].group?.options).toHaveLength(10);

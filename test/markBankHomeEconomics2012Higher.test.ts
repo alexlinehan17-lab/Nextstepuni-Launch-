@@ -61,25 +61,25 @@ describe('2012 Higher Home Economics: independently swept original sources', () 
     expect(get('sb-q1a').rows[0].contextNote).toContain('Two references to EACH');
     expect(get('sb-q1b').rows.map(r => r.marks)).toEqual([8, 8, 8]);
     expect(get('sb-q1b').rows[0].permittedMarks).toEqual([0, 8]);
-    expect(get('sb-q1b').rows[1].contextNote).toContain('glucose + galactose = lactose');
+    expect(get('sb-q1b').rows[1].printedAnswer).toContain('glucose + galactose = lactose');
     expect(get('sb-q2b').rows[0].contextNote).toContain('EITHER fruit OR vegetables');
     expect(get('sb-q2c').rows.map(r => r.marks)).toEqual([6, 6, 6]);
     expect(get('sb-q3a').rows.map(r => r.marks)).toEqual([8, 8, 8]);
   });
   it('keeps chosen profiles complete and independently prices the family asks', () => {
     expect(get('sb-q3b').answerVariants).toHaveLength(4);
-    expect(get('sb-q3b').answerVariants?.find(v => v.id === 'source-2')?.rows[1].contextNote).toContain('vacuum on cooling');
+    expect(get('sb-q3b').answerVariants?.find(v => v.id === 'source-2')?.rows[1].printedAnswer).toContain('vacuum on cooling');
     expect(get('sb-q4b').answerVariants).toHaveLength(7);
-    expect(get('sb-q4b').answerVariants?.find(v => v.id === 'source-6')?.rows[1].contextNote).toContain('does not facilitate a fixed rate');
+    expect(get('sb-q4b').answerVariants?.find(v => v.id === 'source-6')?.rows[1].printedAnswer).toContain('does not facilitate a fixed rate');
     expect(get('sb-q4c').answerVariants).toHaveLength(7);
-    expect(get('sb-q4c').answerVariants?.find(v => v.id === 'source-6')?.rows[1].contextNote).toContain('at least 5 apartments');
+    expect(get('sb-q4c').answerVariants?.find(v => v.id === 'source-6')?.rows[1].printedAnswer).toContain('at least 5 apartments');
     expect([get('sb-q5b-child').totalMarks, get('sb-q5b-parent').totalMarks]).toEqual([12, 12]);
     expect(get('sb-q5b-parent').questionText).toContain('a parent has special needs');
   });
   it('preserves elective quotas, independent techniques and explicit missing model guidance', () => {
     expect(get('sc-q1aii').rows.map(r => r.marks)).toEqual([4, 4, 12, 4]);
     expect(get('sc-q1bii').answerVariants).toHaveLength(4);
-    expect(get('sc-q1bii').answerVariants?.find(v => v.id === 'source-3')?.rows[1].contextNote).toContain('carbon exhaust filter');
+    expect(get('sc-q1bii').answerVariants?.find(v => v.id === 'source-3')?.rows[1].printedAnswer).toContain('carbon exhaust filter');
     expect(get('sc-q1ci').rows.map(r => r.marks)).toEqual([3, 3, 3, 9]);
     expect(get('sc-q1ci').rows[3].contextNote).toContain('no per-heading quota');
     expect(get('sc-q1cii').taskGroups?.map(g => g.marks)).toEqual([6, 6]);

@@ -54,6 +54,7 @@ import { isPublishedAllocationRow } from '../../utils/markBankPublishedAllocatio
 import { conditionalMarksFault } from '../../utils/markBankConditionalMarks.mjs';
 import { sharedAllocationFault } from '../../utils/markBankSharedAllocation.mjs';
 import { biologyAllocations } from './biology-allocations.mjs';
+import { applyPrintedAnswers } from './printed-answers.mjs';
 import { noAwardFault } from '../../utils/markBankNoAward.mjs';
 import { markingFamily, isJuniorDeck } from '../../utils/markBankSubjectFamily.mjs';
 import { writeJuniorDeckRegistry } from './juniorDecks.mjs';
@@ -1837,6 +1838,9 @@ for (const raw of rawCards) {
   if (correction) appliedCorrections.push(`${raw.id}: ${correction.reason}`);
 }
 
+// Reviewed text belongs to the final set of rows, including alternate answers.
+applyPrintedAnswers(SUBJECT_ID, cards);
+
 let economicsReviews = [];
 if (SUBJECT_ID === 'economics') {
   const directory = resolve(ROOT, 'scripts/markbank/authoring/reviews');
@@ -2788,6 +2792,7 @@ for (const c of cards) {
     if (r.accepts?.length) parts.push(`accepts: ${JSON.stringify(r.accepts)}`);
     if (r.contextNote) parts.push(`contextNote: ${q(r.contextNote)}`);
     if (r.printedAnswer) parts.push(`printedAnswer: ${q(r.printedAnswer)}`);
+    if (r.noteBeforeAnswer) parts.push('noteBeforeAnswer: true');
     if (r.permittedMarks) parts.push(`permittedMarks: ${JSON.stringify(r.permittedMarks)}`);
     if (r.parts) parts.push(`parts: ${JSON.stringify(r.parts)}`);
     if (r.publishedAllocations) parts.push('publishedAllocations: true');

@@ -69,16 +69,23 @@ describe('2015 Higher Home Economics: independently swept original sources', () 
     const mould = get('sb-q3b');
     expect(mould.answerVariants).toHaveLength(5);
     expect(mould.rows.map(r => r.marks)).toEqual([4, 6, 12]);
-    expect(mould.answerVariants?.find(v => v.label === 'Mucor')?.rows[2].contextNote).toContain('Sexual reproduction:');
+    expect(mould.answerVariants?.find(v => v.label === 'Mucor')?.rows[2].printedAnswer).toContain('Sexual reproduction:');
     expect(mould.answerVariants?.find(v => v.label === 'Penicillium')?.rows[2].contextNote).not.toContain('Sexual reproduction:');
-    expect(mould.answerVariants?.find(v => v.label === 'Penicillium')?.rows[1].contextNote).toContain('20°C');
+    expect(mould.answerVariants?.find(v => v.label === 'Penicillium')?.rows[2].printedAnswer).not.toContain('Sexual reproduction:');
+    expect(mould.answerVariants?.find(v => v.label === 'Penicillium')?.rows[1].printedAnswer).toContain('20°C');
     expect(get('sb-q4b').rows.map(r => r.id)).toEqual(['housing', 'food', 'savings', 'other']);
     expect(get('sb-q4b').rows.map(r => r.marks)).toEqual([3, 3, 3, 9]);
     expect(get('sb-q4b').questionText).toContain('€650');
     const savings = get('sb-q4c');
     expect(savings.answerVariants).toHaveLength(7);
     expect(savings.rows.map(r => r.marks)).toEqual([2, 3, 3, 3, 3]);
-    for (const v of savings.answerVariants?.slice(0, 6) ?? []) expect(v.rows[2].contextNote).toContain('Historical 2015');
+    expect(savings.rows[2].printedAnswer).toBe('Interest payable (0.25%);');
+    expect(savings.rows[4].printedAnswer).toBe('Interest subject to DIRT (41%);');
+    for (const v of savings.answerVariants?.slice(0, 6) ?? []) {
+      expect(v.rows[2].contextNote).toContain('Historical 2015');
+      expect(v.rows[2].noteBeforeAnswer).toBe(true);
+      expect(v.rows[4].noteBeforeAnswer).toBe(true);
+    }
   });
   it('keeps compulsory elective points, missing source models and complete continuation profiles', () => {
     expect(get('sc-q1aii').rows.map(r => r.marks)).toEqual([8, 2, 8, 2]);
@@ -90,7 +97,7 @@ describe('2015 Higher Home Economics: independently swept original sources', () 
     expect(get('sc-q2aii').rows[2].contextNote).toContain('no reason models');
     expect(get('sc-q2aii').rows[3].contextNote).toContain('Required underlined stage');
     expect(get('sc-q2b').answerVariants).toHaveLength(5);
-    expect(get('sc-q2b').answerVariants?.find(v => v.label === 'Silk')?.rows[1].contextNote).toContain('mulberry leaves');
+    expect(get('sc-q2b').answerVariants?.find(v => v.label === 'Silk')?.rows[1].printedAnswer).toContain('mulberry leaves');
     expect(get('sc-q3ai').rows.map(r => r.marks)).toEqual([4, 4, 12]);
     expect(get('sc-q3aiii').rows[0].group?.options).toHaveLength(6);
     expect(get('sc-q3aiii').topicId).toBe('home-economics-3-9');

@@ -52,8 +52,8 @@ describe('2016 Higher Home Economics: independently swept original sources', () 
     expect(get('sa-q7').questionFigure?.alt).toContain('original image attribution');
     expect(get('sb-q1a').questionFigure?.alt).toContain('both 18–64 and ≥65');
     expect(get('sb-q1a').rows[0].contextNote).toContain('FOUR foods');
-    for (const name of ['Bread and rolls', 'Vegetables and vegetable dishes', 'Potatoes and potato products', 'Fruit and fruit juices', 'Breakfast cereals', 'Others']) expect(get('sb-q1a').rows[0].contextNote).toContain(name);
-    expect(get('sb-q1a').rows[0].contextNote).toContain('Potato products');
+    for (const name of ['Bread and rolls', 'Vegetables and vegetable dishes', 'Potatoes and potato products', 'Fruit and fruit juices', 'Breakfast cereals', 'Others']) expect(get('sb-q1a').rows[0].printedAnswer).toContain(name);
+    expect(get('sb-q1a').rows[0].printedAnswer).toContain('Potato products');
     expect(get('sb-q1a').rows[0].parts).toHaveLength(4);
     expect(get('sb-q1d').figure?.alt).toContain('five-model');
   });
@@ -66,13 +66,13 @@ describe('2016 Higher Home Economics: independently swept original sources', () 
     expect(get('sb-q2a').rows.map(r => r.marks)).toEqual([8, 8, 4]);
     expect(get('sb-q2c').answerVariants?.map(v => v.label)).toEqual(['D3 – cholecalciferol', 'D2 – ergocalciferol']);
     expect(get('sb-q2c').rows.map(r => r.marks)).toEqual([1, 2, 6, 6]);
-    expect(get('sb-q2c').answerVariants?.[1].rows[1].contextNote).toContain('fungi and yeast');
+    expect(get('sb-q2c').answerVariants?.[1].rows[1].printedAnswer).toContain('fungi and yeast');
     const freezing = get('sb-q3b');
     expect(freezing.answerVariants).toHaveLength(5);
     expect(freezing.rows.map(r => r.marks)).toEqual([2, 9, 6, 3]);
-    expect(freezing.answerVariants?.[3].rows[1].contextNote).toContain('perforated conveyor belt');
-    expect(freezing.answerVariants?.[0].rows[3].contextNote).toContain('quick freezing:');
-    expect(freezing.answerVariants?.[0].rows[3].contextNote).toContain('slow freezing:');
+    expect(freezing.answerVariants?.[3].rows[1].printedAnswer).toContain('perforated conveyor belt');
+    expect(freezing.answerVariants?.[0].rows[3].printedAnswer).toContain('quick freezing:');
+    expect(freezing.answerVariants?.[0].rows[3].printedAnswer).toContain('slow freezing:');
     expect(get('sb-q3c').rows.map(r => r.marks)).toEqual([6, 6, 6]);
     expect(get('sb-q4a').rows[0].contextNote).toContain('No separate quota');
     expect(get('sb-q4c').answerVariants).toHaveLength(6);
@@ -87,7 +87,7 @@ describe('2016 Higher Home Economics: independently swept original sources', () 
     expect(planning.rows[1].permittedMarks).toEqual([0, 2]);
     expect(get('sc-q1bii').answerVariants).toHaveLength(4);
     expect(get('sc-q1bii').rows.map(r => r.marks)).toEqual([3, 9, 6]);
-    expect(get('sc-q1bii').answerVariants?.find(v => v.label === 'Solar heating')?.rows[1].contextNote).toContain('solar collectors');
+    expect(get('sc-q1bii').answerVariants?.find(v => v.label === 'Solar heating')?.rows[1].printedAnswer).toContain('solar collectors');
     expect([get('sc-q1ci-principles').totalMarks, get('sc-q1ci-profile').totalMarks]).toEqual([9, 5]);
     expect(get('sc-q1ci-principles').questionText).not.toContain('name and describe');
     expect(get('sc-q1ci-profile').questionText).toContain('name and describe one type');
@@ -103,7 +103,7 @@ describe('2016 Higher Home Economics: independently swept original sources', () 
     expect(get('sc-q2bi').rows[1].group?.options).toEqual(['rayon', 'viscose', 'acetate', 'tri-acetate']);
     expect([get('sc-q2bii-colour').totalMarks, get('sc-q2bii-design').totalMarks]).toEqual([5, 4]);
     expect(get('sc-q2bii-colour').rows[0].contextNote).toContain('no worked descriptions');
-    expect(get('sc-q2bii-design').rows[0].contextNote).toContain('appliqué');
+    expect(get('sc-q2bii-design').rows[0].printedAnswer).toContain('appliqué');
     expect(get('sc-q2bii-colour').questionRef).not.toBe(get('sc-q2bii-design').questionRef);
     expect(get('sc-q2ci').rows[0].group?.options).toHaveLength(15);
     expect(get('sc-q2ci').rows[1].contextNote).toContain('no model account');
@@ -111,7 +111,7 @@ describe('2016 Higher Home Economics: independently swept original sources', () 
     expect(get('sc-q3aiv').rows[1].contextNote).toContain('no detailed model account');
     expect(get('sc-q3bi').rows.map(r => r.marks)).toEqual([6, 6, 6]);
     expect(get('sc-q3bii').answerVariants).toHaveLength(3);
-    expect(get('sc-q3bii').answerVariants?.[1].rows[1].contextNote).toContain('September, January, April');
+    expect(get('sc-q3bii').answerVariants?.[1].rows[1].printedAnswer).toContain('September, January, April');
     expect(get('sc-q3cii').rows.map(r => r.marks)).toEqual([5, 5, 5]);
     expect(get('sc-q3cii').rows[2].contextNote).toContain('no fixed two-per-heading quota');
   });

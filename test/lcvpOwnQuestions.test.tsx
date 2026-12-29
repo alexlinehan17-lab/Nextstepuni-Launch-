@@ -54,7 +54,7 @@ describe('LCVP own-source readers and published response allocations', () => {
 
   it.each(['lcvp-2020-cl-b1', 'lcvp-2021-cl-c6d'])('%s shows the complete original models as separate paragraphs', id => {
     const card = getCard(id);
-    const note = card.rows[0].contextNote!;
+    const note = card.rows[0].printedAnswer!;
     expect(note.split('\n\n')).toHaveLength(card.year === 2020 ? 4 : 9);
     expect(note).not.toMatch(/\s\|\s|Complete original|full pool|component ladder/);
     show(card);

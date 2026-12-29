@@ -72,20 +72,20 @@ describe('2017 Higher Home Economics: independently swept original sources', () 
     expect(get('sb-q1e').rows.map(r => r.marks)).toEqual([4, 4, 12]);
     expect(get('sb-q2a').rows.map(r => r.marks)).toEqual([8, 8, 4]);
     expect(get('sb-q2b').rows.map(r => r.marks)).toEqual([14, 2, 2]);
-    expect(get('sb-q2b').rows[0].contextNote).toContain('cheddaring');
+    expect(get('sb-q2b').rows[0].printedAnswer).toContain('cheddaring');
     expect(get('sb-q3a').rows.map(r => r.marks)).toEqual([4, 4, 4, 4]);
   });
   it('keeps every sensory-test and mortgage model, historical constraints and all marriage headings', () => {
     expect(get('sb-q3c').answerVariants).toHaveLength(5);
     expect(get('sb-q3c').rows.map(r => r.marks)).toEqual([3, 3, 12]);
-    expect(get('sb-q3c').answerVariants?.find(v => v.label === 'Duo-trio Test')?.rows[2].contextNote).toContain('starting with the reference sample');
+    expect(get('sb-q3c').answerVariants?.find(v => v.label === 'Duo-trio Test')?.rows[2].printedAnswer).toContain('starting with the reference sample');
     expect(get('sb-q4a').rows.map(r => r.marks)).toEqual([6, 6, 6]);
-    expect(get('sb-q4b').rows[0].contextNote).toContain('€220,000');
+    expect(get('sb-q4b').rows[0].printedAnswer).toContain('€220,000');
     expect(get('sb-q4c').answerVariants).toHaveLength(8);
     expect(get('sb-q4c').rows.map(r => r.marks)).toEqual([4, 12]);
     expect(get('sb-q4c').answerVariants?.find(v => v.label === 'Tracker')?.rows[1].contextNote).toContain('without description models');
     expect(get('sb-q5c').rows.map(r => r.marks)).toEqual([6, 6, 6]);
-    expect(get('sb-q5c').rows[2].contextNote).toContain('Judicial Separation and Family Law Reform Act 1989');
+    expect(get('sb-q5c').rows[2].printedAnswer).toContain('Judicial Separation and Family Law Reform Act 1989');
     for (const c of all.filter(c => c.id.includes('-sb-q5'))) expect(c.topicId).toBe('home-economics-2-1');
   });
   it('keeps linked elective profiles, both childcare detail sets and the unequal names tariff', () => {
@@ -95,12 +95,12 @@ describe('2017 Higher Home Economics: independently swept original sources', () 
     expect(get('sc-q1cii').taskGroups?.map(g => g.marks)).toEqual([9, 9]);
     expect(get('sc-q1cii').rows.map(r => r.marks)).toEqual([3, 6, 3, 6]);
     expect(get('sc-q1cii').answerVariants).toHaveLength(3);
-    expect(get('sc-q1cii').answerVariants?.find(v => v.label === 'Cooker hood')?.rows[3].contextNote).toContain('ductless');
+    expect(get('sc-q1cii').answerVariants?.find(v => v.label === 'Cooker hood')?.rows[3].printedAnswer).toContain('ductless');
     expect(get('sc-q2ai').rows.map(r => r.marks)).toEqual([5, 5, 5]);
     expect(get('sc-q2aii').rows.map(r => r.marks)).toEqual([5, 5]);
     expect(get('sc-q2b').answerVariants).toHaveLength(3);
     expect(get('sc-q2b').rows.map(r => r.marks)).toEqual([9, 3, 3]);
-    expect(get('sc-q2b').answerVariants?.find(v => v.label === 'polyester cotton')?.rows[0].contextNote).toContain('spinneret');
+    expect(get('sc-q2b').answerVariants?.find(v => v.label === 'polyester cotton')?.rows[0].printedAnswer).toContain('spinneret');
     expect(get('sc-q2cii').rows[0].group?.options).toHaveLength(9);
     expect(get('sc-q2cii').rows[1].contextNote).toContain('names only');
     expect(get('sc-q3aii').rows.map(r => r.marks)).toEqual([4, 4, 4, 8]);

@@ -90,8 +90,8 @@ describe('LCVP 2026: independently reviewed original sources', () => {
     expect(get('c6b').rows[0].contextNote).toContain('Etc.');
     expect(get('a7').rows[0].parts?.map(p => p.permittedMarks)).toEqual([[0, 1, 2], [0, 1, 2], [0, 1, 2]]);
     expect(get('a8').rows[0].contextNote).toContain('No repetition of expansions');
-    expect(get('c1c').rows[0].contextNote).toContain('Mentally prepare');
-    expect(get('c6c').rows[0].contextNote).toContain('Provides a service/product that was not available previously');
+    expect(get('c1c').rows[0].printedAnswer).toContain('Mentally prepare');
+    expect(get('c6c').rows[0].printedAnswer).toContain('Provides a service/product that was not available previously');
   });
 
   it('retains the full advertisement and separately required coherent response components', () => {
@@ -104,9 +104,17 @@ describe('LCVP 2026: independently reviewed original sources', () => {
     expect(get('c2c-2').rows.map(r => r.marks)).toEqual([2, 2, 2]);
     expect(get('c2c-2').rows.map(r => r.permittedMarks)).toEqual([[0, 1, 2], [0, 1, 2], [0, 1, 2]]);
     expect(get('c2c-2').rows[0].contextNote).toContain('No repetition of descriptions');
-    expect(get('c2c').rows[0].contextNote).toContain('Cultural differences');
+    expect(get('c2c').rows[0].printedAnswer).toContain('Cultural differences');
     expect(get('c3b').rows.map(r => r.marks)).toEqual([1, 3]);
     expect(get('c3b').rows[0].contextNote).toContain('OR “Not discriminated”');
+    expect(get('c3b').rows[0].printedAnswer).toContain('An inclusive workplace is one whereby');
+    expect(get('c3b').rows[0].contextNote).not.toContain('Differences are acknowledged');
+    expect(get('c3b').rows[1].printedAnswer?.split('\n')).toEqual([
+      'treated equally due to age/gender/sexuality/family status/marital status/race/beliefs/disabilities etc',
+      'Everyone is equal/respected',
+      'Differences are acknowledged',
+      'Empowered to contribute their best work',
+    ]);
     expect(get('c4c').rows.map(r => r.marks)).toEqual([...Array(8).fill(1), 0]);
     expect(get('c4c').rows.at(-1)).toMatchObject({ verbatim: 'The scheme prints no answer for this part.', marks: 0, unprinted: true });
     expect(get('c4c').rows.slice(0, 8).map(r => r.verbatim)).toEqual(['To: email address', 'Subject line', 'Salutation', 'Introduction', 'Reason for email', 'Dates', 'CV attached', 'Closing']);
@@ -126,7 +134,7 @@ describe('LCVP 2026: independently reviewed original sources', () => {
     expect(row.parts?.map(p => p.verbatim)).toEqual(['Group method', 'Personal method', 'Other group or personal method']);
     expect(row.parts?.map(p => p.marks)).toEqual([3, 3, 3]);
     expect(row.contextNote).toContain('ONE other (group OR personal)');
-    expect(row.contextNote).toContain('Review of portfolio item');
+    expect(row.printedAnswer).toContain('Review of portfolio item');
     expect(get('c7bi').totalMarks).toBe(2);
     expect(get('c7bii').totalMarks).toBe(4);
   });

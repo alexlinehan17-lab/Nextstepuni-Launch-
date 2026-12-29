@@ -63,7 +63,7 @@ describe('LCVP 2023: complete tasks and source-specific allocations', () => {
     expect(get('a2').rows[0].group?.options).toHaveLength(4);
     expect(get('a3').rows[0].group?.options).toHaveLength(6);
     expect(get('a7').rows[0].parts?.map(p => p.permittedMarks)).toEqual([[0, 1, 2, 3], [0, 1, 2, 3]]);
-    expect(get('a7').rows[0].contextNote).toContain('Any relevant stakeholder');
+    expect(get('a7').rows[0].printedAnswer).toContain('Any relevant stakeholder');
   });
 
   it('retains the whole case and both compulsory remote-work and Brexit categories', () => {
@@ -76,11 +76,15 @@ describe('LCVP 2023: complete tasks and source-specific allocations', () => {
     }
     expect(get('b2ii').rows.map(r => r.verbatim)).toEqual(['Advantages', 'Disadvantages', 'one other']);
     expect(get('b2ii').rows.map(r => r.marks)).toEqual([2, 2, 2]);
-    expect(get('b2ii').rows[0].contextNote).toContain('Avoid office politics');
-    expect(get('b2ii').rows[0].contextNote).toContain('eye strain/too much screen time');
+    expect(get('b2ii').rows[0].printedAnswer).toContain('Avoid office politics');
+    expect(get('b2ii').rows[1].printedAnswer).toContain('eye strain/too much screen time');
+    expect(get('b2ii').rows[0].printedAnswer).not.toContain('Disadvantages');
+    expect(get('b2ii').rows[1].printedAnswer).toMatch(/^Disadvantages\n1\. Cost of Power/);
     expect(get('c1d').rows.map(r => r.verbatim)).toEqual(['Business', 'Consumers', 'one other']);
     expect(get('c1d').rows.map(r => r.marks)).toEqual([3, 3, 3]);
-    expect(get('c1d').rows[0].contextNote).toContain('Mobile phone roaming charges');
+    expect(get('c1d').rows[1].printedAnswer).toContain('Mobile phone roaming charges');
+    expect(get('c1d').rows[0].printedAnswer).toMatch(/^Business\n1\. Irelands largest/);
+    expect(get('c1d').rows[0].printedAnswer).not.toContain('Mobile phone roaming charges');
     expect(get('c1d').rows[0].contextNote).toContain('one from EACH required category');
   });
 
@@ -91,10 +95,10 @@ describe('LCVP 2023: complete tasks and source-specific allocations', () => {
     for (const suffix of ['b3i', 'b3i-2']) expect(get(suffix).rows.map(r => r.marks)).toEqual([1, 1]);
     expect(get('b3i-3').rows[0]).toMatchObject({ verbatim: 'The scheme prints no answer for this part.', marks: 2, unprinted: true });
     expect(get('b3i-3').rows[0].parts?.map(p => p.permittedMarks)).toEqual([[0, 1], [0, 1]]);
-    expect(c.rows[0].contextNote).toContain('Postal surveys');
-    expect(c.rows[0].contextNote).not.toContain('Publications/census');
-    expect(c.rows[1].contextNote).toContain('Press releases etc.');
-    expect(c.rows[1].contextNote).not.toContain('Postal surveys');
+    expect(c.rows[0].printedAnswer).toContain('Postal surveys');
+    expect(c.rows[0].printedAnswer).not.toContain('Publications/census');
+    expect(c.rows[1].printedAnswer).toContain('Press releases etc.');
+    expect(c.rows[1].printedAnswer).not.toContain('Postal surveys');
     expect(c.rows[0].contextNote).toContain('No repetition of advantages');
     expect(get('b3ii').rows[0].contextNote).toContain('No marks for headings');
     expect(get('b3ii').rows[0].contextNote).toContain('Infrastructure/facilities');
@@ -108,9 +112,9 @@ describe('LCVP 2023: complete tasks and source-specific allocations', () => {
     expect(marketing.map(c => c.totalMarks)).toEqual([2, 2, 2, 2]);
     expect(marketing.map(c => c.rows[0].parts?.map(p => p.marks))).toEqual(Array(4).fill([1, 1]));
     expect(marketing.every(c => c.rows[0].contextNote?.includes('NO marks for headings'))).toBe(true);
-    expect(marketing[0].rows[0].contextNote).toContain('Good design');
-    expect(marketing[1].rows[0].contextNote).toContain('Be in line with competitors');
-    expect(marketing[3].rows[0].contextNote).toContain('giving back to local community');
+    expect(marketing[0].rows[0].printedAnswer).toContain('Good design');
+    expect(marketing[1].rows[0].printedAnswer).toContain('Be in line with competitors');
+    expect(marketing[3].rows[0].printedAnswer).toContain('giving back to local community');
     expect(marketing[0].rows.at(-1)).toMatchObject({ verbatim: 'The scheme prints no answer for this part.', marks: 0, unprinted: true });
     expect(get('c4d').rows.map(r => r.parts?.map(p => p.marks))).toEqual(Array(3).fill([1, 1]));
     expect(get('c4d-2').totalMarks).toBe(3);
@@ -130,7 +134,7 @@ describe('LCVP 2023: complete tasks and source-specific allocations', () => {
     expect(['c7b', 'c7b-2'].map(s => get(s).totalMarks)).toEqual([1, 6]);
     expect(get('c7b').rows[0].contextNote).toContain('SAME enterprise');
     for (const stakeholder of ['Customers', 'Employees', 'Suppliers', 'Community', 'Environment', 'Government', 'Shareholders']) {
-      expect(get('c7b-2').rows[0].contextNote).toContain(stakeholder);
+      expect(get('c7b-2').rows[0].printedAnswer).toContain(stakeholder);
     }
   });
 

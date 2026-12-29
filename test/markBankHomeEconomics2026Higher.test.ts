@@ -32,6 +32,9 @@ describe('2026 Higher Home Economics independently reviewed main sitting', () =>
   it('exposes binary answers as claimable options and retains all required table cells', () => {
     expect(get('sa-q1').rows.map(r => r.marks)).toEqual([1, 1, 1, 1, 1, 1]);
     expect(get('sa-q1').taskGroups?.map(g => g.marks)).toEqual([2, 2, 2]);
+    for (const index of [1, 3, 5]) {
+      expect(get('sa-q1').rows[index].contextNote).toContain('Give one example for 1 mark.');
+    }
     expect(get('sa-q1').questionFigure?.alt).toContain('all six cells retained');
     expect(get('sa-q5').rows.map(r => r.permittedMarks)).toEqual(Array(3).fill([0, 1, 2]));
     expect(get('sa-q5').questionFigure?.src).toContain('uht-table');
@@ -49,14 +52,19 @@ describe('2026 Higher Home Economics independently reviewed main sitting', () =>
     expect(get('sb-q2b').rows.map(r => r.marks)).toEqual([3, 3, 6]);
     expect(get('sb-q5a').rows.map(r => r.marks)).toEqual([8, 8, 4]);
     expect(get('sc-q3aii').rows.map(r => r.marks)).toEqual([5, 5, 10]);
+    const [individual, society] = get('sc-q3aii').rows;
+    expect(individual.printedAnswer).toMatch(/poverty\/debt arrears;$/);
+    expect(individual.printedAnswer).not.toContain('government costs and taxes');
+    expect(society.printedAnswer).toMatch(/^government costs and taxes,/);
+    expect(society.contextNote).not.toContain('above');
     expect(get('sc-q3ci').rows.map(r => r.marks)).toEqual([5, 5, 5, 5]);
     expect(get('sb-q3b').taskGroups?.map(g => g.marks)).toEqual([9, 9]);
     expect(get('sb-q3b').rows.map(r => r.permittedMarks)).toEqual([[0, 2, 3], undefined, undefined, [0, 2, 3], undefined, undefined]);
     expect(get('sb-q3b').rows[1].verbatim).toContain('Aspartame');
   });
   it('retains lower-page continuations and separately priced will tasks', () => {
-    expect(get('sb-q3c').rows[0].contextNote).toContain('ease of use');
-    expect(get('sb-q5b').rows[1].contextNote).toContain('role reversal as adult children become older');
+    expect(get('sb-q3c').rows[0].printedAnswer).toContain('ease of use');
+    expect(get('sb-q5b').rows[1].printedAnswer).toContain('role reversal as adult children become older');
     expect([get('sb-q5c').totalMarks, get('sb-q5c-procedure').totalMarks]).toEqual([6, 8]);
     expect(get('sb-q5c').rows[0].parts?.map(p => p.permittedMarks)).toEqual([[0, 2, 3], [0, 2, 3]]);
     expect(get('sb-q5c-procedure').rows[0].parts?.map(p => p.permittedMarks)).toEqual(Array(4).fill([0, 1, 2]));

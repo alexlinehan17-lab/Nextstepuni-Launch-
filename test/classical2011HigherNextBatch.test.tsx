@@ -56,7 +56,13 @@ describe('2011 Higher next28 exact original source and discovery routes', () => 
     expect(tariffReconciles(c)).toBe(true);
     for (const [key, value] of Object.entries(source)) {
       if (key === 'coversAsks') expect(c).not.toHaveProperty(key);
-      else expect(c).toHaveProperty(key, value);
+      else if (key === 'rows' && c.id === 'clas-2011-hl-t2iiia') {
+        const { printedAnswer, contextNote, ...control } = c.rows[0];
+        const [allocation, advice] = contextNote!.split('\n');
+        expect(contextNote).toBe([allocation, advice].join('\n'));
+        expect(c.rows).toHaveLength(1);
+        expect([{ ...control, contextNote: [allocation, printedAnswer, advice].join('\n\n') }]).toEqual(value);
+      } else expect(c).toHaveProperty(key, value);
     }
     render(<SessionScreen cards={[c]} subjectLabel="Classical Studies" onGrade={vi.fn()} onFinish={vi.fn()} onExit={vi.fn()} />);
     const question = screen.getByTestId('mark-bank-question-text');
@@ -67,7 +73,7 @@ describe('2011 Higher next28 exact original source and discovery routes', () => 
     if ('stem' in source && source.stem) expect(norm(document.body.textContent ?? '')).toContain(norm(source.stem));
     expect(screen.queryByRole('button', { name: /(?:Read|Open) ORIGINAL MARKING GUIDANCE/ })).not.toBeInTheDocument();
     reveal();
-    for (const row of c.rows) for (const text of [row.verbatim, row.contextNote].filter(Boolean)) {
+    for (const row of c.rows) for (const text of [row.verbatim, row.printedAnswer, row.contextNote].filter(Boolean)) {
       expect(norm(document.body.textContent ?? '')).toContain(norm(text!));
     }
     fireEvent.click(screen.getByRole('button', { name: /(?:Read|Open) ORIGINAL MARKING GUIDANCE/ }));
@@ -121,7 +127,7 @@ describe.each(proposals)('$id own numeric or reference contract', source => {
       expect(c.id).toBe('clas-2011-hl-t2iiia');
       expect(row.verbatim).toBe('One developed point');
       expect(row.permittedMarks).toEqual(Array.from({ length: 11 }, (_, i) => i));
-      expect(row.contextNote).toContain('Heracles had failed to capture it');
+      expect(row.printedAnswer).toContain('Heracles had failed to capture it');
       for (let value = 0; value <= 10; value++) {
         expect(marksClaimed(c, { [row.id]: value }, {})).toBe(value);
         expect(numericPlacementComplete(c, { [row.id]: value })).toBe(true);

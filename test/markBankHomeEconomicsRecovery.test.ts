@@ -29,17 +29,18 @@ describe('2023 Higher Home Economics recovered tasks', () => {
     expect(welfare.rows.map(r => r.parts?.map(p => p.permittedMarks))).toEqual([
       [[0, 2, 3], [0, 2, 4]], [[0, 2, 3], [0, 2, 4]],
     ]);
-    expect(welfare.rows[0].contextNote?.split('\n\n')).toHaveLength(9);
-    expect(welfare.rows[0].contextNote).toContain('eases transition from rent to mortgage');
+    expect(welfare.rows[0].contextNote).toContain('Choose two different schemes.');
+    expect(welfare.rows[0].printedAnswer?.split('\n\n')).toHaveLength(8);
+    expect(welfare.rows[0].printedAnswer).toContain('eases transition from rent to mortgage');
     expect(get('he-2023-hl-sc-q3ci').rows.map(r => r.permittedMarks)).toEqual(Array(3).fill([0, 3, 6]));
     expect(get('he-2023-hl-sc-q3cii').rows[0].contextNote).toContain('Published 2023 examination guidance');
-    expect(get('he-2023-hl-sc-q3cii').rows[0].contextNote).toContain('€7.91');
+    expect(get('he-2023-hl-sc-q3cii').rows[0].printedAnswer).toContain('€7.91');
   });
 
   it('keeps complete cooking and packaging choices within their existing live identities', () => {
     const cooking = get('he-2023-hl-sc-q4aii-boiling');
     expect(cooking.answerVariants).toHaveLength(10);
-    expect(cooking.answerVariants?.find(v => v.id === 'frying')?.rows[2].contextNote).toContain('some loss of B group vitamins');
+    expect(cooking.answerVariants?.find(v => v.id === 'frying')?.rows[2].printedAnswer).toContain('some loss of B group vitamins');
     for (const variant of cooking.answerVariants ?? []) {
       expect(variant.rows.map(r => r.marks)).toEqual([3, 9, 12]);
       expect(variant.rows[1].parts?.map(p => p.permittedMarks)).toEqual(Array(3).fill([0, 2, 3]));
@@ -52,8 +53,8 @@ describe('2023 Higher Home Economics recovered tasks', () => {
       expect(variant.rows.map(r => r.permittedMarks)).toEqual([[0, 2, 4], [0, 3, 5], [0, 3, 5]]);
       expect(tariffReconciles({ ...packaging, rows: variant.rows })).toBe(true);
     }
-    expect(packaging.answerVariants?.find(v => v.id === 'plastic')?.rows[2].contextNote).toContain('limited and non-renewable resources');
-    expect(get('he-2023-hl-sc-q4cii').rows[0].contextNote).toContain('incorporated grill browns food by radiation');
+    expect(packaging.answerVariants?.find(v => v.id === 'plastic')?.rows[2].printedAnswer).toContain('limited and non-renewable resources');
+    expect(get('he-2023-hl-sc-q4cii').rows[0].printedAnswer).toContain('incorporated grill browns food by radiation');
   });
 
   it('reconciles all 2023 Higher practice tasks after the full paper and scheme review', () => {
@@ -88,12 +89,12 @@ describe('2023 Higher Home Economics recovered tasks', () => {
     const blend = get('he-2023-hl-sc-q2b-wool-nylon');
     expect(CARDS.some(c => c.id === 'he-2023-hl-sc-q2b-cotton-polyester')).toBe(false);
     expect(blend.answerVariants?.map(v => v.id)).toEqual(['wool-nylon', 'cotton-polyester', 'another-blend']);
-    expect(blend.answerVariants?.[0].rows[0].contextNote).toContain('wool fleece is graded');
-    expect(blend.answerVariants?.[1].rows[0].contextNote).toContain('filaments solidify when cooled');
+    expect(blend.answerVariants?.[0].rows[0].printedAnswer).toContain('wool fleece is graded');
+    expect(blend.answerVariants?.[1].rows[0].printedAnswer).toContain('filaments solidify when cooled');
     for (const variant of blend.answerVariants ?? []) {
       expect(variant.rows[0].parts?.map(p => p.permittedMarks)).toEqual(Array(3).fill([0, 2, 3]));
-      expect(variant.rows[0].contextNote).toContain('warp and weft');
-      expect(variant.rows[2].contextNote).toContain('bed linen');
+      expect(variant.rows[0].printedAnswer).toContain('warp and weft');
+      expect(variant.rows[2].printedAnswer).toContain('bed linen');
       expect(tariffReconciles({ ...blend, rows: variant.rows })).toBe(true);
     }
     const vintage = get('he-2023-hl-sc-q2ci');
@@ -111,7 +112,10 @@ describe('2023 Higher Home Economics recovered tasks', () => {
     expect(rooms.rows.map(r => r.parts?.map(p => p.permittedMarks))).toEqual([
       [[0, 2], [0, 2, 4]], [[0, 2], [0, 2, 4]],
     ]);
-    expect(rooms.rows[0].contextNote).toContain('17°C to 21°C');
+    expect(rooms.rows[0].printedAnswer).toContain('17°C to 21°C');
+    expect(rooms.rows[0].noteBeforeAnswer).toBe(true);
+    expect(rooms.rows[0].contextNote).toContain('the printed 10–16°C bedroom range');
+    expect(rooms.rows[0].printedAnswer).toContain('bedrooms 10°C to 16°C');
     const light = get('he-2023-hl-sc-q1bi');
     expect(light.figure?.solution).toBe(true);
     expect(light.figure?.alt).toContain('Refracted — Rays of light bend');
@@ -125,8 +129,8 @@ describe('2023 Higher Home Economics recovered tasks', () => {
   it('retains Elective 1 required headings, lighting choices and every published tariff', () => {
     const design = get('he-2023-hl-sc-q1ai');
     expect(design.rows.map(r => r.marks)).toEqual([8, 8, 4]);
-    expect(design.rows[0].contextNote).toContain('ergonomics');
-    expect(design.rows[1].contextNote).toContain('repurpose');
+    expect(design.rows[0].printedAnswer).toContain('ergonomics');
+    expect(design.rows[1].printedAnswer).toContain('repurpose');
     const housing = get('he-2023-hl-sc-q1ci');
     expect(housing.rows.map(r => r.permittedMarks)).toEqual(Array(3).fill([0, 2, 4, 6]));
     const lighting = get('he-2023-hl-sc-q1bii');
@@ -150,14 +154,14 @@ describe('2023 Higher Home Economics recovered tasks', () => {
     expect(fish.rows[0].parts?.map(p => p.permittedMarks)).toEqual(Array(5).fill([0, 1, 2, 3, 4]));
     expect(fish.rows[0].contextNote).toContain('1 mark for the nutrient, 1 for its type and 2 for function');
     expect(get('he-2023-hl-sb-q2c').rows[0].parts?.map(p => p.permittedMarks)).toEqual([[0, 3, 6], [0, 3, 6]]);
-    expect(get('he-2023-hl-sb-q3a').rows[0].contextNote).toContain('influencers; etc.');
+    expect(get('he-2023-hl-sb-q3a').rows[0].printedAnswer).toContain('influencers; etc.');
     const management = get('he-2023-hl-sb-q4a');
     expect(management.rows.map(r => r.verbatim)).toEqual([
       'Stages in the life cycle of the family', 'Employment patterns', 'Values', 'one other',
     ]);
     expect(management.rows.map(r => r.permittedMarks)).toEqual(Array(4).fill([0, 3, 5]));
-    expect(management.rows[0].contextNote).toContain('decreased agility');
-    expect(management.rows[1].contextNote).toContain('one parent working abroad');
+    expect(management.rows[0].printedAnswer).toContain('decreased agility');
+    expect(management.rows[1].printedAnswer).toContain('one parent working abroad');
     expect(management.rows[3].contextNote).toContain('Do not score a point already used');
   });
 
@@ -167,18 +171,18 @@ describe('2023 Higher Home Economics recovered tasks', () => {
     expect(retail.rows[0].parts?.map(p => p.permittedMarks)).toEqual(Array(4).fill([0, 3, 5]));
     expect(retail.rows[0].contextNote).toContain('Count no more than two points under the same technique');
     expect(retail.rows[0].contextNote).toContain('select its best two');
-    expect(retail.rows[0].contextNote?.split('\n\n')).toHaveLength(8);
-    expect(retail.rows[0].contextNote).toContain('loyalty cards money off coupons');
+    expect(retail.rows[0].printedAnswer?.split('\n\n')).toHaveLength(7);
+    expect(retail.rows[0].printedAnswer).toContain('loyalty cards money off coupons');
     const terms = get('he-2023-hl-sb-q5b');
     expect(terms.questionText).toContain('• universality of the family • kinship • monogamy.');
     expect(terms.rows.map(r => r.permittedMarks)).toEqual(Array(3).fill([0, 3, 5]));
-    expect(terms.rows[2].contextNote).toContain('only one partner at a time');
+    expect(terms.rows[2].printedAnswer).toContain('only one partner at a time');
   });
 
   it('keeps the agent and legal-option choices as single cards with independently scored name and detail', () => {
     const agent = get('he-2023-hl-sb-q3c');
     expect(agent.answerVariants).toHaveLength(11);
-    expect(agent.answerVariants?.at(-2)?.rows[1].contextNote).toContain('crushed during handling');
+    expect(agent.answerVariants?.at(-2)?.rows[1].printedAnswer).toContain('crushed during handling');
     for (const variant of agent.answerVariants ?? []) {
       expect(variant.rows.map(r => r.marks)).toEqual([4, 8]);
       expect(variant.rows[1].parts?.map(p => p.permittedMarks)).toEqual([[0, 4], [0, 4]]);
@@ -191,7 +195,7 @@ describe('2023 Higher Home Economics recovered tasks', () => {
       expect(variant.rows[1].parts?.map(p => p.permittedMarks)).toEqual(Array(3).fill([0, 2, 4]));
       expect(tariffReconciles({ ...legal, rows: variant.rows })).toBe(true);
     }
-    expect(legal.answerVariants?.[3].rows[1].contextNote).toContain('at least two of the previous three years');
+    expect(legal.answerVariants?.[3].rows[1].printedAnswer).toContain('at least two of the previous three years');
     for (let q = 2; q <= 5; q++) {
       const cards = ['a', 'b', 'c'].map(part => get(`he-2023-hl-sb-q${q}${part}`));
       expect(cards.reduce((sum, c) => sum + c.totalMarks, 0)).toBe(50);
@@ -208,8 +212,8 @@ describe('2023 Higher Home Economics recovered tasks', () => {
     expect(card.stem).toContain('National Teen Food Survey II Report 2021');
     expect(card.rows[0].parts).toHaveLength(4);
     expect(card.rows[0].parts?.every(p => JSON.stringify(p.permittedMarks) === '[0,1,2,3,4,5]')).toBe(true);
-    const guidance = card.rows[0].contextNote!;
-    expect(guidance.split('\n\n')).toHaveLength(8);
+    const guidance = card.rows[0].printedAnswer!;
+    expect(guidance.split('\n\n')).toHaveLength(7);
     expect(guidance).toContain('Grains, rice & pasta 10%');
     expect(guidance).toContain('Other 14%');
     expect(tariffReconciles(card)).toBe(true);
@@ -220,9 +224,9 @@ describe('2023 Higher Home Economics recovered tasks', () => {
       .toEqual(Array(4).fill([0, 3, 4, 5]));
     const shopping = get('he-2023-hl-sb-q1d');
     expect(shopping.rows[0].parts?.map(p => p.permittedMarks)).toEqual(Array(5).fill([0, 2, 4]));
-    expect(shopping.rows[0].contextNote).toContain('food pyramid');
-    expect(shopping.rows[0].contextNote).toContain('awareness of food labelling');
-    expect(shopping.rows[0].contextNote).toMatch(/budget constraints; etc\.$/);
+    expect(shopping.rows[0].printedAnswer).toContain('food pyramid');
+    expect(shopping.rows[0].printedAnswer).toContain('awareness of food labelling');
+    expect(shopping.rows[0].printedAnswer).toMatch(/budget constraints; etc\.$/);
     expect(['a', 'b', 'c', 'd'].reduce((sum, part) => sum + get(`he-2023-hl-sb-q1${part}`).totalMarks, 0)).toBe(80);
   });
 
@@ -240,10 +244,10 @@ describe('2023 Higher Home Economics recovered tasks', () => {
 
   it('offers the published partial credit and restores omitted guidance', () => {
     expect(get('he-2023-hl-sa-q14').rows[0].parts?.map(p => p.permittedMarks)).toEqual([[0, 2, 3], [0, 2, 3]]);
-    expect(get('he-2023-hl-sa-q12').rows[0].contextNote).toContain('borrower knows the exact amount');
-    expect(get('he-2023-hl-sa-q12').rows[1].contextNote).toContain('they pay less if interest rates fall');
-    expect(get('he-2023-hl-sa-q7').rows[0].contextNote).toContain('chemical raising agents');
-    expect(get('he-2023-hl-sa-q7').rows[0].contextNote).toMatch(/etc\.$/);
+    expect(get('he-2023-hl-sa-q12').rows[0].printedAnswer).toContain('borrower knows the exact amount');
+    expect(get('he-2023-hl-sa-q12').rows[1].printedAnswer).toContain('they pay less if interest rates fall');
+    expect(get('he-2023-hl-sa-q7').rows[0].printedAnswer).toContain('chemical raising agents');
+    expect(get('he-2023-hl-sa-q7').rows[0].printedAnswer).toMatch(/etc\.$/);
     expect(get('he-2023-hl-sa-q6').questionText).toBe('Outline two benefits of including high fibre foods in the diet of adults.');
     const bacteria = get('he-2023-hl-sa-q3');
     expect(bacteria.figure?.solution).toBe(true);
@@ -278,8 +282,8 @@ describe('2023 Higher Home Economics recovered tasks', () => {
         for (const part of row.parts ?? []) expect(part.permittedMarks).toEqual([0, 2, 3]);
       }
     }
-    expect(card.answerVariants?.find(v => v.id === 'canning')?.rows[2].contextNote).toContain('canned in brine');
-    expect(card.answerVariants?.find(v => v.id === 'vacuum-packing')?.rows[2].contextNote).toContain('increased salt and/or fat');
+    expect(card.answerVariants?.find(v => v.id === 'canning')?.rows[2].printedAnswer).toContain('canned in brine');
+    expect(card.answerVariants?.find(v => v.id === 'vacuum-packing')?.rows[2].printedAnswer).toContain('increased salt and/or fat');
   });
 
   it('retains all six production points and the complete packaging guidance', () => {
@@ -291,11 +295,11 @@ describe('2023 Higher Home Economics recovered tasks', () => {
       expect(tariffReconciles({ ...card, rows: variant.rows })).toBe(true);
       expect(variant.rows.map(row => row.marks)).toEqual([2, 18, 6]);
       expect(variant.rows[1].parts).toHaveLength(6);
-      expect(variant.rows[2].contextNote).toContain('wrapped in foil');
-      expect(variant.rows[2].contextNote).toContain('allergen information');
+      expect(variant.rows[2].printedAnswer).toContain('wrapped in foil');
+      expect(variant.rows[2].printedAnswer).toContain('allergen information');
     }
-    expect(card.answerVariants?.[0].rows[1].contextNote).toContain('stored in controlled conditions for 3-12 months');
-    expect(card.answerVariants?.[1].rows[1].contextNote).toContain('votator');
+    expect(card.answerVariants?.[0].rows[1].printedAnswer).toContain('stored in controlled conditions for 3-12 months');
+    expect(card.answerVariants?.[1].rows[1].printedAnswer).toContain('votator');
   });
 
   it('keeps the career detail criterion and its printed partial credit', () => {

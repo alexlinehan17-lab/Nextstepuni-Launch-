@@ -1,5 +1,5 @@
 import React from 'react';
-import { copyFileSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, symlinkSync, writeFileSync } from 'node:fs';
+import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join, resolve } from 'node:path';
 import { spawnSync } from 'node:child_process';
@@ -11,6 +11,7 @@ import { tariffReconciles, type MarkRow, type SecRubricCard, type SecQuestionCar
 import { classicalScoringContractFault } from '../scripts/markbank/classicalScoringContracts.mjs';
 import { comparableScheme } from '../scripts/markbank/schemeText.mjs';
 import { isPublishedAllocationRow, publishedAllocationLabel } from '../utils/markBankPublishedAllocations.mjs';
+import { mountClassicalFixture } from './helpers/classicalFixture';
 import fixtures from './fixtures/classicalScoringContracts.json';
 
 vi.mock('../components/PaperTrail/vaultDocs', () => ({ vaultPdf: vi.fn(() => new Promise(() => {})) }));
@@ -25,25 +26,11 @@ describe('Classical named criteria and selected complete responses', () => {
   it('builds the 27 reviewed rubric fixtures in isolated output without touching live decks', () => {
     const root = resolve(__dirname, '..');
     const scratch = mkdtempSync(join(tmpdir(), 'classical-builder-'));
-    const isolated = new Set(['scripts', 'scripts/markbank', 'components', 'components/MarkBank',
-      'components/MarkBank/cards', 'components/MarkBank/cards/classical-studies']);
-    const copy = new Set(['scripts/markbank/build-deck.mjs', 'components/MarkBank/cards/sizes.json']);
-    const mount = (relative: string) => {
-      mkdirSync(join(scratch, relative), { recursive: true });
-      for (const entry of readdirSync(join(root, relative))) {
-        if (entry === '.git' || entry === 'node_modules') continue;
-        const path = relative ? `${relative}/${entry}` : entry;
-        if (path === 'components/MarkBank/cards/classical-studies') mkdirSync(join(scratch, path));
-        else if (isolated.has(path)) mount(path);
-        else if (copy.has(path)) copyFileSync(join(root, path), join(scratch, path));
-        else symlinkSync(join(root, path), join(scratch, path));
-      }
-    };
     const protectedPaths = ['components/MarkBank/cards/classical-studies/higher.ts',
       'components/MarkBank/cards/classical-studies/ordinary.ts', 'components/MarkBank/cards/sizes.json'];
     const before = protectedPaths.map(path => readFileSync(join(root, path), 'utf8'));
     try {
-      mount('');
+      mountClassicalFixture(root, scratch);
       writeFileSync(join(scratch, 'contracts.json'), JSON.stringify(cards));
       const built = spawnSync(process.execPath, [join(scratch, 'scripts/markbank/build-deck.mjs'), join(scratch, 'contracts.json')], { cwd: scratch, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] });
       expect(built.error).toBeUndefined();

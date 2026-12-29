@@ -32,6 +32,14 @@ const allocationOf = (id: string): PoliticsAllocation => {
 const ladder = (allocation: PoliticsAllocation, index = 0) => allocation.parts[index].bands!.map(band => [band.label, band.marks] as const);
 
 describe('Politics scheme blocks become ladders and rows', () => {
+  it('follows captions across line breaks and stops at the separately marked example', () => {
+    expect(allocationOf('politics-2023-ol-q1-t').parts[0].caption).toMatch(/context of children’s rights\.$/);
+    expect(allocationOf('politics-2021-ol-q3-d').parts.map(part => part.caption))
+      .toEqual([expect.stringMatching(/the data in Document B\.$/), expect.stringMatching(/the data in Document B\.$/)]);
+    expect(allocationOf('politics-2026-hl-q1-k-definition').parts[0].caption)
+      .toBe('Explain what it means for human rights to be ‘inalienable’.');
+  });
+
   it('reads a quality ladder with mark ranges, keeping the scheme’s own caption', () => {
     const allocation = allocationOf('politics-2021-hl-q1-f');
     expect(allocation.parts).toHaveLength(1);

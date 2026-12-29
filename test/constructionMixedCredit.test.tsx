@@ -1,3 +1,4 @@
+import { reviewedConstructionRows } from './helpers/printedRows';
 import React from 'react';
 import { cleanup, fireEvent, render, screen, within } from '@testing-library/react';
 import { afterEach, describe, expect, it, vi } from 'vitest';
@@ -30,7 +31,7 @@ describe('Construction 2013 Q4 sketch and annotation credit', () => {
     const expectedRow = expectedRows.find(row => row.id === record.rowId)!;
     expect(expectedRow.permittedMarks).toEqual([0, 4, 8, 12, 16, 20, 24, 28, 32, 36]);
     expectedRow.permittedMarks = Array.from({ length: 37 }, (_, i) => i);
-    expect(card.rows).toEqual(expectedRows);
+    expect(card.rows).toEqual(reviewedConstructionRows(card.id, expectedRows));
     expect(card.totalMarks).toBe(card.id.endsWith('-complete') ? 60 : 40);
     // Independent attainable examples: annotation alone, sketch alone, one full
     // item plus a sketch, eight full items plus a sketch, nine full items.

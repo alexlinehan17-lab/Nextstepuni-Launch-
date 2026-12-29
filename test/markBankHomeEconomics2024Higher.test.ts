@@ -41,7 +41,7 @@ describe('2024 Higher Home Economics full source review', () => {
     expect(get('sc-q1ci-methods').totalMarks).toBe(12);
     expect(get('sc-q1ci-methods').rows[0].parts?.map(p => p.permittedMarks)).toEqual(Array(3).fill([0, 1, 2, 3, 4]));
     expect(get('sc-q1ci-methods').stem).toBe(get('sc-q1ci').stem);
-    expect(get('sc-q1ci-methods').rows[0].contextNote).toContain('windows/doors');
+    expect(get('sc-q1ci-methods').rows[0].printedAnswer).toContain('windows/doors');
   });
   it('keeps short-question tables and contaminant/source/effect pairings complete', () => {
     expect(get('sa-q3').questionText).toContain('Non-haem iron: description; food source');
@@ -49,14 +49,14 @@ describe('2024 Higher Home Economics full source review', () => {
     expect(get('sa-q5').taskGroups?.map(g => g.marks)).toEqual([3, 3]);
     expect(get('sa-q7').rows).toHaveLength(6);
     expect(get('sa-q7').taskGroups?.map(g => g.marks)).toEqual([3, 3]);
-    for (const text of ['pesticides', 'dioxins', 'Urea formaldehyde', 'foreign bodies']) expect(get('sa-q7').rows[0].contextNote).toContain(text);
+    for (const text of ['pesticides', 'dioxins', 'Urea formaldehyde', 'foreign bodies']) expect(get('sa-q7').rows[0].printedAnswer).toContain(text);
     expect(get('sa-q10').rows.map(r => r.marks)).toEqual([2, 1, 2, 1]);
     expect(get('sa-q11').rows.map(r => r.permittedMarks)).toEqual([[0, 2, 3], [0, 2, 3]]);
   });
   it('restores missing long answers and enforces the published heading quotas', () => {
     expect(get('sb-q1d').rows.map(r => r.marks)).toEqual([5, 5, 10]);
-    expect(get('sb-q1d').rows[0].contextNote).toContain('fruit canned in syrup');
-    expect(get('sb-q1d').rows[1].contextNote).toContain('cooked sweet potatoes');
+    expect(get('sb-q1d').rows[0].printedAnswer).toContain('fruit canned in syrup');
+    expect(get('sb-q1d').rows[1].printedAnswer).toContain('cooked sweet potatoes');
     expect(get('sb-q4b').taskGroups?.map(g => g.marks)).toEqual([9, 9]);
     expect(get('sb-q4b').rows.map(r => r.marks)).toEqual([3, 6, 3, 6]);
     expect(get('sb-q4b').rows[0].printedAnswer).toContain('hire purchase');
@@ -77,10 +77,11 @@ describe('2024 Higher Home Economics full source review', () => {
     expect(get('sb-q1b').questionFigure).toBeUndefined();
     expect(get('sb-q1b').rows.map(r => r.marks)).toEqual([8, 8, 6]);
     expect(get('sb-q1c').taskGroups?.map(g => g.marks)).toEqual([6, 6, 6]);
-    expect(get('sb-q1c').rows[0].contextNote).toContain('culinary application sponge cake');
-    expect(get('sb-q1c').rows[0].contextNote).toContain('hydrolysis and inversion');
+    expect(get('sb-q1c').rows[0].printedAnswer).toContain('culinary application sponge cake');
+    expect(get('sb-q1c').rows[0].printedAnswer).toContain('hydrolysis and inversion');
     expect(get('sc-q2ai').questionFigure?.alt).toContain('Both original summer outfits');
-    expect(get('sc-q2cii').rows[0].contextNote).toContain('Riverdance costumes');
+    expect(get('sc-q2cii').rows[1].printedAnswer).toContain('Riverdance costumes');
+    expect(get('sc-q2cii').rows[0].printedAnswer).not.toContain('Riverdance costumes');
   });
   it('preserves the existing fabric progress aliases and every source model on one card', () => {
     const c = get('sc-q2b-wool');
@@ -91,8 +92,8 @@ describe('2024 Higher Home Economics full source review', () => {
       expect(CARDS.some(c => c.id === id)).toBe(false);
       expect(CARD_ID_ALIASES[id]).toBe(c.id);
     }
-    expect(c.answerVariants?.[2].rows[1].contextNote).toContain('seed head');
-    expect(c.answerVariants?.[3].rows[3].contextNote).toContain('grey ash');
+    expect(c.answerVariants?.[2].rows[1].printedAnswer).toContain('seed head');
+    expect(c.answerVariants?.[3].rows[3].printedAnswer).toContain('grey ash');
   });
   it('keeps all scheme continuation pages separate from adjacent sections', () => {
     expect(anchors.q.map(q => q.n)).toEqual(['1', '2', '3', '4', '5', '6', '7', '8', '9']);

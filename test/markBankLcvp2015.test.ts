@@ -145,7 +145,7 @@ describe('LCVP 2015: all original tasks, choices and Atlas identities', () => {
     expect(letter.parts?.[5].verbatim).toBe('Closing paragraph (*CV enc)');
     expect(letter.contextNote).toContain('* compulsory item: CV enclosure');
     expect(get('c4ci').rows[0].contextNote).toContain('* compulsory item');
-    expect(get('c4ci').rows[0].contextNote).toContain('A written document*/between an employer and employee');
+    expect(get('c4ci').rows[0].printedAnswer).toContain('A written document*/between an employer and employee');
     expect(get('c5c').rows.map(r => r.marks)).toEqual([2]);
     expect(get('c5c').rows[0].parts?.map(p => p.marks)).toEqual([1, 1]);
     expect(get('c5c-2').rows.map(r => r.marks)).toEqual([4]);

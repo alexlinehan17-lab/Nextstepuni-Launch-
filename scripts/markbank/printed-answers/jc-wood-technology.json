@@ -1,0 +1,12 @@
+{
+  "schemes": {
+    "markingschemes/2022/JC126CLP000EV.pdf": "b75b441ab2aedab92ae9b0af31b4e2e94918c1b544c0c66f9c721cc5f698b976",
+    "markingschemes/2023/JC126CLP000EV.pdf": "59b6e7be5e755ef74f820617d9ee4801e53948209b8b10d9f28c89e035074ab1",
+    "markingschemes/2025/JC126CLP000EV.pdf": "26656fb0a2ee705f840c3b648c28d024b46188f7f4f5d0b9ae684c4279942de5"
+  },
+  "reviews": {
+    "jc-wood-technology-2022-cl-q3-d": {"scheme":"markingschemes/2022/JC126CLP000EV.pdf","pages":[7,8],"before":"056a5b3275362cf2597f2b5991eb772a5b30e1e0ce5896cff492ae8ae8f4f494","rows":{"design-poster-explain-process":{"answer":[0,413]}}},
+    "jc-wood-technology-2023-cl-q2-f": {"scheme":"markingschemes/2023/JC126CLP000EV.pdf","pages":[7,8],"before":"26fbe7cc115104fbe58bcc0d2779714b814ce0f1f2435c555b36c3219d4572ac","rows":{"design-poster-explain-any":{"answer":[0,245]}}},
+    "jc-wood-technology-2025-cl-q2-b": {"scheme":"markingschemes/2025/JC126CLP000EV.pdf","pages":[7,8,9],"before":"085e2efd7d104cdfcc9303c6b6dc9c25f2acd7fdb4d9b3ac7657d24e45320391","rows":{"using-notes-sketches-you":{"answer":[0,281]}}}
+  }
+}
