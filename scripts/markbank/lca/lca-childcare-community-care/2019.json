@@ -1,0 +1,163 @@
+{
+  "year": 2019,
+  "fileid": "LB846CLP000EV.pdf",
+  "paperSha256": "7e08a16184e6b9bfa4361c9e976ab7e2cd4d6c64a19ac87e8f056ba868f26232",
+  "schemeSha256": "4508828cd60da93153bcff4b18fe1063512ba72f38e518fad4f98910de0d8828",
+  "directionsPage": 1,
+  "attempt": "Answer four questions from four different sections. Choose at most one question per pair (Q1 or Q2, Q3 or Q4, Q5 or Q6, Q7 or Q8, Q9 or Q10). Each question carries 60 marks.",
+  "choiceReview": {
+    "1d": "Compare both photographs. Choose one mat and give three reasons for that choice.",
+    "2c": "One number is sufficient. The scheme allows either emergency number for the same six marks.",
+    "2d": "All three photographs. Each hazard and each prevention has a separate three-mark scale.",
+    "4d": "Keep both book covers. Choose one and give three reasons.",
+    "5a": "Four signs or symptoms in all.",
+    "6b": "Knowledge, skills or experience count towards four ways in total.",
+    "6e": "Two challenges with a reason for each. Keep both linked pairs on one card.",
+    "7e": "Identify the communication from the image. Keep the image on the two separately priced follow-up tasks.",
+    "8b": "Both shops are required, with four different challenges in each.",
+    "9b": "Four sources of help or advice in total.",
+    "9c": "All three named terms carry independent four-mark allowances.",
+    "9d": "Requirements or conditions use the same four slots.",
+    "10d": "Select one walking aid from A and B. Keep both photographs with the three reasons."
+  },
+  "pagesByQuestion": [
+    [
+      2,
+      2,
+      2,
+      3,
+      3
+    ],
+    [
+      4,
+      4,
+      5,
+      5
+    ],
+    [
+      6,
+      6,
+      7,
+      7,
+      7
+    ],
+    [
+      8,
+      8,
+      8,
+      9,
+      9
+    ],
+    [
+      10,
+      10,
+      11,
+      11,
+      11
+    ],
+    [
+      12,
+      12,
+      13,
+      13,
+      13
+    ],
+    [
+      14,
+      14,
+      14,
+      15,
+      15
+    ],
+    [
+      16,
+      16,
+      17,
+      17
+    ],
+    [
+      18,
+      18,
+      18,
+      19,
+      19
+    ],
+    [
+      20,
+      20,
+      20,
+      21,
+      21
+    ]
+  ],
+  "marksByQuestion": [
+    [
+      12,
+      12,
+      12,
+      12,
+      12
+    ],
+    [
+      24,
+      12,
+      6,
+      18
+    ],
+    [
+      12,
+      12,
+      20,
+      8,
+      8
+    ],
+    [
+      12,
+      12,
+      12,
+      12,
+      12
+    ],
+    [
+      12,
+      12,
+      12,
+      12,
+      12
+    ],
+    [
+      12,
+      12,
+      12,
+      12,
+      12
+    ],
+    [
+      12,
+      12,
+      12,
+      12,
+      12
+    ],
+    [
+      12,
+      24,
+      12,
+      12
+    ],
+    [
+      12,
+      12,
+      12,
+      12,
+      12
+    ],
+    [
+      12,
+      12,
+      12,
+      12,
+      12
+    ]
+  ]
+}
