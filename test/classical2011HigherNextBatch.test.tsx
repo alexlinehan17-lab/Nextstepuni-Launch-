@@ -73,7 +73,7 @@ describe('2011 Higher next28 exact original source and discovery routes', () => 
     if ('stem' in source && source.stem) expect(norm(document.body.textContent ?? '')).toContain(norm(source.stem));
     expect(screen.queryByRole('button', { name: /(?:Read|Open) ORIGINAL MARKING GUIDANCE/ })).not.toBeInTheDocument();
     reveal();
-    for (const row of c.rows) for (const text of [row.verbatim, row.contextNote].filter(Boolean)) {
+    for (const row of c.rows) for (const text of [row.verbatim, row.printedAnswer, row.contextNote].filter(Boolean)) {
       expect(norm(document.body.textContent ?? '')).toContain(norm(text!));
     }
     fireEvent.click(screen.getByRole('button', { name: /(?:Read|Open) ORIGINAL MARKING GUIDANCE/ }));

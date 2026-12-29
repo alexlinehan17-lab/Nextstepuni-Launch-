@@ -31,14 +31,24 @@ describe('2011 Higher Athens named account and whole-response guidance', () => {
     expect(tariffReconciles(c)).toBe(true);
     for (const [key, value] of Object.entries(source)) {
       if (key === 'coversAsks') expect(c).not.toHaveProperty(key);
-      else expect(c).toHaveProperty(key, value);
+      else if (key === 'rows' && source.id === 'clas-2011-hl-t1iia') {
+        // The reviewed note encloses the two answer paragraphs between the tariff and the caveat.
+        const [lineUp, ...rest] = source.rows;
+        if (!('contextNote' in lineUp) || !lineUp.contextNote) throw new Error('Missing reviewed line-up note');
+        const paragraphs = lineUp.contextNote.split('\n\n');
+        expect(paragraphs).toHaveLength(4);
+        const [tariff, account, tactics, caveat] = paragraphs;
+        expect(c.rows).toEqual([{
+          ...lineUp, printedAnswer: [account, tactics].join('\n\n'), contextNote: [tariff, caveat].join('\n'),
+        }, ...rest]);
+      } else expect(c).toHaveProperty(key, value);
     }
     render(<SessionScreen cards={[c]} subjectLabel="Classical Studies" onGrade={vi.fn()} onFinish={vi.fn()} onExit={vi.fn()} />);
     expect((screen.getByTestId('mark-bank-question-text').textContent ?? '').replace(/\s+/g, ''))
       .toBe(source.questionText.replace(/\s+/g, ''));
     expect(screen.queryByRole('button', { name: /(?:Read|Open) ORIGINAL MARKING GUIDANCE/ })).not.toBeInTheDocument();
     reveal();
-    for (const row of c.rows) for (const text of [row.verbatim, row.contextNote].filter(Boolean)) {
+    for (const row of c.rows) for (const text of [row.verbatim, row.printedAnswer, row.contextNote].filter(Boolean)) {
       expect(norm(document.body.textContent ?? '')).toContain(norm(text!));
     }
     fireEvent.click(screen.getByRole('button', { name: /(?:Read|Open) ORIGINAL MARKING GUIDANCE/ }));
@@ -67,8 +77,8 @@ describe('2011 Higher Athens named account and whole-response guidance', () => {
     const c = find('t1iia');
     expect(c.rows.map(row => [row.verbatim, row.marks])).toEqual([['Line-up', 10], ['Progress', 20], ['Conclusion', 10]]);
     expect(c.additionalSourceMaterials![0].pages).toEqual([3, 4]);
-    expect(c.rows[0].contextNote).toContain('Aristocles');
-    expect(c.rows[0].contextNote).toContain('Hipponoidas');
+    expect(c.rows[0].printedAnswer).toContain('Aristocles');
+    expect(c.rows[0].printedAnswer).toContain('Hipponoidas');
     expect(c.rows[0].contextNote).toContain('N.B Candidates may make valid points other than those listed in these notes');
     expect(numericPlacementComplete(c, { 'line-up': 10, progress: 20, conclusion: 11 })).toBe(false);
     expect(numericPlacementComplete(c, { 'line-up': 10, progress: 20, conclusion: -1 })).toBe(false);
