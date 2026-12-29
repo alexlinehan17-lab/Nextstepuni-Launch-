@@ -33,7 +33,7 @@ describe('Mark Bank advertised card totals', () => {
 
   it.each([
     { id: 'lca-hair-and-beauty', questions: 8, years: [2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026] },
-    { id: 'lca-childcare-community-care', questions: 10, years: [2014, 2015, 2016, 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026] },
+    { id: 'lca-childcare-community-care', questions: 10, years: [2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026] },
   ])('covers both choices in every $id section with the printed part totals', async ({ id, questions, years }) => {
     expect(isShownDeck(id)).toBe(true);
     const cards = await loadCards(id, 'common');

@@ -843,19 +843,19 @@
     "refsHash": "08d5e39f5136dbc3"
   },
   "lca-childcare-community-care": {
-    "cards": 705,
-    "contentHash": "18a34904e7cf7cad",
+    "cards": 976,
+    "contentHash": "ed3cfd36171af4dd",
     "coveragePct": 100.0,
-    "covered": 581,
+    "covered": 796,
     "excluded": 0,
-    "leaves": 581,
+    "leaves": 796,
     "open": 0,
     "orphans": 0,
     "papers": {
-      "count": 12,
-      "hash": "67743c52fefd26cf"
+      "count": 16,
+      "hash": "1f33d03c3038cff3"
     },
-    "refsHash": "e599f72e7e007485"
+    "refsHash": "a9dcf99c9dd4d82f"
   },
   "lca-hair-and-beauty": {
     "cards": 783,
