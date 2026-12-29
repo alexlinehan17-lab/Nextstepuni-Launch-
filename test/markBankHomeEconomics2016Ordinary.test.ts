@@ -76,14 +76,14 @@ describe('2016 Ordinary Home Economics: independently swept original sources', (
   it('preserves the coherent budget, savings model gaps and all historical marriage options', () => {
     expect(get('sb-q4b').stem).toContain('€220');
     expect(get('sb-q4b').stem).toContain('cycles to college');
-    expect(get('sb-q4b').rows[0].contextNote).toContain('rent 25%');
+    expect(get('sb-q4b').rows[0].printedAnswer).toContain('rent 25%');
     expect(get('sb-q4b').rows[0].parts).toHaveLength(5);
     expect(get('sb-q4c').answerVariants).toHaveLength(5);
     expect(get('sb-q4c').answerVariants?.find(v => v.label === 'Building society')?.rows[1].contextNote).toContain('no reason model');
     expect(get('sb-q5c').answerVariants).toHaveLength(8);
     expect(get('sb-q5c').rows.map(r => r.marks)).toEqual([5, 10]);
-    expect(get('sb-q5c').answerVariants?.find(v => v.label === 'Divorce')?.rows[1].contextNote).toContain('four out of the previous five years');
-    expect(get('sb-q5c').answerVariants?.find(v => v.label === 'Church nullity')?.rows[1].contextNote).toContain('no legal standing');
+    expect(get('sb-q5c').answerVariants?.find(v => v.label === 'Divorce')?.rows[1].printedAnswer).toContain('four out of the previous five years');
+    expect(get('sb-q5c').answerVariants?.find(v => v.label === 'Church nullity')?.rows[1].printedAnswer).toContain('no legal standing');
     for (const c of all.filter(c => c.id.includes('-sb-q5'))) expect(c.topicId).toBe('home-economics-2-1');
   });
   it('keeps required accommodation pairs, complete fabric choices and the leisure continuation', () => {
@@ -92,21 +92,21 @@ describe('2016 Ordinary Home Economics: independently swept original sources', (
     expect(get('sc-q1bii').rows.map(r => r.marks)).toEqual([4, 6]);
     expect(get('sc-q1cii').taskGroups?.map(g => g.marks)).toEqual([6, 6, 6]);
     expect(get('sc-q1cii').rows.map(r => r.marks)).toEqual([3, 3, 3, 3, 3, 3]);
-    expect(get('sc-q1cii').rows[3].contextNote).toContain('panic button');
+    expect(get('sc-q1cii').rows[3].printedAnswer).toContain('panic button');
     expect(get('sc-q2ai').rows.map(r => r.marks)).toEqual([6, 6, 6]);
     expect(get('sc-q2aii').answerVariants).toHaveLength(9);
-    expect(get('sc-q2aii').answerVariants?.find(v => v.label === 'polyester cotton')?.rows[1].contextNote).toContain('low static level');
+    expect(get('sc-q2aii').answerVariants?.find(v => v.label === 'polyester cotton')?.rows[1].printedAnswer).toContain('low static level');
     expect(get('sc-q2bi').answerVariants).toHaveLength(5);
     expect(get('sc-q2bi').rows.map(r => r.marks)).toEqual([6, 3]);
-    expect(get('sc-q2bi').answerVariants?.find(v => v.label === 'silk')?.rows[0].contextNote).toContain('mulberry tree');
-    expect(get('sc-q2bi').rows[1].contextNote).toContain('bonding:');
+    expect(get('sc-q2bi').answerVariants?.find(v => v.label === 'silk')?.rows[0].printedAnswer).toContain('mulberry tree');
+    expect(get('sc-q2bi').rows[1].printedAnswer).toContain('bonding:');
     expect(get('sc-q3aii').rows.map(r => r.marks)).toEqual([5, 5, 10]);
     expect(get('sc-q3aiii').rows[0].contextNote).toContain('€6.06');
     expect(get('sc-q3bii').rows[0].group?.options).toHaveLength(9);
     expect(get('sc-q3bii').rows[1].contextNote).toContain('not complete two-point worked accounts');
     expect(get('sc-q3cii').rows.map(r => r.marks)).toEqual([6, 6, 6, 6]);
-    expect(get('sc-q3cii').rows[1].contextNote).toContain('career breaks');
-    expect(get('sc-q3cii').rows[3].contextNote).toContain('walking');
+    expect(get('sc-q3cii').rows[1].printedAnswer).toContain('career breaks');
+    expect(get('sc-q3cii').rows[3].printedAnswer).toContain('walking');
   });
   it('preserves twenty original Atlas identities and maps every canonical topic', () => {
     expect(anchors.q.map(q => q.n)).toEqual(Array.from({ length: 20 }, (_, i) => String(i + 1)));

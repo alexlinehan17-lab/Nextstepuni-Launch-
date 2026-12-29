@@ -44,7 +44,7 @@ export type { ReligiousEducationScoreId };
  *  coordinator's nit). No-break spaces stand for the spaces and a word joiner
  *  follows each dash, so the line cannot break inside the range. */
 export const bandHeading = (label: string, printed: string): string =>
-  `${label}\u00a0·\u00a0${printed.trim().replace(/\s+/g, '\u00a0').replace(/([-–—])/g, '$1\u2060')}`;
+  (label ? `${label}\u00a0·\u00a0` : '') + `${printed.trim().replace(/\s+/g, '\u00a0').replace(/([-–—])/g, '$1\u2060')}`;
 
 export function religiousEducationMarks(card: SecRubricCard, scores: ReligiousEducationScores): number {
   if (card.rubric.system !== 'religious-education') return 0;

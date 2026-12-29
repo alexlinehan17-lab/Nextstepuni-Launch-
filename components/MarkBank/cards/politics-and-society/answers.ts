@@ -784,6 +784,8 @@ interface PrintedPart extends Partial<PoliticsAllocation> {
   pages: number[];
   length: number;
   lines: number[];
+  /** A printed caption that wraps across lines, or stops before the next task. */
+  heading?: { parts: number[]; text: string };
 }
 
 // The printed block can cover neighbouring exercises, or interleave two columns.
@@ -800,6 +802,17 @@ export function parsePoliticsAnswers(source: PoliticsAnswerSource): PoliticsAnsw
   }
   const parsed = parsePoliticsBlock({ ...source, schemeGuidance: part.lines.map(i => lines[i]) });
   if (!parsed.ok) return parsed;
+  if (part.heading) {
+    const { text, parts } = part.heading;
+    const sourceText = normalise(lines.join(' '));
+    if (!sourceText.includes(normalise(text)) || parts.some(i => !parsed.allocation.parts[i]?.caption)) {
+      return { ok: false, reason: 'scheme heading changed, recheck its printed lines' };
+    }
+    return { ok: true, allocation: {
+      ...parsed.allocation,
+      parts: parsed.allocation.parts.map((entry, i) => parts.includes(i) ? { ...entry, caption: text } : entry),
+    } };
+  }
   return { ok: true, allocation: {
     parts: part.parts ?? parsed.allocation.parts,
     ...(part.exampleLead ? { exampleLead: part.exampleLead } : {}),

@@ -61,8 +61,8 @@ describe('2013 Ordinary Home Economics: independent original-source review', () 
     expect(get('sb-q1c').taskGroups?.map(g => g.marks)).toEqual([6, 6]);
     expect([get('sb-q2b-guidelines').totalMarks, get('sb-q2b-menu').totalMarks]).toEqual([12, 18]);
     expect(get('sb-q2b-menu').rows.map(r => r.marks)).toEqual([6, 6, 6]);
-    expect(get('sb-q2b-menu').rows[0].contextNote).toContain('Mixed berries smoothie');
-    expect(get('sb-q2b-menu').rows[1].contextNote).toContain('Cereal bar');
+    expect(get('sb-q2b-menu').rows[0].printedAnswer).toContain('Mixed berries smoothie');
+    expect(get('sb-q2b-menu').rows[1].printedAnswer).toContain('Cereal bar');
     expect([get('sb-q5c-definition').totalMarks, get('sb-q5c-ways').totalMarks]).toEqual([5, 10]);
     expect(get('sb-q5c-ways').stem).toContain('generation conflict');
     expect(get('sb-q5bi').questionText).toMatch(/^Comment on:/);
@@ -73,13 +73,13 @@ describe('2013 Ordinary Home Economics: independent original-source review', () 
     expect(get('sb-q4a').stem).toContain('Jane bought Peter a jacket');
     expect(get('sb-q4c').rows[0].contextNote).toContain('does not print a model explanation for every right');
     expect(get('sb-q3b').rows.map(r => r.marks)).toEqual([2, 9, 9, 4]);
-    expect(get('sb-q3b').rows[1].contextNote).toContain('1°C');
+    expect(get('sb-q3b').rows[1].printedAnswer).toContain('1°C');
     expect(get('sc-q2ai').rows.map(r => r.marks)).toEqual([3, 6]);
     expect(get('sc-q2ai').rows[0].contextNote).toContain('NO model drawing');
     expect(get('sc-q2aii').stem).toContain('Sketch and describe an outfit');
     expect(get('sc-q2b').answerVariants).toHaveLength(5);
     expect(get('sc-q2b').rows.map(r => r.marks)).toEqual([5, 5, 5]);
-    expect(get('sc-q2b').rows[2].contextNote).toContain('Lacemaking');
+    expect(get('sc-q2b').rows[2].printedAnswer).toContain('Lacemaking');
   });
   it('retains linked choices and required headings within flexible total quotas', () => {
     expect(get('sc-q1ai').rows.map(r => r.marks)).toEqual([8, 4]);

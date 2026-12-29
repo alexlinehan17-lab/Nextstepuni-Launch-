@@ -1880,7 +1880,7 @@ export const CARDS: SecCard[] = [
     questionText: "The image shows the circular face of the clock marked-out on a piece of wood.\nDescribe, using notes and sketches, how you would shape the circular face of the clock.\nName any tools and machines used.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "using-notes-sketches-you", kind: "criterion", verbatim: "Describe, using notes and sketches, how you would shape the circular face of the clock", marks: 7, contextNote: "Cut out the circular face of the clock using a scroll saw (coping saw)\nSand the circle smooth to the circular outline using disk sander (sanding block and sand paper).\nAny other appropriate step.\nTool and machine used:\nCoping saw, scroll saw, band saw, sanding block, disk sander……", permittedMarks: [0,1,2,3,4,5,6,7] },
+    { id: "using-notes-sketches-you", kind: "criterion", verbatim: "Describe, using notes and sketches, how you would shape the circular face of the clock", marks: 7, printedAnswer: "Cut out the circular face of the clock using a scroll saw (coping saw)\nSand the circle smooth to the circular outline using disk sander (sanding block and sand paper).\nAny other appropriate step.\nTool and machine used:\nCoping saw, scroll saw, band saw, sanding block, disk sander……", permittedMarks: [0,1,2,3,4,5,6,7] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -4827,7 +4827,7 @@ export const CARDS: SecCard[] = [
     questionText: "In the space below, design a poster to explain any two of the steps required to apply a clear finish to the pencil stand.\nOn your poster include notes on each step and the name of your chosen finish.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "design-poster-explain-any", kind: "criterion", verbatim: "Design a poster to explain any two of the steps required to apply a clear finish", marks: 8, contextNote: "• Name of clear finish\n• Apply the first coat using a suitable cloth/brush/rubber…\n• Allow finish to dry\n• Sand lightly between coats (if appropriate)\n• Apply second and subsequent coats (sanding lightly between coats)\nAny other appropriate step", permittedMarks: [0,1,2,3,4,5,6,7,8] },
+    { id: "design-poster-explain-any", kind: "criterion", verbatim: "Design a poster to explain any two of the steps required to apply a clear finish", marks: 8, printedAnswer: "• Name of clear finish\n• Apply the first coat using a suitable cloth/brush/rubber…\n• Allow finish to dry\n• Sand lightly between coats (if appropriate)\n• Apply second and subsequent coats (sanding lightly between coats)\nAny other appropriate step", permittedMarks: [0,1,2,3,4,5,6,7,8] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -6459,7 +6459,7 @@ export const CARDS: SecCard[] = [
     questionText: "In the space below, design a poster to explain the process of photosynthesis in trees.\nOn your poster include notes on any three stages in the process of photosynthesis.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "design-poster-explain-process", kind: "criterion", verbatim: "Design a poster to explain the process of photosynthesis in trees.", marks: 8, contextNote: "• Sketch of process\n• Notes on three stages in process:\n– The roots draw up water and minerals\n– Water and minerals are transported up to the leaves\n– The leaves take in carbon dioxide from the air\n– The leaves trap energy from sunlight\n– The photosynthesis process take place in the leaves\n– The leaves release oxygen into the air\n– The glucose produced is used by the tree for growth.\nAny other appropriate step", permittedMarks: [0,1,2,3,4,5,6,7,8] },
+    { id: "design-poster-explain-process", kind: "criterion", verbatim: "Design a poster to explain the process of photosynthesis in trees.", marks: 8, printedAnswer: "• Sketch of process\n• Notes on three stages in process:\n– The roots draw up water and minerals\n– Water and minerals are transported up to the leaves\n– The leaves take in carbon dioxide from the air\n– The leaves trap energy from sunlight\n– The photosynthesis process take place in the leaves\n– The leaves release oxygen into the air\n– The glucose produced is used by the tree for growth.\nAny other appropriate step", permittedMarks: [0,1,2,3,4,5,6,7,8] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",

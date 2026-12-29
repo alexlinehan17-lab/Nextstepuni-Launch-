@@ -37,15 +37,15 @@ describe('2020 Higher Home Economics: independently swept split booklets', () =>
     expect(get('sa-q1').rows[5].group?.options).toContain('glycogen');
     expect(get('sa-q2').rows.map(r => r.permittedMarks)).toEqual([[0, 2, 3], [0, 2, 3]]);
     expect(get('sa-q2').rows[0].contextNote).toContain('ONE required reference');
-    expect(get('sa-q4').rows[0].contextNote).toContain('Vitamin K, Vitamin C, Vitamin D');
+    expect(get('sa-q4').rows[0].printedAnswer).toContain('Vitamin K, Vitamin C, Vitamin D');
     expect(get('sa-q8').rows.map(r => r.marks)).toEqual([2, 1, 2, 1]);
     for (const n of [6, 10, 11, 12]) {
       expect(get(`sa-q${n}`).rows).toHaveLength(2);
       expect(get(`sa-q${n}`).rows.map(r => r.permittedMarks)).toEqual([[0, 2, 3], [0, 2, 3]]);
     }
-    expect(get('sa-q11').rows[1].contextNote).toContain('Tracker rate');
-    expect(get('sa-q9').rows[0].contextNote).not.toContain('www.repak');
-    expect(get('sa-q9').rows[1].contextNote).toContain('most widely recycled plastic');
+    expect(get('sa-q11').rows[1].printedAnswer).toContain('Tracker rate');
+    expect(get('sa-q9').rows[0].printedAnswer).not.toContain('www.repak');
+    expect(get('sa-q9').rows[1].printedAnswer).toContain('most widely recycled plastic');
   });
   it('preserves five complete original inputs and the full portion-choice task', () => {
     expect(Object.keys(review.figures)).toHaveLength(5);
@@ -54,7 +54,7 @@ describe('2020 Higher Home Economics: independently swept split booklets', () =>
     expect(get('sb-q1a').questionFigure?.alt).toContain('all ten situations and three percentage columns');
     expect(get('sb-q1a').rows[0].parts).toHaveLength(5);
     expect(get('sb-q1a').rows[0].parts?.[0].permittedMarks).toEqual([0, 1, 2, 3, 4]);
-    expect(get('sb-q1a').rows[0].contextNote).toContain('Not difficult:');
+    expect(get('sb-q1a').rows[0].printedAnswer).toContain('Not difficult:');
     for (const c of all) if (c.kind === 'question') expect(c.questionText + c.stem).not.toMatch(/Leaving Certificate Examination|Section A and answerbook/);
   });
   it('keeps all protein headings and exact portion, food-safety and family quotas', () => {
@@ -82,17 +82,21 @@ describe('2020 Higher Home Economics: independently swept split booklets', () =>
   });
   it('keeps named-only legislation, all appliance choices and complete heating continuation', () => {
     expect(get('sb-q3c').answerVariants).toHaveLength(8);
-    expect(get('sb-q3c').answerVariants?.[4].rows[1].contextNote).toContain('Health Acts');
+    expect(get('sb-q3c').answerVariants?.[4].rows[0].printedAnswer).toBe('Health Acts');
+    expect(get('sb-q3c').answerVariants?.[4].rows[1].printedAnswer).toMatch(/^prevent danger to public health/);
     expect(get('sb-q3c').answerVariants?.[6].rows[1].contextNote).toContain('name only');
     expect(get('sb-q4a').rows.map(r => r.marks)).toEqual([2, 6, 6, 8, 4]);
-    expect(get('sb-q4a').rows[0].contextNote).toContain('dishwasher');
-    expect(get('sb-q4a').rows[3].contextNote).toContain('Food processor:');
+    expect(get('sb-q4a').rows[0].printedAnswer).toContain('dishwasher');
+    expect(get('sb-q4a').rows[3].printedAnswer).toContain('Food processor:');
     expect(get('sc-q1bii').answerVariants).toHaveLength(5);
-    expect(get('sc-q1bii').answerVariants?.[3].rows[1].contextNote).toContain('Incremental Purchase Scheme');
+    expect(get('sc-q1bii').answerVariants?.[3].rows[0].printedAnswer).toBe('Incremental Purchase Scheme');
+    expect(get('sc-q1bii').answerVariants?.[3].rows[1].printedAnswer).toMatch(/^provides an affordable route/);
     expect(get('sc-q1cii').rows.map(r => r.marks)).toEqual([1, 1, 9, 3]);
-    expect(get('sc-q1cii').rows[2].contextNote).toContain('Ground source heat pump:');
-    expect(get('sc-q1cii').rows[2].contextNote).toContain('compression increases the temperature');
-    expect(get('sc-q1cii').rows[3].contextNote).toContain('must relate to fuel used');
+    expect(get('sc-q1cii').rows[2].printedAnswer).toContain('Ground source heat pump:');
+    expect(get('sc-q1cii').rows[2].printedAnswer).toContain('compression increases the temperature');
+    expect(get('sc-q1cii').rows[2].printedAnswer?.split('\n\n')).toHaveLength(5);
+    expect(get('sc-q1cii').rows[2].contextNote).toContain('NB. Accept well labelled diagram/s.');
+    expect(get('sc-q1cii').rows[3].printedAnswer).toContain('must relate to fuel used');
   });
   it('carries companion outfit context, required education headings and two leisure profiles', () => {
     expect(get('sc-q2ai').rows.map(r => r.permittedMarks)).toEqual([[0, 1, 2, 3, 4], [0, 2, 4, 6]]);

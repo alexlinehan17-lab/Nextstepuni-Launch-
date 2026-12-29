@@ -43,7 +43,7 @@ describe('2025 Ordinary Home Economics independent source review', () => {
     expect(get('sa-q4').rows.map(r => r.verbatim)).toEqual(['movement of food — dietary fibre', 'Glucose releases heat — energy', 'Excess carbohydrate — liver']);
     expect(get('sa-q7').rows.map(r => r.verbatim)).toEqual(['Pasta carbonara — parmesan cheese', 'Lemon cheesecake — cream cheese', 'Cheese sandwich — cheddar cheese slices']);
     expect(get('sa-q7').rows.map(r => r.permittedMarks)).toEqual(Array(3).fill([0, 1, 2]));
-    expect(get('sa-q13').rows[0].contextNote).toContain('threat of digital scams');
+    expect(get('sa-q13').rows[0].printedAnswer).toContain('threat of digital scams');
     expect(get('sa-q14').rows.map(r => r.permittedMarks)).toEqual([[0, 2, 3], [0, 2, 3]]);
     expect(get('sa-q14').questionFigure?.alt).toContain('iron with two dots');
   });
@@ -53,9 +53,9 @@ describe('2025 Ordinary Home Economics independent source review', () => {
     expect(menu.rows.map(r => r.marks)).toEqual([4, 1, 4, 1, 4, 1, 3]);
     expect(menu.rows.filter(r => r.id.startsWith('beverage')).map(r => r.permittedMarks)).toEqual([[0, 1], [0, 1], [0, 1]]);
     expect(menu.rows.at(-1)?.permittedMarks).toEqual([0, 3]);
-    expect(menu.rows[0].contextNote).toContain('Scrambled eggs on toast');
-    expect(menu.rows[2].contextNote).toContain('Quiche Lorraine and green salad');
-    expect(menu.rows[4].contextNote).toContain('Pasta carbonara');
+    expect(menu.rows[0].printedAnswer).toContain('Scrambled eggs on toast');
+    expect(menu.rows[2].printedAnswer).toContain('Quiche Lorraine and green salad');
+    expect(menu.rows[4].printedAnswer).toContain('Pasta carbonara');
     expect(get('sb-q2a').rows.map(r => r.marks)).toEqual([5, 5, 10]);
   });
   it('restores dependent reasons and details on their stable identities', () => {

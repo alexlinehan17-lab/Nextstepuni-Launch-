@@ -74,7 +74,7 @@ describe('LCVP 2024: complete source tasks and required components', () => {
     expect(get('b3iii-2').totalMarks).toBe(3);
     expect(c.rows[0].contextNote).toContain('ONE of the two');
     expect(get('b3iii-2').rows[0].parts?.map(p => p.permittedMarks)).toEqual([[0, 1], [0, 1], [0, 1]]);
-    const pools = get('b3iii-2').rows[0].contextNote!.match(/Option 1 - [\s\S]*$/)![0].split(' | ');
+    const pools = get('b3iii-2').rows[0].printedAnswer!.split(/\n(?=Option 2 - )/);
     expect(pools).toHaveLength(2);
     expect(pools[0]).toContain('Sell Babyboo to Zebra');
     expect(pools[0]).toContain('€1 million');
@@ -132,8 +132,8 @@ describe('LCVP 2024: complete source tasks and required components', () => {
     expect(get('c3d-2').rows.slice(0, 3).map(r => r.parts?.map(p => [p.verbatim, p.marks]))).toEqual(Array(3).fill([['First way to overcome', 1], ['Second way to overcome', 1]]));
     expect(get('c3d-2').rows.at(-1)).toMatchObject({ verbatim: 'The scheme prints no answer for this part.', marks: 0, unprinted: true });
     expect(get('c3d-2').rows.at(-1)?.contextNote).toContain('For Education/school places the only model is Contact Dept. of Education to increase places. A second way is not printed.');
-    expect(get('c3d').rows[0].contextNote).toContain('Housing/homelessness → Discussion with council/politicians');
-    expect(get('c3d').rows[0].contextNote).toContain('Any other relevant point');
+    expect(get('c3d').rows[0].printedAnswer).toContain('Housing/homelessness\nDiscussion with council/politicians');
+    expect(get('c3d').rows[0].printedAnswer).toContain('Any other relevant point');
     expect(get('c3d').rows[0].contextNote).toContain('do not automatically count the slash as two independent actions');
     expect(get('c3b').rows[0]).toMatchObject({ verbatim: 'The scheme prints no answer for this part.', unprinted: true });
   });
@@ -144,7 +144,7 @@ describe('LCVP 2024: complete source tasks and required components', () => {
     expect(get('c4dii').rows.at(-1)).toMatchObject({ verbatim: 'The scheme prints no answer for this part.', marks: 0, unprinted: true });
     expect(get('c4dii').rows[0].contextNote).toContain('COMPULSORY');
     expect(get('c4dii').rows[1].parts).toHaveLength(2);
-    for (const word of ['home', 'school', 'community']) expect(get('c4dii').rows[1].contextNote).toContain(word);
+    for (const word of ['home', 'school', 'community']) expect(get('c4dii').rows[1].printedAnswer).toContain(word);
     expect(get('c5a').rows[0].group?.options).toHaveLength(18);
     expect(get('c5a').rows[0].group?.options).toContain('Carpentry');
     expect(get('c5c').rows.map(r => r.marks)).toEqual([1, 1, 1]);
@@ -153,6 +153,9 @@ describe('LCVP 2024: complete source tasks and required components', () => {
     expect(get('c5c').rows[0].contextNote).toContain('Any reason must relate to the Apprenticeship Fair');
     expect(get('c6a').rows.map(r => r.marks)).toEqual([1, 3]);
     expect(get('c6a').rows[0].verbatim).toBe('Mix of people');
+    expect(get('c6a').rows[0].printedAnswer).toContain('An inclusive workplace is one whereby');
+    expect(get('c6a').rows[0].contextNote).not.toContain('An inclusive workplace');
+    expect(get('c6a').rows[1].printedAnswer?.split('\n')).toHaveLength(3);
     expect(get('c6a').rows[1].parts).toHaveLength(3);
     expect(get('c7aii').conceptId).toBe('brief-overview-role-activity');
     expect(get('c7aii').questionRef).toContain('Q7(a)');

@@ -133,6 +133,8 @@ export interface MarkRow {
   /** A printed answer or list of examples shown before its credit controls. When several
    * responses use the same list, only the first carries it. It adds no mark or choice. */
   printedAnswer?: string;
+  /** Keep a correction or historical qualification before the printed text it qualifies. */
+  noteBeforeAnswer?: true;
   /** Marks for this row, exactly as the scheme awards them. `null` only when the
    *  tariff model leaves per-row values undefined — render no chip rather than a
    *  wrong one. */
@@ -1366,6 +1368,8 @@ export interface ReligiousEducationBand {
   /** "EXCELLENT", "Very Good", "NO GRADE"; a label the scheme sets over several
    *  ranges (2010's "Weak" over 7-5, 4-2 and 1-0) is repeated on each. */
   label: string;
+  /** The examiner left the heading cell above this range blank. */
+  unlabelled?: true;
   /** The band's range as printed: "20-17", "34 - 40", "7". */
   printed: string;
   /** Every mark the band permits, low to high. */
@@ -2479,7 +2483,8 @@ export function tariffReconciles(card: SecCard): boolean {
       return Boolean(schemeFileid)
         && schemePages.length > 0 && schemePages.every(page => Number.isInteger(page) && page > 0)
         && Number.isInteger(answers) && answers >= 1 && answers * answerMax === card.totalMarks
-        && bands.length > 1 && bands.every(band => band.label.trim()) && covers(bands, answerMax)
+        && bands.length > 1 && bands.every(band => band.unlabelled ? band.label === '' : band.label.trim())
+        && covers(bands, answerMax)
         // The other marks row is the same grid at other ranges: a band each,
         // 0..its own maximum, the same printed total. A ceiling is written for
         // one row's maximum, so a card with two ways carries none.

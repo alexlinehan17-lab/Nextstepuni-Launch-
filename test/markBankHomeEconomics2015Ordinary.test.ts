@@ -64,7 +64,7 @@ describe('2015 Ordinary Home Economics: independently swept original sources', (
     expect([get('sb-q3b-methods').totalMarks, get('sb-q3b-explanation').totalMarks]).toEqual([12, 8]);
     expect(get('sb-q3b-methods').rows[0].group?.options).toHaveLength(11);
     expect(get('sb-q3b-explanation').answerVariants).toHaveLength(10);
-    expect(get('sb-q3b-explanation').answerVariants?.find(v => v.label === 'Poaching')?.rows[0].contextNote).toContain('85°C');
+    expect(get('sb-q3b-explanation').answerVariants?.find(v => v.label === 'Poaching')?.rows[0].printedAnswer).toContain('85°C');
     expect(get('sb-q3b-explanation').rows[0].contextNote).toContain('ONE of the THREE methods');
     expect(get('sb-q1d').rows.map(r => r.marks)).toEqual([5, 5, 10]);
     expect(get('sb-q2b').rows.map(r => r.marks)).toEqual([6, 6, 6]);
@@ -72,7 +72,7 @@ describe('2015 Ordinary Home Economics: independently swept original sources', (
   it('preserves linked appliance/payment/family choices without extra name prices', () => {
     expect(get('sb-q4a').rows.map(r => r.marks)).toEqual([4, 4, 9, 9]);
     expect(get('sb-q4a').rows[0].group?.options).toHaveLength(6);
-    expect(get('sb-q4a').rows[1].contextNote).toContain('food processor');
+    expect(get('sb-q4a').rows[1].printedAnswer).toContain('food processor');
     expect(get('sb-q4b').answerVariants).toHaveLength(6);
     expect(get('sb-q4b').rows.map(r => r.marks)).toEqual([6, 6]);
     expect(get('sb-q5a').rows.map(r => r.marks)).toEqual([7, 7, 7, 7]);
@@ -91,7 +91,7 @@ describe('2015 Ordinary Home Economics: independently swept original sources', (
     expect(get('sc-q2b').rows.map(r => r.marks)).toEqual([3, 3, 3, 3, 3]);
     expect(get('sc-q2b').answerVariants?.find(v => v.label === 'Polyester')?.rows[2].printedAnswer).toContain('drip dries quickly');
     expect(get('sc-q3aiii').rows[0].group?.options).toHaveLength(8);
-    expect(get('sc-q3aiii').rows[1].contextNote).toContain('anger management programmes');
+    expect(get('sc-q3aiii').rows[1].printedAnswer).toContain('anger management programmes');
     expect(get('sc-q3bi').rows.map(r => r.marks)).toEqual([5, 5, 5, 5]);
     expect(get('sc-q3cii').rows[0].group?.options).toHaveLength(6);
     expect(get('sc-q3cii').rows[1].contextNote).toContain('named without model details');

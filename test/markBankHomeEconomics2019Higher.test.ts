@@ -35,12 +35,12 @@ describe('2019 Higher Home Economics: independently swept original sources', () 
     expect(get('sa-q1').rows.map(r => r.permittedMarks)).toEqual([[0, 1, 2, 3], [0, 1, 2, 3]]);
     expect(get('sa-q5').rows.map(r => r.permittedMarks)).toEqual([[0, 2, 3], [0, 2, 3]]);
     expect(get('sa-q3').rows.map(r => r.verbatim)).toEqual(['Osteomalacia', 'Dry, flaky skin', 'Goitre']);
-    expect(get('sa-q3').rows[0].contextNote).toContain('Calcium; phosphorous;');
+    expect(get('sa-q3').rows[0].printedAnswer).toContain('Calcium; phosphorous;');
     expect(get('sa-q7').rows[0].parts?.map(p => p.permittedMarks)).toEqual([[0, 2], [0, 2], [0, 2]]);
-    expect(get('sa-q9').rows[0].contextNote).toContain('European Consumer Centre Ireland');
+    expect(get('sa-q9').rows[0].printedAnswer).toContain('European Consumer Centre Ireland');
     expect(get('sa-q10').rows[1].contextNote).toContain('original scheme');
     expect(get('sa-q11').rows.map(r => r.marks)).toEqual([2, 1, 2, 1]);
-    expect(get('sa-q11').rows[3].contextNote).toContain('nuclear energy');
+    expect(get('sa-q11').rows[3].printedAnswer).toContain('nuclear energy');
     expect(get('sa-q12').rows[0].parts?.map(p => p.permittedMarks)).toEqual([[0, 2, 3], [0, 2, 3]]);
   });
   it('keeps both complete original inputs and source-clean prompts', () => {
@@ -58,11 +58,11 @@ describe('2019 Higher Home Economics: independently swept original sources', () 
     expect(get('sb-q1c').rows[1].parts).toHaveLength(4);
     expect(get('sb-q1d').rows.map(r => r.marks)).toEqual([6, 6, 6]);
     expect(get('sb-q1e').rows.map(r => r.marks)).toEqual([5, 5, 10]);
-    expect(get('sb-q2a').rows[0].contextNote).toContain('MAXIMUM of TWO mineral references and TWO vitamin references');
+    expect(get('sb-q2a').rows[0].contextNote).toContain('Accept: maximum 2 references to minerals, 2 references to vitamins.');
     expect(get('sb-q2bi').totalMarks).toBe(8);
     expect(get('sb-q2bii').totalMarks).toBe(12);
     expect(get('sb-q2c').rows.map(r => r.marks)).toEqual([3, 3, 9]);
-    expect(get('sb-q2c').rows[2].contextNote).toContain('protects HDL cholesterol');
+    expect(get('sb-q2c').rows[2].printedAnswer).toContain('protects HDL cholesterol');
     expect(get('sb-q5a').rows.map(r => r.marks)).toEqual([3, 3, 3, 3, 2]);
     expect(get('sb-q5c').rows.map(r => r.marks)).toEqual([8, 8, 8]);
   });
@@ -97,7 +97,7 @@ describe('2019 Higher Home Economics: independently swept original sources', () 
   });
   it('keeps century constraints, paired wall finishes and exact design ladders', () => {
     expect(get('sc-q1ai').rows[0].contextNote).toContain('TWO centuries');
-    expect(get('sc-q1ai').rows[0].contextNote).toContain('21st Century');
+    expect(get('sc-q1ai').rows[0].printedAnswer).toContain('21st Century');
     expect(get('sc-q1aii').rows.map(r => r.marks)).toEqual([6, 6, 6]);
     expect(get('sc-q1bii').taskGroups?.map(g => g.marks)).toEqual([7, 7]);
     expect(get('sc-q1bii').rows.map(r => r.marks)).toEqual([1, 2, 4, 1, 2, 4]);
@@ -110,14 +110,14 @@ describe('2019 Higher Home Economics: independently swept original sources', () 
   it('keeps all source continuations and evaluates both selected childcare options', () => {
     expect(get('sc-q3ai').rows.map(r => r.marks)).toEqual([4, 4, 4]);
     expect(get('sc-q3aii').rows.map(r => r.marks)).toEqual([8, 8]);
-    expect(get('sc-q3aiv').rows[0].contextNote).toContain('Organisation of Working Time Act 1997');
-    expect(get('sc-q3aiv').rows[0].contextNote).toContain('Zero-hour contracts');
+    expect(get('sc-q3aiv').rows[0].printedAnswer).toContain('Organisation of Working Time Act 1997');
+    expect(get('sc-q3aiv').rows[0].printedAnswer).toContain('Zero-hour contracts');
     expect(get('sc-q3bii').taskGroups?.map(g => g.marks)).toEqual([9, 9]);
     expect(get('sc-q3bii').rows.map(r => r.marks)).toEqual([1, 8, 1, 8]);
     expect(get('sc-q3bii').rows[3].contextNote).toContain('SAME option 2');
     expect(get('sc-q3ci').rows[0].parts?.[0].permittedMarks).toEqual([0, 1, 3]);
     expect(get('sc-q3cii').rows[0].contextNote).toContain('no fixed policy/response quota');
-    expect(get('sc-q3cii').rows[0].contextNote).toContain('SUSI');
+    expect(get('sc-q3cii').rows[0].printedAnswer).toContain('SUSI');
   });
   it('preserves twenty original Atlas identities and maps every canonical topic', () => {
     expect(anchors.q.map(q => q.n)).toEqual(Array.from({ length: 20 }, (_, i) => String(i + 1)));

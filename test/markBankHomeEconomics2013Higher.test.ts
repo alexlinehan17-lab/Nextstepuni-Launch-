@@ -54,7 +54,7 @@ describe('2013 Higher Home Economics: independently swept original sources', () 
     expect(c.questionText).toContain('each shelf');
     expect(c.rows[0].marks).toBe(24);
     expect(c.rows[0].contextNote).toContain('FOUR shelf references');
-    expect(c.rows[0].contextNote).toContain('Top shelf');
+    expect(c.rows[0].printedAnswer).toContain('Top shelf');
   });
   it('keeps independent sensory asks, chosen profiles and complete source gaps', () => {
     expect([get('sb-q2bi').totalMarks, get('sb-q2bii').totalMarks]).toEqual([8, 18]);
@@ -70,7 +70,7 @@ describe('2013 Higher Home Economics: independently swept original sources', () 
   });
   it('preserves required flooring pairs and dependent customisation/fabric guidance', () => {
     expect(get('sc-q1aii').rows.map(r => r.marks)).toEqual([6, 6, 6]);
-    expect(get('sc-q1aii').rows[2].contextNote).toContain('Elderly people');
+    expect(get('sc-q1aii').rows[2].printedAnswer).toContain('Elderly people');
     expect(get('sc-q1bi').answerVariants?.map(v => v.label)).toEqual(['CFL/fluorescents lights', 'LED', 'Another energy-efficient lighting type']);
     expect(get('sc-q1cii').taskGroups?.map(g => g.marks)).toEqual([9, 9]);
     expect(get('sc-q1cii').rows[4].group?.options).toEqual(['carpet', 'rugs', 'carpet tiles']);
@@ -80,7 +80,7 @@ describe('2013 Higher Home Economics: independently swept original sources', () 
     expect(get('sc-q2aiii').rows.every(r => r.contextNote?.includes('no model evaluation'))).toBe(true);
     expect(get('sc-q2b').answerVariants).toHaveLength(6);
     expect(get('sc-q2b').rows.map(r => r.marks)).toEqual([2, 6, 4, 3]);
-    expect(get('sc-q2b').answerVariants?.find(v => v.label === 'Acetate')?.rows[3].contextNote).toContain('black, hard bead');
+    expect(get('sc-q2b').answerVariants?.find(v => v.label === 'Acetate')?.rows[3].printedAnswer).toContain('black, hard bead');
   });
   it('retains flexible extra quotas and the visually printed statutory tariff', () => {
     expect(get('sc-q3aii').rows.map(r => r.marks)).toEqual([5, 5, 5, 10]);
@@ -89,7 +89,7 @@ describe('2013 Higher Home Economics: independently swept original sources', () 
     expect(get('sc-q3bii').rows[0].contextNote).toContain('awards 5 marks for the name');
     expect(get('sc-q3bii').rows[1].contextNote).toContain('5 marks for one matching detail');
     expect(get('sc-q3c').rows.map(r => r.marks)).toEqual([9, 9, 6, 6]);
-    expect(get('sc-q3c').rows[3].contextNote).toContain('special needs');
+    expect(get('sc-q3c').rows[3].printedAnswer).toContain('special needs');
   });
   it('preserves twenty original Atlas identities and maps every canonical topic', () => {
     expect(anchors.q.map(q => q.n)).toEqual(Array.from({ length: 20 }, (_, i) => String(i + 1)));

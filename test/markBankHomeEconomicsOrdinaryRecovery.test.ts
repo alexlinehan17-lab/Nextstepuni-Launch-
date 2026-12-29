@@ -30,14 +30,14 @@ describe('2023 Ordinary Home Economics recovered tasks', () => {
     expect(heating.figure).toBeUndefined();
     expect(heating.stem).toBeUndefined();
     expect(heating.sourceMaterial?.pages).toEqual([5]);
-    expect(heating.rows[0].contextNote).toContain('impact on the environment:');
+    expect(heating.rows[0].printedAnswer).toContain('impact on the environment:');
     const fashion = get('he-2023-ol-sc-q2ai');
     expect(fashion.stem).toContain('Music festivals bringing new trends');
     expect(fashion.questionFigure?.src).toContain('2023-ol-sc-q2ai-fashion.png');
     expect(fashion.questionFigure?.includesPrompt).toBe(false);
     expect(fashion.rows.map(r => r.marks)).toEqual([6, 6, 6]);
     expect(fashion.rows[0].parts?.map(p => p.permittedMarks)).toEqual([[0, 2, 3], [0, 2, 3]]);
-    expect(fashion.rows[0].contextNote).toContain('variety of colours; layered clothing; etc.');
+    expect(fashion.rows[0].printedAnswer).toContain('variety of colours; layered clothing; etc.');
   });
 
   it('keeps renewable-source and fabric-finish choices in one card each', () => {
@@ -49,37 +49,37 @@ describe('2023 Ordinary Home Economics recovered tasks', () => {
       expect(v.rows[1].parts?.map(p => p.permittedMarks)).toEqual([[0, 3, 5], [0, 3, 5]]);
       expect(tariffReconciles({ ...energy, rows: v.rows })).toBe(true);
     }
-    expect(energy.answerVariants?.find(v => v.id === 'bio-energy')?.rows[1].contextNote).toContain('liquid biofuel can be used as a fuel for vehicles;');
+    expect(energy.answerVariants?.find(v => v.id === 'bio-energy')?.rows[1].printedAnswer).toContain('liquid biofuel can be used as a fuel for vehicles;');
     const finish = get('he-2023-ol-sc-q2bii');
     expect(finish.answerVariants).toHaveLength(7);
     for (const v of finish.answerVariants ?? []) {
       expect(v.rows.map(r => r.permittedMarks)).toEqual([[0, 2, 4], [0, 2, 3], [0, 2]]);
       expect(tariffReconciles({ ...finish, rows: v.rows })).toBe(true);
     }
-    expect(finish.answerVariants?.find(v => v.id === 'flame-retardant')?.rows[2].contextNote).toContain('children’s night wear; etc.');
+    expect(finish.answerVariants?.find(v => v.id === 'flame-retardant')?.rows[2].printedAnswer).toContain('children’s night wear; etc.');
     const design = get('he-2023-ol-sc-q2aii');
     expect(design.rows[0].parts?.map(p => p.permittedMarks)).toEqual([[0, 2, 4], [0, 2, 3]]);
     expect(design.rows[0].contextNote).toContain('does not assign these to name versus description');
     expect(design.rows[0].contextNote).toContain('prints no worked description');
-    expect(design.rows[0].contextNote).toContain('embroidery; appliqué; etc.');
+    expect(design.rows[0].printedAnswer).toContain('embroidery; appliqué; etc.');
   });
 
   it('reserves required social and core headings without inventing per-heading quotas', () => {
     const unemployment = get('he-2023-ol-sc-q3aii');
     expect(unemployment.rows.map(r => r.verbatim)).toEqual(['the individual', 'the family', 'society']);
     expect(unemployment.rows.map(r => r.marks)).toEqual([8, 8, 8]);
-    expect(get('he-2023-ol-sc-q3bii').rows[0].contextNote).toContain('HEAR, DARE; etc.');
+    expect(get('he-2023-ol-sc-q3bii').rows[0].printedAnswer).toContain('HEAR, DARE; etc.');
     const social = get('he-2023-ol-sc-q3ci');
     expect(social.rows.map(r => r.permittedMarks)).toEqual(Array(3).fill([0, 3, 5]));
-    expect(social.rows[2].contextNote).toContain('people work from home; etc.');
+    expect(social.rows[2].printedAnswer).toContain('people work from home; etc.');
     const bones = get('he-2023-ol-sc-q4ai');
     expect(bones.rows.map(r => r.marks)).toEqual([5, 5, 10]);
     expect(bones.rows.map(r => r.verbatim)).toEqual(['causes', 'effects', 'plus 2 others']);
     const prevention = get('he-2023-ol-sc-q4aii');
     expect(prevention.questionText).toContain('lifestyle and/or dietary');
     expect(prevention.answerVariants).toBeUndefined();
-    expect(prevention.rows[0].contextNote).toContain('lifestyle:');
-    expect(prevention.rows[0].contextNote).toContain('dietary:');
+    expect(prevention.rows[0].printedAnswer).toContain('lifestyle:');
+    expect(prevention.rows[0].printedAnswer).toContain('dietary:');
     const support = get('he-2023-ol-sc-q4cii');
     expect(support.rows[0].contextNote).toContain('Both headings are required');
     expect(support.rows[0].contextNote).toContain('does not reserve an exact number for each');
@@ -105,16 +105,16 @@ describe('2023 Ordinary Home Economics recovered tasks', () => {
     expect(protein.rows.map(r => r.marks)).toEqual([6, 12, 8]);
     expect(protein.rows[0].parts?.map(p => p.permittedMarks)).toEqual(Array(2).fill([0, 2, 3]));
     expect(protein.rows[1].parts?.map(p => p.permittedMarks)).toEqual(Array(3).fill([0, 2, 4]));
-    expect(protein.rows[2].contextNote).toContain('manufacture of blood plasma');
+    expect(protein.rows[2].printedAnswer).toContain('manufacture of blood plasma');
     const hygiene = get('he-2023-ol-sb-q3a');
     expect(hygiene.rows.map(r => r.marks)).toEqual([4, 4, 8]);
     expect(hygiene.rows[0].verbatim).toBe('preparation');
     expect(hygiene.rows[1].verbatim).toBe('storage');
-    expect(hygiene.rows[1].contextNote).toContain('-18°C');
+    expect(hygiene.rows[1].printedAnswer).toContain('-18°C');
     const fridge = get('he-2023-ol-sb-q3b');
     expect(fridge.rows.map(r => r.marks)).toEqual([2, 12, 12]);
     expect(fridge.rows[0].permittedMarks).toEqual([0, 1, 2]);
-    expect(fridge.rows[2].contextNote).toContain('leave unplugged and open');
+    expect(fridge.rows[2].printedAnswer).toContain('leave unplugged and open');
   });
 
   it('preserves the separate causes and solutions tariffs with the conflict context', () => {
@@ -126,8 +126,8 @@ describe('2023 Ordinary Home Economics recovered tasks', () => {
     expect(ways.totalMarks).toBe(10);
     expect(ways.stem).toBe('Identify two causes of conflict between teenagers and adults.');
     for (const c of [causes, ways]) expect(c.rows[0].parts?.map(p => p.permittedMarks)).toEqual(Array(2).fill([0, 3, 5]));
-    expect(causes.rows[0].contextNote).toContain('dishonesty; etc.');
-    expect(ways.rows[0].contextNote).toContain('do not ignore conflict; etc.');
+    expect(causes.rows[0].printedAnswer).toContain('dishonesty; etc.');
+    expect(ways.rows[0].printedAnswer).toContain('do not ignore conflict; etc.');
     const cards = CARDS.filter(c => c.questionRef.startsWith('2023 OL Section B '));
     expect(cards).toHaveLength(17);
     expect(cards.reduce((sum, c) => sum + c.totalMarks, 0)).toBe(280);
@@ -138,15 +138,17 @@ describe('2023 Ordinary Home Economics recovered tasks', () => {
     const housing = get('he-2023-ol-sb-q4a');
     expect(housing.rows.map(r => r.verbatim)).toEqual(['family needs', 'cost', 'location', 'trends in housing development']);
     expect(housing.rows.map(r => r.permittedMarks)).toEqual(Array(4).fill([0, 3, 5]));
-    expect(housing.rows[3].contextNote).toContain('passive houses with high energy rating-BER rating');
+    expect(housing.rows[3].printedAnswer).toContain('passive houses with high energy rating-BER rating');
     const pollution = get('he-2023-ol-sb-q4c');
     expect(pollution.rows[0].contextNote).toContain('appears to be an error');
-    expect(pollution.rows[0].contextNote).toContain('Published 2023 scheme wording: use phosphate detergents;');
-    expect(pollution.rows[0].contextNote).toContain('use a reusable water bottle; etc.');
+    expect(pollution.rows[0].contextNote).toMatch(/Published 2023 scheme wording:$/);
+    expect(pollution.rows[0].noteBeforeAnswer).toBe(true);
+    expect(pollution.rows[0].printedAnswer).toMatch(/^use phosphate detergents;/);
+    expect(pollution.rows[0].printedAnswer).toContain('use a reusable water bottle; etc.');
     const will = get('he-2023-ol-sb-q5c');
     expect(will.rows[0].contextNote).toContain('is not a general rule');
     expect(will.rows[0].contextNote).toContain('Intestacy rules determine distribution among family members');
-    expect(will.rows[0].contextNote).toContain('if a person dies without leaving a will a sizable portion of their estate will go to the state');
+    expect(will.rows[0].printedAnswer).toContain('if a person dies without leaving a will a sizable portion of their estate will go to the state');
   });
 
   it('splits the independent iron-source task without changing its functions identity', () => {
@@ -158,7 +160,7 @@ describe('2023 Ordinary Home Economics recovered tasks', () => {
     expect(source.questionText).toBe('Name one dietary source of iron.');
     expect(source.totalMarks).toBe(2);
     expect(source.rows[0].permittedMarks).toEqual([0, 1, 2]);
-    expect(source.rows[0].contextNote).toContain('green vegetables; fish; etc.');
+    expect(source.rows[0].printedAnswer).toContain('green vegetables; fish; etc.');
     const row = runtime.questionMappings.find(q => q[0] === 'o' && q[1] === 'e' && q[2] === 2023
       && q[4] === 'LC098GLP014EV.pdf' && q[5] === '4')!;
     expect((row[6] as number[]).map(i => runtime.topicIds[i])
@@ -169,11 +171,11 @@ describe('2023 Ordinary Home Economics recovered tasks', () => {
     for (const n of [2, 7, 9, 12, 13]) {
       const c = get(`he-2023-ol-sa-q${n}`);
       expect(c.rows[0].parts?.map(p => p.permittedMarks)).toEqual(Array(3).fill([0, 1, 2]));
-      expect(c.rows[0].contextNote).toMatch(/etc\.$/);
+      expect(c.rows[0].printedAnswer).toMatch(/etc\.$/);
     }
     const microwave = get('he-2023-ol-sa-q13');
-    expect(microwave.rows[0].contextNote).toContain('brand;');
-    expect(microwave.rows[0].contextNote).toContain('after sales service;');
+    expect(microwave.rows[0].printedAnswer).toContain('brand;');
+    expect(microwave.rows[0].printedAnswer).toContain('after sales service;');
     const raising = get('he-2023-ol-sa-q8');
     expect(raising.questionText).toContain('Sponge cake\nBread\nLemon drizzle cake');
     expect(raising.rows.map(r => r.permittedMarks)).toEqual(Array(3).fill([0, 1, 2]));
@@ -208,7 +210,7 @@ describe('2023 Ordinary Home Economics recovered tasks', () => {
     for (const v of c.answerVariants ?? []) {
       expect(v.rows.map(r => r.marks)).toEqual([4, 20]);
       expect(v.rows[1].parts?.map(p => p.permittedMarks)).toEqual(Array(4).fill([0, 2, 3, 4, 5]));
-      expect(v.rows[1].contextNote).toMatch(/etc\.$/);
+      expect(v.rows[1].printedAnswer).toMatch(/etc\.$/);
       expect(tariffReconciles({ ...c, rows: v.rows })).toBe(true);
     }
   });
@@ -217,14 +219,14 @@ describe('2023 Ordinary Home Economics recovered tasks', () => {
     const meat = get('he-2023-ol-sb-q2a');
     expect(meat.rows.map(r => r.marks)).toEqual([5, 5, 10]);
     expect(meat.rows.map(r => r.verbatim)).toEqual(['nutritive', 'dietetic', 'plus 2 others']);
-    expect(meat.rows[0].contextNote).toContain('protein');
-    expect(meat.rows[1].contextNote).toContain('digest');
+    expect(meat.rows[0].printedAnswer).toContain('protein');
+    expect(meat.rows[1].printedAnswer).toContain('digest');
     const menu = get('he-2023-ol-sb-q2b');
     expect(menu.rows.map(r => r.marks)).toEqual([8, 4, 8]);
     expect(menu.rows[0].parts?.map(p => p.permittedMarks)).toEqual([[0, 2, 4], [0, 2, 4]]);
     expect(menu.rows[0].contextNote).toContain('not the only valid menu');
     expect(menu.rows[1].contextNote).toContain('low income');
-    expect(menu.rows[2].contextNote).toMatch(/easy to digest; etc\.$/);
+    expect(menu.rows[2].printedAnswer).toMatch(/easy to digest; etc\.$/);
     expect(tariffReconciles(meat)).toBe(true);
     expect(tariffReconciles(menu)).toBe(true);
   });
@@ -234,7 +236,7 @@ describe('2023 Ordinary Home Economics recovered tasks', () => {
     expect(c.totalMarks).toBe(8);
     expect(c.questionText).toMatch(/^Name and give details/);
     expect(c.rows.map(r => r.permittedMarks)).toEqual([[0, 2, 4], [0, 2, 4]]);
-    expect(c.rows[0].contextNote).toContain('MABS; Abhaile; etc.');
+    expect(c.rows[0].printedAnswer).toContain('MABS; Abhaile; etc.');
     expect(c.rows[1].contextNote).toContain('prints no model detail answer');
     expect(tariffReconciles(c)).toBe(true);
     expect(CARDS.some(c => c.id === 'he-2023-ol-sc-q3aiv-details')).toBe(false);

@@ -49,15 +49,16 @@ test.each([
 
 test('both positions on the painting retain complete guidance, without adjacent tasks', () => {
   const card = find('clas-2022-hl-t10ivc');
-  const guidance = card.rows[0].contextNote!;
+  const { printedAnswer, contextNote } = card.rows[0];
+  const guidance = [contextNote, printedAnswer].join('\n');
   expect(guidance).toMatch(/^\(9, 8, 8\.\) \(25 marks\)/);
   expect(guidance).not.toContain('Three reasons.');
-  expect(guidance).toContain('If candidates agree, they might mention');
-  expect(guidance).toContain('If candidates disagree, they might argue');
-  expect(guidance).toContain('Either stance is fine if it is argued with evidence of observation of the painting.');
+  expect(printedAnswer).toContain('If candidates agree, they might mention');
+  expect(printedAnswer).toContain('If candidates disagree, they might argue');
+  expect(printedAnswer).toContain('Either stance is fine if it is argued with evidence of observation of the painting.');
   expect(guidance).not.toContain('The wall painting is the Garden of Livia.');
   expect(guidance).not.toContain('A wall is plastered');
-  expect(card.rows.slice(1).every(row => !row.contextNote)).toBe(true);
+  expect(card.rows.slice(1).every(row => !row.contextNote && !row.printedAnswer)).toBe(true);
   expect(card.sourceMaterial?.regions).toEqual([[0.09, 0.09, 0.9, 0.42]]);
 });
 
@@ -65,8 +66,10 @@ test('sculpture guidance remains complete and excludes the adjacent statue', () 
   const card = find('clas-2021-ol-t8iid');
   expect(card.rows[0].contextNote).toMatch(/^\(10, 10\.\) \(20 marks\)/);
   expect(card.rows[0].contextNote).not.toContain('Two points.');
-  expect(card.rows[0].contextNote).toContain('The figures of the leopards/panthers are very stylised rather than naturalistic.');
+  expect(card.rows[0].printedAnswer).not.toContain('Two points.');
+  expect(card.rows[0].printedAnswer).toContain('The figures of the leopards/panthers are very stylised rather than naturalistic.');
   expect(card.rows[0].contextNote).not.toContain('Either Zeus or Poseidon.');
+  expect(card.rows[0].printedAnswer).not.toContain('Either Zeus or Poseidon.');
   expect(card.sourceMaterial?.regions).toEqual([[0.09, 0.575, 0.79, 0.885]]);
 });
 

@@ -22572,7 +22572,7 @@
     "openList": false,
     "answers": 2,
     "answerMax": 20,
-    "gridHead": "20 Marks",
+    "gridHead": "(20M x 2) · 20 Marks",
     "bands": [
      {
       "label": "Excellent",
@@ -106403,7 +106403,7 @@
       ]
      },
      {
-      "label": "Very Good",
+      "label": "Good",
       "printed": "13 > 11",
       "marks": [
        11,
@@ -111073,7 +111073,7 @@
       ]
      },
      {
-      "label": "Fair",
+      "label": "",
       "printed": "15 > 10",
       "marks": [
        10,
@@ -111082,7 +111082,8 @@
        13,
        14,
        15
-      ]
+      ],
+      "unlabelled": true
      },
      {
       "label": "Weak",
@@ -111097,14 +111098,15 @@
       ]
      },
      {
-      "label": "Weak",
+      "label": "",
       "printed": "3 > 0",
       "marks": [
        0,
        1,
        2,
        3
-      ]
+      ],
+      "unlabelled": true
      }
     ],
     "directions": [],

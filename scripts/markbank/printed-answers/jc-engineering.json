@@ -1,0 +1,8 @@
+{
+  "schemes": {
+    "markingschemes/2023/JC027CLP000EV.pdf": "4c5e0fd2ff95d8e34e830b2d59cd747f7c0a149c3cd8420fc24f8a2e7f151058"
+  },
+  "reviews": {
+    "jc-engineering-2023-cl-q1-b-ii": {"scheme":"markingschemes/2023/JC027CLP000EV.pdf","pages":[5],"before":"2beda880d3922bbd9499d653c2b16121f137db44140131d4406e96cdfbd6695a","rows":{"properties":{"answer":"Property 1: Stainless steel has good resistance to Corrosion.\nProperty 2: Stainless is a very strong, durable material With good resistance to wear."}}}
+  }
+}

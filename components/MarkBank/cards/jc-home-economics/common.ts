@@ -105,7 +105,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss why it is important to have positive relationships with family members.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "it-important-have-positive", kind: "criterion", verbatim: "why it is important to have positive relationships with family members", marks: 5, contextNote: "A sense of belonging/bonding; reduce conflict by talking things out; shared values and concerns; better mental health; builds resilience among family members; pass on social norms and values; happier home; etc", permittedMarks: [0,3,5] },
+    { id: "it-important-have-positive", kind: "criterion", verbatim: "why it is important to have positive relationships with family members", marks: 5, printedAnswer: "A sense of belonging/bonding; reduce conflict by talking things out; shared values and concerns; better mental health; builds resilience among family members; pass on social norms and values; happier home; etc", permittedMarks: [0,3,5] },
     ],
   } as SecCard,
   {
@@ -119,7 +119,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe two ways of strengthening relationships with family members.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "ways-strengthening-relationships-family", kind: "criterion", verbatim: "two ways of strengthening relationships with family members", marks: 10, contextNote: "Doing activities together – walks, going for dinner/cinema; cook for family as a surprise; obeying rules; looking out for each other; keeping in contact; communicating; helping out; etc.", permittedMarks: [0,3,5,6,8,10], parts: [{"id":"way-1","verbatim":"Way 1","marks":5,"permittedMarks":[0,3,5]},{"id":"way-2","verbatim":"Way 2","marks":5,"permittedMarks":[0,3,5]}] },
+    { id: "ways-strengthening-relationships-family", kind: "criterion", verbatim: "two ways of strengthening relationships with family members", marks: 10, printedAnswer: "Doing activities together – walks, going for dinner/cinema; cook for family as a surprise; obeying rules; looking out for each other; keeping in contact; communicating; helping out; etc.", permittedMarks: [0,3,5,6,8,10], parts: [{"id":"way-1","verbatim":"Way 1","marks":5,"permittedMarks":[0,3,5]},{"id":"way-2","verbatim":"Way 2","marks":5,"permittedMarks":[0,3,5]}] },
     ],
   } as SecCard,
   {
@@ -147,7 +147,7 @@ export const CARDS: SecCard[] = [
     questionText: "Outline two guidelines that should be followed to reduce the risk of developing osteoporosis.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "guidelines-should-be-followed", kind: "criterion", verbatim: "two guidelines that should be followed to reduce the risk of developing osteoporosis", marks: 8, contextNote: "Increase intake of calcium; Vit D and phosphorous foods at an early stage – dairy products; Weight bearing exercise; avoid alcohol; etc.", permittedMarks: [0,1,2,3,4,5,6,8], parts: [{"id":"guideline-1","verbatim":"Guideline 1","marks":4,"permittedMarks":[0,1,2,4]},{"id":"guideline-2","verbatim":"Guideline 2","marks":4,"permittedMarks":[0,1,2,4]}] },
+    { id: "guidelines-should-be-followed", kind: "criterion", verbatim: "two guidelines that should be followed to reduce the risk of developing osteoporosis", marks: 8, printedAnswer: "Increase intake of calcium; Vit D and phosphorous foods at an early stage – dairy products; Weight bearing exercise; avoid alcohol; etc.", permittedMarks: [0,1,2,3,4,5,6,8], parts: [{"id":"guideline-1","verbatim":"Guideline 1","marks":4,"permittedMarks":[0,1,2,4]},{"id":"guideline-2","verbatim":"Guideline 2","marks":4,"permittedMarks":[0,1,2,4]}] },
     ],
   } as SecCard,
   {
@@ -164,7 +164,7 @@ export const CARDS: SecCard[] = [
     { id: "2-courses-balanced-based", kind: "criterion", verbatim: "2 courses balanced based on food pyramid", marks: 8, permittedMarks: [0,2,4,6,8], parts: [{"id":"course-1","verbatim":"Course 1","marks":4,"permittedMarks":[0,2,4]},{"id":"course-2","verbatim":"Course 2","marks":4,"permittedMarks":[0,2,4]}] },
     { id: "include-suitable-healthy-drink", kind: "criterion", verbatim: "Include a suitable healthy drink.", marks: 4, permittedMarks: [0,2,4] },
     { id: "format", kind: "criterion", verbatim: "Format", marks: 2, permittedMarks: [0,2] },
-    { id: "meal-planning-guidelines-followed", kind: "criterion", verbatim: "three meal planning guidelines you followed when planning the lunch menu", marks: 15, contextNote: "One point must directly relate to a nutritional point for osteoporosis\nNutrition for person with osteoporosis: Vitamin D/calcium/phosphorus for healthy bones & teeth; avoid greasy snacks/foods to help prevent acne; iron for healthy blood; carbohydrates for energy; protein for growth; etc.\nInclude variety of flavour/colour; avoid overeating that causes weight gain if unable to be mobile; transport/packaging; easy to eat - lunch if person has issues opening packaging; suitable drinks should be offered - whole milk or water (for bones); consider time available; healthy snacks; avoid overly processed or convenience foods; cost; freezing for convenience; storage; sustainability- use foods in season; etc.", permittedMarks: [0,3,5,6,8,9,10,11,13,15], parts: [{"id":"guideline-1","verbatim":"Guideline 1","marks":5,"permittedMarks":[0,3,5]},{"id":"guideline-2","verbatim":"Guideline 2","marks":5,"permittedMarks":[0,3,5]},{"id":"guideline-3","verbatim":"Guideline 3","marks":5,"permittedMarks":[0,3,5]}] },
+    { id: "meal-planning-guidelines-followed", kind: "criterion", verbatim: "three meal planning guidelines you followed when planning the lunch menu", marks: 15, contextNote: "One point must directly relate to a nutritional point for osteoporosis", printedAnswer: "Nutrition for person with osteoporosis: Vitamin D/calcium/phosphorus for healthy bones & teeth; avoid greasy snacks/foods to help prevent acne; iron for healthy blood; carbohydrates for energy; protein for growth; etc.\nInclude variety of flavour/colour; avoid overeating that causes weight gain if unable to be mobile; transport/packaging; easy to eat - lunch if person has issues opening packaging; suitable drinks should be offered - whole milk or water (for bones); consider time available; healthy snacks; avoid overly processed or convenience foods; cost; freezing for convenience; storage; sustainability- use foods in season; etc.", permittedMarks: [0,3,5,6,8,9,10,11,13,15], parts: [{"id":"guideline-1","verbatim":"Guideline 1","marks":5,"permittedMarks":[0,3,5]},{"id":"guideline-2","verbatim":"Guideline 2","marks":5,"permittedMarks":[0,3,5]},{"id":"guideline-3","verbatim":"Guideline 3","marks":5,"permittedMarks":[0,3,5]}] },
     ],
   } as SecCard,
   {
@@ -178,7 +178,7 @@ export const CARDS: SecCard[] = [
     questionText: "Accidents can occur in the home.\nOutline three ways a home can be made safe for all family members.",
     tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
-    { id: "ways-home-can-be", kind: "criterion", verbatim: "three ways in which a home can be made safe for all family members", marks: 15, contextNote: "Accept only one fire related point\nInstall a smoke/fire alarm; plan and practice the escape route; etc.\nKeep sharp knives high and away from children; install a stair gate; lift all tip hazards; check the cords on blinds; fix any broken tiles; etc.\nKeep medicines/cleaning agents in locked cabinet away from children; etc.", permittedMarks: [0,3,5,6,8,9,10,11,13,15], parts: [{"id":"way-1","verbatim":"Way 1","marks":5,"permittedMarks":[0,3,5]},{"id":"way-2","verbatim":"Way 2","marks":5,"permittedMarks":[0,3,5]},{"id":"way-3","verbatim":"Way 3","marks":5,"permittedMarks":[0,3,5]}] },
+    { id: "ways-home-can-be", kind: "criterion", verbatim: "three ways in which a home can be made safe for all family members", marks: 15, contextNote: "Accept only one fire related point", printedAnswer: "Install a smoke/fire alarm; plan and practice the escape route; etc.\nKeep sharp knives high and away from children; install a stair gate; lift all tip hazards; check the cords on blinds; fix any broken tiles; etc.\nKeep medicines/cleaning agents in locked cabinet away from children; etc.", permittedMarks: [0,3,5,6,8,9,10,11,13,15], parts: [{"id":"way-1","verbatim":"Way 1","marks":5,"permittedMarks":[0,3,5]},{"id":"way-2","verbatim":"Way 2","marks":5,"permittedMarks":[0,3,5]},{"id":"way-3","verbatim":"Way 3","marks":5,"permittedMarks":[0,3,5]}] },
     ],
   } as SecCard,
   {
@@ -229,7 +229,7 @@ export const CARDS: SecCard[] = [
     questionText: "Using the information on the label shown, evaluate the nutritional value of the bread rolls.",
     tariffModel: {"kind":"fixed"}, totalMarks: 20,
     rows: [
-    { id: "evaluate-nutritional-value-bread", kind: "criterion", verbatim: "evaluate the nutritional value of the bread rolls", marks: 20, contextNote: "name of nutrient = 1, quantity = 1, comment/function = 3", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20], parts: [{"id":"point-1","verbatim":"Point 1","marks":5,"permittedMarks":[0,1,2,3,4,5]},{"id":"point-2","verbatim":"Point 2","marks":5,"permittedMarks":[0,1,2,3,4,5]},{"id":"point-3","verbatim":"Point 3","marks":5,"permittedMarks":[0,1,2,3,4,5]},{"id":"point-4","verbatim":"Point 4","marks":5,"permittedMarks":[0,1,2,3,4,5]}] },
+    { id: "evaluate-nutritional-value-bread", kind: "criterion", verbatim: "evaluate the nutritional value of the bread rolls", marks: 20, printedAnswer: "name of nutrient = 1, quantity = 1, comment/function = 3", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20], parts: [{"id":"point-1","verbatim":"Point 1","marks":5,"permittedMarks":[0,1,2,3,4,5]},{"id":"point-2","verbatim":"Point 2","marks":5,"permittedMarks":[0,1,2,3,4,5]},{"id":"point-3","verbatim":"Point 3","marks":5,"permittedMarks":[0,1,2,3,4,5]},{"id":"point-4","verbatim":"Point 4","marks":5,"permittedMarks":[0,1,2,3,4,5]}] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -265,7 +265,7 @@ export const CARDS: SecCard[] = [
     questionText: "Food labels are present on pre-packaged food items.\nDiscuss the importance of food labels to the consumer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "importance-food-labels-consumer", kind: "criterion", verbatim: "the importance of food labels to the consumer", marks: 8, contextNote: "To know how and where to store food; dates to prevent food poisoning; provide information on cooking/nutritional; etc.", permittedMarks: [0,2,4,6,8], parts: [{"id":"point-1","verbatim":"Point 1","marks":4,"permittedMarks":[0,2,4]},{"id":"point-2","verbatim":"Point 2","marks":4,"permittedMarks":[0,2,4]}] },
+    { id: "importance-food-labels-consumer", kind: "criterion", verbatim: "the importance of food labels to the consumer", marks: 8, printedAnswer: "To know how and where to store food; dates to prevent food poisoning; provide information on cooking/nutritional; etc.", permittedMarks: [0,2,4,6,8], parts: [{"id":"point-1","verbatim":"Point 1","marks":4,"permittedMarks":[0,2,4]},{"id":"point-2","verbatim":"Point 2","marks":4,"permittedMarks":[0,2,4]}] },
     ],
   } as SecCard,
   {
@@ -280,7 +280,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 16,
     rows: [
     { id: "types-packaging-material", kind: "anyN", verbatim: "two types of packaging material", marks: 6, group: {"claimMax":2,"perOption":3,"options":["Glass","Plastic","Metal/Tin/Aluminium","Paper/Cardboard"]} },
-    { id: "different-environmental-impacts-using", kind: "criterion", verbatim: "Different environmental impacts of using", marks: 10, contextNote: "Glass: can be recycled; if thrown out on ground can contribute to hill fires in dry weather; etc.\nPlastic: not biodegradable; bad for the environment; bad for wildlife; versatile; etc.\nMetal/Tin/Aluminium: Can be recycled; strong; products last a long time; etc.\nPaper/Cardboard: Environmentally friendly; doesn’t withstand wear and tear; etc.", permittedMarks: [0,2,4,5,7,10], parts: [{"id":"impact-1","verbatim":"Impact 1","marks":5,"permittedMarks":[0,2,5]},{"id":"impact-2","verbatim":"Impact 2","marks":5,"permittedMarks":[0,2,5]}] },
+    { id: "different-environmental-impacts-using", kind: "criterion", verbatim: "Different environmental impacts of using", marks: 10, printedAnswer: "Glass: can be recycled; if thrown out on ground can contribute to hill fires in dry weather; etc.\nPlastic: not biodegradable; bad for the environment; bad for wildlife; versatile; etc.\nMetal/Tin/Aluminium: Can be recycled; strong; products last a long time; etc.\nPaper/Cardboard: Environmentally friendly; doesn’t withstand wear and tear; etc.", permittedMarks: [0,2,4,5,7,10], parts: [{"id":"impact-1","verbatim":"Impact 1","marks":5,"permittedMarks":[0,2,5]},{"id":"impact-2","verbatim":"Impact 2","marks":5,"permittedMarks":[0,2,5]}] },
     ],
   } as SecCard,
   {
@@ -294,7 +294,7 @@ export const CARDS: SecCard[] = [
     questionText: "State two guidelines that should be followed when freezing leftover foods.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "guidelines-should-be-followed", kind: "criterion", verbatim: "two guidelines that should be followed when freezing left over foods", marks: 10, contextNote: "Package in usable quantities; label and date the package; chill before freezing; cover well to prevent freezer burn; do not refreeze thawed foods; etc.", permittedMarks: [0,2,4,5,7,10], parts: [{"id":"guideline-1","verbatim":"Guideline 1","marks":5,"permittedMarks":[0,2,5]},{"id":"guideline-2","verbatim":"Guideline 2","marks":5,"permittedMarks":[0,2,5]}] },
+    { id: "guidelines-should-be-followed", kind: "criterion", verbatim: "two guidelines that should be followed when freezing left over foods", marks: 10, printedAnswer: "Package in usable quantities; label and date the package; chill before freezing; cover well to prevent freezer burn; do not refreeze thawed foods; etc.", permittedMarks: [0,2,4,5,7,10], parts: [{"id":"guideline-1","verbatim":"Guideline 1","marks":5,"permittedMarks":[0,2,5]},{"id":"guideline-2","verbatim":"Guideline 2","marks":5,"permittedMarks":[0,2,5]}] },
     ],
   } as SecCard,
   {
@@ -308,7 +308,7 @@ export const CARDS: SecCard[] = [
     questionText: "Outline the steps that should be frequently carried out to have an organised and clean freezer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "steps-should-be-frequently", kind: "criterion", verbatim: "the steps that should be frequently carried out to have an organised and clean freezer", marks: 10, contextNote: "One organising and one cleaning point\nOrganising: stock rotation; arrange same foods on shelves; no hot food; wrap food/cover food, seal food well; label; etc.\nCleaning: clean up spills as they occur; wash regularly with water and bread soda; avoid strong smelling cleaning agents; defrosting; etc.", permittedMarks: [0,2,4,5,7,10], parts: [{"id":"step-1","verbatim":"Step 1","marks":5,"permittedMarks":[0,2,5]},{"id":"step-2","verbatim":"Step 2","marks":5,"permittedMarks":[0,2,5]}] },
+    { id: "steps-should-be-frequently", kind: "criterion", verbatim: "the steps that should be frequently carried out to have an organised and clean freezer", marks: 10, contextNote: "One organising and one cleaning point", printedAnswer: "Organising: stock rotation; arrange same foods on shelves; no hot food; wrap food/cover food, seal food well; label; etc.\nCleaning: clean up spills as they occur; wash regularly with water and bread soda; avoid strong smelling cleaning agents; defrosting; etc.", permittedMarks: [0,2,4,5,7,10], parts: [{"id":"step-1","verbatim":"Step 1","marks":5,"permittedMarks":[0,2,5]},{"id":"step-2","verbatim":"Step 2","marks":5,"permittedMarks":[0,2,5]}] },
     ],
   } as SecCard,
   {
@@ -322,7 +322,7 @@ export const CARDS: SecCard[] = [
     questionText: "What information does this symbol give to the consumer?",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "any-2-points-information", kind: "criterion", verbatim: "Any 2 points of information", marks: 8, contextNote: "Name of symbol: Mobius loop, Recycling symbol\nThe product can be recycled; etc.", permittedMarks: [0,2,4,6,8], parts: [{"id":"point-1","verbatim":"Point 1","marks":4,"permittedMarks":[0,2,4]},{"id":"point-2","verbatim":"Point 2","marks":4,"permittedMarks":[0,2,4]}] },
+    { id: "any-2-points-information", kind: "criterion", verbatim: "Any 2 points of information", marks: 8, printedAnswer: "Name of symbol: Mobius loop, Recycling symbol\nThe product can be recycled; etc.", permittedMarks: [0,2,4,6,8], parts: [{"id":"point-1","verbatim":"Point 1","marks":4,"permittedMarks":[0,2,4]},{"id":"point-2","verbatim":"Point 2","marks":4,"permittedMarks":[0,2,4]}] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -358,7 +358,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe three different ways that technology can be used in the home.",
     tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
-    { id: "different-ways-technology-can", kind: "criterion", verbatim: "three different ways that technology can be used in the home", marks: 15, contextNote: "Cooking – oven/hob/toaster/air fryer; etc.\nCleaning – dishwasher/washing machine/robotic floor cleaner; etc.\nOrganising – computers/ipads/apps etc.\nEntertainment – Smart TV; etc.", permittedMarks: [0,2,4,5,6,7,9,10,12,15], parts: [{"id":"way-1","verbatim":"Way 1","marks":5,"permittedMarks":[0,2,5]},{"id":"way-2","verbatim":"Way 2","marks":5,"permittedMarks":[0,2,5]},{"id":"way-3","verbatim":"Way 3","marks":5,"permittedMarks":[0,2,5]}] },
+    { id: "different-ways-technology-can", kind: "criterion", verbatim: "three different ways that technology can be used in the home", marks: 15, printedAnswer: "Cooking – oven/hob/toaster/air fryer; etc.\nCleaning – dishwasher/washing machine/robotic floor cleaner; etc.\nOrganising – computers/ipads/apps etc.\nEntertainment – Smart TV; etc.", permittedMarks: [0,2,4,5,6,7,9,10,12,15], parts: [{"id":"way-1","verbatim":"Way 1","marks":5,"permittedMarks":[0,2,5]},{"id":"way-2","verbatim":"Way 2","marks":5,"permittedMarks":[0,2,5]},{"id":"way-3","verbatim":"Way 3","marks":5,"permittedMarks":[0,2,5]}] },
     ],
   } as SecCard,
   {
@@ -387,7 +387,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss three responsible online behaviours to ensure personal safety when using the internet.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "responsible-online-behaviours-ensure", kind: "criterion", verbatim: "three responsible online behaviours to ensure your personal safety", marks: 12, contextNote: "Close all apps when not in use; password protect all apps; do not use the same password; be careful of scammers – if it looks too good to be true it is too good to be true; never give out your credit card details; etc.", permittedMarks: [0,2,4,6,8,10,12], parts: [{"id":"behaviour-1","verbatim":"Behaviour 1","marks":4,"permittedMarks":[0,2,4]},{"id":"behaviour-2","verbatim":"Behaviour 2","marks":4,"permittedMarks":[0,2,4]},{"id":"behaviour-3","verbatim":"Behaviour 3","marks":4,"permittedMarks":[0,2,4]}] },
+    { id: "responsible-online-behaviours-ensure", kind: "criterion", verbatim: "three responsible online behaviours to ensure your personal safety", marks: 12, printedAnswer: "Close all apps when not in use; password protect all apps; do not use the same password; be careful of scammers – if it looks too good to be true it is too good to be true; never give out your credit card details; etc.", permittedMarks: [0,2,4,6,8,10,12], parts: [{"id":"behaviour-1","verbatim":"Behaviour 1","marks":4,"permittedMarks":[0,2,4]},{"id":"behaviour-2","verbatim":"Behaviour 2","marks":4,"permittedMarks":[0,2,4]},{"id":"behaviour-3","verbatim":"Behaviour 3","marks":4,"permittedMarks":[0,2,4]}] },
     ],
   } as SecCard,
   {
@@ -402,7 +402,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
     { id: "pre-prepared-food-processed", kind: "criterion", verbatim: "A pre-prepared food/processed to make the food quicker to prepare/consume and easier to use; etc.", marks: 5, permittedMarks: [0,2,5] },
-    { id: "different-types-convenience-foods", kind: "criterion", verbatim: "Name two different types of convenience foods.", marks: 4, contextNote: "Frozen; canned/tinned; cook chill dried; ready-to-eat; etc.", permittedMarks: [0,1,2,3,4], parts: [{"id":"type-1","verbatim":"Type 1","marks":2,"permittedMarks":[0,1,2]},{"id":"type-2","verbatim":"Type 2","marks":2,"permittedMarks":[0,1,2]}] },
+    { id: "different-types-convenience-foods", kind: "criterion", verbatim: "Name two different types of convenience foods.", marks: 4, printedAnswer: "Frozen; canned/tinned; cook chill dried; ready-to-eat; etc.", permittedMarks: [0,1,2,3,4], parts: [{"id":"type-1","verbatim":"Type 1","marks":2,"permittedMarks":[0,1,2]},{"id":"type-2","verbatim":"Type 2","marks":2,"permittedMarks":[0,1,2]}] },
     ],
   } as SecCard,
   {
@@ -445,7 +445,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe how you would care for an item of clothing that has a fabric embellishment.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "would-care-item-clothing", kind: "criterion", verbatim: "how you would care for an item of clothing that has a fabric embellishment", marks: 8, contextNote: "Washing – low temp/cool wash; hand wash; etc.\nDrying – line dry; avoid tumble dryer; etc.\nIroning – wrong side; cover with a towel ; etc.\nStoring – inside out; fold neatly; etc.", permittedMarks: [0,2,4,6,8], parts: [{"id":"point-1","verbatim":"Point 1","marks":4,"permittedMarks":[0,2,4]},{"id":"point-2","verbatim":"Point 2","marks":4,"permittedMarks":[0,2,4]}] },
+    { id: "would-care-item-clothing", kind: "criterion", verbatim: "how you would care for an item of clothing that has a fabric embellishment", marks: 8, printedAnswer: "Washing – low temp/cool wash; hand wash; etc.\nDrying – line dry; avoid tumble dryer; etc.\nIroning – wrong side; cover with a towel ; etc.\nStoring – inside out; fold neatly; etc.", permittedMarks: [0,2,4,6,8], parts: [{"id":"point-1","verbatim":"Point 1","marks":4,"permittedMarks":[0,2,4]},{"id":"point-2","verbatim":"Point 2","marks":4,"permittedMarks":[0,2,4]}] },
     ],
   } as SecCard,
   {
@@ -494,7 +494,7 @@ export const CARDS: SecCard[] = [
     questionText: "You are involved in a poster campaign to highlight the importance of health and wellbeing among teenagers.\nDescribe two key features of teenage health and wellbeing that should be included in the poster.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "2-features-described", kind: "criterion", verbatim: "2 features described", marks: 8, contextNote: "Exercise; Healthy diet – following the food pyramid; Sleep; Positive peer groups to socialise with; Avoid alcohol/cigarettes/vaping/drugs; Phone free time; etc.", permittedMarks: [0,2,4,6,8], parts: [{"id":"feature-1","verbatim":"Feature 1","marks":4,"permittedMarks":[0,2,4]},{"id":"feature-2","verbatim":"Feature 2","marks":4,"permittedMarks":[0,2,4]}] },
+    { id: "2-features-described", kind: "criterion", verbatim: "2 features described", marks: 8, printedAnswer: "Exercise; Healthy diet – following the food pyramid; Sleep; Positive peer groups to socialise with; Avoid alcohol/cigarettes/vaping/drugs; Phone free time; etc.", permittedMarks: [0,2,4,6,8], parts: [{"id":"feature-1","verbatim":"Feature 1","marks":4,"permittedMarks":[0,2,4]},{"id":"feature-2","verbatim":"Feature 2","marks":4,"permittedMarks":[0,2,4]}] },
     ],
   } as SecCard,
   {
@@ -508,7 +508,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
     { id: "condition-where-arteries-leaving", kind: "criterion", verbatim: "This is a condition where the arteries leaving the heart are clogged/blocked with fat/cholesterol due to consuming saturated fat, heredity, lack of exercise; etc.", marks: 4, permittedMarks: [0,2,4] },
-    { id: "ways-reduce-risk-chd", kind: "criterion", verbatim: "Ways to reduce risk of CHD", marks: 4, contextNote: "Reduce saturated fats, switch from saturated fat to unsaturated fats, eat low fat foods; etc.\nFollow the food pyramid; Exercise; Avoid smoking; Reduce stress; etc.", permittedMarks: [0,1,2,3,4], parts: [{"id":"way-1","verbatim":"Way 1","marks":2,"permittedMarks":[0,1,2]},{"id":"way-2","verbatim":"Way 2","marks":2,"permittedMarks":[0,1,2]}] },
+    { id: "ways-reduce-risk-chd", kind: "criterion", verbatim: "Ways to reduce risk of CHD", marks: 4, printedAnswer: "Reduce saturated fats, switch from saturated fat to unsaturated fats, eat low fat foods; etc.\nFollow the food pyramid; Exercise; Avoid smoking; Reduce stress; etc.", permittedMarks: [0,1,2,3,4], parts: [{"id":"way-1","verbatim":"Way 1","marks":2,"permittedMarks":[0,1,2]},{"id":"way-2","verbatim":"Way 2","marks":2,"permittedMarks":[0,1,2]}] },
     ],
   } as SecCard,
   {
@@ -521,7 +521,7 @@ export const CARDS: SecCard[] = [
     questionText: "Many factors influence fashion trends.\nDiscuss two factors to consider when choosing an outfit for a family wedding.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "2-factors-discussed", kind: "criterion", verbatim: "2 factors discussed", marks: 8, contextNote: "Cost; Fashion trends; Personal preference; Shape; Age; Colour; Season appropriate; Modesty; etc.", permittedMarks: [0,2,4,6,8], parts: [{"id":"factor-1","verbatim":"Factor 1","marks":4,"permittedMarks":[0,2,4]},{"id":"factor-2","verbatim":"Factor 2","marks":4,"permittedMarks":[0,2,4]}] },
+    { id: "2-factors-discussed", kind: "criterion", verbatim: "2 factors discussed", marks: 8, printedAnswer: "Cost; Fashion trends; Personal preference; Shape; Age; Colour; Season appropriate; Modesty; etc.", permittedMarks: [0,2,4,6,8], parts: [{"id":"factor-1","verbatim":"Factor 1","marks":4,"permittedMarks":[0,2,4]},{"id":"factor-2","verbatim":"Factor 2","marks":4,"permittedMarks":[0,2,4]}] },
     ],
   } as SecCard,
   {
@@ -535,7 +535,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
     { id: "seam-finish", kind: "anyN", verbatim: "Name of seam finish", marks: 2, group: {"claimMax":1,"perOption":2,"options":["Zig-zag stitch","overlocking","interlocking","pinking","flat seam","edge machining"]} },
-    { id: "description-apply", kind: "criterion", verbatim: "Description how to apply", marks: 6, contextNote: "Description appropriate to the seam finish; etc.", permittedMarks: [0,3,6] },
+    { id: "description-apply", kind: "criterion", verbatim: "Description how to apply", marks: 6, printedAnswer: "Description appropriate to the seam finish; etc.", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -600,7 +600,7 @@ export const CARDS: SecCard[] = [
     questionText: "Reducing energy use in the home can save money on electricity bills.\nDescribe two ways that households can be more energy efficient.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "2-ways-described", kind: "criterion", verbatim: "2 ways described", marks: 8, contextNote: "Washing in the home - use quick cycles; turn down the temp to 30°C; fill washing machine fully rather than half fill; use the half wash setting; etc.\nDrying - line dry instead of tumble dry; drip dry to reduce need for ironing; etc.\nAppliances - turn off lights when not in use; do not leave appliances on standby; etc.\nHeating - turn down the heating by a degree; put on a jumper; etc.\nElectricity - use night saver electricity; avoid leaving the immersion on; etc.\nShowers - take shorter showers to use less electricity; etc.", permittedMarks: [0,2,4,6,8], parts: [{"id":"way-1","verbatim":"Way 1","marks":4,"permittedMarks":[0,2,4]},{"id":"way-2","verbatim":"Way 2","marks":4,"permittedMarks":[0,2,4]}] },
+    { id: "2-ways-described", kind: "criterion", verbatim: "2 ways described", marks: 8, printedAnswer: "Washing in the home - use quick cycles; turn down the temp to 30°C; fill washing machine fully rather than half fill; use the half wash setting; etc.\nDrying - line dry instead of tumble dry; drip dry to reduce need for ironing; etc.\nAppliances - turn off lights when not in use; do not leave appliances on standby; etc.\nHeating - turn down the heating by a degree; put on a jumper; etc.\nElectricity - use night saver electricity; avoid leaving the immersion on; etc.\nShowers - take shorter showers to use less electricity; etc.", permittedMarks: [0,2,4,6,8], parts: [{"id":"way-1","verbatim":"Way 1","marks":4,"permittedMarks":[0,2,4]},{"id":"way-2","verbatim":"Way 2","marks":4,"permittedMarks":[0,2,4]}] },
     ],
   } as SecCard,
   {
@@ -651,7 +651,7 @@ export const CARDS: SecCard[] = [
     questionText: "Healthy eating is essential for wellbeing. State four healthy eating guidelines.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "4-healthy-eating-guidelines", kind: "criterion", verbatim: "4 healthy eating guidelines stated", marks: 8, contextNote: "Well balanced meals, use less salt, less processed sugar, consume less saturated fat, consume more fruit and vegetables, eat more fibre foods, more calcium foods, more iron rich foods, drink more water, eat a balanced diet/wide variety of foods, etc.", permittedMarks: [0,1,2,3,4,5,6,7,8], parts: [{"id":"guideline-1","verbatim":"Guideline 1","marks":2,"permittedMarks":[0,1,2]},{"id":"guideline-2","verbatim":"Guideline 2","marks":2,"permittedMarks":[0,1,2]},{"id":"guideline-3","verbatim":"Guideline 3","marks":2,"permittedMarks":[0,1,2]},{"id":"guideline-4","verbatim":"Guideline 4","marks":2,"permittedMarks":[0,1,2]}] },
+    { id: "4-healthy-eating-guidelines", kind: "criterion", verbatim: "4 healthy eating guidelines stated", marks: 8, printedAnswer: "Well balanced meals, use less salt, less processed sugar, consume less saturated fat, consume more fruit and vegetables, eat more fibre foods, more calcium foods, more iron rich foods, drink more water, eat a balanced diet/wide variety of foods, etc.", permittedMarks: [0,1,2,3,4,5,6,7,8], parts: [{"id":"guideline-1","verbatim":"Guideline 1","marks":2,"permittedMarks":[0,1,2]},{"id":"guideline-2","verbatim":"Guideline 2","marks":2,"permittedMarks":[0,1,2]},{"id":"guideline-3","verbatim":"Guideline 3","marks":2,"permittedMarks":[0,1,2]},{"id":"guideline-4","verbatim":"Guideline 4","marks":2,"permittedMarks":[0,1,2]}] },
     ],
   } as SecCard,
   {
@@ -664,7 +664,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe two factors that influence family food choices.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "2-factors-influence-family", kind: "criterion", verbatim: "2 factors that influence family food choices described", marks: 8, contextNote: "Culture, lifestyle, family, health, cost, sustainability, religious beliefs, nutrition, likes/dislikes, availability (e.g. world events, in season), cookery skills, equipment available etc.", permittedMarks: [0,2,4,6,8], parts: [{"id":"factor-1","verbatim":"Factor 1","marks":4,"permittedMarks":[0,2,4]},{"id":"factor-2","verbatim":"Factor 2","marks":4,"permittedMarks":[0,2,4]}] },
+    { id: "2-factors-influence-family", kind: "criterion", verbatim: "2 factors that influence family food choices described", marks: 8, printedAnswer: "Culture, lifestyle, family, health, cost, sustainability, religious beliefs, nutrition, likes/dislikes, availability (e.g. world events, in season), cookery skills, equipment available etc.", permittedMarks: [0,2,4,6,8], parts: [{"id":"factor-1","verbatim":"Factor 1","marks":4,"permittedMarks":[0,2,4]},{"id":"factor-2","verbatim":"Factor 2","marks":4,"permittedMarks":[0,2,4]}] },
     ],
   } as SecCard,
   {
@@ -719,7 +719,7 @@ export const CARDS: SecCard[] = [
     questionText: "Outline four steps that should be followed in preparation for making/baking a cake to ensure success.",
     tariffModel: {"kind":"fixed"}, totalMarks: 20,
     rows: [
-    { id: "4-steps-outlined", kind: "criterion", verbatim: "4 steps outlined", marks: 20, contextNote: "Preparation of self (apron, jewellery, wash hands), preparation of work area (e.g. set up unit) collect ingredients, weighing and measuring accurately, prepare tins, check position of oven shelves, preheat oven, follow recipe, etc.", permittedMarks: [0,3,5,6,8,9,10,11,12,13,14,15,16,18,20], parts: [{"id":"step-1","verbatim":"Step 1","marks":5,"permittedMarks":[0,3,5]},{"id":"step-2","verbatim":"Step 2","marks":5,"permittedMarks":[0,3,5]},{"id":"step-3","verbatim":"Step 3","marks":5,"permittedMarks":[0,3,5]},{"id":"step-4","verbatim":"Step 4","marks":5,"permittedMarks":[0,3,5]}] },
+    { id: "4-steps-outlined", kind: "criterion", verbatim: "4 steps outlined", marks: 20, printedAnswer: "Preparation of self (apron, jewellery, wash hands), preparation of work area (e.g. set up unit) collect ingredients, weighing and measuring accurately, prepare tins, check position of oven shelves, preheat oven, follow recipe, etc.", permittedMarks: [0,3,5,6,8,9,10,11,12,13,14,15,16,18,20], parts: [{"id":"step-1","verbatim":"Step 1","marks":5,"permittedMarks":[0,3,5]},{"id":"step-2","verbatim":"Step 2","marks":5,"permittedMarks":[0,3,5]},{"id":"step-3","verbatim":"Step 3","marks":5,"permittedMarks":[0,3,5]},{"id":"step-4","verbatim":"Step 4","marks":5,"permittedMarks":[0,3,5]}] },
     ],
   } as SecCard,
   {
@@ -748,8 +748,8 @@ export const CARDS: SecCard[] = [
     questionText: "Outline two advantages and two disadvantages of using a commercial mix when making a special occasion cake.",
     tariffModel: {"kind":"fixed"}, totalMarks: 16,
     rows: [
-    { id: "2-advantages", kind: "criterion", verbatim: "2 advantages", marks: 8, contextNote: "Speeds up preparation and cooking time, useful for people with poor cooking skills, not necessary to have multiple ingredients bought if not used frequently, etc", permittedMarks: [0,2,4,6,8], parts: [{"id":"advantage-1","verbatim":"Advantage 1","marks":4,"permittedMarks":[0,2,4]},{"id":"advantage-2","verbatim":"Advantage 2","marks":4,"permittedMarks":[0,2,4]}] },
-    { id: "2-disadvantages", kind: "criterion", verbatim: "2 disadvantages", marks: 8, contextNote: "Can be high in sugar and salt, may contain additives e.g. flavour enhancers, can be expensive, can lack flavour etc.", permittedMarks: [0,2,4,6,8], parts: [{"id":"disadvantage-1","verbatim":"Disadvantage 1","marks":4,"permittedMarks":[0,2,4]},{"id":"disadvantage-2","verbatim":"Disadvantage 2","marks":4,"permittedMarks":[0,2,4]}] },
+    { id: "2-advantages", kind: "criterion", verbatim: "2 advantages", marks: 8, printedAnswer: "Speeds up preparation and cooking time, useful for people with poor cooking skills, not necessary to have multiple ingredients bought if not used frequently, etc", permittedMarks: [0,2,4,6,8], parts: [{"id":"advantage-1","verbatim":"Advantage 1","marks":4,"permittedMarks":[0,2,4]},{"id":"advantage-2","verbatim":"Advantage 2","marks":4,"permittedMarks":[0,2,4]}] },
+    { id: "2-disadvantages", kind: "criterion", verbatim: "2 disadvantages", marks: 8, printedAnswer: "Can be high in sugar and salt, may contain additives e.g. flavour enhancers, can be expensive, can lack flavour etc.", permittedMarks: [0,2,4,6,8], parts: [{"id":"disadvantage-1","verbatim":"Disadvantage 1","marks":4,"permittedMarks":[0,2,4]},{"id":"disadvantage-2","verbatim":"Disadvantage 2","marks":4,"permittedMarks":[0,2,4]}] },
     ],
   } as SecCard,
   {
@@ -763,7 +763,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe one creative way to decorate a special occasion cake.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "1-creative-way-described", kind: "criterion", verbatim: "1 creative way described", marks: 5, contextNote: "Icing (glace, butter cream etc.) piping etc., fresh cream (whipped, piped), chocolate (melting, drizzling, grated, curls), fresh fruits (chopped, sliced), edible flowers, drizzle (e.g. lemon), sprinkles, marshmallows, toppers/toys, biscuits, nuts, tubes of coloured icing for writing, edible pens, etc.", permittedMarks: [0,3,5] },
+    { id: "1-creative-way-described", kind: "criterion", verbatim: "1 creative way described", marks: 5, printedAnswer: "Icing (glace, butter cream etc.) piping etc., fresh cream (whipped, piped), chocolate (melting, drizzling, grated, curls), fresh fruits (chopped, sliced), edible flowers, drizzle (e.g. lemon), sprinkles, marshmallows, toppers/toys, biscuits, nuts, tubes of coloured icing for writing, edible pens, etc.", permittedMarks: [0,3,5] },
     ],
   } as SecCard,
   {
@@ -777,7 +777,7 @@ export const CARDS: SecCard[] = [
     questionText: "Outline the procedure that a consumer should follow when returning a faulty electric mixer. Give three steps.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "3-steps", kind: "criterion", verbatim: "3 steps", marks: 12, contextNote: "Return to the shop as soon as fault is apparent, bring copy of receipt, speak with manager, bring faulty item and packaging, explain the fault, state what redress you deem you are entitled to, if dissatisfied put complaint in writing, seek advice from a consumer organisation, smalls claims court (if below the threshold), etc.", permittedMarks: [0,2,4,6,8,10,12], parts: [{"id":"step-1","verbatim":"Step 1","marks":4,"permittedMarks":[0,2,4]},{"id":"step-2","verbatim":"Step 2","marks":4,"permittedMarks":[0,2,4]},{"id":"step-3","verbatim":"Step 3","marks":4,"permittedMarks":[0,2,4]}] },
+    { id: "3-steps", kind: "criterion", verbatim: "3 steps", marks: 12, printedAnswer: "Return to the shop as soon as fault is apparent, bring copy of receipt, speak with manager, bring faulty item and packaging, explain the fault, state what redress you deem you are entitled to, if dissatisfied put complaint in writing, seek advice from a consumer organisation, smalls claims court (if below the threshold), etc.", permittedMarks: [0,2,4,6,8,10,12], parts: [{"id":"step-1","verbatim":"Step 1","marks":4,"permittedMarks":[0,2,4]},{"id":"step-2","verbatim":"Step 2","marks":4,"permittedMarks":[0,2,4]},{"id":"step-3","verbatim":"Step 3","marks":4,"permittedMarks":[0,2,4]}] },
     ],
   } as SecCard,
   {
@@ -791,7 +791,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name two organisations that have a role in protecting the consumer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "2-organisations", kind: "criterion", verbatim: "2 organisations", marks: 4, contextNote: "Competition and Consumer Protection Commission (CCPC), Office of the Ombudsman, Advertising Standards Authority of Ireland (ASAI), Consumers’ Association of Ireland (CAI), Small Claims Court.", permittedMarks: [0,1,2,3,4], parts: [{"id":"organisation-1","verbatim":"Organisation 1","marks":2,"permittedMarks":[0,1,2]},{"id":"organisation-2","verbatim":"Organisation 2","marks":2,"permittedMarks":[0,1,2]}] },
+    { id: "2-organisations", kind: "criterion", verbatim: "2 organisations", marks: 4, printedAnswer: "Competition and Consumer Protection Commission (CCPC), Office of the Ombudsman, Advertising Standards Authority of Ireland (ASAI), Consumers’ Association of Ireland (CAI), Small Claims Court.", permittedMarks: [0,1,2,3,4], parts: [{"id":"organisation-1","verbatim":"Organisation 1","marks":2,"permittedMarks":[0,1,2]},{"id":"organisation-2","verbatim":"Organisation 2","marks":2,"permittedMarks":[0,1,2]}] },
     ],
   } as SecCard,
   {
@@ -805,7 +805,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain why rest/sleep are important for the wellbeing of teenagers.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "2-points-fully-explained", kind: "criterion", verbatim: "2 points fully explained", marks: 8, contextNote: "Mental health, physical health (rapid growth stage & growth hormone release, immune functions increased), improved concentration, assists memory and information retention, less likely to have accidents, less likely to make unhealthy food choices, etc.", permittedMarks: [0,2,4,6,8], parts: [{"id":"point-1","verbatim":"Point 1","marks":4,"permittedMarks":[0,2,4]},{"id":"point-2","verbatim":"Point 2","marks":4,"permittedMarks":[0,2,4]}] },
+    { id: "2-points-fully-explained", kind: "criterion", verbatim: "2 points fully explained", marks: 8, printedAnswer: "Mental health, physical health (rapid growth stage & growth hormone release, immune functions increased), improved concentration, assists memory and information retention, less likely to have accidents, less likely to make unhealthy food choices, etc.", permittedMarks: [0,2,4,6,8], parts: [{"id":"point-1","verbatim":"Point 1","marks":4,"permittedMarks":[0,2,4]},{"id":"point-2","verbatim":"Point 2","marks":4,"permittedMarks":[0,2,4]}] },
     ],
   } as SecCard,
   {
@@ -819,7 +819,7 @@ export const CARDS: SecCard[] = [
     questionText: "Suggest two tips to help a teenager build healthy sleep habits.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "2-tips-outlined", kind: "criterion", verbatim: "2 tips outlined", marks: 8, contextNote: "Avoid napping, have a routine, room environment (dark, cool, quiet), avoid eating late at night, avoid caffeine/stimulants, avoid blue light/screens, improve diet and lifestyle, try to relax before sleep, increase light exposure by day, etc.", permittedMarks: [0,2,4,6,8], parts: [{"id":"tip-1","verbatim":"Tip 1","marks":4,"permittedMarks":[0,2,4]},{"id":"tip-2","verbatim":"Tip 2","marks":4,"permittedMarks":[0,2,4]}] },
+    { id: "2-tips-outlined", kind: "criterion", verbatim: "2 tips outlined", marks: 8, printedAnswer: "Avoid napping, have a routine, room environment (dark, cool, quiet), avoid eating late at night, avoid caffeine/stimulants, avoid blue light/screens, improve diet and lifestyle, try to relax before sleep, increase light exposure by day, etc.", permittedMarks: [0,2,4,6,8], parts: [{"id":"tip-1","verbatim":"Tip 1","marks":4,"permittedMarks":[0,2,4]},{"id":"tip-2","verbatim":"Tip 2","marks":4,"permittedMarks":[0,2,4]}] },
     ],
   } as SecCard,
   {
@@ -833,7 +833,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss three room planning guidelines that should be followed when designing a bedroom for a teenager.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "3-room-planning-guidelines", kind: "criterion", verbatim: "3 room planning guidelines", marks: 12, contextNote: "1 factor must relate directly to a teenager’s bedroom\ncost/money available, size and shape of the room, adequate functional storage space, aspect/levels of daylight etc, heating - existing system - energy efficiency, lighting - sufficient task/feature/general lighting, position of doors - traffic flow, function of room/sleep/workspace/play space/homework space, existing furniture, existing features/sockets/plumbing/fixtures/fittings/door position/window position, etc.", permittedMarks: [0,2,4,6,8,10,12], parts: [{"id":"guideline-1","verbatim":"Guideline 1","marks":4,"permittedMarks":[0,2,4]},{"id":"guideline-2","verbatim":"Guideline 2","marks":4,"permittedMarks":[0,2,4]},{"id":"guideline-3","verbatim":"Guideline 3","marks":4,"permittedMarks":[0,2,4]}] },
+    { id: "3-room-planning-guidelines", kind: "criterion", verbatim: "3 room planning guidelines", marks: 12, contextNote: "1 factor must relate directly to a teenager’s bedroom", printedAnswer: "cost/money available, size and shape of the room, adequate functional storage space, aspect/levels of daylight etc, heating - existing system - energy efficiency, lighting - sufficient task/feature/general lighting, position of doors - traffic flow, function of room/sleep/workspace/play space/homework space, existing furniture, existing features/sockets/plumbing/fixtures/fittings/door position/window position, etc.", permittedMarks: [0,2,4,6,8,10,12], parts: [{"id":"guideline-1","verbatim":"Guideline 1","marks":4,"permittedMarks":[0,2,4]},{"id":"guideline-2","verbatim":"Guideline 2","marks":4,"permittedMarks":[0,2,4]},{"id":"guideline-3","verbatim":"Guideline 3","marks":4,"permittedMarks":[0,2,4]}] },
     ],
   } as SecCard,
   {
@@ -869,7 +869,7 @@ export const CARDS: SecCard[] = [
     { id: "balanced", kind: "criterion", verbatim: "Balanced", marks: 2, permittedMarks: [0,2] },
     { id: "healthy-drink", kind: "criterion", verbatim: "Healthy drink", marks: 2, permittedMarks: [0,2] },
     { id: "sequence", kind: "criterion", verbatim: "Sequence", marks: 2, permittedMarks: [0,2] },
-    { id: "3-meal-planning-guidelines", kind: "criterion", verbatim: "3 meal planning guidelines linked to menu", marks: 12, contextNote: "Well balanced meal, follow the healthy eating guidelines, accept nutritional points (to include the name of nutrient, food and function), follow the food pyramid, variety of colour/texture/flavour, liked by a teenager; etc.", permittedMarks: [0,2,4,6,8,10,12], parts: [{"id":"guideline-1","verbatim":"Guideline 1","marks":4,"permittedMarks":[0,2,4]},{"id":"guideline-2","verbatim":"Guideline 2","marks":4,"permittedMarks":[0,2,4]},{"id":"guideline-3","verbatim":"Guideline 3","marks":4,"permittedMarks":[0,2,4]}] },
+    { id: "3-meal-planning-guidelines", kind: "criterion", verbatim: "3 meal planning guidelines linked to menu", marks: 12, printedAnswer: "Well balanced meal, follow the healthy eating guidelines, accept nutritional points (to include the name of nutrient, food and function), follow the food pyramid, variety of colour/texture/flavour, liked by a teenager; etc.", permittedMarks: [0,2,4,6,8,10,12], parts: [{"id":"guideline-1","verbatim":"Guideline 1","marks":4,"permittedMarks":[0,2,4]},{"id":"guideline-2","verbatim":"Guideline 2","marks":4,"permittedMarks":[0,2,4]},{"id":"guideline-3","verbatim":"Guideline 3","marks":4,"permittedMarks":[0,2,4]}] },
     ],
   } as SecCard,
   {
@@ -882,7 +882,7 @@ export const CARDS: SecCard[] = [
     questionText: "Energy drinks have become more popular in recent years. Suggest two reasons why energy drinks may not be suitable for teenagers.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "any-2-relevant-points", kind: "criterion", verbatim: "Any 2 relevant points explained", marks: 6, contextNote: "High in sugar 17 teaspoons lead to obesity, dental decay, increase risk of diabetes (type II)\ncaffeine unsuitable for adolescents, prevents teenagers from sleeping, over stimulated, etc.", permittedMarks: [0,1,2,3,4,6], parts: [{"id":"point-1","verbatim":"Point 1","marks":3,"permittedMarks":[0,1,3]},{"id":"point-2","verbatim":"Point 2","marks":3,"permittedMarks":[0,1,3]}] },
+    { id: "any-2-relevant-points", kind: "criterion", verbatim: "Any 2 relevant points explained", marks: 6, printedAnswer: "High in sugar 17 teaspoons lead to obesity, dental decay, increase risk of diabetes (type II)\ncaffeine unsuitable for adolescents, prevents teenagers from sleeping, over stimulated, etc.", permittedMarks: [0,1,2,3,4,6], parts: [{"id":"point-1","verbatim":"Point 1","marks":3,"permittedMarks":[0,1,3]},{"id":"point-2","verbatim":"Point 2","marks":3,"permittedMarks":[0,1,3]}] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -917,7 +917,7 @@ export const CARDS: SecCard[] = [
     questionText: "In 2024, the ‘Deposit Return Scheme’ for drinks containers such as cans and plastic bottles, was introduced in Ireland. Outline two pieces of information about this recycling scheme.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "2-pieces-information", kind: "criterion", verbatim: "2 pieces of information", marks: 6, contextNote: "When you buy a drink in a container with the Re-turn logo, you are charged a small refundable deposit, most drinks containers such as bottles, cans and tins made from plastic, aluminium or steel can be returned once they are between 150ml and 3 litres, you can get your deposit by returning your containers, the containers should be empty, undamaged and in their original shape, the container should have a Re-turn logo and the barcode must also be readable, etc.", permittedMarks: [0,1,2,3,4,6], parts: [{"id":"point-1","verbatim":"Point 1","marks":3,"permittedMarks":[0,1,3]},{"id":"point-2","verbatim":"Point 2","marks":3,"permittedMarks":[0,1,3]}] },
+    { id: "2-pieces-information", kind: "criterion", verbatim: "2 pieces of information", marks: 6, printedAnswer: "When you buy a drink in a container with the Re-turn logo, you are charged a small refundable deposit, most drinks containers such as bottles, cans and tins made from plastic, aluminium or steel can be returned once they are between 150ml and 3 litres, you can get your deposit by returning your containers, the containers should be empty, undamaged and in their original shape, the container should have a Re-turn logo and the barcode must also be readable, etc.", permittedMarks: [0,1,2,3,4,6], parts: [{"id":"point-1","verbatim":"Point 1","marks":3,"permittedMarks":[0,1,3]},{"id":"point-2","verbatim":"Point 2","marks":3,"permittedMarks":[0,1,3]}] },
     ],
   } as SecCard,
   {
@@ -931,7 +931,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name two nutrients found in vegetables and state one function of each nutrient.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "nutrient", kind: "criterion", verbatim: "Nutrient", marks: 6, contextNote: "Vitamins A, D, E, K and B,C\nMinerals : Iron /Calcium etc.\nCarbohydrate/Sugar/Fibre/Starch\nProtein\nFat", permittedMarks: [0,3,6], parts: [{"id":"nutrient-1","verbatim":"Nutrient 1","marks":3,"permittedMarks":[0,3]},{"id":"nutrient-2","verbatim":"Nutrient 2","marks":3,"permittedMarks":[0,3]}] },
+    { id: "nutrient", kind: "criterion", verbatim: "Nutrient", marks: 6, printedAnswer: "Vitamins A, D, E, K and B,C\nMinerals : Iron /Calcium etc.\nCarbohydrate/Sugar/Fibre/Starch\nProtein\nFat", permittedMarks: [0,3,6], parts: [{"id":"nutrient-1","verbatim":"Nutrient 1","marks":3,"permittedMarks":[0,3]},{"id":"nutrient-2","verbatim":"Nutrient 2","marks":3,"permittedMarks":[0,3]}] },
     { id: "function", kind: "criterion", verbatim: "Function", marks: 6, contextNote: "Accept correct function", permittedMarks: [0,3,6], parts: [{"id":"function-1","verbatim":"Function 1","marks":3,"permittedMarks":[0,3]},{"id":"function-2","verbatim":"Function 2","marks":3,"permittedMarks":[0,3]}] },
     ],
   } as SecCard,
@@ -946,7 +946,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe three ways to prevent the loss of nutrients when preparing and/or cooking vegetables.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "3-ways-described", kind: "criterion", verbatim: "3 ways described", marks: 12, contextNote: "Eat raw if possible, use a sharp knife to prevent damaging cell, avoid peeling if possible, or peel thinly same reason as above and to avoid losing fibre, avoid steeping in water (water soluble vitamins can leach into water), avoid preparing too far in advance to prevent discolouration, cook for the least amount of time, cook in small amount of water, cook with lid on, avoid overcooking, avoid reheating if possible etc.", permittedMarks: [0,2,4,6,8,10,12], parts: [{"id":"way-1","verbatim":"Way 1","marks":4,"permittedMarks":[0,2,4]},{"id":"way-2","verbatim":"Way 2","marks":4,"permittedMarks":[0,2,4]},{"id":"way-3","verbatim":"Way 3","marks":4,"permittedMarks":[0,2,4]}] },
+    { id: "3-ways-described", kind: "criterion", verbatim: "3 ways described", marks: 12, printedAnswer: "Eat raw if possible, use a sharp knife to prevent damaging cell, avoid peeling if possible, or peel thinly same reason as above and to avoid losing fibre, avoid steeping in water (water soluble vitamins can leach into water), avoid preparing too far in advance to prevent discolouration, cook for the least amount of time, cook in small amount of water, cook with lid on, avoid overcooking, avoid reheating if possible etc.", permittedMarks: [0,2,4,6,8,10,12], parts: [{"id":"way-1","verbatim":"Way 1","marks":4,"permittedMarks":[0,2,4]},{"id":"way-2","verbatim":"Way 2","marks":4,"permittedMarks":[0,2,4]},{"id":"way-3","verbatim":"Way 3","marks":4,"permittedMarks":[0,2,4]}] },
     ],
   } as SecCard,
   {
@@ -974,7 +974,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain how a consumer could identify from their appearance/texture that vegetables sold without a best-before date, are still fresh and suitable for use. Give three points.",
     tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
-    { id: "3-points-described", kind: "criterion", verbatim: "3 points described", marks: 15, contextNote: "Look for a bright, even colour with no dark spots or mould, bruises, dents, or damaged skin.\nSigns of fresh vegetables will depend upon the type of produce (not wilting, firm to touch, not rubbery etc.)", permittedMarks: [0,3,5,6,8,9,10,11,13,15], parts: [{"id":"point-1","verbatim":"Point 1","marks":5,"permittedMarks":[0,3,5]},{"id":"point-2","verbatim":"Point 2","marks":5,"permittedMarks":[0,3,5]},{"id":"point-3","verbatim":"Point 3","marks":5,"permittedMarks":[0,3,5]}] },
+    { id: "3-points-described", kind: "criterion", verbatim: "3 points described", marks: 15, printedAnswer: "Look for a bright, even colour with no dark spots or mould, bruises, dents, or damaged skin.\nSigns of fresh vegetables will depend upon the type of produce (not wilting, firm to touch, not rubbery etc.)", permittedMarks: [0,3,5,6,8,9,10,11,13,15], parts: [{"id":"point-1","verbatim":"Point 1","marks":5,"permittedMarks":[0,3,5]},{"id":"point-2","verbatim":"Point 2","marks":5,"permittedMarks":[0,3,5]},{"id":"point-3","verbatim":"Point 3","marks":5,"permittedMarks":[0,3,5]}] },
     ],
   } as SecCard,
   {
@@ -1026,7 +1026,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe two factors Michelle should consider when choosing fabric for the apron.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "2-factors-described", kind: "criterion", verbatim: "2 factors described", marks: 8, contextNote: "Cost, cleaning, suitability, colour etc.", permittedMarks: [0,2,4,6,8], parts: [{"id":"factor-1","verbatim":"Factor 1","marks":4,"permittedMarks":[0,2,4]},{"id":"factor-2","verbatim":"Factor 2","marks":4,"permittedMarks":[0,2,4]}] },
+    { id: "2-factors-described", kind: "criterion", verbatim: "2 factors described", marks: 8, printedAnswer: "Cost, cleaning, suitability, colour etc.", permittedMarks: [0,2,4,6,8], parts: [{"id":"factor-1","verbatim":"Factor 1","marks":4,"permittedMarks":[0,2,4]},{"id":"factor-2","verbatim":"Factor 2","marks":4,"permittedMarks":[0,2,4]}] },
     ],
   } as SecCard,
   {
@@ -1040,7 +1040,7 @@ export const CARDS: SecCard[] = [
     questionText: "List four items of equipment Michelle will need to make the apron.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "4-items-sewing-equipment", kind: "criterion", verbatim: "4 items of sewing equipment", marks: 8, contextNote: "Scissors, thimble, needle, thread, pinking shears, stitch ripper, sewing machine, etc.", permittedMarks: [0,2,4,6,8], parts: [{"id":"item-1","verbatim":"Item 1","marks":2,"permittedMarks":[0,2]},{"id":"item-2","verbatim":"Item 2","marks":2,"permittedMarks":[0,2]},{"id":"item-3","verbatim":"Item 3","marks":2,"permittedMarks":[0,2]},{"id":"item-4","verbatim":"Item 4","marks":2,"permittedMarks":[0,2]}] },
+    { id: "4-items-sewing-equipment", kind: "criterion", verbatim: "4 items of sewing equipment", marks: 8, printedAnswer: "Scissors, thimble, needle, thread, pinking shears, stitch ripper, sewing machine, etc.", permittedMarks: [0,2,4,6,8], parts: [{"id":"item-1","verbatim":"Item 1","marks":2,"permittedMarks":[0,2]},{"id":"item-2","verbatim":"Item 2","marks":2,"permittedMarks":[0,2]},{"id":"item-3","verbatim":"Item 3","marks":2,"permittedMarks":[0,2]},{"id":"item-4","verbatim":"Item 4","marks":2,"permittedMarks":[0,2]}] },
     ],
   } as SecCard,
   {
@@ -1104,8 +1104,8 @@ export const CARDS: SecCard[] = [
     questionText: "Name two different food sources of fat.\nExplain two functions of fat in the body.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "2-different-food-sources", kind: "criterion", verbatim: "2 different food sources of fat named", marks: 4, contextNote: "Meat, oily fish, cheese, egg (yolk), dairy products, avocado, cereal grains, cooking oils, margarine, nuts, seeds, etc.", permittedMarks: [0,1,2,3,4], parts: [{"id":"source-1","verbatim":"Source 1","marks":2,"permittedMarks":[0,1,2]},{"id":"source-2","verbatim":"Source 2","marks":2,"permittedMarks":[0,1,2]}] },
-    { id: "2-functions-fat-body", kind: "criterion", verbatim: "2 functions of fat in the body explained", marks: 4, contextNote: "Source of fat-soluble vitamins ADEK, protects delicate organs, heat and energy, insulates the body, etc.", permittedMarks: [0,1,2,3,4], parts: [{"id":"function-1","verbatim":"Function 1","marks":2,"permittedMarks":[0,1,2]},{"id":"function-2","verbatim":"Function 2","marks":2,"permittedMarks":[0,1,2]}] },
+    { id: "2-different-food-sources", kind: "criterion", verbatim: "2 different food sources of fat named", marks: 4, printedAnswer: "Meat, oily fish, cheese, egg (yolk), dairy products, avocado, cereal grains, cooking oils, margarine, nuts, seeds, etc.", permittedMarks: [0,1,2,3,4], parts: [{"id":"source-1","verbatim":"Source 1","marks":2,"permittedMarks":[0,1,2]},{"id":"source-2","verbatim":"Source 2","marks":2,"permittedMarks":[0,1,2]}] },
+    { id: "2-functions-fat-body", kind: "criterion", verbatim: "2 functions of fat in the body explained", marks: 4, printedAnswer: "Source of fat-soluble vitamins ADEK, protects delicate organs, heat and energy, insulates the body, etc.", permittedMarks: [0,1,2,3,4], parts: [{"id":"function-1","verbatim":"Function 1","marks":2,"permittedMarks":[0,1,2]},{"id":"function-2","verbatim":"Function 2","marks":2,"permittedMarks":[0,1,2]}] },
     ],
   } as SecCard,
   {
@@ -1156,8 +1156,8 @@ export const CARDS: SecCard[] = [
     questionText: "Frying is a popular method of cooking. Describe one advantage and one disadvantage of frying as a method of cooking food.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "1-advantage-frying-food", kind: "criterion", verbatim: "1 advantage of frying food", marks: 4, contextNote: "Fast, adds flavour, uses less energy as is fast therefore saves energy/money, etc.", permittedMarks: [0,2,4] },
-    { id: "1-disadvantage-frying-food", kind: "criterion", verbatim: "1 disadvantage of frying food", marks: 4, contextNote: "Unhealthy and increases calories, risk of splashes from hot oil could cause burns, not suitable for all foods, etc.", permittedMarks: [0,2,4] },
+    { id: "1-advantage-frying-food", kind: "criterion", verbatim: "1 advantage of frying food", marks: 4, printedAnswer: "Fast, adds flavour, uses less energy as is fast therefore saves energy/money, etc.", permittedMarks: [0,2,4] },
+    { id: "1-disadvantage-frying-food", kind: "criterion", verbatim: "1 disadvantage of frying food", marks: 4, printedAnswer: "Unhealthy and increases calories, risk of splashes from hot oil could cause burns, not suitable for all foods, etc.", permittedMarks: [0,2,4] },
     ],
   } as SecCard,
   {
@@ -1170,7 +1170,7 @@ export const CARDS: SecCard[] = [
     questionText: "Outline two ways of using water sustainably in the home.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "2-ways-using-water", kind: "criterion", verbatim: "2 ways of using water sustainably in the home outlined", marks: 8, contextNote: "Shower instead of bath, turn off taps when brushing teeth for example, use leftover cooking water, only put on full loads (dishwasher/washing machine), use eco cycles that spare water, harvest rainwater, purchase or adapt cistern to save water in toilet (hippos, or smaller flush option), etc.", permittedMarks: [0,2,4,6,8], parts: [{"id":"way-1","verbatim":"Way 1","marks":4,"permittedMarks":[0,2,4]},{"id":"way-2","verbatim":"Way 2","marks":4,"permittedMarks":[0,2,4]}] },
+    { id: "2-ways-using-water", kind: "criterion", verbatim: "2 ways of using water sustainably in the home outlined", marks: 8, printedAnswer: "Shower instead of bath, turn off taps when brushing teeth for example, use leftover cooking water, only put on full loads (dishwasher/washing machine), use eco cycles that spare water, harvest rainwater, purchase or adapt cistern to save water in toilet (hippos, or smaller flush option), etc.", permittedMarks: [0,2,4,6,8], parts: [{"id":"way-1","verbatim":"Way 1","marks":4,"permittedMarks":[0,2,4]},{"id":"way-2","verbatim":"Way 2","marks":4,"permittedMarks":[0,2,4]}] },
     ],
   } as SecCard,
   {
@@ -1183,7 +1183,7 @@ export const CARDS: SecCard[] = [
     questionText: "‘81% of Irish households are using smart home technology.’ (irishtechnews.ie) Discuss two uses of smart home technology.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "2-uses-smart-home", kind: "criterion", verbatim: "2 uses of smart home technology discussed", marks: 8, contextNote: "Smart heating, smart lighting, smart cooking appliances, smart household/domestic appliances, smart security, smart recreation/leisure appliance, etc.", permittedMarks: [0,2,4,6,8], parts: [{"id":"use-1","verbatim":"Use 1","marks":4,"permittedMarks":[0,2,4]},{"id":"use-2","verbatim":"Use 2","marks":4,"permittedMarks":[0,2,4]}] },
+    { id: "2-uses-smart-home", kind: "criterion", verbatim: "2 uses of smart home technology discussed", marks: 8, printedAnswer: "Smart heating, smart lighting, smart cooking appliances, smart household/domestic appliances, smart security, smart recreation/leisure appliance, etc.", permittedMarks: [0,2,4,6,8], parts: [{"id":"use-1","verbatim":"Use 1","marks":4,"permittedMarks":[0,2,4]},{"id":"use-2","verbatim":"Use 2","marks":4,"permittedMarks":[0,2,4]}] },
     ],
   } as SecCard,
   {
@@ -1196,7 +1196,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe two guidelines to follow when caring for a sewing machine.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "2-guidelines-when-caring", kind: "criterion", verbatim: "2 guidelines when caring for a sewing machine described", marks: 8, contextNote: "Cover when not in use, have serviced by qualified technician, oil regularly, dust out bobbin case, wrap cord/flex loosely, follow manufacturers instruction, etc.", permittedMarks: [0,2,4,6,8], parts: [{"id":"guideline-1","verbatim":"Guideline 1","marks":4,"permittedMarks":[0,2,4]},{"id":"guideline-2","verbatim":"Guideline 2","marks":4,"permittedMarks":[0,2,4]}] },
+    { id: "2-guidelines-when-caring", kind: "criterion", verbatim: "2 guidelines when caring for a sewing machine described", marks: 8, printedAnswer: "Cover when not in use, have serviced by qualified technician, oil regularly, dust out bobbin case, wrap cord/flex loosely, follow manufacturers instruction, etc.", permittedMarks: [0,2,4,6,8], parts: [{"id":"guideline-1","verbatim":"Guideline 1","marks":4,"permittedMarks":[0,2,4]},{"id":"guideline-2","verbatim":"Guideline 2","marks":4,"permittedMarks":[0,2,4]}] },
     ],
   } as SecCard,
   {
@@ -1209,7 +1209,7 @@ export const CARDS: SecCard[] = [
     questionText: "List four sources of consumer information.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "4-sources-consumer-information", kind: "criterion", verbatim: "4 sources of consumer information listed", marks: 8, contextNote: "Word of mouth, TV/radio, magazines (Consumer Choice)/pamphlets/leaflets/newspapers, named websites e.g. www.ccpc.ie, internet/social media, sales people, agencies, packaging, etc.", permittedMarks: [0,1,2,3,4,5,6,7,8], parts: [{"id":"source-1","verbatim":"Source 1","marks":2,"permittedMarks":[0,1,2]},{"id":"source-2","verbatim":"Source 2","marks":2,"permittedMarks":[0,1,2]},{"id":"source-3","verbatim":"Source 3","marks":2,"permittedMarks":[0,1,2]},{"id":"source-4","verbatim":"Source 4","marks":2,"permittedMarks":[0,1,2]}] },
+    { id: "4-sources-consumer-information", kind: "criterion", verbatim: "4 sources of consumer information listed", marks: 8, printedAnswer: "Word of mouth, TV/radio, magazines (Consumer Choice)/pamphlets/leaflets/newspapers, named websites e.g. www.ccpc.ie, internet/social media, sales people, agencies, packaging, etc.", permittedMarks: [0,1,2,3,4,5,6,7,8], parts: [{"id":"source-1","verbatim":"Source 1","marks":2,"permittedMarks":[0,1,2]},{"id":"source-2","verbatim":"Source 2","marks":2,"permittedMarks":[0,1,2]},{"id":"source-3","verbatim":"Source 3","marks":2,"permittedMarks":[0,1,2]},{"id":"source-4","verbatim":"Source 4","marks":2,"permittedMarks":[0,1,2]}] },
     ],
   } as SecCard,
   {
@@ -1223,7 +1223,7 @@ export const CARDS: SecCard[] = [
     questionText: "Identify one harmful effect of plastic waste.",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "1-identified-harmful-effect", kind: "criterion", verbatim: "1 identified harmful effect of plastic waste", marks: 2, contextNote: "Litter, chokes wildlife, forms microplastics in oceans harming marine life, produces toxins as it breaks down- damages soil- pollutes groundwater, etc.", permittedMarks: [0,2] },
+    { id: "1-identified-harmful-effect", kind: "criterion", verbatim: "1 identified harmful effect of plastic waste", marks: 2, printedAnswer: "Litter, chokes wildlife, forms microplastics in oceans harming marine life, produces toxins as it breaks down- damages soil- pollutes groundwater, etc.", permittedMarks: [0,2] },
     ],
   } as SecCard,
   {
@@ -1237,7 +1237,7 @@ export const CARDS: SecCard[] = [
     questionText: "Outline two different ways households can reduce plastic waste.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "2-outlined-ways-households", kind: "criterion", verbatim: "2 outlined ways households can reduce plastic waste", marks: 6, contextNote: "Buy products loose, choose products packaged in paper/glass/ cardboard, use reusable water/coffee cup/ water bottle, re-use plastic containers/boxes, recycle plastic bottles/ packaging, etc.\nuse non-plastic items versions of items e.g. toothbrushes/ straws, use cling film alternatives- fabric/silicone/ceramic lids, etc, choose product refills, etc.", permittedMarks: [0,2,3,4,5,6], parts: [{"id":"way-1","verbatim":"Way 1","marks":3,"permittedMarks":[0,2,3]},{"id":"way-2","verbatim":"Way 2","marks":3,"permittedMarks":[0,2,3]}] },
+    { id: "2-outlined-ways-households", kind: "criterion", verbatim: "2 outlined ways households can reduce plastic waste", marks: 6, printedAnswer: "Buy products loose, choose products packaged in paper/glass/ cardboard, use reusable water/coffee cup/ water bottle, re-use plastic containers/boxes, recycle plastic bottles/ packaging, etc.\nuse non-plastic items versions of items e.g. toothbrushes/ straws, use cling film alternatives- fabric/silicone/ceramic lids, etc, choose product refills, etc.", permittedMarks: [0,2,3,4,5,6], parts: [{"id":"way-1","verbatim":"Way 1","marks":3,"permittedMarks":[0,2,3]},{"id":"way-2","verbatim":"Way 2","marks":3,"permittedMarks":[0,2,3]}] },
     ],
   } as SecCard,
   {
@@ -1250,7 +1250,7 @@ export const CARDS: SecCard[] = [
     questionText: "We can make environmentally friendly choices when caring for textile items.\nThese care label instructions are found on a white towel.\nExplain how to adjust the care label instructions to make caring for the towel more environmentally friendly.\nRefer to two of the care label instructions.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "2-adjustments-different-instructions", kind: "criterion", verbatim: "2 adjustments of two different instructions on the label", marks: 8, contextNote: "reduce washing temperature from 40°C, to 15°C - 30°C, do not bleach-damages environment, do not tumble dry, air dry, line dry, avoid ironing/ reduce ironing temperature-from medium to low, etc.", permittedMarks: [0,2,4,6,8], parts: [{"id":"adjustment-1","verbatim":"Adjustment 1","marks":4,"permittedMarks":[0,2,4]},{"id":"adjustment-2","verbatim":"Adjustment 2","marks":4,"permittedMarks":[0,2,4]}] },
+    { id: "2-adjustments-different-instructions", kind: "criterion", verbatim: "2 adjustments of two different instructions on the label", marks: 8, printedAnswer: "reduce washing temperature from 40°C, to 15°C - 30°C, do not bleach-damages environment, do not tumble dry, air dry, line dry, avoid ironing/ reduce ironing temperature-from medium to low, etc.", permittedMarks: [0,2,4,6,8], parts: [{"id":"adjustment-1","verbatim":"Adjustment 1","marks":4,"permittedMarks":[0,2,4]},{"id":"adjustment-2","verbatim":"Adjustment 2","marks":4,"permittedMarks":[0,2,4]}] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -1286,7 +1286,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss three benefits of using local seasonal foods in meals.",
     tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
-    { id: "3-discussed-benefits", kind: "criterion", verbatim: "3 discussed benefits", marks: 15, contextNote: "Local seasonal foods may be fresher, seasonal foods have better flavour, seasonal foods may be more nutritious, may be cheaper, less environmental impact/lower carbon footprint -less transport emissions/ air miles, builds local economy/jobs, etc.", permittedMarks: [0,2,4,5,6,7,9,10,12,15], parts: [{"id":"benefit-1","verbatim":"Benefit 1","marks":5,"permittedMarks":[0,2,5]},{"id":"benefit-2","verbatim":"Benefit 2","marks":5,"permittedMarks":[0,2,5]},{"id":"benefit-3","verbatim":"Benefit 3","marks":5,"permittedMarks":[0,2,5]}] },
+    { id: "3-discussed-benefits", kind: "criterion", verbatim: "3 discussed benefits", marks: 15, printedAnswer: "Local seasonal foods may be fresher, seasonal foods have better flavour, seasonal foods may be more nutritious, may be cheaper, less environmental impact/lower carbon footprint -less transport emissions/ air miles, builds local economy/jobs, etc.", permittedMarks: [0,2,4,5,6,7,9,10,12,15], parts: [{"id":"benefit-1","verbatim":"Benefit 1","marks":5,"permittedMarks":[0,2,5]},{"id":"benefit-2","verbatim":"Benefit 2","marks":5,"permittedMarks":[0,2,5]},{"id":"benefit-3","verbatim":"Benefit 3","marks":5,"permittedMarks":[0,2,5]}] },
     ],
   } as SecCard,
   {
@@ -1300,7 +1300,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe the information this symbol found on food packaging gives to a consumer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "1-piece-information", kind: "criterion", verbatim: "1 piece of information", marks: 3, contextNote: "Food is produced under the Bord Bia origin Ireland quality assurance scheme,\nFood is good quality, food is safe, food is traceable, food is produced in Ireland, etc.", permittedMarks: [0,2,3] },
+    { id: "1-piece-information", kind: "criterion", verbatim: "1 piece of information", marks: 3, printedAnswer: "Food is produced under the Bord Bia origin Ireland quality assurance scheme,\nFood is good quality, food is safe, food is traceable, food is produced in Ireland, etc.", permittedMarks: [0,2,3] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -1336,7 +1336,7 @@ export const CARDS: SecCard[] = [
     questionText: "Analyse four different hygiene guidelines that should be followed to reduce the risk of food poisoning.",
     tariffModel: {"kind":"fixed"}, totalMarks: 16,
     rows: [
-    { id: "4-different-analysed-hygiene", kind: "criterion", verbatim: "4 different analysed hygiene guidelines", marks: 16, contextNote: "Personal Hygiene-wash hands regularly, cover cuts, tie back hair, wear gloves as appropriate,\nKitchen hygiene-keep kitchen floors/surfaces/ bins clean and disinfect as necessary, wash / disinfect kitchen cloths regularly,\nstore foods at the correct temperature-cold foods in fridge, hot foods above the danger zone temperature,\ncook foods thoroughly, check for traces of pink, use of temperature probe/ food thermometer,\nfollow rules re defrosting/ cooking frozen foods,\nprotect foods from insects/flies/pets, etc", permittedMarks: [0,2,4,6,8,10,12,14,16], parts: [{"id":"guideline-1","verbatim":"Guideline 1","marks":4,"permittedMarks":[0,2,4]},{"id":"guideline-2","verbatim":"Guideline 2","marks":4,"permittedMarks":[0,2,4]},{"id":"guideline-3","verbatim":"Guideline 3","marks":4,"permittedMarks":[0,2,4]},{"id":"guideline-4","verbatim":"Guideline 4","marks":4,"permittedMarks":[0,2,4]}] },
+    { id: "4-different-analysed-hygiene", kind: "criterion", verbatim: "4 different analysed hygiene guidelines", marks: 16, printedAnswer: "Personal Hygiene-wash hands regularly, cover cuts, tie back hair, wear gloves as appropriate,\nKitchen hygiene-keep kitchen floors/surfaces/ bins clean and disinfect as necessary, wash / disinfect kitchen cloths regularly,\nstore foods at the correct temperature-cold foods in fridge, hot foods above the danger zone temperature,\ncook foods thoroughly, check for traces of pink, use of temperature probe/ food thermometer,\nfollow rules re defrosting/ cooking frozen foods,\nprotect foods from insects/flies/pets, etc", permittedMarks: [0,2,4,6,8,10,12,14,16], parts: [{"id":"guideline-1","verbatim":"Guideline 1","marks":4,"permittedMarks":[0,2,4]},{"id":"guideline-2","verbatim":"Guideline 2","marks":4,"permittedMarks":[0,2,4]},{"id":"guideline-3","verbatim":"Guideline 3","marks":4,"permittedMarks":[0,2,4]},{"id":"guideline-4","verbatim":"Guideline 4","marks":4,"permittedMarks":[0,2,4]}] },
     ],
   } as SecCard,
   {
@@ -1350,8 +1350,8 @@ export const CARDS: SecCard[] = [
     questionText: "Name two groups of people who are most at risk from food poisoning.\nSuggest why these groups of people are more at risk.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "2-groups-people-most", kind: "criterion", verbatim: "2 groups of people most at risk of food poisoning", marks: 6, contextNote: "Pregnant women, elderly, infants/small children, those with weakened immune system, etc.", permittedMarks: [0,3,6], parts: [{"id":"group-1","verbatim":"Group 1","marks":3,"permittedMarks":[0,3]},{"id":"group-2","verbatim":"Group 2","marks":3,"permittedMarks":[0,3]}] },
-    { id: "1-suggested-reason", kind: "criterion", verbatim: "1 suggested reason", marks: 2, contextNote: "Less able to fight off food poisoning bacterial infection, likely to be made more unwell if they ingest food poisoning bacteria, food poisoning bacteria can impact on an unborn baby, etc.", permittedMarks: [0,2] },
+    { id: "2-groups-people-most", kind: "criterion", verbatim: "2 groups of people most at risk of food poisoning", marks: 6, printedAnswer: "Pregnant women, elderly, infants/small children, those with weakened immune system, etc.", permittedMarks: [0,3,6], parts: [{"id":"group-1","verbatim":"Group 1","marks":3,"permittedMarks":[0,3]},{"id":"group-2","verbatim":"Group 2","marks":3,"permittedMarks":[0,3]}] },
+    { id: "1-suggested-reason", kind: "criterion", verbatim: "1 suggested reason", marks: 2, printedAnswer: "Less able to fight off food poisoning bacterial infection, likely to be made more unwell if they ingest food poisoning bacteria, food poisoning bacteria can impact on an unborn baby, etc.", permittedMarks: [0,2] },
     ],
   } as SecCard,
   {
@@ -1365,7 +1365,7 @@ export const CARDS: SecCard[] = [
     questionText: "Devise five different strategies that a family could use to reduce energy costs in the home.",
     tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
-    { id: "5-different-strategies-reduce", kind: "criterion", verbatim: "5 different strategies to reduce energy costs", marks: 15, contextNote: "Switch off lights, appliances, electronics on standby when not in use, use eco settings/ energy saving programmes on washing machines/ dishwashers, wash clothes on cold, use air fryers/microwaves instead of oven, use toasters instead of the grill, replace lighting with eco versions/use led bulbs, etc.\nboil only the water you need in the kettle, service boilers/ heating systems regularly, use night saver electricity, turn down thermostat controls, turn off radiators in unused rooms/turn off heating when not at home/use apps to manage home heating, avoid tumble drying clothes, insulate to reduce heat loss/save money on heating costs, use night-saver electricity, generate own electricity/solar panels, home wind turbines, etc\nshop around/change energy provider to get best energy price rate, etc.", permittedMarks: [0,2,3,4,5,6,7,8,9,10,11,12,13,14,15], parts: [{"id":"strategy-1","verbatim":"Strategy 1","marks":3,"permittedMarks":[0,2,3]},{"id":"strategy-2","verbatim":"Strategy 2","marks":3,"permittedMarks":[0,2,3]},{"id":"strategy-3","verbatim":"Strategy 3","marks":3,"permittedMarks":[0,2,3]},{"id":"strategy-4","verbatim":"Strategy 4","marks":3,"permittedMarks":[0,2,3]},{"id":"strategy-5","verbatim":"Strategy 5","marks":3,"permittedMarks":[0,2,3]}] },
+    { id: "5-different-strategies-reduce", kind: "criterion", verbatim: "5 different strategies to reduce energy costs", marks: 15, printedAnswer: "Switch off lights, appliances, electronics on standby when not in use, use eco settings/ energy saving programmes on washing machines/ dishwashers, wash clothes on cold, use air fryers/microwaves instead of oven, use toasters instead of the grill, replace lighting with eco versions/use led bulbs, etc.\nboil only the water you need in the kettle, service boilers/ heating systems regularly, use night saver electricity, turn down thermostat controls, turn off radiators in unused rooms/turn off heating when not at home/use apps to manage home heating, avoid tumble drying clothes, insulate to reduce heat loss/save money on heating costs, use night-saver electricity, generate own electricity/solar panels, home wind turbines, etc\nshop around/change energy provider to get best energy price rate, etc.", permittedMarks: [0,2,3,4,5,6,7,8,9,10,11,12,13,14,15], parts: [{"id":"strategy-1","verbatim":"Strategy 1","marks":3,"permittedMarks":[0,2,3]},{"id":"strategy-2","verbatim":"Strategy 2","marks":3,"permittedMarks":[0,2,3]},{"id":"strategy-3","verbatim":"Strategy 3","marks":3,"permittedMarks":[0,2,3]},{"id":"strategy-4","verbatim":"Strategy 4","marks":3,"permittedMarks":[0,2,3]},{"id":"strategy-5","verbatim":"Strategy 5","marks":3,"permittedMarks":[0,2,3]}] },
     ],
   } as SecCard,
   {
@@ -1415,7 +1415,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain three guidelines that should be followed when using a sewing machine.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "3-explained-guidelines", kind: "criterion", verbatim: "3 explained guidelines", marks: 12, contextNote: "Follow manufacturer’s instructions\nensure machine is threaded correctly, use good quality thread, avoid pushing/ pulling fabric through the machine\nensure needle is inserted correctly, accept a safety point, etc.", permittedMarks: [0,2,4,6,8,10,12], parts: [{"id":"guideline-1","verbatim":"Guideline 1","marks":4,"permittedMarks":[0,2,4]},{"id":"guideline-2","verbatim":"Guideline 2","marks":4,"permittedMarks":[0,2,4]},{"id":"guideline-3","verbatim":"Guideline 3","marks":4,"permittedMarks":[0,2,4]}] },
+    { id: "3-explained-guidelines", kind: "criterion", verbatim: "3 explained guidelines", marks: 12, printedAnswer: "Follow manufacturer’s instructions\nensure machine is threaded correctly, use good quality thread, avoid pushing/ pulling fabric through the machine\nensure needle is inserted correctly, accept a safety point, etc.", permittedMarks: [0,2,4,6,8,10,12], parts: [{"id":"guideline-1","verbatim":"Guideline 1","marks":4,"permittedMarks":[0,2,4]},{"id":"guideline-2","verbatim":"Guideline 2","marks":4,"permittedMarks":[0,2,4]},{"id":"guideline-3","verbatim":"Guideline 3","marks":4,"permittedMarks":[0,2,4]}] },
     ],
   } as SecCard,
   {
@@ -1429,7 +1429,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe how family days out can strengthen family relationships.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "1-described-point", kind: "criterion", verbatim: "1 described point", marks: 6, contextNote: "Time together builds bonds, encourages communication, provides an opportunity to build memories, etc.", permittedMarks: [0,3,6] },
+    { id: "1-described-point", kind: "criterion", verbatim: "1 described point", marks: 6, printedAnswer: "Time together builds bonds, encourages communication, provides an opportunity to build memories, etc.", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -1495,7 +1495,7 @@ export const CARDS: SecCard[] = [
     questionText: "Outline three advantages of including frozen vegetables in the diet of older people.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "3-advantages", kind: "criterion", verbatim: "3 advantages", marks: 12, contextNote: "Little preparation required, freezing as a method of processing-retains nutrients in vegetables, fast to cook, easy to portion, easy to store, variety of vegetables available, good value/relatively cheap, nutritious, etc.", permittedMarks: [0,2,4,6,8,10,12], parts: [{"id":"advantage-1","verbatim":"Advantage 1","marks":4,"permittedMarks":[0,2,4]},{"id":"advantage-2","verbatim":"Advantage 2","marks":4,"permittedMarks":[0,2,4]},{"id":"advantage-3","verbatim":"Advantage 3","marks":4,"permittedMarks":[0,2,4]}] },
+    { id: "3-advantages", kind: "criterion", verbatim: "3 advantages", marks: 12, printedAnswer: "Little preparation required, freezing as a method of processing-retains nutrients in vegetables, fast to cook, easy to portion, easy to store, variety of vegetables available, good value/relatively cheap, nutritious, etc.", permittedMarks: [0,2,4,6,8,10,12], parts: [{"id":"advantage-1","verbatim":"Advantage 1","marks":4,"permittedMarks":[0,2,4]},{"id":"advantage-2","verbatim":"Advantage 2","marks":4,"permittedMarks":[0,2,4]},{"id":"advantage-3","verbatim":"Advantage 3","marks":4,"permittedMarks":[0,2,4]}] },
     ],
   } as SecCard,
   {
@@ -1523,7 +1523,7 @@ export const CARDS: SecCard[] = [
     questionText: "Suggest three different ways an older person could increase their daily physical activity.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "3-ways-increase-daily", kind: "criterion", verbatim: "3 ways to increase daily physical activity", marks: 9, contextNote: "Walk to the shops, gardening, housework, meet friends for a walk, join a fitness class/ active group, spend time in light active play when childminding, park in car parks- furthest away from shop entrance, if travelling on a bus, get off a stop early, etc.", permittedMarks: [0,2,3,4,5,6,7,8,9], parts: [{"id":"way-1","verbatim":"Way 1","marks":3,"permittedMarks":[0,2,3]},{"id":"way-2","verbatim":"Way 2","marks":3,"permittedMarks":[0,2,3]},{"id":"way-3","verbatim":"Way 3","marks":3,"permittedMarks":[0,2,3]}] },
+    { id: "3-ways-increase-daily", kind: "criterion", verbatim: "3 ways to increase daily physical activity", marks: 9, printedAnswer: "Walk to the shops, gardening, housework, meet friends for a walk, join a fitness class/ active group, spend time in light active play when childminding, park in car parks- furthest away from shop entrance, if travelling on a bus, get off a stop early, etc.", permittedMarks: [0,2,3,4,5,6,7,8,9], parts: [{"id":"way-1","verbatim":"Way 1","marks":3,"permittedMarks":[0,2,3]},{"id":"way-2","verbatim":"Way 2","marks":3,"permittedMarks":[0,2,3]},{"id":"way-3","verbatim":"Way 3","marks":3,"permittedMarks":[0,2,3]}] },
     ],
   } as SecCard,
   {
@@ -1537,7 +1537,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss two aspects of a grandparent’s role in the family.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "2-discussed-aspects-grandparents", kind: "criterion", verbatim: "2 discussed aspects of a grandparent’s role", marks: 10, contextNote: "Childminding, providing love and support, wisdom offering advice, financial contribution, passing on skills, can be primary carers, etc.", permittedMarks: [0,2,4,5,7,10], parts: [{"id":"aspect-1","verbatim":"Aspect 1","marks":5,"permittedMarks":[0,2,5]},{"id":"aspect-2","verbatim":"Aspect 2","marks":5,"permittedMarks":[0,2,5]}] },
+    { id: "2-discussed-aspects-grandparents", kind: "criterion", verbatim: "2 discussed aspects of a grandparent’s role", marks: 10, printedAnswer: "Childminding, providing love and support, wisdom offering advice, financial contribution, passing on skills, can be primary carers, etc.", permittedMarks: [0,2,4,5,7,10], parts: [{"id":"aspect-1","verbatim":"Aspect 1","marks":5,"permittedMarks":[0,2,5]},{"id":"aspect-2","verbatim":"Aspect 2","marks":5,"permittedMarks":[0,2,5]}] },
     ],
   } as SecCard,
   {
@@ -1551,7 +1551,7 @@ export const CARDS: SecCard[] = [
     questionText: "Creative Ireland hold annual craft project events.\nExplain three benefits of taking part in textile craft work.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "3-benefits-taking-part", kind: "criterion", verbatim: "3 benefits of taking part in textile craft work", marks: 12, contextNote: "Relaxing/absorbing/reduces stress/good for mental health, group /community craft classes /projects- develop communication skills/ can offer opportunity to meet others, feeling of accomplishment, builds craft skills/motor skills, allows for creativity/self-expression, textile craft items can be used as home décor pieces, can help to use waste textiles, saves money, keeps traditional crafts alive, etc.", permittedMarks: [0,2,4,6,8,10,12], parts: [{"id":"benefit-1","verbatim":"Benefit 1","marks":4,"permittedMarks":[0,2,4]},{"id":"benefit-2","verbatim":"Benefit 2","marks":4,"permittedMarks":[0,2,4]},{"id":"benefit-3","verbatim":"Benefit 3","marks":4,"permittedMarks":[0,2,4]}] },
+    { id: "3-benefits-taking-part", kind: "criterion", verbatim: "3 benefits of taking part in textile craft work", marks: 12, printedAnswer: "Relaxing/absorbing/reduces stress/good for mental health, group /community craft classes /projects- develop communication skills/ can offer opportunity to meet others, feeling of accomplishment, builds craft skills/motor skills, allows for creativity/self-expression, textile craft items can be used as home décor pieces, can help to use waste textiles, saves money, keeps traditional crafts alive, etc.", permittedMarks: [0,2,4,6,8,10,12], parts: [{"id":"benefit-1","verbatim":"Benefit 1","marks":4,"permittedMarks":[0,2,4]},{"id":"benefit-2","verbatim":"Benefit 2","marks":4,"permittedMarks":[0,2,4]},{"id":"benefit-3","verbatim":"Benefit 3","marks":4,"permittedMarks":[0,2,4]}] },
     ],
   } as SecCard,
   {
@@ -1565,7 +1565,7 @@ export const CARDS: SecCard[] = [
     questionText: "You would like to purchase new running shoes for the fun run.\nOutline three shopping guidelines to follow to ensure you are making an informed and responsible choice.",
     tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
-    { id: "3-shopping-guidelines-follow", kind: "criterion", verbatim: "3 shopping guidelines to follow when purchasing the runners", marks: 15, contextNote: "Consider your budget, shop around, evaluate your needs/wants, consider suitability for purpose, consider brand/ quality, try on to evaluate the comfort level, read customer feedback/reviews, ask for/listen to recommendations from others, consider the balance between quality/cost and value for money, consider environment/ ethical factors related to the materials, production, etc\ndetermine/read the returns/ refund policy, keep the receipt, etc.", permittedMarks: [0,2,4,5,6,7,9,10,12,15], parts: [{"id":"guideline-1","verbatim":"Guideline 1","marks":5,"permittedMarks":[0,2,5]},{"id":"guideline-2","verbatim":"Guideline 2","marks":5,"permittedMarks":[0,2,5]},{"id":"guideline-3","verbatim":"Guideline 3","marks":5,"permittedMarks":[0,2,5]}] },
+    { id: "3-shopping-guidelines-follow", kind: "criterion", verbatim: "3 shopping guidelines to follow when purchasing the runners", marks: 15, printedAnswer: "Consider your budget, shop around, evaluate your needs/wants, consider suitability for purpose, consider brand/ quality, try on to evaluate the comfort level, read customer feedback/reviews, ask for/listen to recommendations from others, consider the balance between quality/cost and value for money, consider environment/ ethical factors related to the materials, production, etc\ndetermine/read the returns/ refund policy, keep the receipt, etc.", permittedMarks: [0,2,4,5,6,7,9,10,12,15], parts: [{"id":"guideline-1","verbatim":"Guideline 1","marks":5,"permittedMarks":[0,2,5]},{"id":"guideline-2","verbatim":"Guideline 2","marks":5,"permittedMarks":[0,2,5]},{"id":"guideline-3","verbatim":"Guideline 3","marks":5,"permittedMarks":[0,2,5]}] },
     ],
   } as SecCard,
   {
@@ -1579,7 +1579,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe the role of the Competition and Consumer Protection Commission.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "2-described-points-re", kind: "criterion", verbatim: "2 described points re. role", marks: 6, contextNote: "Enforces consumer law, enforces product safety legislation, provides consumer information/consumer helpline/website/ public awareness campaigns\nenforces competition law, assesses effects of company mergers, etc.", permittedMarks: [0,2,3,4,5,6], parts: [{"id":"point-1","verbatim":"Point 1","marks":3,"permittedMarks":[0,2,3]},{"id":"point-2","verbatim":"Point 2","marks":3,"permittedMarks":[0,2,3]}] },
+    { id: "2-described-points-re", kind: "criterion", verbatim: "2 described points re. role", marks: 6, printedAnswer: "Enforces consumer law, enforces product safety legislation, provides consumer information/consumer helpline/website/ public awareness campaigns\nenforces competition law, assesses effects of company mergers, etc.", permittedMarks: [0,2,3,4,5,6], parts: [{"id":"point-1","verbatim":"Point 1","marks":3,"permittedMarks":[0,2,3]},{"id":"point-2","verbatim":"Point 2","marks":3,"permittedMarks":[0,2,3]}] },
     ],
   } as SecCard,
   {
@@ -1608,7 +1608,7 @@ export const CARDS: SecCard[] = [
     questionText: "Outline why some people may be at risk of developing diabetes.\nGive two points.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "2-reasons-some-people", kind: "criterion", verbatim: "2 reasons why some people may be at risk of developing diabetes", marks: 8, contextNote: "Being obese/overweight adds to the risk of diabetes, inability to use the insulin produced correctly, pregnancy related/-gestational diabetes, location of excess body fat, dietary considerations, inability to make insulin/insufficient insulin, genetic reasons, etc.", permittedMarks: [0,2,4,6,8], parts: [{"id":"reason-1","verbatim":"Reason 1","marks":4,"permittedMarks":[0,2,4]},{"id":"reason-2","verbatim":"Reason 2","marks":4,"permittedMarks":[0,2,4]}] },
+    { id: "2-reasons-some-people", kind: "criterion", verbatim: "2 reasons why some people may be at risk of developing diabetes", marks: 8, printedAnswer: "Being obese/overweight adds to the risk of diabetes, inability to use the insulin produced correctly, pregnancy related/-gestational diabetes, location of excess body fat, dietary considerations, inability to make insulin/insufficient insulin, genetic reasons, etc.", permittedMarks: [0,2,4,6,8], parts: [{"id":"reason-1","verbatim":"Reason 1","marks":4,"permittedMarks":[0,2,4]},{"id":"reason-2","verbatim":"Reason 2","marks":4,"permittedMarks":[0,2,4]}] },
     ],
   } as SecCard,
   {
@@ -1622,7 +1622,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe two guidelines to follow when planning meals for a person with diabetes.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "2-described-guidelines", kind: "criterion", verbatim: "2 described guidelines", marks: 8, contextNote: "Eat a healthy balanced diet, eat regular meals and do not skip meals, manage /avoid sugary food intake, choose high fibre carbohydrate foods, choose low GI carbohydrate foods, avoid high fat foods, choose low fat cooking methods, avoid high salt foods, etc,", permittedMarks: [0,2,4,6,8], parts: [{"id":"guideline-1","verbatim":"Guideline 1","marks":4,"permittedMarks":[0,2,4]},{"id":"guideline-2","verbatim":"Guideline 2","marks":4,"permittedMarks":[0,2,4]}] },
+    { id: "2-described-guidelines", kind: "criterion", verbatim: "2 described guidelines", marks: 8, printedAnswer: "Eat a healthy balanced diet, eat regular meals and do not skip meals, manage /avoid sugary food intake, choose high fibre carbohydrate foods, choose low GI carbohydrate foods, avoid high fat foods, choose low fat cooking methods, avoid high salt foods, etc,", permittedMarks: [0,2,4,6,8], parts: [{"id":"guideline-1","verbatim":"Guideline 1","marks":4,"permittedMarks":[0,2,4]},{"id":"guideline-2","verbatim":"Guideline 2","marks":4,"permittedMarks":[0,2,4]}] },
     ],
   } as SecCard,
   {
@@ -1636,7 +1636,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain how a person would use the information found on food labels to help them when selecting food products.\nGive four different points.",
     tariffModel: {"kind":"fixed"}, totalMarks: 16,
     rows: [
-    { id: "4-explained-points", kind: "criterion", verbatim: "4 explained points", marks: 16, contextNote: "Nutritional content- meeting a person’s nutritional needs, Ingredients, allergy warnings, food intolerances, calorie content, portion size/ number of servings in packet,\ninfo. re reference intake (RI)\ninfo. re. recommended portion size/number as applicable to the general population,\ninformation presented in traffic light format, use-by /best before date, fair trade symbol, country of origin, organic, packaging recycling symbols, etc.", permittedMarks: [0,2,4,6,8,10,12,14,16], parts: [{"id":"point-1","verbatim":"Point 1","marks":4,"permittedMarks":[0,2,4]},{"id":"point-2","verbatim":"Point 2","marks":4,"permittedMarks":[0,2,4]},{"id":"point-3","verbatim":"Point 3","marks":4,"permittedMarks":[0,2,4]},{"id":"point-4","verbatim":"Point 4","marks":4,"permittedMarks":[0,2,4]}] },
+    { id: "4-explained-points", kind: "criterion", verbatim: "4 explained points", marks: 16, printedAnswer: "Nutritional content- meeting a person’s nutritional needs, Ingredients, allergy warnings, food intolerances, calorie content, portion size/ number of servings in packet,\ninfo. re reference intake (RI)\ninfo. re. recommended portion size/number as applicable to the general population,\ninformation presented in traffic light format, use-by /best before date, fair trade symbol, country of origin, organic, packaging recycling symbols, etc.", permittedMarks: [0,2,4,6,8,10,12,14,16], parts: [{"id":"point-1","verbatim":"Point 1","marks":4,"permittedMarks":[0,2,4]},{"id":"point-2","verbatim":"Point 2","marks":4,"permittedMarks":[0,2,4]},{"id":"point-3","verbatim":"Point 3","marks":4,"permittedMarks":[0,2,4]},{"id":"point-4","verbatim":"Point 4","marks":4,"permittedMarks":[0,2,4]}] },
     ],
   } as SecCard,
   {
@@ -1667,8 +1667,8 @@ export const CARDS: SecCard[] = [
     questionText: "Describe one advantage and one disadvantage of buying goods on credit.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "1-described-advantage-buying", kind: "criterion", verbatim: "1 described advantage of buying goods on credit", marks: 4, contextNote: "use of goods immediately, allows credit profile (credit rating) to be created, etc.", permittedMarks: [0,2,4] },
-    { id: "1-identified-disadvantage-buying", kind: "criterion", verbatim: "1 identified disadvantage of buying goods on credit", marks: 4, contextNote: "higher cost- added interest, encourages impulse buying, may lead to debt problems, etc.", permittedMarks: [0,2,4] },
+    { id: "1-described-advantage-buying", kind: "criterion", verbatim: "1 described advantage of buying goods on credit", marks: 4, printedAnswer: "use of goods immediately, allows credit profile (credit rating) to be created, etc.", permittedMarks: [0,2,4] },
+    { id: "1-identified-disadvantage-buying", kind: "criterion", verbatim: "1 identified disadvantage of buying goods on credit", marks: 4, printedAnswer: "higher cost- added interest, encourages impulse buying, may lead to debt problems, etc.", permittedMarks: [0,2,4] },
     ],
   } as SecCard,
   {
@@ -1719,8 +1719,8 @@ export const CARDS: SecCard[] = [
     questionText: "‘Children say using the internet is better than playing with friends.’ (The Irish Times, June 2021)\nDiscuss how the overuse of the internet could affect the social and physical development of children.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "1-discussed-effect-social", kind: "criterion", verbatim: "1 discussed effect on social development", marks: 4, contextNote: "Less developed social skills, fewer non-virtual friends, etc.", permittedMarks: [0,2,4] },
-    { id: "1-discussed-effect-physical", kind: "criterion", verbatim: "1 discussed effect on physical development", marks: 4, contextNote: "Less developed motor skills, reduced physical fitness, etc.", permittedMarks: [0,2,4] },
+    { id: "1-discussed-effect-social", kind: "criterion", verbatim: "1 discussed effect on social development", marks: 4, printedAnswer: "Less developed social skills, fewer non-virtual friends, etc.", permittedMarks: [0,2,4] },
+    { id: "1-discussed-effect-physical", kind: "criterion", verbatim: "1 discussed effect on physical development", marks: 4, printedAnswer: "Less developed motor skills, reduced physical fitness, etc.", permittedMarks: [0,2,4] },
     ],
   } as SecCard,
   {
@@ -1733,7 +1733,7 @@ export const CARDS: SecCard[] = [
     questionText: "Recommend two guidelines that should be followed when planning meals for toddlers.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "2-guidelines", kind: "criterion", verbatim: "2 guidelines", marks: 8, contextNote: "Choose nutritious foods, finger foods, appropriate portion /amount size, Choose colourful attractive foods, special diets, food pyramid, etc.", permittedMarks: [0,2,4,6,8], parts: [{"id":"guideline-1","verbatim":"Guideline 1","marks":4,"permittedMarks":[0,2,4]},{"id":"guideline-2","verbatim":"Guideline 2","marks":4,"permittedMarks":[0,2,4]}] },
+    { id: "2-guidelines", kind: "criterion", verbatim: "2 guidelines", marks: 8, printedAnswer: "Choose nutritious foods, finger foods, appropriate portion /amount size, Choose colourful attractive foods, special diets, food pyramid, etc.", permittedMarks: [0,2,4,6,8], parts: [{"id":"guideline-1","verbatim":"Guideline 1","marks":4,"permittedMarks":[0,2,4]},{"id":"guideline-2","verbatim":"Guideline 2","marks":4,"permittedMarks":[0,2,4]}] },
     ],
   } as SecCard,
   {
@@ -1784,8 +1784,8 @@ export const CARDS: SecCard[] = [
     questionText: "Explain how using butter in a baked product affects the nutrition and texture of the product.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "1-explained-effect-nutrition", kind: "criterion", verbatim: "1 explained effect on nutrition", marks: 4, contextNote: "The fat content affects the calorie content of the product, increases risk of overweight, increases cholesterol levels, etc.\nthe fat content affects the fat-soluble vitamins (A, D, E, K) in the product, increases nutritive value,\nbutter contains salt so the products sodium/salt content increases, effect on blood pressure, etc.", permittedMarks: [0,2,4] },
-    { id: "1-explained-effect-texture", kind: "criterion", verbatim: "1 explained effect on texture of a baked product", marks: 4, contextNote: "adds moistness to cakes, adds flakiness to pastry, adds softness to cakes, may create greasy texture, etc", permittedMarks: [0,2,4] },
+    { id: "1-explained-effect-nutrition", kind: "criterion", verbatim: "1 explained effect on nutrition", marks: 4, printedAnswer: "The fat content affects the calorie content of the product, increases risk of overweight, increases cholesterol levels, etc.\nthe fat content affects the fat-soluble vitamins (A, D, E, K) in the product, increases nutritive value,\nbutter contains salt so the products sodium/salt content increases, effect on blood pressure, etc.", permittedMarks: [0,2,4] },
+    { id: "1-explained-effect-texture", kind: "criterion", verbatim: "1 explained effect on texture of a baked product", marks: 4, printedAnswer: "adds moistness to cakes, adds flakiness to pastry, adds softness to cakes, may create greasy texture, etc", permittedMarks: [0,2,4] },
     ],
   } as SecCard,
   {
@@ -1799,7 +1799,7 @@ export const CARDS: SecCard[] = [
     questionText: "State two food sources of High Biological Value HBV (animal) protein.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "2-correct-sources", kind: "criterion", verbatim: "2 correct sources", marks: 4, contextNote: "Meat, milk, cheese, soya beans, soya-based products, etc.", permittedMarks: [0,2,4], parts: [{"id":"source-1","verbatim":"Source 1","marks":2,"permittedMarks":[0,2]},{"id":"source-2","verbatim":"Source 2","marks":2,"permittedMarks":[0,2]}] },
+    { id: "2-correct-sources", kind: "criterion", verbatim: "2 correct sources", marks: 4, printedAnswer: "Meat, milk, cheese, soya beans, soya-based products, etc.", permittedMarks: [0,2,4], parts: [{"id":"source-1","verbatim":"Source 1","marks":2,"permittedMarks":[0,2]},{"id":"source-2","verbatim":"Source 2","marks":2,"permittedMarks":[0,2]}] },
     ],
   } as SecCard,
   {
@@ -1813,7 +1813,7 @@ export const CARDS: SecCard[] = [
     questionText: "Outline two functions of protein in the body.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "2-correct-functions-outlined", kind: "criterion", verbatim: "2 correct functions outlined", marks: 4, contextNote: "Growth, repair, heat/energy, makes hormones, makes enzymes, makes antibodies, etc.", permittedMarks: [0,1,2,3,4], parts: [{"id":"function-1","verbatim":"Function 1","marks":2,"permittedMarks":[0,1,2]},{"id":"function-2","verbatim":"Function 2","marks":2,"permittedMarks":[0,1,2]}] },
+    { id: "2-correct-functions-outlined", kind: "criterion", verbatim: "2 correct functions outlined", marks: 4, printedAnswer: "Growth, repair, heat/energy, makes hormones, makes enzymes, makes antibodies, etc.", permittedMarks: [0,1,2,3,4], parts: [{"id":"function-1","verbatim":"Function 1","marks":2,"permittedMarks":[0,1,2]},{"id":"function-2","verbatim":"Function 2","marks":2,"permittedMarks":[0,1,2]}] },
     ],
   } as SecCard,
   {
@@ -1841,7 +1841,7 @@ export const CARDS: SecCard[] = [
     questionText: "List three food sources of iron.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "3-correct-sources", kind: "criterion", verbatim: "3 correct sources", marks: 3, contextNote: "Red meat, eggs, whole cereals, green vegetables, iron fortified breakfast cereals, etc.", permittedMarks: [0,1,2,3], parts: [{"id":"source-1","verbatim":"Source 1","marks":1,"permittedMarks":[0,1]},{"id":"source-2","verbatim":"Source 2","marks":1,"permittedMarks":[0,1]},{"id":"source-3","verbatim":"Source 3","marks":1,"permittedMarks":[0,1]}] },
+    { id: "3-correct-sources", kind: "criterion", verbatim: "3 correct sources", marks: 3, printedAnswer: "Red meat, eggs, whole cereals, green vegetables, iron fortified breakfast cereals, etc.", permittedMarks: [0,1,2,3], parts: [{"id":"source-1","verbatim":"Source 1","marks":1,"permittedMarks":[0,1]},{"id":"source-2","verbatim":"Source 2","marks":1,"permittedMarks":[0,1]},{"id":"source-3","verbatim":"Source 3","marks":1,"permittedMarks":[0,1]}] },
     ],
   } as SecCard,
   {
@@ -1892,8 +1892,8 @@ export const CARDS: SecCard[] = [
     questionText: "Describe one responsibility of each of the following family members.\nResponsibility of a parent\nResponsibility of a teenager",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "responsibility-parent", kind: "criterion", verbatim: "Responsibility of a parent", marks: 4, contextNote: "to ensure that the physical needs of children are met/children have adequate clothing/healthy diets etc.\nto pay bills/rent/mortgage/provide financially/meet the economic needs of children,\nto pass on norms/values /language/traditions/meet the socialisation needs of children,\nto love/support/encourage/meet the emotional need of children,\nto provide a stimulating environment/encourage learning/primary educators/provide books/place to study/meet the intellectual needs of children,\nset a good example in the community /volunteer in sports clubs/tidy towns/community groups, be environmentally responsible/recycle/use energy efficiently, etc.", permittedMarks: [0,2,4] },
-    { id: "responsibility-teenager", kind: "criterion", verbatim: "Responsibility of a teenager", marks: 4, contextNote: "help out at home/do chores, work well in school/do homework responsibly, interact with and look after siblings, maintain/take care of own possessions, be kind to grandparents, be responsible with money/own earnings, follow the rules/avoid risk taking behaviour, be environmentally responsible/recycle/use energy efficiently, etc. show respect to parents/teachers/those in authority, etc.", permittedMarks: [0,2,4] },
+    { id: "responsibility-parent", kind: "criterion", verbatim: "Responsibility of a parent", marks: 4, printedAnswer: "to ensure that the physical needs of children are met/children have adequate clothing/healthy diets etc.\nto pay bills/rent/mortgage/provide financially/meet the economic needs of children,\nto pass on norms/values /language/traditions/meet the socialisation needs of children,\nto love/support/encourage/meet the emotional need of children,\nto provide a stimulating environment/encourage learning/primary educators/provide books/place to study/meet the intellectual needs of children,\nset a good example in the community /volunteer in sports clubs/tidy towns/community groups, be environmentally responsible/recycle/use energy efficiently, etc.", permittedMarks: [0,2,4] },
+    { id: "responsibility-teenager", kind: "criterion", verbatim: "Responsibility of a teenager", marks: 4, printedAnswer: "help out at home/do chores, work well in school/do homework responsibly, interact with and look after siblings, maintain/take care of own possessions, be kind to grandparents, be responsible with money/own earnings, follow the rules/avoid risk taking behaviour, be environmentally responsible/recycle/use energy efficiently, etc. show respect to parents/teachers/those in authority, etc.", permittedMarks: [0,2,4] },
     ],
   } as SecCard,
   {
@@ -1907,7 +1907,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe four room‐planning guidelines the Miller family should consider when planning the kitchen.",
     tariffModel: {"kind":"fixed"}, totalMarks: 20,
     rows: [
-    { id: "room-planning-guidelines-miller", kind: "criterion", verbatim: "four room-planning guidelines the Miller family should consider when planning the kitchen", marks: 20, contextNote: "Expect one point on work triangle/work sequence\nconsider work triangle/work sequence, cost/money available, size and shape of the room, safety and hygiene, adequate functional storage space, aspect/levels of daylight etc, heating- existing system -energy efficiency, lighting- sufficient task/feature/general lighting, ventilation/cooker hood/extractor, position of doors -traffic flow, function of room/dining/workspace/play space/homework space, existing furniture, existing features/sockets/plumbing/fixtures/fittings/door position/window position, personal/family likes and dislikes décor, colour, pattern, texture, etc.", permittedMarks: [0,3,5,6,8,9,10,11,12,13,14,15,16,18,20], parts: [{"id":"guideline-1","verbatim":"Guideline 1","marks":5,"permittedMarks":[0,3,5]},{"id":"guideline-2","verbatim":"Guideline 2","marks":5,"permittedMarks":[0,3,5]},{"id":"guideline-3","verbatim":"Guideline 3","marks":5,"permittedMarks":[0,3,5]},{"id":"guideline-4","verbatim":"Guideline 4","marks":5,"permittedMarks":[0,3,5]}] },
+    { id: "room-planning-guidelines-miller", kind: "criterion", verbatim: "four room-planning guidelines the Miller family should consider when planning the kitchen", marks: 20, printedAnswer: "Expect one point on work triangle/work sequence\nconsider work triangle/work sequence, cost/money available, size and shape of the room, safety and hygiene, adequate functional storage space, aspect/levels of daylight etc, heating- existing system -energy efficiency, lighting- sufficient task/feature/general lighting, ventilation/cooker hood/extractor, position of doors -traffic flow, function of room/dining/workspace/play space/homework space, existing furniture, existing features/sockets/plumbing/fixtures/fittings/door position/window position, personal/family likes and dislikes décor, colour, pattern, texture, etc.", permittedMarks: [0,3,5,6,8,9,10,11,12,13,14,15,16,18,20], parts: [{"id":"guideline-1","verbatim":"Guideline 1","marks":5,"permittedMarks":[0,3,5]},{"id":"guideline-2","verbatim":"Guideline 2","marks":5,"permittedMarks":[0,3,5]},{"id":"guideline-3","verbatim":"Guideline 3","marks":5,"permittedMarks":[0,3,5]},{"id":"guideline-4","verbatim":"Guideline 4","marks":5,"permittedMarks":[0,3,5]}] },
     ],
   } as SecCard,
   {
@@ -1921,7 +1921,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss two rights consumers have when shopping for electrical appliances for the home.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "rights-consumers-have-when", kind: "criterion", verbatim: "two rights consumers have when shopping for electrical appliances for the home", marks: 10, contextNote: "right to choose- having a wide variety of goods from which to choose means the consumer can shop around for better quality items at the lowest prices.\nright to quality and value for money- items must be of merchantable quality.\nright to accurate information-information given about goods or services must be true.\nright to safety- goods or services must not be harmful or unsafe.\nright to redress- the right to complain if goods or services are unsatisfactory and receive a repair/refund/replacement/credit note/gift voucher,\naccept rights related to online shopping- right to cancel within 14 days, etc.", permittedMarks: [0,3,5,6,8,10], parts: [{"id":"right-1","verbatim":"Right 1","marks":5,"permittedMarks":[0,3,5]},{"id":"right-2","verbatim":"Right 2","marks":5,"permittedMarks":[0,3,5]}] },
+    { id: "rights-consumers-have-when", kind: "criterion", verbatim: "two rights consumers have when shopping for electrical appliances for the home", marks: 10, printedAnswer: "right to choose- having a wide variety of goods from which to choose means the consumer can shop around for better quality items at the lowest prices.\nright to quality and value for money- items must be of merchantable quality.\nright to accurate information-information given about goods or services must be true.\nright to safety- goods or services must not be harmful or unsafe.\nright to redress- the right to complain if goods or services are unsatisfactory and receive a repair/refund/replacement/credit note/gift voucher,\naccept rights related to online shopping- right to cancel within 14 days, etc.", permittedMarks: [0,3,5,6,8,10], parts: [{"id":"right-1","verbatim":"Right 1","marks":5,"permittedMarks":[0,3,5]},{"id":"right-2","verbatim":"Right 2","marks":5,"permittedMarks":[0,3,5]}] },
     ],
   } as SecCard,
   {
@@ -1936,7 +1936,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
     { id: "1-identified-fridge-b", kind: "criterion", verbatim: "1 identified fridge A or B", marks: 2, permittedMarks: [0,2] },
-    { id: "reasons-choice", kind: "criterion", verbatim: "two reasons for your choice", marks: 8, contextNote: "Reasons must relate to the label information\nreference to running costs, lower energy usage is better for the environment, can be longer lasting if more efficient, size depending on family size/requirements, noise levels, etc.", permittedMarks: [0,2,4,6,8], parts: [{"id":"reason-1","verbatim":"Reason 1","marks":4,"permittedMarks":[0,2,4]},{"id":"reason-2","verbatim":"Reason 2","marks":4,"permittedMarks":[0,2,4]}] },
+    { id: "reasons-choice", kind: "criterion", verbatim: "two reasons for your choice", marks: 8, contextNote: "Reasons must relate to the label information", printedAnswer: "reference to running costs, lower energy usage is better for the environment, can be longer lasting if more efficient, size depending on family size/requirements, noise levels, etc.", permittedMarks: [0,2,4,6,8], parts: [{"id":"reason-1","verbatim":"Reason 1","marks":4,"permittedMarks":[0,2,4]},{"id":"reason-2","verbatim":"Reason 2","marks":4,"permittedMarks":[0,2,4]}] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -1972,7 +1972,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe three energy saving guidelines to follow when using the refrigerator.",
     tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
-    { id: "energy-saving-guidelines-follow", kind: "criterion", verbatim: "three energy saving guidelines to follow when using the refrigerator", marks: 15, contextNote: "do not open door unnecessarily/do not leave door open unnecessarily, do not position near heat source/cooker/oven/radiator, turn off when on holidays/use holiday mode, do not place warm items in the fridge, avoid overfilling/underfilling the fridge- ¾ s full is the optimum, check the door seals and replace as necessary, leave space around and behind the fridge to allow air to circulate, etc.", permittedMarks: [0,3,5,6,8,9,10,11,13,15], parts: [{"id":"guideline-1","verbatim":"Guideline 1","marks":5,"permittedMarks":[0,3,5]},{"id":"guideline-2","verbatim":"Guideline 2","marks":5,"permittedMarks":[0,3,5]},{"id":"guideline-3","verbatim":"Guideline 3","marks":5,"permittedMarks":[0,3,5]}] },
+    { id: "energy-saving-guidelines-follow", kind: "criterion", verbatim: "three energy saving guidelines to follow when using the refrigerator", marks: 15, printedAnswer: "do not open door unnecessarily/do not leave door open unnecessarily, do not position near heat source/cooker/oven/radiator, turn off when on holidays/use holiday mode, do not place warm items in the fridge, avoid overfilling/underfilling the fridge- ¾ s full is the optimum, check the door seals and replace as necessary, leave space around and behind the fridge to allow air to circulate, etc.", permittedMarks: [0,3,5,6,8,9,10,11,13,15], parts: [{"id":"guideline-1","verbatim":"Guideline 1","marks":5,"permittedMarks":[0,3,5]},{"id":"guideline-2","verbatim":"Guideline 2","marks":5,"permittedMarks":[0,3,5]},{"id":"guideline-3","verbatim":"Guideline 3","marks":5,"permittedMarks":[0,3,5]}] },
     ],
   } as SecCard,
   {
@@ -1987,8 +1987,8 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
     { id: "1-payment-method", kind: "anyN", verbatim: "1 name of payment method", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"options":["cash","debit card","credit card","cheque","hire purchase","credit plan/ agreement","paypal, klarna, revolut","banking app"]} },
-    { id: "1-identified-advantage", kind: "criterion", verbatim: "1 identified advantage", marks: 4, contextNote: "cash: quick and easy, etc.\ndebit card: quick, can get cash back, in the event of faulty goods/ non-delivery customers can apply to their bank for chargeback, etc.\ncredit card: can be safer, useful for online shopping, in the event of faulty goods/ non-delivery customers can apply to their bank for chargeback, etc.\ncheque: safe/ if cheque book is kept safe, useful for post, etc.", permittedMarks: [0,4] },
-    { id: "1-identified-disadvantage", kind: "criterion", verbatim: "1 identified disadvantage", marks: 4, contextNote: "cash: can be stolen, might not have enough, etc.\ndebit card: need current account, may be open to fraud, etc.\ncredit card: high interest, easy to overspend, may be open to fraud, etc.\ncheque: must have money in account, etc.", permittedMarks: [0,4] },
+    { id: "1-identified-advantage", kind: "criterion", verbatim: "1 identified advantage", marks: 4, printedAnswer: "cash: quick and easy, etc.\ndebit card: quick, can get cash back, in the event of faulty goods/ non-delivery customers can apply to their bank for chargeback, etc.\ncredit card: can be safer, useful for online shopping, in the event of faulty goods/ non-delivery customers can apply to their bank for chargeback, etc.\ncheque: safe/ if cheque book is kept safe, useful for post, etc.", permittedMarks: [0,4] },
+    { id: "1-identified-disadvantage", kind: "criterion", verbatim: "1 identified disadvantage", marks: 4, printedAnswer: "cash: can be stolen, might not have enough, etc.\ndebit card: need current account, may be open to fraud, etc.\ncredit card: high interest, easy to overspend, may be open to fraud, etc.\ncheque: must have money in account, etc.", permittedMarks: [0,4] },
     ],
   } as SecCard,
   {
@@ -2016,7 +2016,7 @@ export const CARDS: SecCard[] = [
     questionText: "Assess two benefits of effective communication between family members.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "benefits-effective-communication-between", kind: "criterion", verbatim: "two benefits of effective communication between family members", marks: 10, contextNote: "builds family bonds/ strengthens relationships, reduces feelings of isolation/ loneliness, reduces misunderstandings/ conflicts, shares concerns and worries/ builds better supports, socialisation/ pass on social norms/ value, etc.", permittedMarks: [0,3,5,6,8,10], parts: [{"id":"benefit-1","verbatim":"Benefit 1","marks":5,"permittedMarks":[0,3,5]},{"id":"benefit-2","verbatim":"Benefit 2","marks":5,"permittedMarks":[0,3,5]}] },
+    { id: "benefits-effective-communication-between", kind: "criterion", verbatim: "two benefits of effective communication between family members", marks: 10, printedAnswer: "builds family bonds/ strengthens relationships, reduces feelings of isolation/ loneliness, reduces misunderstandings/ conflicts, shares concerns and worries/ builds better supports, socialisation/ pass on social norms/ value, etc.", permittedMarks: [0,3,5,6,8,10], parts: [{"id":"benefit-1","verbatim":"Benefit 1","marks":5,"permittedMarks":[0,3,5]},{"id":"benefit-2","verbatim":"Benefit 2","marks":5,"permittedMarks":[0,3,5]}] },
     ],
   } as SecCard,
   {
@@ -2139,7 +2139,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe two safety guidelines to follow when using electrical appliances preparing food.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "safety-guidelines-follow-when", kind: "criterion", verbatim: "two safety guidelines to follow when using electrical appliances preparing food", marks: 10, contextNote: "Follow manufacturers guidelines, do not use with wet hands, avoid trailing flexes, take care with sharp or moving parts, do not leave food preparation appliances unattended, do not use if faulty or broken, take care when using/changing/fitting blades, follow food safety guidelines re thorough washing/hygienic storing of food processor/food blender/food mixer. etc.", permittedMarks: [0,3,5,6,8,10], parts: [{"id":"guideline-1","verbatim":"Guideline 1","marks":5,"permittedMarks":[0,3,5]},{"id":"guideline-2","verbatim":"Guideline 2","marks":5,"permittedMarks":[0,3,5]}] },
+    { id: "safety-guidelines-follow-when", kind: "criterion", verbatim: "two safety guidelines to follow when using electrical appliances preparing food", marks: 10, printedAnswer: "Follow manufacturers guidelines, do not use with wet hands, avoid trailing flexes, take care with sharp or moving parts, do not leave food preparation appliances unattended, do not use if faulty or broken, take care when using/changing/fitting blades, follow food safety guidelines re thorough washing/hygienic storing of food processor/food blender/food mixer. etc.", permittedMarks: [0,3,5,6,8,10], parts: [{"id":"guideline-1","verbatim":"Guideline 1","marks":5,"permittedMarks":[0,3,5]},{"id":"guideline-2","verbatim":"Guideline 2","marks":5,"permittedMarks":[0,3,5]}] },
     ],
   } as SecCard,
   {
@@ -2153,7 +2153,7 @@ export const CARDS: SecCard[] = [
     questionText: "Evaluate the contribution technology has made to planning and preparing food.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "contribution-technology-has-made", kind: "criterion", verbatim: "the contribution technology has made to planning and preparing food", marks: 12, contextNote: "Identify the technology and evaluate its contribution\ninternet/search tools make finding recipes/planning meals easier, shopping websites detail the special offers available so lower cost meals can be planned, using food prep. technology has saved time, food prep appliances mean less work/labour, newer appliances are energy saving- reducing costs to run, technology has made cooking more accessible for those with disabilities, technology makes preparing food easier for those with low skill, newer/smart materials are more durable/longer lasting, materials are easier to clean/non- stick coatings, cooking appliances with timers/automatic appliances reduce the risk of food burning, etc", permittedMarks: [0,2,4,6,8,10,12], parts: [{"id":"point-1","verbatim":"Point 1","marks":4,"permittedMarks":[0,2,4]},{"id":"point-2","verbatim":"Point 2","marks":4,"permittedMarks":[0,2,4]},{"id":"point-3","verbatim":"Point 3","marks":4,"permittedMarks":[0,2,4]}] },
+    { id: "contribution-technology-has-made", kind: "criterion", verbatim: "the contribution technology has made to planning and preparing food", marks: 12, printedAnswer: "Identify the technology and evaluate its contribution\ninternet/search tools make finding recipes/planning meals easier, shopping websites detail the special offers available so lower cost meals can be planned, using food prep. technology has saved time, food prep appliances mean less work/labour, newer appliances are energy saving- reducing costs to run, technology has made cooking more accessible for those with disabilities, technology makes preparing food easier for those with low skill, newer/smart materials are more durable/longer lasting, materials are easier to clean/non- stick coatings, cooking appliances with timers/automatic appliances reduce the risk of food burning, etc", permittedMarks: [0,2,4,6,8,10,12], parts: [{"id":"point-1","verbatim":"Point 1","marks":4,"permittedMarks":[0,2,4]},{"id":"point-2","verbatim":"Point 2","marks":4,"permittedMarks":[0,2,4]},{"id":"point-3","verbatim":"Point 3","marks":4,"permittedMarks":[0,2,4]}] },
     ],
   } as SecCard,
   {
@@ -2205,7 +2205,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss three health benefits of regular exercise for teenagers.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "health-benefits-regular-exercise", kind: "criterion", verbatim: "three health benefits of regular exercise for teenagers", marks: 9, contextNote: "Reduces stress/creates a ‘feel good’ factor/improves well-being, helps make new friends/socialising, helps maintain a healthy weight;\nimproves fitness levels/maintains aerobic fitness, helps prevent heart disease, maintains good muscle tone, maintains bone density, etc.", permittedMarks: [0,1,2,3,4,5,6,7,9], parts: [{"id":"benefit-1","verbatim":"Benefit 1","marks":3,"permittedMarks":[0,1,3]},{"id":"benefit-2","verbatim":"Benefit 2","marks":3,"permittedMarks":[0,1,3]},{"id":"benefit-3","verbatim":"Benefit 3","marks":3,"permittedMarks":[0,1,3]}] },
+    { id: "health-benefits-regular-exercise", kind: "criterion", verbatim: "three health benefits of regular exercise for teenagers", marks: 9, printedAnswer: "Reduces stress/creates a ‘feel good’ factor/improves well-being, helps make new friends/socialising, helps maintain a healthy weight;\nimproves fitness levels/maintains aerobic fitness, helps prevent heart disease, maintains good muscle tone, maintains bone density, etc.", permittedMarks: [0,1,2,3,4,5,6,7,9], parts: [{"id":"benefit-1","verbatim":"Benefit 1","marks":3,"permittedMarks":[0,1,3]},{"id":"benefit-2","verbatim":"Benefit 2","marks":3,"permittedMarks":[0,1,3]},{"id":"benefit-3","verbatim":"Benefit 3","marks":3,"permittedMarks":[0,1,3]}] },
     ],
   } as SecCard,
   {
@@ -2219,7 +2219,7 @@ export const CARDS: SecCard[] = [
     questionText: "Outline four different ways to save money when shopping for food to take on the hill walk.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "different-ways-save-money", kind: "criterion", verbatim: "four different ways to save money when shopping for food to take on the hill walk", marks: 12, contextNote: "shop around to find best value, use money off coupons, buy own brands, buy in lower cost supermarkets, buy foods in season, choose cheaper cuts of meat, avail of special offers- buy one get one free, bulk buy non-perishable foods if cheaper, avoid impulse buying- by making a list and sticking to it, avoiding shopping while hungry, if using immediately- purchase reduced foods close to sell by date, etc.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,12], parts: [{"id":"way-1","verbatim":"Way 1","marks":3,"permittedMarks":[0,1,3]},{"id":"way-2","verbatim":"Way 2","marks":3,"permittedMarks":[0,1,3]},{"id":"way-3","verbatim":"Way 3","marks":3,"permittedMarks":[0,1,3]},{"id":"way-4","verbatim":"Way 4","marks":3,"permittedMarks":[0,1,3]}] },
+    { id: "different-ways-save-money", kind: "criterion", verbatim: "four different ways to save money when shopping for food to take on the hill walk", marks: 12, printedAnswer: "shop around to find best value, use money off coupons, buy own brands, buy in lower cost supermarkets, buy foods in season, choose cheaper cuts of meat, avail of special offers- buy one get one free, bulk buy non-perishable foods if cheaper, avoid impulse buying- by making a list and sticking to it, avoiding shopping while hungry, if using immediately- purchase reduced foods close to sell by date, etc.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,12], parts: [{"id":"way-1","verbatim":"Way 1","marks":3,"permittedMarks":[0,1,3]},{"id":"way-2","verbatim":"Way 2","marks":3,"permittedMarks":[0,1,3]},{"id":"way-3","verbatim":"Way 3","marks":3,"permittedMarks":[0,1,3]},{"id":"way-4","verbatim":"Way 4","marks":3,"permittedMarks":[0,1,3]}] },
     ],
   } as SecCard,
   {
@@ -2236,7 +2236,7 @@ export const CARDS: SecCard[] = [
     { id: "2-complete-courses", kind: "criterion", verbatim: "2 complete courses", marks: 8, permittedMarks: [0,2,4,6,8], parts: [{"id":"course-1","verbatim":"Course 1","marks":4,"permittedMarks":[0,2,4]},{"id":"course-2","verbatim":"Course 2","marks":4,"permittedMarks":[0,2,4]}] },
     { id: "balance-based-food-pyramid", kind: "criterion", verbatim: "Balance based on food pyramid: three of four food groups", marks: 3, permittedMarks: [0,3] },
     { id: "healthy-drink", kind: "criterion", verbatim: "Healthy drink", marks: 3, permittedMarks: [0,3] },
-    { id: "meal-planning-guidelines-followed", kind: "criterion", verbatim: "three meal planning guidelines you followed when planning the packed lunch for the teenager", marks: 15, contextNote: "Foods selected are suitable for packing/foods that travel well, foods chosen are easy to eat when out and about, healthy snacks are chosen that are packed separately, foods selected have a variety of colours/textures, consider time available to prepare, consider skills, avoid high fat/ high salt/overly processed or convenience foods, consider sustainability- use foods in season, foods chosen provide-protein for growth, vitamin D/calcium for healthy bones & teeth, iron for adolescent females, carbohydrates for energy, etc.", permittedMarks: [0,2,4,5,6,7,9,10,12,15], parts: [{"id":"guideline-1","verbatim":"Guideline 1","marks":5,"permittedMarks":[0,2,5]},{"id":"guideline-2","verbatim":"Guideline 2","marks":5,"permittedMarks":[0,2,5]},{"id":"guideline-3","verbatim":"Guideline 3","marks":5,"permittedMarks":[0,2,5]}] },
+    { id: "meal-planning-guidelines-followed", kind: "criterion", verbatim: "three meal planning guidelines you followed when planning the packed lunch for the teenager", marks: 15, printedAnswer: "Foods selected are suitable for packing/foods that travel well, foods chosen are easy to eat when out and about, healthy snacks are chosen that are packed separately, foods selected have a variety of colours/textures, consider time available to prepare, consider skills, avoid high fat/ high salt/overly processed or convenience foods, consider sustainability- use foods in season, foods chosen provide-protein for growth, vitamin D/calcium for healthy bones & teeth, iron for adolescent females, carbohydrates for energy, etc.", permittedMarks: [0,2,4,5,6,7,9,10,12,15], parts: [{"id":"guideline-1","verbatim":"Guideline 1","marks":5,"permittedMarks":[0,2,5]},{"id":"guideline-2","verbatim":"Guideline 2","marks":5,"permittedMarks":[0,2,5]},{"id":"guideline-3","verbatim":"Guideline 3","marks":5,"permittedMarks":[0,2,5]}] },
     ],
   } as SecCard,
   {
@@ -2250,7 +2250,7 @@ export const CARDS: SecCard[] = [
     questionText: "The strap of your new bag broke during the walk. Discuss two forms of redress that you are entitled to when you return the bag to the shop where you bought it.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "forms-redress-entitled-when", kind: "criterion", verbatim: "two forms of redress that you are entitled to when you return the bag to the shop where you bought it", marks: 6, contextNote: "Repair, replacement, refund, credit note", permittedMarks: [0,1,2,3,4,6], parts: [{"id":"form-1","verbatim":"Form 1","marks":3,"permittedMarks":[0,1,3]},{"id":"form-2","verbatim":"Form 2","marks":3,"permittedMarks":[0,1,3]}] },
+    { id: "forms-redress-entitled-when", kind: "criterion", verbatim: "two forms of redress that you are entitled to when you return the bag to the shop where you bought it", marks: 6, printedAnswer: "Repair, replacement, refund, credit note", permittedMarks: [0,1,2,3,4,6], parts: [{"id":"form-1","verbatim":"Form 1","marks":3,"permittedMarks":[0,1,3]},{"id":"form-2","verbatim":"Form 2","marks":3,"permittedMarks":[0,1,3]}] },
     ],
   } as SecCard,
   {
@@ -2264,7 +2264,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain three factors to consider when upcycling.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "factors-consider-when-upcycling", kind: "criterion", verbatim: "three factors to consider when upcycling", marks: 12, contextNote: "Resources/equipment, personal skills/expertise, function of the item -fabric suitability etc, laundering the item in the future, sustainability- ethical and ecological, quality of the finished design/aesthetic appeal, time available, fashion trends, cost, etc.", permittedMarks: [0,2,4,6,8,10,12], parts: [{"id":"factor-1","verbatim":"Factor 1","marks":4,"permittedMarks":[0,2,4]},{"id":"factor-2","verbatim":"Factor 2","marks":4,"permittedMarks":[0,2,4]},{"id":"factor-3","verbatim":"Factor 3","marks":4,"permittedMarks":[0,2,4]}] },
+    { id: "factors-consider-when-upcycling", kind: "criterion", verbatim: "three factors to consider when upcycling", marks: 12, printedAnswer: "Resources/equipment, personal skills/expertise, function of the item -fabric suitability etc, laundering the item in the future, sustainability- ethical and ecological, quality of the finished design/aesthetic appeal, time available, fashion trends, cost, etc.", permittedMarks: [0,2,4,6,8,10,12], parts: [{"id":"factor-1","verbatim":"Factor 1","marks":4,"permittedMarks":[0,2,4]},{"id":"factor-2","verbatim":"Factor 2","marks":4,"permittedMarks":[0,2,4]},{"id":"factor-3","verbatim":"Factor 3","marks":4,"permittedMarks":[0,2,4]}] },
     ],
   } as SecCard,
   {
@@ -2292,7 +2292,7 @@ export const CARDS: SecCard[] = [
     questionText: "You are making a short video clip called ‘Top Tips for Fire Safety in the Home.’ Describe three fire safety guidelines you would include in the video.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "fire-safety-guidelines-would", kind: "criterion", verbatim: "three fire safety guidelines you would include in the video", marks: 8, contextNote: "Plug out/switch off electrics- including chargers when not in use/at night, purchase quality electrical appliances from a reputable supplier, do not leave saucepans/frying pans/deep fat fryers, etc., unattended, use a fire guard in front of open fires, don’t dry clothes in front of an open fire, have working fire safety equipment available -fire/smoke alarm, fire blanket/extinguisher never leave matches where children can reach, never leave candles unattended, never put hot ashes in a plastic bin, use appropriate safety precautions when smoking, avoid overloading sockets/extension leads, close internal doors at night, have an escape plan prepared, etc.", permittedMarks: [0,1,2,3,4,5,6,7,8], parts: [{"id":"guideline-1","verbatim":"Guideline 1","marks":3,"permittedMarks":[0,1,3]},{"id":"guideline-2","verbatim":"Guideline 2","marks":3,"permittedMarks":[0,1,3]},{"id":"guideline-3","verbatim":"Guideline 3","marks":2,"permittedMarks":[0,1,2]}] },
+    { id: "fire-safety-guidelines-would", kind: "criterion", verbatim: "three fire safety guidelines you would include in the video", marks: 8, printedAnswer: "Plug out/switch off electrics- including chargers when not in use/at night, purchase quality electrical appliances from a reputable supplier, do not leave saucepans/frying pans/deep fat fryers, etc., unattended, use a fire guard in front of open fires, don’t dry clothes in front of an open fire, have working fire safety equipment available -fire/smoke alarm, fire blanket/extinguisher never leave matches where children can reach, never leave candles unattended, never put hot ashes in a plastic bin, use appropriate safety precautions when smoking, avoid overloading sockets/extension leads, close internal doors at night, have an escape plan prepared, etc.", permittedMarks: [0,1,2,3,4,5,6,7,8], parts: [{"id":"guideline-1","verbatim":"Guideline 1","marks":3,"permittedMarks":[0,1,3]},{"id":"guideline-2","verbatim":"Guideline 2","marks":3,"permittedMarks":[0,1,3]},{"id":"guideline-3","verbatim":"Guideline 3","marks":2,"permittedMarks":[0,1,2]}] },
     ],
   } as SecCard,
   {
@@ -2319,7 +2319,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe one example of how a teenager can make an ethical choice when buying clothing.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "1-ethical-choice", kind: "criterion", verbatim: "1 ethical choice", marks: 4, contextNote: "Ethical choices may relate to – child labour, unfair pay, harsh working conditions, choice of fabrics – ecological/avoiding textiles produced from fossil fuel etc., cruelty free fabrics, avoiding leather/fur, fair trade cotton, local based clothing, vintage/second hand, upcycled items, etc.", permittedMarks: [0,4] },
+    { id: "1-ethical-choice", kind: "criterion", verbatim: "1 ethical choice", marks: 4, printedAnswer: "Ethical choices may relate to – child labour, unfair pay, harsh working conditions, choice of fabrics – ecological/avoiding textiles produced from fossil fuel etc., cruelty free fabrics, avoiding leather/fur, fair trade cotton, local based clothing, vintage/second hand, upcycled items, etc.", permittedMarks: [0,4] },
     { id: "description-ethical", kind: "criterion", verbatim: "Description of how this is ethical", marks: 4, permittedMarks: [0,4] },
     ],
   } as SecCard,
@@ -2370,7 +2370,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe another use for this stitch.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "1-description-another", kind: "criterion", verbatim: "1 description of another use", marks: 7, contextNote: "Used to hold pieces of fabric together/seams, seam finishes/edge machining, sewing hems, to decorate using free stitched embroidery, used for appliqued shapes, quilting, etc.", permittedMarks: [0,2,7] },
+    { id: "1-description-another", kind: "criterion", verbatim: "1 description of another use", marks: 7, printedAnswer: "Used to hold pieces of fabric together/seams, seam finishes/edge machining, sewing hems, to decorate using free stitched embroidery, used for appliqued shapes, quilting, etc.", permittedMarks: [0,2,7] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -2405,8 +2405,8 @@ export const CARDS: SecCard[] = [
     questionText: "The Guaranteed Irish symbol shown is easy to recognise.\nExplain how buying products carrying this symbol helps to promote sustainability.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "identify-symbol-promotes-sustainability", kind: "criterion", verbatim: "Identify how the symbol promotes sustainability", marks: 2, contextNote: "Sustainability can relate to – economic, social and environmental", permittedMarks: [0,2] },
-    { id: "explanation-products-carrying-symbol", kind: "criterion", verbatim: "Explanation of how products carrying this symbol promote sustainability", marks: 6, contextNote: "Less waste if quality is high, Promotes shopping local which- creates employment for local farmers/ producers, avoids unnecessary transportation of products, local jobs mean less commuter miles-pollution-carbon emissions, etc.", permittedMarks: [0,6] },
+    { id: "identify-symbol-promotes-sustainability", kind: "criterion", verbatim: "Identify how the symbol promotes sustainability", marks: 2, printedAnswer: "Sustainability can relate to – economic, social and environmental", permittedMarks: [0,2] },
+    { id: "explanation-products-carrying-symbol", kind: "criterion", verbatim: "Explanation of how products carrying this symbol promote sustainability", marks: 6, printedAnswer: "Less waste if quality is high, Promotes shopping local which- creates employment for local farmers/ producers, avoids unnecessary transportation of products, local jobs mean less commuter miles-pollution-carbon emissions, etc.", permittedMarks: [0,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -2441,7 +2441,7 @@ export const CARDS: SecCard[] = [
     questionText: "‘80% of all heart disease is preventable.’ (layahealthcare.ie)\nRecommend three guidelines to follow to prevent coronary heart disease.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "guidelines-follow-prevent-coronary", kind: "criterion", verbatim: "three guidelines to follow to prevent coronary heart disease", marks: 8, contextNote: "Reduce saturated fat, avoid stress, avoid smoking, avoid alcohol, exercise regularly (cardio) increase fibre intake, decrease salt intake, use functional cholesterol lowering products in the diet, etc.", permittedMarks: [0,1,2,3,4,5,6,7,8], parts: [{"id":"guideline-1","verbatim":"Guideline 1","marks":3,"permittedMarks":[0,1,3]},{"id":"guideline-2","verbatim":"Guideline 2","marks":3,"permittedMarks":[0,1,3]},{"id":"guideline-3","verbatim":"Guideline 3","marks":2,"permittedMarks":[0,1,2]}] },
+    { id: "guidelines-follow-prevent-coronary", kind: "criterion", verbatim: "three guidelines to follow to prevent coronary heart disease", marks: 8, printedAnswer: "Reduce saturated fat, avoid stress, avoid smoking, avoid alcohol, exercise regularly (cardio) increase fibre intake, decrease salt intake, use functional cholesterol lowering products in the diet, etc.", permittedMarks: [0,1,2,3,4,5,6,7,8], parts: [{"id":"guideline-1","verbatim":"Guideline 1","marks":3,"permittedMarks":[0,1,3]},{"id":"guideline-2","verbatim":"Guideline 2","marks":3,"permittedMarks":[0,1,3]},{"id":"guideline-3","verbatim":"Guideline 3","marks":2,"permittedMarks":[0,1,2]}] },
     ],
   } as SecCard,
   {
@@ -2537,7 +2537,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe two safety rules to follow when storing cleaning agents in the home.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "safety-rules-follow-when", kind: "criterion", verbatim: "two safety rules to follow when storing cleaning agents in the home", marks: 6, contextNote: "store out of reach of children or locked in a press; store in a cool dry place; store in original container; if unable to use original container store in a clear glass/plastic container clearly labelled; use containers with child proof locks; etc.", permittedMarks: [0,2,3,4,5,6], parts: [{"id":"rule-1","verbatim":"Rule 1","marks":3,"permittedMarks":[0,2,3]},{"id":"rule-2","verbatim":"Rule 2","marks":3,"permittedMarks":[0,2,3]}] },
+    { id: "safety-rules-follow-when", kind: "criterion", verbatim: "two safety rules to follow when storing cleaning agents in the home", marks: 6, printedAnswer: "store out of reach of children or locked in a press; store in a cool dry place; store in original container; if unable to use original container store in a clear glass/plastic container clearly labelled; use containers with child proof locks; etc.", permittedMarks: [0,2,3,4,5,6], parts: [{"id":"rule-1","verbatim":"Rule 1","marks":3,"permittedMarks":[0,2,3]},{"id":"rule-2","verbatim":"Rule 2","marks":3,"permittedMarks":[0,2,3]}] },
     ],
   } as SecCard,
   {
@@ -2586,7 +2586,7 @@ export const CARDS: SecCard[] = [
     questionText: "‘One third of the food we buy ends up in the bin.’\n(www.stopfoodwaste.ie)\nExplain how food waste can be reduced when selecting, preparing and storing food.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "food-waste-can-be", kind: "criterion", verbatim: "how food waste can be reduced when selecting, preparing and storing food", marks: 8, contextNote: "Selecting food: Plan meals and make a list before shopping; avoid special offers if they are not planned for; check best before date; buy the amount you need; buy loose foods; check the quality of the food; etc.\nPreparing food: Prepare correct quantities; avoid peeling where possible; follow the use by dates and best before dates; freeze foods that are not going to be used; etc\nStoring food: Store the oldest to the front of the fridge; use a stock rotation plan; keep perishable foods correctly stored in the fridge; cover foods in the fridge; follow storage instructions on the package; etc.", permittedMarks: [0,1,2,3,4,5,6,7,8], parts: [{"id":"answer-1","verbatim":"Answer 1","marks":3,"permittedMarks":[0,2,3]},{"id":"answer-2","verbatim":"Answer 2","marks":3,"permittedMarks":[0,2,3]},{"id":"answer-3","verbatim":"Answer 3","marks":2,"permittedMarks":[0,1,2]}] },
+    { id: "food-waste-can-be", kind: "criterion", verbatim: "how food waste can be reduced when selecting, preparing and storing food", marks: 8, printedAnswer: "Selecting food: Plan meals and make a list before shopping; avoid special offers if they are not planned for; check best before date; buy the amount you need; buy loose foods; check the quality of the food; etc.\nPreparing food: Prepare correct quantities; avoid peeling where possible; follow the use by dates and best before dates; freeze foods that are not going to be used; etc\nStoring food: Store the oldest to the front of the fridge; use a stock rotation plan; keep perishable foods correctly stored in the fridge; cover foods in the fridge; follow storage instructions on the package; etc.", permittedMarks: [0,1,2,3,4,5,6,7,8], parts: [{"id":"answer-1","verbatim":"Answer 1","marks":3,"permittedMarks":[0,2,3]},{"id":"answer-2","verbatim":"Answer 2","marks":3,"permittedMarks":[0,2,3]},{"id":"answer-3","verbatim":"Answer 3","marks":2,"permittedMarks":[0,1,2]}] },
     ],
   } as SecCard,
   {
@@ -2599,7 +2599,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe two benefits of sharing family meals together.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "benefits-sharing-family-meals", kind: "criterion", verbatim: "two benefits of sharing family meals together", marks: 12, contextNote: "connect with one another; improves relationships; allows for conversations; improves communication; improves wellbeing; share stories/traditions; improves social skills; gives children a sense of security and stability; share responsibilities; establish good eating habits; etc.", permittedMarks: [0,3,6,9,12], parts: [{"id":"benefit-1","verbatim":"Benefit 1","marks":6,"permittedMarks":[0,3,6]},{"id":"benefit-2","verbatim":"Benefit 2","marks":6,"permittedMarks":[0,3,6]}] },
+    { id: "benefits-sharing-family-meals", kind: "criterion", verbatim: "two benefits of sharing family meals together", marks: 12, printedAnswer: "connect with one another; improves relationships; allows for conversations; improves communication; improves wellbeing; share stories/traditions; improves social skills; gives children a sense of security and stability; share responsibilities; establish good eating habits; etc.", permittedMarks: [0,3,6,9,12], parts: [{"id":"benefit-1","verbatim":"Benefit 1","marks":6,"permittedMarks":[0,3,6]},{"id":"benefit-2","verbatim":"Benefit 2","marks":6,"permittedMarks":[0,3,6]}] },
     ],
   } as SecCard,
   {
@@ -2613,7 +2613,7 @@ export const CARDS: SecCard[] = [
     questionText: "Identify two food safety guidelines to follow when re‐using leftover foods.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "food-safety-points-follow", kind: "criterion", verbatim: "two food safety points to follow when re-using leftover foods", marks: 8, contextNote: "cool quickly and place into fridge within two hours; store covered in the fridge; use within two days; store left over foods in the freezer for no more than two months; thaw frozen leftovers in fridge; should be cooked until piping hot; do not reheat twice; etc.", permittedMarks: [0,2,4,6,8], parts: [{"id":"point-1","verbatim":"Point 1","marks":4,"permittedMarks":[0,2,4]},{"id":"point-2","verbatim":"Point 2","marks":4,"permittedMarks":[0,2,4]}] },
+    { id: "food-safety-points-follow", kind: "criterion", verbatim: "two food safety points to follow when re-using leftover foods", marks: 8, printedAnswer: "cool quickly and place into fridge within two hours; store covered in the fridge; use within two days; store left over foods in the freezer for no more than two months; thaw frozen leftovers in fridge; should be cooked until piping hot; do not reheat twice; etc.", permittedMarks: [0,2,4,6,8], parts: [{"id":"point-1","verbatim":"Point 1","marks":4,"permittedMarks":[0,2,4]},{"id":"point-2","verbatim":"Point 2","marks":4,"permittedMarks":[0,2,4]}] },
     ],
   } as SecCard,
   {
@@ -2627,7 +2627,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe how to increase the vitamin content of meals when using leftover foods.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "increase-vitamin-content-meals", kind: "criterion", verbatim: "how to increase the vitamin content of meals when using leftover foods", marks: 6, contextNote: "serve with fresh vegetables/side salads; serve with sauces/drinks; e.g. Shepherd’s Pie with side salad; fish cakes with a salsa; quiche and smoothie; etc.", permittedMarks: [0,3,6] },
+    { id: "increase-vitamin-content-meals", kind: "criterion", verbatim: "how to increase the vitamin content of meals when using leftover foods", marks: 6, printedAnswer: "serve with fresh vegetables/side salads; serve with sauces/drinks; e.g. Shepherd’s Pie with side salad; fish cakes with a salsa; quiche and smoothie; etc.", permittedMarks: [0,3,6] },
     ],
   } as SecCard,
   {
@@ -2641,7 +2641,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
     { id: "appliance", kind: "criterion", verbatim: "Name of appliance", marks: 2, permittedMarks: [0,2] },
-    { id: "it-helps-preparing-food", kind: "criterion", verbatim: "how it helps preparing food", marks: 10, contextNote: "Food Processor – dicing vegetable for soup; blending soup; grating cheese for pizza; making base for pizza; chopping nuts for cakes; making breadcrumbs for fish cakes; etc.\nMicrowave – melting butter/chocolate for baking; defrosting food; cooking vegetables; cooking rice/pasta/potatoes; combination microwave can brown food/grill; etc.", permittedMarks: [0,3,5,6,8,10], parts: [{"id":"way-1","verbatim":"Way 1","marks":5,"permittedMarks":[0,3,5]},{"id":"way-2","verbatim":"Way 2","marks":5,"permittedMarks":[0,3,5]}] },
+    { id: "it-helps-preparing-food", kind: "criterion", verbatim: "how it helps preparing food", marks: 10, printedAnswer: "Food Processor – dicing vegetable for soup; blending soup; grating cheese for pizza; making base for pizza; chopping nuts for cakes; making breadcrumbs for fish cakes; etc.\nMicrowave – melting butter/chocolate for baking; defrosting food; cooking vegetables; cooking rice/pasta/potatoes; combination microwave can brown food/grill; etc.", permittedMarks: [0,3,5,6,8,10], parts: [{"id":"way-1","verbatim":"Way 1","marks":5,"permittedMarks":[0,3,5]},{"id":"way-2","verbatim":"Way 2","marks":5,"permittedMarks":[0,3,5]}] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -2676,7 +2676,7 @@ export const CARDS: SecCard[] = [
     questionText: "State two ways the family could use the internet when planning family meals.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "ways-family-could-internet", kind: "criterion", verbatim: "two ways the family could use the internet when planning family meals", marks: 6, contextNote: "finding recipes; making shopping list; online shopping; learning a new dish/skill; setting reminders; calculating costs; checking allergy information, YouTube videos; etc.", permittedMarks: [0,3,6], parts: [{"id":"way-1","verbatim":"Way 1","marks":3,"permittedMarks":[0,3]},{"id":"way-2","verbatim":"Way 2","marks":3,"permittedMarks":[0,3]}] },
+    { id: "ways-family-could-internet", kind: "criterion", verbatim: "two ways the family could use the internet when planning family meals", marks: 6, printedAnswer: "finding recipes; making shopping list; online shopping; learning a new dish/skill; setting reminders; calculating costs; checking allergy information, YouTube videos; etc.", permittedMarks: [0,3,6], parts: [{"id":"way-1","verbatim":"Way 1","marks":3,"permittedMarks":[0,3]},{"id":"way-2","verbatim":"Way 2","marks":3,"permittedMarks":[0,3]}] },
     ],
   } as SecCard,
   {
@@ -2689,7 +2689,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss three guidelines parents should follow to protect their children when they are using the internet.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "guidelines-parents-should-follow", kind: "criterion", verbatim: "three guidelines parents should follow to protect their children when they are using the internet", marks: 12, contextNote: "Set parental controls on all devices search engines platforms; password protect devices; check and research apps before children use them; install antivirus on all devices; check social media; ensure location and tracking is turned off; have regular discussions with children on the safe use of apps and the internet; limit the time on devices at an age-appropriate level; follow children on social media; etc.", permittedMarks: [0,2,4,6,8,10,12], parts: [{"id":"guideline-1","verbatim":"Guideline 1","marks":4,"permittedMarks":[0,2,4]},{"id":"guideline-2","verbatim":"Guideline 2","marks":4,"permittedMarks":[0,2,4]},{"id":"guideline-3","verbatim":"Guideline 3","marks":4,"permittedMarks":[0,2,4]}] },
+    { id: "guidelines-parents-should-follow", kind: "criterion", verbatim: "three guidelines parents should follow to protect their children when they are using the internet", marks: 12, printedAnswer: "Set parental controls on all devices search engines platforms; password protect devices; check and research apps before children use them; install antivirus on all devices; check social media; ensure location and tracking is turned off; have regular discussions with children on the safe use of apps and the internet; limit the time on devices at an age-appropriate level; follow children on social media; etc.", permittedMarks: [0,2,4,6,8,10,12], parts: [{"id":"guideline-1","verbatim":"Guideline 1","marks":4,"permittedMarks":[0,2,4]},{"id":"guideline-2","verbatim":"Guideline 2","marks":4,"permittedMarks":[0,2,4]},{"id":"guideline-3","verbatim":"Guideline 3","marks":4,"permittedMarks":[0,2,4]}] },
     ],
   } as SecCard,
   {
@@ -2702,7 +2702,7 @@ export const CARDS: SecCard[] = [
     questionText: "The World Health Organisation (WHO) recommend one‐hour maximum screen time per day for children under five.\nJustify three reasons for this recommendation.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "reasons-recommendation", kind: "criterion", verbatim: "three reasons for this recommendation", marks: 12, contextNote: "encourages inactivity; may lead to overweight/obesity; affects sleep; less time spent outside/playing; eye strain; poor social skills; poor gross motor skills; behaviour problems; exposed to advertising; brain overactive; etc.", permittedMarks: [0,2,4,6,8,10,12], parts: [{"id":"reason-1","verbatim":"Reason 1","marks":4,"permittedMarks":[0,2,4]},{"id":"reason-2","verbatim":"Reason 2","marks":4,"permittedMarks":[0,2,4]},{"id":"reason-3","verbatim":"Reason 3","marks":4,"permittedMarks":[0,2,4]}] },
+    { id: "reasons-recommendation", kind: "criterion", verbatim: "three reasons for this recommendation", marks: 12, printedAnswer: "encourages inactivity; may lead to overweight/obesity; affects sleep; less time spent outside/playing; eye strain; poor social skills; poor gross motor skills; behaviour problems; exposed to advertising; brain overactive; etc.", permittedMarks: [0,2,4,6,8,10,12], parts: [{"id":"reason-1","verbatim":"Reason 1","marks":4,"permittedMarks":[0,2,4]},{"id":"reason-2","verbatim":"Reason 2","marks":4,"permittedMarks":[0,2,4]},{"id":"reason-3","verbatim":"Reason 3","marks":4,"permittedMarks":[0,2,4]}] },
     ],
   } as SecCard,
   {
@@ -2715,8 +2715,8 @@ export const CARDS: SecCard[] = [
     questionText: "‘Online shopping continues to grow.’ RTÉ April 2019\nName one law that protects the consumer when shopping online. Describe how the law you have named protects the consumer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "law", kind: "criterion", verbatim: "Name of Law", marks: 2, contextNote: "Sale of Goods and Supply of Services Act, 1980; Consumer protection Act, 2007; Electronic Commerce Act, 2000; The Consumer Rights Directive, 2014; etc.", permittedMarks: [0,1,2] },
-    { id: "it-protects-consumer", kind: "criterion", verbatim: "Describe how it protects the consumer", marks: 10, contextNote: "Sale of Goods and Supply of Services Act 1980 - good and services are of merchantable quality; fit for purpose; as described, same as sample shown; redress; etc.\nConsumer protection Act 2007 - Protects the consumer against false or misleading claims about goods, services or prices. Forbids false or misleading information about the price, previous price or recommended retail price; etc.\nElectronic Commerce Act 2000; all electronic signatures/contract/doc have same recognition as written contract; etc.\nThe Consumer Rights Directive 2014 – clear info before you buy; refund if undelivered; return If changed your mind/faulty; cancel a service; cancel digital purchases; cooling off period; etc.", permittedMarks: [0,2,4,5,7,10], parts: [{"id":"point-1","verbatim":"Point 1","marks":5,"permittedMarks":[0,2,5]},{"id":"point-2","verbatim":"Point 2","marks":5,"permittedMarks":[0,2,5]}] },
+    { id: "law", kind: "criterion", verbatim: "Name of Law", marks: 2, printedAnswer: "Sale of Goods and Supply of Services Act, 1980; Consumer protection Act, 2007; Electronic Commerce Act, 2000; The Consumer Rights Directive, 2014; etc.", permittedMarks: [0,1,2] },
+    { id: "it-protects-consumer", kind: "criterion", verbatim: "Describe how it protects the consumer", marks: 10, printedAnswer: "Sale of Goods and Supply of Services Act 1980 - good and services are of merchantable quality; fit for purpose; as described, same as sample shown; redress; etc.\nConsumer protection Act 2007 - Protects the consumer against false or misleading claims about goods, services or prices. Forbids false or misleading information about the price, previous price or recommended retail price; etc.\nElectronic Commerce Act 2000; all electronic signatures/contract/doc have same recognition as written contract; etc.\nThe Consumer Rights Directive 2014 – clear info before you buy; refund if undelivered; return If changed your mind/faulty; cancel a service; cancel digital purchases; cooling off period; etc.", permittedMarks: [0,2,4,5,7,10], parts: [{"id":"point-1","verbatim":"Point 1","marks":5,"permittedMarks":[0,2,5]},{"id":"point-2","verbatim":"Point 2","marks":5,"permittedMarks":[0,2,5]}] },
     ],
   } as SecCard,
   {
@@ -2733,7 +2733,7 @@ export const CARDS: SecCard[] = [
     { id: "3-courses", kind: "criterion", verbatim: "3 courses", marks: 12, contextNote: "(unhealthy -1m, no drink -1m)", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12], parts: [{"id":"course-1","verbatim":"Course 1","marks":4,"permittedMarks":[0,1,2,3,4]},{"id":"course-2","verbatim":"Course 2","marks":4,"permittedMarks":[0,1,2,3,4]},{"id":"course-3","verbatim":"Course 3","marks":4,"permittedMarks":[0,1,2,3,4]}] },
     { id: "balanced", kind: "criterion", verbatim: "Balanced", marks: 3, permittedMarks: [0,3] },
     { id: "correct-format", kind: "criterion", verbatim: "Correct format", marks: 3, permittedMarks: [0,1,3] },
-    { id: "meal-planning-guidelines-followed", kind: "criterion", verbatim: "three meal planning guidelines you followed when planning this breakfast menu", marks: 12, contextNote: "balanced meal (3 out of 4 food groups); follow the healthy eating guidelines -give a description; accept name of nutrient/ food / function; follow the food pyramid; quick to make; variety of colour/texture/flavours; liked by a teenager; etc.", permittedMarks: [0,2,4,6,8,10,12], parts: [{"id":"guideline-1","verbatim":"Guideline 1","marks":4,"permittedMarks":[0,2,4]},{"id":"guideline-2","verbatim":"Guideline 2","marks":4,"permittedMarks":[0,2,4]},{"id":"guideline-3","verbatim":"Guideline 3","marks":4,"permittedMarks":[0,2,4]}] },
+    { id: "meal-planning-guidelines-followed", kind: "criterion", verbatim: "three meal planning guidelines you followed when planning this breakfast menu", marks: 12, printedAnswer: "balanced meal (3 out of 4 food groups); follow the healthy eating guidelines -give a description; accept name of nutrient/ food / function; follow the food pyramid; quick to make; variety of colour/texture/flavours; liked by a teenager; etc.", permittedMarks: [0,2,4,6,8,10,12], parts: [{"id":"guideline-1","verbatim":"Guideline 1","marks":4,"permittedMarks":[0,2,4]},{"id":"guideline-2","verbatim":"Guideline 2","marks":4,"permittedMarks":[0,2,4]},{"id":"guideline-3","verbatim":"Guideline 3","marks":4,"permittedMarks":[0,2,4]}] },
     ],
   } as SecCard,
   {
@@ -2748,7 +2748,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 22,
     rows: [
     { id: "honey-oat-bar-apple", kind: "criterion", verbatim: "Honey and oat bar; Apple and raisin bar", marks: 1, permittedMarks: [0,1] },
-    { id: "justify-reasons-choice", kind: "criterion", verbatim: "Justify three reasons for your choice", marks: 21, contextNote: "Honey and Oat bar - higher energy count which is good for Colm who is very active; higher in protein good for growth for Colm who is a growing teenager; Lower in sugar extra sugar leads to tooth decay; etc.\nApple and raisin bar - lower amount of saturated fat; higher amount of carbohydrates for heat and energy; Colm might be a vegan so it could be suitable for him as well; etc.", permittedMarks: [0,3,6,7,9,10,13,14,17,21], parts: [{"id":"reason-1","verbatim":"Reason 1","marks":7,"permittedMarks":[0,3,7]},{"id":"reason-2","verbatim":"Reason 2","marks":7,"permittedMarks":[0,3,7]},{"id":"reason-3","verbatim":"Reason 3","marks":7,"permittedMarks":[0,3,7]}] },
+    { id: "justify-reasons-choice", kind: "criterion", verbatim: "Justify three reasons for your choice", marks: 21, printedAnswer: "Honey and Oat bar - higher energy count which is good for Colm who is very active; higher in protein good for growth for Colm who is a growing teenager; Lower in sugar extra sugar leads to tooth decay; etc.\nApple and raisin bar - lower amount of saturated fat; higher amount of carbohydrates for heat and energy; Colm might be a vegan so it could be suitable for him as well; etc.", permittedMarks: [0,3,6,7,9,10,13,14,17,21], parts: [{"id":"reason-1","verbatim":"Reason 1","marks":7,"permittedMarks":[0,3,7]},{"id":"reason-2","verbatim":"Reason 2","marks":7,"permittedMarks":[0,3,7]},{"id":"reason-3","verbatim":"Reason 3","marks":7,"permittedMarks":[0,3,7]}] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -2818,7 +2818,7 @@ export const CARDS: SecCard[] = [
     questionText: "Outline two benefits of including water in the diet.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "benefits-including-water-diet", kind: "criterion", verbatim: "two benefits of including water in the diet", marks: 8, contextNote: "prevents dehydration; helps the digestive system; helps remove waste from the body; quenches thirst; essential for all body fluids; transports nutrients etc around the body; regulates body temperature; hard water a source of minerals such as calcium or magnesium and vitamins; etc.", permittedMarks: [0,2,4,6,8], parts: [{"id":"benefit-1","verbatim":"Benefit 1","marks":4,"permittedMarks":[0,2,4]},{"id":"benefit-2","verbatim":"Benefit 2","marks":4,"permittedMarks":[0,2,4]}] },
+    { id: "benefits-including-water-diet", kind: "criterion", verbatim: "two benefits of including water in the diet", marks: 8, printedAnswer: "prevents dehydration; helps the digestive system; helps remove waste from the body; quenches thirst; essential for all body fluids; transports nutrients etc around the body; regulates body temperature; hard water a source of minerals such as calcium or magnesium and vitamins; etc.", permittedMarks: [0,2,4,6,8], parts: [{"id":"benefit-1","verbatim":"Benefit 1","marks":4,"permittedMarks":[0,2,4]},{"id":"benefit-2","verbatim":"Benefit 2","marks":4,"permittedMarks":[0,2,4]}] },
     ],
   } as SecCard,
   {
@@ -2832,7 +2832,7 @@ export const CARDS: SecCard[] = [
     questionText: "Identify two guidelines Colm should follow before he washes his sports kit.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "guidelines-colm-should-follow", kind: "criterion", verbatim: "two guidelines Colm should follow before he washes his sports kit", marks: 6, contextNote: "check care label; remove stains; close all zips/tie drawstrings; empty pockets; sort colours; check for rips; turn inside out; etc.", permittedMarks: [0,3,6], parts: [{"id":"guideline-1","verbatim":"Guideline 1","marks":3,"permittedMarks":[0,3]},{"id":"guideline-2","verbatim":"Guideline 2","marks":3,"permittedMarks":[0,3]}] },
+    { id: "guidelines-colm-should-follow", kind: "criterion", verbatim: "two guidelines Colm should follow before he washes his sports kit", marks: 6, printedAnswer: "check care label; remove stains; close all zips/tie drawstrings; empty pockets; sort colours; check for rips; turn inside out; etc.", permittedMarks: [0,3,6], parts: [{"id":"guideline-1","verbatim":"Guideline 1","marks":3,"permittedMarks":[0,3]},{"id":"guideline-2","verbatim":"Guideline 2","marks":3,"permittedMarks":[0,3]}] },
     ],
   } as SecCard,
   {
@@ -2846,7 +2846,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe two ways Colm can be environmentally friendly when washing clothes.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "ways-colm-can-be", kind: "criterion", verbatim: "two ways Colm can be environmentally friendly when washing clothes", marks: 8, contextNote: "use an eco-friendly detergent/make your own; use correct amount of detergent; use lower temp; wash in a full load; use special washing bags for fleece; line dry/clothes horse; etc.", permittedMarks: [0,2,4,6,8], parts: [{"id":"way-1","verbatim":"Way 1","marks":4,"permittedMarks":[0,2,4]},{"id":"way-2","verbatim":"Way 2","marks":4,"permittedMarks":[0,2,4]}] },
+    { id: "ways-colm-can-be", kind: "criterion", verbatim: "two ways Colm can be environmentally friendly when washing clothes", marks: 8, printedAnswer: "use an eco-friendly detergent/make your own; use correct amount of detergent; use lower temp; wash in a full load; use special washing bags for fleece; line dry/clothes horse; etc.", permittedMarks: [0,2,4,6,8], parts: [{"id":"way-1","verbatim":"Way 1","marks":4,"permittedMarks":[0,2,4]},{"id":"way-2","verbatim":"Way 2","marks":4,"permittedMarks":[0,2,4]}] },
     ],
   } as SecCard,
   {
@@ -2860,7 +2860,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss three benefits of including a cycling activity during a family holiday.",
     tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
-    { id: "benefits-including-cycling-activity", kind: "criterion", verbatim: "three benefits of including a cycling activity during a family holiday", marks: 15, contextNote: "sustainable activity; form of exercise; good bonding with the family; reduces stress; safe pathways; out in the fresh air; suitable for all the family/family bikes; etc.", permittedMarks: [0,3,5,6,8,9,10,11,13,15], parts: [{"id":"benefit-1","verbatim":"Benefit 1","marks":5,"permittedMarks":[0,3,5]},{"id":"benefit-2","verbatim":"Benefit 2","marks":5,"permittedMarks":[0,3,5]},{"id":"benefit-3","verbatim":"Benefit 3","marks":5,"permittedMarks":[0,3,5]}] },
+    { id: "benefits-including-cycling-activity", kind: "criterion", verbatim: "three benefits of including a cycling activity during a family holiday", marks: 15, printedAnswer: "sustainable activity; form of exercise; good bonding with the family; reduces stress; safe pathways; out in the fresh air; suitable for all the family/family bikes; etc.", permittedMarks: [0,3,5,6,8,9,10,11,13,15], parts: [{"id":"benefit-1","verbatim":"Benefit 1","marks":5,"permittedMarks":[0,3,5]},{"id":"benefit-2","verbatim":"Benefit 2","marks":5,"permittedMarks":[0,3,5]},{"id":"benefit-3","verbatim":"Benefit 3","marks":5,"permittedMarks":[0,3,5]}] },
     ],
   } as SecCard,
   {
@@ -2874,7 +2874,7 @@ export const CARDS: SecCard[] = [
     questionText: "Recommend two food sources of vitamin D.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "food-sources-vitamin-d", kind: "criterion", verbatim: "two food sources of vitamin D", marks: 4, contextNote: "dairy products; cod liver oil; oily fish; eggs; tinned fish; margarine; fortified breakfast cereals/spreads; mushrooms; etc." },
+    { id: "food-sources-vitamin-d", kind: "criterion", verbatim: "two food sources of vitamin D", marks: 4, printedAnswer: "dairy products; cod liver oil; oily fish; eggs; tinned fish; margarine; fortified breakfast cereals/spreads; mushrooms; etc." },
     ],
   } as SecCard,
   {
@@ -2902,7 +2902,7 @@ export const CARDS: SecCard[] = [
     questionText: "Recommend three ways that families could protect themselves from the sun.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "ways-families-could-protect", kind: "criterion", verbatim: "three ways that families could protect themselves from the sun", marks: 9, contextNote: "wear a high SPF sun cream; wear long sleeve tops; wear a hat; wear sunglasses; stay in the shade between 11am-3pm; reapply sun cream after swimming/sweating a lot; etc.", permittedMarks: [0,3,6,9], parts: [{"id":"way-1","verbatim":"Way 1","marks":3,"permittedMarks":[0,3]},{"id":"way-2","verbatim":"Way 2","marks":3,"permittedMarks":[0,3]},{"id":"way-3","verbatim":"Way 3","marks":3,"permittedMarks":[0,3]}] },
+    { id: "ways-families-could-protect", kind: "criterion", verbatim: "three ways that families could protect themselves from the sun", marks: 9, printedAnswer: "wear a high SPF sun cream; wear long sleeve tops; wear a hat; wear sunglasses; stay in the shade between 11am-3pm; reapply sun cream after swimming/sweating a lot; etc.", permittedMarks: [0,3,6,9], parts: [{"id":"way-1","verbatim":"Way 1","marks":3,"permittedMarks":[0,3]},{"id":"way-2","verbatim":"Way 2","marks":3,"permittedMarks":[0,3]},{"id":"way-3","verbatim":"Way 3","marks":3,"permittedMarks":[0,3]}] },
     ],
   } as SecCard,
   {
@@ -2917,8 +2917,8 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "sketch", kind: "criterion", verbatim: "Sketch", marks: 6, permittedMarks: [0,3,6] },
     { id: "any-labels", kind: "criterion", verbatim: "Any labels", marks: 6, permittedMarks: [0,3,6], parts: [{"id":"label-1","verbatim":"Label 1","marks":3,"permittedMarks":[0,3]},{"id":"label-2","verbatim":"Label 2","marks":3,"permittedMarks":[0,3]}] },
-    { id: "description", kind: "criterion", verbatim: "Description", marks: 6, contextNote: "ref to colour and stitches", permittedMarks: [0,3,6] },
-    { id: "pieces-sewing-equipment-used", kind: "criterion", verbatim: "three pieces of sewing equipment you used to upcycle the t-shirt", marks: 6, contextNote: "needles; pins; ripper; scissors; iron; thimble; measuring tape; embroidery thread; etc.", permittedMarks: [0,2,4,6], parts: [{"id":"piece-1","verbatim":"Piece 1","marks":2,"permittedMarks":[0,2]},{"id":"piece-2","verbatim":"Piece 2","marks":2,"permittedMarks":[0,2]},{"id":"piece-3","verbatim":"Piece 3","marks":2,"permittedMarks":[0,2]}] },
+    { id: "description", kind: "criterion", verbatim: "Description", marks: 6, printedAnswer: "ref to colour and stitches", permittedMarks: [0,3,6] },
+    { id: "pieces-sewing-equipment-used", kind: "criterion", verbatim: "three pieces of sewing equipment you used to upcycle the t-shirt", marks: 6, printedAnswer: "needles; pins; ripper; scissors; iron; thimble; measuring tape; embroidery thread; etc.", permittedMarks: [0,2,4,6], parts: [{"id":"piece-1","verbatim":"Piece 1","marks":2,"permittedMarks":[0,2]},{"id":"piece-2","verbatim":"Piece 2","marks":2,"permittedMarks":[0,2]},{"id":"piece-3","verbatim":"Piece 3","marks":2,"permittedMarks":[0,2]}] },
     ],
   } as SecCard,
   {
@@ -2967,7 +2967,7 @@ export const CARDS: SecCard[] = [
     questionText: "Identify four different ways the family could make regular savings in order pay for a family holiday.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "different-ways-family-could", kind: "criterion", verbatim: "four different ways the family could make regular savings in order pay for a family holiday", marks: 12, contextNote: "bring your own packed lunch; cut down on take away coffees/take-away; walk/cycle instead of taking the car/bus; cancel subscriptions/ membership to unused gym or tv providers; collect lose change; shop around/ use comparison sites; etc", permittedMarks: [0,2,3,4,5,6,7,8,9,10,11,12], parts: [{"id":"way-1","verbatim":"Way 1","marks":3,"permittedMarks":[0,2,3]},{"id":"way-2","verbatim":"Way 2","marks":3,"permittedMarks":[0,2,3]},{"id":"way-3","verbatim":"Way 3","marks":3,"permittedMarks":[0,2,3]},{"id":"way-4","verbatim":"Way 4","marks":3,"permittedMarks":[0,2,3]}] },
+    { id: "different-ways-family-could", kind: "criterion", verbatim: "four different ways the family could make regular savings in order pay for a family holiday", marks: 12, printedAnswer: "bring your own packed lunch; cut down on take away coffees/take-away; walk/cycle instead of taking the car/bus; cancel subscriptions/ membership to unused gym or tv providers; collect lose change; shop around/ use comparison sites; etc", permittedMarks: [0,2,3,4,5,6,7,8,9,10,11,12], parts: [{"id":"way-1","verbatim":"Way 1","marks":3,"permittedMarks":[0,2,3]},{"id":"way-2","verbatim":"Way 2","marks":3,"permittedMarks":[0,2,3]},{"id":"way-3","verbatim":"Way 3","marks":3,"permittedMarks":[0,2,3]},{"id":"way-4","verbatim":"Way 4","marks":3,"permittedMarks":[0,2,3]}] },
     ],
   } as SecCard,
   {
@@ -2995,7 +2995,7 @@ export const CARDS: SecCard[] = [
     questionText: "Identify two ways in which a person’s diet can affect their teeth.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "ways-persons-diet-can", kind: "criterion", verbatim: "two ways in which a person’s diet can affect their teeth", marks: 4, contextNote: "Foods rich in calcium, phosphorous and vitamin D such as milk or cheese help to strengthen the teeth; crunchy foods such as raw carrots can help to clean the teeth; too much sugary foods and drinks can cause tooth decay; acid foods; etc.", permittedMarks: [0,2,4], parts: [{"id":"way-1","verbatim":"Way 1","marks":2,"permittedMarks":[0,2]},{"id":"way-2","verbatim":"Way 2","marks":2,"permittedMarks":[0,2]}] },
+    { id: "ways-persons-diet-can", kind: "criterion", verbatim: "two ways in which a person’s diet can affect their teeth", marks: 4, printedAnswer: "Foods rich in calcium, phosphorous and vitamin D such as milk or cheese help to strengthen the teeth; crunchy foods such as raw carrots can help to clean the teeth; too much sugary foods and drinks can cause tooth decay; acid foods; etc.", permittedMarks: [0,2,4], parts: [{"id":"way-1","verbatim":"Way 1","marks":2,"permittedMarks":[0,2]},{"id":"way-2","verbatim":"Way 2","marks":2,"permittedMarks":[0,2]}] },
     ],
   } as SecCard,
   {
@@ -3009,7 +3009,7 @@ export const CARDS: SecCard[] = [
     questionText: "State two guidelines to follow when caring for the teeth.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "guidelines-follow-when-caring", kind: "criterion", verbatim: "two guidelines to follow when caring for the teeth", marks: 4, contextNote: "brush twice a day using fluoride toothpaste; replace toothbrush when necessary; use dental floss; use mouthwash; visit dentist twice a year; do not use teeth to open bottles; etc.", permittedMarks: [0,2,4], parts: [{"id":"guideline-1","verbatim":"Guideline 1","marks":2,"permittedMarks":[0,2]},{"id":"guideline-2","verbatim":"Guideline 2","marks":2,"permittedMarks":[0,2]}] },
+    { id: "guidelines-follow-when-caring", kind: "criterion", verbatim: "two guidelines to follow when caring for the teeth", marks: 4, printedAnswer: "brush twice a day using fluoride toothpaste; replace toothbrush when necessary; use dental floss; use mouthwash; visit dentist twice a year; do not use teeth to open bottles; etc.", permittedMarks: [0,2,4], parts: [{"id":"guideline-1","verbatim":"Guideline 1","marks":2,"permittedMarks":[0,2]},{"id":"guideline-2","verbatim":"Guideline 2","marks":2,"permittedMarks":[0,2]}] },
     ],
   } as SecCard,
   {
@@ -3058,7 +3058,7 @@ export const CARDS: SecCard[] = [
     questionText: "Name one health problem associated with high cholesterol.",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "health-problem-associated-high", kind: "criterion", verbatim: "Name one health problem associated with high cholesterol", marks: 2, contextNote: "coronary heart disease; heart attack; high blood pressure; stroke; diabetes; etc.", permittedMarks: [0,2] },
+    { id: "health-problem-associated-high", kind: "criterion", verbatim: "Name one health problem associated with high cholesterol", marks: 2, printedAnswer: "coronary heart disease; heart attack; high blood pressure; stroke; diabetes; etc.", permittedMarks: [0,2] },
     ],
   } as SecCard,
   {
@@ -3072,7 +3072,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain two meal planning guidelines to follow when planning meals for a person with high cholesterol.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "meal-planning-guidelines-follow", kind: "criterion", verbatim: "two meal planning guidelines to follow when planning meals for a person with high cholesterol", marks: 6, contextNote: "follow the food pyramid; reduce consumption of foods high in saturated fats; cut down on salt and salty foods; use lean meat and poultry; meat free days; include a wide variety of fresh fruit and vegetables into the diet; include food high in omega 3; use healthy cooking methods; cut down on take away meals and processed foods; consume high fibre diet; etc", permittedMarks: [0,2,3,4,5,6], parts: [{"id":"guideline-1","verbatim":"Guideline 1","marks":3,"permittedMarks":[0,2,3]},{"id":"guideline-2","verbatim":"Guideline 2","marks":3,"permittedMarks":[0,2,3]}] },
+    { id: "meal-planning-guidelines-follow", kind: "criterion", verbatim: "two meal planning guidelines to follow when planning meals for a person with high cholesterol", marks: 6, printedAnswer: "follow the food pyramid; reduce consumption of foods high in saturated fats; cut down on salt and salty foods; use lean meat and poultry; meat free days; include a wide variety of fresh fruit and vegetables into the diet; include food high in omega 3; use healthy cooking methods; cut down on take away meals and processed foods; consume high fibre diet; etc", permittedMarks: [0,2,3,4,5,6], parts: [{"id":"guideline-1","verbatim":"Guideline 1","marks":3,"permittedMarks":[0,2,3]},{"id":"guideline-2","verbatim":"Guideline 2","marks":3,"permittedMarks":[0,2,3]}] },
     ],
   } as SecCard,
   {
@@ -3116,7 +3116,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
     { id: "feature", kind: "criterion", verbatim: "Name of feature", marks: 4, permittedMarks: [0,4] },
-    { id: "emphasis-achieved", kind: "criterion", verbatim: "How emphasis is achieved", marks: 4, contextNote: "drawing attention to a feature in the room; use of colour, lighting, shape or pattern.", permittedMarks: [0,2,4] },
+    { id: "emphasis-achieved", kind: "criterion", verbatim: "How emphasis is achieved", marks: 4, printedAnswer: "drawing attention to a feature in the room; use of colour, lighting, shape or pattern.", permittedMarks: [0,2,4] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -3151,7 +3151,7 @@ export const CARDS: SecCard[] = [
     questionText: "Water is one of Ireland’s most valuable resources.\nDescribe how water usage in the home could be reduced in each of the following areas:\n1. Kitchen\n2. Bathroom\n3. Garden",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "water-usage-home-could", kind: "criterion", verbatim: "how water usage in the home could be reduced in each of the following areas", marks: 8, contextNote: "Kitchen: Don’t wash items under running water; fix faulty dripping taps; use economy wash cycles; Keep a jug of water in the fridge instead of running the tap; use the plug when washing dishes; don’t overfill the kettle; re-use water for watering plants; etc\nBathroom: Have a short shower instead of a bath; do not leave the tap running when washing teeth; use an eco-shower head; use correct toilet flush; etc.\nGarden: Install a rain barrel to collect rainwater; use a watering can and not a hose to water plants; choose drought tolerant plants; water plants in the evening to prevent evaporation; fix any leaking hoses; etc", permittedMarks: [0,1,2,3,4,5,6,7,8], parts: [{"id":"answer-1","verbatim":"Answer 1","marks":3,"permittedMarks":[0,2,3]},{"id":"answer-2","verbatim":"Answer 2","marks":3,"permittedMarks":[0,2,3]},{"id":"answer-3","verbatim":"Answer 3","marks":2,"permittedMarks":[0,1,2]}] },
+    { id: "water-usage-home-could", kind: "criterion", verbatim: "how water usage in the home could be reduced in each of the following areas", marks: 8, printedAnswer: "Kitchen: Don’t wash items under running water; fix faulty dripping taps; use economy wash cycles; Keep a jug of water in the fridge instead of running the tap; use the plug when washing dishes; don’t overfill the kettle; re-use water for watering plants; etc\nBathroom: Have a short shower instead of a bath; do not leave the tap running when washing teeth; use an eco-shower head; use correct toilet flush; etc.\nGarden: Install a rain barrel to collect rainwater; use a watering can and not a hose to water plants; choose drought tolerant plants; water plants in the evening to prevent evaporation; fix any leaking hoses; etc", permittedMarks: [0,1,2,3,4,5,6,7,8], parts: [{"id":"answer-1","verbatim":"Answer 1","marks":3,"permittedMarks":[0,2,3]},{"id":"answer-2","verbatim":"Answer 2","marks":3,"permittedMarks":[0,2,3]},{"id":"answer-3","verbatim":"Answer 3","marks":2,"permittedMarks":[0,1,2]}] },
     ],
   } as SecCard,
 ];

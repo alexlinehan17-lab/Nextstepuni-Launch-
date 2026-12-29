@@ -63,10 +63,17 @@ describe('Politics own questions, original context and published assessment', ()
         expect({ ...card, rubric: { ...rubric, allocation: old.rubric.allocation } }).toEqual(old);
       } else if (!OWN_QUESTION_REPAIRS[card.id]) { expect(card).toEqual(old); unchanged += 1; }
     }
-    expect(unchanged).toBe(516);
-    expect(Object.keys(printedParts)).toHaveLength(102);
-    const reviewed = Object.fromEntries(Object.keys(printedParts).map(id => [id, get(id).rubric.allocation]));
+    expect(unchanged).toBe(495);
+    const entries = Object.entries(printedParts);
+    const allocations = (headings: boolean) => Object.fromEntries(entries
+      .filter(([, entry]) => ('heading' in entry) === headings)
+      .map(([id]) => [id, get(id).rubric.allocation]));
+    const reviewed = allocations(false);
+    const captions = allocations(true);
+    expect(Object.keys(reviewed)).toHaveLength(102);
     expect(hash(reviewed)).toBe('78ed137002fcd85326b7c32dbc5a6d944068adb64f0cbf4bddac3472ecf77dec');
+    expect(Object.keys(captions)).toHaveLength(21);
+    expect(hash(captions)).toBe('30c3d954028143cffdc752b6c00d93b3bf036acf704cb17e0887aab1de4167c8');
   });
 
   it.each(evidence.scope)('%s keeps its identity, wording, complete criteria and claim prices', id => {

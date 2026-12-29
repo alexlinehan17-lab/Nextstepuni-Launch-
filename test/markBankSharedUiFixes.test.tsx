@@ -33,6 +33,7 @@ import { CARDS as ECONOMICS_ORDINARY } from '@/components/MarkBank/cards/economi
 import { CARDS as ENGINEERING_HIGHER } from '@/components/MarkBank/cards/engineering/higher';
 import { CARDS as SPANISH_HIGHER } from '@/components/MarkBank/cards/spanish/higher';
 import { CARDS as HISTORY_HIGHER } from '@/components/MarkBank/cards/history/higher';
+import { CARDS as HOME_ECONOMICS_HIGHER } from '@/components/MarkBank/cards/home-economics/higher';
 import { CARDS as BIOLOGY_HIGHER } from '@/components/MarkBank/cards/biology/higher';
 import { CARDS as IRISH_HIGHER } from '@/components/MarkBank/cards/irish/higher';
 import { CARDS as IRISH_ORDINARY } from '@/components/MarkBank/cards/irish/ordinary';
@@ -116,6 +117,47 @@ describe('eng-2015-hl-q7-c-i: a menu on an answer route', () => {
     expect(screen.getByRole('heading', { name: 'Route A' })).toBeInTheDocument();
     expect(screen.getByRole('heading', { name: 'Route B' })).toBeInTheDocument();
     expect(screen.queryByRole('button', { name: /^Select all in/ })).not.toBeInTheDocument();
+  });
+});
+
+describe('answer choices', () => {
+  test('a long route label wraps within the question and reveals only the chosen scheme', () => {
+    const c = card(HOME_ECONOMICS_HIGHER, 'he-2020-hl-sc-q1bii') as SecQuestionCard;
+    const { baseElement } = renderSession(c);
+    const loan = option('Rebuilding Ireland Home Loan (Home Choice Loan/ Local Authority Mortgage)');
+    expect(loan).toHaveClass('max-w-full', 'whitespace-normal');
+    expect(loan).not.toHaveClass('whitespace-nowrap');
+    fireEvent.click(loan);
+    expect(loan).toHaveAttribute('aria-pressed', 'true');
+    reveal();
+    const answer = baseElement.querySelector('.mb-scheme-reveal');
+    expect(answer).toHaveTextContent('Rebuilding Ireland Home Loan');
+    expect(answer).toHaveTextContent('government based loan provided by local authorities');
+    expect(answer).not.toHaveTextContent('Housing Assistance Payment');
+  });
+});
+
+describe('answers with a qualification', () => {
+  test('the original year precedes the historical pay figure exactly once after reveal', () => {
+    const c = card(HOME_ECONOMICS_HIGHER, 'he-2023-hl-sc-q3cii') as SecQuestionCard;
+    const { baseElement } = renderSession(c);
+    expect(baseElement).not.toHaveTextContent('€7.91');
+    reveal();
+    const context = screen.getByText(/Published 2023 examination guidance/);
+    const answer = screen.getByText(/€7\.91/);
+    expect(context.nextElementSibling).toBe(answer);
+    expect(answer).toHaveClass('mb-printed-answer');
+    expect(baseElement.textContent?.split('Published 2023 examination guidance')).toHaveLength(2);
+  });
+
+  test('a routine marking instruction still follows the printed working', () => {
+    const c = card(HOME_ECONOMICS_HIGHER, 'he-2020-hl-sc-q1cii') as SecQuestionCard;
+    const { baseElement } = renderSession(c);
+    reveal();
+    const text = baseElement.textContent!;
+    const working = text.indexOf('Ground source heat pump:');
+    expect(working).toBeGreaterThan(-1);
+    expect(text.indexOf('NB. Accept well labelled diagram/s.')).toBeGreaterThan(working);
   });
 });
 

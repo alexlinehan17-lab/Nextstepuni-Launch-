@@ -2103,7 +2103,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
     { id: "r-1", kind: "point", verbatim: "Objective or biased", marks: 2 },
-    { id: "r-2", kind: "criterion", verbatim: "Reasons given for selecting phrase", marks: 8, contextNote: "Examples: If it is true that masked and armed men blocked roads, it is objective; If it is true that workers were threatened at workplaces such as H & W, it is objective; If it is not true that such things happened, it is biased. — Mark quality of explanation on its merits. — Max = 10M", permittedMarks: [0,4,8] },
+    { id: "r-2", kind: "criterion", verbatim: "Reasons given for selecting phrase", marks: 8, contextNote: "Mark quality of explanation on its merits. — Max = 10M", printedAnswer: "Examples: If it is true that masked and armed men blocked roads, it is objective; If it is true that workers were threatened at workplaces such as H & W, it is objective; If it is not true that such things happened, it is biased.", permittedMarks: [0,4,8] },
     ],
     sourceMaterial: {
           "kind": "source-text",

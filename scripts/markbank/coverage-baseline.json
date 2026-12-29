@@ -154,7 +154,7 @@
   },
   "classical-studies": {
     "cards": 1032,
-    "contentHash": "5d9613bdbcb9ed9d",
+    "contentHash": "ba7c24262ef44cd0",
     "coveragePct": 41.4,
     "covered": 1066,
     "excluded": 9,
@@ -184,7 +184,7 @@
   },
   "construction-studies": {
     "cards": 1310,
-    "contentHash": "be4fae6400bcec97",
+    "contentHash": "b542a01c957efa5f",
     "coveragePct": 100.0,
     "covered": 874,
     "excluded": 0,
@@ -409,7 +409,7 @@
   },
   "history": {
     "cards": 4943,
-    "contentHash": "156225a37b176173",
+    "contentHash": "4f630fbfb016057b",
     "coveragePct": 100.0,
     "covered": 4943,
     "excluded": 0,
@@ -424,7 +424,7 @@
   },
   "home-economics": {
     "cards": 1953,
-    "contentHash": "3d89e4550322fde6",
+    "contentHash": "ab09e9b56d78a65a",
     "coveragePct": 100.0,
     "covered": 1908,
     "excluded": 0,
@@ -499,7 +499,7 @@
   },
   "jc-applied-technology": {
     "cards": 209,
-    "contentHash": "1615e0733a0b882a",
+    "contentHash": "ab5bd299022dd49f",
     "coveragePct": 100.0,
     "covered": 229,
     "excluded": 0,
@@ -529,7 +529,7 @@
   },
   "jc-classics": {
     "cards": 352,
-    "contentHash": "ebae4a8f5d1ccc2a",
+    "contentHash": "80531c192699f1d7",
     "coveragePct": 100.0,
     "covered": 514,
     "excluded": 0,
@@ -544,7 +544,7 @@
   },
   "jc-engineering": {
     "cards": 252,
-    "contentHash": "889eb46da603c172",
+    "contentHash": "0627110a95792289",
     "coveragePct": 100.0,
     "covered": 265,
     "excluded": 0,
@@ -589,7 +589,7 @@
   },
   "jc-geography": {
     "cards": 342,
-    "contentHash": "954e149873a84011",
+    "contentHash": "9861d414eafb72e2",
     "coveragePct": 100.0,
     "covered": 351,
     "excluded": 0,
@@ -634,7 +634,7 @@
   },
   "jc-history": {
     "cards": 194,
-    "contentHash": "713d1cc25a0fca90",
+    "contentHash": "b34e24cfa1186dc8",
     "coveragePct": 100.0,
     "covered": 222,
     "excluded": 0,
@@ -649,7 +649,7 @@
   },
   "jc-home-economics": {
     "cards": 163,
-    "contentHash": "d3294a58368140c1",
+    "contentHash": "9b12fabbf0d93671",
     "coveragePct": 100.0,
     "covered": 172,
     "excluded": 0,
@@ -739,7 +739,7 @@
   },
   "jc-music": {
     "cards": 166,
-    "contentHash": "65da9780cb90c4ab",
+    "contentHash": "873120c5f25aa1d7",
     "coveragePct": 100.0,
     "covered": 233,
     "excluded": 0,
@@ -769,7 +769,7 @@
   },
   "jc-science": {
     "cards": 369,
-    "contentHash": "e171f3fc7a78484f",
+    "contentHash": "d4f41dd19918e30a",
     "coveragePct": 100.0,
     "covered": 440,
     "excluded": 0,
@@ -799,7 +799,7 @@
   },
   "jc-wood-technology": {
     "cards": 163,
-    "contentHash": "03d22201eb3db109",
+    "contentHash": "9fa0bdfc9269c6a7",
     "coveragePct": 100.0,
     "covered": 165,
     "excluded": 0,
@@ -859,7 +859,7 @@
   },
   "lcvp": {
     "cards": 905,
-    "contentHash": "0729f461b3bae7e2",
+    "contentHash": "a24ce1d268f6c0ab",
     "coveragePct": 100.0,
     "covered": 819,
     "excluded": 0,
@@ -919,7 +919,7 @@
   },
   "maths": {
     "cards": 5188,
-    "contentHash": "37a1b447691769cf",
+    "contentHash": "3845e48d5a72ff34",
     "coveragePct": 100.0,
     "covered": 5702,
     "excluded": 0,
@@ -1024,7 +1024,7 @@
   },
   "politics-and-society": {
     "cards": 623,
-    "contentHash": "34e7de438f3c67fc",
+    "contentHash": "10f640d308184612",
     "coveragePct": 100.0,
     "covered": 623,
     "excluded": 0,
@@ -1054,7 +1054,7 @@
   },
   "religious-education": {
     "cards": 786,
-    "contentHash": "c9ab4d1bbf7db300",
+    "contentHash": "112f7988005812c8",
     "coveragePct": 100.0,
     "covered": 786,
     "excluded": 0,

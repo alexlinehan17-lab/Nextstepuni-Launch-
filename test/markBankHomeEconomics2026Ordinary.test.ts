@@ -38,8 +38,9 @@ describe('2026 Ordinary Home Economics independently reviewed main sitting', () 
     expect(get('sa-q4-source').rows[0].permittedMarks).toEqual([0, 1, 2]);
     expect(get('sa-q11').rows[0].verbatim).toContain('sewage');
     expect(get('sa-q14').rows[1].verbatim).toContain('catches fire easily');
-    expect(get('sa-q12').rows[0].contextNote).toContain('information on energy efficiency');
+    expect(get('sa-q12').rows[0].printedAnswer).toContain('information on energy efficiency');
     expect(get('sa-q12').rows[0].contextNote).not.toContain('information14.');
+    expect(get('sa-q12').rows[0].printedAnswer).not.toContain('information14.');
     expect(anchors.q.map(q => q.n)).toEqual(Array.from({ length: 14 }, (_, i) => String(i + 1)));
   });
   it('retains all ten original figure groups with complete data and source context', () => {
@@ -57,6 +58,8 @@ describe('2026 Ordinary Home Economics independently reviewed main sitting', () 
   it('keeps paired responses and compulsory headings without inventing extra quotas', () => {
     expect(get('sb-q1b').rows.map(r => r.marks)).toEqual([4, 4]);
     expect(get('sb-q1b').rows[0].verbatim).toContain('green salad');
+    expect(get('sb-q1b').rows[1].printedAnswer).toMatch(/attractive colour; etc\.$/);
+    expect(get('sc-q1aiii').rows[1].printedAnswer).toMatch(/as the home owner; etc\.$/);
     expect(get('sb-q1c').rows.map(r => r.marks)).toEqual([12, 8, 4]);
     expect(get('sb-q2a').rows.map(r => r.marks)).toEqual([5, 5, 10]);
     expect(get('sb-q4a').rows.map(r => r.marks)).toEqual([6, 8, 6]);
@@ -70,12 +73,12 @@ describe('2026 Ordinary Home Economics independently reviewed main sitting', () 
     expect(get('sb-q2b').taskGroups?.map(g => g.marks)).toEqual([6, 6, 6]);
     expect(get('sb-q2b').rows.map(r => r.marks)).toEqual([4, 2, 4, 2, 4, 2]);
     for (const r of get('sb-q2b').rows.filter(r => r.id.startsWith('beverage'))) expect(r.permittedMarks).toEqual([0, 2]);
-    expect(get('sb-q2b').rows[2].contextNote).toContain('Quiche Lorraine');
-    expect(get('sb-q2b').rows[4].contextNote).toContain('Lasagne and green salad');
+    expect(get('sb-q2b').rows[2].printedAnswer).toContain('Quiche Lorraine');
+    expect(get('sb-q2b').rows[4].printedAnswer).toContain('Lasagne and green salad');
     expect(get('sc-q4aii').taskGroups?.map(g => g.marks)).toEqual([6, 6, 8]);
     expect(get('sc-q4aii').rows.map(r => r.marks)).toEqual([4, 2, 4, 2, 2, 4, 2]);
     expect(get('sc-q4aii').rows[5].permittedMarks).toEqual([0, 2, 4]);
-    expect(get('sc-q4aii').rows[4].contextNote).toContain('Chicken and broccoli bake with mashed potatoes');
+    expect(get('sc-q4aii').rows[4].printedAnswer).toContain('Chicken and broccoli bake with mashed potatoes');
   });
   it('retains the asymmetric crest and colour-method allocations with whole law profiles', () => {
     expect(get('sc-q2aii').rows.map(r => r.permittedMarks)).toEqual([[0, 2, 4], [0, 2, 3]]);
@@ -85,6 +88,10 @@ describe('2026 Ordinary Home Economics independently reviewed main sitting', () 
     expect(get('sc-q2b').rows[1].parts).toHaveLength(3);
     expect(get('sc-q2b').rows[0].verbatim).toContain('Tie-dyeing');
     expect(get('sc-q3aiii').answerVariants).toHaveLength(6);
+    const laws = get('sc-q3aiii').answerVariants!;
+    expect(laws[1].rows[1].printedAnswer).toMatch(/ill health; etc\.$/);
+    expect(laws[5].rows[0].printedAnswer).toBe('National Minimum Wage Order');
+    expect(laws[5].rows[1].printedAnswer).toBe('sets out minimum wage to be paid to workers; etc.');
     for (const v of get('sc-q3aiii').answerVariants ?? []) expect(v.rows.map(r => r.marks)).toEqual([5, 10]);
   });
   it('maps every reviewed task to its source paper/scheme group and canonical topic', () => {

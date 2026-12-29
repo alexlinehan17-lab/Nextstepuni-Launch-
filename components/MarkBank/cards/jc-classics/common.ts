@@ -101,7 +101,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain why two gods/ goddesses in part (a) are associated with their symbols.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "good-explanation", kind: "criterion", verbatim: "good explanation", marks: 6, contextNote: "6 marks: 3 marks each explanation\n3 marks: good explanation\n1 mark: valid point, no explanation", permittedMarks: [0,1,2,3,4,6], parts: [{"id":"explanation-1","verbatim":"Explanation 1","marks":3,"permittedMarks":[0,1,3]},{"id":"explanation-2","verbatim":"Explanation 2","marks":3,"permittedMarks":[0,1,3]}] },
+    { id: "good-explanation", kind: "criterion", verbatim: "6 marks: 3 marks each explanation", marks: 6, contextNote: "3 marks: good explanation\n1 mark: valid point, no explanation", permittedMarks: [0,1,2,3,4,6], parts: [{"id":"explanation-1","verbatim":"Explanation 1","marks":3,"permittedMarks":[0,1,3]},{"id":"explanation-2","verbatim":"Explanation 2","marks":3,"permittedMarks":[0,1,3]}] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -136,7 +136,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why do you think the Greeks and Romans used symbols to represent gods and goddesses?",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
-    { id: "good-understanding-detailed-information", kind: "criterion", verbatim: "good understanding, detailed information", marks: 9, contextNote: "9 marks: good understanding, detailed information\n6 marks: some understanding, mostly general information\n3 marks: very basic statement", permittedMarks: [0,3,6,9] },
+    { id: "good-understanding-detailed-information", kind: "criterion", verbatim: "9 marks: good understanding, detailed information", marks: 9, contextNote: "6 marks: some understanding, mostly general information\n3 marks: very basic statement", permittedMarks: [0,3,6,9] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -171,8 +171,8 @@ export const CARDS: SecCard[] = [
     questionText: "(a) Name and describe four features of classical architecture shown in Image A.",
     tariffModel: {"kind":"fixed"}, totalMarks: 20,
     rows: [
-    { id: "correct-feature", kind: "criterion", verbatim: "correct feature", marks: 4, contextNote: "20 marks, 5 marks each feature.\n1 mark for each correct feature", permittedMarks: [0,1,2,3,4], parts: [{"id":"feature-1","verbatim":"Feature 1","marks":1,"permittedMarks":[0,1]},{"id":"feature-2","verbatim":"Feature 2","marks":1,"permittedMarks":[0,1]},{"id":"feature-3","verbatim":"Feature 3","marks":1,"permittedMarks":[0,1]},{"id":"feature-4","verbatim":"Feature 4","marks":1,"permittedMarks":[0,1]}] },
-    { id: "good-description", kind: "criterion", verbatim: "good description", marks: 16, contextNote: "4 marks: good description\n2 marks: very basic description", permittedMarks: [0,2,4,6,8,10,12,14,16], parts: [{"id":"description-1","verbatim":"Description 1","marks":4,"permittedMarks":[0,2,4]},{"id":"description-2","verbatim":"Description 2","marks":4,"permittedMarks":[0,2,4]},{"id":"description-3","verbatim":"Description 3","marks":4,"permittedMarks":[0,2,4]},{"id":"description-4","verbatim":"Description 4","marks":4,"permittedMarks":[0,2,4]}] },
+    { id: "correct-feature", kind: "criterion", verbatim: "20 marks, 5 marks each feature.", marks: 4, contextNote: "1 mark for each correct feature", permittedMarks: [0,1,2,3,4], parts: [{"id":"feature-1","verbatim":"Feature 1","marks":1,"permittedMarks":[0,1]},{"id":"feature-2","verbatim":"Feature 2","marks":1,"permittedMarks":[0,1]},{"id":"feature-3","verbatim":"Feature 3","marks":1,"permittedMarks":[0,1]},{"id":"feature-4","verbatim":"Feature 4","marks":1,"permittedMarks":[0,1]}] },
+    { id: "good-description", kind: "criterion", verbatim: "4 marks: good description", marks: 16, contextNote: "2 marks: very basic description", permittedMarks: [0,2,4,6,8,10,12,14,16], parts: [{"id":"description-1","verbatim":"Description 1","marks":4,"permittedMarks":[0,2,4]},{"id":"description-2","verbatim":"Description 2","marks":4,"permittedMarks":[0,2,4]},{"id":"description-3","verbatim":"Description 3","marks":4,"permittedMarks":[0,2,4]},{"id":"description-4","verbatim":"Description 4","marks":4,"permittedMarks":[0,2,4]}] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -207,7 +207,7 @@ export const CARDS: SecCard[] = [
     questionText: "(b) Explain what you have learnt from comparing a building in your local area with a building in ancient Rome. Make two points.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "good-explanation-specific-detail", kind: "criterion", verbatim: "good explanation, specific detail about link between local area and ancient Rome", marks: 10, contextNote: "10 marks, 5 marks each point:\n5 marks: good explanation, specific detail about link between local area and ancient Rome\n2 marks: very basic statement, lacking detail", permittedMarks: [0,2,4,5,7,10], parts: [{"id":"point-1","verbatim":"Point 1","marks":5,"permittedMarks":[0,2,5]},{"id":"point-2","verbatim":"Point 2","marks":5,"permittedMarks":[0,2,5]}] },
+    { id: "good-explanation-specific-detail", kind: "criterion", verbatim: "10 marks, 5 marks each point:", marks: 10, contextNote: "5 marks: good explanation, specific detail about link between local area and ancient Rome\n2 marks: very basic statement, lacking detail", permittedMarks: [0,2,4,5,7,10], parts: [{"id":"point-1","verbatim":"Point 1","marks":5,"permittedMarks":[0,2,5]},{"id":"point-2","verbatim":"Point 2","marks":5,"permittedMarks":[0,2,5]}] },
     ],
   } as SecCard,
   {
@@ -220,7 +220,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss three aspects of Roman history, society or public life which you explored in your study of Roman buildings, structures and public spaces.",
     tariffModel: {"kind":"fixed"}, totalMarks: 30,
     rows: [
-    { id: "good-discussion-developed-point", kind: "criterion", verbatim: "good discussion, developed point with detailed evidence from building, structure public space", marks: 30, contextNote: "30 marks, 10 marks each aspect:\n10 marks: good discussion, developed point with detailed evidence from building, structure public space\n8 marks: some discussion, good point and evidence, refers to building, structure public space\n6 marks: good information, lacks discussion, or specific details refers to building, structure public space\n4 marks: basic / mostly general information\n2 marks: very basic statement; repeats information from another aspect without development.", permittedMarks: [0,2,4,6,8,10,12,14,16,18,20,22,24,26,28,30], parts: [{"id":"aspect-1","verbatim":"Aspect 1","marks":10,"permittedMarks":[0,2,4,6,8,10]},{"id":"aspect-2","verbatim":"Aspect 2","marks":10,"permittedMarks":[0,2,4,6,8,10]},{"id":"aspect-3","verbatim":"Aspect 3","marks":10,"permittedMarks":[0,2,4,6,8,10]}] },
+    { id: "good-discussion-developed-point", kind: "criterion", verbatim: "30 marks, 10 marks each aspect:", marks: 30, contextNote: "10 marks: good discussion, developed point with detailed evidence from building, structure public space\n8 marks: some discussion, good point and evidence, refers to building, structure public space\n6 marks: good information, lacks discussion, or specific details refers to building, structure public space\n4 marks: basic / mostly general information\n2 marks: very basic statement; repeats information from another aspect without development.", permittedMarks: [0,2,4,6,8,10,12,14,16,18,20,22,24,26,28,30], parts: [{"id":"aspect-1","verbatim":"Aspect 1","marks":10,"permittedMarks":[0,2,4,6,8,10]},{"id":"aspect-2","verbatim":"Aspect 2","marks":10,"permittedMarks":[0,2,4,6,8,10]},{"id":"aspect-3","verbatim":"Aspect 3","marks":10,"permittedMarks":[0,2,4,6,8,10]}] },
     ],
   } as SecCard,
   {
@@ -234,8 +234,8 @@ export const CARDS: SecCard[] = [
     questionText: "(a) Briefly describe two historical sources that you would use to prepare for your guided tour.\n(b) Explain how you would use one of the sources named in part (a) to prepare for your tour.",
     tariffModel: {"kind":"fixed"}, totalMarks: 18,
     rows: [
-    { id: "sources-detailed-description-both", kind: "criterion", verbatim: "two sources, detailed description of both", marks: 10, contextNote: "10 marks: two sources, detailed description of both\n7 marks: two sources, detailed description of one\n4 marks: at least one source described, mostly general information\n2 marks: at least one source mentioned", permittedMarks: [0,2,4,7,10] },
-    { id: "good-explanation-detailed-information", kind: "criterion", verbatim: "good explanation, detailed information", marks: 8, contextNote: "8 marks: good explanation, detailed information\n5 marks: some explanation, lacking details\n2 marks: very basic statement", permittedMarks: [0,2,5,8] },
+    { id: "sources-detailed-description-both", kind: "criterion", verbatim: "10 marks: two sources, detailed description of both", marks: 10, contextNote: "7 marks: two sources, detailed description of one\n4 marks: at least one source described, mostly general information\n2 marks: at least one source mentioned", permittedMarks: [0,2,4,7,10] },
+    { id: "good-explanation-detailed-information", kind: "criterion", verbatim: "8 marks: good explanation, detailed information", marks: 8, contextNote: "5 marks: some explanation, lacking details\n2 marks: very basic statement", permittedMarks: [0,2,5,8] },
     ],
   } as SecCard,
   {
@@ -249,7 +249,7 @@ export const CARDS: SecCard[] = [
     questionText: "What would you consider to be the highlight of your tour? You may include details about architecture, decoration, layout, and history of the building, structure or site.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "very-good-engagement-detailed", kind: "criterion", verbatim: "very good engagement, detailed information, focus on highlight", marks: 12, contextNote: "12 marks: very good engagement, detailed information, focus on highlight\n9 marks: good engagement, lacking in detail or focus\n6 marks: some engagement, mostly general points\n3 marks: very basic statement", permittedMarks: [0,3,6,9,12] },
+    { id: "very-good-engagement-detailed", kind: "criterion", verbatim: "12 marks: very good engagement, detailed information, focus on highlight", marks: 12, contextNote: "9 marks: good engagement, lacking in detail or focus\n6 marks: some engagement, mostly general points\n3 marks: very basic statement", permittedMarks: [0,3,6,9,12] },
     ],
   } as SecCard,
   {
@@ -301,8 +301,8 @@ export const CARDS: SecCard[] = [
     questionText: "(b) Give two other Latin phrases or abbreviations that you know, and explain the English meaning of each one.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "correct-latin-phrase", kind: "criterion", verbatim: "correct Latin phrase", marks: 4, contextNote: "10 marks: 5 marks each\n2 marks: correct Latin phrase\n1 mark: partially correct Latin phrase", permittedMarks: [0,1,2,3,4], parts: [{"id":"latin phrase-1","verbatim":"Latin phrase 1","marks":2,"permittedMarks":[0,1,2]},{"id":"latin phrase-2","verbatim":"Latin phrase 2","marks":2,"permittedMarks":[0,1,2]}] },
-    { id: "full-explanation-meaning", kind: "criterion", verbatim: "full explanation of meaning", marks: 6, contextNote: "3 marks: full explanation of meaning\n1 mark: partial explanation", permittedMarks: [0,1,2,3,4,6], parts: [{"id":"meaning-1","verbatim":"Meaning 1","marks":3,"permittedMarks":[0,1,3]},{"id":"meaning-2","verbatim":"Meaning 2","marks":3,"permittedMarks":[0,1,3]}] },
+    { id: "correct-latin-phrase", kind: "criterion", verbatim: "10 marks: 5 marks each", marks: 4, contextNote: "2 marks: correct Latin phrase\n1 mark: partially correct Latin phrase", permittedMarks: [0,1,2,3,4], parts: [{"id":"latin phrase-1","verbatim":"Latin phrase 1","marks":2,"permittedMarks":[0,1,2]},{"id":"latin phrase-2","verbatim":"Latin phrase 2","marks":2,"permittedMarks":[0,1,2]}] },
+    { id: "full-explanation-meaning", kind: "criterion", verbatim: "3 marks: full explanation of meaning", marks: 6, contextNote: "1 mark: partial explanation", permittedMarks: [0,1,2,3,4,6], parts: [{"id":"meaning-1","verbatim":"Meaning 1","marks":3,"permittedMarks":[0,1,3]},{"id":"meaning-2","verbatim":"Meaning 2","marks":3,"permittedMarks":[0,1,3]}] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -371,8 +371,8 @@ export const CARDS: SecCard[] = [
     questionText: "(b) Choose three of the English words below and give one Latin word which each derives from.\nurban; empire; senatorial; legal; judicial; nautical.\n(c) Explain the connection between the meaning of one English word from parts (a) or (b) and the meaning of the Latin word it derives from.",
     tariffModel: {"kind":"fixed"}, totalMarks: 14,
     rows: [
-    { id: "correct-latin-word", kind: "criterion", verbatim: "correct Latin word", marks: 8, contextNote: "8 marks: 4+2+2 (in any order)\n4 or 2 marks: for each correct Latin word\n1 mark: partially correct word", permittedMarks: [0,1,2,3,4,5,6,7,8], parts: [{"id":"latin word-1","verbatim":"Latin word 1","marks":4,"permittedMarks":[0,1,4]},{"id":"latin word-2","verbatim":"Latin word 2","marks":2,"permittedMarks":[0,1,2]},{"id":"latin word-3","verbatim":"Latin word 3","marks":2,"permittedMarks":[0,1,2]}] },
-    { id: "full-explanation-connection-between", kind: "criterion", verbatim: "full explanation of the connection between English meaning and Latin word", marks: 6, contextNote: "6 marks banded\n6 marks full explanation of the connection between English meaning and Latin word\n4 mark partial explanation\n2 mark very basic statement or mostly inaccurate explanation", permittedMarks: [0,2,4,6] },
+    { id: "correct-latin-word", kind: "criterion", verbatim: "8 marks: 4+2+2 (in any order)", marks: 8, contextNote: "4 or 2 marks: for each correct Latin word\n1 mark: partially correct word", permittedMarks: [0,1,2,3,4,5,6,7,8], parts: [{"id":"latin word-1","verbatim":"Latin word 1","marks":4,"permittedMarks":[0,1,4]},{"id":"latin word-2","verbatim":"Latin word 2","marks":2,"permittedMarks":[0,1,2]},{"id":"latin word-3","verbatim":"Latin word 3","marks":2,"permittedMarks":[0,1,2]}] },
+    { id: "full-explanation-connection-between", kind: "criterion", verbatim: "6 marks banded", marks: 6, contextNote: "6 marks full explanation of the connection between English meaning and Latin word\n4 mark partial explanation\n2 mark very basic statement or mostly inaccurate explanation", permittedMarks: [0,2,4,6] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -924,7 +924,7 @@ export const CARDS: SecCard[] = [
     questionText: "In your opinion, was Aeneas successful in helping his family to escape from Troy? Give reasons for your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
-    { id: "good-explanation-fully-accurate", kind: "criterion", verbatim: "good explanation, fully accurate", marks: 7, contextNote: "Candidates will not be penalised for including additional incorrect information\nCandidates may be awarded partial credit for answers that include:\nRelevant information based on their understanding of individual words/ phrases\nRelevant information based on their general understanding of the passage\n7 marks banded:\n7 marks: good explanation, fully accurate\n4 marks: some explanation, mostly accurate\n2 marks: states opinion", permittedMarks: [0,2,4,7] },
+    { id: "good-explanation-fully-accurate", kind: "criterion", verbatim: "7 marks banded:", marks: 7, contextNote: "7 marks: good explanation, fully accurate\n4 marks: some explanation, mostly accurate\n2 marks: states opinion", printedAnswer: "Candidates will not be penalised for including additional incorrect information\nCandidates may be awarded partial credit for answers that include:\nRelevant information based on their understanding of individual words/ phrases\nRelevant information based on their general understanding of the passage", permittedMarks: [0,2,4,7] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -1022,7 +1022,7 @@ export const CARDS: SecCard[] = [
     questionText: "In your opinion, what was Penelope’s greatest strength? Support your answer with evidence from the passage.",
     tariffModel: {"kind":"fixed"}, totalMarks: 14,
     rows: [
-    { id: "very-good-discussion-developed", kind: "criterion", verbatim: "very good discussion, developed points, supported by specific evidence in the story", marks: 14, contextNote: "14 marks: very good discussion, developed points, supported by specific evidence in the story\n12 marks: good discussion, good points, supported by some evidence in the story\n9 marks: general discussion, lacks detail and development, reference to the story\n6 marks: basic explanation, lacking details or evidence\n3 marks: very basic statement or example", permittedMarks: [0,3,6,9,12,14] },
+    { id: "very-good-discussion-developed", kind: "criterion", verbatim: "14 marks: very good discussion, developed points, supported by specific evidence in the story", marks: 14, contextNote: "12 marks: good discussion, good points, supported by some evidence in the story\n9 marks: general discussion, lacks detail and development, reference to the story\n6 marks: basic explanation, lacking details or evidence\n3 marks: very basic statement or example", permittedMarks: [0,3,6,9,12,14] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -1057,7 +1057,7 @@ export const CARDS: SecCard[] = [
     questionText: "Do you think that the final paragraph in this passage makes for a good ending to the story? Give reasons for your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "good-explanation-opinion-detailed", kind: "criterion", verbatim: "good explanation of opinion, detailed evidence from story, focus on good ending", marks: 6, contextNote: "6 marks: good explanation of opinion, detailed evidence from story, focus on good ending\n4 marks: some explanation, lacks detail or focus\n2 marks: very basic statement", permittedMarks: [0,2,4,6] },
+    { id: "good-explanation-opinion-detailed", kind: "criterion", verbatim: "6 marks: good explanation of opinion, detailed evidence from story, focus on good ending", marks: 6, contextNote: "4 marks: some explanation, lacks detail or focus\n2 marks: very basic statement", permittedMarks: [0,2,4,6] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -1258,8 +1258,8 @@ export const CARDS: SecCard[] = [
     questionText: "(b) Choose three of the English words below and give one Ancient Greek word which each derives from.\nacoustics; philanthropist; protagonist; geography; megaphone; democracy.\n(c) Explain the connection between the meaning of one English word from parts (a) or (b) and the meaning of the Ancient Greek word which it derives from.",
     tariffModel: {"kind":"fixed"}, totalMarks: 14,
     rows: [
-    { id: "fully-correct-greek-derivative", kind: "criterion", verbatim: "fully correct Greek derivative", marks: 8, contextNote: "8 marks: 4+2+2 (in any order)\n4 or 2 marks: fully correct Greek derivative\n1 mark: partially correct", permittedMarks: [0,1,2,3,4,5,6,7,8], parts: [{"id":"greek word-1","verbatim":"Greek word 1","marks":4,"permittedMarks":[0,1,4]},{"id":"greek word-2","verbatim":"Greek word 2","marks":2,"permittedMarks":[0,1,2]},{"id":"greek word-3","verbatim":"Greek word 3","marks":2,"permittedMarks":[0,1,2]}] },
-    { id: "full-explanation-connection-between", kind: "criterion", verbatim: "full explanation of the connection between English meaning and Ancient Greek word", marks: 6, contextNote: "6 marks banded\n6 marks: full explanation of the connection between English meaning and Ancient Greek word\n4 marks: partial explanation\n2 marks: very basic statement or mostly inaccurate explanation", permittedMarks: [0,2,4,6] },
+    { id: "fully-correct-greek-derivative", kind: "criterion", verbatim: "8 marks: 4+2+2 (in any order)", marks: 8, contextNote: "4 or 2 marks: fully correct Greek derivative\n1 mark: partially correct", permittedMarks: [0,1,2,3,4,5,6,7,8], parts: [{"id":"greek word-1","verbatim":"Greek word 1","marks":4,"permittedMarks":[0,1,4]},{"id":"greek word-2","verbatim":"Greek word 2","marks":2,"permittedMarks":[0,1,2]},{"id":"greek word-3","verbatim":"Greek word 3","marks":2,"permittedMarks":[0,1,2]}] },
+    { id: "full-explanation-connection-between", kind: "criterion", verbatim: "6 marks banded", marks: 6, contextNote: "6 marks: full explanation of the connection between English meaning and Ancient Greek word\n4 marks: partial explanation\n2 marks: very basic statement or mostly inaccurate explanation", permittedMarks: [0,2,4,6] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -1929,7 +1929,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
     { id: "correct-couple", kind: "criterion", verbatim: "correct name in the couple", marks: 4, contextNote: "10 marks: 4 marks (2+2) for each correct name in the couple", permittedMarks: [0,2,4], parts: [{"id":"name-1","verbatim":"Name 1","marks":2,"permittedMarks":[0,2]},{"id":"name-2","verbatim":"Name 2","marks":2,"permittedMarks":[0,2]}] },
-    { id: "good-description-image", kind: "criterion", verbatim: "good description of image", marks: 6, contextNote: "+ 6 marks banded description:\n6 marks: good description of image\n4 marks: some description of image\n2 marks: very basic statement about image", permittedMarks: [0,2,4,6] },
+    { id: "good-description-image", kind: "criterion", verbatim: "+ 6 marks banded description:", marks: 6, contextNote: "6 marks: good description of image\n4 marks: some description of image\n2 marks: very basic statement about image", permittedMarks: [0,2,4,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -1964,7 +1964,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss the theme of love or marriage in Greek/ Roman myth. Support your answer with examples from any two myths you studied. You may refer to myths shown in Images A–E.",
     tariffModel: {"kind":"fixed"}, totalMarks: 14,
     rows: [
-    { id: "very-good-discusion-developed", kind: "criterion", verbatim: "very good discusion, developed points, supported by detailed examples of 2 myths", marks: 14, contextNote: "14 marks: very good discusion, developed points, supported by detailed examples of 2 myths\n12 marks: good discusion, some development of points, supported by examples of 2 myths\n9 marks: general discussion, lacks detail and development, examples from at least one myth\n6 marks: engagement with question, attempt at discussion\n3 marks: very basic statement", permittedMarks: [0,3,6,9,12,14] },
+    { id: "very-good-discusion-developed", kind: "criterion", verbatim: "14 marks: very good discusion, developed points, supported by detailed examples of 2 myths", marks: 14, contextNote: "12 marks: good discusion, some development of points, supported by examples of 2 myths\n9 marks: general discussion, lacks detail and development, examples from at least one myth\n6 marks: engagement with question, attempt at discussion\n3 marks: very basic statement", permittedMarks: [0,3,6,9,12,14] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -1999,7 +1999,7 @@ export const CARDS: SecCard[] = [
     questionText: "In your opinion, are myths about love or marriage relevant in today's world? Explain your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "good-explanation-opinion-detailed", kind: "criterion", verbatim: "good explanation of opinion, detailed evidence, focus on relevance", marks: 6, contextNote: "6 marks: good explanation of opinion, detailed evidence, focus on relevance\n4 marks: some explanation, lacks detail or focus\n2 marks: very basic statement", permittedMarks: [0,2,4,6] },
+    { id: "good-explanation-opinion-detailed", kind: "criterion", verbatim: "6 marks: good explanation of opinion, detailed evidence, focus on relevance", marks: 6, contextNote: "4 marks: some explanation, lacks detail or focus\n2 marks: very basic statement", permittedMarks: [0,2,4,6] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -2034,7 +2034,7 @@ export const CARDS: SecCard[] = [
     questionText: "(a) Use Text A and Text B to answer the questions below.\n(i) What evidence is there in Text A and Text B that female gladiator contests were rare?",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "valid-evidence-both-texts", kind: "criterion", verbatim: "valid evidence from both texts", marks: 5, contextNote: "5 marks banded (3+2)\n5 marks: valid evidence from both texts\n3 marks: valid evidence from one text", permittedMarks: [0,3,5] },
+    { id: "valid-evidence-both-texts", kind: "criterion", verbatim: "5 marks banded (3+2)", marks: 5, contextNote: "5 marks: valid evidence from both texts\n3 marks: valid evidence from one text", permittedMarks: [0,3,5] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -2069,7 +2069,7 @@ export const CARDS: SecCard[] = [
     questionText: "(a) Use Text A and Text B to answer the questions below.\n(ii) Explain what we learn from Text B about attitudes to women in ancient Rome.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "good-explanation-specific-evidence", kind: "criterion", verbatim: "good explanation, specific evidence from Text B", marks: 5, contextNote: "5 marks: good explanation, specific evidence from Text B\n3 marks: some explanation, reference to evidence in Text B\n1 mark: very basic point", permittedMarks: [0,1,3,5] },
+    { id: "good-explanation-specific-evidence", kind: "criterion", verbatim: "5 marks: good explanation, specific evidence from Text B", marks: 5, contextNote: "3 marks: some explanation, reference to evidence in Text B\n1 mark: very basic point", permittedMarks: [0,1,3,5] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -2104,7 +2104,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe another type of public entertainment in ancient Greece or Rome. You may not write about gladiators.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "very-detailed-description-public", kind: "criterion", verbatim: "very detailed description of public entertainment", marks: 10, contextNote: "10 marks: very detailed description of public entertainment\n7 marks: detailed description of public entertainment\n4 marks: mostly general information about public entertainment\n2 marks: very basic or mostly inaccurate; or writes about gladiators", permittedMarks: [0,2,4,7,10] },
+    { id: "very-detailed-description-public", kind: "criterion", verbatim: "10 marks: very detailed description of public entertainment", marks: 10, contextNote: "7 marks: detailed description of public entertainment\n4 marks: mostly general information about public entertainment\n2 marks: very basic or mostly inaccurate; or writes about gladiators", permittedMarks: [0,2,4,7,10] },
     ],
   } as SecCard,
   {
@@ -2118,7 +2118,7 @@ export const CARDS: SecCard[] = [
     questionText: "Do you think that public entertainment was important for people in the ancient world? Support your answer with details from any type of public entertainment in ancient Greece or Rome.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "very-good-discussion-detailed", kind: "criterion", verbatim: "very good discussion, detailed information, focus on importance", marks: 10, contextNote: "10 marks: very good discussion, detailed information, focus on importance\n7 marks: good discussion, lacking in detail or focus\n4 marks: some discussion, mostly general information\n2 marks: very basic statement", permittedMarks: [0,2,4,7,10] },
+    { id: "very-good-discussion-detailed", kind: "criterion", verbatim: "10 marks: very good discussion, detailed information, focus on importance", marks: 10, contextNote: "7 marks: good discussion, lacking in detail or focus\n4 marks: some discussion, mostly general information\n2 marks: very basic statement", permittedMarks: [0,2,4,7,10] },
     ],
   } as SecCard,
   {
@@ -2132,7 +2132,7 @@ export const CARDS: SecCard[] = [
     questionText: "Give a detailed description of one of the artefacts shown in Images A–F.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "full-description-very-detailed", kind: "criterion", verbatim: "full description, very detailed", marks: 12, contextNote: "• points may relate to shape, size, material, colour, pattern, condition, function\n12 marks: full description, very detailed\n9 marks: good description, detailed, with range of points\n6 marks: some engagement with details in the image, good information about one aspect of artefact\n3 marks: very basic description, not engaged with details in the image", permittedMarks: [0,3,6,9,12] },
+    { id: "full-description-very-detailed", kind: "criterion", verbatim: "12 marks: full description, very detailed", marks: 12, contextNote: "9 marks: good description, detailed, with range of points\n6 marks: some engagement with details in the image, good information about one aspect of artefact\n3 marks: very basic description, not engaged with details in the image", printedAnswer: "• points may relate to shape, size, material, colour, pattern, condition, function", permittedMarks: [0,3,6,9,12] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -2177,7 +2177,7 @@ export const CARDS: SecCard[] = [
     questionText: "What do these artefacts tell us about the ancient Romans who owned them? Discuss at least two artefacts in your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 18,
     rows: [
-    { id: "excellent-discussion-well-developed", kind: "criterion", verbatim: "excellent discussion, well-developed points, good analysis, detailed evidence from 2 artefacts", marks: 18, contextNote: "18 marks: excellent discussion, well-developed points, good analysis, detailed evidence from 2 artefacts\n15 marks: very good discusion, developed points, some analysis, specific evidence from 2 artefacts\n12 marks: good discusion, good points, analysis lacking, reference to 2 artefacts\n9 marks: discussion is generic, lacks detail and development, reference to at least 1 artefact\n6 marks: engagement with question, attempt at discussion\n3 marks: very basic statement", permittedMarks: [0,3,6,9,12,15,18] },
+    { id: "excellent-discussion-well-developed", kind: "criterion", verbatim: "18 marks: excellent discussion, well-developed points, good analysis, detailed evidence from 2 artefacts", marks: 18, contextNote: "15 marks: very good discusion, developed points, some analysis, specific evidence from 2 artefacts\n12 marks: good discusion, good points, analysis lacking, reference to 2 artefacts\n9 marks: discussion is generic, lacks detail and development, reference to at least 1 artefact\n6 marks: engagement with question, attempt at discussion\n3 marks: very basic statement", permittedMarks: [0,3,6,9,12,15,18] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -2222,7 +2222,7 @@ export const CARDS: SecCard[] = [
     questionText: "(a) Read Text A and answer the following questions.\n(i) List two responsibilities of women who lived in the ancient Greek countryside.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "fully-accurate-point", kind: "criterion", verbatim: "fully accurate point", marks: 8, contextNote: "8 marks: 4 marks each\n4 marks: fully accurate point\n2 marks: valid point, not fully accurate", permittedMarks: [0,2,4,6,8], parts: [{"id":"responsibility-1","verbatim":"Responsibility 1","marks":4,"permittedMarks":[0,2,4]},{"id":"responsibility-2","verbatim":"Responsibility 2","marks":4,"permittedMarks":[0,2,4]}] },
+    { id: "fully-accurate-point", kind: "criterion", verbatim: "8 marks: 4 marks each", marks: 8, contextNote: "4 marks: fully accurate point\n2 marks: valid point, not fully accurate", permittedMarks: [0,2,4,6,8], parts: [{"id":"responsibility-1","verbatim":"Responsibility 1","marks":4,"permittedMarks":[0,2,4]},{"id":"responsibility-2","verbatim":"Responsibility 2","marks":4,"permittedMarks":[0,2,4]}] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -2257,7 +2257,7 @@ export const CARDS: SecCard[] = [
     questionText: "(a) Read Text A and answer the following questions.\n(ii) How was life in the ancient Greek countryside different for wealthy women compared to poor women?",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "good-explanation-difference", kind: "criterion", verbatim: "good explanation of difference", marks: 8, contextNote: "8 marks: good explanation of difference\n5 marks: some explanation of difference\n2 marks: very basic statement", permittedMarks: [0,2,5,8] },
+    { id: "good-explanation-difference", kind: "criterion", verbatim: "8 marks: good explanation of difference", marks: 8, contextNote: "5 marks: some explanation of difference\n2 marks: very basic statement", permittedMarks: [0,2,5,8] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -2292,7 +2292,7 @@ export const CARDS: SecCard[] = [
     questionText: "(b) Write about one topic from List A or List B. Include detailed information and key terms in your answer. You may use a labelled diagram as part of your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 14,
     rows: [
-    { id: "thorough-knowledge-topic-variety", kind: "criterion", verbatim: "thorough knowledge of topic, variety of points, detailed information, includes key terms", marks: 14, contextNote: "14 marks: thorough knowledge of topic, variety of points, detailed information, includes key terms\n12 marks: very good knowledge of topic, detailed information, includes key terms\n9 marks: good knowledge of topic, specific points made\n6 marks: basic knowledge, mostly general information\n3 marks: very basic knowledge, many inaccuracies", permittedMarks: [0,3,6,9,12,14] },
+    { id: "thorough-knowledge-topic-variety", kind: "criterion", verbatim: "14 marks: thorough knowledge of topic, variety of points, detailed information, includes key terms", marks: 14, contextNote: "12 marks: very good knowledge of topic, detailed information, includes key terms\n9 marks: good knowledge of topic, specific points made\n6 marks: basic knowledge, mostly general information\n3 marks: very basic knowledge, many inaccuracies", permittedMarks: [0,3,6,9,12,14] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -2384,7 +2384,7 @@ export const CARDS: SecCard[] = [
     questionText: "What do epithets add to the storytelling in the Iliad?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "good-understanding-epithets-impact", kind: "criterion", verbatim: "good understanding of how epithets impact on storytelling", marks: 4, contextNote: "4 marks: good understanding of how epithets impact on storytelling\n2 marks: very basic information about storytelling or epithets in Iliad", permittedMarks: [0,2,4] },
+    { id: "good-understanding-epithets-impact", kind: "criterion", verbatim: "4 marks: good understanding of how epithets impact on storytelling", marks: 4, contextNote: "2 marks: very basic information about storytelling or epithets in Iliad", permittedMarks: [0,2,4] },
     ],
   } as SecCard,
   {
@@ -2397,7 +2397,7 @@ export const CARDS: SecCard[] = [
     questionText: "Which army in the Trojan War do you think acted more honourably, the Greeks or the Trojans? Explain your answer with examples from the Iliad.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "very-good-explanation-opinion", kind: "criterion", verbatim: "very good explanation of opinion, detailed examples, focus on honour", marks: 12, contextNote: "12 marks: very good explanation of opinion, detailed examples, focus on honour\n9 marks: good explanation, good examples, lacking in detail or focus\n6 marks: some explanation, mostly general information\n3 marks: very basic point or only opinion stated.", permittedMarks: [0,3,6,9,12] },
+    { id: "very-good-explanation-opinion", kind: "criterion", verbatim: "12 marks: very good explanation of opinion, detailed examples, focus on honour", marks: 12, contextNote: "9 marks: good explanation, good examples, lacking in detail or focus\n6 marks: some explanation, mostly general information\n3 marks: very basic point or only opinion stated.", permittedMarks: [0,3,6,9,12] },
     ],
   } as SecCard,
   {
@@ -2411,7 +2411,7 @@ export const CARDS: SecCard[] = [
     questionText: "Give two similarities between Cú Chulainn and Achilles based on Text A and your study of the Iliad.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "detailed-similarity", kind: "criterion", verbatim: "detailed similarity", marks: 8, contextNote: "8 marks: 4 marks each similarity\n4 marks: detailed similarity\n2 marks: valid similarity", permittedMarks: [0,2,4,6,8], parts: [{"id":"similarity-1","verbatim":"Similarity 1","marks":4,"permittedMarks":[0,2,4]},{"id":"similarity-2","verbatim":"Similarity 2","marks":4,"permittedMarks":[0,2,4]}] },
+    { id: "detailed-similarity", kind: "criterion", verbatim: "8 marks: 4 marks each similarity", marks: 8, contextNote: "4 marks: detailed similarity\n2 marks: valid similarity", permittedMarks: [0,2,4,6,8], parts: [{"id":"similarity-1","verbatim":"Similarity 1","marks":4,"permittedMarks":[0,2,4]},{"id":"similarity-2","verbatim":"Similarity 2","marks":4,"permittedMarks":[0,2,4]}] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -2445,7 +2445,7 @@ export const CARDS: SecCard[] = [
     questionText: "How does the Iliad explore the theme of anger? Support your answer with examples.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "very-good-point-some", kind: "criterion", verbatim: "very good point, some development, supported by detailed examples from Iliad", marks: 10, contextNote: "10 marks: very good point, some development, supported by detailed examples from Iliad\n7 marks: good point, lacking in development or detail, supported by reference to Iliad\n4 marks: basic point or mostly general information, lacks focus\n2 marks: very basic statement", permittedMarks: [0,2,4,7,10] },
+    { id: "very-good-point-some", kind: "criterion", verbatim: "10 marks: very good point, some development, supported by detailed examples from Iliad", marks: 10, contextNote: "7 marks: good point, lacking in development or detail, supported by reference to Iliad\n4 marks: basic point or mostly general information, lacks focus\n2 marks: very basic statement", permittedMarks: [0,2,4,7,10] },
     ],
   } as SecCard,
   {
@@ -2459,8 +2459,8 @@ export const CARDS: SecCard[] = [
     questionText: "(c) (i) Identify another ancient Greek or Roman source which deals with anger.\nAuthor:\nTitle:\n(ii) What does this source say about views or values related to anger in the ancient world?",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "author-title-identifying-information", kind: "criterion", verbatim: "author and title / identifying information", marks: 2, contextNote: "2 marks: author and title / identifying information\n1 mark: author or title / identifying information", permittedMarks: [0,1,2] },
-    { id: "very-good-point-detailed", kind: "criterion", verbatim: "very good point, detailed information, focus on view or values", marks: 10, contextNote: "10 marks: very good point, detailed information, focus on view or values\n7 marks: good point, lacking in detail or focus\n4 marks: basic point or mostly general informatin\n2 marks: very basic statement\n1 mark: writes about Iliad", permittedMarks: [0,1,2,4,7,10] },
+    { id: "author-title-identifying-information", kind: "criterion", verbatim: "2 marks: author and title / identifying information", marks: 2, contextNote: "1 mark: author or title / identifying information", permittedMarks: [0,1,2] },
+    { id: "very-good-point-detailed", kind: "criterion", verbatim: "10 marks: very good point, detailed information, focus on view or values", marks: 10, contextNote: "7 marks: good point, lacking in detail or focus\n4 marks: basic point or mostly general informatin\n2 marks: very basic statement\n1 mark: writes about Iliad", permittedMarks: [0,1,2,4,7,10] },
     ],
   } as SecCard,
   {
@@ -2536,7 +2536,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain how you identified two of the gods/ goddesses in Images A–E.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "good-explanation-related-details", kind: "criterion", verbatim: "good explanation, related to details in image", marks: 6, contextNote: "6 marks: 3 marks each\n3 marks: good explanation, related to details in image\n1 mark: valid point", permittedMarks: [0,1,2,3,4,6], parts: [{"id":"explanation-1","verbatim":"Explanation 1","marks":3,"permittedMarks":[0,1,3]},{"id":"explanation-2","verbatim":"Explanation 2","marks":3,"permittedMarks":[0,1,3]}] },
+    { id: "good-explanation-related-details", kind: "criterion", verbatim: "6 marks: 3 marks each", marks: 6, contextNote: "3 marks: good explanation, related to details in image\n1 mark: valid point", permittedMarks: [0,1,2,3,4,6], parts: [{"id":"explanation-1","verbatim":"Explanation 1","marks":3,"permittedMarks":[0,1,3]},{"id":"explanation-2","verbatim":"Explanation 2","marks":3,"permittedMarks":[0,1,3]}] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -2571,7 +2571,7 @@ export const CARDS: SecCard[] = [
     questionText: "Give a detailed account of one scene from the Iliad which features any god/ goddess. You may discuss gods/ goddesses in Images A–E.",
     tariffModel: {"kind":"fixed"}, totalMarks: 20,
     rows: [
-    { id: "full-account-scene-very", kind: "criterion", verbatim: "full account of scene, very detailed information", marks: 20, contextNote: "20 marks: full account of scene, very detailed information\n16 marks: scene mostly accounted for, detailed information\n12 marks: good account of scene, detail lacking\n9 marks: basic account, mostly general\n5 marks: very basic account, some inaccuracies\n2 marks: not a valid scene", permittedMarks: [0,2,5,9,12,16,20] },
+    { id: "full-account-scene-very", kind: "criterion", verbatim: "20 marks: full account of scene, very detailed information", marks: 20, contextNote: "16 marks: scene mostly accounted for, detailed information\n12 marks: good account of scene, detail lacking\n9 marks: basic account, mostly general\n5 marks: very basic account, some inaccuracies\n2 marks: not a valid scene", permittedMarks: [0,2,5,9,12,16,20] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -2676,7 +2676,7 @@ export const CARDS: SecCard[] = [
     questionText: "(c) Choose a myth about a hero you have studied, and describe the role of any female character in that myth. You may choose a myth about a hero shown in Images 1-4.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "full-description-role-detailed", kind: "criterion", verbatim: "full description of role, detailed information, must name character", marks: 12, contextNote: "12 marks: banded\n• Role = part played in story, actions taken, more than description of the character\n12 marks: full description of role, detailed information, must name character\n9 marks: partial description of role, mostly general information, must name character\n6 marks: tells the story, reference to role, reference to character (e.g. princess of Crete)\n4 marks: very basic description (role /character); not a hero myth but role described well\n2 marks: only gives name of myth or of female character", permittedMarks: [0,2,4,6,9,12] },
+    { id: "full-description-role-detailed", kind: "criterion", verbatim: "12 marks: banded", marks: 12, contextNote: "• Role = part played in story, actions taken, more than description of the character\n12 marks: full description of role, detailed information, must name character\n9 marks: partial description of role, mostly general information, must name character\n6 marks: tells the story, reference to role, reference to character (e.g. princess of Crete)\n4 marks: very basic description (role /character); not a hero myth but role described well\n2 marks: only gives name of myth or of female character", permittedMarks: [0,2,4,6,9,12] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -2711,7 +2711,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe in detail the results of Apollo’s action in Text A.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "very-good-description-detailed", kind: "criterion", verbatim: "very good description, detailed information", marks: 10, contextNote: "10 marks: banded\n10 marks: very good description, detailed information\n7 marks: good description, mostly general information, reliant on quotes, fully accurate\n4 marks: some accurate information or only quotes from text instead of describing in own words\n2 marks: very basic point", permittedMarks: [0,2,4,7,10] },
+    { id: "very-good-description-detailed", kind: "criterion", verbatim: "10 marks: banded", marks: 10, contextNote: "10 marks: very good description, detailed information\n7 marks: good description, mostly general information, reliant on quotes, fully accurate\n4 marks: some accurate information or only quotes from text instead of describing in own words\n2 marks: very basic point", permittedMarks: [0,2,4,7,10] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -2746,7 +2746,7 @@ export const CARDS: SecCard[] = [
     questionText: "Do you think that the gods / goddesses are responsible for the suffering in the Iliad? Explain your answer with reference to Text A and other examples from the Iliad.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "developed-points-supported-very", kind: "criterion", verbatim: "developed points, supported by very specific/ detailed evidence from Text A and at least one other example from Iliad text (i.e. not only background, e.g. Judgement of Paris)", marks: 12, contextNote: "12 marks: banded\n12 marks: developed points, supported by very specific/ detailed evidence from Text A and at least one other example from Iliad text (i.e. not only background, e.g. Judgement of Paris)\n9 marks: good points, supported by some specific/ detailed evidence, evidence from Text A and at least one other example from Iliad\n6 marks: explanation of one good point, generic evidence, refers to Text A or Iliad\n3 marks: very basic statement, explanation or example", permittedMarks: [0,3,6,9,12] },
+    { id: "developed-points-supported-very", kind: "criterion", verbatim: "12 marks: banded", marks: 12, contextNote: "12 marks: developed points, supported by very specific/ detailed evidence from Text A and at least one other example from Iliad text (i.e. not only background, e.g. Judgement of Paris)\n9 marks: good points, supported by some specific/ detailed evidence, evidence from Text A and at least one other example from Iliad\n6 marks: explanation of one good point, generic evidence, refers to Text A or Iliad\n3 marks: very basic statement, explanation or example", permittedMarks: [0,3,6,9,12] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -2781,7 +2781,7 @@ export const CARDS: SecCard[] = [
     questionText: "Give two reasons why Euphorbus’ actions do not follow the Homeric code for heroes.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "valid-reason", kind: "criterion", verbatim: "valid reason", marks: 8, contextNote: "8 marks: 4 marks each reason\n4 marks: valid reason", permittedMarks: [0,4,8], parts: [{"id":"reason-1","verbatim":"Reason 1","marks":4,"permittedMarks":[0,4]},{"id":"reason-2","verbatim":"Reason 2","marks":4,"permittedMarks":[0,4]}] },
+    { id: "valid-reason", kind: "criterion", verbatim: "8 marks: 4 marks each reason", marks: 8, contextNote: "4 marks: valid reason", permittedMarks: [0,4,8], parts: [{"id":"reason-1","verbatim":"Reason 1","marks":4,"permittedMarks":[0,4]},{"id":"reason-2","verbatim":"Reason 2","marks":4,"permittedMarks":[0,4]}] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -2816,7 +2816,7 @@ export const CARDS: SecCard[] = [
     questionText: "(a) Give a definition for four of these ancient Greek concepts.\n• kleos; timé; aidós; hubris; areté; heros.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "good-definition", kind: "criterion", verbatim: "good definition", marks: 12, contextNote: "12 marks: 3 marks each concept\n3 marks: good definition\n1 marks: very basic definition", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,12], parts: [{"id":"concept-1","verbatim":"Concept 1","marks":3,"permittedMarks":[0,1,3]},{"id":"concept-2","verbatim":"Concept 2","marks":3,"permittedMarks":[0,1,3]},{"id":"concept-3","verbatim":"Concept 3","marks":3,"permittedMarks":[0,1,3]},{"id":"concept-4","verbatim":"Concept 4","marks":3,"permittedMarks":[0,1,3]}] },
+    { id: "good-definition", kind: "criterion", verbatim: "12 marks: 3 marks each concept", marks: 12, contextNote: "3 marks: good definition\n1 marks: very basic definition", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,12], parts: [{"id":"concept-1","verbatim":"Concept 1","marks":3,"permittedMarks":[0,1,3]},{"id":"concept-2","verbatim":"Concept 2","marks":3,"permittedMarks":[0,1,3]},{"id":"concept-3","verbatim":"Concept 3","marks":3,"permittedMarks":[0,1,3]},{"id":"concept-4","verbatim":"Concept 4","marks":3,"permittedMarks":[0,1,3]}] },
     ],
   } as SecCard,
   {
@@ -2830,7 +2830,7 @@ export const CARDS: SecCard[] = [
     questionText: "Do you think that the ancient Greek concepts in part (a) are still relevant for teenagers today? Give a reason for your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "good-explanation", kind: "criterion", verbatim: "good explanation", marks: 6, contextNote: "6 marks: banded\n6 marks: good explanation\n4 marks: good attempt at explanation\n2 marks: very basic statement", permittedMarks: [0,2,4,6] },
+    { id: "good-explanation", kind: "criterion", verbatim: "6 marks: banded", marks: 6, contextNote: "6 marks: good explanation\n4 marks: good attempt at explanation\n2 marks: very basic statement", permittedMarks: [0,2,4,6] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -2865,7 +2865,7 @@ export const CARDS: SecCard[] = [
     questionText: "In your opinion, which of these two heroes, Achilles or Hector, better demonstrates the Homeric code in his actions? Support your answer with evidence from the Iliad.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "developed-points-supported-very", kind: "criterion", verbatim: "developed points, supported by very specific/ detailed evidence from the Iliad, good links to Homeric code", marks: 12, contextNote: "12 marks: banded\n12 marks: developed points, supported by very specific/ detailed evidence from the Iliad, good links to Homeric code\n9 marks: good points, supported by some specific/ detailed evidence from the Iliad, links to Homeric code\n6 marks: explanation of at least one good point, generic evidence, refers to the Iliad\n3 marks: very basic statement, explanation or example", permittedMarks: [0,3,6,9,12] },
+    { id: "developed-points-supported-very", kind: "criterion", verbatim: "12 marks: banded", marks: 12, contextNote: "12 marks: developed points, supported by very specific/ detailed evidence from the Iliad, good links to Homeric code\n9 marks: good points, supported by some specific/ detailed evidence from the Iliad, links to Homeric code\n6 marks: explanation of at least one good point, generic evidence, refers to the Iliad\n3 marks: very basic statement, explanation or example", permittedMarks: [0,3,6,9,12] },
     ],
   } as SecCard,
   {
@@ -2919,7 +2919,7 @@ export const CARDS: SecCard[] = [
     questionText: "Based on your reading of the Iliad, explain how one non-combatant character was affected by the Trojan War. You may discuss a character listed in part (a).",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "very-good-explanation-supported", kind: "criterion", verbatim: "very good explanation, supported by very specific/ detailed evidence from the Iliad", marks: 10, contextNote: "10 marks: banded\n10 marks: very good explanation, supported by very specific/ detailed evidence from the Iliad\n7 marks: good explanation, supported by some specific/ detailed evidence from the Iliad\n5 marks: explanation of one good point or several brief statements, generic evidence\n3 marks: very basic statement, explanation or example; character only named", permittedMarks: [0,3,5,7,10] },
+    { id: "very-good-explanation-supported", kind: "criterion", verbatim: "10 marks: banded", marks: 10, contextNote: "10 marks: very good explanation, supported by very specific/ detailed evidence from the Iliad\n7 marks: good explanation, supported by some specific/ detailed evidence from the Iliad\n5 marks: explanation of one good point or several brief statements, generic evidence\n3 marks: very basic statement, explanation or example; character only named", permittedMarks: [0,3,5,7,10] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -2954,7 +2954,7 @@ export const CARDS: SecCard[] = [
     questionText: "(c) In your opinion, which type of character in the Iliad is more interesting, hero or non-combatant? Give reasons for your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "developed-points-supported-very", kind: "criterion", verbatim: "developed points, supported by very specific/ detailed evidence from the Iliad", marks: 10, contextNote: "10 marks: banded\n10 marks: developed points, supported by very specific/ detailed evidence from the Iliad\n7 marks: good points, supported by some specific/ detailed evidence from the Iliad\n5 marks: explanation of one good point or several brief statements, generic evidence\n3 marks: very basic statement, explanation or example", permittedMarks: [0,3,5,7,10] },
+    { id: "developed-points-supported-very", kind: "criterion", verbatim: "10 marks: banded", marks: 10, contextNote: "10 marks: developed points, supported by very specific/ detailed evidence from the Iliad\n7 marks: good points, supported by some specific/ detailed evidence from the Iliad\n5 marks: explanation of one good point or several brief statements, generic evidence\n3 marks: very basic statement, explanation or example", permittedMarks: [0,3,5,7,10] },
     ],
   } as SecCard,
   {
@@ -3007,7 +3007,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why do you think that Latin phrases and abbreviations are still used today? Explain your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "very-good-explanation", kind: "criterion", verbatim: "very good explanation", marks: 5, contextNote: "5 marks: banded\n5 marks: very good explanation\n3 marks: good explanation\n1 mark: explanation lacking", permittedMarks: [0,1,3,5] },
+    { id: "very-good-explanation", kind: "criterion", verbatim: "5 marks: banded", marks: 5, contextNote: "5 marks: very good explanation\n3 marks: good explanation\n1 mark: explanation lacking", permittedMarks: [0,1,3,5] },
     ],
   } as SecCard,
   {
@@ -3732,7 +3732,7 @@ export const CARDS: SecCard[] = [
     questionText: "Identify two actions taken by Romulus or Remus in the passage above, and explain why each action was taken.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "valid-action-detailed-explanation", kind: "criterion", verbatim: "valid action and detailed explanation", marks: 8, contextNote: "8 marks: 4 marks each action\n4 marks: valid action and detailed explanation\n2 marks: valid action and some explanation\n1 mark: valid action only named", permittedMarks: [0,1,2,3,4,5,6,8], parts: [{"id":"action-1","verbatim":"Action 1","marks":4,"permittedMarks":[0,1,2,4]},{"id":"action-2","verbatim":"Action 2","marks":4,"permittedMarks":[0,1,2,4]}] },
+    { id: "valid-action-detailed-explanation", kind: "criterion", verbatim: "8 marks: 4 marks each action", marks: 8, contextNote: "4 marks: valid action and detailed explanation\n2 marks: valid action and some explanation\n1 mark: valid action only named", permittedMarks: [0,1,2,3,4,5,6,8], parts: [{"id":"action-1","verbatim":"Action 1","marks":4,"permittedMarks":[0,1,2,4]},{"id":"action-2","verbatim":"Action 2","marks":4,"permittedMarks":[0,1,2,4]}] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -3767,7 +3767,7 @@ export const CARDS: SecCard[] = [
     questionText: "Based on this version of the myth of Romulus and Remus, what are two values which you think were important to the Romans? Explain your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "valid-value-detailed-explanation", kind: "criterion", verbatim: "valid value and detailed explanation", marks: 12, contextNote: "12 marks: 6 marks each value\n6 marks: valid value and detailed explanation\n3 marks: valid value and some explanation\n1 mark: valid value only named", permittedMarks: [0,1,2,3,4,6,7,9,12], parts: [{"id":"value-1","verbatim":"Value 1","marks":6,"permittedMarks":[0,1,3,6]},{"id":"value-2","verbatim":"Value 2","marks":6,"permittedMarks":[0,1,3,6]}] },
+    { id: "valid-value-detailed-explanation", kind: "criterion", verbatim: "12 marks: 6 marks each value", marks: 12, contextNote: "6 marks: valid value and detailed explanation\n3 marks: valid value and some explanation\n1 mark: valid value only named", permittedMarks: [0,1,2,3,4,6,7,9,12], parts: [{"id":"value-1","verbatim":"Value 1","marks":6,"permittedMarks":[0,1,3,6]},{"id":"value-2","verbatim":"Value 2","marks":6,"permittedMarks":[0,1,3,6]}] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -4631,7 +4631,7 @@ export const CARDS: SecCard[] = [
     questionText: "(b) Why do you think that doctors today still swear by a modern version of this ancient Greek oath? Explain your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "very-good-explanation", kind: "criterion", verbatim: "very good explanation", marks: 5, contextNote: "(b) 5 marks: banded\n5 marks: very good explanation\n3 marks: good explanation\n1 mark: explanation lacking", permittedMarks: [0,1,3,5] },
+    { id: "very-good-explanation", kind: "criterion", verbatim: "(b) 5 marks: banded", marks: 5, contextNote: "5 marks: very good explanation\n3 marks: good explanation\n1 mark: explanation lacking", permittedMarks: [0,1,3,5] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -4701,7 +4701,7 @@ export const CARDS: SecCard[] = [
     questionText: "Which version of the myth do you prefer, Text A or Text B? Explain your answer by analysing details from both texts.",
     tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
-    { id: "very-good-explanation-preference", kind: "criterion", verbatim: "very good explanation of preference, developed analysis using details from both texts", marks: 15, contextNote: "15 marks: banded\n15 marks: very good explanation of preference, developed analysis using details from both texts\n12 marks: very good explanation of preference, some analysis using details from both texts\n9 marks good explanation of preference, some analysis, details from one text\n5 marks: very basic statement or explanation of preference", permittedMarks: [0,5,9,12,15] },
+    { id: "very-good-explanation-preference", kind: "criterion", verbatim: "15 marks: banded", marks: 15, contextNote: "15 marks: very good explanation of preference, developed analysis using details from both texts\n12 marks: very good explanation of preference, some analysis using details from both texts\n9 marks good explanation of preference, some analysis, details from one text\n5 marks: very basic statement or explanation of preference", permittedMarks: [0,5,9,12,15] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -4735,7 +4735,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain why there are different versions of ancient Greek / Roman myths.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "very-good-explanation-detailed", kind: "criterion", verbatim: "very good explanation, detailed information", marks: 10, contextNote: "10 marks: banded\n10 marks: very good explanation, detailed information\n7 marks: good explanation, mostly general information\n4 marks: basic explanation\n2 marks: very basic explanation", permittedMarks: [0,2,4,7,10] },
+    { id: "very-good-explanation-detailed", kind: "criterion", verbatim: "10 marks: banded", marks: 10, contextNote: "10 marks: very good explanation, detailed information\n7 marks: good explanation, mostly general information\n4 marks: basic explanation\n2 marks: very basic explanation", permittedMarks: [0,2,4,7,10] },
     ],
   } as SecCard,
   {
@@ -4749,7 +4749,7 @@ export const CARDS: SecCard[] = [
     questionText: "What can we learn about diet and dining in ancient Greece and Rome from these images? In your answer refer to at least one detail from each image.",
     tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
-    { id: "very-good-point-using", kind: "criterion", verbatim: "very good point, using specific detail in image", marks: 15, contextNote: "15 marks: 5 marks each image\n5 marks: very good point, using specific detail in image\n3 marks: good point, general reference to image\n1 mark: very basic point", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,13,15], parts: [{"id":"image-1","verbatim":"Image 1","marks":5,"permittedMarks":[0,1,3,5]},{"id":"image-2","verbatim":"Image 2","marks":5,"permittedMarks":[0,1,3,5]},{"id":"image-3","verbatim":"Image 3","marks":5,"permittedMarks":[0,1,3,5]}] },
+    { id: "very-good-point-using", kind: "criterion", verbatim: "15 marks: 5 marks each image", marks: 15, contextNote: "5 marks: very good point, using specific detail in image\n3 marks: good point, general reference to image\n1 mark: very basic point", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,13,15], parts: [{"id":"image-1","verbatim":"Image 1","marks":5,"permittedMarks":[0,1,3,5]},{"id":"image-2","verbatim":"Image 2","marks":5,"permittedMarks":[0,1,3,5]},{"id":"image-3","verbatim":"Image 3","marks":5,"permittedMarks":[0,1,3,5]}] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -4783,7 +4783,7 @@ export const CARDS: SecCard[] = [
     questionText: "Do young people today experience food in the same way as young people did in ancient Greece or Rome? Give reasons for your answer, including specific details.",
     tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
-    { id: "developed-points-supported-very", kind: "criterion", verbatim: "developed points, supported by very detailed evidence, good examples", marks: 15, contextNote: "15 marks: banded\n15 marks: developed points, supported by very detailed evidence, good examples\n12 marks: good points, supported by some detailed evidence\n9 marks: explanation of at least one good point or states several brief points, specific evidence\n6 marks: partial explanation, generic evidence, comparison lacking\n3 marks: very basic statement, no reasons", permittedMarks: [0,3,6,9,12,15] },
+    { id: "developed-points-supported-very", kind: "criterion", verbatim: "15 marks: banded", marks: 15, contextNote: "15 marks: developed points, supported by very detailed evidence, good examples\n12 marks: good points, supported by some detailed evidence\n9 marks: explanation of at least one good point or states several brief points, specific evidence\n6 marks: partial explanation, generic evidence, comparison lacking\n3 marks: very basic statement, no reasons", permittedMarks: [0,3,6,9,12,15] },
     ],
   } as SecCard,
   {
@@ -4832,7 +4832,7 @@ export const CARDS: SecCard[] = [
     questionText: "In your opinion, what was the strangest custom or practice of people living in ancient Greece or Rome? Give reasons for your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 14,
     rows: [
-    { id: "developed-points-about-strangeness", kind: "criterion", verbatim: "developed points about the strangeness of a custom or practice, supported by very specific/ detailed evidence", marks: 14, contextNote: "14 marks: banded\n14 marks: developed points about the strangeness of a custom or practice, supported by very specific/ detailed evidence\n12 marks: good points about strangeness of a custom or practice, supported by some specific/ detailed evidence\n9 marks: discussion of the strangeness of a custom or practice, generic evidence\n6 marks: engagement with questions, attempt at explanation\n3 marks: very basic statement about a custom or practice, no reasons", permittedMarks: [0,3,6,9,12,14] },
+    { id: "developed-points-about-strangeness", kind: "criterion", verbatim: "14 marks: banded", marks: 14, contextNote: "14 marks: developed points about the strangeness of a custom or practice, supported by very specific/ detailed evidence\n12 marks: good points about strangeness of a custom or practice, supported by some specific/ detailed evidence\n9 marks: discussion of the strangeness of a custom or practice, generic evidence\n6 marks: engagement with questions, attempt at explanation\n3 marks: very basic statement about a custom or practice, no reasons", permittedMarks: [0,3,6,9,12,14] },
     ],
   } as SecCard,
   {
@@ -4845,7 +4845,7 @@ export const CARDS: SecCard[] = [
     questionText: "(b) How has learning about ancient Greece and Rome helped you to understand the world we live in today? In your answer, you may discuss your study of myth and/ or daily life.",
     tariffModel: {"kind":"fixed"}, totalMarks: 14,
     rows: [
-    { id: "developed-points-supported-very", kind: "criterion", verbatim: "developed points, supported by very specific/ detailed evidence", marks: 14, contextNote: "14 marks: banded\n14 marks: developed points, supported by very specific/ detailed evidence\n12 marks: good points, supported by some specific/ detailed evidence\n9 marks: explanation of one good point, generic evidence\n6 marks: engagement with questions, attempt at explanation\n3 marks: very basic statement", permittedMarks: [0,3,6,9,12,14] },
+    { id: "developed-points-supported-very", kind: "criterion", verbatim: "14 marks: banded", marks: 14, contextNote: "14 marks: developed points, supported by very specific/ detailed evidence\n12 marks: good points, supported by some specific/ detailed evidence\n9 marks: explanation of one good point, generic evidence\n6 marks: engagement with questions, attempt at explanation\n3 marks: very basic statement", permittedMarks: [0,3,6,9,12,14] },
     ],
   } as SecCard,
   {
@@ -4918,7 +4918,7 @@ export const CARDS: SecCard[] = [
     questionText: "(b) Choose one image from part (a), and describe three architectural features in the image.",
     tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
-    { id: "good-description-feature", kind: "criterion", verbatim: "good description of feature", marks: 15, contextNote: "15 marks: 5 marks (2+3) for each feature\nName: 2 marks\nDescription:\n3 marks: good description of feature\n1 marks: very basic description of feature", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,15], parts: [{"id":"feature-1","verbatim":"Feature 1","marks":5,"permittedMarks":[0,1,2,3,5]},{"id":"feature-2","verbatim":"Feature 2","marks":5,"permittedMarks":[0,1,2,3,5]},{"id":"feature-3","verbatim":"Feature 3","marks":5,"permittedMarks":[0,1,2,3,5]}] },
+    { id: "good-description-feature", kind: "criterion", verbatim: "15 marks: 5 marks (2+3) for each feature", marks: 15, contextNote: "Name: 2 marks\nDescription:\n3 marks: good description of feature\n1 marks: very basic description of feature", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,15], parts: [{"id":"feature-1","verbatim":"Feature 1","marks":5,"permittedMarks":[0,1,2,3,5]},{"id":"feature-2","verbatim":"Feature 2","marks":5,"permittedMarks":[0,1,2,3,5]},{"id":"feature-3","verbatim":"Feature 3","marks":5,"permittedMarks":[0,1,2,3,5]}] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -4952,7 +4952,7 @@ export const CARDS: SecCard[] = [
     questionText: "(c) Explain the function of any two ancient Roman buildings, structures or public spaces which you have studied.\nName of building, structure or public space 1:\nFunction:\nName of building, structure or public space 2:\nFunction:",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "good-explanation-function", kind: "criterion", verbatim: "good explanation of function", marks: 10, contextNote: "10 marks: 5 marks (1+4) for each building function\nName: 1 mark\nFunction:\n4 marks: good explanation of function\n2 marks: very basic explanation of function", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10], parts: [{"id":"building-1","verbatim":"Building 1","marks":5,"permittedMarks":[0,1,2,3,4,5]},{"id":"building-2","verbatim":"Building 2","marks":5,"permittedMarks":[0,1,2,3,4,5]}] },
+    { id: "good-explanation-function", kind: "criterion", verbatim: "10 marks: 5 marks (1+4) for each building function", marks: 10, contextNote: "Name: 1 mark\nFunction:\n4 marks: good explanation of function\n2 marks: very basic explanation of function", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10], parts: [{"id":"building-1","verbatim":"Building 1","marks":5,"permittedMarks":[0,1,2,3,4,5]},{"id":"building-2","verbatim":"Building 2","marks":5,"permittedMarks":[0,1,2,3,4,5]}] },
     ],
   } as SecCard,
   {
@@ -4968,7 +4968,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "event", kind: "point", verbatim: "Event name", marks: 1, contextNote: "22 marks: 1+1+20" },
     { id: "building", kind: "point", verbatim: "Building name", marks: 1 },
-    { id: "very-detailed-description-all", kind: "criterion", verbatim: "very detailed description, all four points addressed", marks: 20, contextNote: "Description: 20 marks banded\n20 marks: very detailed description, all four points addressed\n15 marks: detailed description, at least three points addressed well\n10 marks: mostly general description or two detailed points\n5 marks: very basic description", permittedMarks: [0,5,10,15,20] },
+    { id: "very-detailed-description-all", kind: "criterion", verbatim: "Description: 20 marks banded", marks: 20, contextNote: "20 marks: very detailed description, all four points addressed\n15 marks: detailed description, at least three points addressed well\n10 marks: mostly general description or two detailed points\n5 marks: very basic description", permittedMarks: [0,5,10,15,20] },
     ],
   } as SecCard,
   {
@@ -4982,7 +4982,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain why the event / activity in part (a) takes place in this specific building, structure or public space.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "very-good-explanation", kind: "criterion", verbatim: "very good explanation", marks: 8, contextNote: "8 marks: banded\n8 marks: very good explanation\n5 marks: good explanation\n2 marks: very basic statement or explanation", permittedMarks: [0,2,5,8] },
+    { id: "very-good-explanation", kind: "criterion", verbatim: "8 marks: banded", marks: 8, contextNote: "8 marks: very good explanation\n5 marks: good explanation\n2 marks: very basic statement or explanation", permittedMarks: [0,2,5,8] },
     ],
   } as SecCard,
   {
@@ -4996,7 +4996,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why did Romans include works of art, like the sculpture shown in Image A, when they commissioned buildings, structures or public spaces? Explain your answer, referring to at least one example you have studied. This answer box continues onto the next page",
     tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
-    { id: "developed-points-supported-very", kind: "criterion", verbatim: "developed points, supported by very specific/ detailed evidence, refers to art/architecture of an example", marks: 15, contextNote: "15 marks: banded\n15 marks: developed points, supported by very specific/ detailed evidence, refers to art/architecture of an example\n12 marks: good points, supported by some specific/ detailed evidence, refers to art/architecture of an example\n9 marks: explanation of one point, generic evidence, refers to an example\n5 marks: very basic statement, no reasons", permittedMarks: [0,5,9,12,15] },
+    { id: "developed-points-supported-very", kind: "criterion", verbatim: "15 marks: banded", marks: 15, contextNote: "15 marks: developed points, supported by very specific/ detailed evidence, refers to art/architecture of an example\n12 marks: good points, supported by some specific/ detailed evidence, refers to art/architecture of an example\n9 marks: explanation of one point, generic evidence, refers to an example\n5 marks: very basic statement, no reasons", permittedMarks: [0,5,9,12,15] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -5030,7 +5030,7 @@ export const CARDS: SecCard[] = [
     questionText: "In your opinion, is art / architecture useful as an historical source? Give reasons for your answer with evidence from at least one building, structure or public space you have studied.",
     tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
-    { id: "developed-points-supported-very", kind: "criterion", verbatim: "developed points, supported by very specific/ detailed evidence, refers to an example", marks: 15, contextNote: "15 marks: banded\n15 marks: developed points, supported by very specific/ detailed evidence, refers to an example\n12 marks: good points, supported by some specific/ detailed evidence, refers to an example\n9 marks: explanation of one point, generic evidence, refers to an example\n5 marks: very basic statement, no reasons", permittedMarks: [0,5,9,12,15] },
+    { id: "developed-points-supported-very", kind: "criterion", verbatim: "15 marks: banded", marks: 15, contextNote: "15 marks: developed points, supported by very specific/ detailed evidence, refers to an example\n12 marks: good points, supported by some specific/ detailed evidence, refers to an example\n9 marks: explanation of one point, generic evidence, refers to an example\n5 marks: very basic statement, no reasons", permittedMarks: [0,5,9,12,15] },
     ],
   } as SecCard,
   {
@@ -5110,7 +5110,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain how you were able to identify each god/ goddess in Images 1-4.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "identifies-2-symbols-features", kind: "criterion", verbatim: "identifies 2 symbols/features, or 1 symbol with expansion/explanation", marks: 8, contextNote: "8 marks: 1 -2 marks each explanation, based on amount of information given.\n2 marks: identifies 2 symbols/features, or 1 symbol with expansion/explanation\n1 mark: identifies 1 symbol/feature", permittedMarks: [0,1,2,3,4,5,6,7,8], parts: [{"id":"image-1","verbatim":"Image 1","marks":2,"permittedMarks":[0,1,2]},{"id":"image-2","verbatim":"Image 2","marks":2,"permittedMarks":[0,1,2]},{"id":"image-3","verbatim":"Image 3","marks":2,"permittedMarks":[0,1,2]},{"id":"image-4","verbatim":"Image 4","marks":2,"permittedMarks":[0,1,2]}] },
+    { id: "identifies-2-symbols-features", kind: "criterion", verbatim: "8 marks: 1 -2 marks each explanation, based on amount of information given.", marks: 8, contextNote: "2 marks: identifies 2 symbols/features, or 1 symbol with expansion/explanation\n1 mark: identifies 1 symbol/feature", permittedMarks: [0,1,2,3,4,5,6,7,8], parts: [{"id":"image-1","verbatim":"Image 1","marks":2,"permittedMarks":[0,1,2]},{"id":"image-2","verbatim":"Image 2","marks":2,"permittedMarks":[0,1,2]},{"id":"image-3","verbatim":"Image 3","marks":2,"permittedMarks":[0,1,2]},{"id":"image-4","verbatim":"Image 4","marks":2,"permittedMarks":[0,1,2]}] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -5184,7 +5184,7 @@ export const CARDS: SecCard[] = [
     questionText: "Write about one character from the Iliad who does not participate in the fighting. In your answer, refer to least one scene from the Iliad which includes this character.",
     tariffModel: {"kind":"fixed"}, totalMarks: 14,
     rows: [
-    { id: "very-good-account-description", kind: "criterion", verbatim: "very good account/ description/ discussion, supported by at least 3 facts/ details, refers to scene", marks: 14, contextNote: "14 marks: very good account/ description/ discussion, supported by at least 3 facts/ details, refers to scene\n12 marks: good account/ description/ discussion, includes at least 2 facts/ details, refers to scene though slightly inaccurate\n9 marks: good account/ description/ discussion, includes at least 1 facts/ details\n6 marks: very basic or inaccurate account/ description/ discussion, includes at least 1 fact/detail\n3 marks: very basic or inaccurate statement, no details or facts included\n1 mark: name of character only", permittedMarks: [0,1,3,6,9,12,14] },
+    { id: "very-good-account-description", kind: "criterion", verbatim: "14 marks: very good account/ description/ discussion, supported by at least 3 facts/ details, refers to scene", marks: 14, contextNote: "12 marks: good account/ description/ discussion, includes at least 2 facts/ details, refers to scene though slightly inaccurate\n9 marks: good account/ description/ discussion, includes at least 1 facts/ details\n6 marks: very basic or inaccurate account/ description/ discussion, includes at least 1 fact/detail\n3 marks: very basic or inaccurate statement, no details or facts included\n1 mark: name of character only", permittedMarks: [0,1,3,6,9,12,14] },
     ],
   } as SecCard,
   {
@@ -5198,7 +5198,7 @@ export const CARDS: SecCard[] = [
     questionText: "Do you have sympathy for this character from part (a)? Explain your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "very-good-answer-clear", kind: "criterion", verbatim: "very good answer, clear explanation supported by at least 2 points", marks: 6, contextNote: "6 marks: very good answer, clear explanation supported by at least 2 points\n4 marks: good answer, explanation or at least 1 point, lacks clarity\n2 marks: very basic answer, no explanation or points made", permittedMarks: [0,2,4,6] },
+    { id: "very-good-answer-clear", kind: "criterion", verbatim: "6 marks: very good answer, clear explanation supported by at least 2 points", marks: 6, contextNote: "4 marks: good answer, explanation or at least 1 point, lacks clarity\n2 marks: very basic answer, no explanation or points made", permittedMarks: [0,2,4,6] },
     ],
   } as SecCard,
   {
@@ -5298,7 +5298,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain why this person decided to fund this building project named in part (a).",
     tariffModel: {"kind":"fixed"}, totalMarks: 14,
     rows: [
-    { id: "very-good-explanation-includes", kind: "criterion", verbatim: "very good explanation, includes at least 3 reasons with some key facts/ details", marks: 14, contextNote: "14 marks: very good explanation, includes at least 3 reasons with some key facts/ details\n10 marks: good explanation, includes at least 2 reasons with some key facts/ details\n6 marks: basic or inaccurate explanation, includes at least 1 correct fact/ detail\n3 marks: very basic or inaccurate statement, no reference to facts or details", permittedMarks: [0,3,6,10,14] },
+    { id: "very-good-explanation-includes", kind: "criterion", verbatim: "14 marks: very good explanation, includes at least 3 reasons with some key facts/ details", marks: 14, contextNote: "10 marks: good explanation, includes at least 2 reasons with some key facts/ details\n6 marks: basic or inaccurate explanation, includes at least 1 correct fact/ detail\n3 marks: very basic or inaccurate statement, no reference to facts or details", permittedMarks: [0,3,6,10,14] },
     ],
   } as SecCard,
   {
@@ -5312,7 +5312,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe what took place in the public building, structure or space named in part (a).",
     tariffModel: {"kind":"fixed"}, totalMarks: 14,
     rows: [
-    { id: "very-good-description-including", kind: "criterion", verbatim: "very good description, including at least 3 correct activities with some facts/ details/ key terms", marks: 14, contextNote: "14 marks: very good description, including at least 3 correct activities with some facts/ details/ key terms\n10 marks: good description, includes at least 2 correct activities with some facts/ details/ key terms\n6 marks: basic or inaccurate description of what took place, includes at least 1 correct fact/ detail\n3 marks: very basic or inaccurate statement, no reference to facts or details", permittedMarks: [0,3,6,10,14] },
+    { id: "very-good-description-including", kind: "criterion", verbatim: "14 marks: very good description, including at least 3 correct activities with some facts/ details/ key terms", marks: 14, contextNote: "10 marks: good description, includes at least 2 correct activities with some facts/ details/ key terms\n6 marks: basic or inaccurate description of what took place, includes at least 1 correct fact/ detail\n3 marks: very basic or inaccurate statement, no reference to facts or details", permittedMarks: [0,3,6,10,14] },
     ],
   } as SecCard,
   {
@@ -5340,7 +5340,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
     { id: "2-correct-architectural-feature", kind: "criterion", verbatim: "2 marks each correct name of architectural feature", marks: 4, permittedMarks: [0,2,4], parts: [{"id":"feature-1","verbatim":"Feature 1","marks":2,"permittedMarks":[0,2]},{"id":"feature-2","verbatim":"Feature 2","marks":2,"permittedMarks":[0,2]}] },
-    { id: "3-2-accurate-points", kind: "criterion", verbatim: "3 marks – 2 accurate points about the appearance or function of the feature", marks: 6, contextNote: "Description:\n• 3 marks – 2 accurate points about the appearance or function of the feature\n• 1 marks – 1 accurate points about the appearance or function of the feature", permittedMarks: [0,1,2,3,4,6], parts: [{"id":"description-1","verbatim":"Description 1","marks":3,"permittedMarks":[0,1,3]},{"id":"description-2","verbatim":"Description 2","marks":3,"permittedMarks":[0,1,3]}] },
+    { id: "3-2-accurate-points", kind: "criterion", verbatim: "Description:", marks: 6, contextNote: "• 3 marks – 2 accurate points about the appearance or function of the feature\n• 1 marks – 1 accurate points about the appearance or function of the feature", permittedMarks: [0,1,2,3,4,6], parts: [{"id":"description-1","verbatim":"Description 1","marks":3,"permittedMarks":[0,1,3]},{"id":"description-2","verbatim":"Description 2","marks":3,"permittedMarks":[0,1,3]}] },
     ],
   } as SecCard,
   {
@@ -5354,7 +5354,7 @@ export const CARDS: SecCard[] = [
     questionText: "(c) Why do you think that this building in Ireland was made with features of Roman architecture? Give reasons for your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "very-good-analysis-supported", kind: "criterion", verbatim: "very good analysis, supported or developed with at least 2-3 points/ examples which refer to the building from part a.", marks: 12, contextNote: "12 marks: very good analysis, supported or developed with at least 2-3 points/ examples which refer to the building from part a.\n8 marks: good analysis, includes some points/ examples (at least 1-2) which refer to the building from part a.\n5 marks: very basic analysis; no specific reference to a feature from the building in part a; no description of a specific feature; does not provide enough detail about the building in part a.\n1 mark: very basic statement; no specific reference to the building chosen in part a; mostly incorrect", permittedMarks: [0,1,5,8,12] },
+    { id: "very-good-analysis-supported", kind: "criterion", verbatim: "12 marks: very good analysis, supported or developed with at least 2-3 points/ examples which refer to the building from part a.", marks: 12, contextNote: "8 marks: good analysis, includes some points/ examples (at least 1-2) which refer to the building from part a.\n5 marks: very basic analysis; no specific reference to a feature from the building in part a; no description of a specific feature; does not provide enough detail about the building in part a.\n1 mark: very basic statement; no specific reference to the building chosen in part a; mostly incorrect", permittedMarks: [0,1,5,8,12] },
     ],
   } as SecCard,
   {
@@ -5590,7 +5590,7 @@ export const CARDS: SecCard[] = [
     questionText: "Based on the start of this passage, give a brief description of Echo.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "3-valid-points-descriptions", kind: "criterion", verbatim: "3 valid points/descriptions based on text", marks: 3, contextNote: "3 marks: 3 valid points/descriptions based on text\n2 marks: 2 valid points/descriptions based on text\n1 mark: 1 valid points/description based on text", permittedMarks: [0,1,2,3] },
+    { id: "3-valid-points-descriptions", kind: "criterion", verbatim: "3 marks: 3 valid points/descriptions based on text", marks: 3, contextNote: "2 marks: 2 valid points/descriptions based on text\n1 mark: 1 valid points/description based on text", permittedMarks: [0,1,2,3] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -5696,7 +5696,7 @@ export const CARDS: SecCard[] = [
     questionText: "Image A is a painting of Echo, Narcissus and Cupid. Do you think that the artist has done a good job of portraying Echo and Narcissus? Explain your answer with reference to details from both the image and the passage. This question continues on the next page.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "discusses-portrayal-echo-narcissus", kind: "criterion", verbatim: "Discusses portrayal of Echo and Narcissus, one detail from image and passage.", marks: 6, contextNote: "6 marks: Discusses portrayal of Echo and Narcissus, one detail from image and passage.\n4 marks: Discusses portrayal of Echo and/or Narcissus, one detail from image and/or passage.\n2 marks: Discusses portrayal of Echo and/or Narcissus", permittedMarks: [0,2,4,6] },
+    { id: "discusses-portrayal-echo-narcissus", kind: "criterion", verbatim: "6 marks: Discusses portrayal of Echo and Narcissus, one detail from image and passage.", marks: 6, contextNote: "4 marks: Discusses portrayal of Echo and/or Narcissus, one detail from image and/or passage.\n2 marks: Discusses portrayal of Echo and/or Narcissus", permittedMarks: [0,2,4,6] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -5755,7 +5755,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "1-e-g-achilles", kind: "anyN", verbatim: "1 mark for name of each (e.g. Achilles’ heel; sword of Damocles; Pandora’s box; Herculean strength/effort; Arachnid; Echo; “Don’t fly too close to the sun”)", marks: 2, openList: true, group: {"claimMax":2,"perOption":1,"options":["Achilles’ heel","sword of Damocles","Pandora’s box","Herculean strength/effort","Arachnid","Echo","“Don’t fly too close to the sun”"]} },
-    { id: "detailed-description", kind: "criterion", verbatim: "detailed description", marks: 4, contextNote: "Explanation:\n• 2 marks: detailed description\n• 1 mark: basic description\n• No marks awarded for words that do not come from an ancient Greek or Roman myth.", permittedMarks: [0,1,2,3,4], parts: [{"id":"explanation-1","verbatim":"Explanation 1","marks":2,"permittedMarks":[0,1,2]},{"id":"explanation-2","verbatim":"Explanation 2","marks":2,"permittedMarks":[0,1,2]}] },
+    { id: "detailed-description", kind: "criterion", verbatim: "Explanation:", marks: 4, contextNote: "• 2 marks: detailed description\n• 1 mark: basic description\n• No marks awarded for words that do not come from an ancient Greek or Roman myth.", permittedMarks: [0,1,2,3,4], parts: [{"id":"explanation-1","verbatim":"Explanation 1","marks":2,"permittedMarks":[0,1,2]},{"id":"explanation-2","verbatim":"Explanation 2","marks":2,"permittedMarks":[0,1,2]}] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -5790,7 +5790,7 @@ export const CARDS: SecCard[] = [
     questionText: "This myth of Echo and Narcissus explains the origin of an echo. Summarise another ancient Greek/ Roman myth which explains how something was first created or got its name.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "very-good-summary-includes", kind: "criterion", verbatim: "very good summary, includes details of how something was first created/ got its name", marks: 10, contextNote: "10 marks: very good summary, includes details of how something was first created/ got its name\n7 marks: good summary, may be lacking in some details\n4 marks: very basic or inaccurate summary, lacking in details\n2 marks: provides name of the myth but no details or an accurate summary of a myth that is not relevant", permittedMarks: [0,2,4,7,10] },
+    { id: "very-good-summary-includes", kind: "criterion", verbatim: "10 marks: very good summary, includes details of how something was first created/ got its name", marks: 10, contextNote: "7 marks: good summary, may be lacking in some details\n4 marks: very basic or inaccurate summary, lacking in details\n2 marks: provides name of the myth but no details or an accurate summary of a myth that is not relevant", permittedMarks: [0,2,4,7,10] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -7116,7 +7116,7 @@ export const CARDS: SecCard[] = [
     questionText: "(b) Why do you think that ancient Greek/ Roman myths often have monsters in them? Give reasons for your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "very-good-answer-includes", kind: "criterion", verbatim: "very good answer which includes at least 2 reasons, both with explanations", marks: 6, contextNote: "6 marks: very good answer which includes at least 2 reasons, both with explanations\n4 marks: good answer which includes at least 1 reason with explanation\n2 marks: very basic answer; does not include explanation", permittedMarks: [0,2,4,6] },
+    { id: "very-good-answer-includes", kind: "criterion", verbatim: "6 marks: very good answer which includes at least 2 reasons, both with explanations", marks: 6, contextNote: "4 marks: good answer which includes at least 1 reason with explanation\n2 marks: very basic answer; does not include explanation", permittedMarks: [0,2,4,6] },
     ],
   } as SecCard,
   {
@@ -7130,7 +7130,7 @@ export const CARDS: SecCard[] = [
     questionText: "Monsters are an example of a theme in ancient Greek/ Roman mythology. Discuss another theme in ancient Greek/ Roman myths. Support your answer with reference to three myths.",
     tariffModel: {"kind":"fixed"}, totalMarks: 20,
     rows: [
-    { id: "3-myths-very-good", kind: "criterion", verbatim: "3 myths, very good discussion. Includes expansion/elaboration about the theme which is backed up by 3 relevant myths. All 3 myths are supported with evidence.", marks: 20, contextNote: "20 marks: 3 myths, very good discussion. Includes expansion/elaboration about the theme which is backed up by 3 relevant myths. All 3 myths are supported with evidence.\n16 marks: 3 myths, good discussion. Includes 3 relevant myths and connects them to the theme they have chosen. At least 2 myths are supported with evidence\n12 marks: 2 myths, good discussion. Includes 2 relevant myths and connects them to the theme they have chosen. Each myth is supported with evidence.\n6 marks: at least 1 myth, very basic or inaccurate discussion. Includes 1 relevant myth and connects it to the theme they have chosen. Some good details but lacking overall. 1 myth is supported with evidence;\nOR names 3 myths and theme but no discussion/ details/evidence about the myths provided.\n3 marks: names less than 3 things (myths or theme), no discussion/ details", permittedMarks: [0,3,6,12,16,20] },
+    { id: "3-myths-very-good", kind: "criterion", verbatim: "20 marks: 3 myths, very good discussion. Includes expansion/elaboration about the theme which is backed up by 3 relevant myths. All 3 myths are supported with evidence.", marks: 20, contextNote: "16 marks: 3 myths, good discussion. Includes 3 relevant myths and connects them to the theme they have chosen. At least 2 myths are supported with evidence\n12 marks: 2 myths, good discussion. Includes 2 relevant myths and connects them to the theme they have chosen. Each myth is supported with evidence.\n6 marks: at least 1 myth, very basic or inaccurate discussion. Includes 1 relevant myth and connects it to the theme they have chosen. Some good details but lacking overall. 1 myth is supported with evidence;\nOR names 3 myths and theme but no discussion/ details/evidence about the myths provided.\n3 marks: names less than 3 things (myths or theme), no discussion/ details", permittedMarks: [0,3,6,12,16,20] },
     ],
   } as SecCard,
   {
@@ -7251,7 +7251,7 @@ export const CARDS: SecCard[] = [
     questionText: "(d) Why do you think that Roman statesmen like Cato decided it was important for their sons to learn “how to throw a javelin, to fight in armour, to ride and box, to endure both heat and cold, and to swim”? Explain your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "very-good-explanation-includes", kind: "criterion", verbatim: "very good explanation, includes at least 2 specific details about Roman daily life", marks: 5, contextNote: "5 marks: very good explanation, includes at least 2 specific details about Roman daily life\n3 marks: good explanation, includes at least 1 specific detail about Roman daily life\n1 mark: very basic or inaccurate explanation, no details about Roman daily life mentioned", permittedMarks: [0,1,3,5] },
+    { id: "very-good-explanation-includes", kind: "criterion", verbatim: "5 marks: very good explanation, includes at least 2 specific details about Roman daily life", marks: 5, contextNote: "3 marks: good explanation, includes at least 1 specific detail about Roman daily life\n1 mark: very basic or inaccurate explanation, no details about Roman daily life mentioned", permittedMarks: [0,1,3,5] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -7286,7 +7286,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "1-cera-wax-tablet", kind: "anyN", verbatim: "1 mark for each name; cera /wax tablet /tabula /wax board and stylus", marks: 2, group: {"claimMax":2,"perOption":1,"options":["cera /wax tablet /tabula /wax board","stylus"]} },
-    { id: "detailed-answer", kind: "criterion", verbatim: "detailed answer", marks: 4, contextNote: "Explanation:\n• 2 marks: detailed answer\n• 1 mark: basic answer, i.e. “pen”", permittedMarks: [0,1,2,3,4], parts: [{"id":"explanation-1","verbatim":"Explanation 1","marks":2,"permittedMarks":[0,1,2]},{"id":"explanation-2","verbatim":"Explanation 2","marks":2,"permittedMarks":[0,1,2]}] },
+    { id: "detailed-answer", kind: "criterion", verbatim: "Explanation:", marks: 4, contextNote: "• 2 marks: detailed answer\n• 1 mark: basic answer, i.e. “pen”", permittedMarks: [0,1,2,3,4], parts: [{"id":"explanation-1","verbatim":"Explanation 1","marks":2,"permittedMarks":[0,1,2]},{"id":"explanation-2","verbatim":"Explanation 2","marks":2,"permittedMarks":[0,1,2]}] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -7320,7 +7320,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain two ways in which education in Ireland today is different to education in ancient Greece or Rome.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "good-explanation-difference-includes", kind: "criterion", verbatim: "good explanation of difference, includes details to support answer, clear comparison present", marks: 10, contextNote: "10 marks: 5 marks for each difference.\n5 marks: good explanation of difference, includes details to support answer, clear comparison present\n3 marks: statement of difference with no further explanation/details included; answer may be incorrect or not fully correct; missing key details; no clear comparison\n1 mark: statement about education in Ireland or Greece/Rome with no further details or comparison", permittedMarks: [0,1,2,3,4,5,6,8,10], parts: [{"id":"difference-1","verbatim":"Difference 1","marks":5,"permittedMarks":[0,1,3,5]},{"id":"difference-2","verbatim":"Difference 2","marks":5,"permittedMarks":[0,1,3,5]}] },
+    { id: "good-explanation-difference-includes", kind: "criterion", verbatim: "10 marks: 5 marks for each difference.", marks: 10, contextNote: "5 marks: good explanation of difference, includes details to support answer, clear comparison present\n3 marks: statement of difference with no further explanation/details included; answer may be incorrect or not fully correct; missing key details; no clear comparison\n1 mark: statement about education in Ireland or Greece/Rome with no further details or comparison", permittedMarks: [0,1,2,3,4,5,6,8,10], parts: [{"id":"difference-1","verbatim":"Difference 1","marks":5,"permittedMarks":[0,1,3,5]},{"id":"difference-2","verbatim":"Difference 2","marks":5,"permittedMarks":[0,1,3,5]}] },
     ],
   } as SecCard,
   {
@@ -7334,7 +7334,7 @@ export const CARDS: SecCard[] = [
     questionText: "(a) Imagine that you are an adult in ancient Greece or Rome. Write a letter to a friend about your occupation. In your letter, describe at least two activities which you carry out.",
     tariffModel: {"kind":"fixed"}, totalMarks: 20,
     rows: [
-    { id: "2-activities-very-detailed", kind: "criterion", verbatim: "2 activities, very detailed description showing breadth and/or depth of knowledge, includes key terms such as specific tools used, clothing worn, job title, etc", marks: 20, contextNote: "20 marks: 2 activities, very detailed description showing breadth and/or depth of knowledge, includes key terms such as specific tools used, clothing worn, job title, etc\n16 marks: 2 activities, detailed description, includes key terms\n12 marks: 1-2 activities, good description\n6 marks: at least 1 activity, very basic or inaccurate description\nIndicative Content: occupations such as gladiator, teacher, slave, priest/priestess, doctor, musician/actor, athlete, soldier.\n• Gladiator: weapons used, clothing worn, process of getting ready for fight, description of fight – where it takes place, what happens, etc.; type of gladiator\n• Teacher: how they go about teaching students (who, where, what they teach); type of teacher\n• Slave: daily activities required as a slave; type of slave\n• Priest/Priestess: type of pries/priestess, for which deity; rituals performed\n• Doctor: tools used and how treatments are performed\n• Musician/actor: details about practicing for a play/performance, costumes worn\n• Athlete: where they train, details what sport they play, Olympic games, how they get ready for the event; what they do afterwards\n• Soldier: type of soldier; clothing worn; training for battle", permittedMarks: [0,6,12,16,20] },
+    { id: "2-activities-very-detailed", kind: "criterion", verbatim: "20 marks: 2 activities, very detailed description showing breadth and/or depth of knowledge, includes key terms such as specific tools used, clothing worn, job title, etc", marks: 20, contextNote: "16 marks: 2 activities, detailed description, includes key terms\n12 marks: 1-2 activities, good description\n6 marks: at least 1 activity, very basic or inaccurate description\nIndicative Content: occupations such as gladiator, teacher, slave, priest/priestess, doctor, musician/actor, athlete, soldier.\n• Gladiator: weapons used, clothing worn, process of getting ready for fight, description of fight – where it takes place, what happens, etc.; type of gladiator\n• Teacher: how they go about teaching students (who, where, what they teach); type of teacher\n• Slave: daily activities required as a slave; type of slave\n• Priest/Priestess: type of pries/priestess, for which deity; rituals performed\n• Doctor: tools used and how treatments are performed\n• Musician/actor: details about practicing for a play/performance, costumes worn\n• Athlete: where they train, details what sport they play, Olympic games, how they get ready for the event; what they do afterwards\n• Soldier: type of soldier; clothing worn; training for battle", permittedMarks: [0,6,12,16,20] },
     ],
   } as SecCard,
   {
@@ -7348,7 +7348,7 @@ export const CARDS: SecCard[] = [
     questionText: "Based on your answer to part (a), do you think that you would have enjoyed doing this kind of work in the ancient world? Give reasons for your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "2-3-reasons-supported", kind: "criterion", verbatim: "2-3 reasons, supported or developed with details / evidence", marks: 10, contextNote: "10 marks: 2-3 reasons, supported or developed with details / evidence\n8 marks: 1-2 reasons, supported with 1 detail\n4 marks: at least 1 very basic reason\n1 mark: yes/no answer with no reason", permittedMarks: [0,1,4,8,10] },
+    { id: "2-3-reasons-supported", kind: "criterion", verbatim: "10 marks: 2-3 reasons, supported or developed with details / evidence", marks: 10, contextNote: "8 marks: 1-2 reasons, supported with 1 detail\n4 marks: at least 1 very basic reason\n1 mark: yes/no answer with no reason", permittedMarks: [0,1,4,8,10] },
     ],
   } as SecCard,
   {
@@ -7361,7 +7361,7 @@ export const CARDS: SecCard[] = [
     questionText: "Discuss how one of the topics below relates to daily life in an ancient Greek/ Roman home: food; religion; family; slaves.",
     tariffModel: {"kind":"fixed"}, totalMarks: 14,
     rows: [
-    { id: "very-good-discussion-topic", kind: "criterion", verbatim: "very good discussion of topic with specific details, includes at least 2-3 key terms, relates to daily life in home", marks: 14, contextNote: "14 marks: very good discussion of topic with specific details, includes at least 2-3 key terms, relates to daily life in home\n10 marks: good discussion of topic, some generic details, limited reference to daily life in home, includes at least 1-2 key terms\n6 marks: basic or inaccurate discussion of topic, includes basic reference to the household, includes at least 1 key term\n2 marks: very basic or inaccurate comment; no discussion; no key terms included; does not connect the topic to daily life in the home", permittedMarks: [0,2,6,10,14] },
+    { id: "very-good-discussion-topic", kind: "criterion", verbatim: "14 marks: very good discussion of topic with specific details, includes at least 2-3 key terms, relates to daily life in home", marks: 14, contextNote: "10 marks: good discussion of topic, some generic details, limited reference to daily life in home, includes at least 1-2 key terms\n6 marks: basic or inaccurate discussion of topic, includes basic reference to the household, includes at least 1 key term\n2 marks: very basic or inaccurate comment; no discussion; no key terms included; does not connect the topic to daily life in the home", permittedMarks: [0,2,6,10,14] },
     ],
   } as SecCard,
   {
@@ -7376,7 +7376,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "1-atrium-4-formal", kind: "anyN", verbatim: "1: atrium (4 marks); formal / entrance hall (2 marks); hall (1 mark).", marks: 4, contextNote: "(b) 16 marks: 4 marks each name and each description.", group: {"claimMax":1,"perOption":4,"optionMarks":[4,2,1],"options":["atrium","formal / entrance hall","hall"]} },
     { id: "2-triclinium-4-dining", kind: "anyN", verbatim: "2: triclinium (4 marks); dining room/exedra (2 marks).", marks: 4, group: {"claimMax":1,"perOption":4,"optionMarks":[4,2],"options":["triclinium","dining room/exedra"]} },
-    { id: "2-details-included", kind: "criterion", verbatim: "2 details included", marks: 8, contextNote: "Description (of design and/or use):\n• 4 marks: 2 details included\n• 2 marks: 1 detail included", permittedMarks: [0,2,4,6,8], parts: [{"id":"description-1","verbatim":"Description 1","marks":4,"permittedMarks":[0,2,4]},{"id":"description-2","verbatim":"Description 2","marks":4,"permittedMarks":[0,2,4]}] },
+    { id: "2-details-included", kind: "criterion", verbatim: "Description (of design and/or use):", marks: 8, contextNote: "• 4 marks: 2 details included\n• 2 marks: 1 detail included", permittedMarks: [0,2,4,6,8], parts: [{"id":"description-1","verbatim":"Description 1","marks":4,"permittedMarks":[0,2,4]},{"id":"description-2","verbatim":"Description 2","marks":4,"permittedMarks":[0,2,4]}] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -7412,7 +7412,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "1-gynaceum-4-womens", kind: "anyN", verbatim: "1: gynaceum (4 marks); women’s quarters (2 marks).", marks: 4, contextNote: "(b) 16 marks: 4 marks each name and each description.", group: {"claimMax":1,"perOption":4,"optionMarks":[4,2],"options":["gynaceum","women’s quarters"]} },
     { id: "2-andron-4-mens", kind: "anyN", verbatim: "2: andron (4 marks); men’s quarter (2 marks).", marks: 4, group: {"claimMax":1,"perOption":4,"optionMarks":[4,2],"options":["andron","men’s quarter"]} },
-    { id: "2-details-included", kind: "criterion", verbatim: "2 details included", marks: 8, contextNote: "Description (of design and/or use):\n• 4 marks: 2 details included\n• 2 marks: 1 detail included", permittedMarks: [0,2,4,6,8], parts: [{"id":"description-1","verbatim":"Description 1","marks":4,"permittedMarks":[0,2,4]},{"id":"description-2","verbatim":"Description 2","marks":4,"permittedMarks":[0,2,4]}] },
+    { id: "2-details-included", kind: "criterion", verbatim: "Description (of design and/or use):", marks: 8, contextNote: "• 4 marks: 2 details included\n• 2 marks: 1 detail included", permittedMarks: [0,2,4,6,8], parts: [{"id":"description-1","verbatim":"Description 1","marks":4,"permittedMarks":[0,2,4]},{"id":"description-2","verbatim":"Description 2","marks":4,"permittedMarks":[0,2,4]}] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -7518,7 +7518,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain how the Judgement of Paris connects to the myth of the Trojan War.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "very-good-explanation-includes", kind: "criterion", verbatim: "very good explanation, includes at least 2 specific details to support answer", marks: 8, contextNote: "8 marks: very good explanation, includes at least 2 specific details to support answer\n6 marks: good explanation, at least 1 detail included\n3 marks: very basic or inaccurate explanation, no details to support answer", permittedMarks: [0,3,6,8] },
+    { id: "very-good-explanation-includes", kind: "criterion", verbatim: "8 marks: very good explanation, includes at least 2 specific details to support answer", marks: 8, contextNote: "6 marks: good explanation, at least 1 detail included\n3 marks: very basic or inaccurate explanation, no details to support answer", permittedMarks: [0,3,6,8] },
     ],
   } as SecCard,
   {
@@ -7567,7 +7567,7 @@ export const CARDS: SecCard[] = [
     questionText: "Do you think that this poetic device is used effectively in this extract? In your answer explain why Homer uses this type of poetic device throughout the Iliad.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "very-good-explanation-includes", kind: "criterion", verbatim: "very good explanation, includes at least 2 accurate examples of use in the Iliad", marks: 8, contextNote: "8 marks: very good explanation, includes at least 2 accurate examples of use in the Iliad\n6 marks: good explanation, includes at least 1 accurate example of use in the Iliad\n3 marks: very basic or inaccurate explanation", permittedMarks: [0,3,6,8] },
+    { id: "very-good-explanation-includes", kind: "criterion", verbatim: "8 marks: very good explanation, includes at least 2 accurate examples of use in the Iliad", marks: 8, contextNote: "6 marks: good explanation, includes at least 1 accurate example of use in the Iliad\n3 marks: very basic or inaccurate explanation", permittedMarks: [0,3,6,8] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -7602,7 +7602,7 @@ export const CARDS: SecCard[] = [
     questionText: "What does the extract show us about the relationship between the brothers, Paris and Hector? In your answer, refer to your overall understanding of the Iliad.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "very-good-analysis-supported", kind: "criterion", verbatim: "very good analysis, supported or developed with evidence from extract and Iliad.", marks: 10, contextNote: "10 marks: very good analysis, supported or developed with evidence from extract and Iliad.\n7 marks: good analysis, supported or developed with evidence from extract or Iliad.\n4 marks: very basic analysis\n1 mark: basic/short answer given with no analysis", permittedMarks: [0,1,4,7,10] },
+    { id: "very-good-analysis-supported", kind: "criterion", verbatim: "10 marks: very good analysis, supported or developed with evidence from extract and Iliad.", marks: 10, contextNote: "7 marks: good analysis, supported or developed with evidence from extract or Iliad.\n4 marks: very basic analysis\n1 mark: basic/short answer given with no analysis", permittedMarks: [0,1,4,7,10] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -7637,7 +7637,7 @@ export const CARDS: SecCard[] = [
     questionText: "What is your opinion of the character of Paris in the Iliad? Support your answer with evidence from this extract and/ or your reading of the Iliad.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "very-good-answer-supported", kind: "criterion", verbatim: "very good answer, supported or developed with evidence from extract and/ or Iliad.", marks: 8, contextNote: "8 marks: very good answer, supported or developed with evidence from extract and/ or Iliad.\n6 marks: good answer, includes some evidence from extract or Iliad\n3 marks: very basic answer", permittedMarks: [0,3,6,8] },
+    { id: "very-good-answer-supported", kind: "criterion", verbatim: "8 marks: very good answer, supported or developed with evidence from extract and/ or Iliad.", marks: 8, contextNote: "6 marks: good answer, includes some evidence from extract or Iliad\n3 marks: very basic answer", permittedMarks: [0,3,6,8] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -7709,7 +7709,7 @@ export const CARDS: SecCard[] = [
     questionText: "Briefly explain how the actions of Achilles relate to at least one concept in part (a).",
     tariffModel: {"kind":"fixed"}, totalMarks: 14,
     rows: [
-    { id: "very-good-explanation-link", kind: "criterion", verbatim: "very good explanation of link, describes relevant action, clearly defines concept", marks: 14, contextNote: "14 marks: very good explanation of link, describes relevant action, clearly defines concept\n10 marks: good explanation of link, definition of concept or description of action lacks clarity\n6 marks: basic or inaccurate explanation\n3 marks: very basic or inaccurate statement with no explanation", permittedMarks: [0,3,6,10,14] },
+    { id: "very-good-explanation-link", kind: "criterion", verbatim: "14 marks: very good explanation of link, describes relevant action, clearly defines concept", marks: 14, contextNote: "10 marks: good explanation of link, definition of concept or description of action lacks clarity\n6 marks: basic or inaccurate explanation\n3 marks: very basic or inaccurate statement with no explanation", permittedMarks: [0,3,6,10,14] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -7806,8 +7806,8 @@ export const CARDS: SecCard[] = [
     questionText: "(b) Write a brief summary of a myth that features your favourite god / goddess. In your answer, describe the role that this god / goddess plays in this myth.\nName of favourite god / goddess:\n(c) Explain why the god / goddess from part (b) is your favourite. Give reasons for your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
-    { id: "full-summary-myth-including", kind: "criterion", verbatim: "Full summary of myth, including accurate information (e.g. proper names)", marks: 10, contextNote: "8-10 marks: Full summary of myth, including accurate information (e.g. proper names)\nFully describes role/involvement of favourite god/ goddess in myth\n5-7 marks: Somehow lacking in its completeness, such as:\n- summary lacks key detail(s)\n- role of favourite god / goddess is not fully stated\n- some inaccurate/overly generic information, showing incomplete understanding\n1-4 marks: Answer is overly basic or generic, such as:\n- very brief summary\n- short statement of role of favourite god / goddess\n- includes several inaccuracies\nOr only writes the name of the god/goddess\n0 marks: Not attempted", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10] },
-    { id: "full-clear-explanation-including", kind: "criterion", verbatim: "Full and clear explanation, including at least two developed reasons", marks: 5, contextNote: "5 marks: Full and clear explanation, including at least two developed reasons, such as:\n- specific actions god / goddess takes\n- importance of domain in ancient Greek / Roman society\n- importance to candidate\n- appearance or symbols\n- personality traits\n- affinity for hero /heroine they support or other myths\n1-3 marks: Explanation lacks clarity, is very brief, or reasons lack development\n- 1-2 reasons given, with some explanation\n- Not very developed, points are more generic or inaccurate\n0 marks: Not attempted", permittedMarks: [0,1,2,3,5] },
+    { id: "full-summary-myth-including", kind: "criterion", verbatim: "Full summary of myth, including accurate information (e.g. proper names)", marks: 10, contextNote: "Fully describes role/involvement of favourite god/ goddess in myth\n5-7 marks: Somehow lacking in its completeness, such as:\n- summary lacks key detail(s)\n- role of favourite god / goddess is not fully stated\n- some inaccurate/overly generic information, showing incomplete understanding\n1-4 marks: Answer is overly basic or generic, such as:\n- very brief summary\n- short statement of role of favourite god / goddess\n- includes several inaccuracies\nOr only writes the name of the god/goddess\n0 marks: Not attempted", printedAnswer: "8-10 marks:", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10] },
+    { id: "full-clear-explanation-including", kind: "criterion", verbatim: "5 marks: Full and clear explanation, including at least two developed reasons, such as:", marks: 5, contextNote: "- specific actions god / goddess takes\n- importance of domain in ancient Greek / Roman society\n- importance to candidate\n- appearance or symbols\n- personality traits\n- affinity for hero /heroine they support or other myths\n1-3 marks: Explanation lacks clarity, is very brief, or reasons lack development\n- 1-2 reasons given, with some explanation\n- Not very developed, points are more generic or inaccurate\n0 marks: Not attempted", permittedMarks: [0,1,2,3,5] },
     ],
   } as SecCard,
   {
@@ -7821,7 +7821,7 @@ export const CARDS: SecCard[] = [
     questionText: "(a) Identify two epithets in Text A.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "text", kind: "criterion", verbatim: "Any two from Text A", marks: 5, contextNote: "5 marks: Any two from Text A\n3 marks: Any one from Text A\n0 marks: Not attempted, epithets incorrectly identified", permittedMarks: [0,3,5] },
+    { id: "text", kind: "criterion", verbatim: "5 marks: Any two from Text A", marks: 5, contextNote: "3 marks: Any one from Text A\n0 marks: Not attempted, epithets incorrectly identified", permittedMarks: [0,3,5] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -7856,7 +7856,7 @@ export const CARDS: SecCard[] = [
     questionText: "(b) In your own words, describe in detail what Helen is doing in Text A.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "very-good-description-accounts", kind: "criterion", verbatim: "Very good description, which accounts for most of the details in Text A", marks: 8, contextNote: "8 marks: Very good description, which accounts for most of the details in Text A\nAll in own words\n5 marks: Good description, which accounts for many of the details in Text A\nMostly in own words\n3 marks: Very brief description\nOr a longer description, but overly reliant on quotations from Text A\n0 marks: Not attempted / only relies on quotations", permittedMarks: [0,3,5,8] },
+    { id: "very-good-description-accounts", kind: "criterion", verbatim: "8 marks: Very good description, which accounts for most of the details in Text A", marks: 8, contextNote: "All in own words\n5 marks: Good description, which accounts for many of the details in Text A\nMostly in own words\n3 marks: Very brief description\nOr a longer description, but overly reliant on quotations from Text A\n0 marks: Not attempted / only relies on quotations", permittedMarks: [0,3,5,8] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -7891,7 +7891,7 @@ export const CARDS: SecCard[] = [
     questionText: "(c) Explain two ways in which Text B shows that Andromache loves her husband, Hector.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "very-good-explanation-using", kind: "criterion", verbatim: "Very good explanation, using two developed points supported by evidence from Text B", marks: 12, contextNote: "10-12 marks: Very good explanation, using two developed points supported by evidence from Text B\nIncludes analysis of text\n6-8 marks: Good explanation, using two points supported by evidence from Text B\n4 marks: Very brief explanation or gives some commentary about Andromache loving Hector, reliant on quotations from Text B\n0 marks: Not attempted", permittedMarks: [0,4,6,7,8,10,11,12] },
+    { id: "very-good-explanation-using", kind: "criterion", verbatim: "Very good explanation, using two developed points supported by evidence from Text B", marks: 12, contextNote: "Includes analysis of text\n6-8 marks: Good explanation, using two points supported by evidence from Text B\n4 marks: Very brief explanation or gives some commentary about Andromache loving Hector, reliant on quotations from Text B\n0 marks: Not attempted", printedAnswer: "10-12 marks:", permittedMarks: [0,4,6,7,8,10,11,12] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -7926,7 +7926,7 @@ export const CARDS: SecCard[] = [
     questionText: "(d) Do you think Text A and Text B are typical portrayals of female characters in the Iliad?\nExplain your answer with evidence from Text A, Text B and other evidence from the Iliad.",
     tariffModel: {"kind":"fixed"}, totalMarks: 20,
     rows: [
-    { id: "clear-opinion-typical-portrayal", kind: "criterion", verbatim: "Clear opinion on typical portrayal of female characters", marks: 20, contextNote: "Indicative points\n- Text A: women not involved in the action or decision making; observers rather than participants; weaving as a woman’s role\n- Text B: worry about men at war and their own fate, which depend on the outcome of war\n- treated like objects and subjected to violence: Briseis, Chryseis\n- powerless even though queens/princesses: Hecuba, Cassandra, Andromache\n- powerful female goddesses in contrast to mortal women\n20 marks: Clear opinion on typical portrayal of female characters\nExcellent explanation, with at least two well-developed points\nDiscusses relevant evidence from Text A, Text B and another section of Iliad\nEvidence/analysis is contextualised, showing high level of understanding of Iliad\n16 marks: Clear opinion on typical portrayal of female characters\nVery good explanation, with at least two developed points\nDiscusses relevant evidence from Text A, Text B and another section of Iliad\n12 marks: Opinion on (typical) portrayal of female characters\nGood explanation, with at least one point\nIncludes evidence from at least two: Text A, Text B and another section of Iliad\nMight include inaccuracies or opinion is less clear / lacking evidence\n1-8 marks: Brief or basic explanation / attempt to give opinion on portrayal of female characters\nRefers to any one: Text A, Text B and another section of Iliad\nOr\nMakes any general point about female portrayal in myth / classical literature\n0 marks: Not attempted", permittedMarks: [0,1,2,3,4,5,6,7,8,12,16,20] },
+    { id: "clear-opinion-typical-portrayal", kind: "criterion", verbatim: "Clear opinion on typical portrayal of female characters", marks: 20, contextNote: "Excellent explanation, with at least two well-developed points\nDiscusses relevant evidence from Text A, Text B and another section of Iliad\nEvidence/analysis is contextualised, showing high level of understanding of Iliad\n16 marks: Clear opinion on typical portrayal of female characters\nVery good explanation, with at least two developed points\nDiscusses relevant evidence from Text A, Text B and another section of Iliad\n12 marks: Opinion on (typical) portrayal of female characters\nGood explanation, with at least one point\nIncludes evidence from at least two: Text A, Text B and another section of Iliad\nMight include inaccuracies or opinion is less clear / lacking evidence\n1-8 marks: Brief or basic explanation / attempt to give opinion on portrayal of female characters\nRefers to any one: Text A, Text B and another section of Iliad\nOr\nMakes any general point about female portrayal in myth / classical literature\n0 marks: Not attempted", printedAnswer: "Indicative points\n- Text A: women not involved in the action or decision making; observers rather than participants; weaving as a woman’s role\n- Text B: worry about men at war and their own fate, which depend on the outcome of war\n- treated like objects and subjected to violence: Briseis, Chryseis\n- powerless even though queens/princesses: Hecuba, Cassandra, Andromache\n- powerful female goddesses in contrast to mortal women\n20 marks:", permittedMarks: [0,1,2,3,4,5,6,7,8,12,16,20] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -8033,8 +8033,8 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "correct-building", kind: "point", verbatim: "correct building", marks: 2, contextNote: "3 marks: 2 marks for correct building, 1 mark for correct person\n(Do not penalise for spelling errors)\n0 marks: Not attempted / or incorrect" },
     { id: "correct-person", kind: "point", verbatim: "correct person", marks: 1 },
-    { id: "comprehensive-description-building-structure", kind: "criterion", verbatim: "Comprehensive description of the building / structure", marks: 15, contextNote: "In your answer, include details related to key points, such as:\n• architectural features; decoration; interior; exterior; design / layout.\n15 marks: Comprehensive description of the building / structure\nIncludes excellent details related to at least four key architectural features\n12 marks: Very good description of the building / structure\nIncludes specific details related at least three key architectural features\n9 marks: Good description of the building / structure\nIncludes details related to least two architectural features\n1-5 marks: Very brief / basic description of the building / structure\nOr\nA description including mostly generic or inaccurate architectural information\n0 marks: Not attempted", permittedMarks: [0,1,2,3,4,5,9,12,15] },
-    { id: "very-good-account-including", kind: "criterion", verbatim: "Very good account, including a range of accurate, specific information about the person", marks: 12, contextNote: "Indicative points\n- personal life: family, personality, death\n- public life: political or military career, successes and failures\n10-12 marks: Very good account, including a range of accurate, specific information about the person\nTwo (well) developed points or five factual statements, which are detailed and specific\n6-9 marks: Good account, including mostly accurate and specific information about the person\nOne developed point or at least three factual statements.\n1-5 marks: Very brief/ basic account or makes some accurate statements\nAt least one valid point\n0 marks: Not attempted", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "comprehensive-description-building-structure", kind: "criterion", verbatim: "Comprehensive description of the building / structure", marks: 15, contextNote: "Includes excellent details related to at least four key architectural features\n12 marks: Very good description of the building / structure\nIncludes specific details related at least three key architectural features\n9 marks: Good description of the building / structure\nIncludes details related to least two architectural features\n1-5 marks: Very brief / basic description of the building / structure\nOr\nA description including mostly generic or inaccurate architectural information\n0 marks: Not attempted", printedAnswer: "In your answer, include details related to key points, such as:\n• architectural features; decoration; interior; exterior; design / layout.\n15 marks:", permittedMarks: [0,1,2,3,4,5,9,12,15] },
+    { id: "very-good-account-including", kind: "criterion", verbatim: "Very good account, including a range of accurate, specific information about the person", marks: 12, contextNote: "Two (well) developed points or five factual statements, which are detailed and specific\n6-9 marks: Good account, including mostly accurate and specific information about the person\nOne developed point or at least three factual statements.\n1-5 marks: Very brief/ basic account or makes some accurate statements\nAt least one valid point\n0 marks: Not attempted", printedAnswer: "Indicative points\n- personal life: family, personality, death\n- public life: political or military career, successes and failures\n10-12 marks:", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
     ],
   } as SecCard,
   {
@@ -8048,7 +8048,7 @@ export const CARDS: SecCard[] = [
     questionText: "(d) In your opinion, are Roman buildings / structures a good way of commemorating people or events? Explain your reasons with evidence from your study of Roman architecture.",
     tariffModel: {"kind":"fixed"}, totalMarks: 20,
     rows: [
-    { id: "clear-opinion-given-about", kind: "criterion", verbatim: "Clear opinion given about commemorative use of Roman architecture", marks: 20, contextNote: "Indicative points\n- material and methods meant they were built to last\n- public architecture, seen by citizens and foreigners alike\n- impressive structures convey a sense of power\n- public benefited from the use of these spaces\n- many people were illiterate, so architecture as a means of communicating messages widely\n- part of propaganda, leaders concerned with legacy and self-image, competitive\n- historical importance\n20 marks: Clear opinion given about commemorative use of Roman architecture\nExcellent explanation, with at least two well-developed points\nDiscusses relevant and specific evidence from study of Roman architecture\nIncludes analysis\n16 marks: Clear opinion given about commemorative use of Roman architecture\nVery good explanation, with two developed points or one well-developed points\nDiscusses relevant and specific evidence from study of Roman architecture\n12 marks: Opinion given about (commemorative use of) Roman architecture\nGood explanation, with at least one point\nIncludes evidence from study of Roman architecture\nMight include inaccuracies or opinion is less clear / lacking evidence\n1-8 marks: Very brief explanation / attempt to give opinion about Roman architecture\nRefers to evidence from study of Roman architecture\nOr\nMakes any general point about function/purpose/legacy of Roman architecture\n0 marks: Not attempted", permittedMarks: [0,1,2,3,4,5,6,7,8,12,16,20] },
+    { id: "clear-opinion-given-about", kind: "criterion", verbatim: "Clear opinion given about commemorative use of Roman architecture", marks: 20, contextNote: "Excellent explanation, with at least two well-developed points\nDiscusses relevant and specific evidence from study of Roman architecture\nIncludes analysis\n16 marks: Clear opinion given about commemorative use of Roman architecture\nVery good explanation, with two developed points or one well-developed points\nDiscusses relevant and specific evidence from study of Roman architecture\n12 marks: Opinion given about (commemorative use of) Roman architecture\nGood explanation, with at least one point\nIncludes evidence from study of Roman architecture\nMight include inaccuracies or opinion is less clear / lacking evidence\n1-8 marks: Very brief explanation / attempt to give opinion about Roman architecture\nRefers to evidence from study of Roman architecture\nOr\nMakes any general point about function/purpose/legacy of Roman architecture\n0 marks: Not attempted", printedAnswer: "Indicative points\n- material and methods meant they were built to last\n- public architecture, seen by citizens and foreigners alike\n- impressive structures convey a sense of power\n- public benefited from the use of these spaces\n- many people were illiterate, so architecture as a means of communicating messages widely\n- part of propaganda, leaders concerned with legacy and self-image, competitive\n- historical importance\n20 marks:", permittedMarks: [0,1,2,3,4,5,6,7,8,12,16,20] },
     ],
   } as SecCard,
   {
@@ -8335,7 +8335,7 @@ export const CARDS: SecCard[] = [
     questionText: "Give a description of one of these images. Refer to details in the image to support your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "full-description-chosen-image", kind: "criterion", verbatim: "Full description of chosen image, drawing attention to specific details (4-6)", marks: 10, contextNote: "8-10 marks: Full description of chosen image, drawing attention to specific details (4-6) such as:\nImage A: priestess, in centre, elaborate clothing, pouring libation / vase with liquid, onto altar with flames, incense holder on other side, sense of symmetry / peacefulness / sacred / serious.\nImage B: group of men, each doing different things, one priest with robes over his head, one boy holding vessels, one holding bull and axe, altar in middle, sense of space / movement /focus on middle.\n5-7 marks: Partial description of chosen image (3 points/details), lacking important details or overall sense of image, but describes some observations well.\n1-4 marks: Very basic description, brief statement of what is happening\nOverreliance on information about sacrifice or religion, rather than describing what is in the image.\n0 marks: Not attempted", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10] },
+    { id: "full-description-chosen-image", kind: "criterion", verbatim: "Full description of chosen image, drawing attention to specific details (4-6)", marks: 10, contextNote: "such as:\nImage A: priestess, in centre, elaborate clothing, pouring libation / vase with liquid, onto altar with flames, incense holder on other side, sense of symmetry / peacefulness / sacred / serious.\nImage B: group of men, each doing different things, one priest with robes over his head, one boy holding vessels, one holding bull and axe, altar in middle, sense of space / movement /focus on middle.\n5-7 marks: Partial description of chosen image (3 points/details), lacking important details or overall sense of image, but describes some observations well.\n1-4 marks: Very basic description, brief statement of what is happening\nOverreliance on information about sacrifice or religion, rather than describing what is in the image.\n0 marks: Not attempted", printedAnswer: "8-10 marks:", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -8370,7 +8370,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why did the ancient Greeks and Romans perform religious rituals like the sacrifices shown in Image A and Image B? Give two reasons for your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "discusses-role-importance-religious", kind: "criterion", verbatim: "Discusses role/importance of religious rituals, including at least two developed points", marks: 10, contextNote: "8-10 marks: Discusses role/importance of religious rituals, including at least two developed points, such as:\n- performing rituals for the gods\n- rituals in times of trouble or celebration\n- religious beliefs about divine wrath or benevolence\n- communal experience /social aspects\n- meat and sacrifice\n- names or description of specific rituals to support point on importance\n5-7 marks: Discusses role/importance of religious rituals, including two points or one developed point\n1-4 marks: Very basic statement(s) about role/importance of religious rituals, including one point\n0 marks: Not attempted", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10] },
+    { id: "discusses-role-importance-religious", kind: "criterion", verbatim: "Discusses role/importance of religious rituals, including at least two developed points,", marks: 10, contextNote: "such as:\n- performing rituals for the gods\n- rituals in times of trouble or celebration\n- religious beliefs about divine wrath or benevolence\n- communal experience /social aspects\n- meat and sacrifice\n- names or description of specific rituals to support point on importance\n5-7 marks: Discusses role/importance of religious rituals, including two points or one developed point\n1-4 marks: Very basic statement(s) about role/importance of religious rituals, including one point\n0 marks: Not attempted", printedAnswer: "8-10 marks:", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -8405,7 +8405,7 @@ export const CARDS: SecCard[] = [
     questionText: "Give a brief account of an ancient Greek or Roman religious event, such as: a type of ritual, daily practice, or festival. In your account include details, such as: location, roles of participants, name of god / goddess worshipped, cultural significance, etc.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "gives-full-account-named", kind: "criterion", verbatim: "Gives a full account of a named religious event", marks: 10, contextNote: "8-10 marks: Gives a full account of a named religious event, including specific details or description of accurate information related to at least three different areas of knowledge, such as:\n- location\n- roles of participants\n- name of god / goddess worshipped\n- wider purpose or cultural significance.\n5-7 marks: Gives a clear account of a named religious event, including specific details or description (may include minor inaccuracies) related to two different areas of knowledge\n2-4 marks: Attempts to give an account of a religious event, including generic details or description (may include several inaccuracies) related to one point.\n1 mark: Names an appropriate religious event and does not include an account\n0 marks: Not attempted", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10] },
+    { id: "gives-full-account-named", kind: "criterion", verbatim: "Gives a full account of a named religious event,", marks: 10, contextNote: "including specific details or description of accurate information related to at least three different areas of knowledge, such as:\n- location\n- roles of participants\n- name of god / goddess worshipped\n- wider purpose or cultural significance.\n5-7 marks: Gives a clear account of a named religious event, including specific details or description (may include minor inaccuracies) related to two different areas of knowledge\n2-4 marks: Attempts to give an account of a religious event, including generic details or description (may include several inaccuracies) related to one point.\n1 mark: Names an appropriate religious event and does not include an account\n0 marks: Not attempted", printedAnswer: "8-10 marks:", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -9710,7 +9710,7 @@ export const CARDS: SecCard[] = [
     questionText: "Which moment of Odysseus’ journey is shown in Image A? Explain your answer with details from both Image A and the passage.",
     tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
-    { id: "correct-identification-image-odysseus", kind: "criterion", verbatim: "Correct identification (image is Odysseus sailing past Sirens / from the last paragraph)", marks: 15, contextNote: "13-15 marks: Correct identification (image is Odysseus sailing past Sirens / from the last paragraph)\nRefers to at least two details from passage and describes how they are shown in the image, such as:\n- Odysseus tied to mast at centre, so he wouldn’t jump overboard\n- Odysseus looking up at sirens, listening because ears aren’t blocked with wax\n- Sirens perched and flying, creatures with wings (and women’s faces)\n- Siren flying at Odysseus and his men, tempting them with song\n- Men rowing undistracted, because of wax in ears\n10-12 marks: Correct identification\nRefers to at least one detail from passage and says how they are shown in the image\n6-9 marks: Correct identification and includes 1-2 details from passage or image\n1-5 marks: Basic statement about passage or image, without clear identification of moment\nMay include inaccuracies\n0 marks: Not attempted", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "correct-identification-image-odysseus", kind: "criterion", verbatim: "Correct identification (image is Odysseus sailing past Sirens / from the last paragraph)", marks: 15, contextNote: "Refers to at least two details from passage and describes how they are shown in the image, such as:\n- Odysseus tied to mast at centre, so he wouldn’t jump overboard\n- Odysseus looking up at sirens, listening because ears aren’t blocked with wax\n- Sirens perched and flying, creatures with wings (and women’s faces)\n- Siren flying at Odysseus and his men, tempting them with song\n- Men rowing undistracted, because of wax in ears\n10-12 marks: Correct identification\nRefers to at least one detail from passage and says how they are shown in the image\n6-9 marks: Correct identification and includes 1-2 details from passage or image\n1-5 marks: Basic statement about passage or image, without clear identification of moment\nMay include inaccuracies\n0 marks: Not attempted", printedAnswer: "13-15 marks:", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -9768,7 +9768,7 @@ export const CARDS: SecCard[] = [
     questionText: "Outline three ways in which this passage is similar to the stories of other heroes / heroines that you have studied. Support your answer with evidence from other myths.",
     tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
-    { id: "similarity-clearly-explained-including", kind: "criterion", verbatim: "Similarity clearly explained, including link with Odysseus passage", marks: 15, contextNote: "15 marks (3 x 5marks)\n5 marks: Similarity clearly explained, including link with Odysseus passage\nDetailed example from other myth, including name of hero/heroine or relevant character\n(e.g. Odysseus is leader of crew on voyage, like Jason & the Argonauts sail to Colchis.)\n3 marks: Similarity not clearly explained or link with Odysseus passage is not clear\nExample given from myth, including name of hero/heroine or relevant character\nOr very brief statement of similarity / link, no elaborated\nOr good analysis of Odysseus passage as fitting with hero themes, but no specific example\n1 mark: Hero/heroine named, but example is fully inaccurate or not linked to Odysseus\nOr repetition of same similarity with a different hero\nOr myth doesn’t involve hero/heroine\n0 marks: Not attempted", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,13,15], parts: [{"id":"similarity-1","verbatim":"Similarity 1","marks":5,"permittedMarks":[0,1,3,5]},{"id":"similarity-2","verbatim":"Similarity 2","marks":5,"permittedMarks":[0,1,3,5]},{"id":"similarity-3","verbatim":"Similarity 3","marks":5,"permittedMarks":[0,1,3,5]}] },
+    { id: "similarity-clearly-explained-including", kind: "criterion", verbatim: "15 marks (3 x 5marks)\n5 marks: Similarity clearly explained, including link with Odysseus passage\nDetailed example from other myth, including name of hero/heroine or relevant character\n(e.g. Odysseus is leader of crew on voyage, like Jason & the Argonauts sail to Colchis.)", marks: 15, contextNote: "3 marks: Similarity not clearly explained or link with Odysseus passage is not clear\nExample given from myth, including name of hero/heroine or relevant character\nOr very brief statement of similarity / link, no elaborated\nOr good analysis of Odysseus passage as fitting with hero themes, but no specific example\n1 mark: Hero/heroine named, but example is fully inaccurate or not linked to Odysseus\nOr repetition of same similarity with a different hero\nOr myth doesn’t involve hero/heroine\n0 marks: Not attempted", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,13,15], parts: [{"id":"similarity-1","verbatim":"Similarity 1","marks":5,"permittedMarks":[0,1,3,5]},{"id":"similarity-2","verbatim":"Similarity 2","marks":5,"permittedMarks":[0,1,3,5]},{"id":"similarity-3","verbatim":"Similarity 3","marks":5,"permittedMarks":[0,1,3,5]}] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -9969,7 +9969,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why do you think people gathered to watch Camilla as she passed by? Support your answer with analysis of the text.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "awareness-it-unusual-women", kind: "criterion", verbatim: "Awareness that it was unusual for women to be warriors", marks: 6, contextNote: "5-6 marks: Awareness that it was unusual for women to be warriors\nIncludes very good analysis of text\n3-4 marks: Awareness that it was unusual for women to be warriors\nIncludes good analysis of text\nOr\nVery good analysis of text related to Camilla being impressive, but doesn’t mention that it is unusual for women to be warriors\n1-2 marks: Awareness that it was unusual for women to be warriors, very basic analysis\nOr\nAny attempt (even if very brief or unsuccessful) to engage with analysis of text\n0 marks: Not attempted", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "awareness-it-unusual-women", kind: "criterion", verbatim: "Awareness that it was unusual for women to be warriors", marks: 6, contextNote: "Includes very good analysis of text\n3-4 marks: Awareness that it was unusual for women to be warriors\nIncludes good analysis of text\nOr\nVery good analysis of text related to Camilla being impressive, but doesn’t mention that it is unusual for women to be warriors\n1-2 marks: Awareness that it was unusual for women to be warriors, very basic analysis\nOr\nAny attempt (even if very brief or unsuccessful) to engage with analysis of text\n0 marks: Not attempted", printedAnswer: "5-6 marks:", permittedMarks: [0,1,2,3,4,5,6] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -10004,7 +10004,7 @@ export const CARDS: SecCard[] = [
     questionText: "Explain how Virgil’s description of the mythical character Camilla is different to the lives of real women who lived in ancient Greece / Rome.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "discusses-life-experience-women", kind: "criterion", verbatim: "Discusses life experience of women in ancient Greece or Rome with specific details", marks: 12, contextNote: "NB: May include comment on how gender portrayal in myth differs from historical sources\n10-12 marks: Discusses life experience of women in ancient Greece or Rome with specific details\nDemonstrates a very good understanding of difference with at least two developed points\n6-9 marks: Gives an account life experience of women in ancient Greece or Rome, relying more on generic details\nDemonstrates a good understanding of difference with two points or one developed point\n- more scope for development or further explanation that candidate has missed\n1-5 marks: Gives basic information about experience of women in ancient Greece or Rome\nDemonstrates some understanding of difference with one point, generic statement or reference to the text\n0 marks: Not attempted", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "discusses-life-experience-women", kind: "criterion", verbatim: "Discusses life experience of women in ancient Greece or Rome with specific details", marks: 12, contextNote: "Demonstrates a very good understanding of difference with at least two developed points\n6-9 marks: Gives an account life experience of women in ancient Greece or Rome, relying more on generic details\nDemonstrates a good understanding of difference with two points or one developed point\n- more scope for development or further explanation that candidate has missed\n1-5 marks: Gives basic information about experience of women in ancient Greece or Rome\nDemonstrates some understanding of difference with one point, generic statement or reference to the text\n0 marks: Not attempted", printedAnswer: "NB: May include comment on how gender portrayal in myth differs from historical sources\n10-12 marks:", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -10038,7 +10038,7 @@ export const CARDS: SecCard[] = [
     questionText: "If you were a young woman living in the ancient world, would you prefer to live in ancient Greece or Rome? Give reasons for your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "discusses-opinion-about-female", kind: "criterion", verbatim: "Discusses an opinion about female experience in daily life of Greece or Rome", marks: 12, contextNote: "10-12 marks: Discusses an opinion about female experience in daily life of Greece or Rome\nSupports opinion with developed points about specific aspects of life for a girl / young woman\nMay include comparison between Greece and Rome\n6-9 marks: States an opinion about female experience in daily life of Greece or Rome\nSupports opinion with points about more generic aspects of life for a girl / young woman\nArgues against, rather than explaining preference (7 marks max)\n1-5 marks: Gives some relevant information about daily life in Greece or Rome\nMakes at least one basic point about female experience\n0 marks: Not attempted", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "discusses-opinion-about-female", kind: "criterion", verbatim: "Discusses an opinion about female experience in daily life of Greece or Rome", marks: 12, contextNote: "Supports opinion with developed points about specific aspects of life for a girl / young woman\nMay include comparison between Greece and Rome\n6-9 marks: States an opinion about female experience in daily life of Greece or Rome\nSupports opinion with points about more generic aspects of life for a girl / young woman\nArgues against, rather than explaining preference (7 marks max)\n1-5 marks: Gives some relevant information about daily life in Greece or Rome\nMakes at least one basic point about female experience\n0 marks: Not attempted", printedAnswer: "10-12 marks:", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
     ],
   } as SecCard,
   {
@@ -10088,7 +10088,7 @@ export const CARDS: SecCard[] = [
     questionText: "(b) Name a modern word that comes from an Ancient Greek or Latin word related to the house. You may use one of the Ancient Greek or Latin terms above.\n(c) Explain how the meanings of the words chosen for part (b) relate to each other.",
     tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
-    { id: "accurate-word-derived-ancient", kind: "criterion", verbatim: "Accurate word that is derived from Ancient Greek or Latin related to the house", marks: 5, contextNote: "5 marks: Accurate word that is derived from Ancient Greek or Latin related to the house\n0 marks: Not attempted or incorrect word (not related to the house)", permittedMarks: [0,5] },
+    { id: "accurate-word-derived-ancient", kind: "criterion", verbatim: "5 marks: Accurate word that is derived from Ancient Greek or Latin related to the house", marks: 5, contextNote: "0 marks: Not attempted or incorrect word (not related to the house)", permittedMarks: [0,5] },
     { id: "meaning-ancient-greek-latin", kind: "criterion", verbatim: "meaning of the ancient Greek/Latin word", marks: 2, contextNote: "10 marks - meaning of the ancient Greek/Latin word (2 marks)\n- meaning of the modern word (3 marks)\n- explanation of the link between the two words (3 or 5 marks based on quality)\n0 marks: Not attempted / fully incorrect", permittedMarks: [0,2] },
     { id: "meaning-modern-word", kind: "criterion", verbatim: "meaning of the modern word", marks: 3, permittedMarks: [0,3] },
     { id: "explanation-link-between-words", kind: "criterion", verbatim: "explanation of the link between the two words", marks: 5, permittedMarks: [0,3,5] },
@@ -10186,7 +10186,7 @@ export const CARDS: SecCard[] = [
     questionText: "What can we learn about daily life for young people in the ancient world from the evidence found in Images A-D? Use details from at least two of these images to support your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "discusses-we-can-learn", kind: "criterion", verbatim: "Discusses what we can learn from these artefacts in at least two developed points", marks: 12, contextNote: "10-12 marks: Discusses what we can learn from these artefacts in at least two developed points\nDemonstrates very good critical/creative thinking to make link(s) between artefacts and daily life for young people\nUses specific details from at least two images to support discussion\n6-9 marks: States what we can learn from these artefacts in at least two points\nDemonstrates good critical/creative thinking to make link(s) between artefacts and daily life for young people\nUses some details from two images to support discussion\n1-5 marks: Briefly states what we can learn from artefacts generally in at least one point\nAttempts to make link between these artefacts and daily life for young people\nOr\nRefers to at least one image\n0 marks: Not attempted", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "discusses-we-can-learn", kind: "criterion", verbatim: "Discusses what we can learn from these artefacts in at least two developed points", marks: 12, contextNote: "Demonstrates very good critical/creative thinking to make link(s) between artefacts and daily life for young people\nUses specific details from at least two images to support discussion\n6-9 marks: States what we can learn from these artefacts in at least two points\nDemonstrates good critical/creative thinking to make link(s) between artefacts and daily life for young people\nUses some details from two images to support discussion\n1-5 marks: Briefly states what we can learn from artefacts generally in at least one point\nAttempts to make link between these artefacts and daily life for young people\nOr\nRefers to at least one image\n0 marks: Not attempted", printedAnswer: "10-12 marks:", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -10220,7 +10220,7 @@ export const CARDS: SecCard[] = [
     questionText: "Choose one of the following topics and give an account of how a teenager in ancient Rome or ancient Greece may have experienced it:\n• education; clothing; food.",
     tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
-    { id: "comprehensive-account-chosen-topic", kind: "criterion", verbatim: "Comprehensive account of the chosen topic, showing breadth and depth of knowledge", marks: 15, contextNote: "13-15 marks: Comprehensive account of the chosen topic, showing breadth and depth of knowledge\nMakes at least five factual points\nIncludes and explains relevant key terms (eg. paedagogos, rhetor, toga, stola, prandium, cena.)\nMust refer to teenage experience for the full 15 marks\n10-12 marks: Very good account of the chosen topic, showing breadth or depth of knowledge\nMakes at least three factual points\nIncludes relevant key terms\n6-9 marks: Good account of the chosen topic, using mostly generic information\nMakes 1-2 points, which may not be fully accurate\nOr in-depth account of one key point within the topic\n1-5 marks: Brief/ basic account of the chosen topic in general or related to teenager experience\nOr\nAn account including mostly inaccurate information\n0 marks: Not attempted", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "comprehensive-account-chosen-topic", kind: "criterion", verbatim: "Comprehensive account of the chosen topic, showing breadth and depth of knowledge", marks: 15, contextNote: "Makes at least five factual points\nIncludes and explains relevant key terms (eg. paedagogos, rhetor, toga, stola, prandium, cena.)\nMust refer to teenage experience for the full 15 marks\n10-12 marks: Very good account of the chosen topic, showing breadth or depth of knowledge\nMakes at least three factual points\nIncludes relevant key terms\n6-9 marks: Good account of the chosen topic, using mostly generic information\nMakes 1-2 points, which may not be fully accurate\nOr in-depth account of one key point within the topic\n1-5 marks: Brief/ basic account of the chosen topic in general or related to teenager experience\nOr\nAn account including mostly inaccurate information\n0 marks: Not attempted", printedAnswer: "13-15 marks:", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15] },
     ],
   } as SecCard,
   {
@@ -10295,7 +10295,7 @@ export const CARDS: SecCard[] = [
     { id: "judgement-paris", kind: "point", verbatim: "the Judgement of Paris — 2", marks: 1 },
     { id: "wedding-peleus-thetis", kind: "point", verbatim: "the wedding of Peleus and Thetis — 1", marks: 1 },
     { id: "paris-visits-menelaus", kind: "point", verbatim: "Paris visits Menelaus — 3", marks: 1 },
-    { id: "excellent-summary-chosen-event", kind: "criterion", verbatim: "An excellent summary of the chosen event, using specific details", marks: 15, contextNote: "15 marks (NB: Summary should be weighted more than significance)\n13-15 marks: An excellent summary of the chosen event, using specific details (at least five accurate points)\nIncludes proper names of relevant people and places\nExplains significance well\n10-12 marks: Very good summary of the chosen event, using specific details (at least three accurate points)\nIncludes proper names of relevant people and places\nExplains significance\nOr\nExcellent summary without any statement of significance (12 marks max)\n6-9 marks: Good summary of the chosen event, using mostly generic details (1-2 points, which may not be fully accurate)\nOnly mentions significance, if at all\n1-5 marks: Very brief summary or gives some information relevant to chosen event\n0 marks: Not attempted or not an event from part (a)", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "excellent-summary-chosen-event", kind: "criterion", verbatim: "15 marks (NB: Summary should be weighted more than significance)", marks: 15, contextNote: "13-15 marks: An excellent summary of the chosen event, using specific details (at least five accurate points)\nIncludes proper names of relevant people and places\nExplains significance well\n10-12 marks: Very good summary of the chosen event, using specific details (at least three accurate points)\nIncludes proper names of relevant people and places\nExplains significance\nOr\nExcellent summary without any statement of significance (12 marks max)\n6-9 marks: Good summary of the chosen event, using mostly generic details (1-2 points, which may not be fully accurate)\nOnly mentions significance, if at all\n1-5 marks: Very brief summary or gives some information relevant to chosen event\n0 marks: Not attempted or not an event from part (a)", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15] },
     ],
   } as SecCard,
   {
@@ -10329,7 +10329,7 @@ export const CARDS: SecCard[] = [
     questionText: "From your study of the Iliad does it surprise you that Priam sneaks into the Greek camp to meet Achilles? Explain your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "clear-statement-opinion-yes", kind: "criterion", verbatim: "Clear statement of opinion or yes/ no. Statement strongly supported by any valid reason from text", marks: 8, contextNote: "8 marks: Clear statement of opinion or yes/ no\n- Statement strongly supported by any valid reason from text\n(e.g. no, because he was desperate to get his son’s body back; yes, because it was so dangerous to cross into the enemy camp.)\n- Demonstrates an understanding of at least one character\nOr Shows knowledge of how scene relates to story of Iliad/ Trojan War\n5 marks: At least implicit statement of opinion\n- Statement somewhat supported by any valid reason from text\n- Demonstrates an understanding of at least one character\nOr Shows knowledge of how scene relates to story of Iliad/ Trojan War\n3 marks: At least implicit statement of opinion\n- Demonstrates an understanding of at least one character\nOr Shows knowledge of how scene relates to story of Iliad/ Trojan War\n0 marks: Not attempted / no explanation", permittedMarks: [0,3,5,8] },
+    { id: "clear-statement-opinion-yes", kind: "criterion", verbatim: "Clear statement of opinion or yes/ no", marks: 8, contextNote: "- Statement strongly supported by any valid reason from text\n(e.g. no, because he was desperate to get his son’s body back; yes, because it was so dangerous to cross into the enemy camp.)\n- Demonstrates an understanding of at least one character\nOr Shows knowledge of how scene relates to story of Iliad/ Trojan War\n5 marks: At least implicit statement of opinion\n- Statement somewhat supported by any valid reason from text\n- Demonstrates an understanding of at least one character\nOr Shows knowledge of how scene relates to story of Iliad/ Trojan War\n3 marks: At least implicit statement of opinion\n- Demonstrates an understanding of at least one character\nOr Shows knowledge of how scene relates to story of Iliad/ Trojan War\n0 marks: Not attempted / no explanation", printedAnswer: "8 marks:", permittedMarks: [0,3,5,8] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -10374,7 +10374,7 @@ export const CARDS: SecCard[] = [
     questionText: "What does Priam want from Achilles?",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "body-son-hector", kind: "criterion", verbatim: "The body of his son/Hector", marks: 5, contextNote: "5 marks: The body of his son/Hector\n0 marks: Not attempted / incorrect", permittedMarks: [0,5] },
+    { id: "body-son-hector", kind: "criterion", verbatim: "5 marks: The body of his son/Hector", marks: 5, contextNote: "0 marks: Not attempted / incorrect", permittedMarks: [0,5] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -10419,7 +10419,7 @@ export const CARDS: SecCard[] = [
     questionText: "Does image A match the description in the passage? Explain your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "clear-opinion-as-whether", kind: "criterion", verbatim: "Clear opinion as to whether they match. Reference to information in both passage and image.", marks: 5, contextNote: "5 marks: Clear opinion as to whether they match\n- Reference to information in both passage and image.\n- Identifies Priam or Achilles with detail from image (e.g. Priam is kneeling in the centre)\n- At least two detailed links between image and passage\n(e.g. Priam kisses Achilles’ hand, it looks like he is begging him)\n3 marks: Clear opinion as to whether they match\n- Reference to information in either passage or image.\n- Identifies Priam or Achilles\n- At least one valid link between image and passage\n0 marks: Not attempted/ no explanation", permittedMarks: [0,3,5] },
+    { id: "clear-opinion-as-whether", kind: "criterion", verbatim: "Clear opinion as to whether they match", marks: 5, contextNote: "- Reference to information in both passage and image.\n- Identifies Priam or Achilles with detail from image (e.g. Priam is kneeling in the centre)\n- At least two detailed links between image and passage\n(e.g. Priam kisses Achilles’ hand, it looks like he is begging him)\n3 marks: Clear opinion as to whether they match\n- Reference to information in either passage or image.\n- Identifies Priam or Achilles\n- At least one valid link between image and passage\n0 marks: Not attempted/ no explanation", printedAnswer: "5 marks:", permittedMarks: [0,3,5] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -10487,7 +10487,7 @@ export const CARDS: SecCard[] = [
     questionText: "Choose another dramatic speech or conversation you have studied from the Iliad and explain why, in your view, it is dramatic.",
     tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
-    { id: "clearly-identifies-appropriate-speech", kind: "criterion", verbatim: "Clearly identifies an appropriate speech/scene", marks: 15, contextNote: "Candidates must choose a relevant example. Marks will be awarded on a sliding scale depending on how comprehensive the candidate’s answer is. The best responses will summarise the relevant example in detail and provide analysis of its dramatic elements.\n11-15 marks: Clearly identifies an appropriate speech/scene\n- Accurately names characters involved\n- Thoroughly explains how speech/scene is dramatic\n- Coherently discusses at least two points to support explanation\n- Very detailed recounting/summary of content\n- Shows knowledge of how the speech/scene fits the overall narrative\n6-10 marks: Clearly identifies an appropriate speech/scene\n- Accurately names characters involved\n- Explains how speech/scene is dramatic\n- Coherently discusses at least one point to support explanation\n- Detailed recounting/summary of content\n3-5 marks: Identifies an appropriate speech/scene\n- Accurately names at least one character involved\n- Notes how it is dramatic\n- Some attempt to discuss at least one point to support explanation\n- Accurately recounts/summarises content\n0-2 marks: (Vaguely) Identifies a somewhat appropriate speech/scene.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    { id: "clearly-identifies-appropriate-speech", kind: "criterion", verbatim: "Clearly identifies an appropriate speech/scene", marks: 15, contextNote: "- Accurately names characters involved\n- Thoroughly explains how speech/scene is dramatic\n- Coherently discusses at least two points to support explanation\n- Very detailed recounting/summary of content\n- Shows knowledge of how the speech/scene fits the overall narrative\n6-10 marks: Clearly identifies an appropriate speech/scene\n- Accurately names characters involved\n- Explains how speech/scene is dramatic\n- Coherently discusses at least one point to support explanation\n- Detailed recounting/summary of content\n3-5 marks: Identifies an appropriate speech/scene\n- Accurately names at least one character involved\n- Notes how it is dramatic\n- Some attempt to discuss at least one point to support explanation\n- Accurately recounts/summarises content\n0-2 marks: (Vaguely) Identifies a somewhat appropriate speech/scene.", printedAnswer: "Candidates must choose a relevant example. Marks will be awarded on a sliding scale depending on how comprehensive the candidate’s answer is. The best responses will summarise the relevant example in detail and provide analysis of its dramatic elements.\n11-15 marks:", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -10555,7 +10555,7 @@ export const CARDS: SecCard[] = [
     questionText: "What happens when Paris throws his spear at Menelaus?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "it-hits-shield-menelaus", kind: "criterion", verbatim: "It hits the shield of Menelaus.", marks: 4, contextNote: "4 marks: It hits the shield of Menelaus.\n0 marks: Answer incorrect or drawn from elsewhere in the passage/not attempted", permittedMarks: [0,4] },
+    { id: "it-hits-shield-menelaus", kind: "criterion", verbatim: "4 marks: It hits the shield of Menelaus.", marks: 4, contextNote: "0 marks: Answer incorrect or drawn from elsewhere in the passage/not attempted", permittedMarks: [0,4] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -10590,7 +10590,7 @@ export const CARDS: SecCard[] = [
     questionText: "Outline how the depiction of combat in this passage is typical of the way combat is depicted in the Iliad.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "types-points-combination", kind: "criterion", verbatim: "Two of the types of points below, in any combination:", marks: 8, contextNote: "8 marks: Two of the types of points below, in any combination:\n- One detailed observation related to content/action of the passage.\n(e.g. They throw spears at each other in a duel, use swords when they no longer have their spears, and wear helmets with horse-hair plumes.)\n- One valid observation related to literary style (e.g. very descriptive language, common epithets, divine intervention by Aphrodite)\nAND\n- Supports point with reference to another combat moment in Homer’s Iliad or by adding detail/development.\n5 marks: One specific point related to either content/action or literary style\n3 marks: Very cursory observation (e.g. they use spears)\n0 marks: Not attempted", permittedMarks: [0,3,5,8] },
+    { id: "types-points-combination", kind: "criterion", verbatim: "8 marks: Two of the types of points below, in any combination:\n- One detailed observation related to content/action of the passage.\n(e.g. They throw spears at each other in a duel, use swords when they no longer have their spears, and wear helmets with horse-hair plumes.)\n- One valid observation related to literary style (e.g. very descriptive language, common epithets, divine intervention by Aphrodite)\nAND\n- Supports point with reference to another combat moment in Homer’s Iliad or by adding detail/development.", marks: 8, contextNote: "5 marks: One specific point related to either content/action or literary style\n3 marks: Very cursory observation (e.g. they use spears)\n0 marks: Not attempted", permittedMarks: [0,3,5,8] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -10625,7 +10625,7 @@ export const CARDS: SecCard[] = [
     questionText: "From your study of the Iliad, how did Paris wrong Menelaus?",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "detailed-accurate-observation", kind: "criterion", verbatim: "One detailed and accurate observation", marks: 5, contextNote: "5 marks: One detailed and accurate observation\n(e.g. has taken his wife, Helen to Troy; seduced his wife, Helen; abused his hospitality by running away with his wife, Helen)\n3 marks: One accurate observation (e.g. he seduced his wife; took Helen)\n0 marks: Not attempted", permittedMarks: [0,3,5] },
+    { id: "detailed-accurate-observation", kind: "criterion", verbatim: "5 marks: One detailed and accurate observation\n(e.g. has taken his wife, Helen to Troy; seduced his wife, Helen; abused his hospitality by running away with his wife, Helen)", marks: 5, contextNote: "3 marks: One accurate observation (e.g. he seduced his wife; took Helen)\n0 marks: Not attempted", permittedMarks: [0,3,5] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -10660,7 +10660,7 @@ export const CARDS: SecCard[] = [
     questionText: "Do you think image A matches Homer’s description of the weapons and armour in the passage above? Explain your answer with reference to the passage.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "clear-opinion-as-whether", kind: "criterion", verbatim: "Clear opinion as to whether they match", marks: 10, contextNote: "10 marks: Clear opinion as to whether they match\n- Reference to information in both passage and image.\n- Three detailed observations to support opinion.\n(e.g. yes: spears have sharp/strong tips, solid/bright shields, helmets with plumes and chin-straps, greaves on lower legs)\n(e.g. no: no swords in image, can’t see circle/boss of shield).\n8 marks: Clear opinion as to whether they match\n- Reference to both passage and image\n- Two detailed observations\n5 marks: Clear opinion as to whether they match\n- Reference to passage or image\n- One valid observation to support opinion\n3 marks: Clear opinion as to whether they match\n- Limited, confused or no attempt to explain / support opinion\n0 marks: Not attempted / no explanation", permittedMarks: [0,3,5,8,10] },
+    { id: "clear-opinion-as-whether", kind: "criterion", verbatim: "Clear opinion as to whether they match", marks: 10, contextNote: "- Reference to information in both passage and image.\n- Three detailed observations to support opinion.\n(e.g. yes: spears have sharp/strong tips, solid/bright shields, helmets with plumes and chin-straps, greaves on lower legs)\n(e.g. no: no swords in image, can’t see circle/boss of shield).\n8 marks: Clear opinion as to whether they match\n- Reference to both passage and image\n- Two detailed observations\n5 marks: Clear opinion as to whether they match\n- Reference to passage or image\n- One valid observation to support opinion\n3 marks: Clear opinion as to whether they match\n- Limited, confused or no attempt to explain / support opinion\n0 marks: Not attempted / no explanation", printedAnswer: "10 marks:", permittedMarks: [0,3,5,8,10] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -10718,7 +10718,7 @@ export const CARDS: SecCard[] = [
     questionText: "Do you agree with the view that the Romans were brilliant builders and engineers? Explain your answer. You may refer to the structures in images A and B and to other buildings / structures you have studied.",
     tariffModel: {"kind":"fixed"}, totalMarks: 20,
     rows: [
-    { id: "explicitly-gives-opinion", kind: "criterion", verbatim: "Explicitly gives an opinion", marks: 20, contextNote: "Candidates must choose a relevant example. Marks will be awarded on a sliding scale depending on how comprehensive the answer is. Candidates need to display knowledge of the impressive/innovative skills and techniques related to designing and building Roman structures. The best responses will avoid generic descriptions (e.g. the Romans built massive buildings) and will instead provide specific details about the particulars related to architecture/engineering/construction of at least two structures/buildings.\nIn each case the examples chosen should illustrate a relevant point about the impressive/innovative skills and techniques used by the Romans. When information across different examples overlaps, it should serve to develop a larger point about architecture/engineering/construction, rather than repeat the same information.\nIndicative Content\n- The invention of new materials and techniques (e.g. concrete, the arch)\n- Improvement of building technology (e.g. pulleys, levers, cranes)\n- The Romans were capable of building on a huge scale by the standards of the time (e.g. Hadrian’s Wall, Pantheon, Colosseum, long-range aqueduct systems).\n- They were very sophisticated engineers (e.g. multi-storey, buttressing, hydraulics engineering central heating).\n- The durability of so many Roman buildings/monuments/structures still today\n- Their buildings were beautiful and decorated in addition to being functional.\n16-20 marks: Explicitly gives an opinion\n- Engages with concept of ‘innovative/impressive’ skills/techniques\n- Discusses ‘brilliance’ of Roman architecture, engineering or construction\n- Supports discussion with relevant details from at least two correctly named buildings/structures\n- Coherently illustrates at least two relevant points about building/engineering skills/techniques from chosen examples\n- Uses correct terms (as applicable)\n11-15 marks: Explicitly gives an opinion\n- Engages with concept of ‘innovative/impressive’ skills/techniques\nOr Discusses ‘brilliance’ of Roman architecture, engineering or construction\n- Supports discussion with relevant details from at least one correctly named buildings/structures\n- Coherently illustrates at least one relevant point about building/engineering skills/techniques from chosen example\n- Uses correct terms (as applicable)\n6-10 marks: Opinion is at least implied\n- Engages with concept of ‘innovative/impressive’ skills/techniques\nOr Discusses ‘brilliance’ of Roman architecture, engineering or construction\n- Supports discussion with some details from at least one correctly named building/structure\n- Reasonably illustrates one relevant point about building/engineering skills/techniques from chosen example\n0-5 marks: Engages with concept of ‘innovative/impressive’ skills/techniques\nOr Discusses ‘brilliance’ of Roman architecture, engineering or construction\n- Mentions one building/structure with reasonable/partial accuracy", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20] },
+    { id: "explicitly-gives-opinion", kind: "criterion", verbatim: "Explicitly gives an opinion", marks: 20, contextNote: "- Engages with concept of ‘innovative/impressive’ skills/techniques\n- Discusses ‘brilliance’ of Roman architecture, engineering or construction\n- Supports discussion with relevant details from at least two correctly named buildings/structures\n- Coherently illustrates at least two relevant points about building/engineering skills/techniques from chosen examples\n- Uses correct terms (as applicable)\n11-15 marks: Explicitly gives an opinion\n- Engages with concept of ‘innovative/impressive’ skills/techniques\nOr Discusses ‘brilliance’ of Roman architecture, engineering or construction\n- Supports discussion with relevant details from at least one correctly named buildings/structures\n- Coherently illustrates at least one relevant point about building/engineering skills/techniques from chosen example\n- Uses correct terms (as applicable)\n6-10 marks: Opinion is at least implied\n- Engages with concept of ‘innovative/impressive’ skills/techniques\nOr Discusses ‘brilliance’ of Roman architecture, engineering or construction\n- Supports discussion with some details from at least one correctly named building/structure\n- Reasonably illustrates one relevant point about building/engineering skills/techniques from chosen example\n0-5 marks: Engages with concept of ‘innovative/impressive’ skills/techniques\nOr Discusses ‘brilliance’ of Roman architecture, engineering or construction\n- Mentions one building/structure with reasonable/partial accuracy", printedAnswer: "Candidates must choose a relevant example. Marks will be awarded on a sliding scale depending on how comprehensive the answer is. Candidates need to display knowledge of the impressive/innovative skills and techniques related to designing and building Roman structures. The best responses will avoid generic descriptions (e.g. the Romans built massive buildings) and will instead provide specific details about the particulars related to architecture/engineering/construction of at least two structures/buildings.\nIn each case the examples chosen should illustrate a relevant point about the impressive/innovative skills and techniques used by the Romans. When information across different examples overlaps, it should serve to develop a larger point about architecture/engineering/construction, rather than repeat the same information.\nIndicative Content\n- The invention of new materials and techniques (e.g. concrete, the arch)\n- Improvement of building technology (e.g. pulleys, levers, cranes)\n- The Romans were capable of building on a huge scale by the standards of the time (e.g. Hadrian’s Wall, Pantheon, Colosseum, long-range aqueduct systems).\n- They were very sophisticated engineers (e.g. multi-storey, buttressing, hydraulics engineering central heating).\n- The durability of so many Roman buildings/monuments/structures still today\n- Their buildings were beautiful and decorated in addition to being functional.\n16-20 marks:", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -10752,7 +10752,7 @@ export const CARDS: SecCard[] = [
     questionText: "The Romans usually wore wooden shoes (clogs) like the ones shown in the image below when in the baths. Why do you think they wore shoes like this rather than going barefoot?",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "answer-reference-floor-being", kind: "criterion", verbatim: "An answer with reference to floor being hot or the use of underfloor heating in Roman Baths.", marks: 2, contextNote: "2 marks: An answer with reference to floor being hot or the use of underfloor heating in Roman Baths.\n1 mark: An answer with accurate explanation that shows understanding of typical bathing experience in Roman Baths.\n0 marks: Not attempted / not related to Baths.", permittedMarks: [0,1,2] },
+    { id: "answer-reference-floor-being", kind: "criterion", verbatim: "2 marks: An answer with reference to floor being hot or the use of underfloor heating in Roman Baths.", marks: 2, contextNote: "1 mark: An answer with accurate explanation that shows understanding of typical bathing experience in Roman Baths.\n0 marks: Not attempted / not related to Baths.", permittedMarks: [0,1,2] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -10837,7 +10837,7 @@ export const CARDS: SecCard[] = [
     practiceNotes: ["The buildings and structures this section of the paper shows: in Question 12, Image A, the underfloor heating system (hypocaust) of Roman baths, and Image B, a Roman aqueduct; in Question 14, the General Post Office building in Dublin."],
     tariffModel: {"kind":"fixed"}, totalMarks: 40,
     rows: [
-    { id: "building-structure-named", kind: "criterion", verbatim: "Building or structure named", marks: 40, contextNote: "Candidates must choose a relevant example. Marks will be awarded on a sliding scale depending on how comprehensive the answer is. Candidates need to display knowledge about an ancient Roman building/structure. The focus of this description should relate primarily to its physical appearance, use, structure, architecture, and decoration, but credit will be given for relevant historical information.\nCandidates should present this information in a clear manner, in the form of an well-organised description and clear diagram. The best responses will avoid generic descriptions, and instead include several specific details, terms and definitions. The best responses will include a diagram, with clear labels related to the information included in the description. Candidates will be evaluated based on the combined quality of the information displayed in the written description and the diagram.\nAs stated in the instructions, the building/structure needs to fulfil this criteria:\n- Have one of the features from Question 15 (Doric column, Portico, Dome, Arch)\n- Not appear in Section B (no general Aqueduct or hypocaust)\nIndicative Content\n- Name of structure\n- Patron and date it was built\n- Primary use and reason it was built\n- Layout or plan of space\n- Architectural Terms\n- Materials used to build it\n- Decorative elements\n- Engineering Techniques\nMaximum of 15 marks if column/dome/portico/arch do not feature\n31-40 marks: Building or structure named\n- Explanation of use/purpose of building/structure\n- Very detailed description of at least three architectural features\nOR two architectural features and one relevant historic point\n- Uses correct terminology\n- Includes a clear and accurately presented diagram\n- Includes diagram labels\n21-30 marks: Building or structure named\n- Explanation of use/purpose of building/structure\n- Detailed description of at least three architectural features\nOR two architectural features and one relevant historic point\n- Uses correct terminology\n- Includes a clear and accurately presented diagram\n- Includes diagram labels\n11-20 marks: Building or structure named\n- Mention of use/purpose of building/structure\n- Detailed description of at least two architectural features\nOR one architectural feature and one relevant historic point\n- Includes a clear, mostly accurate diagram\n- Includes diagram labels\n1-10 marks: Building or structure named\n- Mentions use/purpose or historic detail of building/structure\n- Reasonable description of at least one architectural feature\n- Includes a (labelled) diagram\n0 marks: Answers on a building/structure that is not from ancient Rome\n- Answers on aqueducts in general (shown in this section of paper)\n- Not attempted", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40] },
+    { id: "building-structure-named", kind: "criterion", verbatim: "Building or structure named", marks: 40, contextNote: "- Explanation of use/purpose of building/structure\n- Very detailed description of at least three architectural features\nOR two architectural features and one relevant historic point\n- Uses correct terminology\n- Includes a clear and accurately presented diagram\n- Includes diagram labels\n21-30 marks: Building or structure named\n- Explanation of use/purpose of building/structure\n- Detailed description of at least three architectural features\nOR two architectural features and one relevant historic point\n- Uses correct terminology\n- Includes a clear and accurately presented diagram\n- Includes diagram labels\n11-20 marks: Building or structure named\n- Mention of use/purpose of building/structure\n- Detailed description of at least two architectural features\nOR one architectural feature and one relevant historic point\n- Includes a clear, mostly accurate diagram\n- Includes diagram labels\n1-10 marks: Building or structure named\n- Mentions use/purpose or historic detail of building/structure\n- Reasonable description of at least one architectural feature\n- Includes a (labelled) diagram\n0 marks: Answers on a building/structure that is not from ancient Rome\n- Answers on aqueducts in general (shown in this section of paper)\n- Not attempted", printedAnswer: "Candidates must choose a relevant example. Marks will be awarded on a sliding scale depending on how comprehensive the answer is. Candidates need to display knowledge about an ancient Roman building/structure. The focus of this description should relate primarily to its physical appearance, use, structure, architecture, and decoration, but credit will be given for relevant historical information.\nCandidates should present this information in a clear manner, in the form of an well-organised description and clear diagram. The best responses will avoid generic descriptions, and instead include several specific details, terms and definitions. The best responses will include a diagram, with clear labels related to the information included in the description. Candidates will be evaluated based on the combined quality of the information displayed in the written description and the diagram.\nAs stated in the instructions, the building/structure needs to fulfil this criteria:\n- Have one of the features from Question 15 (Doric column, Portico, Dome, Arch)\n- Not appear in Section B (no general Aqueduct or hypocaust)\nIndicative Content\n- Name of structure\n- Patron and date it was built\n- Primary use and reason it was built\n- Layout or plan of space\n- Architectural Terms\n- Materials used to build it\n- Decorative elements\n- Engineering Techniques\nMaximum of 15 marks if column/dome/portico/arch do not feature\n31-40 marks:", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -12201,7 +12201,7 @@ export const CARDS: SecCard[] = [
     questionText: "Where was the Golden Fleece?",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "colchis-black-sea", kind: "criterion", verbatim: "Colchis on the Black Sea", marks: 5, contextNote: "5 marks: Colchis on the Black Sea\n3 marks: Colchis/ the Black Sea\n0 marks: No attempt/incorrect answer", permittedMarks: [0,3,5] },
+    { id: "colchis-black-sea", kind: "criterion", verbatim: "5 marks: Colchis on the Black Sea", marks: 5, contextNote: "3 marks: Colchis/ the Black Sea\n0 marks: No attempt/incorrect answer", permittedMarks: [0,3,5] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -12246,7 +12246,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why did Jason try to retrieve the Golden Fleece?",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "get-throne-back-pelias", kind: "criterion", verbatim: "To get his throne back from Pelias/his uncle", marks: 5, contextNote: "5 marks: To get his throne back from Pelias/his uncle\nOR Pelias made a deal to give Jason the throne if he got the Golden Fleece\n4 marks: To get back the throne; OR he made a deal with Pelias\n3 marks: Because Pelias was trying to kill him; OR to avenge his father\n1 mark: It was heroic (or any other valid attempt)\n0 marks: No attempt/incorrect answer", permittedMarks: [0,1,3,4,5] },
+    { id: "get-throne-back-pelias", kind: "criterion", verbatim: "5 marks: To get his throne back from Pelias/his uncle", marks: 5, contextNote: "OR Pelias made a deal to give Jason the throne if he got the Golden Fleece\n4 marks: To get back the throne; OR he made a deal with Pelias\n3 marks: Because Pelias was trying to kill him; OR to avenge his father\n1 mark: It was heroic (or any other valid attempt)\n0 marks: No attempt/incorrect answer", permittedMarks: [0,1,3,4,5] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -12336,7 +12336,7 @@ export const CARDS: SecCard[] = [
     questionText: "What task did Jason have to perform before Aeetes would show him where the Golden Fleece was located?",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "plough-field-fire-breathing", kind: "criterion", verbatim: "Plough a field with fire-breathing bulls and sow the ground with teeth of a dragon.", marks: 5, contextNote: "5 marks: Plough a field with fire-breathing bulls and sow the ground with teeth of a dragon.\n3 marks: Plough a field with fire-breathing bulls or sow the ground with teeth of a dragon.\n0 marks: No attempt/incorrect answer", permittedMarks: [0,3,5] },
+    { id: "plough-field-fire-breathing", kind: "criterion", verbatim: "5 marks: Plough a field with fire-breathing bulls and sow the ground with teeth of a dragon.", marks: 5, contextNote: "3 marks: Plough a field with fire-breathing bulls or sow the ground with teeth of a dragon.\n0 marks: No attempt/incorrect answer", permittedMarks: [0,3,5] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -12381,7 +12381,7 @@ export const CARDS: SecCard[] = [
     questionText: "Study the image below. What part of the myth do you think is shown? Explain your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
-    { id: "full-identification-explanation", kind: "criterion", verbatim: "Full identification and explanation", marks: 5, contextNote: "5 marks: Full identification and explanation:\nIdentification/Reference to image:\n- Medea (on the left)\n- Serpent and Golden Fleece (in the middle)\n- Jason (on the right)\nExplanation:\n- Medea gives the serpent poison to make the snake fall asleep\n- Jason grabs the Golden Fleece\n3 marks: Full explanation without identification/reference to the image.\nOR\n- Identifies three of Medea/Jason/ Golden Fleece/serpent\nOR\n- Identifies two of Medea/Jason/ Golden Fleece/ serpent and gives a partial explanation\n2 marks: Identifies two of Medea/Jason/Golden Fleece/serpent OR gives a partial explanation\n1 mark: Identifies one of Medea/Jason/Golden Fleece/serpent\n0 marks: No attempt/no correct items identified", permittedMarks: [0,1,2,3,5] },
+    { id: "full-identification-explanation", kind: "criterion", verbatim: "5 marks: Full identification and explanation:\nIdentification/Reference to image:\n- Medea (on the left)\n- Serpent and Golden Fleece (in the middle)\n- Jason (on the right)\nExplanation:\n- Medea gives the serpent poison to make the snake fall asleep\n- Jason grabs the Golden Fleece", marks: 5, contextNote: "3 marks: Full explanation without identification/reference to the image.\nOR\n- Identifies three of Medea/Jason/ Golden Fleece/serpent\nOR\n- Identifies two of Medea/Jason/ Golden Fleece/ serpent and gives a partial explanation\n2 marks: Identifies two of Medea/Jason/Golden Fleece/serpent OR gives a partial explanation\n1 mark: Identifies one of Medea/Jason/Golden Fleece/serpent\n0 marks: No attempt/no correct items identified", permittedMarks: [0,1,2,3,5] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -12449,7 +12449,7 @@ export const CARDS: SecCard[] = [
     questionText: "Describe a moment from another Greek or Roman myth you have studied where a god / goddess helps or punishes a human character.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "correctly-names-god-goddess", kind: "criterion", verbatim: "Correctly names god/goddess and the human", marks: 8, contextNote: "Candidates must choose a relevant example. Marks will be awarded on a sliding scale depending on how comprehensive the answer is. The best responses will give a full description of the relevant moment, and display knowledge/analysis of that example and the characters involved.\n8 marks: Correctly names god/goddess and the human\n- Explicitly notes whether it is help or punishment\n- Detailed description of the relevant moment\n- Contextualises this moment in its myth\nOr Shows knowledge/ gives analysis of outcome for characters\n5 marks: Correctly names god/goddess or the human\n- Answer implies that it was either help or punishment\n- Accurate summary of the relevant moment\n3 marks: Correctly names the god/goddess or the human\n- Shows limited knowledge of relevant moment or myth or outcome for the characters\n- Does not note whether it is help or punishment\n0 mark: Not attempted", permittedMarks: [0,3,5,8] },
+    { id: "correctly-names-god-goddess", kind: "criterion", verbatim: "8 marks: Correctly names god/goddess and the human", marks: 8, contextNote: "- Explicitly notes whether it is help or punishment\n- Detailed description of the relevant moment\n- Contextualises this moment in its myth\nOr Shows knowledge/ gives analysis of outcome for characters\n5 marks: Correctly names god/goddess or the human\n- Answer implies that it was either help or punishment\n- Accurate summary of the relevant moment\n3 marks: Correctly names the god/goddess or the human\n- Shows limited knowledge of relevant moment or myth or outcome for the characters\n- Does not note whether it is help or punishment\n0 mark: Not attempted", printedAnswer: "Candidates must choose a relevant example. Marks will be awarded on a sliding scale depending on how comprehensive the answer is. The best responses will give a full description of the relevant moment, and display knowledge/analysis of that example and the characters involved.", permittedMarks: [0,3,5,8] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -12494,7 +12494,7 @@ export const CARDS: SecCard[] = [
     questionText: "Do you think female characters in myths get the credit they deserve when they help male heroes to complete their tasks? You may refer to the myth of Jason and the Golden Fleece and / or other myths in your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 16,
     rows: [
-    { id: "correctly-names-hero-female", kind: "criterion", verbatim: "Correctly names hero and female character (mortal or goddess)", marks: 16, contextNote: "Candidates must choose a relevant example. Marks will be awarded on a sliding scale depending on how comprehensive the candidate’s answer is. The best responses will choose highly relevant myths as examples, display knowledge of the myths and provide analysis of characters and gender roles.\n16 marks: Correctly names hero and female character (mortal or goddess)\n- Clearly gives opinion about whether female character gets credit (yes, no, undecided are all acceptable if supported properly)\n- Evaluates and explains why female character is deserving of credit by including:\n- At least two examples from relevant myth(s)\n- Very detailed summary of the help given\n- Context for the help given in the wider myth\n- Knowledge of outcome/credit for the female character\n8 marks: Correctly names hero and female character\n- Clearly gives opinion about whether female character gets credit\n- Explains why female character is deserving of credit by including:\n- At least one example from a relevant myth\n- Accurate and detailed account of the help given\n- Context for the help given in the wider myth\n- Or Knowledge of outcome/credit for the female character\nOR\n- At least two examples from relevant myth(s)\n- Accurate outline of the help given\n- Context for the help given in the wider myth\n- Or Knowledge of outcome/credit for the female character\n7 marks: Gives a coherent but generalised explanation about gender roles in mythology/ancient Greek society without examples from specific myths\n5 marks: Correctly identifies either the hero or female\n- Does not address whether the female gets credit\n- Accurate outline of a relevant myth where help is given\nOR\n- Implies whether the female is given credit\n- Does not recount a myth in any detail\n3 marks: Correctly identifies either hero or female\n- Mentions a myth where help is given or addresses whether the female is given credit with partial accuracy\n0 mark: Not attempted", permittedMarks: [0,3,5,7,8,16] },
+    { id: "correctly-names-hero-female", kind: "criterion", verbatim: "Correctly names hero and female character (mortal or goddess)", marks: 16, contextNote: "- Clearly gives opinion about whether female character gets credit (yes, no, undecided are all acceptable if supported properly)\n- Evaluates and explains why female character is deserving of credit by including:\n- At least two examples from relevant myth(s)\n- Very detailed summary of the help given\n- Context for the help given in the wider myth\n- Knowledge of outcome/credit for the female character\n8 marks: Correctly names hero and female character\n- Clearly gives opinion about whether female character gets credit\n- Explains why female character is deserving of credit by including:\n- At least one example from a relevant myth\n- Accurate and detailed account of the help given\n- Context for the help given in the wider myth\n- Or Knowledge of outcome/credit for the female character\nOR\n- At least two examples from relevant myth(s)\n- Accurate outline of the help given\n- Context for the help given in the wider myth\n- Or Knowledge of outcome/credit for the female character\n7 marks: Gives a coherent but generalised explanation about gender roles in mythology/ancient Greek society without examples from specific myths\n5 marks: Correctly identifies either the hero or female\n- Does not address whether the female gets credit\n- Accurate outline of a relevant myth where help is given\nOR\n- Implies whether the female is given credit\n- Does not recount a myth in any detail\n3 marks: Correctly identifies either hero or female\n- Mentions a myth where help is given or addresses whether the female is given credit with partial accuracy\n0 mark: Not attempted", printedAnswer: "Candidates must choose a relevant example. Marks will be awarded on a sliding scale depending on how comprehensive the candidate’s answer is. The best responses will choose highly relevant myths as examples, display knowledge of the myths and provide analysis of characters and gender roles.\n16 marks:", permittedMarks: [0,3,5,7,8,16] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -12847,7 +12847,7 @@ export const CARDS: SecCard[] = [
     questionText: "Using one of the images below, describe three differences between a typical house in ancient Athens (A) or Rome (B) and a home in Ireland today.",
     tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
-    { id: "clearly-stated-fact-about", kind: "criterion", verbatim: "Clearly stated fact about a Roman or Greek house, using terms in English/ Irish, Latin or Greek", marks: 15, contextNote: "Question 4: 15 marks (3 x 5). Five marks each.\nDifference Ex. 5\n5 marks: Clearly stated fact about a Roman or Greek house, using terms in English/ Irish, Latin or Greek\n- Comparison made to a modern home\n- Includes description/ extra detail to support either the fact about Roman/ Greek house or the comparison to a modern home\n3 marks: Discusses ancient housing generally or a makes a very rudimentary point.\n- Comparison made to a modern home\nOR\n- Clearly stated fact about a Roman or Greek house, using terms in English/ Irish, Latin or Greek\n- Includes description/ extra detail about the Roman/ Greek house fact.\n- No modern comparison\n2 marks: Statement about a Roman or Greek house, using terms in English/Irish, Latin or Greek with minor errors\n- No modern comparison\nOR\n- Statement about modern house but no reference to specific points related to ancient housing\n0 marks: Not attempted / factually incorrect attempt", permittedMarks: [0,2,3,4,5,6,7,8,9,10,11,12,13,15], parts: [{"id":"difference-1","verbatim":"Difference 1","marks":5,"permittedMarks":[0,2,3,5]},{"id":"difference-2","verbatim":"Difference 2","marks":5,"permittedMarks":[0,2,3,5]},{"id":"difference-3","verbatim":"Difference 3","marks":5,"permittedMarks":[0,2,3,5]}] },
+    { id: "clearly-stated-fact-about", kind: "criterion", verbatim: "Question 4: 15 marks (3 x 5). Five marks each.", marks: 15, contextNote: "Difference Ex. 5\n5 marks: Clearly stated fact about a Roman or Greek house, using terms in English/ Irish, Latin or Greek\n- Comparison made to a modern home\n- Includes description/ extra detail to support either the fact about Roman/ Greek house or the comparison to a modern home\n3 marks: Discusses ancient housing generally or a makes a very rudimentary point.\n- Comparison made to a modern home\nOR\n- Clearly stated fact about a Roman or Greek house, using terms in English/ Irish, Latin or Greek\n- Includes description/ extra detail about the Roman/ Greek house fact.\n- No modern comparison\n2 marks: Statement about a Roman or Greek house, using terms in English/Irish, Latin or Greek with minor errors\n- No modern comparison\nOR\n- Statement about modern house but no reference to specific points related to ancient housing\n0 marks: Not attempted / factually incorrect attempt", permittedMarks: [0,2,3,4,5,6,7,8,9,10,11,12,13,15], parts: [{"id":"difference-1","verbatim":"Difference 1","marks":5,"permittedMarks":[0,2,3,5]},{"id":"difference-2","verbatim":"Difference 2","marks":5,"permittedMarks":[0,2,3,5]},{"id":"difference-3","verbatim":"Difference 3","marks":5,"permittedMarks":[0,2,3,5]}] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -12905,7 +12905,7 @@ export const CARDS: SecCard[] = [
     questionText: "What evidence in Extract A suggests that the crowd was excited at the start of the chariot race?",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "summary-citation-text-related", kind: "criterion", verbatim: "Summary/citation of text related to crowd excitement", marks: 3, contextNote: "Question 5: 15 marks (5x3). Three marks each question.\n3 marks: Summary/citation of text related to crowd excitement\n- Only one piece of evidence required\n1 mark: Engages with premise that crowd was excited but does not take evidence from text, instead relying on prior knowledge\n0 marks: Says there is no evidence/ not attempted", permittedMarks: [0,1,3] },
+    { id: "summary-citation-text-related", kind: "criterion", verbatim: "Question 5: 15 marks (5x3). Three marks each question.", marks: 3, contextNote: "3 marks: Summary/citation of text related to crowd excitement\n- Only one piece of evidence required\n1 mark: Engages with premise that crowd was excited but does not take evidence from text, instead relying on prior knowledge\n0 marks: Says there is no evidence/ not attempted", permittedMarks: [0,1,3] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -12940,7 +12940,7 @@ export const CARDS: SecCard[] = [
     questionText: "What causes the crash between the two chariots in Extract B?",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "confidence-charioteer-durius-while", kind: "criterion", verbatim: "With confidence, one charioteer (Durius), while trying to block his rival (Atlas), hits the other chariot and overturned it.", marks: 3, contextNote: "3 marks: Any summary/citation with five of these points:\n- With confidence, one charioteer (Durius), while trying to block his rival (Atlas), hits the other chariot and overturned it.\n1 marks: Any summary/citation with at least three of the points.\n0 marks: Not attempted", permittedMarks: [0,1,3] },
+    { id: "confidence-charioteer-durius-while", kind: "criterion", verbatim: "3 marks: Any summary/citation with five of these points:", marks: 3, contextNote: "- With confidence, one charioteer (Durius), while trying to block his rival (Atlas), hits the other chariot and overturned it.\n1 marks: Any summary/citation with at least three of the points.\n0 marks: Not attempted", permittedMarks: [0,1,3] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -12975,7 +12975,7 @@ export const CARDS: SecCard[] = [
     questionText: "How does the driver Atlas react to the crash in Extract B?",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "he-says-durius-where", kind: "criterion", verbatim: "He says (to Durius) “Where are you rushing? Or what crazy kind of racing is this? You’re trying to kill me and my horses together.”", marks: 3, contextNote: "3 marks: Any summary/citation with all five of these points\n- He says (to Durius) “Where are you rushing? Or what crazy kind of racing is this? You’re trying to kill me and my horses together.”\nOR\nAnalysis (e.g. he gets angry) and any three of the points\n1 marks: At least two of the above points or analysis\n0 marks: Not attempted", permittedMarks: [0,1,3] },
+    { id: "he-says-durius-where", kind: "criterion", verbatim: "3 marks: Any summary/citation with all five of these points", marks: 3, contextNote: "- He says (to Durius) “Where are you rushing? Or what crazy kind of racing is this? You’re trying to kill me and my horses together.”\nOR\nAnalysis (e.g. he gets angry) and any three of the points\n1 marks: At least two of the above points or analysis\n0 marks: Not attempted", permittedMarks: [0,1,3] },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -13043,7 +13043,7 @@ export const CARDS: SecCard[] = [
     questionText: "Image D shows the Circus Maximus, the largest chariot-racing track in Rome. What do you think the area indicated by the red arrow was used for?",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "correct-identification-seating-area", kind: "criterion", verbatim: "Correct Identification: Seating area / spectator seats", marks: 3, contextNote: "3 marks: Correct Identification: Seating area / spectator seats\n0 marks: Incorrect identification/ not attempted", permittedMarks: [0,3] },
+    { id: "correct-identification-seating-area", kind: "criterion", verbatim: "3 marks: Correct Identification: Seating area / spectator seats", marks: 3, contextNote: "0 marks: Incorrect identification/ not attempted", permittedMarks: [0,3] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -13077,7 +13077,7 @@ export const CARDS: SecCard[] = [
     questionText: "Write an account of what it would be like to attend a public event (other than a chariot race) in ancient Greece or Rome.",
     tariffModel: {"kind":"fixed"}, totalMarks: 40,
     rows: [
-    { id: "clearly-identifies-event", kind: "criterion", verbatim: "Clearly identifies the event", marks: 40, contextNote: "Candidates must choose a relevant example. Marks will be awarded on a sliding scale depending on how comprehensive the answer is. Candidates may describe any type of public event from the ancient Greece or Rome (e.g. Olympic games, gladiatorial games, a religious festival, theatrical performance, triumphal procession.)\nThe best responses will avoid generic descriptions (e.g. the crowd was very large and everyone enjoyed it), and will instead provide specific details about the event, its setting, and the attendant/spectator experience. The best responses will have several developed points presented in a coherent narrative that shows a depth and/or breadth of knowledge related to the chosen event.\nIndicative Content\n- The purpose of the event, its importance in society\n- The location, setting, frequency/ time of year\n- The type of venue, its features\n- A description of the participants\n- A description of the action of the event\n- A description of the attendants/ spectators\n- The nature of the prizes/awards (if relevant)\n- Reference to relevant primary source material (e.g. Panathenaic prize amphorae, Olympic statues, amphitheatres, theatres, temples, triumphal arches, written texts.)\n31-40 marks: Clearly identifies the event\n- Correctly locates it in a venue in Greece /Rome\n- Very detailed description of attending the event\n- Avoids generic detail and provides detail specific to the particular event they have chosen.\n- Includes at least five developed points\n21-30 marks: Clearly identifies the event\n- Correctly locates it in a venue or in Greece/ Rome\n- Detailed description/ engages with idea of attending the event\n- Avoids generic detail and provides detail specific to the particular event they have chosen.\n- Includes at least five factually accurate points or three developed points\n11-20 marks: Clearly identifies the event\n- Correctly locates it in a venue or in Greece/ Rome\n- Makes some reference to experience of attending the event\n- Provides detail specific to the particular event they have chosen, but includes some general details.\n- Includes at least three factually accurate points\n0-10 marks: Clearly identifies the event being chosen\n- Relies mostly on general statements, but provides some detail specific to the particular event they have chosen.\n- Includes at least two factually accurate points", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40] },
+    { id: "clearly-identifies-event", kind: "criterion", verbatim: "Clearly identifies the event", marks: 40, contextNote: "- Correctly locates it in a venue in Greece /Rome\n- Very detailed description of attending the event\n- Avoids generic detail and provides detail specific to the particular event they have chosen.\n- Includes at least five developed points\n21-30 marks: Clearly identifies the event\n- Correctly locates it in a venue or in Greece/ Rome\n- Detailed description/ engages with idea of attending the event\n- Avoids generic detail and provides detail specific to the particular event they have chosen.\n- Includes at least five factually accurate points or three developed points\n11-20 marks: Clearly identifies the event\n- Correctly locates it in a venue or in Greece/ Rome\n- Makes some reference to experience of attending the event\n- Provides detail specific to the particular event they have chosen, but includes some general details.\n- Includes at least three factually accurate points\n0-10 marks: Clearly identifies the event being chosen\n- Relies mostly on general statements, but provides some detail specific to the particular event they have chosen.\n- Includes at least two factually accurate points", printedAnswer: "Candidates must choose a relevant example. Marks will be awarded on a sliding scale depending on how comprehensive the answer is. Candidates may describe any type of public event from the ancient Greece or Rome (e.g. Olympic games, gladiatorial games, a religious festival, theatrical performance, triumphal procession.)\nThe best responses will avoid generic descriptions (e.g. the crowd was very large and everyone enjoyed it), and will instead provide specific details about the event, its setting, and the attendant/spectator experience. The best responses will have several developed points presented in a coherent narrative that shows a depth and/or breadth of knowledge related to the chosen event.\nIndicative Content\n- The purpose of the event, its importance in society\n- The location, setting, frequency/ time of year\n- The type of venue, its features\n- A description of the participants\n- A description of the action of the event\n- A description of the attendants/ spectators\n- The nature of the prizes/awards (if relevant)\n- Reference to relevant primary source material (e.g. Panathenaic prize amphorae, Olympic statues, amphitheatres, theatres, temples, triumphal arches, written texts.)\n31-40 marks:", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40] },
     ],
   } as SecCard,
   {
@@ -13091,7 +13091,7 @@ export const CARDS: SecCard[] = [
     questionText: "Why do you think the paintings on the bar counter in image A show birds like ducks and chickens?",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "answer-connects-paintings-function", kind: "criterion", verbatim: "An answer that connects the paintings with the function of the space being a thermopolium / public restaurant", marks: 3, contextNote: "Question 7: 6 marks (2x3). Three marks per question.\n3 marks: An answer that connects the paintings with the function of the space being a thermopolium / public restaurant\n(e.g. meat from chickens and ducks was served there/ to be a pleasant decoration/ showing local animals / they ate them. )\n0 marks: Not attempted / answer not related to function of the space.", permittedMarks: [0,3] },
+    { id: "answer-connects-paintings-function", kind: "criterion", verbatim: "An answer that connects the paintings with the function of the space being a thermopolium / public restaurant", marks: 3, contextNote: "(e.g. meat from chickens and ducks was served there/ to be a pleasant decoration/ showing local animals / they ate them. )\n0 marks: Not attempted / answer not related to function of the space.", printedAnswer: "Question 7: 6 marks (2x3). Three marks per question.\n3 marks:", permittedMarks: [0,3] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -13214,7 +13214,7 @@ export const CARDS: SecCard[] = [
     questionText: "Were all slaves in the ancient world treated like the mining slaves described in the passage? Explain your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "displays-clear-understanding-treatment", kind: "criterion", verbatim: "Displays clear understanding that treatment of slaves varied widely", marks: 12, contextNote: "12 marks: Displays clear understanding that treatment of slaves varied widely\n- Supports opinion with at least two examples of treatment\n- References at least two other types of slave (e.g. household slaves, paedagogus, or the helots in Sparta)\n8 marks: Displays clear understanding that treatment of slaves varied widely\n- Supports opinion with at least one example of treatment\n- References at least one other type of slave\n5 marks: Opinion not clearly stated but engages to some extent with question\n- Gives one example of treatment of at least one other type of slave\n3 marks: Gives one example of treatment of one other type of slave with minor inaccuracies\nOr Briefly mentions one other type of slave / point related to slavery\n0 marks: Not attempted / no explanation", permittedMarks: [0,3,5,8,12] },
+    { id: "displays-clear-understanding-treatment", kind: "criterion", verbatim: "12 marks: Displays clear understanding that treatment of slaves varied widely\n- Supports opinion with at least two examples of treatment\n- References at least two other types of slave (e.g. household slaves, paedagogus, or the helots in Sparta)", marks: 12, contextNote: "8 marks: Displays clear understanding that treatment of slaves varied widely\n- Supports opinion with at least one example of treatment\n- References at least one other type of slave\n5 marks: Opinion not clearly stated but engages to some extent with question\n- Gives one example of treatment of at least one other type of slave\n3 marks: Gives one example of treatment of one other type of slave with minor inaccuracies\nOr Briefly mentions one other type of slave / point related to slavery\n0 marks: Not attempted / no explanation", permittedMarks: [0,3,5,8,12] },
     ],
     sourceMaterial: {
           "kind": "source-text",

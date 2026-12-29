@@ -42,16 +42,16 @@ describe('2022 Ordinary Home Economics full source review', () => {
       expect(get(old).questionRef).not.toBe(get(added).questionRef);
     }
     expect(get('sa-q2').rows[0].parts?.map(p => p.permittedMarks)).toEqual([[0, 2], [0, 2]]);
-    expect(get('sa-q11-car').rows[0].contextNote).toContain('PCP (personal contract plans)');
+    expect(get('sa-q11-car').rows[0].printedAnswer).toContain('PCP (personal contract plans)');
     expect(get('sc-q3ai-terms').rows.map(r => r.marks)).toEqual([6, 6]);
     expect(get('sc-q3ai-terms').rows[0].contextNote).toContain('60% of median equivalised disposable income');
   });
   it('preserves unequal tariffs and all required short-answer headings', () => {
     expect(get('sa-q5').rows[0].parts?.map(p => p.permittedMarks)).toEqual([[0, 1, 2], [0, 1, 2], [0, 1], [0, 1]]);
     expect(get('sa-q5').questionText).toContain('Grilling: (i), (ii)');
-    expect(get('sa-q5').rows[0].contextNote).toContain('bruschetta');
+    expect(get('sa-q5').rows[0].printedAnswer).toContain('bruschetta');
     expect(get('sa-q9').rows.map(r => r.verbatim)).toEqual(['Food storage', 'Personal hygiene', 'Reheating food']);
-    expect(get('sa-q10').rows[2].contextNote).toContain('sorbitol; mannitol');
+    expect(get('sa-q10').rows[2].printedAnswer).toContain('sorbitol; mannitol');
     expect(get('sa-q14').questionFigure?.src).toContain('2022-ol-sa-q14-symbols.png');
     expect(get('sa-q14').rows.map(r => r.permittedMarks)).toEqual([[0, 2, 3], [0, 2, 3]]);
   });
@@ -63,7 +63,7 @@ describe('2022 Ordinary Home Economics full source review', () => {
       expect(v.rows.map(r => r.marks)).toEqual([4, 16]);
       expect(v.rows[1].contextNote).toContain('more carbohydrate (5.0 g versus 4.7 g)');
     }
-    expect(get('sb-q1b').rows[0].contextNote).toContain('accept butter; ice-cream; etc.');
+    expect(get('sb-q1b').rows[0].printedAnswer).toContain('accept butter; ice-cream; etc.');
     expect(get('sb-q1c').rows.map(r => r.marks)).toEqual([12, 12, 4]);
     expect(get('sb-q1d').rows.map(r => r.marks)).toEqual([5, 5, 10]);
   });
@@ -74,9 +74,9 @@ describe('2022 Ordinary Home Economics full source review', () => {
       expect(r.parts?.map(p => p.verbatim)).toEqual(['First course', 'Second course', 'Beverage']);
       expect(r.parts?.map(p => p.permittedMarks)).toEqual(Array(3).fill([0, 1, 2]));
     }
-    expect(c.rows[0].contextNote).toContain('Wholegrain cereal with milk');
-    expect(c.rows[1].contextNote).toContain('Brown roll with chicken and cheese');
-    expect(c.rows[2].contextNote).toContain('Vegetable soup with brown bread; Spaghetti Bolognese with brown pasta');
+    expect(c.rows[0].printedAnswer).toContain('Wholegrain cereal with milk');
+    expect(c.rows[1].printedAnswer).toContain('Brown roll with chicken and cheese');
+    expect(c.rows[2].printedAnswer).toContain('Vegetable soup with brown bread; Spaghetti Bolognese with brown pasta');
     expect(get('sb-q2a').rows.map(r => r.marks)).toEqual([5, 5, 10]);
   });
   it('keeps open profiles on one card with their dependent guidance', () => {
@@ -87,12 +87,12 @@ describe('2022 Ordinary Home Economics full source review', () => {
     expect(get('sb-q4a').rows[0].parts).toHaveLength(4);
     expect(get('sb-q4b').rows.map(r => r.marks)).toEqual([3, 12, 9]);
     expect(get('sb-q5b').rows.map(r => r.marks)).toEqual([5, 5, 10]);
-    expect(get('sb-q5c').rows[0].contextNote).toContain('Location:');
+    expect(get('sb-q5c').rows[0].printedAnswer).toContain('Location:');
     expect(get('sb-q5a').rows[0].contextNote).toContain('ongoing consent');
   });
   it('preserves the complete visual context and required elective criteria', () => {
     expect(get('sc-q1ai').questionFigure?.src).toContain('2022-ol-sc-q1-room.png');
-    expect(get('sc-q1ai').rows[0].contextNote).toContain('lacking storage for toys');
+    expect(get('sc-q1ai').rows[0].printedAnswer).toContain('lacking storage for toys');
     for (const id of ['sc-q2ai', 'sc-q2aii']) expect(get(id).questionFigure?.src).toContain('2022-ol-sc-q2-outfits.png');
     expect(get('sc-q2ai').rows.map(r => r.permittedMarks)).toEqual(Array(3).fill([0, 3, 6]));
     expect(get('sc-q2aii').rows.map(r => r.permittedMarks)).toEqual([[0, 2, 3], [0, 2, 4]]);
@@ -100,14 +100,14 @@ describe('2022 Ordinary Home Economics full source review', () => {
     const fabric = get('sc-q2bi');
     expect(fabric.answerVariants).toHaveLength(6);
     for (const v of fabric.answerVariants ?? []) expect(v.rows.map(r => r.marks)).toEqual([6, 2, 1]);
-    expect(fabric.answerVariants?.find(v => v.id === 'acrylic')?.rows[1].contextNote).toContain('sensitive to heat; etc.');
+    expect(fabric.answerVariants?.find(v => v.id === 'acrylic')?.rows[1].printedAnswer).toContain('sensitive to heat; etc.');
   });
   it('includes all source routes and the last continuation page of the core question', () => {
     expect(get('sc-q3aiii').answerVariants).toHaveLength(4);
-    expect(get('sc-q3aiii').answerVariants?.find(v => v.id === 'focus-ireland')?.rows[1].contextNote).toContain('emergency accommodation');
+    expect(get('sc-q3aiii').answerVariants?.find(v => v.id === 'focus-ireland')?.rows[1].printedAnswer).toContain('emergency accommodation');
     expect(get('sc-q4aiii').answerVariants?.map(v => v.id)).toEqual(['freezing', 'canning', 'smoking', 'another']);
     expect(get('sc-q4ci').rows.map(r => r.marks)).toEqual([5, 5, 5]);
-    expect(get('sc-q4cii').rows[0].contextNote).toContain('apps for budgeting');
+    expect(get('sc-q4cii').rows[0].printedAnswer).toContain('apps for budgeting');
     expect(anchors.q.find(q => q.n === '9')?.region.map(r => r.p)).toEqual([23, 24, 25]);
     expect(anchors.q.find(q => q.n === '1')?.region.map(r => r.p)).toEqual([11, 12]);
   });

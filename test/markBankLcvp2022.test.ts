@@ -55,11 +55,11 @@ describe('LCVP 2022: source-complete COVID-adjusted written tasks', () => {
     expect(c.rows[0].parts).toHaveLength(6);
     for (const area of ['Community', 'Workplace', 'Environment', 'Marketplace']) {
       expect(c.questionText).toContain(area);
-      expect(c.rows[0].contextNote).toContain(area + ':');
+      expect(c.rows[0].printedAnswer).toContain(area + ':');
     }
     expect(c.rows[0].contextNote).toContain('Do not mix reasons');
     expect(c.rows[0].contextNote).toContain('No separate mark for naming the area');
-    expect(c.rows[0].contextNote).toContain('Ensuring high safety standards for consumers');
+    expect(c.rows[0].printedAnswer).toContain('Ensuring high safety standards for consumers');
   });
 
   it('keeps both diversification categories, complete footer-adjacent duties and all four specification categories', () => {
@@ -82,8 +82,10 @@ describe('LCVP 2022: source-complete COVID-adjusted written tasks', () => {
     expect(c.rows.map(r => r.marks)).toEqual([2, 5, 1]);
     expect(c.rows[1].parts).toHaveLength(5);
     for (const phrase of ['Nov. 1-5', 'Nov. 8-12', 'Nov. 15-19', 'Nov. 22-26', 'Dec 2nd night of show', 'Dec 6th', 'Hold fashion show', 'Evaluation of activity']) {
-      expect(c.rows[1].contextNote).toContain(phrase);
+      expect(c.rows[0].printedAnswer).toContain(phrase);
     }
+    expect(c.rows[0].printedAnswer?.split('\n\n')).toHaveLength(7);
+    expect(c.rows[1].printedAnswer).toBeUndefined();
     expect(c.rows[1].contextNote).toContain('FIVE other valid actions');
     expect(c.rows[2].verbatim).toBe('sequence of time');
   });
@@ -109,17 +111,17 @@ describe('LCVP 2022: source-complete COVID-adjusted written tasks', () => {
     expect(get('c4d').rows.map(r => r.verbatim)).toEqual(['Employee benefit', 'Employer benefit', 'other benefit point']);
     expect(get('c4d').rows.map(r => r.marks)).toEqual([3, 3, 3]);
     expect(get('c4d').rows[0].contextNote).toContain('one undivided model pool');
-    expect(get('c5b').rows[0].contextNote).toContain('Construction');
+    expect(get('c5b').rows[0].printedAnswer).toContain('Construction');
     expect(get('c5d').rows.map(r => r.marks)).toEqual([2, 2, 2]);
     expect(get('c5d-2').rows.map(r => r.marks)).toEqual([1, 1, 1]);
     expect(get('c5d').rows[0].permittedMarks).toEqual([0, 1, 2]);
     expect(get('c5d-2').rows[0].permittedMarks).toEqual([0, 1]);
-    expect(get('c5d').rows[0].contextNote).toContain('Any local point relevant');
+    expect(get('c5d').rows[0].printedAnswer).toContain('Any local point relevant');
   });
 
   it('retains all paired comparisons and every distinct email component plus the full original model', () => {
     expect(get('c6b').rows.map(r => r.parts?.map(p => p.verbatim))).toEqual(Array(2).fill(['Voluntary Organisation', 'Commercial Business']));
-    expect(get('c6b').rows[0].contextNote).toContain('Benefits the community. → Benefits owners/investors.');
+    expect(get('c6b').rows[0].printedAnswer).toContain('Benefits the community.\nBenefits owners/investors.');
     const email = get('c6c');
     expect(email.rows.map(r => r.verbatim)).toEqual(['To: email address', 'Subject line', 'Salutation', 'Introduction', 'Reason for email', 'Availability', 'Concluding statement', 'Closing']);
     expect(email.rows.map(r => r.marks)).toEqual(Array(8).fill(1));

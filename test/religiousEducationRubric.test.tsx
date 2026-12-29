@@ -18,6 +18,22 @@ describe('Religious Education instructions printed beside the grid', () => {
   const ordinary = rubricCardsForLevel('ordinary');
   const higher = rubricCardsForLevel('higher');
 
+  test('keeps printed gaps distinct from shared labels and preserves both headings for two answers', () => {
+    const grid = higher.find(item => item.id === 're-2010-hl-j-b')!;
+    if (grid.rubric.system !== 'religious-education') throw new Error(grid.id);
+    expect(grid.rubric.bands.filter(b => b.unlabelled).map(b => b.printed)).toEqual(['15 > 10', '3 > 0']);
+    expect(bandHeading('', '3 > 0')).toBe('3\u00a0>\u00a00');
+    expect(tariffReconciles(grid)).toBe(true);
+    const missing = structuredClone(grid);
+    if (missing.rubric.system !== 'religious-education') throw new Error(grid.id);
+    delete missing.rubric.bands[4].unlabelled;
+    expect(tariffReconciles(missing)).toBe(false);
+    expect(ordinary.find(c => c.id === 're-2011-ol-a-2-b')?.rubric)
+      .toMatchObject({ bands: expect.arrayContaining([expect.objectContaining({ label: 'Good', printed: '13 > 11' })]) });
+    expect(ordinary.find(c => c.id === 're-2024-ol-b-a')?.rubric)
+      .toMatchObject({ gridHead: '(20M x 2) · 20 Marks', answers: 2, answerMax: 20 });
+  });
+
   test('applies the 33 mark condition once and the explicit 10 × 2 condition to each answer', () => {
     const single = ordinary.find(item => item.id === 're-2024-ol-a-2-a')!;
     const pair = higher.find(item => item.id === 're-2024-hl-c-c')!;

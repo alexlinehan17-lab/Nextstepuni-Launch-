@@ -1257,7 +1257,7 @@ export const CARDS: SecCard[] = [
     questionText: "The control box was made using a thermoplastic.\nExplain the term thermoplastic.",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
-    { id: "heat", kind: "criterion", verbatim: "Heat", marks: 1, contextNote: "‘can be softened many times by heating’" },
+    { id: "heat", kind: "criterion", verbatim: "Heat", marks: 1, printedAnswer: "‘can be softened many times by heating’" },
     { id: "reforming", kind: "criterion", verbatim: "reforming", marks: 1 },
     ],
     sourceMaterial: {
@@ -1688,7 +1688,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
     { id: "1st-sketch", kind: "criterion", verbatim: "1st Sketch", marks: 2 },
-    { id: "1st-process", kind: "criterion", verbatim: "1st Process", marks: 2, contextNote: "Marking out\nDrilling holes\nCutting / shaping\nFinishing" },
+    { id: "1st-process", kind: "criterion", verbatim: "1st Process", marks: 2, printedAnswer: "Marking out\nDrilling holes\nCutting / shaping\nFinishing" },
     { id: "2nd-sketch-2nd-process", kind: "criterion", verbatim: "2nd Sketch / 2nd Process", marks: 1 },
     ],
     sourceMaterial: {
@@ -2178,7 +2178,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
     { id: "tap-tapper-tap-die", kind: "criterion", verbatim: "tap / tapper / tap & die / tap wrench", marks: 1 },
-    { id: "correct-use-tap-t", kind: "criterion", verbatim: "correct use of tap (& T wrench)", marks: 1, contextNote: "Clamp, drill (smaller hole), thread the hole with the tap" },
+    { id: "correct-use-tap-t", kind: "criterion", verbatim: "correct use of tap (& T wrench)", marks: 1, printedAnswer: "Clamp, drill (smaller hole), thread the hole with the tap" },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -2249,7 +2249,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "2-x-sketches", kind: "criterion", verbatim: "2 x Sketches", marks: 2, permittedMarks: [0,1,2] },
-    { id: "2-x-process", kind: "criterion", verbatim: "2 x Process", marks: 2, contextNote: "File\nSand\nBuff", permittedMarks: [0,1,2] },
+    { id: "2-x-process", kind: "criterion", verbatim: "2 x Process", marks: 2, printedAnswer: "File\nSand\nBuff", permittedMarks: [0,1,2] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -7267,7 +7267,7 @@ export const CARDS: SecCard[] = [
     questionText: "When using the cart, it was found that the tub could not tilt enough to allow the contents to fall out.\nIn the space below, sketch a design change to correct this fault.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "effectiveness-design-change", kind: "criterion", verbatim: "Effectiveness of design change", marks: 3, contextNote: "Raise tub on bracket,\nRaise bracket,\nAlter shape of tub,\nAlter shape of base.", permittedMarks: [0,1,2,3] },
+    { id: "effectiveness-design-change", kind: "criterion", verbatim: "Effectiveness of design change", marks: 3, printedAnswer: "Raise tub on bracket,\nRaise bracket,\nAlter shape of tub,\nAlter shape of base.", permittedMarks: [0,1,2,3] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -7333,7 +7333,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "suitable-sketch", kind: "criterion", verbatim: "Suitable sketch", marks: 2, permittedMarks: [0,1,2] },
-    { id: "any-valid-process", kind: "criterion", verbatim: "Any valid process", marks: 2, contextNote: "Preparation,\nSafety precautions,\nProcess steps,\nFinish.", permittedMarks: [0,1,2] },
+    { id: "any-valid-process", kind: "criterion", verbatim: "Any valid process", marks: 2, printedAnswer: "Preparation,\nSafety precautions,\nProcess steps,\nFinish.", permittedMarks: [0,1,2] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",

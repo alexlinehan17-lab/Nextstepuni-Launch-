@@ -58,7 +58,7 @@ describe('2022 Higher Home Economics full source review', () => {
       expect(v.rows[1].parts?.map(p => p.permittedMarks)).toEqual(Array(3).fill([0, 3]));
       expect(v.rows[2].parts?.map(p => p.permittedMarks)).toEqual(Array(4).fill([0, 1, 2, 3]));
     }
-    expect(c.answerVariants?.[3].rows[1].contextNote).toContain('black or green mould');
+    expect(c.answerVariants?.[3].rows[1].printedAnswer).toContain('black or green mould');
   });
   it('keeps every food-manufacture route and exact required nutrition criteria', () => {
     expect(get('sb-q1a').questionFigure?.src).toContain('2022-hl-sb-q1a-chart.png');
@@ -67,7 +67,7 @@ describe('2022 Higher Home Economics full source review', () => {
     expect(get('sb-q2a').rows.map(r => r.marks)).toEqual([2, 4, 2, 4, 2, 4]);
     expect(get('sb-q2b').answerVariants?.map(v => v.label)).toContain('Miso');
     expect(get('sb-q2b').answerVariants).toHaveLength(8);
-    expect(get('sb-q2c').rows[0].contextNote).toContain('smallest possible effective quantity');
+    expect(get('sb-q2c').rows[0].printedAnswer).toContain('smallest possible effective quantity');
     expect(get('sb-q5c').topicId).toBe('home-economics-2-1');
   });
   it('consolidates the full floor-covering profile without losing old progress', () => {
@@ -79,17 +79,17 @@ describe('2022 Higher Home Economics full source review', () => {
     for (const v of c.answerVariants ?? []) expect(v.rows.map(r => r.marks)).toEqual([2, 12, 6]);
     const wood = c.answerVariants?.find(v => v.label === 'Wood');
     if (!wood) throw new Error('2022 HL: no Wood answer variant');
-    expect(wood.rows[0].contextNote).toContain('oak, beech maple');
-    expect(wood.rows[2].contextNote).toContain('marked and scratched easily');
-    expect(c.answerVariants?.find(v => v.label === 'Cork')?.rows[2].contextNote).toContain('porous so will stain if not sealed');
-    expect(c.answerVariants?.find(v => v.label === 'Carpet')?.rows[0].contextNote).toContain('Woven/ hessian backed');
-    expect(c.answerVariants?.find(v => v.label === 'Carpet')?.rows[2].contextNote).toContain('Good insulator');
+    expect(wood.rows[0].printedAnswer).toContain('oak, beech maple');
+    expect(wood.rows[2].printedAnswer).toContain('marked and scratched easily');
+    expect(c.answerVariants?.find(v => v.label === 'Cork')?.rows[2].printedAnswer).toContain('porous so will stain if not sealed');
+    expect(c.answerVariants?.find(v => v.label === 'Carpet')?.rows[0].printedAnswer).toContain('Woven/ hessian backed');
+    expect(c.answerVariants?.find(v => v.label === 'Carpet')?.rows[2].printedAnswer).toContain('Good insulator');
   });
   it('preserves complete elective profiles, open pairs and source clarifications', () => {
     expect(get('sc-q2ai').questionFigure?.src).toContain('2022-hl-sc-q2ai-outfits.png');
     expect(get('sc-q2bii').rows.map(r => r.marks)).toEqual([3, 6]);
     expect(get('sc-q3aii').rows.map(r => r.marks)).toEqual([4, 4, 4, 8]);
-    expect(get('sc-q3aiv').rows[0].contextNote).toContain('Local Enterprise Offices');
+    expect(get('sc-q3aiv').rows[0].printedAnswer).toContain('Local Enterprise Offices');
     expect(get('sc-q3bii').rows.map(r => r.marks)).toEqual([1, 2, 2, 4, 1, 2, 2, 4]);
     expect(get('sc-q3bii').taskGroups?.map(g => g.marks)).toEqual([9, 9]);
     expect(get('sc-q3cii').rows.map(r => r.marks)).toEqual([3, 4, 3, 4]);

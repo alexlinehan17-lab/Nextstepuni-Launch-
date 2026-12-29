@@ -1,3 +1,4 @@
+import { reviewedConstructionRows } from './helpers/printedRows';
 import partialCreditReview from '../scripts/markbank/authoring/reviews/construction-mixed-credit-20261202.json';
 import React from 'react';
 import { afterEach, describe, expect, it, vi } from 'vitest';
@@ -32,7 +33,7 @@ describe('Construction own-question release boundaries', () => {
       expect(row.permittedMarks).toEqual(partialCredit.beforePermittedMarks);
       row.permittedMarks = partialCredit.afterPermittedMarks;
     }
-    expect(card.rows).toEqual(expectedRows);
+    expect(card.rows).toEqual(reviewedConstructionRows(card.id, expectedRows));
     expect(card.taskGroups).toEqual(raw.taskGroups);
     expect(card.totalMarks).toBe(raw.totalMarks);
     expect(card.questionFigure?.candId).toBe(record.figureKey);
@@ -81,7 +82,10 @@ describe('Construction own-question release boundaries', () => {
     for (const record of review.records.filter(r => !r.cardId.startsWith('cons-2011-hl-q3-'))) {
       expect(record.correctionAfter.set).not.toHaveProperty('rows');
       const current = raw.find(c => c.id === record.cardId)!;
-      expect(byId(record.cardId).rows.map(r => [r.id, r.contextNote])).toEqual(current.rows.map(r => [r.id, r.contextNote]));
+      const restored = reviewedConstructionRows(record.cardId, current.rows);
+      const answerText = (r: { id: string; printedAnswer?: string; contextNote?: string }) =>
+        [r.id, r.printedAnswer, r.contextNote];
+      expect(byId(record.cardId).rows.map(answerText)).toEqual(restored.map(answerText));
     }
   });
 

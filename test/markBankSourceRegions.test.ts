@@ -1,9 +1,10 @@
 import { createHash } from 'node:crypto';
-import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
-import { join } from 'node:path';
+import { join, resolve } from 'node:path';
 import { spawnSync } from 'node:child_process';
 import { describe, expect, it } from 'vitest';
+import { mountClassicalFixture } from './helpers/classicalFixture';
 import { sourceMaterialRegionsFault } from '../scripts/markbank/sourceMaterialRegions.mjs';
 
 const source = { pages: [4, 5], regions: [{ p: 4, r: [0.1, 0.6, 0.9, 0.95] }] };
@@ -64,6 +65,7 @@ describe('official source crop coordinates', () => {
     const before = hashes();
     const directory = mkdtempSync(join(tmpdir(), 'source-regions-test-'));
     try {
+      mountClassicalFixture(resolve(__dirname, '..'), directory);
       const badSource = { ...source, regions: [{ p: 4, r: [0.1, 0.6, 0.8, 0.35] }] };
       const card = { id: 'invalid-source-regions-fixture', subjectId: 'classical-studies', year: 2023, level: 'ordinary',
         ...(field === 'solution' ? { rubric: { solution: badSource } }
@@ -71,10 +73,12 @@ describe('official source crop coordinates', () => {
           : { sourceMaterial: badSource }) };
       const input = join(directory, 'input.json');
       writeFileSync(input, JSON.stringify([card]));
-      const result = spawnSync(process.execPath, ['scripts/markbank/build-deck.mjs', input], { encoding: 'utf8' });
+      const result = spawnSync(process.execPath, ['scripts/markbank/build-deck.mjs', input], { cwd: directory, encoding: 'utf8' });
       expect(result.status).not.toBe(0);
       expect(result.stderr).toMatch(/invalid-source-regions-fixture: .*regions\[0\].*positive width and height/);
       expect(result.stderr).not.toContain('DROPPED');
+      expect(readdirSync(join(directory, 'components/MarkBank/cards/classical-studies'))).toEqual([]);
+      expect(readFileSync(join(directory, 'components/MarkBank/cards/sizes.json'))).toEqual(readFileSync('components/MarkBank/cards/sizes.json'));
       expect(hashes()).toEqual(before);
     } finally {
       rmSync(directory, { recursive: true, force: true });

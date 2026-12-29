@@ -39,6 +39,10 @@ describe('2025 Higher Home Economics main-sitting source review', () => {
     expect(acids.taskGroups?.map(g => g.marks)).toEqual([6, 6, 6]);
     const appliance = get('sb-q4b-principle');
     expect(appliance.totalMarks).toBe(22);
+    expect(appliance.rows[1].printedAnswer).toMatch(/refrigerant \(freon 12, etc\.\) into the condenser$/);
+    expect(appliance.rows[4].printedAnswer).toMatch(/^cooling fins;\nthis draws heat/);
+    expect(appliance.rows[4].printedAnswer).not.toContain('a motor is attached');
+    expect(appliance.rows[4].contextNote).toContain('Credit from clearly labelled diagram');
     expect(appliance.rows.map(r => r.marks)).toEqual([1, 3, 3, 3, 6, 6]);
     for (const [old, target] of [['sb-q1b-mono', 'sb-q1b'], ['sb-q1b-poly', 'sb-q1b'], ['sb-q4b-features', 'sb-q4b-principle']]) {
       expect(CARDS.some(c => c.id === `he-2025-hl-${old}`)).toBe(false);
@@ -60,9 +64,14 @@ describe('2025 Higher Home Economics main-sitting source review', () => {
     expect([get('sc-q1aiii').totalMarks, get('sc-q1aiii-effects').totalMarks]).toEqual([9, 9]);
     expect([get('sc-q4aii').totalMarks, get('sc-q4aii-methods').totalMarks]).toEqual([6, 12]);
     expect(get('sc-q2bi').rows.map(r => r.marks)).toEqual([6, 9]);
-    for (const test of ['abrasion resistance', 'insulating properties', 'stretch and elasticity', 'crease resistance', 'washability', 'colourfast', 'absorbency', 'pilling and snagging', 'tearing resistance', 'resistance to water', 'flame resistance']) expect(get('sc-q2bi').rows[1].contextNote).toContain(test);
+    for (const test of ['abrasion resistance', 'insulating properties', 'stretch and elasticity', 'crease resistance', 'washability', 'colourfast', 'absorbency', 'pilling and snagging', 'tearing resistance', 'resistance to water', 'flame resistance']) expect(get('sc-q2bi').rows[1].printedAnswer).toContain(test);
     expect(get('sc-q3aiii').rows[0].permittedMarks).toEqual([0, 3]);
     expect(get('sc-q4cii').rows.map(r => r.marks)).toEqual([6, 3, 6]);
+    const mortgages = get('sc-q4bii').answerVariants!.map(v => v.rows[0]);
+    expect(mortgages.slice(0, 4).map(row => row.printedAnswer)).toEqual([
+      'Annuity/Repayment mortgage', 'Endowment', 'Pension linked', 'Local authority mortgage/Home Choice Loan',
+    ]);
+    for (const row of mortgages) expect(row.contextNote).toContain('graded 2:1:0.');
   });
   it('keeps all fifteen independently reviewed tasks and every answer-route tariff', () => {
     expect(sitting.map(c => c.id).sort()).toEqual(review.tasks.filter(t => t.section === 'A').map(t => t.id).sort());
@@ -79,18 +88,22 @@ describe('2025 Higher Home Economics main-sitting source review', () => {
     expect(get('sa-q3-sources').totalMarks).toBe(2);
     expect(get('sa-q3-sources').rows[0].parts?.map(p => p.permittedMarks)).toEqual([[0, 1], [0, 1]]);
     expect(get('sa-q2').questionText).toContain('Organ: Pancreas');
+    expect(get('sa-q2').rows.map(r => r.printedAnswer)).toEqual(['Trypsin, Tripsin, Proteinase, etc.', 'Peptones', 'Peptides']);
     expect(get('sa-q2').rows.map(r => r.permittedMarks)).toEqual(Array(3).fill([0, 1, 2]));
     for (const name of ['Night blindness', 'Rickets', 'Beri-beri']) expect(get('sa-q4').questionText).toContain(name);
-    expect(get('sa-q4').rows[1].contextNote).toContain('Vitamin D');
+    const rickets = get('sa-q4').rows[1];
+    expect(rickets.noteBeforeAnswer).toBe(true);
+    expect(rickets.contextNote).toContain('vitamin D deficiency');
+    expect(rickets.printedAnswer).toBe('D; cholecalciferol; ergocalciferol;');
   });
   it('keeps dependent heat-transfer and assurance answers whole with complete source models', () => {
     const heat = get('sa-q8');
     expect(heat.answerVariants?.map(v => v.label)).toEqual(['Conduction', 'Convection', 'Radiation']);
     for (const v of heat.answerVariants ?? []) expect(v.rows.map(r => r.marks)).toEqual([2, 3, 1]);
-    expect(heat.answerVariants?.[0].rows[1].contextNote).toContain('from molecule to molecule');
-    expect(heat.answerVariants?.[1].rows[1].contextNote).toContain('cold air or liquid falls');
-    expect(heat.answerVariants?.[2].rows[1].contextNote).toContain('to the object (food) in front of it');
-    expect(heat.answerVariants?.[2].rows[2].contextNote).toContain('grilling; barbequing');
+    expect(heat.answerVariants?.[0].rows[1].printedAnswer).toContain('from molecule to molecule');
+    expect(heat.answerVariants?.[1].rows[1].printedAnswer).toContain('cold air or liquid falls');
+    expect(heat.answerVariants?.[2].rows[1].printedAnswer).toContain('to the object (food) in front of it');
+    expect(heat.answerVariants?.[2].rows[2].printedAnswer).toContain('grilling; barbequing');
     const assurance = get('sa-q10');
     expect(assurance.answerVariants).toHaveLength(6);
     for (const v of assurance.answerVariants ?? []) expect(v.rows.map(r => r.permittedMarks)).toEqual([[0, 2, 3], [0, 2, 3]]);
@@ -99,7 +112,7 @@ describe('2025 Higher Home Economics main-sitting source review', () => {
   it('retains paired responses and asymmetric tariffs without a long selectable option list', () => {
     expect(get('sa-q9').taskGroups?.map(g => g.marks)).toEqual([3, 3]);
     expect(get('sa-q9').rows.map(r => r.permittedMarks)).toEqual([[0, 1, 2], [0, 1], [0, 1, 2], [0, 1]]);
-    for (const name of ['humectants', 'anti-caking', 'emulsifiers', 'setting agents', 'stabilisers', 'anti-spattering', 'anti-foaming', 'bulking', 'firming', 'packaging gas']) expect(get('sa-q9').rows[0].contextNote).toContain(name);
+    for (const name of ['humectants', 'anti-caking', 'emulsifiers', 'setting agents', 'stabilisers', 'anti-spattering', 'anti-foaming', 'bulking', 'firming', 'packaging gas']) expect(get('sa-q9').rows[0].printedAnswer).toContain(name);
     expect(get('sa-q11').taskGroups?.map(g => g.marks)).toEqual([3, 3]);
     expect(get('sa-q11').rows.map(r => r.permittedMarks)).toEqual([[0, 2], [0, 1], [0, 2], [0, 1]]);
     expect(get('sa-q14').rows[0].parts?.map(p => p.permittedMarks)).toEqual([[0, 2, 3], [0, 2, 3]]);
@@ -129,12 +142,12 @@ describe('2025 Higher Home Economics main-sitting source review', () => {
     const cheese = get('sb-q2b');
     expect(cheese.rows.map(r => r.marks)).toEqual([12, 2, 3]);
     expect(cheese.rows[0].parts?.map(p => p.permittedMarks)).toEqual(Array(6).fill([0, 1, 2]));
-    for (const text of ['protective rind', '3-12 months', 'cheese is graded', 'weighed into portions']) expect(cheese.rows[0].contextNote).toContain(text);
+    for (const text of ['protective rind', '3-12 months', 'cheese is graded', 'weighed into portions']) expect(cheese.rows[0].printedAnswer).toContain(text);
     const calcium = get('sb-q2a-calcium');
     expect(calcium.rows[0].parts?.map(p => p.permittedMarks)).toEqual(Array(5).fill([0, 1, 2, 3]));
-    expect(calcium.rows[0].contextNote).toContain('Assist Vitamin D');
-    expect(calcium.rows[0].contextNote).toContain('Inhibit tannins');
-    expect(calcium.rows[0].contextNote).toContain('phosphoric acid');
+    expect(calcium.rows[0].printedAnswer).toContain('Assist Vitamin D');
+    expect(calcium.rows[0].printedAnswer).toContain('Inhibit tannins');
+    expect(calcium.rows[0].printedAnswer).toContain('phosphoric acid');
     expect(bcAnchors.q.find(q => q.n === '2')!.region.map(r => r.p)).toEqual([14]);
     expect(bcAnchors.q.map(q => q.n)).toEqual(['1', '2', '3', '4', '5', '6', '7', '8', '9']);
     expect(bcAnchors.q.find(q => q.n === '9')!.region.map(r => r.p)).toEqual([27, 28, 29, 30]);

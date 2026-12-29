@@ -59,22 +59,22 @@ describe('LCVP 2020: original task pools, explicit held allocations and restored
 
   it('retains all four B1 choices, the complete case and the paired promotion models', () => {
     expect(get('b1').rows[0].parts).toHaveLength(3);
-    for (const name of ['Mentor:', 'Bookkeeping:', 'Sole trader:', 'Upskill:']) expect(get('b1').rows[0].contextNote).toContain(name);
+    for (const name of ['Mentor:', 'Bookkeeping:', 'Sole trader:', 'Upskill:']) expect(get('b1').rows[0].printedAnswer).toContain(name);
     expect(get('b1').questionText).toBe('Explain three of the following terms.\n(i) mentor\n(ii) bookkeeping\n(iii) sole trader\n(iv) upskill');
     expect(get('b1').sourceMaterial?.transcripts?.['9']).toContain('Climate Entrepreneur');
     expect(get('b1').sourceMaterial?.transcripts?.['9']).toContain('600,000');
     expect(get('b1').sourceMaterial?.pages).toEqual([9]);
-    const guide = get('b2ii').rows[0].contextNote;
-    expect(guide).toContain('Visit trade shows → allows for public to view the product and get information.');
-    expect(guide).toContain('Local sponsorship → local people will become more aware of his business/more likely to support his business.');
+    const guide = get('b2ii').rows[0].printedAnswer;
+    expect(guide).toContain('Visit trade shows\nallows for public to view the product and get information.');
+    expect(guide).toContain('Local sponsorship\nlocal people will become more aware of his business/more likely to support his business.');
     expect(guide).toContain('Etc.');
-    for (const name of ['Sole trader or PLC:', 'Professional indemnity:', 'Employers insurance:', 'Health and safety legislation:', 'Location:', 'Staff requirements:']) expect(get('b3i').rows[0].contextNote).toContain(name);
+    for (const name of ['Sole trader or PLC:', 'Professional indemnity:', 'Employers insurance:', 'Health and safety legislation:', 'Location:', 'Staff requirements:']) expect(get('b3i').rows[0].printedAnswer).toContain(name);
     expect(get('b3i').rows[0].contextNote).toContain('OTHER THAN promotion');
   });
 
   it('keeps all four underlined advert terms and the shared interview presentation context', () => {
     expect(get('c1a').rows[0].parts).toHaveLength(2);
-    for (const term of ['Problem Solving:', 'Flexible Working Hours:', 'Referees:', 'Equal Opportunities Employer:']) expect(get('c1a').rows[0].contextNote).toContain(term);
+    for (const term of ['Problem Solving:', 'Flexible Working Hours:', 'Referees:', 'Equal Opportunities Employer:']) expect(get('c1a').rows[0].printedAnswer).toContain(term);
     for (const suffix of ['c1a', 'c1b', 'c1c', 'c1di', 'c1dii']) {
       expect(get(suffix).sourceMaterial?.pages).toEqual([16]);
       expect(get(suffix).stem).toContain('hr@manraytechnologies.ie');
@@ -115,10 +115,10 @@ describe('LCVP 2020: original task pools, explicit held allocations and restored
     expect(get('c5c').rows.map(r => r.marks)).toEqual([1, 1, 1, 1, 3, 1]);
     expect(get('c5d').rows[0].contextNote).toContain('Review Aims/Objectives:');
     expect(get('c5d').rows[0].contextNote).toContain('Did they get the information they needed?');
-    expect(get('c6c').rows[0].contextNote).toContain('Evaluate the success by comparing your business plan to your progress.');
+    expect(get('c6c').rows[0].printedAnswer).toContain('Evaluate the success by comparing your business plan to your progress.');
     expect(get('c6dii').stem).toContain(get('c6di').questionText);
     for (const suffix of ['c6di', 'c6dii']) {
-      for (const label of ['Marketing/Market Research:', 'Finance:', 'Staff/Personnel/HR:', 'Production:', 'Location/Premises:']) expect(get(suffix).rows[0].contextNote).toContain(label);
+      for (const label of ['Marketing/Market Research:', 'Finance:', 'Staff/Personnel/HR:', 'Production:', 'Location/Premises:']) expect(get(suffix).rows[0].printedAnswer).toContain(label);
     }
     expect(get('c6dii').rows[0].contextNote).toContain('SAME THREE items');
     expect(get('c3dii').stem).toContain(get('c3di').questionText);

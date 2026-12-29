@@ -6075,7 +6075,7 @@ export const CARDS: SecCard[] = [
     questionText: "State two properties of stainless steel.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "properties", kind: "criterion", verbatim: "Two properties", marks: 3, contextNote: "Stainless steel has good resistance to Corrosion.\nStainless is a very strong, durable material With good resistance to wear.", permittedMarks: [0,1,2,3] },
+    { id: "properties", kind: "criterion", verbatim: "Two properties", marks: 3, printedAnswer: "Property 1: Stainless steel has good resistance to Corrosion.\nProperty 2: Stainless is a very strong, durable material With good resistance to wear.", permittedMarks: [0,1,2,3] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
