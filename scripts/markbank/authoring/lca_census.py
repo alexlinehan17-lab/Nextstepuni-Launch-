@@ -48,7 +48,11 @@ def census_applied(subject):
         if len(pages) != n or len(marks) != n:
             raise ValueError(f"{review['year']} expected Q1-Q{n}")
         agriculture = subject == AGRICULTURE
-        if agriculture and marks != [[10] * 18] + [[3, 6, 9, 12]] * 6:
+        expected_marks = [[10] * 18] + [[3, 6, 9, 12]] * 6
+        if agriculture and review['year'] == 2021:
+            # Scheme pp. 13–14 give Q5(c) 3 + 6 + 2 and Q5(d) 4 + 4 + 2.
+            expected_marks[4] = [3, 6, 11, 10]
+        if agriculture and marks != expected_marks:
             raise ValueError(f"{review['year']} unexpected Agriculture / Horticulture tariffs")
         leaves = []
         for q, (page_row, mark_row) in enumerate(zip(pages, marks), 1):
