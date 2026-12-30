@@ -1,0 +1,146 @@
+{
+  "year": 2011,
+  "fileid": "LB832CLP000EV.pdf",
+  "paperSha256": "d521fecd515629fe626e1002b7bc5837cfa371d649784b291587427d2406f068",
+  "schemeSha256": "8299a70b7c6053d0491e249b9a1bab6d6e7cb70d2d705030de9d9f1793f5f9fd",
+  "directionsPage": 1,
+  "attempt": "Answer twelve parts of Question 1 at 10 marks each. Answer four of Questions 2 to 7, based on the modules studied, at 30 marks each. The paper carries 240 marks.",
+  "choiceReview": {
+    "1f": "Give one breed, then a disease of either kind of animal.",
+    "1g": "Give two reasons in total, for either type of animal.",
+    "1h": "One machine name and one advantage. Hay and silage are alternatives.",
+    "1k": "Choose one job and one relevant area of knowledge or skill.",
+    "1o": "One grass type and one reason for choosing it.",
+    "1p": "One reason for the location, then one environmental issue.",
+    "2c": "Name two nutrients. Choose one for the organic method. Name one soil scale.",
+    "2d": "Give two items in total from the two waste sources.",
+    "3c": "Use any features that meet the brief. Four separate responses.",
+    "3d": "Choose one style for the garden and justify it. Give one advantage and one disadvantage.",
+    "4b": "One entry per sentence from a common bank of six terms.",
+    "4c": "Use one survey or interview. Give a purpose, two results and two improvements.",
+    "4d": "Choose one Irish product for all five prompts.",
+    "5c": "Two visible items, one different item and a separate precaution.",
+    "5d": "Answer all five prompts for one forestry business or enterprise.",
+    "6c": "Answer about the stock requirements, timing, shortage and any surplus.",
+    "7c": "Choose one presentation on milk or meat production. Give two points and two improvements.",
+    "7d": "Milk and meat animals are alternative examples. Give two inherited features, then answer all three remaining prompts.",
+    "3b": "For each of three statements select true or false. Each statement is marked separately.",
+    "6b": "For each of three statements select true or false. Each statement is marked separately."
+  },
+  "pagesByQuestion": [
+    [
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      5,
+      5,
+      5,
+      5
+    ],
+    [
+      6,
+      6,
+      6,
+      7
+    ],
+    [
+      8,
+      8,
+      8,
+      9
+    ],
+    [
+      10,
+      10,
+      10,
+      11
+    ],
+    [
+      12,
+      12,
+      12,
+      13
+    ],
+    [
+      14,
+      14,
+      14,
+      15
+    ],
+    [
+      16,
+      16,
+      16,
+      17
+    ]
+  ],
+  "marksByQuestion": [
+    [
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ]
+  ]
+}

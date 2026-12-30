@@ -1,0 +1,141 @@
+{
+  "year": 2013,
+  "fileid": "LB832CLP000EV.pdf",
+  "paperSha256": "3e1d4d459e8f5876f8d7699a1538a921860f683d00a7a3705f90d68a3b717509",
+  "schemeSha256": "4dfc15e5618f52c4c6062dd7b0bf7c233331ab9f1f6898bf9e5e116bd71b1e01",
+  "directionsPage": 1,
+  "attempt": "Answer twelve parts of Question 1 at 10 marks each. Answer four of Questions 2 to 7, based on the modules studied, at 30 marks each. The paper carries 240 marks.",
+  "choiceReview": {
+    "1m": "Pick one commercial crop and use it for the harvest question.",
+    "1o": "One option only. Give two additives for silage or two procedures for hay. The two routes share ten marks.",
+    "1q": "Name one pollination method in addition to the one used by grasses.",
+    "1r": "One use other than food and a reason for that use.",
+    "2d": "Two steps and an explanation, then two other soil organisms and a function of one.",
+    "4b": "One term for each sentence, chosen from the same list.",
+    "4c": "Select one crop for the processing question and carry it into the product and added value responses.",
+    "5b": "The word or joins terms in the table. Three matches are needed.",
+    "5c": "Cover both activities separately.",
+    "6c": "Identify both machines and both characteristics. Give two environmental effects for hay or silage using the ordered split.",
+    "6d": "Read both years from the graph and give two reasons and two improvements.",
+    "7c": "Milk or meat describes the context. Give the definition and two advantages.",
+    "7d": "Answer all six prompts for the farm visited.",
+    "3b": "For each of three statements select true or false. Each statement is marked separately.",
+    "6b": "For each of three statements select true or false. Each statement is marked separately."
+  },
+  "pagesByQuestion": [
+    [
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      5,
+      5,
+      5,
+      5
+    ],
+    [
+      6,
+      6,
+      6,
+      7
+    ],
+    [
+      8,
+      8,
+      8,
+      9
+    ],
+    [
+      10,
+      10,
+      10,
+      11
+    ],
+    [
+      12,
+      12,
+      12,
+      13
+    ],
+    [
+      14,
+      14,
+      14,
+      15
+    ],
+    [
+      16,
+      16,
+      16,
+      17
+    ]
+  ],
+  "marksByQuestion": [
+    [
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ]
+  ]
+}

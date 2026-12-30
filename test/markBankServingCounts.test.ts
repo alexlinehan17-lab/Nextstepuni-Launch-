@@ -61,7 +61,7 @@ describe('Mark Bank advertised card totals', () => {
   it.each([
     { id: 'lca-hair-and-beauty', questions: 8, years: [2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026] },
     { id: 'lca-childcare-community-care', questions: 10, years: [2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026] },
-    { id: 'lca-agriculture-horticulture', questions: 7, years: [2014, 2015, 2016, 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026] },
+    { id: 'lca-agriculture-horticulture', questions: 7, years: [2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026] },
   ])('covers every choice on each $id paper with the printed part totals', async ({ id, questions, years }) => {
     const agriculture = id === 'lca-agriculture-horticulture';
     expect(isShownDeck(id)).toBe(true);
@@ -69,6 +69,10 @@ describe('Mark Bank advertised card totals', () => {
     expect([...new Set(cards.map(card => card.year))].sort()).toEqual(years);
     // Q1 mixes modules. Check the content exceptions independently of the three-per-module pattern.
     const shortModules: Record<number, Record<number, number>> = {
+      2010: { 0: 2, 1: 1, 2: 0, 3: 3, 4: 2, 5: 5, 6: 1, 7: 4, 8: 0, 9: 0, 10: 0, 11: 0, 12: 0, 13: 0, 14: 5, 15: 2, 16: 1, 17: 3 }, // Fruit, lawns, machinery, livestock, forestry and plant growth.
+      2011: { 2: 3, 3: 0, 4: 3, 5: 5, 6: 5, 7: 4, 8: 0, 9: 0, 10: 0, 11: 1, 12: 2, 13: 1, 15: 3, 16: 0, 17: 4 }, // Tree identification, farming, careers, garden structures and pasture.
+      2012: { 3: 2, 4: 3, 5: 5, 6: 5, 7: 5, 8: 4, 9: 0, 10: 0, 11: 1, 12: 2, 13: 5, 15: 3, 16: 2, 17: 0 }, // Q1(m) offers produce or flower arranging, both in the third module.
+      2013: { 3: 3, 4: 2, 5: 4, 6: 5, 7: 5, 8: 5, 9: 1, 10: 1, 11: 1, 12: 2, 13: 5, 15: 3, 16: 4, 17: 2 }, // Q1(p) covers forestry, Q1(q) grass pollination.
       2014: { 4: 0, 5: 3, 6: 5, 7: 4, 8: 5, 9: 1, 10: 0, 11: 4, 12: 2, 13: 5, 14: 5, 15: 3, 16: 2, 17: 0 }, // Mixed short questions, including propagation, farm safety, trees, grassland and display.
       2015: { 9: 0, 14: 5 }, // Course investigation and animal disease.
       2016: { 2: 5, 3: 0, 8: 4, 14: 1, 17: 4 }, // Housing, plant structure, grain, lawns and slurry.
@@ -114,8 +118,10 @@ describe('Mark Bank advertised card totals', () => {
           const topic = agriculture
             ? `${id}-1-${index === 0 ? shortModule : index - 1}`
             : `${id}-${Math.floor(index / 2)}-0`;
+          // In 2013 Q1(f), grass and vegetable fertilisers are separately marked.
+          const cropPart = 'lca-agriculture-horticulture-2013-cl-q1-f-2';
           expect(part.every(card => card.subjectId === id && card.level === 'common'
-            && card.topicId === topic), ref).toBe(true);
+            && card.topicId === (card.id === cropPart ? `${id}-1-2` : topic)), ref).toBe(true);
           counted += part.length;
         });
       });
