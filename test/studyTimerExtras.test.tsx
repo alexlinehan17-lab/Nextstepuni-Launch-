@@ -216,9 +216,78 @@ describe('The minimised timer', () => {
     return <>
       <button onClick={() => setRoom(value => !value)}>{room ? 'Leave room' : 'Open room'}</button>
       {room && session && <button onClick={() => session.startSession('Chemistry', 'practice', 25)}>Start</button>}
-      {!room && <StudyMiniTimer onOpen={() => setRoom(true)} view="mark-bank" />}
+      <StudyMiniTimer onOpen={() => setRoom(true)} view={room ? 'study-session' : 'mark-bank'} />
     </>;
   }
+
+  function startMinimised() {
+    render(<StudySessionProvider uid={UID} userProgress={{}} allCourses={[]}><Shell /></StudySessionProvider>);
+    fireEvent.click(screen.getByRole('button', { name: 'Start' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Leave room' }));
+    const timer = screen.getByRole('complementary', { name: 'Study timer' });
+    const frame = timer.parentElement!;
+    vi.spyOn(frame, 'getBoundingClientRect').mockReturnValue(new DOMRect(12, 71, 366, 677));
+    vi.spyOn(timer, 'getBoundingClientRect').mockReturnValue(new DOMRect(112, 690, 266, 58));
+    return { timer, frame };
+  }
+
+  const finger = { pointerId: 7, isPrimary: true, pointerType: 'touch', button: 0, clientX: 220, clientY: 710 };
+
+  test('dragging a control moves the timer without opening or pausing, and keeps its position across the room', () => {
+    const { timer } = startMinimised();
+    const pause = screen.getByRole('button', { name: 'Pause study session' });
+    fireEvent.pointerDown(pause, finger);
+    const raised = { ...finger, clientX: 195, clientY: 50 };
+    fireEvent.pointerMove(pause, raised);
+    fireEvent.lostPointerCapture(pause, finger);
+    fireEvent.pointerUp(timer, raised);
+    fireEvent.click(pause, { detail: 1 });
+    expect(timer).toHaveAttribute('data-state', 'running');
+    expect(timer).toHaveStyle({ left: '75%', top: '0%' });
+    act(() => { vi.advanceTimersByTime(MINUTE); });
+    const open = screen.getByRole('button', { name: /24:00 remaining/ });
+    fireEvent.pointerDown(open, finger);
+    fireEvent.pointerUp(open, { ...finger, clientY: 713 });
+    fireEvent.click(open, { detail: 1 });
+    expect(timer).not.toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: 'Leave room' }));
+    expect(screen.getByRole('complementary')).toHaveStyle({ left: '75%', top: '0%' });
+  });
+
+  test('swiping to the edge leaves a working clock and restores the finish actions when time runs out', () => {
+    const { frame, timer } = startMinimised();
+    const open = screen.getByRole('button', { name: /Open the study timer/ });
+    fireEvent.pointerDown(open, finger);
+    fireEvent.pointerMove(open, { ...finger, clientX: 120 });
+    fireEvent.pointerUp(timer, { ...finger, clientX: 115 });
+    expect(frame).toHaveAttribute('data-dock', 'left');
+    const tab = screen.getByRole('button', { name: /Show timer controls: Chemistry, 25:00 remaining/ });
+    fireEvent.click(tab, { detail: 1 });
+    expect(tab).toHaveAttribute('aria-expanded', 'false');
+    act(() => { vi.advanceTimersByTime(25 * MINUTE); });
+    expect(tab).toHaveTextContent('Time’s up');
+    fireEvent.click(tab);
+    fireEvent.click(screen.getByRole('button', { name: 'Keep going for 5 more minutes' }));
+    expect(screen.getByRole('button', { name: /05:00 remaining/ })).toBeInTheDocument();
+    expect(frame).not.toHaveAttribute('data-dock');
+  });
+
+  test('a cancelled gesture restores the original position and keys work without dragging', () => {
+    const { timer, frame } = startMinimised();
+    const tuck = screen.getByRole('button', { name: 'Tuck timer to the right' });
+    fireEvent.pointerDown(tuck, finger);
+    fireEvent.pointerMove(tuck, { ...finger, clientY: 123 });
+    expect(timer).toHaveAttribute('data-moving');
+    fireEvent.pointerCancel(timer, finger);
+    expect(timer).not.toHaveAttribute('data-moving');
+    expect(timer.style.top).toBe('');
+    fireEvent.click(tuck);
+    expect(frame).toHaveAttribute('data-dock', 'right');
+    fireEvent.keyDown(tuck, { key: 'ArrowUp' });
+    expect(timer).toHaveStyle({ top: '90%' });
+    fireEvent.keyDown(tuck, { key: 'ArrowLeft' });
+    expect(frame).toHaveAttribute('data-dock', 'left');
+  });
 
   test('keeps counting across views, pauses, and opens the room again', () => {
     render(<StudySessionProvider uid={UID} userProgress={{}} allCourses={[]}><Shell /></StudySessionProvider>);

@@ -1129,8 +1129,8 @@ const App: React.FC = () => {
         />
       )}
 
-      {studyUid && userProgressReady && viewState !== 'study-session' && viewState !== 'onboarding' && (
-        <StudyMiniTimer onOpen={handleGoToStudy} view={viewState} />
+      {studyUid && userProgressReady && viewState !== 'onboarding' && (
+        <StudyMiniTimer key={studyUid} onOpen={handleGoToStudy} view={viewState} />
       )}
     </div>
     </StudySessionProvider>
