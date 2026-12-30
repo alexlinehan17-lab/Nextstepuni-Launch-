@@ -61,6 +61,7 @@ SUBJECTS = {
     'lca-hair-and-beauty': {'mode': 'merged'},  # individually reviewed common-level booklets
     'lca-childcare-community-care': {'mode': 'merged'},
     'lca-agriculture-horticulture': {'mode': 'merged'},
+    'lca-office-admin-and-customer': {'mode': 'merged'},
     'accounting': {'mode': 'accounting-reviewed'},
     # Biology's carded corpus starts at 2021, the first sitting carded in
     # 2026-08 and the scope of its committed coverage baseline. The papers

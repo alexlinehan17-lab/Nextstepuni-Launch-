@@ -16,6 +16,7 @@ describe('Mark Bank advertised card totals', () => {
         ['lca-hair-and-beauty', 'common'],
         ['lca-childcare-community-care', 'common'],
         ['lca-agriculture-horticulture', 'common'],
+        ['lca-office-admin-and-customer', 'common'],
       ]));
     for (const { subjectId, level } of decks) {
       const cards = await loadCards(subjectId, level);
@@ -62,6 +63,7 @@ describe('Mark Bank advertised card totals', () => {
     { id: 'lca-hair-and-beauty', questions: 8, years: [2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026] },
     { id: 'lca-childcare-community-care', questions: 10, years: [2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026] },
     { id: 'lca-agriculture-horticulture', questions: 7, years: [2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026] },
+    { id: 'lca-office-admin-and-customer', questions: 8, years: [2023, 2024, 2025, 2026] },
   ])('covers every choice on each $id paper with the printed part totals', async ({ id, questions, years }) => {
     const agriculture = id === 'lca-agriculture-horticulture';
     expect(isShownDeck(id)).toBe(true);
@@ -85,6 +87,7 @@ describe('Mark Bank advertised card totals', () => {
       const review = JSON.parse(readFileSync(`scripts/markbank/lca/${id}/${year}.json`, 'utf8')) as {
         pagesByQuestion: number[][];
         marksByQuestion?: number[][];
+        marksByRoman?: (number[] | null)[][];
       };
       const marks = id === 'lca-hair-and-beauty' && year >= 2023
         ? Array.from({ length: questions }, () => [12, 12, 12, 12, 12]) : review.marksByQuestion!;
@@ -114,6 +117,23 @@ describe('Mark Bank advertised card totals', () => {
           const part = sitting.filter(card => card.questionRef.startsWith(ref));
           expect(part.length, ref).toBeGreaterThan(0);
           expect(part.reduce((sum, card) => sum + card.totalMarks, 0), ref).toBe(tariff);
+          if (id === 'lca-office-admin-and-customer') {
+            const subparts = review.marksByRoman![index][offset];
+            const numerals = ['i', 'ii', 'iii', 'iv', 'v', 'vi', 'vii', 'viii', 'ix', 'x', 'xi', 'xii'];
+            const refs = subparts ? subparts.map((_, i) => `${ref}(${numerals[i]})`) : [ref];
+            // One printed part can have independently marked responses, each with a practice label.
+            const printedRef = (card: (typeof part)[number]) => {
+              const suffix = card.practiceFocus && ` — ${card.practiceFocus}`;
+              return suffix && card.questionRef.endsWith(suffix)
+                ? card.questionRef.slice(0, -suffix.length)
+                : card.questionRef;
+            };
+            expect([...new Set(part.map(printedRef))].sort(), ref).toEqual([...refs].sort());
+            refs.forEach((address, i) => {
+              const responses = part.filter(c => printedRef(c) === address);
+              expect(responses.reduce((sum, c) => sum + c.totalMarks, 0), address).toBe(subparts?.[i] ?? tariff);
+            });
+          }
           const shortModule = shortModules[year]?.[offset] ?? Math.floor(offset / 3);
           const topic = agriculture
             ? `${id}-1-${index === 0 ? shortModule : index - 1}`
