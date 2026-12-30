@@ -1,0 +1,140 @@
+{
+  "year": 2010,
+  "fileid": "LB832CLP000EV.pdf",
+  "paperSha256": "0edc6c4f646b839da817cfc1511c15031398e92dfab0bac1866c35d7ad209e61",
+  "schemeSha256": "ab885babe900e66e1b471f38dbe95fab174959c0bb96193e25404cc4d37ce3f5",
+  "directionsPage": 1,
+  "attempt": "Answer twelve parts of Question 1 at 10 marks each. Answer four of Questions 2 to 7, based on the modules studied, at 30 marks each. The paper carries 240 marks.",
+  "choiceReview": {
+    "1k": "Choose one job and one relevant skill or area of knowledge. The two prompts are priced separately.",
+    "1p": "Name one pest or disease. A matching prevention or control method is the second answer.",
+    "2b": "Complete the three unshaded matches once each.",
+    "2c": "Two weathering processes, then one example involving plants or animals.",
+    "3c": "Three tools only from A to D. Each name earns two marks and its corresponding use earns one. The fourth option is available in the key without an extra slot.",
+    "3d": "Use one flower, tree or shrub across all three headings. Two points under each heading.",
+    "4a": "Both terms in the question describe the same structure. One use.",
+    "4b": "One response per blank from the shared word list. Alternative words do not add marks.",
+    "4c": "Choose one pest of one crop. Use it throughout the three questions. The first requires a name and a separately priced effect.",
+    "4d": "One investigation into flowers, fruit or vegetables. Cover all four headings.",
+    "5d": "Choose two different forest activities. Give a purpose, equipment and a precaution or personal safety item for each.",
+    "6d": "Select two different activities. Both carry two marks for a name and two for each of two details.",
+    "3b": "For each of three statements select true or false. Each statement is marked separately.",
+    "6b": "For each of three statements select true or false. Each statement is marked separately."
+  },
+  "pagesByQuestion": [
+    [
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      5,
+      5,
+      5,
+      5
+    ],
+    [
+      6,
+      6,
+      6,
+      7
+    ],
+    [
+      8,
+      8,
+      8,
+      9
+    ],
+    [
+      10,
+      10,
+      10,
+      11
+    ],
+    [
+      12,
+      12,
+      12,
+      13
+    ],
+    [
+      14,
+      14,
+      14,
+      15
+    ],
+    [
+      16,
+      16,
+      16,
+      17
+    ]
+  ],
+  "marksByQuestion": [
+    [
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ]
+  ]
+}
