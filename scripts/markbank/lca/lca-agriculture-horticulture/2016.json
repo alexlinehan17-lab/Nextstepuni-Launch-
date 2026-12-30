@@ -1,0 +1,139 @@
+{
+  "year": 2016,
+  "fileid": "LB832CLP000EV.pdf",
+  "paperSha256": "0ba892ee6df928d714f7c730fe39a39ace9fc05e59a625e51880b043ddd123c6",
+  "schemeSha256": "650fbd5e4c9112ed3bf72df254e314f9c725ee1674c9387b424630f2c81772c6",
+  "directionsPage": 1,
+  "attempt": "Answer twelve parts of Question 1 at 10 marks each. Answer four of Questions 2 to 7, based on the modules studied, at 30 marks each. The paper carries 240 marks.",
+  "choiceReview": {
+    "1h": "Two contributions to health or wellbeing across the three kinds of produce. Both points share the short answer tariff.",
+    "1k": "Two differences between the same two tree groups are required.",
+    "1n": "Name the machine and explain preservation for either hay or silage. Only one preservation reason is needed.",
+    "2c": "Describe all three propagation methods. Up to two points can count for a method and each must be covered.",
+    "3d": "Choose one description, formal or informal. Justify it, then answer each garden prompt.",
+    "4b": "One term from the list for each of the three separately marked sentences.",
+    "4c": "The methods, harvesting and grading prompts concern the crop studied. Complete all three.",
+    "4d": "Improvements or additions are alternatives within one answer about A and B. All other prompts are required.",
+    "5c": "Other industries supply the comparison. Answer the comparison, fall and safety questions.",
+    "5d": "Address all four statements. Reasonable arguments on either side can earn the marks.",
+    "6c": "Home or farm describes use. Answer all three prompts on weedkillers.",
+    "3b": "For each of three statements select true or false. Each statement is marked separately.",
+    "6b": "For each of three statements select true or false. Each statement is marked separately."
+  },
+  "pagesByQuestion": [
+    [
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      5,
+      5,
+      5
+    ],
+    [
+      6,
+      6,
+      6,
+      7
+    ],
+    [
+      8,
+      8,
+      8,
+      9
+    ],
+    [
+      10,
+      10,
+      10,
+      11
+    ],
+    [
+      12,
+      12,
+      12,
+      13
+    ],
+    [
+      14,
+      14,
+      14,
+      15
+    ],
+    [
+      16,
+      16,
+      16,
+      17
+    ]
+  ],
+  "marksByQuestion": [
+    [
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ]
+  ]
+}
