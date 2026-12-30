@@ -1,0 +1,138 @@
+{
+  "year": 2026,
+  "fileid": "LB832CLP000EV.pdf",
+  "paperSha256": "7f921030b8c75649222bd4b8628e5a0a0abd70f8343dd634632af3803c7b9fa8",
+  "schemeSha256": "0fa78f89e31f548fb49c9ad28ffe29ed3176b6d63ca0ae5f5802eee7f730f52a",
+  "directionsPage": 1,
+  "attempt": "Answer twelve parts of Question 1 at 10 marks each. Answer four of Questions 2 to 7, based on the modules studied, at 30 marks each. The paper carries 240 marks.",
+  "choiceReview": {
+    "1i": "The crop examples identify where the pest can occur. Give one response to each prompt.",
+    "2c": "All three power sources require an advantage and a disadvantage. Naming the tool earns separate marks.",
+    "2d": "Give two propagation methods other than the cuttings covered in the earlier parts.",
+    "3d": "Place all five items using the key. Retain the split of three, three, two, two and two.",
+    "4b": "One word for each of the three blanks, chosen from the same list.",
+    "4c": "Choose one crop and use that crop for the harvest and risk questions.",
+    "4d": "Tick one produce category for the advice. Give two pieces of label information and any two producer challenges.",
+    "6c": "The final activity is additional to the work already described. Separate the calculation from the decision and reason.",
+    "6d": "Weather, machinery and storage refer to the first method. The final response requires a different method.",
+    "7d": "All five listed activities have independent marks. There is also a separate question about feeding.",
+    "3b": "For each of three statements select true or false. Each statement is marked separately.",
+    "6b": "For each of three statements select true or false. Each statement is marked separately."
+  },
+  "pagesByQuestion": [
+    [
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4,
+      4,
+      4,
+      4,
+      5,
+      5,
+      5,
+      5
+    ],
+    [
+      6,
+      6,
+      6,
+      7
+    ],
+    [
+      8,
+      8,
+      8,
+      9
+    ],
+    [
+      10,
+      10,
+      10,
+      11
+    ],
+    [
+      12,
+      12,
+      12,
+      13
+    ],
+    [
+      14,
+      14,
+      14,
+      15
+    ],
+    [
+      16,
+      16,
+      16,
+      17
+    ]
+  ],
+  "marksByQuestion": [
+    [
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ]
+  ]
+}

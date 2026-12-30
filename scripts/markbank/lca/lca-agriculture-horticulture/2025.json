@@ -1,0 +1,143 @@
+{
+  "year": 2025,
+  "fileid": "LB832CLP000EV.pdf",
+  "paperSha256": "dd6766b800a41cdde985116f755b3c583b1db09de3c4192e0027a706f58d3913",
+  "schemeSha256": "f6017988e4a75c033a31ae6bebb2db264454ea40439c3a44c70cc37cd4d33c1a",
+  "directionsPage": 1,
+  "attempt": "Answer twelve parts of Question 1 at 10 marks each. Answer four of Questions 2 to 7, based on the modules studied, at 30 marks each. The paper carries 240 marks.",
+  "choiceReview": {
+    "1i": "The three crops are alternatives within both prompts. Give one production factor and one reason.",
+    "1m": "The second answer must be a grass other than perennial rye grass.",
+    "1p": "One state agency, then one service from that agency other than advice.",
+    "2c": "Name any two germination conditions. Identification of the process earns separate marks.",
+    "2d": "Agree or disagree is one position on a single composting practice.",
+    "3a": "One tree or one shrub suffices.",
+    "3c": "Identify all three features. Select one for location and maintenance. Name a different hard feature and give a reason.",
+    "3d": "The two examples fix the ends of the order. The scheme prints five at one plus one, and zero for the tree name. Describe each of three operations separately.",
+    "4b": "Use the list to supply one word per sentence.",
+    "4c": "Use the column for the produce studied. The paper has three alternatives per row and the scheme gives three marks per row.",
+    "4d": "Answer about one crop. Retain the named disease for its symptoms and control. The pest photograph has two separate prompts.",
+    "5b": "Nick or cut is one possible match. Complete all three remaining pairs.",
+    "5c": "Identify all three seeds. Give two identification features other than a seed.",
+    "5d": "Choose one of two tree types for the tree in the photograph.",
+    "7d": "Indicate one farm type and the animal for the visit. There are six scored responses about the farm including two uses of straw.",
+    "3b": "For each of three statements select true or false. Each statement is marked separately.",
+    "6b": "For each of three statements select true or false. Each statement is marked separately."
+  },
+  "pagesByQuestion": [
+    [
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4,
+      4,
+      4,
+      4,
+      5,
+      5,
+      5,
+      5
+    ],
+    [
+      6,
+      6,
+      6,
+      7
+    ],
+    [
+      8,
+      8,
+      8,
+      9
+    ],
+    [
+      10,
+      10,
+      10,
+      11
+    ],
+    [
+      12,
+      12,
+      12,
+      13
+    ],
+    [
+      14,
+      14,
+      14,
+      15
+    ],
+    [
+      16,
+      16,
+      16,
+      17
+    ]
+  ],
+  "marksByQuestion": [
+    [
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ]
+  ]
+}

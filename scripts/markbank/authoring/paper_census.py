@@ -60,6 +60,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.dirname(
 SUBJECTS = {
     'lca-hair-and-beauty': {'mode': 'merged'},  # individually reviewed common-level booklets
     'lca-childcare-community-care': {'mode': 'merged'},
+    'lca-agriculture-horticulture': {'mode': 'merged'},
     'accounting': {'mode': 'accounting-reviewed'},
     # Biology's carded corpus starts at 2021, the first sitting carded in
     # 2026-08 and the scope of its committed coverage baseline. The papers
@@ -5108,9 +5109,9 @@ def census_subject(subject):
 
 
 def _census_subject(subject):
-    if subject in ('lca-hair-and-beauty', 'lca-childcare-community-care'):
-        from lca_census import census_applied_pairs
-        return census_applied_pairs(subject)
+    from lca_census import BOOKLETS, census_applied
+    if subject in BOOKLETS:
+        return census_applied(subject)
     if subject == 'accounting':
         import importlib.util
         spec = importlib.util.spec_from_file_location('accounting_coverage', os.path.join(ROOT, 'scripts', 'markbank', 'accounting', 'coverage.py'))

@@ -9,7 +9,9 @@ REVIEWS = ROOT / 'scripts' / 'markbank' / 'lca'
 ARCHIVE = Path(os.environ.get('PAPER_TRAIL_CORPUS', ROOT / 'paper-trail-corpus'))
 
 
+AGRICULTURE = 'lca-agriculture-horticulture'
 BOOKLETS = {
+    AGRICULTURE: ('LB832CLP000EV.pdf', 7),
     'lca-hair-and-beauty': ('LB850CLP000EV.pdf', 8),
     'lca-childcare-community-care': ('LB846CLP000EV.pdf', 10),
 }
@@ -31,12 +33,13 @@ def reviewed_sittings(subject):
         yield record
 
 
-def census_applied_pairs(subject):
+def census_applied(subject):
     _, n = BOOKLETS[subject]
     papers = []
     for review in reviewed_sittings(subject):
-        # Both choices in each section are available for practice. Students
-        # answer one question in each of four sections for 240 marks.
+        # A practice deck includes all the choices. In Agriculture students
+        # answer 12 of Q1's 18 parts and four of Q2–7. Other booklets ask
+        # for four whole questions. Both formats carry 240 marks.
         pages = review['pagesByQuestion']
         if subject == 'lca-hair-and-beauty' and review['year'] >= 2023:
             marks = [[12] * 5 for _ in range(n)]
@@ -44,17 +47,22 @@ def census_applied_pairs(subject):
             marks = review['marksByQuestion']
         if len(pages) != n or len(marks) != n:
             raise ValueError(f"{review['year']} expected Q1-Q{n}")
+        agriculture = subject == AGRICULTURE
+        if agriculture and marks != [[10] * 18] + [[3, 6, 9, 12]] * 6:
+            raise ValueError(f"{review['year']} unexpected Agriculture / Horticulture tariffs")
         leaves = []
         for q, (page_row, mark_row) in enumerate(zip(pages, marks), 1):
+            expected = (180 if q == 1 else 30) if agriculture else 60
             if (not 1 <= len(page_row) <= 26 or len(page_row) != len(mark_row)
-                    or any(type(m) is not int or m <= 0 for m in mark_row) or sum(mark_row) != 60
+                    or any(type(m) is not int or m <= 0 for m in mark_row) or sum(mark_row) != expected
                     or any(type(page) is not int or page < 1 for page in page_row)):
-                raise ValueError(f"{review['year']} Q{q} needs a page and tariff per part, totalling 60 marks")
+                raise ValueError(f"{review['year']} Q{q} needs a page and tariff per part, totalling {expected} marks")
             for index, (page, tariff) in enumerate(zip(page_row, mark_row)):
                 leaves.append({'key': [q, chr(97 + index), None], 'page': page, 'marks': tariff})
         papers.append({'year': review['year'], 'level': 'cl', 'paper': None,
                        'fileid': review['fileid'], 'leaves': leaves, 'leafCount': len(leaves),
-                       'marksSum': 240, 'marksQuestions': 4, 'availableMarks': 60 * n, 'flags': []})
+                       'marksSum': 240, 'marksQuestions': 5 if agriculture else 4,
+                       'availableMarks': sum(map(sum, marks)), 'flags': []})
     if not papers:
         raise ValueError(f'No reviewed LCA papers for {subject}')
     return {'subject': subject, 'mode': 'merged', 'papers': papers}

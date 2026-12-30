@@ -1,0 +1,137 @@
+{
+  "year": 2023,
+  "fileid": "LB832CLP000EV.pdf",
+  "paperSha256": "661037d391ec0e43ae8f126a316df8c383bd4977d73fbffca408edf3ca925e26",
+  "schemeSha256": "2b88fbc7470d1f1ef6b9c325c35a551c7935152fc42b3e23ebfa02519ff0d0b4",
+  "directionsPage": 1,
+  "attempt": "Answer twelve parts of Question 1 at 10 marks each. Answer four of Questions 2 to 7, based on the modules studied, at 30 marks each. The paper carries 240 marks.",
+  "choiceReview": {
+    "1f": "Other plants are those affected by the large trees. There is no optional question here.",
+    "1g": "Give one agency and one example of a crop from any of the three groups.",
+    "2d": "The same tool and arrow apply throughout. Each demand is scored separately.",
+    "3c": "Window boxes and containers are alternatives for the same planting tasks.",
+    "3d": "Include all three items in the plan. Then give three other features and a reason per feature. The scheme accepts other valid plans.",
+    "4b": "Select a word from the list for each of the three sentences.",
+    "4c": "Answer about one flower, fruit or vegetable. Use it throughout.",
+    "4d": "Select two practices from crop production. Labour reduction and the advantages of raised beds have their own allowances.",
+    "6c": "Give a conservation method other than silage. Then identify the two machines and give their uses.",
+    "3b": "For each of three statements select true or false. Each statement is marked separately.",
+    "6b": "For each of three statements select true or false. Each statement is marked separately."
+  },
+  "pagesByQuestion": [
+    [
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      5,
+      5,
+      5,
+      5
+    ],
+    [
+      6,
+      6,
+      6,
+      7
+    ],
+    [
+      8,
+      8,
+      8,
+      9
+    ],
+    [
+      10,
+      10,
+      10,
+      11
+    ],
+    [
+      12,
+      12,
+      12,
+      13
+    ],
+    [
+      14,
+      14,
+      14,
+      15
+    ],
+    [
+      16,
+      16,
+      16,
+      17
+    ]
+  ],
+  "marksByQuestion": [
+    [
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ]
+  ]
+}

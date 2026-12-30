@@ -1,0 +1,141 @@
+{
+  "year": 2024,
+  "fileid": "LB832CLP000EV.pdf",
+  "paperSha256": "9e4e6545b132c4afec0b2ec73a5891a56175279980b63152dd77de12ee72cb96",
+  "schemeSha256": "4de66e115ae2ec39cd947b3042be24713dc1431a07b3488e1f963b8972128bb9",
+  "directionsPage": 1,
+  "attempt": "Answer twelve parts of Question 1 at 10 marks each. Answer four of Questions 2 to 7, based on the modules studied, at 30 marks each. The paper carries 240 marks.",
+  "choiceReview": {
+    "1i": "The examples set the context for a single definition.",
+    "1n": "Choose between red and white clover. The second prompt has its own marks.",
+    "1r": "Give two practices in total for lambing or calving.",
+    "2c": "Read one additional detail from the seed packet. Keep the packet for the calculation as well.",
+    "2d": "Choose two more factors for making compost, excluding what the preceding prompts have already covered.",
+    "3c": "Identify all three features, then select one for the maintenance and planting prompts.",
+    "4a": "One disease for any one of the three crop types.",
+    "4b": "Use one word per blank from the printed list.",
+    "4c": "Give three examples from a single category, describe their display and answer just one final question in that category.",
+    "5c": "Exclude twigs and seeds from the first identification answer. For the table give both the tree and its seed.",
+    "5d": "Trees or hedges are alternative examples of planting.",
+    "6d": "The stem is supplied. Label any two of the other four parts. The solution shows every valid position.",
+    "7d": "Use both farm headings. There are additional questions about feed and waste.",
+    "3b": "For each of three statements select true or false. Each statement is marked separately.",
+    "6b": "For each of three statements select true or false. Each statement is marked separately."
+  },
+  "pagesByQuestion": [
+    [
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4,
+      4,
+      4,
+      4,
+      5,
+      5,
+      5,
+      5
+    ],
+    [
+      6,
+      6,
+      6,
+      7
+    ],
+    [
+      8,
+      8,
+      8,
+      9
+    ],
+    [
+      10,
+      10,
+      10,
+      11
+    ],
+    [
+      12,
+      12,
+      12,
+      13
+    ],
+    [
+      14,
+      14,
+      14,
+      15
+    ],
+    [
+      16,
+      16,
+      16,
+      17
+    ]
+  ],
+  "marksByQuestion": [
+    [
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ]
+  ]
+}
