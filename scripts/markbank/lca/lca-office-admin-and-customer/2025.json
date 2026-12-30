@@ -1,0 +1,284 @@
+{
+  "year": 2025,
+  "fileid": "LB847CLP000EV.pdf",
+  "paperSha256": "0cbb19c6a7ffd66a2ba446a508dcf774a39d14d700aadcfa24631e8d684a1125",
+  "schemeSha256": "e32107265b2619a196a24726d73d2e8530dfe083a5b52027b9d9d39d5b026b48",
+  "directionsPage": 1,
+  "attempt": "Answer four questions, one from each of the four sections. Each question carries 60 marks. The paper carries 240 marks.",
+  "choiceReview": {
+    "1a2": "Mark true or false on each statement. All statements are required.",
+    "1c1": "Mark true or false on each statement. All statements are required.",
+    "2a3": "Mark true or false on each statement. All statements are required.",
+    "2c2": "Mark true or false on each statement. All statements are required.",
+    "7c2": "Mark true or false on each statement. All statements are required.",
+    "8b2": "Mark true or false on each statement. All statements are required.",
+    "3a1": "File all ten names in order with the surname first. No selection.",
+    "5a0": "Record all applicable transactions and totals. Other is a column in the book.",
+    "1a3": "Other excludes the example or examples in the question. Keep the requested number of additional answers together.",
+    "1c2": "Other excludes the example or examples in the question. Keep the requested number of additional answers together.",
+    "3a3": "Other excludes the example or examples in the question. Keep the requested number of additional answers together.",
+    "4a3": "Other excludes the example or examples in the question. Keep the requested number of additional answers together.",
+    "4c3": "Other excludes the example or examples in the question. Keep the requested number of additional answers together.",
+    "7a5": "Other excludes the example or examples in the question. Keep the requested number of additional answers together.",
+    "7b2": "Other excludes the example or examples in the question. Keep the requested number of additional answers together.",
+    "8c3": "Other excludes the example or examples in the question. Keep the requested number of additional answers together.",
+    "2b0": "Shared reading passage. The alternatives in the text do not reduce the number of questions to answer.",
+    "7c0": "Shared reading passage. The alternatives in the text do not reduce the number of questions to answer.",
+    "8b0": "Shared reading passage. The alternatives in the text do not reduce the number of questions to answer.",
+    "3b3": "Match each entry by placing a single tick on its row. All rows count.",
+    "3c3": "Match each entry by placing a single tick on its row. All rows count.",
+    "8b4": "Calculate both profit and percentage mark-up for every listed item.",
+    "6a1": "Enter both letters in the postal log in time order.",
+    "6b5": "Give one benefit. Following refers to carrying out instructions.",
+    "7a3": "Select the one price missing on the shelf labels.",
+    "8c4": "Calculate the net, VAT and gross amounts. Round the total to the nearest euro.",
+    "2a2": "Select a single response from the options printed with the question.",
+    "3a2": "Select a single response from the options printed with the question.",
+    "4b3": "Select a single response from the options printed with the question.",
+    "6b1": "Select a single response from the options printed with the question.",
+    "6c4": "Select a single response from the options printed with the question.",
+    "7c3": "Select a single response from the options printed with the question.",
+    "8c2": "Select a single response from the options printed with the question."
+  },
+  "pagesByQuestion": [
+    [
+      2,
+      3,
+      4
+    ],
+    [
+      5,
+      6,
+      7
+    ],
+    [
+      8,
+      9,
+      10
+    ],
+    [
+      11,
+      12,
+      13
+    ],
+    [
+      14,
+      15
+    ],
+    [
+      16,
+      17,
+      18
+    ],
+    [
+      19,
+      20,
+      21
+    ],
+    [
+      22,
+      23,
+      24
+    ]
+  ],
+  "marksByQuestion": [
+    [
+      22,
+      17,
+      21
+    ],
+    [
+      16,
+      24,
+      20
+    ],
+    [
+      25,
+      20,
+      15
+    ],
+    [
+      18,
+      17,
+      25
+    ],
+    [
+      40,
+      20
+    ],
+    [
+      20,
+      19,
+      21
+    ],
+    [
+      16,
+      27,
+      17
+    ],
+    [
+      18,
+      24,
+      18
+    ]
+  ],
+  "marksByRoman": [
+    [
+      [
+        4,
+        6,
+        6,
+        6
+      ],
+      [
+        3,
+        6,
+        2,
+        6
+      ],
+      [
+        3,
+        8,
+        6,
+        4
+      ]
+    ],
+    [
+      [
+        2,
+        2,
+        6,
+        6
+      ],
+      [
+        3,
+        6,
+        7,
+        8
+      ],
+      [
+        2,
+        8,
+        4,
+        6
+      ]
+    ],
+    [
+      [
+        20,
+        3,
+        2
+      ],
+      [
+        2,
+        6,
+        4,
+        4,
+        4
+      ],
+      [
+        2,
+        4,
+        3,
+        4,
+        2
+      ]
+    ],
+    [
+      [
+        6,
+        3,
+        9
+      ],
+      [
+        2,
+        2,
+        3,
+        4,
+        6
+      ],
+      [
+        5,
+        4,
+        6,
+        4,
+        6
+      ]
+    ],
+    [
+      null,
+      [
+        15,
+        2,
+        3
+      ]
+    ],
+    [
+      [
+        9,
+        3,
+        8
+      ],
+      [
+        2,
+        2,
+        6,
+        6,
+        3
+      ],
+      [
+        3,
+        3,
+        9,
+        3,
+        3
+      ]
+    ],
+    [
+      [
+        2,
+        2,
+        2,
+        4,
+        6
+      ],
+      [
+        3,
+        9,
+        4,
+        2,
+        9
+      ],
+      [
+        4,
+        3,
+        2,
+        2,
+        6
+      ]
+    ],
+    [
+      [
+        3,
+        4,
+        4,
+        4,
+        3
+      ],
+      [
+        3,
+        3,
+        4,
+        8,
+        6
+      ],
+      [
+        3,
+        3,
+        6,
+        4,
+        2
+      ]
+    ]
+  ]
+}

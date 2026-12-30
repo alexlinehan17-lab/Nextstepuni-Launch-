@@ -64,6 +64,13 @@ const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
 /** Per-subject facts the generated module needs. Adding a subject means adding
  *  a row here, and nothing else in this script changes. */
 const SUBJECTS = {
+  'lca-office-admin-and-customer': {
+    title: "Leaving Certificate Applied Office Administration and Customer Care",
+    specVersion: 'lca-office-admin-and-customer:legacy-current',
+    specNote: 'Topics follow the modules of the published Leaving Certificate Applied course.',
+    figureDir: 'public/exam-figures/lca-office-admin-and-customer',
+    blocked: new Set(),
+  },
   'lca-agriculture-horticulture': {
     title: "Leaving Certificate Applied Agriculture, Horticulture",
     specVersion: 'lca-agriculture-horticulture:legacy-current',

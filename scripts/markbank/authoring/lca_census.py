@@ -10,7 +10,10 @@ ARCHIVE = Path(os.environ.get('PAPER_TRAIL_CORPUS', ROOT / 'paper-trail-corpus')
 
 
 AGRICULTURE = 'lca-agriculture-horticulture'
+OFFICE = 'lca-office-admin-and-customer'
+ROMANS = ('i', 'ii', 'iii', 'iv', 'v', 'vi', 'vii', 'viii', 'ix', 'x', 'xi', 'xii')
 BOOKLETS = {
+    OFFICE: ('LB847CLP000EV.pdf', 8),
     AGRICULTURE: ('LB832CLP000EV.pdf', 7),
     'lca-hair-and-beauty': ('LB850CLP000EV.pdf', 8),
     'lca-childcare-community-care': ('LB846CLP000EV.pdf', 10),
@@ -61,6 +64,11 @@ def census_applied(subject):
             expected_marks[4] = [3, 6, 11, 10]
         if agriculture and marks != expected_marks:
             raise ValueError(f"{review['year']} unexpected Agriculture / Horticulture tariffs")
+        # Office papers price the Roman parts separately. Some tasks, such
+        # as the cash book, have only a letter and carry one whole tariff.
+        roman_rows = review.get('marksByRoman')
+        if subject == OFFICE and (not roman_rows or len(roman_rows) != n):
+            raise ValueError(f"{review['year']} missing Office subparts")
         leaves = []
         for q, (page_row, mark_row) in enumerate(zip(pages, marks), 1):
             expected = (180 if q == 1 else 30) if agriculture else 60
@@ -68,8 +76,21 @@ def census_applied(subject):
                     or any(type(m) is not int or m <= 0 for m in mark_row) or sum(mark_row) != expected
                     or any(type(page) is not int or page < 1 for page in page_row)):
                 raise ValueError(f"{review['year']} Q{q} needs a page and tariff per part, totalling {expected} marks")
+            if roman_rows and len(roman_rows[q - 1]) != len(mark_row):
+                raise ValueError(f"{review['year']} Q{q} mismatch in printed parts")
             for index, (page, tariff) in enumerate(zip(page_row, mark_row)):
-                leaves.append({'key': [q, chr(97 + index), None], 'page': page, 'marks': tariff})
+                letter = chr(97 + index)
+                subparts = roman_rows[q - 1][index] if roman_rows else None
+                if subparts is None:
+                    leaves.append({'key': [q, letter, None], 'page': page, 'marks': tariff})
+                    continue
+                if (not 1 <= len(subparts) <= len(ROMANS) or any(type(m) is not int or m <= 0 for m in subparts)
+                        or sum(subparts) != tariff):
+                    raise ValueError(f"{review['year']} Q{q}({letter}) invalid subpart tariffs")
+                for roman, value in zip(ROMANS, subparts):
+                    ref = f'{q}({letter})({roman})'
+                    start = review.get('continuations', {}).get(ref, page)
+                    leaves.append({'key': [q, letter, roman], 'page': start, 'marks': value})
         papers.append({'year': review['year'], 'level': 'cl', 'paper': None,
                        'fileid': review['fileid'], 'leaves': leaves, 'leafCount': len(leaves),
                        'marksSum': 240, 'marksQuestions': 5 if agriculture else 4,
