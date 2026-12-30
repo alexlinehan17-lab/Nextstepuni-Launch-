@@ -22,7 +22,7 @@ import { isWrittenPracticeCard } from '../types/markBank';
 import { sources } from '../scripts/atlas-model/studyTopics';
 import { levelsFor, loadAuthoredCards, markBankSubjectsForCycle, type MarkBankCycle } from '../components/MarkBank/deck';
 import { markBankCurriculumMenu, menuTopicIds } from '../components/MarkBank/curriculumMenu';
-import { atlasOnlyQuestion, askRecord, asksForQuestion, isPageCounter, isListeningHeading, hasFormerParts, hasPreviousTopic, isCurrentCard, isFormerTopic, loadAtlasModel, previousTopicParts } from '../components/PaperTrail/atlasModel';
+import { atlasOnlyQuestion, askRecord, asksForQuestion, currentTopicIds, isPageCounter, isListeningHeading, hasFormerParts, hasPreviousTopic, isCurrentCard, isFormerTopic, loadAtlasModel, previousTopicParts } from '../components/PaperTrail/atlasModel';
 import { subjectAtlasStats, topicsForSubject, questionsForTopics, taggedEditions, taggedSubjects, browseTopicIdsForQuestion } from '../components/PaperTrail/topics';
 import { defaultOrder, topicMap } from '../components/PaperTrail/topicMap';
 import { runAtlasModelChecks, type CheckResult } from '../scripts/atlas-model/checks';
@@ -249,6 +249,18 @@ describe('course headings and part assignments', () => {
       expect(original.length).toBeGreaterThan(0);
       expect(parts('JC013CLP000EIV.pdf')).toEqual(original);
     }
+  });
+
+  it('keeps the six saved Agriculture Q1 links when printed questions become practice cards', async () => {
+    const id = 'lca-agriculture-horticulture';
+    const old = id + '-0-0';
+    const years = [2015, 2021, 2022, 2023, 2024, 2025];
+    expect(currentTopicIds(id, old)).toEqual(Array.from({ length: 6 }, (_, index) => id + '-1-' + index));
+    await loadAtlasModel(id);
+    const parts = years.flatMap(year => asksForQuestion(id, year, 'common', 'LB832CLP000EV.pdf', '1'));
+    expect(new Set(parts.map(part => part.year))).toEqual(new Set(years));
+    expect(previousTopicParts(id, old)).toEqual(new Set(parts.map(part => part.cardId)));
+    expect(questionsForTopics(id, [old]).map(q => [q.year, q.n]).sort()).toEqual(years.map(year => [year, '1']));
   });
 
   it('keeps the exact former selection behind a saved link and separates archived work from review', async () => {

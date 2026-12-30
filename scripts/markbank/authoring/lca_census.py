@@ -49,6 +49,13 @@ def census_applied(subject):
             raise ValueError(f"{review['year']} expected Q1-Q{n}")
         agriculture = subject == AGRICULTURE
         expected_marks = [[10] * 18] + [[3, 6, 9, 12]] * 6
+        if agriculture and review['year'] == 2014:
+            # The 2014 marking scheme weights Q2–4 and Q7 differently.
+            expected_marks[1:4] = [[1, 6, 11, 12]] * 3
+            expected_marks[6] = [1, 6, 9, 14]
+        if agriculture and review['year'] == 2015:
+            # Scheme pp. 13–14. Q5(c) gives 9 marks for instruments and 4 for climate.
+            expected_marks[4] = [4, 9, 13, 4]
         if agriculture and review['year'] == 2021:
             # Scheme pp. 13–14 give Q5(c) 3 + 6 + 2 and Q5(d) 4 + 4 + 2.
             expected_marks[4] = [3, 6, 11, 10]
