@@ -1,0 +1,139 @@
+{
+  "year": 2018,
+  "fileid": "LB832CLP000EV.pdf",
+  "paperSha256": "4ef90c9e4dcc860c98b3f7dd57ccbe389fa7e3224336e593d8c472bdea91a392",
+  "schemeSha256": "661f7c34cea34bc44d9f4ba13dd020057425b899b561c5ebeb55fd9d6b09a02f",
+  "directionsPage": 1,
+  "attempt": "Answer twelve parts of Question 1 at 10 marks each. Answer four of Questions 2 to 7, based on the modules studied, at 30 marks each. The paper carries 240 marks.",
+  "choiceReview": {
+    "1d": "Give two features of formal gardens. No second design is required.",
+    "1e": "Identify the shrub and give a reason for choosing it.",
+    "1g": "Use two criteria for produce quality. The crop types are examples.",
+    "1i": "Give two difficulties of increasing the scale of production for a single crop.",
+    "1q": "A milk or meat animal is acceptable for the disease example. The definition is also required.",
+    "2c": "Give an advantage and a disadvantage for each of three media.",
+    "4b": "Use the six-word list to complete the three sentences.",
+    "6a": "Spike and spikelet are two terms in a single prompt. Give one plant part.",
+    "6c": "Choose one conservation method and give two advantages of it. Keep the two reasons for change separate.",
+    "6d": "The parenthesis explains forbs. The four questions refer to the same advertisement.",
+    "7d": "The extra cause must differ from the four on the poster. Give two precautions for each of the four printed causes.",
+    "3b": "For each of three statements select true or false. Each statement is marked separately.",
+    "6b": "For each of three statements select true or false. Each statement is marked separately."
+  },
+  "pagesByQuestion": [
+    [
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      5,
+      5,
+      5
+    ],
+    [
+      6,
+      6,
+      6,
+      7
+    ],
+    [
+      8,
+      8,
+      8,
+      9
+    ],
+    [
+      10,
+      10,
+      10,
+      11
+    ],
+    [
+      12,
+      12,
+      12,
+      13
+    ],
+    [
+      14,
+      14,
+      14,
+      15
+    ],
+    [
+      16,
+      16,
+      16,
+      17
+    ]
+  ],
+  "marksByQuestion": [
+    [
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ]
+  ]
+}
