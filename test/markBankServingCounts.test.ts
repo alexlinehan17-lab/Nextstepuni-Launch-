@@ -33,6 +33,7 @@ describe('Mark Bank advertised card totals', () => {
   });
 
   it.each([
+    { ref: '2014 CL Q1(e)', key: '2014-cl-q1-e-p2' },
     { ref: '2021 CL Q1(l)', key: '2021-cl-q1-l-p4' },
     { ref: '2026 CL Q1(h)', key: '2026-cl-q1-h-p3' },
   ])('shows the labelled photo on both Agriculture prompts for $ref before marking', async ({ ref, key }) => {
@@ -60,7 +61,7 @@ describe('Mark Bank advertised card totals', () => {
   it.each([
     { id: 'lca-hair-and-beauty', questions: 8, years: [2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026] },
     { id: 'lca-childcare-community-care', questions: 10, years: [2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026] },
-    { id: 'lca-agriculture-horticulture', questions: 7, years: [2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026] },
+    { id: 'lca-agriculture-horticulture', questions: 7, years: [2014, 2015, 2016, 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026] },
   ])('covers every choice on each $id paper with the printed part totals', async ({ id, questions, years }) => {
     const agriculture = id === 'lca-agriculture-horticulture';
     expect(isShownDeck(id)).toBe(true);
@@ -68,6 +69,10 @@ describe('Mark Bank advertised card totals', () => {
     expect([...new Set(cards.map(card => card.year))].sort()).toEqual(years);
     // Q1 mixes modules. Check the content exceptions independently of the three-per-module pattern.
     const shortModules: Record<number, Record<number, number>> = {
+      2014: { 4: 0, 5: 3, 6: 5, 7: 4, 8: 5, 9: 1, 10: 0, 11: 4, 12: 2, 13: 5, 14: 5, 15: 3, 16: 2, 17: 0 }, // Mixed short questions, including propagation, farm safety, trees, grassland and display.
+      2015: { 9: 0, 14: 5 }, // Course investigation and animal disease.
+      2016: { 2: 5, 3: 0, 8: 4, 14: 1, 17: 4 }, // Housing, plant structure, grain, lawns and slurry.
+      2017: { 0: 1, 3: 2, 4: 0, 6: 0, 8: 0 }, // Garden trees, shelf life, bulbs, soil and investigation methods.
       2018: { 15: 4 }, // Slurry spreading and the closed period.
       2021: { 3: 0, 5: 3, 6: 3, 7: 3, 8: 1, 9: 2, 10: 2, 11: 2 }, // Seeds, forestry, shrubs and crops.
       2023: { 3: 0 }, // Growing medium.
@@ -80,6 +85,11 @@ describe('Mark Bank advertised card totals', () => {
       const marks = id === 'lca-hair-and-beauty' && year >= 2023
         ? Array.from({ length: questions }, () => [12, 12, 12, 12, 12]) : review.marksByQuestion!;
       expect(marks).toHaveLength(questions);
+      if (agriculture && year === 2014) {
+        expect(marks.slice(1, 4)).toEqual(Array.from({ length: 3 }, () => [1, 6, 11, 12]));
+        expect(marks[6]).toEqual([1, 6, 9, 14]);
+      }
+      if (agriculture && year === 2015) expect(marks[4]).toEqual([4, 9, 13, 4]);
       if (agriculture && year === 2021) expect(marks[4]).toEqual([3, 6, 11, 10]);
       expect(review.pagesByQuestion).toHaveLength(questions);
       const sitting = cards.filter(card => card.year === year);

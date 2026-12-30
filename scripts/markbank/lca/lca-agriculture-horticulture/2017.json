@@ -1,0 +1,140 @@
+{
+  "year": 2017,
+  "fileid": "LB832CLP000EV.pdf",
+  "paperSha256": "8d2479afe718bb287486ef0ac1df749d6010a659f41e36fb727b23e92882777a",
+  "schemeSha256": "1e9b6b973d7707a94a38006eff494565769b70c606ab1f5e7fae2885a532a2f5",
+  "directionsPage": 1,
+  "attempt": "Answer twelve parts of Question 1 at 10 marks each. Answer four of Questions 2 to 7, based on the modules studied, at 30 marks each. The paper carries 240 marks.",
+  "choiceReview": {
+    "1d": "Choose one crop and give one way of extending its shelf life.",
+    "1h": "One disease and the control method for that same disease share the allowance.",
+    "1k": "Both tree terms require definitions.",
+    "1n": "Supply a second poisonous plant besides the one shown.",
+    "1q": "Oestrus and heat refer to the same event. Explain the term and give one symptom.",
+    "2c": "Give the contribution of each of the three named factors.",
+    "2d": "Keep all four steps together. The first two correct steps earn two marks each and the next two earn one each.",
+    "3c": "Suggest a different feature for each location and pair it with the improvement.",
+    "4b": "One term from the list for each sentence.",
+    "4c": "Select one flower, fruit or vegetable. The choice carries no marks. Conditions and care refer to that crop.",
+    "5c": "Give one other germination factor besides water.",
+    "7d": "Milk or meat describes a single animal choice. Give two methods and their advantages. The final factors exclude selective breeding.",
+    "3b": "For each of three statements select true or false. Each statement is marked separately.",
+    "6b": "For each of three statements select true or false. Each statement is marked separately."
+  },
+  "pagesByQuestion": [
+    [
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      5,
+      5,
+      5
+    ],
+    [
+      6,
+      6,
+      6,
+      7
+    ],
+    [
+      8,
+      8,
+      8,
+      9
+    ],
+    [
+      10,
+      10,
+      10,
+      11
+    ],
+    [
+      12,
+      12,
+      12,
+      13
+    ],
+    [
+      14,
+      14,
+      14,
+      15
+    ],
+    [
+      16,
+      16,
+      16,
+      17
+    ]
+  ],
+  "marksByQuestion": [
+    [
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ]
+  ]
+}
