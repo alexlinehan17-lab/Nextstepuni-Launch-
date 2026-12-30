@@ -1,0 +1,137 @@
+{
+  "year": 2014,
+  "fileid": "LB832CLP000EV.pdf",
+  "paperSha256": "6be239ec66f2fe0707c5b0154eb094f8834978d95b81c06eaea4f9622c446ec8",
+  "schemeSha256": "d51101a60dee5ca91cc5c04623f51c9f81d9104ad21bc2451b44703cca27d46a",
+  "directionsPage": 1,
+  "attempt": "Answer twelve parts of Question 1 at 10 marks each. Answer four of Questions 2 to 7, based on the modules studied, at 30 marks each. The paper carries 240 marks.",
+  "choiceReview": {
+    "1f": "One classification and one tree name.",
+    "1l": "One weed and one control method other than weed killer.",
+    "1r": "Define both terms. Vegetative reproduction is alternative wording for asexual reproduction.",
+    "2c": "Any three factors, in addition to the two pairs of missing terms.",
+    "2d": "Four items of equipment or material, four labels and four steps.",
+    "3d": "Glass or plastic describes one cover. The last two prompts share three marks.",
+    "4b": "One term per gap.",
+    "4c": "Three methods, one each for weeds, insects and diseases.",
+    "6d": "Give two additives, then describe one experiment with equipment and stages.",
+    "3b": "For each of three statements select true or false. Each statement is marked separately.",
+    "6b": "For each of three statements select true or false. Each statement is marked separately."
+  },
+  "pagesByQuestion": [
+    [
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      5,
+      5,
+      5
+    ],
+    [
+      6,
+      6,
+      6,
+      7
+    ],
+    [
+      8,
+      8,
+      8,
+      9
+    ],
+    [
+      10,
+      10,
+      10,
+      11
+    ],
+    [
+      12,
+      12,
+      12,
+      13
+    ],
+    [
+      14,
+      14,
+      14,
+      15
+    ],
+    [
+      16,
+      16,
+      16,
+      17
+    ]
+  ],
+  "marksByQuestion": [
+    [
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10
+    ],
+    [
+      1,
+      6,
+      11,
+      12
+    ],
+    [
+      1,
+      6,
+      11,
+      12
+    ],
+    [
+      1,
+      6,
+      11,
+      12
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ],
+    [
+      1,
+      6,
+      9,
+      14
+    ]
+  ]
+}
