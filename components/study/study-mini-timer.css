@@ -1,55 +1,57 @@
-/* Minimised study timer: the ink study room in miniature (2026-10-14). */
+/* The frame provides the safe travel area, including clearance for the tab bar. */
 .study-mini {
-  --mini-paper: var(--surface-canvas); --mini-ink: var(--ink-primary); --mini-muted: var(--ink-secondary); --mini-rule: var(--hairline); --mini-orange: var(--nsu-orange);
-  /* frame-float (components/ui/frame.css): placed from the derived bottom edge, which clears the tab bar. */
-  right: 16px; bottom: calc(16px + var(--edge-bottom)); z-index: var(--z-float);
-  display: flex; align-items: stretch; gap: 6px;
-  max-width: calc(100vw - 32px); padding: 6px; overflow: hidden;
-  border: 1px solid var(--mini-rule); border-radius: var(--r-box);
+  --mini-paper: var(--surface-canvas); --mini-ink: var(--ink-primary); --mini-muted: var(--ink-secondary);
+  left: 100%; top: 100%; transform: translate(-100%, -100%);
+  display: flex; align-items: stretch; gap: var(--space-2);
+  padding: 6px; overflow: hidden;
+  border: 1px solid var(--hairline); border-radius: var(--r-box);
   background: var(--mini-paper); color: var(--mini-ink);
   box-shadow: var(--float);
   font-family: var(--font-ui);
-  animation: study-mini-in .22s ease-out;
+  animation: study-mini-in var(--t-ui) var(--ease-out);
 }
-.study-mini button { cursor: pointer; font: inherit; color: inherit; }
-.study-mini button:focus-visible { outline: 2px solid var(--mini-ink); outline-offset: 2px; }
-.study-mini-open {
-  display: flex; align-items: center; gap: 10px; min-width: 0; min-height: 44px;
-  padding: 4px 10px 4px 8px; border: 0; border-radius: 6px; background: transparent; text-align: left;
+/* Until the student moves it, keep the timer above the island's dock and zoom controls. */
+.study-mini[data-view='my-journey'] { top: min(116px, 100% - 60px); transform: translateX(-100%); }
+.study-mini button { touch-action: none; }
+.study-mini[data-moving] button { transform: none; transition: none; }
+.study-mini button:focus-visible { outline: 2px solid var(--mini-ink); outline-offset: -2px; }
+.study-mini .study-mini-toggle:focus-visible, .study-mini .study-mini-log:focus-visible { outline-color: var(--mini-paper); }
+.study-mini .study-mini-open, .study-mini .study-mini-dock {
+  display: flex; align-items: center; gap: var(--space-2); width: auto; min-width: 0; min-height: var(--frame-hit);
+  padding: var(--space-1) var(--space-2); border: 0; border-radius: var(--r-sm); background: transparent; box-shadow: none;
+  font: inherit; color: inherit;
 }
-.study-mini-open:hover { background: var(--hover-tint); }
-.study-mini-dot { flex: none; width: 8px; height: 8px; border-radius: 50%; background: var(--mini-orange); }
-.study-mini[data-state='paused'] .study-mini-dot { background: var(--mini-muted); }
+.study-mini .study-mini-dock { justify-content: center; min-width: var(--frame-hit); }
+.study-mini .study-mini-open:active, .study-mini .study-mini-dock:active { background-color: var(--hover-tint); }
+@media (hover: hover) and (pointer: fine) {
+  .study-mini .study-mini-open { cursor: grab; }
+  .study-mini .study-mini-open:hover, .study-mini .study-mini-dock:hover { background-color: var(--hover-tint); }
+  .study-mini[data-moving] button { cursor: grabbing; }
+}
 .study-mini-label { display: flex; flex-direction: column; min-width: 0; line-height: 1.2; }
-.study-mini-label strong { overflow: hidden; max-width: 150px; font-size: 15px; font-weight: 400; line-height: 19px; letter-spacing: -.01em; white-space: nowrap; text-overflow: ellipsis; }
+.study-mini-label strong, .study-mini-label small { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.study-mini-label strong { max-width: 150px; font-size: 15px; font-weight: 400; line-height: 19px; letter-spacing: -.01em; }
 .study-mini-label small { color: var(--mini-muted); font-size: 13px; line-height: 16px; }
-.study-mini[data-state='done'] .study-mini-label small { color: var(--mini-orange); }
-/* its figures are the room's (t-clock, index.css) */
-.study-mini-digits { margin-left: 6px; }
+.study-mini[data-state='done'] .study-mini-label small { color: var(--mini-ink); }
+.study-mini-digits { flex: none; white-space: nowrap; }
 .study-mini[data-state='paused'] .study-mini-digits { color: var(--mini-muted); }
-.study-mini-expand { flex: none; margin-left: 2px; color: var(--mini-muted); }
-.study-mini-toggle {
-  flex: none; display: grid; place-items: center; width: 44px; min-height: 44px;
-  border: 0; border-radius: var(--r-sm); background: var(--mini-ink); color: var(--mini-paper) !important;
-}
-.study-mini-action {
-  flex: none; min-height: 44px; padding: 0 14px; border: 1px solid var(--mini-ink); border-radius: var(--r-sm);
-  background: transparent; font-size: 15px !important; font-weight: 400 !important; font-variant-numeric: tabular-nums;
-}
-.study-mini-log { border-color: var(--mini-ink); background: var(--mini-ink); color: var(--mini-paper) !important; }
-.study-mini-progress { position: absolute; left: 0; bottom: 0; height: 2px; background: var(--mini-muted); opacity: .7; transition: width 1s linear; }
-@keyframes study-mini-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+.study-mini .study-mini-toggle { border-radius: var(--r-sm); background: var(--action); color: var(--action-ink); }
+.study-mini .study-mini-toggle:active { background: var(--action-press); }
+.study-mini .study-mini-action { flex: none; padding-inline: var(--space-3); border-radius: var(--r-sm); font-variant-numeric: tabular-nums; }
+.study-mini-progress { position: absolute; left: 0; bottom: 0; height: 2px; background: var(--mini-muted); opacity: .7; transition: width 1s linear; pointer-events: none; }
+[data-dock] > .study-mini { padding: 0; }
+[data-dock] .study-mini-dock { gap: var(--space-1); padding-inline: var(--space-3); }
+[data-dock] .study-mini-digits { font-size: 1em; }
+[data-dock='left'] .study-mini-dock { flex-direction: row-reverse; }
+[data-dock='left'] > .study-mini:not([data-moving]) { border-top-left-radius: 0; border-bottom-left-radius: 0; }
+[data-dock='right'] > .study-mini:not([data-moving]) { border-top-right-radius: 0; border-bottom-right-radius: 0; }
+@keyframes study-mini-in { from { opacity: 0; } }
 @media (prefers-reduced-motion: reduce) { .study-mini { animation: none; } .study-mini-progress { transition: none; } }
-/* Phones: above the bottom tab bar. */
 @media (max-width: 767px) {
-  .study-mini { right: 12px; bottom: calc(12px + var(--edge-bottom)); max-width: calc(100vw - 24px); }
-  /* The island's dock and zoom controls hold the bottom: dock at the top of the map instead,
-     under the island's own bar and its "Your year" card. */
-  .study-mini[data-view='my-journey'] { top: calc(130px + var(--edge-top)); bottom: auto; }
+  .study-mini[data-view='my-journey'] { top: min(118px, 100% - 60px); }
   .study-mini-label strong { max-width: 110px; }
 }
-/* The island keeps its zoom controls bottom-right and its tools bottom-centre:
-   dock at the top of the map instead, clear of Build mode's Done button. */
-@media (min-width: 768px) {
-  .study-mini[data-view='my-journey'] { top: 132px; bottom: auto; }
+@media (max-width: 359px) {
+  .study-mini[data-state='done'] { gap: var(--space-1); }
+  .study-mini .study-mini-action { padding-inline: var(--space-2); }
 }

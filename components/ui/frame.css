@@ -217,6 +217,18 @@
 .frame-float-left { left: calc(var(--frame-float-gap, 16px) + var(--safe-left)); }
 .frame-float-right { right: calc(var(--frame-float-gap, 16px) + var(--safe-right)); }
 
+/* A movable float travels inside these edges. Only the control takes touches,
+   so everything behind the rest of the frame still scrolls and responds. */
+.frame-float-area { z-index: var(--z-float); pointer-events: none; transition-property: none; }
+.frame-float-area[data-dock] { left: var(--safe-left); right: var(--safe-right); }
+.frame-float-area > * {
+  position: absolute; width: max-content; max-width: 100%; pointer-events: auto; transition-property: none;
+  touch-action: none; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none;
+}
+@media (max-width: 767px) {
+  .frame-float-area { --frame-float-gap: var(--space-3); }
+}
+
 /* ── 7. Touch targets in bars and dialog headers ────────────────────────── */
 
 /* At least 44 x 44 to the finger without changing what is drawn: an invisible
