@@ -1,0 +1,136 @@
+{
+  "year": 2021,
+  "fileid": "LB832CLP000EV.pdf",
+  "paperSha256": "df0dd82ff8d7bcab58cdc05b4ff64493a09e7d1b2d5065ca22bafe0341bbe5d8",
+  "schemeSha256": "bf133bcb35dccfd35e0b6448c0435ad6fa4ed6f6042a604862e22aa085207555",
+  "directionsPage": 1,
+  "attempt": "Answer twelve parts of Question 1 at 10 marks each. Answer four of Questions 2 to 7, based on the modules studied, at 30 marks each. The paper carries 240 marks.",
+  "choiceReview": {
+    "1a": "Give a second growing medium different from the one pictured.",
+    "1h": "After identifying the leaf choose one tree type.",
+    "1k": "Choose a single crop for context. Only the two care steps carry marks.",
+    "4b": "Use one word per sentence. The three types of produce form a single sentence on organic production.",
+    "4c": "Name and explain the practice for each of the three symbols.",
+    "4d": "The chosen flower, fruit or vegetable is common to all four prompts.",
+    "5d": "Name four instruments and match each to a measurement. Choose one quantity for the unit. Rewriting the quantity earns no marks.",
+    "7d": "Choose one disease or parasite and keep it for the subsequent prompts.",
+    "3b": "For each of three statements select true or false. Each statement is marked separately.",
+    "6b": "For each of three statements select true or false. Each statement is marked separately."
+  },
+  "pagesByQuestion": [
+    [
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      5,
+      5,
+      5
+    ],
+    [
+      6,
+      6,
+      6,
+      7
+    ],
+    [
+      8,
+      8,
+      8,
+      9
+    ],
+    [
+      10,
+      10,
+      10,
+      11
+    ],
+    [
+      12,
+      12,
+      12,
+      13
+    ],
+    [
+      14,
+      14,
+      14,
+      15
+    ],
+    [
+      16,
+      16,
+      16,
+      17
+    ]
+  ],
+  "marksByQuestion": [
+    [
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ],
+    [
+      3,
+      6,
+      11,
+      10
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ]
+  ]
+}

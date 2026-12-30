@@ -1,0 +1,138 @@
+{
+  "year": 2022,
+  "fileid": "LB832CLP000EV.pdf",
+  "paperSha256": "f90c3e1382872539178e79af8f555da68af5bf45ecda1e1eb2f97ea3f5339688",
+  "schemeSha256": "25404474d5f542f96efd56e6dd9ffab9351a1cb7380df1636406fa03b2261843",
+  "directionsPage": 1,
+  "attempt": "Answer twelve parts of Question 1 at 10 marks each. Answer four of Questions 2 to 7, based on the modules studied, at 30 marks each. The paper carries 240 marks.",
+  "choiceReview": {
+    "1g": "Choose a suitable planting season for the produce. The food-making process is a separate prompt.",
+    "1i": "The produce types give the context for promotion and traceability. Answer both questions.",
+    "1l": "Identify the pictured tree and choose one of the two leaf habits.",
+    "1p": "Identify the breed, then choose its main use from milk or meat.",
+    "2d": "Enter open or modular under each of the two trays. Both pictures and their labels are shown. The bag and glass are alternatives in the final prompt.",
+    "3c": "Give three steps for planting one shrub, either in the ground or in a planter.",
+    "4b": "Select one word per sentence from the six printed choices.",
+    "4c": "Choose one crop as context. Use the same crop and pest in the dependent answers.",
+    "4d": "Give two exotic fruits from the graph. The crop types in the separate imports prompt are alternatives.",
+    "5c": "Identify all three photographed conifers and list two uses for their timber. The question about leaf loss has a separate allowance.",
+    "3b": "For each of three statements select true or false. Each statement is marked separately.",
+    "6b": "For each of three statements select true or false. Each statement is marked separately."
+  },
+  "pagesByQuestion": [
+    [
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      5,
+      5,
+      5,
+      5
+    ],
+    [
+      6,
+      6,
+      6,
+      7
+    ],
+    [
+      8,
+      8,
+      8,
+      9
+    ],
+    [
+      10,
+      10,
+      10,
+      11
+    ],
+    [
+      12,
+      12,
+      12,
+      13
+    ],
+    [
+      14,
+      14,
+      14,
+      15
+    ],
+    [
+      16,
+      16,
+      16,
+      17
+    ]
+  ],
+  "marksByQuestion": [
+    [
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ]
+  ]
+}

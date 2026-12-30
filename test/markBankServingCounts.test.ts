@@ -32,13 +32,16 @@ describe('Mark Bank advertised card totals', () => {
     expect(eye?.figure).toMatchObject({ solution: true, candId: `${id}-2010-cl-q6-b-s13` });
   });
 
-  it('shows the printed X on both Agriculture prompts before marking', async () => {
+  it.each([
+    { ref: '2021 CL Q1(l)', key: '2021-cl-q1-l-p4' },
+    { ref: '2026 CL Q1(h)', key: '2026-cl-q1-h-p3' },
+  ])('shows the labelled photo on both Agriculture prompts for $ref before marking', async ({ ref, key }) => {
     const id = 'lca-agriculture-horticulture';
     const cards = await loadCards(id, 'common');
-    const parts = cards.filter(card => card.questionRef.startsWith('2026 CL Q1(h)'));
+    const parts = cards.filter(card => card.questionRef.startsWith(ref));
     expect(parts).toHaveLength(2);
     for (const card of parts) {
-      expect('questionFigure' in card && card.questionFigure).toMatchObject({ candId: `${id}-2026-cl-q1-h-p3`, includesPrompt: false });
+      expect('questionFigure' in card && card.questionFigure).toMatchObject({ candId: `${id}-${key}`, includesPrompt: false });
       expect(card.figure).toBeUndefined();
     }
   });
@@ -57,12 +60,18 @@ describe('Mark Bank advertised card totals', () => {
   it.each([
     { id: 'lca-hair-and-beauty', questions: 8, years: [2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026] },
     { id: 'lca-childcare-community-care', questions: 10, years: [2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026] },
-    { id: 'lca-agriculture-horticulture', questions: 7, years: [2023, 2024, 2025, 2026] },
+    { id: 'lca-agriculture-horticulture', questions: 7, years: [2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026] },
   ])('covers every choice on each $id paper with the printed part totals', async ({ id, questions, years }) => {
     const agriculture = id === 'lca-agriculture-horticulture';
     expect(isShownDeck(id)).toBe(true);
     const cards = await loadCards(id, 'common');
     expect([...new Set(cards.map(card => card.year))].sort()).toEqual(years);
+    // Q1 mixes modules. Check the content exceptions independently of the three-per-module pattern.
+    const shortModules: Record<number, Record<number, number>> = {
+      2018: { 15: 4 }, // Slurry spreading and the closed period.
+      2021: { 3: 0, 5: 3, 6: 3, 7: 3, 8: 1, 9: 2, 10: 2, 11: 2 }, // Seeds, forestry, shrubs and crops.
+      2023: { 3: 0 }, // Growing medium.
+    };
     for (const year of years) {
       const review = JSON.parse(readFileSync(`scripts/markbank/lca/${id}/${year}.json`, 'utf8')) as {
         pagesByQuestion: number[][];
@@ -71,6 +80,7 @@ describe('Mark Bank advertised card totals', () => {
       const marks = id === 'lca-hair-and-beauty' && year >= 2023
         ? Array.from({ length: questions }, () => [12, 12, 12, 12, 12]) : review.marksByQuestion!;
       expect(marks).toHaveLength(questions);
+      if (agriculture && year === 2021) expect(marks[4]).toEqual([3, 6, 11, 10]);
       expect(review.pagesByQuestion).toHaveLength(questions);
       const sitting = cards.filter(card => card.year === year);
       expect(sitting.reduce((sum, card) => sum + card.totalMarks, 0)).toBe(agriculture ? 360 : questions * 60);
@@ -90,8 +100,7 @@ describe('Mark Bank advertised card totals', () => {
           const part = sitting.filter(card => card.questionRef.startsWith(ref));
           expect(part.length, ref).toBeGreaterThan(0);
           expect(part.reduce((sum, card) => sum + card.totalMarks, 0), ref).toBe(tariff);
-          // Q1 mixes six modules. The 2023 growing medium question at (d) is in Basic Horticulture.
-          const shortModule = year === 2023 && offset === 3 ? 0 : Math.floor(offset / 3);
+          const shortModule = shortModules[year]?.[offset] ?? Math.floor(offset / 3);
           const topic = agriculture
             ? `${id}-1-${index === 0 ? shortModule : index - 1}`
             : `${id}-${Math.floor(index / 2)}-0`;
