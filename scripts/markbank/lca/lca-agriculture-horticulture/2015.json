@@ -1,0 +1,140 @@
+{
+  "year": 2015,
+  "fileid": "LB832CLP000EV.pdf",
+  "paperSha256": "e82bcbef64d24429b5195de0df3c69afc600a7652ee7bbf905018cfdd37d51d6",
+  "schemeSha256": "9d1fe423cc47b00715957685c2b0da739b5c367f255245b2833101bdc26da1ff",
+  "directionsPage": 1,
+  "attempt": "Answer twelve parts of Question 1 at 10 marks each. Answer four of Questions 2 to 7, based on the modules studied, at 30 marks each. The paper carries 240 marks.",
+  "choiceReview": {
+    "1e": "Name the pictured tree and another winter plant.",
+    "1f": "Identify the lawn weed and name another.",
+    "1g": "One reason for mist and one for price.",
+    "1j": "One career or job and one matching skill.",
+    "1o": "One notifiable disease of milk or meat livestock then a symptom.",
+    "2c": "All three additives.",
+    "3c": "All three planting stages.",
+    "4b": "One term per gap.",
+    "4c": "Three contributions from flowers, fruit or vegetables.",
+    "6c": "All chart questions.",
+    "6d": "Identify the pictured machine, name two other machines with jobs and give precautions.",
+    "7d": "All four farm visit headings.",
+    "3b": "All three statements are required. The scheme credits either response to the last statement.",
+    "6b": "All three statements are required. The scheme credits either response to the middle statement."
+  },
+  "pagesByQuestion": [
+    [
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      5,
+      5,
+      5
+    ],
+    [
+      6,
+      6,
+      6,
+      7
+    ],
+    [
+      8,
+      8,
+      8,
+      9
+    ],
+    [
+      10,
+      10,
+      10,
+      11
+    ],
+    [
+      12,
+      12,
+      12,
+      13
+    ],
+    [
+      14,
+      14,
+      14,
+      15
+    ],
+    [
+      16,
+      16,
+      16,
+      17
+    ]
+  ],
+  "marksByQuestion": [
+    [
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ],
+    [
+      4,
+      9,
+      13,
+      4
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ]
+  ]
+}
