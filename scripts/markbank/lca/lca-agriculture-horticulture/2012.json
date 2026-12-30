@@ -1,0 +1,135 @@
+{
+  "year": 2012,
+  "fileid": "LB832CLP000EV.pdf",
+  "paperSha256": "9e2af33f01e7035ef03dfccd8a2762a959dea6679e2c97a3d99aa9ee91f19368",
+  "schemeSha256": "74f514a1b79a4ca4c95f53a5cf05697b18e586b77c04eaf4f4a95d5469d9fe53",
+  "directionsPage": 1,
+  "attempt": "Answer twelve parts of Question 1 at 10 marks each. Answer four of Questions 2 to 7, based on the modules studied, at 30 marks each. The paper carries 240 marks.",
+  "choiceReview": {
+    "1c": "The materials in each prompt are alternatives. Both prompts share the first and second correct answer scale.",
+    "1m": "Select one branch only. Supply two dietary reasons or two factors for the arrangement.",
+    "2c": "All three parts are required. The types of tool are alternatives within the prompt.",
+    "3c": "Explain all three terms.",
+    "3d": "Either accepted sequence earns two marks. One note per stage plus one additional preparation.",
+    "4b": "One term per sentence from the shared word list.",
+    "4d": "Give one named example for context and four separately marked comments.",
+    "3b": "For each of three statements select true or false. Each statement is marked separately.",
+    "6b": "For each of three statements select true or false. Each statement is marked separately."
+  },
+  "pagesByQuestion": [
+    [
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4,
+      4,
+      4,
+      4,
+      5,
+      5,
+      5,
+      5
+    ],
+    [
+      6,
+      6,
+      6,
+      7
+    ],
+    [
+      8,
+      8,
+      8,
+      9
+    ],
+    [
+      10,
+      10,
+      10,
+      11
+    ],
+    [
+      12,
+      12,
+      12,
+      13
+    ],
+    [
+      14,
+      14,
+      14,
+      15
+    ],
+    [
+      16,
+      16,
+      16,
+      17
+    ]
+  ],
+  "marksByQuestion": [
+    [
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10,
+      10
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ],
+    [
+      3,
+      6,
+      9,
+      12
+    ]
+  ]
+}
