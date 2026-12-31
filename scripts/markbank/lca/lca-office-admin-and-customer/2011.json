@@ -1,0 +1,152 @@
+{
+  "year": 2011,
+  "fileid": "LB847CLP000EV.pdf",
+  "paperSha256": "5612268b2e8d63c4b5477daeb6a86fa44680d28caafeb55488fa89a0b107a19b",
+  "schemeSha256": "28c51b7f113f11c220001d3de34d2b2b2d4426733f3f7ad4c6804dde202f11cf",
+  "directionsPage": 1,
+  "attempt": "Answer four questions, one from each of the four sections. Each question carries 60 marks. The paper carries 240 marks.",
+  "choiceReview": {
+    "3a0": "File all ten names in surname order, then by first name where needed.",
+    "7c0": "Answer every statement with one tick, true or false.",
+    "8a0": "Work out profit and the requested percentage for every row.",
+    "8b0": "Complete the amounts in every row of the VAT table.",
+    "5b0": "Include the transactions and totals specified. Other is a column in the account.",
+    "1b0": "One shoe is faulty. Explain the steps to handle the complaint.",
+    "3c0": "Both packages are required. Give two uses for each.",
+    "4b0": "Describe two tasks for each of the two departments.",
+    "4c0": "Give one appropriate filing method in each of the three situations.",
+    "7b0": "Give the decision and explanation for each of the three signs."
+  },
+  "pagesByQuestion": [
+    [
+      2,
+      3,
+      3
+    ],
+    [
+      4,
+      4,
+      4
+    ],
+    [
+      5,
+      5,
+      6
+    ],
+    [
+      7,
+      8,
+      8
+    ],
+    [
+      9,
+      9
+    ],
+    [
+      11,
+      12
+    ],
+    [
+      13,
+      13,
+      14
+    ],
+    [
+      15,
+      15,
+      15
+    ]
+  ],
+  "marksByQuestion": [
+    [
+      28,
+      24,
+      8
+    ],
+    [
+      8,
+      35,
+      17
+    ],
+    [
+      30,
+      10,
+      20
+    ],
+    [
+      24,
+      24,
+      12
+    ],
+    [
+      25,
+      35
+    ],
+    [
+      30,
+      30
+    ],
+    [
+      16,
+      24,
+      20
+    ],
+    [
+      24,
+      28,
+      8
+    ]
+  ],
+  "marksByRoman": [
+    [
+      [
+        16,
+        12
+      ],
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      [
+        9,
+        8
+      ]
+    ],
+    [
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      [
+        4,
+        4,
+        4
+      ]
+    ],
+    [
+      null,
+      null
+    ],
+    [
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      null,
+      null
+    ]
+  ],
+  "continuations": {},
+  "schemeFileid": "LB847CLP016EV.pdf"
+}
