@@ -23162,4 +23162,3032 @@ export const CARDS: SecCard[] = [
     { id: "answer", kind: "criterion", verbatim: "Functions of the National Consumer Agency (2 x 2) • To promote and protect the interests and welfare of consumers • To provide information and advice to consumers and businesses • To enforce consumer laws • To encourage retailers to comply with consumer laws • To publish a list of businesses breaching consumer laws • To advise the government on protecting the interests of consumers.", marks: 4, permittedMarks: [0,2,4], parts: [{"id":"part-1","verbatim":"Function 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Function 2","marks":2,"permittedMarks":[0,2]}] },
     ],
   } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2013, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2013 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2013-cl-q1-a", topicId: "lca-office-admin-and-customer-0-0", conceptId: "lca-office-admin-and-customer-chain-of-distribution",
+    section: "Q1", questionRef: "2013 CL Q1(a)",
+    questionText: "Fill in the three blank spaces in the following Chain of Distribution:",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Manufacturer, Wholesaler, Consumer (3 x 4) Note: Must be in correct order for full marks", marks: 12, permittedMarks: [0,4,8,12], parts: [{"id":"part-1","verbatim":"Step 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Step 2","marks":4,"permittedMarks":[0,4]},{"id":"part-3","verbatim":"Step 3","marks":4,"permittedMarks":[0,4]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Chain of distribution",
+          "pages": [
+                2
+          ],
+          "regions": [
+                {
+                      "p": 2,
+                      "r": [
+                            0.33937,
+                            0.19359,
+                            0.65354,
+                            0.49406
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2013 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2013, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2013 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2013-cl-q1-b-i", topicId: "lca-office-admin-and-customer-0-0", conceptId: "lca-office-admin-and-customer-loyalty-cards",
+    section: "Q1", questionRef: "2013 CL Q1(b)(i)",
+    questionText: "Column 1 shows a list of large grocery retailers in Ireland. Column 2 is a list of possible loyalty cards for these retailers. Match the two lists by placing the letter of the appropriate loyalty card under the relevant number below:",
+    tariffModel: {"kind":"fixed"}, totalMarks: 20,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "B, C, D, A (4 x 5)", marks: 20, permittedMarks: [0,5,10,15,20], parts: [{"id":"part-1","verbatim":"Match 1","marks":5,"permittedMarks":[0,5]},{"id":"part-2","verbatim":"Match 2","marks":5,"permittedMarks":[0,5]},{"id":"part-3","verbatim":"Match 3","marks":5,"permittedMarks":[0,5]},{"id":"part-4","verbatim":"Match 4","marks":5,"permittedMarks":[0,5]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Retailers and loyalty cards",
+          "pages": [
+                2
+          ],
+          "regions": [
+                {
+                      "p": 2,
+                      "r": [
+                            0.14784,
+                            0.59145,
+                            0.79298,
+                            0.73872
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2013 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2013, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2013 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2013-cl-q1-b-ii", topicId: "lca-office-admin-and-customer-0-0", conceptId: "lca-office-admin-and-customer-loyalty-cards",
+    section: "Q1", questionRef: "2013 CL Q1(b)(ii)",
+    stem: "Tuesday, 11 June 2013",
+    questionText: "Miss Ciara Leonard of 27 Corrib View, Clifden, Co. Galway has decided to register as a member of the Centra loyalty card scheme. Ciara, who was born on 20 February 1989, would prefer to be contacted by email (cleonardshopping@gmail.com) rather than by telephone (085- 1200919). Her Fob Number is 2847326. Using today’s date, complete the blank REGISTRATION FORM for Ciara:",
+    tariffModel: {"kind":"fixed"}, totalMarks: 13,
+    rows: [
+    { id: "customer", kind: "criterion", verbatim: "Registration Form · (13)\nHeading · Detail · Marks\nTitle · Miss · ½ mark\nGender · Female · ½ mark\nFirst Name · Ciara · 1 mark\nSurname · Leonard · 1 mark", marks: 3, permittedMarks: [0,0.5,1,1.5,2,2.5,3] },
+    { id: "address", kind: "criterion", verbatim: "Address · 27 Corrib View · Clifden · 1½ marks · ½ mark\nCounty · Galway · ½ mark\nDate of Birth · 20/02/89 · ½ mark", marks: 3, permittedMarks: [0,0.5,1,1.5,2,2.5,3] },
+    { id: "contact", kind: "criterion", verbatim: "Email Address · cleonardshopping@gmail.com · 1½ marks\nMobile · 085-1200919 · 1½ marks", marks: 3, permittedMarks: [0,0.5,1,1.5,2,2.5,3] },
+    { id: "approval", kind: "criterion", verbatim: "Contact Preference · Email: Y (Tick) · ½ mark\nFob No: · 2847326 · ½ mark\nTerms and conditions · Tick · ½ mark\nSignature · Ciara Leonard · 2 marks\nDate · 11 June 2013 · ½ mark", marks: 4, permittedMarks: [0,0.5,1,1.5,2,2.5,3,3.5,4] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Loyalty card registration form",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.08736,
+                            0.16865,
+                            0.96267,
+                            0.49406
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2013 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2013, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2013 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2013-cl-q1-c-i", topicId: "lca-office-admin-and-customer-0-0", conceptId: "lca-office-admin-and-customer-mail-order",
+    section: "Q1", questionRef: "2013 CL Q1(c)(i) — Explanation",
+    questionText: "Explain the term ‘mail order’. Give one example of a well-known ‘mail order’ retailer.",
+    practiceFocus: "Explanation",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Mail order Non-shop form of retailing – goods sold through a brochure/catalogue and delivered through the postal system to the customer’s address.", marks: 4, permittedMarks: [0,4] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2013, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2013 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2013-cl-q1-c-i-2", topicId: "lca-office-admin-and-customer-0-0", conceptId: "lca-office-admin-and-customer-mail-order",
+    section: "Q1", questionRef: "2013 CL Q1(c)(i) — Example",
+    questionText: "Explain the term ‘mail order’. Give one example of a well-known ‘mail order’ retailer.",
+    practiceFocus: "Example",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Example: Littlewoods, Freemans (4 + 2)", marks: 2, permittedMarks: [0,2] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2013, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2013 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2013-cl-q1-c-ii", topicId: "lca-office-admin-and-customer-0-0", conceptId: "lca-office-admin-and-customer-salesperson",
+    section: "Q1", questionRef: "2013 CL Q1(c)(ii)",
+    questionText: "Explain three functions of a salesperson.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Functions of a salesperson To sell goods/services for a business. To inform customers about goods/services, prices, delivery charges, etc. To know about goods/services (e.g. features and functions). To offer a helpful and professional service to customers. To collect money on behalf of a business. To deal with complaints about goods/services. (3 x 3)", marks: 9, permittedMarks: [0,3,6,9], parts: [{"id":"part-1","verbatim":"Function 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Function 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Function 3","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2013, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2013 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2013-cl-q2-a", topicId: "lca-office-admin-and-customer-0-0", conceptId: "lca-office-admin-and-customer-greeting-customers",
+    section: "Q2", questionRef: "2013 CL Q2(a)",
+    questionText: "Give two reasons why a salesperson should always greet a customer in an appropriate manner.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Greeting a customer in an appropriate manner To create a good impression of the business for the customer To make the customer feel welcome and at ease on the premises To encourage the customer to buy from the business. (2 x 4)", marks: 8, permittedMarks: [0,4,8], parts: [{"id":"part-1","verbatim":"Reason 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Reason 2","marks":4,"permittedMarks":[0,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2013, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2013 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2013-cl-q2-b-i", topicId: "lca-office-admin-and-customer-0-0", conceptId: "lca-office-admin-and-customer-customer-care",
+    section: "Q2", questionRef: "2013 CL Q2(b)(i)",
+    stem: "You work as a manager in a restaurant. Outline how you would deal with each of the following situations:",
+    questionText: "A couple wishes to pay for their meal with a debit card. When processing the card, you discover that the expiry date on the card is 31 May 2013.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Debit card situation Explain politely that the card cannot be accepted, as it is out of date. (2 + 3) Explain the card cannot be processed by the point of sale terminal due to the expiry date. Offer to accept an alternative form of payment, e.g. cash, cheque and credit/charge card.", marks: 9, permittedMarks: [0,3,6,9], parts: [{"id":"part-1","verbatim":"Step 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Step 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Step 3","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2013, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2013 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2013-cl-q2-b-ii", topicId: "lca-office-admin-and-customer-0-0", conceptId: "lca-office-admin-and-customer-customer-care",
+    section: "Q2", questionRef: "2013 CL Q2(b)(ii)",
+    stem: "You work as a manager in a restaurant. Outline how you would deal with each of the following situations:",
+    questionText: "A regular customer attracts your attention and complains that the new waiter has dropped items of food and spilt a number of drinks when serving guests at his table.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Waiter situation Apologise for the poor quality of service provided by the waiter. Accept that the waiter should be skilled in providing a service to guests and that the service should be carried out with care and diligence. Offer the regular something as a gesture of good will. Disciplinary consequences for the waiter (3 x 3)", marks: 9, permittedMarks: [0,3,6,9], parts: [{"id":"part-1","verbatim":"Step 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Step 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Step 3","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2013, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2013 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2013-cl-q2-b-iii", topicId: "lca-office-admin-and-customer-0-0", conceptId: "lca-office-admin-and-customer-customer-care",
+    section: "Q2", questionRef: "2013 CL Q2(b)(iii)",
+    stem: "You work as a manager in a restaurant. Outline how you would deal with each of the following situations:",
+    questionText: "A couple arrives for dinner at 7.30pm. When you check the reservations book, you discover that their reservation is for 8.30pm.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Reservation situation Explain politely that the booking in the reservations book is for (2 + 3) 8.30 pm. Explain that the booking for 8.30 pm is guaranteed and that there is a possibility that they could be accommodated before 8.30 pm if a table becomes available. Invite the couple to take a seat in the reception area and enquire if the couple would like to avail of some light refreshments before dinner. (3 x 3)", marks: 9, permittedMarks: [0,3,6,9], parts: [{"id":"part-1","verbatim":"Step 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Step 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Step 3","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2013, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2013 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2013-cl-q2-c-i", topicId: "lca-office-admin-and-customer-0-0", conceptId: "lca-office-admin-and-customer-retail-outlets",
+    section: "Q2", questionRef: "2013 CL Q2(c)(i) — Multiple stores",
+    questionText: "Explain two characteristics of multiple stores and department stores as types of retail outlets.",
+    practiceFocus: "Multiple stores",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Multiple stores (two characteristics) Many branches located throughout the country. Each branch has its own manager. Specialise in a particular good/range of goods, e.g. shoes. Products normally bought in bulk by head office to avail of discounts. Products can be exchanged at any branch Offer cheaper prices than independent retailers. No credit offered. (2 x 4)", marks: 8, contextNote: "Do not repeat a characteristic across the two types of store.", permittedMarks: [0,4,8], parts: [{"id":"part-1","verbatim":"Characteristic 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Characteristic 2","marks":4,"permittedMarks":[0,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2013, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2013 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2013-cl-q2-c-i-2", topicId: "lca-office-admin-and-customer-0-0", conceptId: "lca-office-admin-and-customer-retail-outlets",
+    section: "Q2", questionRef: "2013 CL Q2(c)(i) — Department stores",
+    questionText: "Explain two characteristics of multiple stores and department stores as types of retail outlets.",
+    practiceFocus: "Department stores",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Department stores (two characteristics) Shop is divided into separate sections – each section specialises in a particular product/commodity. Separate buyer for each department. Tend to sell high quality goods, often at premiums prices. Offer credit facilities, e.g. store cards. Tend to offer good customer service, e.g. after-sales service and delivery service (2 x 4) Note: No repetition allowed for full marks", marks: 8, contextNote: "Do not repeat a characteristic across the two types of store.", permittedMarks: [0,4,8], parts: [{"id":"part-1","verbatim":"Characteristic 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Characteristic 2","marks":4,"permittedMarks":[0,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2013, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2013 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2013-cl-q2-c-ii", topicId: "lca-office-admin-and-customer-0-0", conceptId: "lca-office-admin-and-customer-shopping-patterns",
+    section: "Q2", questionRef: "2013 CL Q2(c)(ii)",
+    questionText: "Identify how three changes in lifestyle have influenced retailing.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Changes in lifestyle and retailing Demand for ‘green products’, e.g. environmentally friendly products. Increased popularity and demand for convenience foods, e.g. ready-made meals. Increased demand for healthy food products for health conscious consumers, e.g. low fat/fat free products. Increased interest in online purchasing, e.g. groceries. Longer opening hours for retailers Sunday and Bank Holiday opening for retailers Four court retailing Budget shopping e.g. Aldi, Lidl (3 x 3)", marks: 9, permittedMarks: [0,3,6,9], parts: [{"id":"part-1","verbatim":"Change 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Change 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Change 3","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2013, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2013 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2013-cl-q3-a", topicId: "lca-office-admin-and-customer-1-0", conceptId: "lca-office-admin-and-customer-alphabetical-filing",
+    section: "Q3", questionRef: "2013 CL Q3(a)",
+    questionText: "Place the following names in alphabetical order of surnames and also, where necessary, in order of first name.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 30,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "(i) Audrey Nash\n(ii) Pat Nash\n(iii) Tom Nash\n(iv) Mary Neville\n(v) Tom Neville\n(vi) Anne Newell\n(vii) Joe Newell\n(viii) Patricia Newell\n(ix) John Nolan\n(x) Kevin Nolan (10 x 3)", marks: 30, permittedMarks: [0,3,6,9,12,15,18,21,24,27,30], parts: [{"id":"part-1","verbatim":"Name 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Name 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Name 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Name 4","marks":3,"permittedMarks":[0,3]},{"id":"part-5","verbatim":"Name 5","marks":3,"permittedMarks":[0,3]},{"id":"part-6","verbatim":"Name 6","marks":3,"permittedMarks":[0,3]},{"id":"part-7","verbatim":"Name 7","marks":3,"permittedMarks":[0,3]},{"id":"part-8","verbatim":"Name 8","marks":3,"permittedMarks":[0,3]},{"id":"part-9","verbatim":"Name 9","marks":3,"permittedMarks":[0,3]},{"id":"part-10","verbatim":"Name 10","marks":3,"permittedMarks":[0,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Names to file",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.18145,
+                            0.22922,
+                            0.75602,
+                            0.36105
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2013 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2013, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2013 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2013-cl-q3-b-i", topicId: "lca-office-admin-and-customer-1-0", conceptId: "lca-office-admin-and-customer-business-card",
+    section: "Q3", questionRef: "2013 CL Q3(b)(i)",
+    questionText: "You work in the Human Resources Department of Western Office Supplies Ltd, 32 High Street, Westport, Co. Mayo. Mr Kevin Holmes has recently been appointed to the position of Sales Representative and has a Contract of Employment with the company. His business contact details will be as follows: 093-56789 (Office), 085-7230579 (Mobile) and kholmes@wos.ie (E-mail). Draft a Business Card for Kevin in the space below:",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "name", kind: "criterion", verbatim: "Business Card\nWestern Office Supplies Ltd\n32 High Street\nWestport\nCo. Mayo\nMR KEVIN HOLMES\nSales Representative\nTel: 093-56789 (Office)\nMob: 085-7230579\nEmail: kholmes@wos.ie\nDetail · Mark per detail · Summary\nWestern Office Supplies Ltd · 1 mark", marks: 1, permittedMarks: [0,1] },
+    { id: "details", kind: "criterion", verbatim: "32 High Street · ½ mark\nWestport · ½ mark\nCo. Mayo · ½ mark · 2½ marks\nMr Kevin Holmes · ½ mark\nSales Representative · ½ mark · 1 mark\nTel: 093-56789 (Office) · ½ mark\nMob: 089-7230579 · ½ mark\nEmail: kholmes@wos.ie · ½ mark · 1½ marks", marks: 4, permittedMarks: [0,0.5,1,1.5,2,2.5,3,3.5,4] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2013, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2013 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2013-cl-q3-b-ii", topicId: "lca-office-admin-and-customer-1-0", conceptId: "lca-office-admin-and-customer-employee-pay",
+    section: "Q3", questionRef: "2013 CL Q3(b)(ii)",
+    questionText: "As a Sales Representative with Western Office Supplies Ltd, Mr Kevin Holmes will receive a company car and a flat wage each week plus commission. Explain each of the following terms:\nBenefit-in-kind:\nCommission:",
+    tariffModel: {"kind":"orderedSplit","notation":"6 + 5"}, totalMarks: 11,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Benefit-in-kind A non-cash form of reward for an employee, e.g. company car. Benefit-in-kind or perk may be subject to tax. Commission Percentage of the selling price of an item received by a salesperson, e.g. 5% for each item sold. (6 + 5)", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2013, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2013 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2013-cl-q3-c-i", topicId: "lca-office-admin-and-customer-1-0", conceptId: "lca-office-admin-and-customer-net-pay",
+    section: "Q3", questionRef: "2013 CL Q3(c)(i)",
+    questionText: "Using the following information, calculate the Net Pay that Mr Kevin Holmes will receive in Week No. 1 of his employment with Western Office Supplies Ltd:",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Total deductions 102.50 Net Pay 282.50 (2 x 2)", marks: 4, permittedMarks: [0,2,4], parts: [{"id":"part-1","verbatim":"Total deductions","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Net pay","marks":2,"permittedMarks":[0,2]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Pay and deductions",
+          "pages": [
+                7
+          ],
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.18145,
+                            0.39905,
+                            0.82323,
+                            0.57482
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2013 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2013, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2013 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2013-cl-q3-c-ii", topicId: "lca-office-admin-and-customer-1-0", conceptId: "lca-office-admin-and-customer-paye",
+    section: "Q3", questionRef: "2013 CL Q3(c)(ii)",
+    questionText: "PAYE is a statutory deduction from wages. What do the letters PAYE stand for?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Pay As You Earn (4 x 1)", marks: 4, permittedMarks: [0,1,2,3,4], parts: [{"id":"part-1","verbatim":"Word 1","marks":1,"permittedMarks":[0,1]},{"id":"part-2","verbatim":"Word 2","marks":1,"permittedMarks":[0,1]},{"id":"part-3","verbatim":"Word 3","marks":1,"permittedMarks":[0,1]},{"id":"part-4","verbatim":"Word 4","marks":1,"permittedMarks":[0,1]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2013, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2013 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2013-cl-q3-c-iii", topicId: "lca-office-admin-and-customer-1-0", conceptId: "lca-office-admin-and-customer-non-statutory-deductions",
+    section: "Q3", questionRef: "2013 CL Q3(c)(iii)",
+    questionText: "Give two examples of non-statutory deductions from wages.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Non-statutory deductions (two) Union fees, Health insurance, Pension, Savings (2 x 3)", marks: 6, permittedMarks: [0,3,6], parts: [{"id":"part-1","verbatim":"Example 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Example 2","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2013, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2013 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2013-cl-q4-a-i", topicId: "lca-office-admin-and-customer-1-0", conceptId: "lca-office-admin-and-customer-office-equipment",
+    section: "Q4", questionRef: "2013 CL Q4(a)(i)",
+    questionText: "Column 1 shows a list of common pieces of office equipment. Column 2 is a list of explanations for office equipment: Match the two lists by placing the letter of the appropriate explanation under the relevant number below:",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "C, A, D, B (4 x 3)", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Match 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Match 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Match 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Match 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Office equipment and uses",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.13608,
+                            0.23634,
+                            0.88875,
+                            0.3848
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2013 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2013, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2013 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2013-cl-q4-a-ii", topicId: "lca-office-admin-and-customer-1-0", conceptId: "lca-office-admin-and-customer-office-equipment",
+    section: "Q4", questionRef: "2013 CL Q4(a)(ii) — Piece of equipment",
+    questionText: "Identify the following piece of office equipment and explain its main function in an office:",
+    practiceFocus: "Piece of equipment",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Guillotine", marks: 3, permittedMarks: [0,3] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Piece of equipment",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.27637,
+                            0.56128,
+                            0.6989,
+                            0.78836
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2013 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2013, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2013 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2013-cl-q4-a-ii-2", topicId: "lca-office-admin-and-customer-1-0", conceptId: "lca-office-admin-and-customer-office-equipment",
+    section: "Q4", questionRef: "2013 CL Q4(a)(ii) — Main function",
+    questionText: "Identify the following piece of office equipment and explain its main function in an office:",
+    practiceFocus: "Main function",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Function: To cut paper to a particular size (2 x 3)", marks: 3, permittedMarks: [0,3] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Piece of equipment",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.27637,
+                            0.56128,
+                            0.6989,
+                            0.78836
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2013 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2013, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2013 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2013-cl-q4-b-i", topicId: "lca-office-admin-and-customer-1-0", conceptId: "lca-office-admin-and-customer-office-layout",
+    section: "Q4", questionRef: "2013 CL Q4(b)(i)",
+    questionText: "Open plan is a type of office layout. Name one other type of office layout.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Landscaped or Corridor/Closed Door (2)", marks: 2, permittedMarks: [0,2] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2013, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2013 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2013-cl-q4-b-ii", topicId: "lca-office-admin-and-customer-1-0", conceptId: "lca-office-admin-and-customer-office-layout",
+    section: "Q4", questionRef: "2013 CL Q4(b)(ii)",
+    questionText: "List two disadvantages of open plan as a type of office layout.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Two disadvantages of open plan layout Lack of privacy Can be noisy May be a lot of distractions (2 x 2)", marks: 4, permittedMarks: [0,2,4], parts: [{"id":"part-1","verbatim":"Disadvantage 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Disadvantage 2","marks":2,"permittedMarks":[0,2]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2013, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2013 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2013-cl-q4-b-iii", topicId: "lca-office-admin-and-customer-1-0", conceptId: "lca-office-admin-and-customer-filing",
+    section: "Q4", questionRef: "2013 CL Q4(b)(iii)",
+    questionText: "List three essential elements of a filing system.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Three essential elements of filing system System is easy to use and understand System is suited to the needs of the business Files are accurate and up-to-date Does not take up too much space Confidential information is kept safe and secure Easy to trace files when removed Easy to find files when required Easy to expand the system, if required Outdated files are removed regularly. (3 x 2)", marks: 6, permittedMarks: [0,2,4,6], parts: [{"id":"part-1","verbatim":"Element 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Element 2","marks":2,"permittedMarks":[0,2]},{"id":"part-3","verbatim":"Element 3","marks":2,"permittedMarks":[0,2]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Filing",
+          "pages": [
+                9
+          ],
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.67202,
+                            0.33254,
+                            0.95729,
+                            0.43207
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2013 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2013, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2013 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2013-cl-q4-c-i", topicId: "lca-office-admin-and-customer-1-0", conceptId: "lca-office-admin-and-customer-letter-of-application",
+    section: "Q4", questionRef: "2013 CL Q4(c)(i)",
+    stem: "Tuesday, 11 June 2013",
+    questionText: "On 7 June 2013, Ms Mary Lavelle of 13 Blackwater Drive, Gorey, Co. Wexford saw the following advertisement in the jobs section of her local newspaper. Using today’s date, draft the letter of application for Ms Mary Lavelle in the space provided below:",
+    tariffModel: {"kind":"fixed"}, totalMarks: 25,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "See suggested letter of application below · (25)\n13 Blackwater Drive\nGorey\nCo. Wexford\nMr Arthur Neville\nHuman Resources Manager\nPegasus Transport Ltd\nOakhill Business Park\nWexford\n11 June 2013\nRe: Vacancy for Office Administrator\nDear Mr Neville,\nFurther to your advertisement in The Wexford People newspaper on 7 June 2013, I wish to apply for the position of Office Administrator with Pegasus Transport Ltd.\nI have experience of working in an office environment and enjoy working as part of a team. I would welcome the opportunity to demonstrate my excellent communication and customer service skills, if called for interview for the vacant position. I have an excellent telephone manner when dealing with business clients. I have excellent computer skills and have recognised qualifications for Office 2010 and Sage.\nI enclose a copy of my Curriculum Vitae for your consideration.\nYours sincerely\nMary Lavelle\nMARY LAVELLE\nEncl. (1)\nStructure/Layout · Details · Marks · Summary\nAddress of sender · 13 Blackwater Drive Gorey, Co. Wexford · 3 marks\nInside address · Mr Arthur Neville Human Resources Manager Pegasus Transport Ltd Oakhill Business Park Wexford · 5 marks\nDate · 11 June 2013 · 3 marks\nRe · Vacancy for Office Administrator · 1 mark · 12 marks\nSalutation · Dear Mr Neville · 2 marks\nIntroduction · Wish to apply for position of Office Administrator · 2 marks\nBody of Letter · Telephone manner · Communication and customer service skills · Computer skills · Work in a team · 4 marks (4 x 1)\nCV enclosed · 1 mark\nClose · Yours sincerely · 1 mark\nSignature · Mary Lavelle · 1 mark\nEncl. · 1 · 1 mark · 13 marks\nOverall layout/presentation · 1 mark", marks: 25, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25], parts: [{"id":"part-1","verbatim":"Sender’s address","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Inside address","marks":5,"permittedMarks":[0,5]},{"id":"part-3","verbatim":"Date","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Re","marks":1,"permittedMarks":[0,1]},{"id":"part-5","verbatim":"Salutation","marks":2,"permittedMarks":[0,2]},{"id":"part-6","verbatim":"Introduction","marks":2,"permittedMarks":[0,2]},{"id":"part-7","verbatim":"Telephone manner","marks":1,"permittedMarks":[0,1]},{"id":"part-8","verbatim":"Communication and customer service","marks":1,"permittedMarks":[0,1]},{"id":"part-9","verbatim":"Computer skills","marks":1,"permittedMarks":[0,1]},{"id":"part-10","verbatim":"Teamwork","marks":1,"permittedMarks":[0,1]},{"id":"part-11","verbatim":"CV","marks":1,"permittedMarks":[0,1]},{"id":"part-12","verbatim":"Close","marks":1,"permittedMarks":[0,1]},{"id":"part-13","verbatim":"Signature","marks":1,"permittedMarks":[0,1]},{"id":"part-14","verbatim":"Enclosure","marks":1,"permittedMarks":[0,1]},{"id":"part-15","verbatim":"Presentation","marks":1,"permittedMarks":[0,1]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Office administrator advertisement",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.23185,
+                            0.11045,
+                            0.82323,
+                            0.38599
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2013 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2013, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2013 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2013-cl-q4-c-ii", topicId: "lca-office-admin-and-customer-1-0", conceptId: "lca-office-admin-and-customer-filing",
+    section: "Q4", questionRef: "2013 CL Q4(c)(ii)",
+    questionText: "Suggest a suitable method of filing for Mr Arthur Neville when dealing with applications for the position of Office Administrator. Give one reason for your suggestion.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Method of filing: Alphabetical Reason: Applicants will be called for interview based on surname Method of filing: Subject Reason: Applications relate to the position of Office Administrator (2 + 3)", marks: 5, permittedMarks: [0,2,3,5], parts: [{"id":"part-1","verbatim":"Method of filing","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Reason","marks":3,"permittedMarks":[0,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Office administrator advertisement",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.23185,
+                            0.11045,
+                            0.82323,
+                            0.38599
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2013 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2013, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2013 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2013-cl-q5-a", topicId: "lca-office-admin-and-customer-2-0", conceptId: "lca-office-admin-and-customer-petty-cash-book",
+    section: "Q5", questionRef: "2013 CL Q5(a)",
+    questionText: "Alex Adams is the Petty Cashier in Adams Ltd. Record the following transactions in the Petty Cash Book of Adams Ltd for the month of April 2013. Balance the total columns, total each analysis column and restore the imprest at the end of April.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 40,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "See completed Petty Cash Book below\nPetty Cash Book of Adams Ltd\nDate · Details · Total\nDate · Details · Total · Stationery · Refreshment · Cleaning · Other\n2013 · € · € · € · € · € · €\n1 Apr · Bank · 100.00\n3 Apr · Tea and coffee · 10.50 · 10.50\n5 Apr · Ream of multifunction paper · 5.50 · 5.50\n8 Apr · Donation to charity · 10.00 · 10.00\n10 Apr · Envelopes · 3.20 · 3.20\n17 Apr · Window cleaner · 20.00 · 20.00\n26 Apr · Milk · 23.20 · 23.20\n28 Apr · Cleaning materials · 8.20 · 8.20\n30 Apr · Balance c/d · 19.40\n100.00 · 100.00 · 8.70 · 33.70 · 28.20 · 10.00\n30 Apr · Balance b/d · 19.40\n30 Apr · Bank · 80.60", marks: 40, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40], parts: [{"id":"part-1","verbatim":"Debit 1","marks":1,"permittedMarks":[0,1]},{"id":"part-2","verbatim":"Debit 2","marks":1,"permittedMarks":[0,1]},{"id":"part-3","verbatim":"Debit 3","marks":1,"permittedMarks":[0,1]},{"id":"part-4","verbatim":"Credit 1","marks":4,"permittedMarks":[0,4]},{"id":"part-5","verbatim":"Credit 2","marks":4,"permittedMarks":[0,4]},{"id":"part-6","verbatim":"Credit 3","marks":4,"permittedMarks":[0,4]},{"id":"part-7","verbatim":"Credit 4","marks":4,"permittedMarks":[0,4]},{"id":"part-8","verbatim":"Credit 5","marks":4,"permittedMarks":[0,4]},{"id":"part-9","verbatim":"Credit 6","marks":4,"permittedMarks":[0,4]},{"id":"part-10","verbatim":"Credit 7","marks":4,"permittedMarks":[0,4]},{"id":"part-11","verbatim":"Total 1","marks":1,"permittedMarks":[0,1]},{"id":"part-12","verbatim":"Total 2","marks":1,"permittedMarks":[0,1]},{"id":"part-13","verbatim":"Total 3","marks":1,"permittedMarks":[0,1]},{"id":"part-14","verbatim":"Total 4","marks":1,"permittedMarks":[0,1]},{"id":"part-15","verbatim":"Total 5","marks":1,"permittedMarks":[0,1]},{"id":"part-16","verbatim":"Total 6","marks":1,"permittedMarks":[0,1]},{"id":"part-17","verbatim":"Balance c/d","marks":1,"permittedMarks":[0,1]},{"id":"part-18","verbatim":"Balance b/d","marks":1,"permittedMarks":[0,1]},{"id":"part-19","verbatim":"Bank","marks":1,"permittedMarks":[0,1]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Transactions and petty cash book",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.07728,
+                            0.22803,
+                            0.97611,
+                            0.95012
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2013 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2013, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2013 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2013-cl-q5-b-i", topicId: "lca-office-admin-and-customer-2-0", conceptId: "lca-office-admin-and-customer-petty-cash-voucher",
+    section: "Q5", questionRef: "2013 CL Q5(b)(i)",
+    stem: "April € 5 Ream of multifunction paper (210 x 297mm) 5.50",
+    questionText: "Alex Adams, the Petty Cashier, uses Petty Cash Vouchers to keep a record of small office expenses for Adams Ltd. Enter the transaction of 5 April 2013 in the Petty Cash Voucher provided below:",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "See completed Petty Cash Voucher below ([2 x 3] + [2 x 2])\nAdams Ltd\nPETTY CASH VOUCHER No. 65\nDate · 5 April 2013\nDetails · Amount · € · c\nReam of multifunction paper (210 x 297mm) · 5 · 50\nSignature: · Alex Adams", marks: 10, permittedMarks: [0,2,3,4,5,6,7,8,10], parts: [{"id":"part-1","verbatim":"Date","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Details","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Amount","marks":2,"permittedMarks":[0,2]},{"id":"part-4","verbatim":"Signature","marks":2,"permittedMarks":[0,2]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Petty cash voucher",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.1092,
+                            0.12708,
+                            0.89043,
+                            0.35511
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2013 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2013, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2013 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2013-cl-q5-b-ii", topicId: "lca-office-admin-and-customer-2-0", conceptId: "lca-office-admin-and-customer-paper-sizes",
+    section: "Q5", questionRef: "2013 CL Q5(b)(ii)",
+    questionText: "Name the paper size which is most commonly used for standard letters in offices.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "A4 (4) (210 x 297mm – 2 marks)", marks: 4, permittedMarks: [0,2,4] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2013, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2013 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2013-cl-q5-c-i", topicId: "lca-office-admin-and-customer-2-0", conceptId: "lca-office-admin-and-customer-imprest",
+    section: "Q5", questionRef: "2013 CL Q5(c)(i)",
+    questionText: "How much money did Alex need to restore the imprest at the end of April 2013?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "80.60 for full marks (2) (own consistent figure – 1 mark)", marks: 2, permittedMarks: [0,1,2] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "April transactions",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.14112,
+                            0.22803,
+                            0.8081,
+                            0.40855
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2013 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2013, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2013 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2013-cl-q5-c-ii", topicId: "lca-office-admin-and-customer-2-0", conceptId: "lca-office-admin-and-customer-imprest",
+    section: "Q5", questionRef: "2013 CL Q5(c)(ii)",
+    questionText: "Explain term ‘imprest’.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Fixed amount of money (float) a Petty Cashier has at the start of a given period of time to cover small expenses in a business. Imprest system is normally used to record Petty Cash. (4)", marks: 4, permittedMarks: [0,4] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2013, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2013 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2013-cl-q6-a-i", topicId: "lca-office-admin-and-customer-2-0", conceptId: "lca-office-admin-and-customer-record-of-visitors",
+    section: "Q6", questionRef: "2013 CL Q6(a)(i)",
+    stem: "Tuesday, 11 June 2013",
+    questionText: "You work as a receptionist. Your boss is away for the day. One of your duties is to keep a record of all visitors to the business. Using today’s date, record the visits for your boss on the form provided.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 35,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "See completed Record of Visitors form below\n(1 + [5 x 1] + [4 x 1] + [5 x 2 (1 + 1)] + [5 x 2 (1 + 1])\nRECORD OF VISITORS\nDate: 11 June 2013\nName · Time · Organisation · Purpose of visit · Response · Receptionist\nPaul Cullen · 9:15am · Cullen Logistics Ltd · Delivery of parcel · Signed for\nGavin Moore · 9:40am · Ace Safety Ltd · Checking of fire safety equipment · ID badge issued to check · equipment in building\nAnn Dillon · 10:30am · Doyle Insurance Ltd · Arranging meeting with boss · Meeting arranged for 11am on 13 June 2013\nSean Duffy · 2:15pm · An Post · Delivery of Registered Letter · Signed for\nMichael O’Donnell · 3:30pm · Leave a cheque · Receipt issued for cheque", marks: 35, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35], parts: [{"id":"part-1","verbatim":"Date","marks":1,"permittedMarks":[0,1]},{"id":"part-2","verbatim":"Name 1","marks":1,"permittedMarks":[0,1]},{"id":"part-3","verbatim":"Name 2","marks":1,"permittedMarks":[0,1]},{"id":"part-4","verbatim":"Name 3","marks":1,"permittedMarks":[0,1]},{"id":"part-5","verbatim":"Name 4","marks":1,"permittedMarks":[0,1]},{"id":"part-6","verbatim":"Name 5","marks":1,"permittedMarks":[0,1]},{"id":"part-7","verbatim":"Time 1","marks":1,"permittedMarks":[0,1]},{"id":"part-8","verbatim":"Time 2","marks":1,"permittedMarks":[0,1]},{"id":"part-9","verbatim":"Time 3","marks":1,"permittedMarks":[0,1]},{"id":"part-10","verbatim":"Time 4","marks":1,"permittedMarks":[0,1]},{"id":"part-11","verbatim":"Time 5","marks":1,"permittedMarks":[0,1]},{"id":"part-12","verbatim":"Organisation 1","marks":1,"permittedMarks":[0,1]},{"id":"part-13","verbatim":"Organisation 2","marks":1,"permittedMarks":[0,1]},{"id":"part-14","verbatim":"Organisation 3","marks":1,"permittedMarks":[0,1]},{"id":"part-15","verbatim":"Organisation 4","marks":1,"permittedMarks":[0,1]},{"id":"part-16","verbatim":"Purpose 1","marks":2,"permittedMarks":[0,1,2]},{"id":"part-17","verbatim":"Purpose 2","marks":2,"permittedMarks":[0,1,2]},{"id":"part-18","verbatim":"Purpose 3","marks":2,"permittedMarks":[0,1,2]},{"id":"part-19","verbatim":"Purpose 4","marks":2,"permittedMarks":[0,1,2]},{"id":"part-20","verbatim":"Purpose 5","marks":2,"permittedMarks":[0,1,2]},{"id":"part-21","verbatim":"Response 1","marks":2,"permittedMarks":[0,1,2]},{"id":"part-22","verbatim":"Response 2","marks":2,"permittedMarks":[0,1,2]},{"id":"part-23","verbatim":"Response 3","marks":2,"permittedMarks":[0,1,2]},{"id":"part-24","verbatim":"Response 4","marks":2,"permittedMarks":[0,1,2]},{"id":"part-25","verbatim":"Response 5","marks":2,"permittedMarks":[0,1,2]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Visits and record of visitors",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.11088,
+                            0.20071,
+                            0.97443,
+                            0.70784
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2013 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2013, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2013 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2013-cl-q6-a-ii", topicId: "lca-office-admin-and-customer-2-0", conceptId: "lca-office-admin-and-customer-receptionist",
+    section: "Q6", questionRef: "2013 CL Q6(a)(ii)",
+    questionText: "List two factors which should be considered by a receptionist when considering good personal hygiene and grooming.",
+    tariffModel: {"kind":"orderedSplit","notation":"2 + 2 + 1"}, totalMarks: 5,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Good personal hygiene and grooming for a receptionist – two factors Hair should be well groomed Hair style must be appropriate for working environment Hands should be clean Piercings and tattoos must be appropriate for working environment Clothes (uniform) should be clean, neat and pressed Shoes should be clean and polished Oral hygiene - fresh breath when dealing personally with customers. Note: No repetition for full marks.", marks: null, contextNote: "The paper and sample answer ask for two factors. The tariff on page 15 says three factors and gives 2 + 2 + 1. No separate two-factor tariff is printed." },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2013, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2013 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2013-cl-q6-b", topicId: "lca-office-admin-and-customer-2-0", conceptId: "lca-office-admin-and-customer-fax",
+    section: "Q6", questionRef: "2013 CL Q6(b)",
+    questionText: "Your boss has prepared a fax message and has requested you to send the fax to the following number: 01-3311702. List four steps involved in sending the fax correctly:",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Four correct steps Insert the fax sheet into the machine correctly Dial the correct number (01-3311702) Press the Start button Confirm the message has been sent Note: Steps must be in correct order for full marks. ([3 x 2] + [2 x 2])", marks: 10, permittedMarks: [0,2,3,4,5,6,7,8,10], parts: [{"id":"part-1","verbatim":"Step 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Step 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Step 3","marks":2,"permittedMarks":[0,2]},{"id":"part-4","verbatim":"Step 4","marks":2,"permittedMarks":[0,2]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Fax machine",
+          "pages": [
+                15
+          ],
+          "regions": [
+                {
+                      "p": 15,
+                      "r": [
+                            0.81046,
+                            0.04644,
+                            0.98485,
+                            0.12506
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2013 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2013, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2013 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2013-cl-q6-c-i", topicId: "lca-office-admin-and-customer-2-0", conceptId: "lca-office-admin-and-customer-safety-signs",
+    section: "Q6", questionRef: "2013 CL Q6(c)(i)",
+    questionText: "Place a tick (✓) after each statement showing whether it is TRUE or FALSE.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "True, True (1 + 1)", marks: 2, permittedMarks: [0,1,2], parts: [{"id":"part-1","verbatim":"Statement 1","marks":1,"permittedMarks":[0,1]},{"id":"part-2","verbatim":"Statement 2","marks":1,"permittedMarks":[0,1]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Safety signs",
+          "pages": [
+                15
+          ],
+          "regions": [
+                {
+                      "p": 15,
+                      "r": [
+                            0.1344,
+                            0.35392,
+                            0.91731,
+                            0.48694
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2013 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2013, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2013 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2013-cl-q6-c-ii", topicId: "lca-office-admin-and-customer-2-0", conceptId: "lca-office-admin-and-customer-workplace-hazards",
+    section: "Q6", questionRef: "2013 CL Q6(c)(ii) — Definition",
+    questionText: "In terms of Health and Safety, define a hazard and give two examples of common hazards in a workplace.",
+    practiceFocus: "Definition",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Hazard: anything in a workplace which might cause harm (4)", marks: 4, permittedMarks: [0,4] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2013, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2013 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2013-cl-q6-c-ii-2", topicId: "lca-office-admin-and-customer-2-0", conceptId: "lca-office-admin-and-customer-workplace-hazards",
+    section: "Q6", questionRef: "2013 CL Q6(c)(ii) — Examples",
+    questionText: "In terms of Health and Safety, define a hazard and give two examples of common hazards in a workplace.",
+    practiceFocus: "Examples",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Two examples: Slippery floor, Hot surfaces, Electricity, Lifting (2 x 2)", marks: 4, permittedMarks: [0,2,4], parts: [{"id":"part-1","verbatim":"Example 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Example 2","marks":2,"permittedMarks":[0,2]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2013, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2013 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2013-cl-q7-a", topicId: "lca-office-admin-and-customer-3-0", conceptId: "lca-office-admin-and-customer-consumer-law",
+    section: "Q7", questionRef: "2013 CL Q7(a)",
+    questionText: "Tick one of the boxes for each sentence to show whether it is true or false.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "False True False False True (5 x 3)", marks: 15, permittedMarks: [0,3,6,9,12,15], parts: [{"id":"part-1","verbatim":"Statement 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Statement 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Statement 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Statement 4","marks":3,"permittedMarks":[0,3]},{"id":"part-5","verbatim":"Statement 5","marks":3,"permittedMarks":[0,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "True or false",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.12432,
+                            0.21496,
+                            0.93747,
+                            0.48575
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2013 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2013, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2013 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2013-cl-q7-b", topicId: "lca-office-admin-and-customer-3-0", conceptId: "lca-office-admin-and-customer-vat",
+    section: "Q7", questionRef: "2013 CL Q7(b)",
+    questionText: "Calculate the total cost excluding VAT, VAT @ 23% and the total cost for each of the following items.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 24,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Table – Total cost ([4 x 2] + [4 x 2] + [4 x 2])\nQuantity · Description · Cost per unit · Total cost excluding VAT · VAT @ 23% · Total cost\n€ · € · € · €\n2 · Vacuum cleaners · 200 · 400 · 92 · 492\n8 · Toasters · 25 · 200 · 46 · 246\n12 · Electric kettles · 40 · 480 · 110.40 · 590.40\n9 · Saorview televisions · 499 · 4491 · 1032.93 · 5523.93", marks: 24, permittedMarks: [0,2,4,6,8,10,12,14,16,18,20,22,24], parts: [{"id":"part-1","verbatim":"Excluding VAT 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"VAT 1","marks":2,"permittedMarks":[0,2]},{"id":"part-3","verbatim":"Total 1","marks":2,"permittedMarks":[0,2]},{"id":"part-4","verbatim":"Excluding VAT 2","marks":2,"permittedMarks":[0,2]},{"id":"part-5","verbatim":"VAT 2","marks":2,"permittedMarks":[0,2]},{"id":"part-6","verbatim":"Total 2","marks":2,"permittedMarks":[0,2]},{"id":"part-7","verbatim":"Excluding VAT 3","marks":2,"permittedMarks":[0,2]},{"id":"part-8","verbatim":"VAT 3","marks":2,"permittedMarks":[0,2]},{"id":"part-9","verbatim":"Total 3","marks":2,"permittedMarks":[0,2]},{"id":"part-10","verbatim":"Excluding VAT 4","marks":2,"permittedMarks":[0,2]},{"id":"part-11","verbatim":"VAT 4","marks":2,"permittedMarks":[0,2]},{"id":"part-12","verbatim":"Total 4","marks":2,"permittedMarks":[0,2]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Costs and VAT",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.084,
+                            0.56057,
+                            0.95763,
+                            0.79216
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2013 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2013, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2013 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2013-cl-q7-c-i", topicId: "lca-office-admin-and-customer-3-0", conceptId: "lca-office-admin-and-customer-credit-cards",
+    section: "Q7", questionRef: "2013 CL Q7(c)(i)",
+    questionText: "Name two credit card companies.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Two well-known credit card companies Visa and Mastercard (2 x 2)", marks: 4, permittedMarks: [0,2,4], parts: [{"id":"part-1","verbatim":"Company 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Company 2","marks":2,"permittedMarks":[0,2]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2013, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2013 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2013-cl-q7-c-ii", topicId: "lca-office-admin-and-customer-3-0", conceptId: "lca-office-admin-and-customer-credit-cards",
+    section: "Q7", questionRef: "2013 CL Q7(c)(ii)",
+    questionText: "You work as a sales assistant in an electrical store. Explain the procedure when dealing with credit card transactions.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Procedure for credit card transactions • The customer presents the credit card for payment. The customer inserts the card into a terminal for processing at the checkout/ the sales assistant swipes the card through a terminal at the checkout. • The customer is requested to enter his/her PIN (Personal Identification Number) on a keypad. • The sales assistant charges the amount of the transaction to the credit card. • The sales assistant prompts the customer to remove his/her credit card. • A receipt for the transaction is printed from the point of sale terminal. • A copy of the receipt for the transaction is given to the customer. Note: Correct sequence required for full marks (4 x 2)", marks: 8, permittedMarks: [0,2,4,6,8], parts: [{"id":"part-1","verbatim":"Step 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Step 2","marks":2,"permittedMarks":[0,2]},{"id":"part-3","verbatim":"Step 3","marks":2,"permittedMarks":[0,2]},{"id":"part-4","verbatim":"Step 4","marks":2,"permittedMarks":[0,2]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2013, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2013 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2013-cl-q7-d", topicId: "lca-office-admin-and-customer-3-0", conceptId: "lca-office-admin-and-customer-employment-rights",
+    section: "Q7", questionRef: "2013 CL Q7(d)",
+    questionText: "Give three legal rights of an employee in the workplace.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Three legal rights of an employee To receive a fair wage, e.g. €8.65 per hour. To work in a safe and healthy workplace. To receive a written contract of employment. To join a trade union. To receive the statutory number of days holidays. To be treated fairly and equally. Regular breaks. Sick leave entitlements. (3 x 3)", marks: 9, permittedMarks: [0,3,6,9], parts: [{"id":"part-1","verbatim":"Right 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Right 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Right 3","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2013, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2013 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2013-cl-q8-a", topicId: "lca-office-admin-and-customer-3-0", conceptId: "lca-office-admin-and-customer-goods-and-services",
+    section: "Q8", questionRef: "2013 CL Q8(a) — Goods",
+    questionText: "Explain, with the aid of suitable examples, the difference between goods and services.",
+    practiceFocus: "Goods",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Goods: Physical items or products that be touched and seen Example: Television. (3 + 2)", marks: 5, permittedMarks: [0,2,3,5], parts: [{"id":"part-1","verbatim":"Explanation","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Example","marks":2,"permittedMarks":[0,2]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2013, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2013 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2013-cl-q8-a-2", topicId: "lca-office-admin-and-customer-3-0", conceptId: "lca-office-admin-and-customer-goods-and-services",
+    section: "Q8", questionRef: "2013 CL Q8(a) — Services",
+    questionText: "Explain, with the aid of suitable examples, the difference between goods and services.",
+    practiceFocus: "Services",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Services: Facility offered in return for payment Example: Hairdressing. (3 + 2)", marks: 5, permittedMarks: [0,2,3,5], parts: [{"id":"part-1","verbatim":"Explanation","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Example","marks":2,"permittedMarks":[0,2]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2013, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2013 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2013-cl-q8-b", topicId: "lca-office-admin-and-customer-3-0", conceptId: "lca-office-admin-and-customer-mark-up",
+    section: "Q8", questionRef: "2013 CL Q8(b)",
+    questionText: "Calculate the profit and percentage (%) mark-up on the following goods.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 24,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Table – Profit and percentage (%) mark-up · (8 x 3)\nCost price € · Selling price € · Profit € · Percentage (%) Mark-Up\n300 · 375 · 75 · 25\n60 · 90 · 30 · 50\n120 · 192 · 72 · 60\n150 · 195 · 45 · 30", marks: 24, permittedMarks: [0,3,6,9,12,15,18,21,24], parts: [{"id":"part-1","verbatim":"Profit 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Mark-up 1","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Profit 2","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Mark-up 2","marks":3,"permittedMarks":[0,3]},{"id":"part-5","verbatim":"Profit 3","marks":3,"permittedMarks":[0,3]},{"id":"part-6","verbatim":"Mark-up 3","marks":3,"permittedMarks":[0,3]},{"id":"part-7","verbatim":"Profit 4","marks":3,"permittedMarks":[0,3]},{"id":"part-8","verbatim":"Mark-up 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Profit and mark-up",
+          "pages": [
+                18
+          ],
+          "regions": [
+                {
+                      "p": 18,
+                      "r": [
+                            0.08568,
+                            0.40974,
+                            0.91563,
+                            0.6057
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2013 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2013, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2013 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2013-cl-q8-c", topicId: "lca-office-admin-and-customer-3-0", conceptId: "lca-office-admin-and-customer-retail-terms",
+    section: "Q8", questionRef: "2013 CL Q8(c) — Receipt",
+    questionText: "Explain the following terms.",
+    practiceFocus: "Receipt",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Receipt: Written proof of payment Issued by the seller to the customer when goods are paid for by cash, cheque, debit card or credit card. (3 + 3)", marks: 6, permittedMarks: [0,3,6], parts: [{"id":"part-1","verbatim":"Point 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Point 2","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2013, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2013 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2013-cl-q8-c-2", topicId: "lca-office-admin-and-customer-3-0", conceptId: "lca-office-admin-and-customer-retail-terms",
+    section: "Q8", questionRef: "2013 CL Q8(c) — Merchandising",
+    questionText: "Explain the following terms.",
+    practiceFocus: "Merchandising",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Merchandising: A means of promoting products to increase sales Merchandisers ensure products are prominently displayed and are in a prime location to attract attention Encourage impulse buying by consumers. (3 + 3)", marks: 6, permittedMarks: [0,3,6], parts: [{"id":"part-1","verbatim":"Point 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Point 2","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2013, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2013 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2013-cl-q8-c-3", topicId: "lca-office-admin-and-customer-3-0", conceptId: "lca-office-admin-and-customer-retail-terms",
+    section: "Q8", questionRef: "2013 CL Q8(c) — Shop Steward",
+    questionText: "Explain the following terms.",
+    practiceFocus: "Shop Steward",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Shop Steward: Trade union representative in a workplace Elected by union members to represent their interests in a workplace Functions include: offer advice on trade union matters, pass on union literature to members and collect union fees. (3 + 3)", marks: 6, permittedMarks: [0,3,6], parts: [{"id":"part-1","verbatim":"Point 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Point 2","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2013, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2013 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2013-cl-q8-d-i", topicId: "lca-office-admin-and-customer-3-0", conceptId: "lca-office-admin-and-customer-national-consumer-agency",
+    section: "Q8", questionRef: "2013 CL Q8(d)(i)",
+    stem: "Study the logo below and answer the questions which follow:",
+    questionText: "What do the letters NCA stand for?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "National Consumer Agency (2)", marks: 2, permittedMarks: [0,2] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "NCA logo",
+          "pages": [
+                19
+          ],
+          "regions": [
+                {
+                      "p": 19,
+                      "r": [
+                            0.3392,
+                            0.081,
+                            0.65976,
+                            0.2095
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2013 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2013, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2013 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2013-cl-q8-d-ii", topicId: "lca-office-admin-and-customer-3-0", conceptId: "lca-office-admin-and-customer-national-consumer-agency",
+    section: "Q8", questionRef: "2013 CL Q8(d)(ii)",
+    stem: "Study the logo below and answer the questions which follow:",
+    questionText: "State two functions of the NCA.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Two functions of NCA To promote and protect the interests and welfare of consumers To provide information and advice to consumers and businesses To enforce consumer laws To encourage retailers to comply with consumer laws To publish a list of businesses breaching consumer laws To advise the government on protecting the interests of consumers. (2 x 3)", marks: 6, permittedMarks: [0,3,6], parts: [{"id":"part-1","verbatim":"Function 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Function 2","marks":3,"permittedMarks":[0,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "NCA logo",
+          "pages": [
+                19
+          ],
+          "regions": [
+                {
+                      "p": 19,
+                      "r": [
+                            0.3392,
+                            0.081,
+                            0.65976,
+                            0.2095
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2013 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2012, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2012 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2012-cl-q1-a", topicId: "lca-office-admin-and-customer-0-0", conceptId: "lca-office-admin-and-customer-attracting-customers",
+    section: "Q1", questionRef: "2012 CL Q1(a)",
+    questionText: "You work as a sales assistant in a pharmacy (chemist shop) which is located on the main shopping street of a large town. Your boss has noticed that business is down and customers are spending less when shopping in the pharmacy. The Town Council has plans to introduce charges for parking on the main street. Your boss has asked you to suggest five ways to attract customers to the pharmacy and give a reason for each suggestion.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 30,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "(i) Suggestion: price reductions. Reason: it will attract customers to your shop.\n(ii) Suggestion: special offers. Reason: customers availing of special offers may purchase other items.\n(iii) Suggestion: advertise on local newspaper/local radio Reason: to make people aware of your shop and the good value you offer customers.\n(iv) Suggestion: broaden the range of products on sale (health foods, supplements, organic). Reason: will differentiate you from other pharmacies and appeal to a new type of consumer.\n(v) Suggestion: in conjunction with other retailers, offer giveaways and competitions for customers on Friday and Saturday. Reason: it should bring more business to the street and the pharmacy should also benefit. (6 × 5 [3 × 5; 3 × 5])", marks: 30, contextNote: "The five Roman numerals are spaces for your suggestions and reasons. Any five suitable pairs earn marks.", permittedMarks: [0,3,6,9,12,15,18,21,24,27,30], parts: [{"id":"part-1","verbatim":"Suggestion 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Reason 1","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Suggestion 2","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Reason 2","marks":3,"permittedMarks":[0,3]},{"id":"part-5","verbatim":"Suggestion 3","marks":3,"permittedMarks":[0,3]},{"id":"part-6","verbatim":"Reason 3","marks":3,"permittedMarks":[0,3]},{"id":"part-7","verbatim":"Suggestion 4","marks":3,"permittedMarks":[0,3]},{"id":"part-8","verbatim":"Reason 4","marks":3,"permittedMarks":[0,3]},{"id":"part-9","verbatim":"Suggestion 5","marks":3,"permittedMarks":[0,3]},{"id":"part-10","verbatim":"Reason 5","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2012, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2012 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2012-cl-q1-b-i", topicId: "lca-office-admin-and-customer-0-0", conceptId: "lca-office-admin-and-customer-loyalty-cards",
+    section: "Q1", questionRef: "2012 CL Q1(b)(i)",
+    stem: "In Ireland, many large supermarkets offer loyalty cards to consumers.",
+    questionText: "Give two advantages of loyalty cards for consumers.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Consumers Customers can get coupons to be used against other purchases. Can avail of special deals using points – Irish Ferries", marks: 10, permittedMarks: [0,5,10], parts: [{"id":"part-1","verbatim":"Advantage 1","marks":5,"permittedMarks":[0,5]},{"id":"part-2","verbatim":"Advantage 2","marks":5,"permittedMarks":[0,5]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2012, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2012 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2012-cl-q1-b-ii", topicId: "lca-office-admin-and-customer-0-0", conceptId: "lca-office-admin-and-customer-loyalty-cards",
+    section: "Q1", questionRef: "2012 CL Q1(b)(ii)",
+    stem: "In Ireland, many large supermarkets offer loyalty cards to consumers.",
+    questionText: "Give two advantages of loyalty cards for supermarkets.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Supermarkets Creates customer loyalty Gives information to supermarket on spending patterns (5 × 4)", marks: 10, permittedMarks: [0,5,10], parts: [{"id":"part-1","verbatim":"Advantage 1","marks":5,"permittedMarks":[0,5]},{"id":"part-2","verbatim":"Advantage 2","marks":5,"permittedMarks":[0,5]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2012, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2012 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2012-cl-q1-c", topicId: "lca-office-admin-and-customer-0-0", conceptId: "lca-office-admin-and-customer-online-shopping",
+    section: "Q1", questionRef: "2012 CL Q1(c)",
+    questionText: "Many consumer purchases are now made over the internet on sites such as Amazon.com or eBay. Explain two security measures that you would use to ensure that such internet transactions are safe.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Check that the website is secure, e.g. padlock symbol Protect your password – don’t use an obvious one Use a reliable website Use a prepaid credit card (5 × 2)", marks: 10, permittedMarks: [0,5,10], parts: [{"id":"part-1","verbatim":"Measure 1","marks":5,"permittedMarks":[0,5]},{"id":"part-2","verbatim":"Measure 2","marks":5,"permittedMarks":[0,5]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2012, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2012 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2012-cl-q2-a", topicId: "lca-office-admin-and-customer-0-0", conceptId: "lca-office-admin-and-customer-customer-care",
+    section: "Q2", questionRef: "2012 CL Q2(a)",
+    questionText: "Give two reasons why a salesperson should always treat a customer with courtesy and respect.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Repeat purchasing Take pride in doing your job well (5 × 2)", marks: 10, permittedMarks: [0,5,10], parts: [{"id":"part-1","verbatim":"Reason 1","marks":5,"permittedMarks":[0,5]},{"id":"part-2","verbatim":"Reason 2","marks":5,"permittedMarks":[0,5]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2012, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2012 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2012-cl-q2-b-i", topicId: "lca-office-admin-and-customer-0-0", conceptId: "lca-office-admin-and-customer-consumer-law",
+    section: "Q2", questionRef: "2012 CL Q2(b)(i)",
+    stem: "As a sales assistant, explain how under consumer law you would deal with each of the following situations.",
+    questionText: "A customer wishes to return a blue dress which she purchased for €90 three days ago. She has now changed her mind and does not like the colour of the dress. She has a receipt and is seeking a refund.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "The dress is of merchantable quality and under the Sale of Goods and Supply of Services Act 1980. There is no obligation on the shop to offer a replacement, repair or refund. As a gesture of goodwill, ask the customer to pick a replacement dress.", marks: 15, permittedMarks: [0,15] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2012, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2012 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2012-cl-q2-b-ii", topicId: "lca-office-admin-and-customer-0-0", conceptId: "lca-office-admin-and-customer-consumer-law",
+    section: "Q2", questionRef: "2012 CL Q2(b)(ii)",
+    stem: "As a sales assistant, explain how under consumer law you would deal with each of the following situations.",
+    questionText: "On 11 June 2012, Martin Kenny saw a Fujitsu laptop (Model No. 55) on display in the Sligo branch of ICT Stores Ltd for €380. He bought the laptop and it was given to him in a box. On opening the box at home, he found that the laptop was not the same one as displayed in the shop or as displayed on the box. He has returned to the shop with the laptop and his debit card receipt.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Under the Sale of Goods and Supply of Services Act 1980, goods should be as described. Martin, on those grounds, would be entitled to a refund. Offer Martin the correct laptop and apologise for the inconvenience caused. Offer a small gift as a gesture of good will (15 × 2).", marks: 15, permittedMarks: [0,15] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2012, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2012 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2012-cl-q2-c-i", topicId: "lca-office-admin-and-customer-0-0", conceptId: "lca-office-admin-and-customer-purchase-decisions",
+    section: "Q2", questionRef: "2012 CL Q2(c)(i)",
+    questionText: "Identify four factors which a consumer should take into account when purchasing a new washing machine.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Visit a number of shops and compare prices. Examine the washing machine carefully and ask questions. Make sure that the washing machine suits your requirements. Buy from a reputable outlet which will provide you with a good after- sales service including parts if the machine breaks down. (4 ×3)", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Factor 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Factor 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Factor 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Factor 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2012, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2012 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2012-cl-q2-c-ii", topicId: "lca-office-admin-and-customer-0-0", conceptId: "lca-office-admin-and-customer-retail-developments",
+    section: "Q2", questionRef: "2012 CL Q2(c)(ii)",
+    questionText: "Explain two modern developments in retailing.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Increase in the popularity of franchising Increase in popularity of discount stores, e.g. €2 shops Increase in the number of retailers closing down Increase in the popularity of online shopping Bar codes (2 × 4)", marks: 8, permittedMarks: [0,4,8], parts: [{"id":"part-1","verbatim":"Development 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Development 2","marks":4,"permittedMarks":[0,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2012, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2012 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2012-cl-q3-a", topicId: "lca-office-admin-and-customer-1-0", conceptId: "lca-office-admin-and-customer-alphabetical-filing",
+    section: "Q3", questionRef: "2012 CL Q3(a)",
+    questionText: "Place the following names in alphabetical order of surnames and also, where necessary, in order of first name.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 30,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "(i) Marion Wall\n(ii) Tom Wall\n(iii) Louise Walsh\n(iv) Pat Walsh\n(v) John Ward\n(vi) Michael Ward\n(vii) Mary Warde\n(viii) Ann Wills\n(ix) Mary Wills\n(x) Patricia Wills", marks: 30, permittedMarks: [0,3,6,9,12,15,18,21,24,27,30], parts: [{"id":"part-1","verbatim":"Name 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Name 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Name 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Name 4","marks":3,"permittedMarks":[0,3]},{"id":"part-5","verbatim":"Name 5","marks":3,"permittedMarks":[0,3]},{"id":"part-6","verbatim":"Name 6","marks":3,"permittedMarks":[0,3]},{"id":"part-7","verbatim":"Name 7","marks":3,"permittedMarks":[0,3]},{"id":"part-8","verbatim":"Name 8","marks":3,"permittedMarks":[0,3]},{"id":"part-9","verbatim":"Name 9","marks":3,"permittedMarks":[0,3]},{"id":"part-10","verbatim":"Name 10","marks":3,"permittedMarks":[0,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Names to file",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.18145,
+                            0.23753,
+                            0.80306,
+                            0.37411
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2012 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2012, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2012 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2012-cl-q3-b-i", topicId: "lca-office-admin-and-customer-1-0", conceptId: "lca-office-admin-and-customer-email",
+    section: "Q3", questionRef: "2012 CL Q3(b)(i)",
+    questionText: "Your boss has requested you to draft an e-mail to Ms Pat Hurley confirming that her interview for the position of office assistant has been rearranged for 15 June 2012 at 11am in The Old Harbour Hotel. Her e-mail address is: phurley1@gmail.com. Draft the e-mail in the space below.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "To: phurley1@gmail.com\nSubject: Interview for position of office clerk\nMs Hurley\nI wish to confirm that your interview for the position of office clerk has been rearranged for 15 June at 11am in The Old Harbour Hotel.\nCandidate’s name\n(2 × 6)", marks: 12, contextNote: "The paper names the position as office assistant. The sample email uses office clerk.", permittedMarks: [0,2,4,6,8,10,12], parts: [{"id":"part-1","verbatim":"Detail 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Detail 2","marks":2,"permittedMarks":[0,2]},{"id":"part-3","verbatim":"Detail 3","marks":2,"permittedMarks":[0,2]},{"id":"part-4","verbatim":"Detail 4","marks":2,"permittedMarks":[0,2]},{"id":"part-5","verbatim":"Detail 5","marks":2,"permittedMarks":[0,2]},{"id":"part-6","verbatim":"Detail 6","marks":2,"permittedMarks":[0,2]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2012, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2012 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2012-cl-q3-b-ii", topicId: "lca-office-admin-and-customer-1-0", conceptId: "lca-office-admin-and-customer-email",
+    section: "Q3", questionRef: "2012 CL Q3(b)(ii)",
+    questionText: "Explain two advantages of electronic mail (e-mail) as a method of communication.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Message can be sent quickly to the intended recipient Record of message is saved Message can be sent outside of normal business hours (2 × 2)", marks: 4, permittedMarks: [0,2,4], parts: [{"id":"part-1","verbatim":"Advantage 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Advantage 2","marks":2,"permittedMarks":[0,2]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2012, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2012 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2012-cl-q3-c-i", topicId: "lca-office-admin-and-customer-1-0", conceptId: "lca-office-admin-and-customer-organisation-chart",
+    section: "Q3", questionRef: "2012 CL Q3(c)(i)",
+    questionText: "Barry Printers Ltd is a private limited company with the following departments: wages, accounts, and purchasing. The shareholders have recently appointed a new managing director to run the company. Complete the organisational chart for Barry Printers Ltd.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "2 marks for each correct entry (2 × 5)\nShareholders\nManaging director\nWages department · Accounts department · Purchasing department", marks: 10, permittedMarks: [0,2,4,6,8,10], parts: [{"id":"part-1","verbatim":"Entry 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Entry 2","marks":2,"permittedMarks":[0,2]},{"id":"part-3","verbatim":"Entry 3","marks":2,"permittedMarks":[0,2]},{"id":"part-4","verbatim":"Entry 4","marks":2,"permittedMarks":[0,2]},{"id":"part-5","verbatim":"Entry 5","marks":2,"permittedMarks":[0,2]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Organisational chart",
+          "pages": [
+                7
+          ],
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.09912,
+                            0.3171,
+                            0.94923,
+                            0.72447
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2012 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2012, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2012 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2012-cl-q3-c-ii", topicId: "lca-office-admin-and-customer-1-0", conceptId: "lca-office-admin-and-customer-purchasing",
+    section: "Q3", questionRef: "2012 CL Q3(c)(ii)",
+    questionText: "Identify two tasks which are carried out in the purchasing department of Barry Printers Ltd.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Seeking quotations from suppliers Ordering goods from suppliers (2 × 2)", marks: 4, permittedMarks: [0,2,4], parts: [{"id":"part-1","verbatim":"Task 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Task 2","marks":2,"permittedMarks":[0,2]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2012, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2012 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2012-cl-q4-a", topicId: "lca-office-admin-and-customer-1-0", conceptId: "lca-office-admin-and-customer-filing",
+    section: "Q4", questionRef: "2012 CL Q4(a)",
+    questionText: "Give three reasons why an efficient filing system is important in an office.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "(i) To ensure that documents can be easily retrieved. (ii) So that important documents do not get lost. (iii) To have a record of all transactions. (iv) Need to keep receipts as proof of payment (3 × 4)", marks: 12, permittedMarks: [0,4,8,12], parts: [{"id":"part-1","verbatim":"Reason 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Reason 2","marks":4,"permittedMarks":[0,4]},{"id":"part-3","verbatim":"Reason 3","marks":4,"permittedMarks":[0,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2012, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2012 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2012-cl-q4-b-i", topicId: "lca-office-admin-and-customer-1-0", conceptId: "lca-office-admin-and-customer-filing",
+    section: "Q4", questionRef: "2012 CL Q4(b)(i)",
+    stem: "Suggest a suitable method of filing for each of the following and give a reason for your answer.",
+    questionText: "10502, 30287, 10479, 30167",
+    tariffModel: {"kind":"fixed"}, totalMarks: 7,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Method: Numerical Reason: It is easy to find a numbered file if stored in this way using six digits.", marks: 7, contextNote: "The sample reason refers to six digits. Each number in the paper has five.", permittedMarks: [0,3,4,7], parts: [{"id":"part-1","verbatim":"Method of filing","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Reason","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2012, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2012 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2012-cl-q4-b-ii", topicId: "lca-office-admin-and-customer-1-0", conceptId: "lca-office-admin-and-customer-filing",
+    section: "Q4", questionRef: "2012 CL Q4(b)(ii)",
+    stem: "Suggest a suitable method of filing for each of the following and give a reason for your answer.",
+    questionText: "Customer complaints, personnel records, quotations",
+    tariffModel: {"kind":"fixed"}, totalMarks: 7,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Method: Subject Reason: Similar items should be stored together.", marks: 7, permittedMarks: [0,3,4,7], parts: [{"id":"part-1","verbatim":"Method of filing","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Reason","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2012, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2012 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2012-cl-q4-b-iii", topicId: "lca-office-admin-and-customer-1-0", conceptId: "lca-office-admin-and-customer-filing",
+    section: "Q4", questionRef: "2012 CL Q4(b)(iii)",
+    stem: "Suggest a suitable method of filing for each of the following and give a reason for your answer.",
+    questionText: "Cork, Louth, Donegal, Mayo",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Method: Geographical Reason: It is easy to find a individual file if stored under a particular county. [7 (4 + 3); 7 (4 + 3); 6 (4 +2]", marks: 6, permittedMarks: [0,2,4,6], parts: [{"id":"part-1","verbatim":"Method of filing","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Reason","marks":2,"permittedMarks":[0,2]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2012, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2012 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2012-cl-q4-c", topicId: "lca-office-admin-and-customer-1-0", conceptId: "lca-office-admin-and-customer-telephone-message",
+    section: "Q4", questionRef: "2012 CL Q4(c)",
+    questionText: "You work as a receptionist for Murphy Financial Services Ltd. Compose the company message which customers will hear if they ring through when the telephone is unattended or if they ring outside of normal business hours.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 14,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Hello, this is Murphy Financial Services Ltd. Sorry, the phone is unattended at the moment. After the beep, please leave your name, phone number and message and we will get back to you as soon as possible. Thank you for calling. [2 + (3 × 4]", marks: 14, permittedMarks: [0,2,3,5,6,8,9,11,12,14], parts: [{"id":"part-1","verbatim":"Company name","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Detail 1","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Detail 2","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Detail 3","marks":3,"permittedMarks":[0,3]},{"id":"part-5","verbatim":"Detail 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2012, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2012 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2012-cl-q4-d-i", topicId: "lca-office-admin-and-customer-1-0", conceptId: "lca-office-admin-and-customer-office-layout",
+    section: "Q4", questionRef: "2012 CL Q4(d)(i)",
+    questionText: "Identify two different types of office layouts.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Open plan Landscaped Corridor/closed door (2 ×3)", marks: 6, permittedMarks: [0,3,6], parts: [{"id":"part-1","verbatim":"Layout 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Layout 2","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2012, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2012 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2012-cl-q4-d-ii", topicId: "lca-office-admin-and-customer-1-0", conceptId: "lca-office-admin-and-customer-headed-paper",
+    section: "Q4", questionRef: "2012 CL Q4(d)(ii)",
+    questionText: "List four pieces of information which are usually included on the headed paper of a business.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Name and address of business Telephone and fax numbers E-mail and website addresses Business logo (2 × 4)", marks: 8, permittedMarks: [0,2,4,6,8], parts: [{"id":"part-1","verbatim":"Detail 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Detail 2","marks":2,"permittedMarks":[0,2]},{"id":"part-3","verbatim":"Detail 3","marks":2,"permittedMarks":[0,2]},{"id":"part-4","verbatim":"Detail 4","marks":2,"permittedMarks":[0,2]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2012, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2012 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2012-cl-q5-a", topicId: "lca-office-admin-and-customer-2-0", conceptId: "lca-office-admin-and-customer-receipts-and-payments",
+    section: "Q5", questionRef: "2012 CL Q5(a)",
+    questionText: "You are Pat Taylor, the treasurer of Top Shots Snooker Club. Record the following transactions in an Analysed Receipts and Payments Book for the month of April 2012. Balance the total columns and total each analysis column at the end of April.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 40,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Analysed Receipts and Payments Book of Top Shots Snooker Club\nDate · Details · Total €\nApr 1 · Balance · 1250\nApr 5 · Lotto sales · 1840\nApr 14 · Membership fees · 600\nApr 21 · Lotto sales · 1580\nDate · Details · Total € · Competition prizes · Wages · Club lotto · Other\nApr 2 · Comp. prizes · 500 · Competition prizes 500\nApr 8 · Staff wages · 1600 · Wages 1600\nApr 15 · Lotto winner · 500 · Club lotto 500\nApr 20 · Repairs · 240 · Other 240\nApr 22 · Staff wages · 1600 · Wages 1600\nApr 29 · Lotto winner · 500 · Club lotto 500\nApr 30 · Balance c/d · 330\n5270 · 5270 · 500 · 3200 · 1000 · 240\nMay 1 · Balance b/d · 330", marks: 40, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40], parts: [{"id":"part-1","verbatim":"Date 1","marks":1,"permittedMarks":[0,1]},{"id":"part-2","verbatim":"Date 2","marks":1,"permittedMarks":[0,1]},{"id":"part-3","verbatim":"Date 3","marks":1,"permittedMarks":[0,1]},{"id":"part-4","verbatim":"Date 4","marks":1,"permittedMarks":[0,1]},{"id":"part-5","verbatim":"Figure 1","marks":1,"permittedMarks":[0,1]},{"id":"part-6","verbatim":"Figure 2","marks":1,"permittedMarks":[0,1]},{"id":"part-7","verbatim":"Figure 3","marks":1,"permittedMarks":[0,1]},{"id":"part-8","verbatim":"Figure 4","marks":1,"permittedMarks":[0,1]},{"id":"part-9","verbatim":"Figure 5","marks":1,"permittedMarks":[0,1]},{"id":"part-10","verbatim":"Figure 6","marks":1,"permittedMarks":[0,1]},{"id":"part-11","verbatim":"Figure 7","marks":1,"permittedMarks":[0,1]},{"id":"part-12","verbatim":"Figure 8","marks":1,"permittedMarks":[0,1]},{"id":"part-13","verbatim":"Figure 9","marks":1,"permittedMarks":[0,1]},{"id":"part-14","verbatim":"Figure 10","marks":1,"permittedMarks":[0,1]},{"id":"part-15","verbatim":"Figure 11","marks":1,"permittedMarks":[0,1]},{"id":"part-16","verbatim":"Figure 12","marks":1,"permittedMarks":[0,1]},{"id":"part-17","verbatim":"Figure 13","marks":1,"permittedMarks":[0,1]},{"id":"part-18","verbatim":"Figure 14","marks":1,"permittedMarks":[0,1]},{"id":"part-19","verbatim":"Figure 15","marks":1,"permittedMarks":[0,1]},{"id":"part-20","verbatim":"Figure 16","marks":1,"permittedMarks":[0,1]},{"id":"part-21","verbatim":"Detail 1","marks":1,"permittedMarks":[0,1]},{"id":"part-22","verbatim":"Detail 2","marks":1,"permittedMarks":[0,1]},{"id":"part-23","verbatim":"Detail 3","marks":1,"permittedMarks":[0,1]},{"id":"part-24","verbatim":"Detail 4","marks":1,"permittedMarks":[0,1]},{"id":"part-25","verbatim":"Detail 5","marks":1,"permittedMarks":[0,1]},{"id":"part-26","verbatim":"Detail 6","marks":1,"permittedMarks":[0,1]},{"id":"part-27","verbatim":"Detail 7","marks":1,"permittedMarks":[0,1]},{"id":"part-28","verbatim":"Detail 8","marks":1,"permittedMarks":[0,1]},{"id":"part-29","verbatim":"Detail 9","marks":1,"permittedMarks":[0,1]},{"id":"part-30","verbatim":"Detail 10","marks":1,"permittedMarks":[0,1]},{"id":"part-31","verbatim":"Total 1","marks":1,"permittedMarks":[0,1]},{"id":"part-32","verbatim":"Total 2","marks":1,"permittedMarks":[0,1]},{"id":"part-33","verbatim":"Total 3","marks":1,"permittedMarks":[0,1]},{"id":"part-34","verbatim":"Total 4","marks":1,"permittedMarks":[0,1]},{"id":"part-35","verbatim":"Total 5","marks":1,"permittedMarks":[0,1]},{"id":"part-36","verbatim":"Total 6","marks":1,"permittedMarks":[0,1]},{"id":"part-37","verbatim":"Balance c/d","marks":2,"permittedMarks":[0,2]},{"id":"part-38","verbatim":"Balance b/d","marks":2,"permittedMarks":[0,2]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Transactions and analysed receipts and payments book",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.05376,
+                            0.24584,
+                            0.94587,
+                            0.93824
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2012 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2012, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2012 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2012-cl-q5-b", topicId: "lca-office-admin-and-customer-2-0", conceptId: "lca-office-admin-and-customer-cheque",
+    section: "Q5", questionRef: "2012 CL Q5(b)",
+    questionText: "On 29 April 2012, Pat Taylor (the treasurer of Top Shots Snooker Club) paid €500 to the winner of the club lotto. The cheque is made payable to Alex Baxter and the cheque is crossed to make it as safe as possible. Complete the cheque and counterfoil.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "See completed cheque and counterfoil below\nDate · 29 April 2012\nBank of Ireland KILLARNEY, Co. KERRY 90-62-87\nTo · Alex Baxter\nDate · 29 April 2012\nBalance · € 830\nPay Alex Baxter · or order · euro euro euro\nThis cheque · €500\nFive hundred euro only · €500.00\nNew balance · €330\nTOP SHOTS SNOOKER CLUB\nCandidate’s name\n2780\n2780 · 906287 · 45690231", marks: 12, contextNote: "The marking table awards three marks for crossing the cheque. No crossing appears on the sample cheque.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12], parts: [{"id":"part-1","verbatim":"Cheque 1","marks":1,"permittedMarks":[0,1]},{"id":"part-2","verbatim":"Cheque 2","marks":1,"permittedMarks":[0,1]},{"id":"part-3","verbatim":"Cheque 3","marks":1,"permittedMarks":[0,1]},{"id":"part-4","verbatim":"Cheque 4","marks":1,"permittedMarks":[0,1]},{"id":"part-5","verbatim":"Cheque 5","marks":1,"permittedMarks":[0,1]},{"id":"part-6","verbatim":"Counterfoil 1","marks":1,"permittedMarks":[0,1]},{"id":"part-7","verbatim":"Counterfoil 2","marks":1,"permittedMarks":[0,1]},{"id":"part-8","verbatim":"Counterfoil 3","marks":1,"permittedMarks":[0,1]},{"id":"part-9","verbatim":"Counterfoil 4","marks":1,"permittedMarks":[0,1]},{"id":"part-10","verbatim":"Crossing","marks":3,"permittedMarks":[0,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Cheque and counterfoil",
+          "pages": [
+                11
+          ],
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0.06384,
+                            0.15914,
+                            0.94083,
+                            0.45724
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2012 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2012, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2012 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2012-cl-q5-c", topicId: "lca-office-admin-and-customer-2-0", conceptId: "lca-office-admin-and-customer-spreadsheet",
+    section: "Q5", questionRef: "2012 CL Q5(c) — Explanation",
+    questionText: "Explain the term spreadsheet. Include the name of a spreadsheet program in your answer.",
+    practiceFocus: "Explanation",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "A computer program for preparing accounts", marks: 5, permittedMarks: [0,5] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2012, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2012 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2012-cl-q5-c-2", topicId: "lca-office-admin-and-customer-2-0", conceptId: "lca-office-admin-and-customer-spreadsheet",
+    section: "Q5", questionRef: "2012 CL Q5(c) — Example",
+    questionText: "Explain the term spreadsheet. Include the name of a spreadsheet program in your answer.",
+    practiceFocus: "Example",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Example: Excel", marks: 3, permittedMarks: [0,3] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2012, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2012 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2012-cl-q6-a-i", topicId: "lca-office-admin-and-customer-2-0", conceptId: "lca-office-admin-and-customer-outgoing-post",
+    section: "Q6", questionRef: "2012 CL Q6(a)(i)",
+    questionText: "Record the following information in the Outgoing Postage Book of Doyle Recycling Ltd for 12 June 2012.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 35,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 35, contextNote: "The scheme refers to an Outgoing Postage Book but does not print the completed book. Each of the seven entries earns five marks.", permittedMarks: [0,5,10,15,20,25,30,35], parts: [{"id":"part-1","verbatim":"Entry 1","marks":5,"permittedMarks":[0,5]},{"id":"part-2","verbatim":"Entry 2","marks":5,"permittedMarks":[0,5]},{"id":"part-3","verbatim":"Entry 3","marks":5,"permittedMarks":[0,5]},{"id":"part-4","verbatim":"Entry 4","marks":5,"permittedMarks":[0,5]},{"id":"part-5","verbatim":"Entry 5","marks":5,"permittedMarks":[0,5]},{"id":"part-6","verbatim":"Entry 6","marks":5,"permittedMarks":[0,5]},{"id":"part-7","verbatim":"Entry 7","marks":5,"permittedMarks":[0,5]}], unprinted: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Post to record and outgoing postage book",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.10416,
+                            0.17696,
+                            0.89883,
+                            0.89786
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2012 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2012, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2012 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2012-cl-q6-a-ii", topicId: "lca-office-admin-and-customer-2-0", conceptId: "lca-office-admin-and-customer-outgoing-post",
+    section: "Q6", questionRef: "2012 CL Q6(a)(ii)",
+    questionText: "On 12 June 2012, what was the total cost for the outgoing post?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 5, contextNote: "The scheme gives five marks for the total. No total is printed.", permittedMarks: [0,5], unprinted: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Outgoing post on 12 June 2012",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.12432,
+                            0.17696,
+                            0.82491,
+                            0.36461
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2012 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2012, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2012 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2012-cl-q6-b-i", topicId: "lca-office-admin-and-customer-2-0", conceptId: "lca-office-admin-and-customer-timekeeping",
+    section: "Q6", questionRef: "2012 CL Q6(b)(i)",
+    questionText: "Give two reasons why good timekeeping is important in the workplace.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "To ensure that consumers receive a good service. To ensure high level of productivity in a business", marks: 6, permittedMarks: [0,3,6], parts: [{"id":"part-1","verbatim":"Reason 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Reason 2","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2012, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2012 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2012-cl-q6-b-ii", topicId: "lca-office-admin-and-customer-2-0", conceptId: "lca-office-admin-and-customer-timekeeping",
+    section: "Q6", questionRef: "2012 CL Q6(b)(ii)",
+    questionText: "Identify one method of monitoring timekeeping in the workplace.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Clock in, clock out Sign in, sign out book", marks: 4, permittedMarks: [0,4] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2012, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2012 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2012-cl-q6-c-i", topicId: "lca-office-admin-and-customer-2-0", conceptId: "lca-office-admin-and-customer-fire-safety",
+    section: "Q6", questionRef: "2012 CL Q6(c)(i)",
+    questionText: "List two pieces of fire-safety equipment in the workplace.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Fire extinguisher Fire hose", marks: 4, permittedMarks: [0,2,4], parts: [{"id":"part-1","verbatim":"Piece of equipment 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Piece of equipment 2","marks":2,"permittedMarks":[0,2]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2012, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2012 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2012-cl-q6-c-ii", topicId: "lca-office-admin-and-customer-2-0", conceptId: "lca-office-admin-and-customer-health-and-safety",
+    section: "Q6", questionRef: "2012 CL Q6(c)(ii)",
+    questionText: "Explain two duties of an employee under the Health and Safety at Work Act.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "To take reasonable care of their own health, safety and welfare Use protective clothing and equipment provided Report any defects/ hazards which might endanger health and safety", marks: 6, permittedMarks: [0,3,6], parts: [{"id":"part-1","verbatim":"Duty 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Duty 2","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2012, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2012 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2012-cl-q7-a", topicId: "lca-office-admin-and-customer-3-0", conceptId: "lca-office-admin-and-customer-consumer-law",
+    section: "Q7", questionRef: "2012 CL Q7(a)",
+    questionText: "Tick one of the boxes for each sentence to show whether it is true or false.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 20,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "True, False, False, False, True (4 × 5)", marks: 20, permittedMarks: [0,4,8,12,16,20], parts: [{"id":"part-1","verbatim":"Statement 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Statement 2","marks":4,"permittedMarks":[0,4]},{"id":"part-3","verbatim":"Statement 3","marks":4,"permittedMarks":[0,4]},{"id":"part-4","verbatim":"Statement 4","marks":4,"permittedMarks":[0,4]},{"id":"part-5","verbatim":"Statement 5","marks":4,"permittedMarks":[0,4]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "True or false",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.11088,
+                            0.20665,
+                            0.94083,
+                            0.47625
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2012 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2012, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2012 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2012-cl-q7-b-i", topicId: "lca-office-admin-and-customer-3-0", conceptId: "lca-office-admin-and-customer-apr",
+    section: "Q7", questionRef: "2012 CL Q7(b)(i)",
+    questionText: "What do the letters APR stand for?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "APR Annual Percentage Rate (2 × 3)", marks: 6, permittedMarks: [0,2,4,6], parts: [{"id":"part-1","verbatim":"Word 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Word 2","marks":2,"permittedMarks":[0,2]},{"id":"part-3","verbatim":"Word 3","marks":2,"permittedMarks":[0,2]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2012, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2012 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2012-cl-q7-b-ii", topicId: "lca-office-admin-and-customer-3-0", conceptId: "lca-office-admin-and-customer-apr",
+    section: "Q7", questionRef: "2012 CL Q7(b)(ii)",
+    questionText: "Give one reason why APR is important for consumers.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "APR informs consumers of the true cost of borrowing It is calculated by expressing all interest plus other charges as a % of the reducing balance of a loan (1 x 6)", marks: 6, permittedMarks: [0,6] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2012, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2012 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2012-cl-q7-c-i", topicId: "lca-office-admin-and-customer-3-0", conceptId: "lca-office-admin-and-customer-trade-unions",
+    section: "Q7", questionRef: "2012 CL Q7(c)(i)",
+    questionText: "Give two advantages of a trade union for employees.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Protect employees Represent employees in talks with employers Ensure workers are treated fairly (4 × 2)", marks: 8, permittedMarks: [0,4,8], parts: [{"id":"part-1","verbatim":"Advantage 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Advantage 2","marks":4,"permittedMarks":[0,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2012, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2012 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2012-cl-q7-c-ii", topicId: "lca-office-admin-and-customer-3-0", conceptId: "lca-office-admin-and-customer-trade-unions",
+    section: "Q7", questionRef: "2012 CL Q7(c)(ii)",
+    questionText: "Give one example of a well-known trade union in Ireland.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "SIPTU Mandate (4 × 1)", marks: 4, permittedMarks: [0,4] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2012, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2012 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2012-cl-q7-d", topicId: "lca-office-admin-and-customer-3-0", conceptId: "lca-office-admin-and-customer-mark-up",
+    section: "Q7", questionRef: "2012 CL Q7(d)",
+    questionText: "Calculate the profit and percentage (%) mark-up on the following goods.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 16,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Cost price € · Selling price € · Profit · Percentage % mark up\n€ · € · € · €\n300 · 375 · 75 · 25%\n60 · 90 · 30 · 50%\n120 · 192 · 72 · 60%\n150 · 195 · 45 · 30%\nProfit (1 × 4)\nMark-up: (3 × 4)", marks: 16, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16], parts: [{"id":"part-1","verbatim":"Profit 1","marks":1,"permittedMarks":[0,1]},{"id":"part-2","verbatim":"Mark-up 1","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Profit 2","marks":1,"permittedMarks":[0,1]},{"id":"part-4","verbatim":"Mark-up 2","marks":3,"permittedMarks":[0,3]},{"id":"part-5","verbatim":"Profit 3","marks":1,"permittedMarks":[0,1]},{"id":"part-6","verbatim":"Mark-up 3","marks":3,"permittedMarks":[0,3]},{"id":"part-7","verbatim":"Profit 4","marks":1,"permittedMarks":[0,1]},{"id":"part-8","verbatim":"Mark-up 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Profit and mark-up",
+          "pages": [
+                15
+          ],
+          "regions": [
+                {
+                      "p": 15,
+                      "r": [
+                            0.06384,
+                            0.42993,
+                            0.94083,
+                            0.65558
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2012 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2012, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2012 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2012-cl-q8-a-i", topicId: "lca-office-admin-and-customer-3-0", conceptId: "lca-office-admin-and-customer-vat",
+    section: "Q8", questionRef: "2012 CL Q8(a)(i)",
+    questionText: "What do the letters VAT stand for?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Value Added Tax (3 × 3)", marks: 9, permittedMarks: [0,3,6,9], parts: [{"id":"part-1","verbatim":"Word 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Word 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Word 3","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2012, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2012 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2012-cl-q8-a-ii", topicId: "lca-office-admin-and-customer-3-0", conceptId: "lca-office-admin-and-customer-vat",
+    section: "Q8", questionRef: "2012 CL Q8(a)(ii)",
+    questionText: "What organisation collects VAT from businesses on behalf of the government?",
+    tariffModel: {"kind":"orderedSplit","notation":"3 + 2"}, totalMarks: 5,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "The Revenue Commissioners/Revenue (3 + 2)", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2012, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2012 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2012-cl-q8-b", topicId: "lca-office-admin-and-customer-3-0", conceptId: "lca-office-admin-and-customer-vat",
+    section: "Q8", questionRef: "2012 CL Q8(b)",
+    questionText: "Calculate the total cost excluding VAT, VAT@ 23% and the total cost for each of the following items.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 36,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Quantity · Description · Cost per unit · Total cost excluding VAT · VAT @ 23% · Total cost\n€ · € · € · €\n6 · Coffee tables · 150 · 900 · 207 · 1,107\n4 · Suites of furniture · 1250 · 5000 · 1150 · 6,150\n5 · Televisions · 400 · 2000 · 460 · 2,460\n8 · Electric kettles · 30 · 240 · 55.20 · 295.20", marks: 36, permittedMarks: [0,3,6,9,12,15,18,21,24,27,30,33,36], parts: [{"id":"part-1","verbatim":"Excluding VAT 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"VAT 1","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Total 1","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Excluding VAT 2","marks":3,"permittedMarks":[0,3]},{"id":"part-5","verbatim":"VAT 2","marks":3,"permittedMarks":[0,3]},{"id":"part-6","verbatim":"Total 2","marks":3,"permittedMarks":[0,3]},{"id":"part-7","verbatim":"Excluding VAT 3","marks":3,"permittedMarks":[0,3]},{"id":"part-8","verbatim":"VAT 3","marks":3,"permittedMarks":[0,3]},{"id":"part-9","verbatim":"Total 3","marks":3,"permittedMarks":[0,3]},{"id":"part-10","verbatim":"Excluding VAT 4","marks":3,"permittedMarks":[0,3]},{"id":"part-11","verbatim":"VAT 4","marks":3,"permittedMarks":[0,3]},{"id":"part-12","verbatim":"Total 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Cost and VAT",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.06216,
+                            0.39549,
+                            0.93411,
+                            0.64371
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2012 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2012, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2012 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2012-cl-q8-c", topicId: "lca-office-admin-and-customer-3-0", conceptId: "lca-office-admin-and-customer-chain-of-distribution",
+    section: "Q8", questionRef: "2012 CL Q8(c)",
+    questionText: "Explain the following terms.\nWholesaler:\nRetailer:",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Wholesaler: Buys in bulk from manufacturer\nRetailer: Sells in small quantities/convenient amounts to consumers\nDifference: A wholesaler generally doesn’t deal directly with a consumer.\nA cash and carry wholesaler doesn’t give credit.\nA retailer may give credit to consumers", marks: 10, contextNote: "The scheme includes the difference between the two terms in its ten marks.", permittedMarks: [0,5,10], parts: [{"id":"part-1","verbatim":"Wholesaler","marks":5,"permittedMarks":[0,5]},{"id":"part-2","verbatim":"Retailer","marks":5,"permittedMarks":[0,5]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2011, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2011 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2011-cl-q1-a-i", topicId: "lca-office-admin-and-customer-0-0", conceptId: "lca-office-admin-and-customer-chain-of-distribution",
+    section: "Q1", questionRef: "2011 CL Q1(a)(i)",
+    questionText: "Consumers, retailers, manufacturers and wholesalers are members of the chain of distribution. Draw a suitable chain of distribution, using the diagram below, which includes all of these members.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 16,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Manufacturer\nWholesaler\nRetailer\nConsumer", marks: 16, permittedMarks: [0,4,8,12,16], parts: [{"id":"part-1","verbatim":"Member 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Member 2","marks":4,"permittedMarks":[0,4]},{"id":"part-3","verbatim":"Member 3","marks":4,"permittedMarks":[0,4]},{"id":"part-4","verbatim":"Member 4","marks":4,"permittedMarks":[0,4]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Chain of distribution",
+          "pages": [
+                2
+          ],
+          "regions": [
+                {
+                      "p": 2,
+                      "r": [
+                            0.25033,
+                            0.23515,
+                            0.7241,
+                            0.71378
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2011 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2011, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2011 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2011-cl-q1-a-ii", topicId: "lca-office-admin-and-customer-0-0", conceptId: "lca-office-admin-and-customer-cash-and-carry",
+    section: "Q1", questionRef: "2011 CL Q1(a)(ii)",
+    questionText: "Many wholesalers operate on a cash-and-carry basis. Briefly explain what this means.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "No credit given to retailers No delivery service provided", marks: 12, permittedMarks: [0,6,12], parts: [{"id":"part-1","verbatim":"Point 1","marks":6,"permittedMarks":[0,6]},{"id":"part-2","verbatim":"Point 2","marks":6,"permittedMarks":[0,6]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2011, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2011 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2011-cl-q1-b", topicId: "lca-office-admin-and-customer-0-0", conceptId: "lca-office-admin-and-customer-customer-complaint",
+    section: "Q1", questionRef: "2011 CL Q1(b)",
+    questionText: "You work as a sales assistant in a shoe shop. A customer, who bought a pair of shoes three days ago, is seeking a refund because the sole on one of the shoes is falling off. Outline four steps that you would take to deal with this situation.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 24,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "1 Check the shoes to see how serious the fault is. 2 Ask the customer politely if he or she has a receipt and check the date of the receipt. 3 Apologise to the customer because the complaint is genuine. 4 If the fault is minor, a repair service could be offered. 5 Otherwise, offer a replacement pair or a credit note. A refund would have to be approved by your manager.", marks: 24, permittedMarks: [0,6,12,18,24], parts: [{"id":"part-1","verbatim":"Step 1","marks":6,"permittedMarks":[0,6]},{"id":"part-2","verbatim":"Step 2","marks":6,"permittedMarks":[0,6]},{"id":"part-3","verbatim":"Step 3","marks":6,"permittedMarks":[0,6]},{"id":"part-4","verbatim":"Step 4","marks":6,"permittedMarks":[0,6]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2011, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2011 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2011-cl-q1-c", topicId: "lca-office-admin-and-customer-0-0", conceptId: "lca-office-admin-and-customer-security",
+    section: "Q1", questionRef: "2011 CL Q1(c)",
+    questionText: "Suggest two security measures that a filling station operating on a 24-hour basis should have.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Security cameras to record all activities at the premises. Time lock safes which cannot be opened. Night hatch for sales after 11pm.", marks: 8, permittedMarks: [0,4,8], parts: [{"id":"part-1","verbatim":"Measure 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Measure 2","marks":4,"permittedMarks":[0,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2011, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2011 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2011-cl-q2-a", topicId: "lca-office-admin-and-customer-0-0", conceptId: "lca-office-admin-and-customer-non-shop-retailing",
+    section: "Q2", questionRef: "2011 CL Q2(a)",
+    questionText: "Name two types of non-shop retailing.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "On-line selling Markets Door-to-door Mail order", marks: 8, permittedMarks: [0,4,8], parts: [{"id":"part-1","verbatim":"Type 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Type 2","marks":4,"permittedMarks":[0,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2011, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2011 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2011-cl-q2-b", topicId: "lca-office-admin-and-customer-0-0", conceptId: "lca-office-admin-and-customer-stocktaking",
+    section: "Q2", questionRef: "2011 CL Q2(b)",
+    questionText: "Outline five steps involved in doing a stocktake for a medium sized newsagent’s shop which also sells books.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 35,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "1 Employees work in pairs, one counting the stock and the other recording the information on stock sheets. 2 Each pair takes an area, for example books or magazines. 3 All goods are counted, including goods in storage or on window display. 4 All the stock sheets are collected at the end. 5 The totals of all the stocks are totted and a value put on them.", marks: 35, permittedMarks: [0,7,14,21,28,35], parts: [{"id":"part-1","verbatim":"Step 1","marks":7,"permittedMarks":[0,7]},{"id":"part-2","verbatim":"Step 2","marks":7,"permittedMarks":[0,7]},{"id":"part-3","verbatim":"Step 3","marks":7,"permittedMarks":[0,7]},{"id":"part-4","verbatim":"Step 4","marks":7,"permittedMarks":[0,7]},{"id":"part-5","verbatim":"Step 5","marks":7,"permittedMarks":[0,7]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2011, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2011 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2011-cl-q2-c-i", topicId: "lca-office-admin-and-customer-0-0", conceptId: "lca-office-admin-and-customer-franchising",
+    section: "Q2", questionRef: "2011 CL Q2(c)(i)",
+    questionText: "Explain franchising as a type of retailing.",
+    tariffModel: {"kind":"orderedSplit","notation":"5 + 4"}, totalMarks: 9,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "This is where the franchisee has the right to use another business idea in return for a fee (either a percentage of revenue or part of the profits). It is less risky than starting your own business.", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2011, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2011 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2011-cl-q2-c-ii", topicId: "lca-office-admin-and-customer-0-0", conceptId: "lca-office-admin-and-customer-franchising",
+    section: "Q2", questionRef: "2011 CL Q2(c)(ii)",
+    questionText: "Give two examples of franchise operations in Ireland.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "1 McDonalds 2 Easons", marks: 8, permittedMarks: [0,4,8], parts: [{"id":"part-1","verbatim":"Example 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Example 2","marks":4,"permittedMarks":[0,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2011, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2011 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2011-cl-q3-a", topicId: "lca-office-admin-and-customer-1-0", conceptId: "lca-office-admin-and-customer-alphabetical-filing",
+    section: "Q3", questionRef: "2011 CL Q3(a)",
+    questionText: "Place the following names in alphabetical order of surnames and also, where necessary, in order of first name.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 30,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "(i) Ann Fitzgerald\n(ii) John Fitzgerald\n(iii) Mary Fitzgerald\n(iv) Patrick Fitzgerald\n(v) Mary Fitzhenry\n(vi) Pat Fitzmaurice\n(vii) Tom Fitzmaurice\n(viii) Henry Fitzpatrick\n(ix) John Fitzpatrick\n(x) Lisa Fitzpatrick\nNote: For any attempt, say, first name in alphabetical order, allow 1 mark each. For example, Ann Fitzgerald, Henry Fitzpatrick, etc.", marks: 30, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,30], parts: [{"id":"part-1","verbatim":"Name 1","marks":3,"permittedMarks":[0,1,3]},{"id":"part-2","verbatim":"Name 2","marks":3,"permittedMarks":[0,1,3]},{"id":"part-3","verbatim":"Name 3","marks":3,"permittedMarks":[0,1,3]},{"id":"part-4","verbatim":"Name 4","marks":3,"permittedMarks":[0,1,3]},{"id":"part-5","verbatim":"Name 5","marks":3,"permittedMarks":[0,1,3]},{"id":"part-6","verbatim":"Name 6","marks":3,"permittedMarks":[0,1,3]},{"id":"part-7","verbatim":"Name 7","marks":3,"permittedMarks":[0,1,3]},{"id":"part-8","verbatim":"Name 8","marks":3,"permittedMarks":[0,1,3]},{"id":"part-9","verbatim":"Name 9","marks":3,"permittedMarks":[0,1,3]},{"id":"part-10","verbatim":"Name 10","marks":3,"permittedMarks":[0,1,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Names to file",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.18145,
+                            0.20428,
+                            0.83667,
+                            0.36817
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2011 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2011, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2011 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2011-cl-q3-b", topicId: "lca-office-admin-and-customer-1-0", conceptId: "lca-office-admin-and-customer-telephone-message",
+    section: "Q3", questionRef: "2011 CL Q3(b)",
+    questionText: "List five details you consider important to record when taking a message over the phone.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Details to record when taking a message over the phone. 1 The person’s name 2 Contact number 3 Message 4 Who the message is for 5 Date", marks: 10, permittedMarks: [0,2,4,6,8,10], parts: [{"id":"part-1","verbatim":"Detail 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Detail 2","marks":2,"permittedMarks":[0,2]},{"id":"part-3","verbatim":"Detail 3","marks":2,"permittedMarks":[0,2]},{"id":"part-4","verbatim":"Detail 4","marks":2,"permittedMarks":[0,2]},{"id":"part-5","verbatim":"Detail 5","marks":2,"permittedMarks":[0,2]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2011, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2011 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2011-cl-q3-c", topicId: "lca-office-admin-and-customer-1-0", conceptId: "lca-office-admin-and-customer-computer-packages",
+    section: "Q3", questionRef: "2011 CL Q3(c) — Spreadsheet",
+    questionText: "Suggest uses for each of the following types of computer packages.",
+    practiceFocus: "Spreadsheet",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Spreadsheet 1 Preparing budgets and forecasts 2 Calculations", marks: 10, permittedMarks: [0,5,10], parts: [{"id":"part-1","verbatim":"Use 1","marks":5,"permittedMarks":[0,5]},{"id":"part-2","verbatim":"Use 2","marks":5,"permittedMarks":[0,5]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2011, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2011 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2011-cl-q3-c-2", topicId: "lca-office-admin-and-customer-1-0", conceptId: "lca-office-admin-and-customer-computer-packages",
+    section: "Q3", questionRef: "2011 CL Q3(c) — Wordprocessing",
+    questionText: "Suggest uses for each of the following types of computer packages.",
+    practiceFocus: "Wordprocessing",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Wordprocessing 1 Letters and reports 2 Mailmerge", marks: 10, permittedMarks: [0,5,10], parts: [{"id":"part-1","verbatim":"Use 1","marks":5,"permittedMarks":[0,5]},{"id":"part-2","verbatim":"Use 2","marks":5,"permittedMarks":[0,5]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2011, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2011 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2011-cl-q4-a", topicId: "lca-office-admin-and-customer-1-0", conceptId: "lca-office-admin-and-customer-memo",
+    section: "Q4", questionRef: "2011 CL Q4(a)",
+    stem: "Tuesday, 14 June 2011",
+    questionText: "Prepare a memo from Ann Nolan (human resource manager) to the office staff, stating that a meeting will be held on Friday next at 4pm to take the names of staff members interested in attending a training course to upgrade their IT skills. Use today’s date.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 24,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "To: The office staff\nRe: Meeting\nFrom: Human Resource Manager\nDate: 9/6/11\nMessage: A meeting will be held on Friday next at 4 pm to take the names of staff members interested in attending a training course to upgrade their IT skills.\nSigned AN Other", marks: 24, contextNote: "The paper names Ann Nolan and asks for today’s date. The exam was on 14 June 2011. The sample uses the signature AN Other and the date 9/6/11.", permittedMarks: [0,3,6,9,12,15,18,21,24], parts: [{"id":"part-1","verbatim":"To","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Re","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"From","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Date","marks":3,"permittedMarks":[0,3]},{"id":"part-5","verbatim":"Signature","marks":3,"permittedMarks":[0,3]},{"id":"part-6","verbatim":"Point 1","marks":3,"permittedMarks":[0,3]},{"id":"part-7","verbatim":"Point 2","marks":3,"permittedMarks":[0,3]},{"id":"part-8","verbatim":"Point 3","marks":3,"permittedMarks":[0,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Memo",
+          "pages": [
+                7
+          ],
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.06552,
+                            0.24347,
+                            0.95427,
+                            0.90499
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2011 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2011, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2011 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2011-cl-q4-b", topicId: "lca-office-admin-and-customer-1-0", conceptId: "lca-office-admin-and-customer-department-tasks",
+    section: "Q4", questionRef: "2011 CL Q4(b) — Human Resources Department",
+    questionText: "What are the main tasks which take place in the following departments?",
+    practiceFocus: "Human Resources Department",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Human Resources Department 1 Hiring staff and filling vacancies 2 Providing training for new and existing employees", marks: 12, permittedMarks: [0,6,12], parts: [{"id":"part-1","verbatim":"Task 1","marks":6,"permittedMarks":[0,6]},{"id":"part-2","verbatim":"Task 2","marks":6,"permittedMarks":[0,6]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2011, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2011 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2011-cl-q4-b-2", topicId: "lca-office-admin-and-customer-1-0", conceptId: "lca-office-admin-and-customer-department-tasks",
+    section: "Q4", questionRef: "2011 CL Q4(b) — Wages Department",
+    questionText: "What are the main tasks which take place in the following departments?",
+    practiceFocus: "Wages Department",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Wages Department 1 Calculating gross wages and net wages (after deductions) 2 Printing off pay slips", marks: 12, permittedMarks: [0,6,12], parts: [{"id":"part-1","verbatim":"Task 1","marks":6,"permittedMarks":[0,6]},{"id":"part-2","verbatim":"Task 2","marks":6,"permittedMarks":[0,6]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2011, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2011 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2011-cl-q4-c-i", topicId: "lca-office-admin-and-customer-1-0", conceptId: "lca-office-admin-and-customer-filing",
+    section: "Q4", questionRef: "2011 CL Q4(c)(i)",
+    stem: "Which method of filing would you use in the following situations?",
+    questionText: "Cork, Limerick, Carlow",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Geographical", marks: 4, permittedMarks: [0,4] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2011, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2011 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2011-cl-q4-c-ii", topicId: "lca-office-admin-and-customer-1-0", conceptId: "lca-office-admin-and-customer-filing",
+    section: "Q4", questionRef: "2011 CL Q4(c)(ii)",
+    stem: "Which method of filing would you use in the following situations?",
+    questionText: "Keane, Cooney, Ryan",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Alphabetical", marks: 4, permittedMarks: [0,4] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2011, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2011 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2011-cl-q4-c-iii", topicId: "lca-office-admin-and-customer-1-0", conceptId: "lca-office-admin-and-customer-filing",
+    section: "Q4", questionRef: "2011 CL Q4(c)(iii)",
+    stem: "Which method of filing would you use in the following situations?",
+    questionText: "60, 40, 70",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Numerical", marks: 4, permittedMarks: [0,4] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2011, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2011 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2011-cl-q5-a", topicId: "lca-office-admin-and-customer-2-0", conceptId: "lca-office-admin-and-customer-workplace-safety",
+    section: "Q5", questionRef: "2011 CL Q5(a)",
+    questionText: "You have been appointed as the health and safety officer. Your workplace consists of a workshop, a warehouse and an office. List five things you would recommend to ensure a safe and healthy work environment.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 25,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "1 Be familiar with all exit routes. 2 If lifting heavy objects, bend your knees to avoid backache. 3 If using a computer, take regular breaks. 4 Have regular fire drills. 5 Sockets should not be overloaded. Electrical cables should be neat and tidy.", marks: 25, permittedMarks: [0,5,10,15,20,25], parts: [{"id":"part-1","verbatim":"Recommendation 1","marks":5,"permittedMarks":[0,5]},{"id":"part-2","verbatim":"Recommendation 2","marks":5,"permittedMarks":[0,5]},{"id":"part-3","verbatim":"Recommendation 3","marks":5,"permittedMarks":[0,5]},{"id":"part-4","verbatim":"Recommendation 4","marks":5,"permittedMarks":[0,5]},{"id":"part-5","verbatim":"Recommendation 5","marks":5,"permittedMarks":[0,5]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2011, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2011 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2011-cl-q5-b", topicId: "lca-office-admin-and-customer-2-0", conceptId: "lca-office-admin-and-customer-petty-cash-book",
+    section: "Q5", questionRef: "2011 CL Q5(b)",
+    questionText: "From the following information prepare the petty cash book for Value Wholesalers for the week ending 27 May, 2011. Use four analysis columns. You may use the outline given or any other suitable format.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 35,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Petty Cash Book\nDate · Details · Total\nDate · Details · Total · Postage and stationery · Refreshments · Travel · Other\n2011 · €\n2011 · € · € · € · € · €\n23 May · Bank · 100\n23 May · Tea and coffee · 9.60 · 9.60\n24 May · Postage · 5.50 · 5.50\nTaxi fare · 18.50 · 18.50\nEnvelopes · 2.50 · 2.50\n25 May · Washing-up liquid · 1.40 · 1.40\n26 May · Donation to local charity · 8.00 · 8.00\n27 May · Window cleaner · 24.00 · 24.00\nBalance c/d · 30.50\n100.00 · 100.00 · 8.00 · 9.60 · 18.50 · 33.40\n27 May · Balance b/d · 30.50", marks: 35, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35], parts: [{"id":"part-1","verbatim":"Date 1","marks":1,"permittedMarks":[0,1]},{"id":"part-2","verbatim":"Date 2","marks":1,"permittedMarks":[0,1]},{"id":"part-3","verbatim":"Date 3","marks":1,"permittedMarks":[0,1]},{"id":"part-4","verbatim":"Figure 1","marks":1,"permittedMarks":[0,1]},{"id":"part-5","verbatim":"Figure 2","marks":1,"permittedMarks":[0,1]},{"id":"part-6","verbatim":"Figure 3","marks":1,"permittedMarks":[0,1]},{"id":"part-7","verbatim":"Figure 4","marks":1,"permittedMarks":[0,1]},{"id":"part-8","verbatim":"Figure 5","marks":1,"permittedMarks":[0,1]},{"id":"part-9","verbatim":"Figure 6","marks":1,"permittedMarks":[0,1]},{"id":"part-10","verbatim":"Figure 7","marks":1,"permittedMarks":[0,1]},{"id":"part-11","verbatim":"Figure 8","marks":1,"permittedMarks":[0,1]},{"id":"part-12","verbatim":"Figure 9","marks":1,"permittedMarks":[0,1]},{"id":"part-13","verbatim":"Figure 10","marks":1,"permittedMarks":[0,1]},{"id":"part-14","verbatim":"Figure 11","marks":1,"permittedMarks":[0,1]},{"id":"part-15","verbatim":"Figure 12","marks":1,"permittedMarks":[0,1]},{"id":"part-16","verbatim":"Figure 13","marks":1,"permittedMarks":[0,1]},{"id":"part-17","verbatim":"Figure 14","marks":1,"permittedMarks":[0,1]},{"id":"part-18","verbatim":"Detail 1","marks":1,"permittedMarks":[0,1]},{"id":"part-19","verbatim":"Detail 2","marks":1,"permittedMarks":[0,1]},{"id":"part-20","verbatim":"Detail 3","marks":1,"permittedMarks":[0,1]},{"id":"part-21","verbatim":"Detail 4","marks":1,"permittedMarks":[0,1]},{"id":"part-22","verbatim":"Detail 5","marks":1,"permittedMarks":[0,1]},{"id":"part-23","verbatim":"Detail 6","marks":1,"permittedMarks":[0,1]},{"id":"part-24","verbatim":"Detail 7","marks":1,"permittedMarks":[0,1]},{"id":"part-25","verbatim":"Detail 8","marks":1,"permittedMarks":[0,1]},{"id":"part-26","verbatim":"Total 1","marks":1,"permittedMarks":[0,1]},{"id":"part-27","verbatim":"Total 2","marks":1,"permittedMarks":[0,1]},{"id":"part-28","verbatim":"Total 3","marks":1,"permittedMarks":[0,1]},{"id":"part-29","verbatim":"Total 4","marks":1,"permittedMarks":[0,1]},{"id":"part-30","verbatim":"Total 5","marks":1,"permittedMarks":[0,1]},{"id":"part-31","verbatim":"Total 6","marks":1,"permittedMarks":[0,1]},{"id":"part-32","verbatim":"Balance c/d","marks":2,"permittedMarks":[0,2]},{"id":"part-33","verbatim":"Balance b/d","marks":2,"permittedMarks":[0,2]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Transactions and petty cash book",
+          "pages": [
+                9,
+                10
+          ],
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.09912,
+                            0.47743,
+                            0.95595,
+                            0.80523
+                      ]
+                },
+                {
+                      "p": 10,
+                      "r": [
+                            0.02613,
+                            0.0672,
+                            0.95606,
+                            0.89043
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2011 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2011, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2011 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2011-cl-q6-a", topicId: "lca-office-admin-and-customer-2-0", conceptId: "lca-office-admin-and-customer-record-of-visitors",
+    section: "Q6", questionRef: "2011 CL Q6(a)",
+    stem: "Tuesday, 14 June 2011",
+    questionText: "You work as a receptionist for a hardware wholesalers. Your boss is out for the day. Your duties include keeping a record of all visitors to the business. On the form provided, record the visits for your boss. Use today’s date.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 30,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Name · Time · Organisation · Purpose · Action\nMichael Leonard · 9:40am · Morrow Ltd · Delivery of samples of new door locks · Asked him to call back next week\nSwift Couriers · 10:20am · Connor Engineering · Delivery of a package · Signed for it\nMark Reilly · 10:50am · Seeking sponsorship for summer festival · Will get back to him\nMary Connor · 11:30am · Enquiry about job vacancies · Asked her to send in her CV\nAnna Maloney · 2:40pm · Top Supplies Ltd · Sales call · Arranged a meeting for next week\nJim Smith · 3:30pm · Energy Solutions · To arrange a meeting · Will contact him with a suitable time", marks: 30, contextNote: "The paper names Swift Deliveries at 10:20am. The sample uses Swift Couriers for the same visit.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30], parts: [{"id":"part-1","verbatim":"Name 1","marks":1,"permittedMarks":[0,1]},{"id":"part-2","verbatim":"Name 2","marks":1,"permittedMarks":[0,1]},{"id":"part-3","verbatim":"Name 3","marks":1,"permittedMarks":[0,1]},{"id":"part-4","verbatim":"Name 4","marks":1,"permittedMarks":[0,1]},{"id":"part-5","verbatim":"Name 5","marks":1,"permittedMarks":[0,1]},{"id":"part-6","verbatim":"Name 6","marks":1,"permittedMarks":[0,1]},{"id":"part-7","verbatim":"Time 1","marks":1,"permittedMarks":[0,1]},{"id":"part-8","verbatim":"Time 2","marks":1,"permittedMarks":[0,1]},{"id":"part-9","verbatim":"Time 3","marks":1,"permittedMarks":[0,1]},{"id":"part-10","verbatim":"Time 4","marks":1,"permittedMarks":[0,1]},{"id":"part-11","verbatim":"Time 5","marks":1,"permittedMarks":[0,1]},{"id":"part-12","verbatim":"Time 6","marks":1,"permittedMarks":[0,1]},{"id":"part-13","verbatim":"Organisation 1","marks":1,"permittedMarks":[0,1]},{"id":"part-14","verbatim":"Organisation 2","marks":1,"permittedMarks":[0,1]},{"id":"part-15","verbatim":"Organisation 3","marks":1,"permittedMarks":[0,1]},{"id":"part-16","verbatim":"Organisation 4","marks":1,"permittedMarks":[0,1]},{"id":"part-17","verbatim":"Purpose 1","marks":1,"permittedMarks":[0,1]},{"id":"part-18","verbatim":"Purpose 2","marks":1,"permittedMarks":[0,1]},{"id":"part-19","verbatim":"Purpose 3","marks":1,"permittedMarks":[0,1]},{"id":"part-20","verbatim":"Purpose 4","marks":1,"permittedMarks":[0,1]},{"id":"part-21","verbatim":"Purpose 5","marks":1,"permittedMarks":[0,1]},{"id":"part-22","verbatim":"Purpose 6","marks":1,"permittedMarks":[0,1]},{"id":"part-23","verbatim":"Action 1","marks":1,"permittedMarks":[0,1]},{"id":"part-24","verbatim":"Action 2","marks":1,"permittedMarks":[0,1]},{"id":"part-25","verbatim":"Action 3","marks":1,"permittedMarks":[0,1]},{"id":"part-26","verbatim":"Action 4","marks":1,"permittedMarks":[0,1]},{"id":"part-27","verbatim":"Action 5","marks":1,"permittedMarks":[0,1]},{"id":"part-28","verbatim":"Action 6","marks":1,"permittedMarks":[0,1]},{"id":"part-29","verbatim":"Neatness","marks":2,"permittedMarks":[0,2]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Visits and record of visitors",
+          "pages": [
+                11
+          ],
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0.0588,
+                            0.21853,
+                            0.93915,
+                            0.88836
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2011 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2011, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2011 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2011-cl-q6-b", topicId: "lca-office-admin-and-customer-2-0", conceptId: "lca-office-admin-and-customer-outgoing-post",
+    section: "Q6", questionRef: "2011 CL Q6(b)",
+    questionText: "You work for Perry Insurance. Your duties include looking after outgoing post. Outline how you would deal with outgoing post.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 30,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "1 Check that all letters are signed and that enclosures (cheques and receipts) are attached. 2 Check to see that the address on the letter matches the address on the envelope. 3 Fold letters and enclosures neatly and place in an appropriate sized envelope. 4 Keep registered post separate. 5 Weigh heavy envelopes and use An Post guide to calculate postage.", marks: 30, permittedMarks: [0,6,12,18,24,30], parts: [{"id":"part-1","verbatim":"Step 1","marks":6,"permittedMarks":[0,6]},{"id":"part-2","verbatim":"Step 2","marks":6,"permittedMarks":[0,6]},{"id":"part-3","verbatim":"Step 3","marks":6,"permittedMarks":[0,6]},{"id":"part-4","verbatim":"Step 4","marks":6,"permittedMarks":[0,6]},{"id":"part-5","verbatim":"Step 5","marks":6,"permittedMarks":[0,6]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2011, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2011 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2011-cl-q7-a", topicId: "lca-office-admin-and-customer-3-0", conceptId: "lca-office-admin-and-customer-salesperson",
+    section: "Q7", questionRef: "2011 CL Q7(a)",
+    questionText: "List four personal qualities which a good salesperson should have.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 16,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Personal qualities 1 Good people skills and persuasive skills 2 Enthusiastic and energetic 3 Good knowledge of product and service 4 A convincing manner and being able to close a sale", marks: 16, permittedMarks: [0,4,8,12,16], parts: [{"id":"part-1","verbatim":"Quality 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Quality 2","marks":4,"permittedMarks":[0,4]},{"id":"part-3","verbatim":"Quality 3","marks":4,"permittedMarks":[0,4]},{"id":"part-4","verbatim":"Quality 4","marks":4,"permittedMarks":[0,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2011, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2011 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2011-cl-q7-b", topicId: "lca-office-admin-and-customer-3-0", conceptId: "lca-office-admin-and-customer-shop-signs",
+    section: "Q7", questionRef: "2011 CL Q7(b) — No returns during sales",
+    questionText: "The owner of a shop wishes to display some new signs. Advise the owner on the legality of each sign. Say whether the sign should be displayed or not and explain why.",
+    practiceFocus: "No returns during sales",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "1 No Reason: This sign implies that the consumer has no rights. If the goods are damaged or faulty, the consumer is entitled to return the goods and can get a repair or refund or replacement.", marks: 8, permittedMarks: [0,8] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2011, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2011 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2011-cl-q7-b-2", topicId: "lca-office-admin-and-customer-3-0", conceptId: "lca-office-admin-and-customer-shop-signs",
+    section: "Q7", questionRef: "2011 CL Q7(b) — Faulty goods must be returned to the manufacturer",
+    questionText: "The owner of a shop wishes to display some new signs. Advise the owner on the legality of each sign. Say whether the sign should be displayed or not and explain why.",
+    practiceFocus: "Faulty goods must be returned to the manufacturer",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "2 No Reason: The seller is responsible for whatever he or she sells and is required to deal with the consumer’s complaint.", marks: 8, permittedMarks: [0,8] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2011, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2011 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2011-cl-q7-b-3", topicId: "lca-office-admin-and-customer-3-0", conceptId: "lca-office-admin-and-customer-shop-signs",
+    section: "Q7", questionRef: "2011 CL Q7(b) — Cheques accepted only with a banker’s card",
+    questionText: "The owner of a shop wishes to display some new signs. Advise the owner on the legality of each sign. Say whether the sign should be displayed or not and explain why.",
+    practiceFocus: "Cheques accepted only with a banker’s card",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "3 Yes Reason: Retailers are entitled to display this sign. The cheque may bounce if there are no funds in the customer’s account and the retailer would be at a loss as a result.", marks: 8, permittedMarks: [0,8] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2011, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2011 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2011-cl-q7-c", topicId: "lca-office-admin-and-customer-3-0", conceptId: "lca-office-admin-and-customer-consumer-law",
+    section: "Q7", questionRef: "2011 CL Q7(c)",
+    questionText: "Tick one of the boxes for each sentence to show whether it is true or false.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 20,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "True; false; true; true; false", marks: 20, permittedMarks: [0,4,8,12,16,20], parts: [{"id":"part-1","verbatim":"Statement 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Statement 2","marks":4,"permittedMarks":[0,4]},{"id":"part-3","verbatim":"Statement 3","marks":4,"permittedMarks":[0,4]},{"id":"part-4","verbatim":"Statement 4","marks":4,"permittedMarks":[0,4]},{"id":"part-5","verbatim":"Statement 5","marks":4,"permittedMarks":[0,4]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "True or false",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.0924,
+                            0.30998,
+                            0.89715,
+                            0.61045
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2011 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2011, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2011 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2011-cl-q8-a", topicId: "lca-office-admin-and-customer-3-0", conceptId: "lca-office-admin-and-customer-profit-margin",
+    section: "Q8", questionRef: "2011 CL Q8(a)",
+    questionText: "Calculate the profit and percentage profit margin on each of the following.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 24,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Cost price · Selling price · Profit · Percentage profit margin\n€ · € · € · %\n420 · 500 · 80 · 16\n120 · 180 · 60 · 33⅓\n75 · 100 · 25 · 25\n288 · 360 · 72 · 20", marks: 24, contextNote: "The tariff says mark-ups. The question and worked answers use profit as a percentage of the selling price.", permittedMarks: [0,2,4,6,8,10,12,14,16,18,20,22,24], parts: [{"id":"part-1","verbatim":"Profit 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Margin 1","marks":4,"permittedMarks":[0,4]},{"id":"part-3","verbatim":"Profit 2","marks":2,"permittedMarks":[0,2]},{"id":"part-4","verbatim":"Margin 2","marks":4,"permittedMarks":[0,4]},{"id":"part-5","verbatim":"Profit 3","marks":2,"permittedMarks":[0,2]},{"id":"part-6","verbatim":"Margin 3","marks":4,"permittedMarks":[0,4]},{"id":"part-7","verbatim":"Profit 4","marks":2,"permittedMarks":[0,2]},{"id":"part-8","verbatim":"Margin 4","marks":4,"permittedMarks":[0,4]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Cost price and selling price",
+          "pages": [
+                15
+          ],
+          "regions": [
+                {
+                      "p": 15,
+                      "r": [
+                            0.09576,
+                            0.19002,
+                            0.84003,
+                            0.42993
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2011 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2011, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2011 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2011-cl-q8-b", topicId: "lca-office-admin-and-customer-3-0", conceptId: "lca-office-admin-and-customer-vat",
+    section: "Q8", questionRef: "2011 CL Q8(b)",
+    questionText: "Calculate 1 The cost excluding VAT (value added tax) 2 The VAT at 21% 3 The total",
+    tariffModel: {"kind":"fixed"}, totalMarks: 28,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Quantity · Description · Cost per unit · Total cost excluding VAT · VAT 21% · Total\n€ · € · € · €\n20 · Electric kettles · 20 · 400 · 84 · 484\n4 · DVD players · 225 · 900 · 189 · 1089\n2 · Plasma televisions · 650 · 1300 · 273 · 1573\n30 · Electric blankets · 20 · 600 · 126 · 726", marks: 28, contextNote: "The tariff and paper give 28 marks for (b) and 8 for (c). The totals under the sample answers read 24 and 12.", permittedMarks: [0,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,28], parts: [{"id":"part-1","verbatim":"Excluding VAT 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"VAT 1","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Total 1","marks":2,"permittedMarks":[0,2]},{"id":"part-4","verbatim":"Excluding VAT 2","marks":2,"permittedMarks":[0,2]},{"id":"part-5","verbatim":"VAT 2","marks":3,"permittedMarks":[0,3]},{"id":"part-6","verbatim":"Total 2","marks":2,"permittedMarks":[0,2]},{"id":"part-7","verbatim":"Excluding VAT 3","marks":2,"permittedMarks":[0,2]},{"id":"part-8","verbatim":"VAT 3","marks":3,"permittedMarks":[0,3]},{"id":"part-9","verbatim":"Total 3","marks":2,"permittedMarks":[0,2]},{"id":"part-10","verbatim":"Excluding VAT 4","marks":2,"permittedMarks":[0,2]},{"id":"part-11","verbatim":"VAT 4","marks":3,"permittedMarks":[0,3]},{"id":"part-12","verbatim":"Total 4","marks":2,"permittedMarks":[0,2]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Quantities and unit costs",
+          "pages": [
+                15
+          ],
+          "regions": [
+                {
+                      "p": 15,
+                      "r": [
+                            0.07728,
+                            0.5962,
+                            0.95259,
+                            0.79454
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2011 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2011, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2011 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2011-cl-q8-c", topicId: "lca-office-admin-and-customer-3-0", conceptId: "lca-office-admin-and-customer-impulse-buying",
+    section: "Q8", questionRef: "2011 CL Q8(c)",
+    questionText: "Impulse buying is",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Impulse buying is buying on the spur of the moment, without planning. An item catches your eye and you purchase it.", marks: 8, contextNote: "The tariff and paper give 8 marks. The figure under the sample answer is 12.", permittedMarks: [0,4,8], parts: [{"id":"part-1","verbatim":"Point 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Point 2","marks":4,"permittedMarks":[0,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2010, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2010 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2010-cl-q1-a", topicId: "lca-office-admin-and-customer-0-0", conceptId: "lca-office-admin-and-customer-customer-complaint",
+    section: "Q1", questionRef: "2010 CL Q1(a)",
+    questionText: "You work in a department store. A female customer wishes to return a pair of shoes which she purchased from your store two days ago. She has a receipt and claims that the shoes do not match the rest of her wedding outfit. She would like to replace the pair of shoes or get a refund. Outline four ways to handle this situation. Refer to consumer law in one of the points you make.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 20,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "(1) Check the customer’s receipt to see that she bought the shoes in the store. (2) Explain to her that she is not legally entitled to an exchange or a refund because the goods are of merchantable quality and fit for the purpose intended. (3) State that a change of mind does not entitle her to a refund or to an exchange (Sale of Goods Act 1980). (This point is essential). (4) As a gesture of goodwill, offer a credit note.", marks: 20, contextNote: "Grid 1 (mark out of 5) · attempt 1, poor 2, fair 3, good 4, excellent 5. The scheme requires the third point about a change of mind.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20], parts: [{"id":"part-1","verbatim":"Point 1","marks":5,"permittedMarks":[0,1,2,3,4,5]},{"id":"part-2","verbatim":"Point 2","marks":5,"permittedMarks":[0,1,2,3,4,5]},{"id":"part-3","verbatim":"Point 3","marks":5,"permittedMarks":[0,1,2,3,4,5]},{"id":"part-4","verbatim":"Point 4","marks":5,"permittedMarks":[0,1,2,3,4,5]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2010, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2010 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2010-cl-q1-b-i", topicId: "lca-office-admin-and-customer-0-0", conceptId: "lca-office-admin-and-customer-bar-code",
+    section: "Q1", questionRef: "2010 CL Q1(b)(i)",
+    questionText: "This marking below, seen on most products, is called",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "a bar code", marks: 4, permittedMarks: [0,4] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Marking on the product",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.36961,
+                            0.09857,
+                            0.60986,
+                            0.19952
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2010 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2010, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2010 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2010-cl-q1-b-ii", topicId: "lca-office-admin-and-customer-0-0", conceptId: "lca-office-admin-and-customer-bar-code",
+    section: "Q1", questionRef: "2010 CL Q1(b)(ii)",
+    questionText: "State three ways in which information contained on this strip can be used.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 18,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Any three of the following: (1) To scan prices at the checkout (2) To keep a record of stocks for each product (3) To be able to re-order stock automatically (4) Country of origin (5) Type of product", marks: 18, permittedMarks: [0,6,12,18], parts: [{"id":"part-1","verbatim":"Use 1","marks":6,"permittedMarks":[0,6]},{"id":"part-2","verbatim":"Use 2","marks":6,"permittedMarks":[0,6]},{"id":"part-3","verbatim":"Use 3","marks":6,"permittedMarks":[0,6]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Marking on the product",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.36961,
+                            0.09857,
+                            0.60986,
+                            0.19952
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2010 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2010, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2010 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2010-cl-q1-c", topicId: "lca-office-admin-and-customer-0-0", conceptId: "lca-office-admin-and-customer-shopping-location",
+    section: "Q1", questionRef: "2010 CL Q1(c)",
+    questionText: "Suggest three reasons why a customer might choose to shop in a town centre or a city centre rather than in an out-of-town shopping centre.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 18,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Any three of the following: (1) Wider choice of shops (2) Better selection of restaurants and coffee shops (3) Better public transport (4) Support local businesses (5) Easier to reach or lower transport costs (6) Greater variety of products (7) Better atmosphere", marks: 18, permittedMarks: [0,6,12,18], parts: [{"id":"part-1","verbatim":"Reason 1","marks":6,"permittedMarks":[0,6]},{"id":"part-2","verbatim":"Reason 2","marks":6,"permittedMarks":[0,6]},{"id":"part-3","verbatim":"Reason 3","marks":6,"permittedMarks":[0,6]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2010, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2010 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2010-cl-q2-a", topicId: "lca-office-admin-and-customer-0-0", conceptId: "lca-office-admin-and-customer-sales-promotion",
+    section: "Q2", questionRef: "2010 CL Q2(a)",
+    questionText: "You work as an assistant manager for a coffee shop which is located on a busy street. However, a number of local businesses and offices are letting staff go due to the economic downturn and your boss is concerned about the effect that this is having on his own business. Briefly outline three ways to your boss to keep attracting customers and to maintain sales.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 18,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Any three of the following: (1) Send circulars to local businesses offering special deals to employees of these businesses (2) Open earlier and close later (3) Special breakfast or lunch deal for regular customers (4) Lower prices (5) Loyalty cards or points", marks: 18, permittedMarks: [0,6,12,18], parts: [{"id":"part-1","verbatim":"Suggestion 1","marks":6,"permittedMarks":[0,6]},{"id":"part-2","verbatim":"Suggestion 2","marks":6,"permittedMarks":[0,6]},{"id":"part-3","verbatim":"Suggestion 3","marks":6,"permittedMarks":[0,6]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2010, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2010 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2010-cl-q2-b", topicId: "lca-office-admin-and-customer-0-0", conceptId: "lca-office-admin-and-customer-online-shopping",
+    section: "Q2", questionRef: "2010 CL Q2(b)",
+    questionText: "Many purchases are now made online and it is important that they are secure. Suggest three security measures to ensure that such transactions are safe.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 18,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Any three of the following: (1) Use a secure site. (2) Shop only with known and trusted merchants. (3) Use antivirus software i.e. Nortons. (4) Use Paypal. (5) A 3V card allows you to have only a certain amount of credit on your card so that you limit your losses.", marks: 18, permittedMarks: [0,6,12,18], parts: [{"id":"part-1","verbatim":"Measure 1","marks":6,"permittedMarks":[0,6]},{"id":"part-2","verbatim":"Measure 2","marks":6,"permittedMarks":[0,6]},{"id":"part-3","verbatim":"Measure 3","marks":6,"permittedMarks":[0,6]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2010, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2010 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2010-cl-q2-c", topicId: "lca-office-admin-and-customer-0-0", conceptId: "lca-office-admin-and-customer-wholesaler",
+    section: "Q2", questionRef: "2010 CL Q2(c) — Manufacturer",
+    questionText: "The wholesaler plays an important role in the chain of distribution. List two services that the wholesaler provides to the manufacturer and two to the retailer.",
+    practiceFocus: "Manufacturer",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Manufacturer (1) Buys big quantities. (2) Stores the products.", marks: 12, permittedMarks: [0,6,12], parts: [{"id":"part-1","verbatim":"Service 1","marks":6,"permittedMarks":[0,6]},{"id":"part-2","verbatim":"Service 2","marks":6,"permittedMarks":[0,6]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2010, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2010 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2010-cl-q2-c-2", topicId: "lca-office-admin-and-customer-0-0", conceptId: "lca-office-admin-and-customer-wholesaler",
+    section: "Q2", questionRef: "2010 CL Q2(c) — Retailer",
+    questionText: "The wholesaler plays an important role in the chain of distribution. List two services that the wholesaler provides to the manufacturer and two to the retailer.",
+    practiceFocus: "Retailer",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Retailer (1) Supplies retailers with the products they need in the quantities they can hold. (2) May deliver the goods or provide credit. (Can count for two points).", marks: 12, permittedMarks: [0,6,12], parts: [{"id":"part-1","verbatim":"Service 1","marks":6,"permittedMarks":[0,6]},{"id":"part-2","verbatim":"Service 2","marks":6,"permittedMarks":[0,6]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2010, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2010 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2010-cl-q3-a", topicId: "lca-office-admin-and-customer-1-0", conceptId: "lca-office-admin-and-customer-alphabetical-filing",
+    section: "Q3", questionRef: "2010 CL Q3(a)",
+    questionText: "Organise the following names in alphabetical order of surname and also, where necessary, in order of fist name.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 30,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "(i) Ann Cahill\n(ii) Michael Cahill\n(iii) Eamon Cahir\n(iv) James Cahir\n(v) Peter Cardin\n(vi) Eugene Carey\n(vii) Una Carney\n(viii) Tom Carr\n(ix) Aisling Casey\n(xi) Mary Crowe\nNote: For an attempt, say, first name in alphabetical order, allow 1 mark each. For example, Aisling Casey, Ann Cahill, Eamon Cahir, Eugene Carey, etc.", marks: 30, contextNote: "The paper prints “fist name” for first name. The scheme numbers the last of the ten names (xi).", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,30], parts: [{"id":"part-1","verbatim":"Name 1","marks":3,"permittedMarks":[0,1,3]},{"id":"part-2","verbatim":"Name 2","marks":3,"permittedMarks":[0,1,3]},{"id":"part-3","verbatim":"Name 3","marks":3,"permittedMarks":[0,1,3]},{"id":"part-4","verbatim":"Name 4","marks":3,"permittedMarks":[0,1,3]},{"id":"part-5","verbatim":"Name 5","marks":3,"permittedMarks":[0,1,3]},{"id":"part-6","verbatim":"Name 6","marks":3,"permittedMarks":[0,1,3]},{"id":"part-7","verbatim":"Name 7","marks":3,"permittedMarks":[0,1,3]},{"id":"part-8","verbatim":"Name 8","marks":3,"permittedMarks":[0,1,3]},{"id":"part-9","verbatim":"Name 9","marks":3,"permittedMarks":[0,1,3]},{"id":"part-10","verbatim":"Name 10","marks":3,"permittedMarks":[0,1,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Names to file",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.16633,
+                            0.27197,
+                            0.8081,
+                            0.40855
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2010 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2010, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2010 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2010-cl-q3-b", topicId: "lca-office-admin-and-customer-1-0", conceptId: "lca-office-admin-and-customer-incoming-post",
+    section: "Q3", questionRef: "2010 CL Q3(b)",
+    questionText: "You work in a busy office, where your duties include dealing with the incoming post. Outline a system giving five points that you would recommend for dealing with this task.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 30,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Any five of the following points: (1) Sign for registered post. (2) Open general post. Do not open post marked ‘private’, ‘personal’ or ‘confidential’, or post addressed to other businesses. (3) Date stamp each item of post opened. (4) Check envelopes for enclosures and attach to main document using a clip or staple. (5) Record cheques received in a receipt book and monies received in the remittance book. (6) Distribute post to individual trays or pigeon holes.", marks: 30, contextNote: "The heading above the incoming post answer repeats (a). The tariff assigns it to (b).", permittedMarks: [0,6,12,18,24,30], parts: [{"id":"part-1","verbatim":"Point 1","marks":6,"permittedMarks":[0,6]},{"id":"part-2","verbatim":"Point 2","marks":6,"permittedMarks":[0,6]},{"id":"part-3","verbatim":"Point 3","marks":6,"permittedMarks":[0,6]},{"id":"part-4","verbatim":"Point 4","marks":6,"permittedMarks":[0,6]},{"id":"part-5","verbatim":"Point 5","marks":6,"permittedMarks":[0,6]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2010, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2010 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2010-cl-q4-a", topicId: "lca-office-admin-and-customer-1-0", conceptId: "lca-office-admin-and-customer-letter-of-apology",
+    section: "Q4", questionRef: "2010 CL Q4(a)",
+    stem: "Tuesday, 15 June 2010",
+    questionText: "You are the manager of Murphy’s Restaurant, Dundalk Shopping Centre, Dundalk, Co Louth. An angry male customer contacts you to complain about the meal he and his wife had in your restaurant the previous evening. The meal was not up to standard and the level of service was poor. The customer complained to the waiter who explained that both you and the head waiter were unavailable. The waiter did not offer an apology. The full price was charged for the meal. Write a letter to the customer, Mr John Ryan, 20 Mourne Heights, Dundalk, apologising and offering some redress. Use today’s date.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 30,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Murphy’s Restaurant\nDundalk Shopping Centre\nDundalk\nCo Louth\n15 June 2010\nMr John Ryan\n20 Mourne Heights\nDundalk\nDear Mr Ryan\nIn response to your letter outlining your complaints in relation to a meal you and your wife had in our restaurant and also your concern about the standard of service, we would like to offer our apologies to you and your wife.\nUnfortunately, both the head waiter and I were away that evening. The waiter dealing with you was a trainee and did not have enough experience to deal with your complaint. In relation to your meal our usual chef was not on duty. I have spoken to the replacement chef about the poor quality of your meals and I can assure you this will not happen again.\nWe would like to offer you and your wife a four-course meal on any evening of your choice.\nYours sincerely\n__________________\nPat O’Connor\nManager", marks: 30, contextNote: "The exam took place on 15 June 2010. The sample assumes the customer made contact by letter.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30], parts: [{"id":"part-1","verbatim":"Layout item 1","marks":1,"permittedMarks":[0,1]},{"id":"part-2","verbatim":"Layout item 2","marks":1,"permittedMarks":[0,1]},{"id":"part-3","verbatim":"Layout item 3","marks":1,"permittedMarks":[0,1]},{"id":"part-4","verbatim":"Layout item 4","marks":1,"permittedMarks":[0,1]},{"id":"part-5","verbatim":"Layout item 5","marks":1,"permittedMarks":[0,1]},{"id":"part-6","verbatim":"Content point 1","marks":5,"permittedMarks":[0,5]},{"id":"part-7","verbatim":"Content point 2","marks":5,"permittedMarks":[0,5]},{"id":"part-8","verbatim":"Content point 3","marks":5,"permittedMarks":[0,5]},{"id":"part-9","verbatim":"Content point 4","marks":5,"permittedMarks":[0,5]},{"id":"part-10","verbatim":"Content point 5","marks":5,"permittedMarks":[0,5]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2010, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2010 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2010-cl-q4-b", topicId: "lca-office-admin-and-customer-1-0", conceptId: "lca-office-admin-and-customer-hotel-receptionist",
+    section: "Q4", questionRef: "2010 CL Q4(b)",
+    questionText: "Briefly describe three duties of a hotel receptionist.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 18,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Any three of the following: (1) Deals with enquiries from the public and takes reservations (2) Checks in guests (3) Operates switchboard (4) Types letters (5) Sends e-mails (6) General administrative duties", marks: 18, permittedMarks: [0,6,12,18], parts: [{"id":"part-1","verbatim":"Duty 1","marks":6,"permittedMarks":[0,6]},{"id":"part-2","verbatim":"Duty 2","marks":6,"permittedMarks":[0,6]},{"id":"part-3","verbatim":"Duty 3","marks":6,"permittedMarks":[0,6]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2010, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2010 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2010-cl-q4-c", topicId: "lca-office-admin-and-customer-1-0", conceptId: "lca-office-admin-and-customer-voicemail",
+    section: "Q4", questionRef: "2010 CL Q4(c)",
+    questionText: "You work for Dargan & Co. Ltd., a small manufacturing business. Compose the company message which customers will hear if they ring through when the telephone is unattended.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Hello! You have reached the office of Dargan and Company Limited. We apologise that no-one is available to take your call. Please leave your name, number and message after the beep and we will contact you as soon as possible.", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Item 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Item 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Item 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Item 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2010, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2010 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2010-cl-q5-a", topicId: "lca-office-admin-and-customer-2-0", conceptId: "lca-office-admin-and-customer-outgoing-postage-book",
+    section: "Q5", questionRef: "2010 CL Q5(a)",
+    questionText: "You work in the office of Lyle & Pierce. Show how you would record the following items in the outgoing postage book for 10 May, 2010.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 22,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Outgoing Postage Book\nDate · Name · Address · Details · Cost\n10 May, 2010 · Rouse Ltd · Sligo · Invoice · €0.55\n10 May, 2010 · Patrick Whelan · Athlone · Registered letter · €2.80\n10 May, 2010 · Thomas O’Driscoll & Co · Ennis · Letter · €0.55\n10 May, 2010 · Dwyer & Co Ltd · Tralee · Package · €6.40\n10 May, 2010 · Flynn & Co Ltd · Cork · Statement · €0.55\nTotal · €10.85\nNote: Disregard missing row in the table and make appropriate allowances, namely, four pieces of information or extra line.", marks: 22, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22], parts: [{"id":"part-1","verbatim":"Date","marks":1,"permittedMarks":[0,1]},{"id":"part-2","verbatim":"Name 1","marks":1,"permittedMarks":[0,1]},{"id":"part-3","verbatim":"Address 1","marks":1,"permittedMarks":[0,1]},{"id":"part-4","verbatim":"Details 1","marks":1,"permittedMarks":[0,1]},{"id":"part-5","verbatim":"Cost 1","marks":1,"permittedMarks":[0,1]},{"id":"part-6","verbatim":"Name 2","marks":1,"permittedMarks":[0,1]},{"id":"part-7","verbatim":"Address 2","marks":1,"permittedMarks":[0,1]},{"id":"part-8","verbatim":"Details 2","marks":1,"permittedMarks":[0,1]},{"id":"part-9","verbatim":"Cost 2","marks":1,"permittedMarks":[0,1]},{"id":"part-10","verbatim":"Name 3","marks":1,"permittedMarks":[0,1]},{"id":"part-11","verbatim":"Address 3","marks":1,"permittedMarks":[0,1]},{"id":"part-12","verbatim":"Details 3","marks":1,"permittedMarks":[0,1]},{"id":"part-13","verbatim":"Cost 3","marks":1,"permittedMarks":[0,1]},{"id":"part-14","verbatim":"Name 4","marks":1,"permittedMarks":[0,1]},{"id":"part-15","verbatim":"Address 4","marks":1,"permittedMarks":[0,1]},{"id":"part-16","verbatim":"Details 4","marks":1,"permittedMarks":[0,1]},{"id":"part-17","verbatim":"Cost 4","marks":1,"permittedMarks":[0,1]},{"id":"part-18","verbatim":"Name 5","marks":1,"permittedMarks":[0,1]},{"id":"part-19","verbatim":"Address 5","marks":1,"permittedMarks":[0,1]},{"id":"part-20","verbatim":"Details 5","marks":1,"permittedMarks":[0,1]},{"id":"part-21","verbatim":"Cost 5","marks":1,"permittedMarks":[0,1]},{"id":"part-22","verbatim":"Total","marks":1,"permittedMarks":[0,1]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Post and postage book",
+          "pages": [
+                9
+          ],
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.05208,
+                            0.2791,
+                            0.95763,
+                            0.81591
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2010 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2010, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2010 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2010-cl-q5-b", topicId: "lca-office-admin-and-customer-2-0", conceptId: "lca-office-admin-and-customer-receipts-and-payments",
+    section: "Q5", questionRef: "2010 CL Q5(b)",
+    questionText: "You are the treasurer of your local basketball club The High Flyers. Record the following transactions in a receipts and payments account for the month ended 31 May, 2010. Use four analysis columns in the format provided or any other suitable layout.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 38,
+    rows: [
+    { id: "account", kind: "criterion", verbatim: "Receipts and payments account\nDate · Details · Total · Date · Details · Total · Equipment · Travel · Referee’s expenses · Other\n3 May · Game receipts · €740.00 · 1 May · Hire of bus · €250.00 · €250.00\n10 May · Membership subscriptions · €730.00 · 5 May · Purchase of equipment · €110.00 · €110.00\n17 May · Sponsorship cheque (CU) · €1500.00 · 8 May · Hire of bus · €360.00 · €360.00\n21 May · Game receipts · €960.00 · 14 May · Referee’s expenses · €90.00 · €90.00\n20 May · Purchase of team kit · €600.00 · €600.00\n21 May · Team refreshments · €140.00 · €140.00\n27 May · Affiliation fees · €250.00 · €250.00\n30 May · Referee’s expenses · €130.00 · €130.00\n31 May · Balance c/d · €2000.00\n€3930.00 · €3930.00 · €710.00 · €610.00 · €220.00 · €390.00\n1June · Balance b/d · €2000.00", marks: 32, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32], parts: [{"id":"part-1","verbatim":"Dates","marks":2,"permittedMarks":[0,1,2]},{"id":"part-2","verbatim":"Figures","marks":20,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20]},{"id":"part-3","verbatim":"Totals","marks":6,"permittedMarks":[0,1,2,3,4,5,6]},{"id":"part-4","verbatim":"Balances","marks":4,"permittedMarks":[0,1,2,3,4]}] },
+    { id: "details", kind: "criterion", verbatim: "details: 6 (0.5 × 12)", marks: 6, permittedMarks: [0,0.5,1,1.5,2,2.5,3,3.5,4,4.5,5,5.5,6] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Transactions and accounts",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.04536,
+                            0.11283,
+                            0.95763,
+                            0.92162
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2010 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2010, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2010 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2010-cl-q6-a", topicId: "lca-office-admin-and-customer-2-0", conceptId: "lca-office-admin-and-customer-workplace-safety",
+    section: "Q6", questionRef: "2010 CL Q6(a)",
+    questionText: "Health and safety is an important matter in any working environment. The picture below shows a number of unsafe practices. List five (5) things you consider unsafe and state the reason for your choice in each case.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 25,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Any five of the following points: (1) Woman standing on tip toes on swivel chair which can move Reason: She is in danger of falling. (2) An overloaded socket Reason: Could overheat and cause a fire. (3) Wires crisscrossing from socket to desk. Reason: Could cause one of staff to trip. (4) No window blind causing glare Reason: Staff member could develop eyestrain. (5) Staff member sitting incorrectly on stool. Reason: Could cause back strain (6) File left on floor Reason: Person could easily trip and be injured. (7) Staff member eating and drinking at her desk Reason: Could damage equipment or documents (8) Door opening into confined area Reason: Could result in damage or injury", marks: 25, permittedMarks: [0,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,25], parts: [{"id":"part-1","verbatim":"Unsafe practice 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Reason 1","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Unsafe practice 2","marks":2,"permittedMarks":[0,2]},{"id":"part-4","verbatim":"Reason 2","marks":3,"permittedMarks":[0,3]},{"id":"part-5","verbatim":"Unsafe practice 3","marks":2,"permittedMarks":[0,2]},{"id":"part-6","verbatim":"Reason 3","marks":3,"permittedMarks":[0,3]},{"id":"part-7","verbatim":"Unsafe practice 4","marks":2,"permittedMarks":[0,2]},{"id":"part-8","verbatim":"Reason 4","marks":3,"permittedMarks":[0,3]},{"id":"part-9","verbatim":"Unsafe practice 5","marks":2,"permittedMarks":[0,2]},{"id":"part-10","verbatim":"Reason 5","marks":3,"permittedMarks":[0,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Workplace",
+          "pages": [
+                11
+          ],
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0.19825,
+                            0.24228,
+                            0.84339,
+                            0.57482
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2010 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2010, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2010 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2010-cl-q6-b", topicId: "lca-office-admin-and-customer-2-0", conceptId: "lca-office-admin-and-customer-choosing-a-printer",
+    section: "Q6", questionRef: "2010 CL Q6(b)",
+    questionText: "Your boss asks you for advice when selecting a printer. State four factors you would take into account.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 20,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Any four of the following: (1) Maintenance costs; budget (2) Uses for the printer; type, size and colour of paper (3) Importance of speed (4) Volume of work (5) Cost of ink (6) Quality or reliability (7) Easy to use", marks: 20, permittedMarks: [0,5,10,15,20], parts: [{"id":"part-1","verbatim":"Factor 1","marks":5,"permittedMarks":[0,5]},{"id":"part-2","verbatim":"Factor 2","marks":5,"permittedMarks":[0,5]},{"id":"part-3","verbatim":"Factor 3","marks":5,"permittedMarks":[0,5]},{"id":"part-4","verbatim":"Factor 4","marks":5,"permittedMarks":[0,5]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2010, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2010 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2010-cl-q6-c", topicId: "lca-office-admin-and-customer-2-0", conceptId: "lca-office-admin-and-customer-accounts-department",
+    section: "Q6", questionRef: "2010 CL Q6(c)",
+    questionText: "You work in the accounts department of a builders’ provider. List three tasks carried out by your department and briefly explain each one.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "(1) Wages and salaries; explanation (2 + 3) (2) Budgets; explanation (2 + 3) (3) Accounts; explanation (2 + 3)", marks: 15, permittedMarks: [0,2,3,4,5,6,7,8,9,10,11,12,13,15], parts: [{"id":"part-1","verbatim":"Task 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Explanation 1","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Task 2","marks":2,"permittedMarks":[0,2]},{"id":"part-4","verbatim":"Explanation 2","marks":3,"permittedMarks":[0,3]},{"id":"part-5","verbatim":"Task 3","marks":2,"permittedMarks":[0,2]},{"id":"part-6","verbatim":"Explanation 3","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2010, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2010 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2010-cl-q7-a", topicId: "lca-office-admin-and-customer-3-0", conceptId: "lca-office-admin-and-customer-customer-service",
+    section: "Q7", questionRef: "2010 CL Q7(a)",
+    questionText: "Explain the term customer service.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Customer service means providing a product or service of sufficient quality and in a manner that reaches or exceeds the customers’ expectations—going the extra mile— making your business stand out from the others. Note: Allow 8 marks for a short answer, for example: Customer service means dealing with the return of goods to a shop", marks: 15, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15], parts: [{"id":"part-1","verbatim":"Point 1","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]},{"id":"part-2","verbatim":"Point 2","marks":7,"permittedMarks":[0,7]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2010, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2010 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2010-cl-q7-b", topicId: "lca-office-admin-and-customer-3-0", conceptId: "lca-office-admin-and-customer-customer-queue",
+    section: "Q7", questionRef: "2010 CL Q7(b)",
+    questionText: "You work in a trendy clothes store catering for the 18-35 age group. You are working on one of two cash registers on a busy Saturday. A female customer has jumped the queue and you are about to serve her. A number of other customers are annoyed and make their views known to you. How would you deal with this situation?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "“I am sorry madam that I cannot serve you before other customers who are ahead of you in the queue. Could you please return to your original position in the queue? I will serve you once I have finished dealing with other customers who are ahead of you. I think you will appreciate this is the only fair way. Thank you for your cooperation”.", marks: 15, contextNote: "Grid 1 (mark out of 5) · attempt 1, poor 2, fair 3, good 4, excellent 5.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15], parts: [{"id":"part-1","verbatim":"Point 1","marks":5,"permittedMarks":[0,1,2,3,4,5]},{"id":"part-2","verbatim":"Point 2","marks":5,"permittedMarks":[0,1,2,3,4,5]},{"id":"part-3","verbatim":"Point 3","marks":5,"permittedMarks":[0,1,2,3,4,5]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2010, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2010 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2010-cl-q7-c", topicId: "lca-office-admin-and-customer-3-0", conceptId: "lca-office-admin-and-customer-employee-and-retail-statements",
+    section: "Q7", questionRef: "2010 CL Q7(c)",
+    questionText: "Tick one of the boxes for each sentence to show whether it is true or false.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 30,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "True; true; false; false; true", marks: 30, permittedMarks: [0,6,12,18,24,30], parts: [{"id":"part-1","verbatim":"Statement 1","marks":6,"permittedMarks":[0,6]},{"id":"part-2","verbatim":"Statement 2","marks":6,"permittedMarks":[0,6]},{"id":"part-3","verbatim":"Statement 3","marks":6,"permittedMarks":[0,6]},{"id":"part-4","verbatim":"Statement 4","marks":6,"permittedMarks":[0,6]},{"id":"part-5","verbatim":"Statement 5","marks":6,"permittedMarks":[0,6]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "True or false",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.10248,
+                            0.09501,
+                            0.94755,
+                            0.35867
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2010 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2010, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2010 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2010-cl-q8-a", topicId: "lca-office-admin-and-customer-3-0", conceptId: "lca-office-admin-and-customer-profit-and-mark-up",
+    section: "Q8", questionRef: "2010 CL Q8(a)",
+    questionText: "Calculate the profit and percentage (%) mark-up on the following goods.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 30,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Cost price € · Selling price € · Profit € · % mark up\n200.00 · 250.00 · 50.00 · 25.0\n75.00 · 100.00 · 25.00 · 33.3\n250.00 · 275.00 · 25.00 · 10.0\n600.00 · 840.00 · 240.00 · 40.0\n800.00 · 816.00 · 16.00 · 2.0", marks: 30, permittedMarks: [0,2,4,6,8,10,12,14,16,18,20,22,24,26,28,30], parts: [{"id":"part-1","verbatim":"Profit 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Mark-up 1","marks":4,"permittedMarks":[0,4]},{"id":"part-3","verbatim":"Profit 2","marks":2,"permittedMarks":[0,2]},{"id":"part-4","verbatim":"Mark-up 2","marks":4,"permittedMarks":[0,4]},{"id":"part-5","verbatim":"Profit 3","marks":2,"permittedMarks":[0,2]},{"id":"part-6","verbatim":"Mark-up 3","marks":4,"permittedMarks":[0,4]},{"id":"part-7","verbatim":"Profit 4","marks":2,"permittedMarks":[0,2]},{"id":"part-8","verbatim":"Mark-up 4","marks":4,"permittedMarks":[0,4]},{"id":"part-9","verbatim":"Profit 5","marks":2,"permittedMarks":[0,2]},{"id":"part-10","verbatim":"Mark-up 5","marks":4,"permittedMarks":[0,4]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Cost price and selling price",
+          "pages": [
+                15
+          ],
+          "regions": [
+                {
+                      "p": 15,
+                      "r": [
+                            0.06048,
+                            0.19477,
+                            0.93915,
+                            0.45843
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2010 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2010, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2010 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2010-cl-q8-b-i", topicId: "lca-office-admin-and-customer-3-0", conceptId: "lca-office-admin-and-customer-vat",
+    section: "Q8", questionRef: "2010 CL Q8(b)(i)",
+    questionText: "What do the letters VAT stand for?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Value added tax", marks: 3, permittedMarks: [0,3] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2010, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2010 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2010-cl-q8-b-ii", topicId: "lca-office-admin-and-customer-3-0", conceptId: "lca-office-admin-and-customer-vat",
+    section: "Q8", questionRef: "2010 CL Q8(b)(ii)",
+    questionText: "Where does VAT go to after it has been collected?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "The Government or Revenue Commissioners", marks: 2, permittedMarks: [0,2] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-31"}, kind: "question",
+    year: 2010, level: "common",
+    paperFileid: "LB847CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Office Administration and Customer Care 2010 Common Level — © State Examinations Commission.",
+    id: "lca-office-admin-and-customer-2010-cl-q8-c", topicId: "lca-office-admin-and-customer-3-0", conceptId: "lca-office-admin-and-customer-vat",
+    section: "Q8", questionRef: "2010 CL Q8(c)",
+    questionText: "Calculate the VAT and the total price of the following items.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 25,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Quantity · Description · Cost € per unit · Cost € excluding VAT · VAT @ 21.5% · Total €\n2 · Microwave ovens · 150.00 · 300.00 · 64.5 · 364.5\n4 · Toasters · 50.00 · 200.00 · 43.0 · 243.0\n3 · Electric kettles · 60.00 · 180.00 · 38.7 · 218.7\n4 · Electric food mixers · 125.00 · 500.00 · 107.5 · 607.5\n1 · Dishwasher · 350.00 · 350.00 · 75.25 · 425.25", marks: 25, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25], parts: [{"id":"part-1","verbatim":"Excluding VAT 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"VAT 1","marks":2,"permittedMarks":[0,2]},{"id":"part-3","verbatim":"Total 1","marks":1,"permittedMarks":[0,1]},{"id":"part-4","verbatim":"Excluding VAT 2","marks":2,"permittedMarks":[0,2]},{"id":"part-5","verbatim":"VAT 2","marks":2,"permittedMarks":[0,2]},{"id":"part-6","verbatim":"Total 2","marks":1,"permittedMarks":[0,1]},{"id":"part-7","verbatim":"Excluding VAT 3","marks":2,"permittedMarks":[0,2]},{"id":"part-8","verbatim":"VAT 3","marks":2,"permittedMarks":[0,2]},{"id":"part-9","verbatim":"Total 3","marks":1,"permittedMarks":[0,1]},{"id":"part-10","verbatim":"Excluding VAT 4","marks":2,"permittedMarks":[0,2]},{"id":"part-11","verbatim":"VAT 4","marks":2,"permittedMarks":[0,2]},{"id":"part-12","verbatim":"Total 4","marks":1,"permittedMarks":[0,1]},{"id":"part-13","verbatim":"Excluding VAT 5","marks":2,"permittedMarks":[0,2]},{"id":"part-14","verbatim":"VAT 5","marks":2,"permittedMarks":[0,2]},{"id":"part-15","verbatim":"Total 5","marks":1,"permittedMarks":[0,1]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Quantities and unit costs",
+          "pages": [
+                15
+          ],
+          "regions": [
+                {
+                      "p": 15,
+                      "r": [
+                            0.06048,
+                            0.67815,
+                            0.94083,
+                            0.91686
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2010 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
 ];

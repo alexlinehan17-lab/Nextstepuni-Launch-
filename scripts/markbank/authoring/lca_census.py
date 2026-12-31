@@ -27,12 +27,17 @@ def reviewed_sittings(subject):
         year, fileid = record['year'], record['fileid']
         if path.stem != str(year) or fileid != expected_file:
             raise ValueError(f'Unexpected {subject} source in {path.name}')
-        for kind, field in [('exampapers', 'paperSha256'), ('markingschemes', 'schemeSha256')]:
-            source = ARCHIVE / kind / str(year) / fileid
+        # As in Paper Trail, the 2010 and 2011 Office written schemes were
+        # filed under 016. The 000 scheme in those years is for the tasks.
+        scheme = 'LB847CLP016EV.pdf' if subject == OFFICE and year in (2010, 2011) else fileid
+        if record.get('schemeFileid', fileid) != scheme:
+            raise ValueError(f'Unexpected {subject} scheme in {path.name}')
+        for kind, name, field in [('exampapers', fileid, 'paperSha256'), ('markingschemes', scheme, 'schemeSha256')]:
+            source = ARCHIVE / kind / str(year) / name
             # A checkout without the private archive uses the pinned paper
             # inventory. A partial or different archive must not pass quietly.
             if ARCHIVE.is_dir() and (not source.is_file() or sha256(source.read_bytes()).hexdigest() != record[field]):
-                raise ValueError(f'{year} {kind}/{fileid} differs from the reviewed source')
+                raise ValueError(f'{year} {kind}/{name} differs from the reviewed source')
         yield record
 
 
