@@ -1,0 +1,287 @@
+{
+  "year": 2022,
+  "fileid": "LB847CLP000EV.pdf",
+  "paperSha256": "3b1c09b66a7cb380e79b7b5529024c37470f571761a7723e4a856e407584985b",
+  "schemeSha256": "01b3eaa590c4517e23ffea9fad6a84fafd84aef045d6670f2671bd102dbf8a1f",
+  "directionsPage": 1,
+  "attempt": "Answer four questions, one from each of the four sections. Each question carries 60 marks. The paper carries 240 marks.",
+  "choiceReview": {
+    "1a3": "Indicate true or false on each statement. All statements are required.",
+    "1c2": "Indicate true or false on each statement. All statements are required.",
+    "2c3": "Indicate true or false on each statement. All statements are required.",
+    "3b2": "Indicate true or false on each statement. All statements are required.",
+    "6b2": "Indicate true or false on each statement. All statements are required.",
+    "1b5": "Other excludes the example or examples in the question. Keep the requested number of additional answers together.",
+    "1c4": "Other excludes the example or examples in the question. Keep the requested number of additional answers together.",
+    "2b4": "Other excludes the example or examples in the question. Keep the requested number of additional answers together.",
+    "7a4": "Other excludes the example or examples in the question. Keep the requested number of additional answers together.",
+    "7b4": "Other excludes the example or examples in the question. Keep the requested number of additional answers together.",
+    "8a3": "Other excludes the example or examples in the question. Keep the requested number of additional answers together.",
+    "1a0": "Alternatives mentioned in the shared passage do not reduce the number of items to answer.",
+    "1c0": "Alternatives mentioned in the shared passage do not reduce the number of items to answer.",
+    "2c0": "Alternatives mentioned in the shared passage do not reduce the number of items to answer.",
+    "8b0": "Alternatives mentioned in the shared passage do not reduce the number of items to answer.",
+    "3a1": "File all ten names by surname and then by first name.",
+    "5a0": "Record all applicable transactions and totals. Other is a column in the book.",
+    "4a1": "Match every detail to one category. All rows count.",
+    "5c2": "Match every detail to one category. All rows count.",
+    "8a4": "Calculate the profit and the requested percentage for each item.",
+    "8b4": "Calculate every missing amount in each row, including VAT and total cost.",
+    "2b2": "Enter both the total and the change in the receipt.",
+    "8b1": "Expand all abbreviations shown.",
+    "1b1": "Complete all applicable fields of the returns form.",
+    "4b1": "Any inconvenience is part of the message. Complete the whole task.",
+    "4c2": "Calculate all missing amounts for the office furniture.",
+    "5c1": "Fill all relevant fields on one counterfoil.",
+    "6a3": "Include VAT in the price for one mail sorter.",
+    "7c5": "Give two employee rights. The PayPal passage belongs to the next task.",
+    "8c3": "Name one trade union.",
+    "2a2": "Select a single response from the options printed with the question.",
+    "3a2": "Select a single response from the options printed with the question.",
+    "4a2": "Select a single response from the options printed with the question.",
+    "4c1": "Select a single response from the options printed with the question.",
+    "5b1": "Select a single response from the options printed with the question.",
+    "7c3": "Select a single response from the options printed with the question."
+  },
+  "pagesByQuestion": [
+    [
+      2,
+      3,
+      4
+    ],
+    [
+      5,
+      6,
+      7
+    ],
+    [
+      8,
+      9,
+      10
+    ],
+    [
+      11,
+      12,
+      13
+    ],
+    [
+      14,
+      15,
+      15
+    ],
+    [
+      16,
+      17,
+      18
+    ],
+    [
+      19,
+      20,
+      21
+    ],
+    [
+      22,
+      23,
+      24
+    ]
+  ],
+  "marksByQuestion": [
+    [
+      20,
+      20,
+      20
+    ],
+    [
+      12,
+      26,
+      22
+    ],
+    [
+      26,
+      18,
+      16
+    ],
+    [
+      24,
+      24,
+      12
+    ],
+    [
+      40,
+      7,
+      13
+    ],
+    [
+      20,
+      23,
+      17
+    ],
+    [
+      21,
+      19,
+      20
+    ],
+    [
+      21,
+      18,
+      21
+    ]
+  ],
+  "marksByRoman": [
+    [
+      [
+        2,
+        4,
+        4,
+        6,
+        4
+      ],
+      [
+        7,
+        3,
+        3,
+        3,
+        4
+      ],
+      [
+        2,
+        6,
+        4,
+        8
+      ]
+    ],
+    [
+      [
+        2,
+        2,
+        2,
+        2,
+        4
+      ],
+      [
+        2,
+        8,
+        6,
+        6,
+        4
+      ],
+      [
+        2,
+        6,
+        6,
+        8
+      ]
+    ],
+    [
+      [
+        20,
+        6
+      ],
+      [
+        2,
+        4,
+        4,
+        4,
+        4
+      ],
+      [
+        2,
+        2,
+        4,
+        8
+      ]
+    ],
+    [
+      [
+        4,
+        2,
+        6,
+        6,
+        6
+      ],
+      [
+        20,
+        4
+      ],
+      [
+        2,
+        10
+      ]
+    ],
+    [
+      null,
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        9
+      ]
+    ],
+    [
+      [
+        5,
+        6,
+        5,
+        4
+      ],
+      [
+        2,
+        4,
+        9,
+        8
+      ],
+      [
+        3,
+        4,
+        6,
+        4
+      ]
+    ],
+    [
+      [
+        3,
+        6,
+        8,
+        4
+      ],
+      [
+        2,
+        5,
+        4,
+        8
+      ],
+      [
+        3,
+        5,
+        2,
+        4,
+        6
+      ]
+    ],
+    [
+      [
+        5,
+        4,
+        6,
+        6
+      ],
+      [
+        7,
+        2,
+        4,
+        5
+      ],
+      [
+        2,
+        4,
+        8,
+        7
+      ]
+    ]
+  ],
+  "continuations": {
+    "4(b)(ii)": 13
+  }
+}

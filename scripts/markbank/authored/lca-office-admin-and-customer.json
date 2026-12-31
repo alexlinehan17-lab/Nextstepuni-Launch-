@@ -28737,5 +28737,6464 @@
       "humanReviewedBy": "agent-verified",
       "humanReviewedAt": "2026-12-30"
     }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q1-a-i",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2022 CL Q1(a)(i)",
+    "topicId": "lca-office-admin-and-customer-0-0",
+    "conceptId": "lca-office-admin-and-customer-retail-locations",
+    "questionText": "How many stores are operated by Aldi in Ireland?",
+    "stem": "German supermarket chain Aldi operates a network of 150 stores in Ireland, with stores in each county in the Republic of Ireland. On average, the retailer opens six or seven stores a year in Ireland. Planning objections to its stores by rivals, such as Tesco and SuperValu, have contributed to a slower roll-out of new outlets around the country. Aldi, one of the big 5 supermarkets, has a 12.5% share of the Irish grocery market. Aurivo, a county Sligo based co-operative, supplies fresh milk to Aldi.",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Number of stores operated by Aldi in Ireland • 149",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ],
+        "contextNote": "The passage says 150 stores. The published solution gives 149. Use 150 when answering from the passage."
+      }
+    ],
+    "schemePages": [
+      4
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q1-a-ii",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2022 CL Q1(a)(ii)",
+    "topicId": "lca-office-admin-and-customer-0-0",
+    "conceptId": "lca-office-admin-and-customer-retail-locations",
+    "questionText": "What factors have contributed to a slower roll-out of new Aldi outlets around Ireland?",
+    "stem": "German supermarket chain Aldi operates a network of 150 stores in Ireland, with stores in each county in the Republic of Ireland. On average, the retailer opens six or seven stores a year in Ireland. Planning objections to its stores by rivals, such as Tesco and SuperValu, have contributed to a slower roll-out of new outlets around the country. Aldi, one of the big 5 supermarkets, has a 12.5% share of the Irish grocery market. Aurivo, a county Sligo based co-operative, supplies fresh milk to Aldi.",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Slower roll-out of new Aldi stores – contributory factors • Planning objections / by rival supermarkets(2 x 2)",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          2,
+          4
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Planning objections",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Rival supermarkets",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      4
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q1-a-iii",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2022 CL Q1(a)(iii)",
+    "topicId": "lca-office-admin-and-customer-0-0",
+    "conceptId": "lca-office-admin-and-customer-supermarkets",
+    "questionText": "Write True or False after each of the following statements:",
+    "stem": "German supermarket chain Aldi operates a network of 150 stores in Ireland, with stores in each county in the Republic of Ireland. On average, the retailer opens six or seven stores a year in Ireland. Planning objections to its stores by rivals, such as Tesco and SuperValu, have contributed to a slower roll-out of new outlets around the country. Aldi, one of the big 5 supermarkets, has a 12.5% share of the Irish grocery market. Aurivo, a county Sligo based co-operative, supplies fresh milk to Aldi.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Aldi statements",
+      "pages": [
+        2
+      ],
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0.18481,
+            0.54632,
+            0.91059,
+            0.65083
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "True or False (2 x 2) • True • False",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          2,
+          4
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Statement 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Statement 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      4
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q1-a-iv",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2022 CL Q1(a)(iv)",
+    "topicId": "lca-office-admin-and-customer-0-0",
+    "conceptId": "lca-office-admin-and-customer-supermarkets",
+    "questionText": "Identify two characteristics of a supermarket as a type of retail outlet:",
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Two characteristics of a supermarket – type of retail outlet (2 x 3) • Sells a wide range of goods, e.g. food and clothing (3). • Deals with cash sales only ie no credit given (3). Other relevant characteristics include: • Offers very competitive prices • Turns goods over quickly • Uses loss leaders to attract customers and boost sales • Provides self-service open display • Uses typed price labels with barcode on shelves • Head office engages in bulk buying of stock • Accepts cash and plastic cards • Offers car parking facilities • Allows customers to shop online • Offers computerised checkouts for barcodes • Offers self-service checkout facilities to customers • Engages in regular and aggressive advertising/promotions.",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Characteristic 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Characteristic 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      4
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q1-a-v",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2022 CL Q1(a)(v)",
+    "topicId": "lca-office-admin-and-customer-0-0",
+    "conceptId": "lca-office-admin-and-customer-retail-locations",
+    "questionText": "Explain one economic benefit of having an Aldi store in each county:",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "One economic benefit – Aldi store in each county • Retail Employment (2): Full-time and part-time job opportunities for people living locally (2). Other relevant benefits include: • Tax revenue: Increased tax revenue for the government from PAYE and corporation tax. • Standard of living: Improved standard of living due to increased incomes. • Local producers: Opportunity for local producers to supply stores. • Construction jobs: Jobs created during construction of new stores.",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          2,
+          4
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Benefit",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Explanation",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      4
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q1-b-i",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2022 CL Q1(b)(i)",
+    "topicId": "lca-office-admin-and-customer-0-0",
+    "conceptId": "lca-office-admin-and-customer-returns-form",
+    "questionText": "Complete the following extract from a Returns Form for the amber version of the garden tea lights:",
+    "stem": "Solar-powered garden tea lights sold in Aldi have been recalled due to a potential safety issue. There is a risk of injury, as a small number of batteries may overheat and explode. The Competition and Consumer Protection Commission (CCPC) believes that more than 6,000 sets were sold in Ireland. A full refund will be given on these products returned to Aldi stores. The product code is 711631. The barcode for the white version is 4088600390703 and 4088600390710 for the amber.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Returns form",
+      "pages": [
+        3
+      ],
+      "regions": [
+        {
+          "p": 3,
+          "r": [
+            0.18481,
+            0.31591,
+            0.91059,
+            0.47506
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 7,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Returns Form (4 + 1 + 2) • Product: Solar-powered garden tea lights • Product Code: 711631 • Barcode: 4088600390710",
+        "marks": 7,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Product",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Product code",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Barcode",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      5
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q1-b-ii",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2022 CL Q1(b)(ii)",
+    "topicId": "lca-office-admin-and-customer-0-0",
+    "conceptId": "lca-office-admin-and-customer-consumer-redress",
+    "questionText": "What form of redress will be given on products returned to Aldi stores?",
+    "stem": "Solar-powered garden tea lights sold in Aldi have been recalled due to a potential safety issue. There is a risk of injury, as a small number of batteries may overheat and explode. The Competition and Consumer Protection Commission (CCPC) believes that more than 6,000 sets were sold in Ireland. A full refund will be given on these products returned to Aldi stores. The product code is 711631. The barcode for the white version is 4088600390703 and 4088600390710 for the amber.",
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Form of redress • Full refund",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          3
+        ]
+      }
+    ],
+    "schemePages": [
+      5
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q1-b-iii",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2022 CL Q1(b)(iii)",
+    "topicId": "lca-office-admin-and-customer-0-0",
+    "conceptId": "lca-office-admin-and-customer-ccpc",
+    "questionText": "What do the letters CCPC stand for?",
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "CCPC – letters • Competition and Consumer Protection Commission",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          3
+        ]
+      }
+    ],
+    "schemePages": [
+      5
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q1-b-iv",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2022 CL Q1(b)(iv)",
+    "topicId": "lca-office-admin-and-customer-0-0",
+    "conceptId": "lca-office-admin-and-customer-ccpc",
+    "questionText": "Identify one function of the CCPC:",
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "CCPC – one function • Provide information to consumers about product safety Other relevant functions include: • Provide advice and information about consumer rights • Provide personal finance information and education to consumers • Enforce consumer protection law • Enforce product safety regulations • Encourage businesses to comply with consumer legislation • Investigate breaches of consumer legislation • Advise the Government on the impact of proposed legislation or regulations on consumers • Monitor compliance with the Grocery Goods Regulations.",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          3
+        ]
+      }
+    ],
+    "schemePages": [
+      5
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q1-b-v",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2022 CL Q1(b)(v)",
+    "topicId": "lca-office-admin-and-customer-0-0",
+    "conceptId": "lca-office-admin-and-customer-salesperson-duties",
+    "questionText": "Apart from dealing with product returns, explain one other function of a salesperson:",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Salesperson – one other function • Sales (2): To sell goods/services for a business (2). Other relevant functions include: • New clients: Gain new clients for a business • Information: To inform customers about goods/services, prices, delivery charges, etc. • Service: To offer a helpful and professional service to customers • Competitors: Be aware of competitors in the market • Represent: To represent a business and its goods/service in a professional way • Queries: To deal with routine queries • Money: To collect money on behalf of a business.",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          2,
+          4
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Function",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Explanation",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      5
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q1-c-i",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2022 CL Q1(c)(i)",
+    "topicId": "lca-office-admin-and-customer-0-0",
+    "conceptId": "lca-office-admin-and-customer-click-and-collect",
+    "questionText": "Name the Aldi store that successfully trialled its Click & Collect service:",
+    "stem": "Aldi is continuing to roll out a click and collect service for customers across a limited number of stores in Ireland. It is a contact-free grocery shopping experience. The service was successfully trialled at its Sallynoggin store in Dublin. Customers can choose from a full range of grocery items online. Stores offering the service have dedicated Click & Collect points in their car parks. Customers drive to their chosen store and have their shopping brought to their car. The fee for the service is €4.99.",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Name of store – Click & Collect • Sallynoggin, Dublin",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      6
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q1-c-ii",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2022 CL Q1(c)(ii)",
+    "topicId": "lca-office-admin-and-customer-0-0",
+    "conceptId": "lca-office-admin-and-customer-click-and-collect",
+    "questionText": "Write True or False after each of the following statements:",
+    "stem": "Aldi is continuing to roll out a click and collect service for customers across a limited number of stores in Ireland. It is a contact-free grocery shopping experience. The service was successfully trialled at its Sallynoggin store in Dublin. Customers can choose from a full range of grocery items online. Stores offering the service have dedicated Click & Collect points in their car parks. Customers drive to their chosen store and have their shopping brought to their car. The fee for the service is €4.99.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Click and collect statements",
+      "pages": [
+        4
+      ],
+      "regions": [
+        {
+          "p": 4,
+          "r": [
+            0.18481,
+            0.39192,
+            0.91059,
+            0.5285
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "True or False (3 x 2) • False • True • False",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Statement 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Statement 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Statement 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      6
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q1-c-iii",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2022 CL Q1(c)(iii)",
+    "topicId": "lca-office-admin-and-customer-0-0",
+    "conceptId": "lca-office-admin-and-customer-click-and-collect",
+    "questionText": "Outline one advantage of a click and collect service for consumers:",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "One advantage of click and collect service – consumers • In-store shopping (2): Consumers do not have to spend time shopping inside a store (2). Other relevant advantages include: • Prepared order: Consumers can collect their order from a store without having to wait to have it delivered • Missed deliveries: Eliminates the risk of missed deliveries.",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          2,
+          4
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Advantage",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Explanation",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      6
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q1-c-iv",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2022 CL Q1(c)(iv)",
+    "topicId": "lca-office-admin-and-customer-0-0",
+    "conceptId": "lca-office-admin-and-customer-retail-developments",
+    "questionText": "Apart from a click and collect service, explain two other modern developments in retailing:",
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Retailing – two other modern developments (2 x 4) • Contactless payments (2) – use of debit transactions of €50 or less (2). • Cyber Monday (2) – one of the biggest online shopping days of the year (2). Other relevant modern developments include: • Black Friday – retailers offer massively discounted prices to entice Christmas shoppers into shops and online • Plastic bag levy – 22 cent charge per shopping bag • Plastic bottles and aluminium cans – deposit and return scheme to be introduced in 2022 • Packaging – move to recyclable, reusable and compostable • Closure of non-essential retail during lockdown in 2021 for almost 5 months • Purchase of goods or services online – almost 80% of internet users in 2021 • Government supports for retail businesses, e.g. COVID-19 Pandemic Unemployment Payment • Staff shortages in the retail sector • January Sales – solely online in January 2021 • Supply chain shortages caused by Covid, Brexit and Suez Canal blockage • Discount stores, e.g. Dealz • Pop-up shops, e.g. Tayto • Non-Irish retailers operating in Ireland, e.g. YKSK • Sugar tax • Franchising • Barcodes • QR codes • Rounding of change • Phone payment systems • Sustainability, e.g. IKEA’s Buy Back service • Retailers with rent arrears • Look for Local campaign – shop local trend • Amazon – fulfilment centre and delivery station to open in Dublin in 2022 • Closure of international retailers, e.g. Debenhams, Carphone Warehouse, Gap and Topshop • Closure of traditional shops, e.g. Chapters Bookstore.",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Development 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Detail 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Development 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Detail 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      6,
+      7
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q2-a-i",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2022 CL Q2(a)(i)",
+    "topicId": "lca-office-admin-and-customer-0-0",
+    "conceptId": "lca-office-admin-and-customer-franchising",
+    "questionText": "In what year was Apache Pizza launched in Dublin?",
+    "stem": "Apache Pizza, a chain of fast food pizza delivery restaurants, was launched in Dublin in 1996. The business, founded by Robert Pendleton and Emily Gore Grimes, has more than 150 stores in the Republic of Ireland. Apache Pizza is the largest Irish pizza franchise and is seeking new franchisees as part of its expansion plan.",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Apache Pizza launched in Dublin – year • 1996",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      8
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q2-a-ii",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2022 CL Q2(a)(ii)",
+    "topicId": "lca-office-admin-and-customer-0-0",
+    "conceptId": "lca-office-admin-and-customer-franchising",
+    "questionText": "What type of restaurant chain is Apache Pizza? Fast Food Fine Dining (Tick (✓) the most appropriate box.)",
+    "stem": "Apache Pizza, a chain of fast food pizza delivery restaurants, was launched in Dublin in 1996. The business, founded by Robert Pendleton and Emily Gore Grimes, has more than 150 stores in the Republic of Ireland. Apache Pizza is the largest Irish pizza franchise and is seeking new franchisees as part of its expansion plan.",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Apache Pizza – type of restaurant chain • Fast Food",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      8
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q2-a-iii",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2022 CL Q2(a)(iii)",
+    "topicId": "lca-office-admin-and-customer-0-0",
+    "conceptId": "lca-office-admin-and-customer-franchising",
+    "questionText": "Name the two founders of Apache Pizza:",
+    "stem": "Apache Pizza, a chain of fast food pizza delivery restaurants, was launched in Dublin in 1996. The business, founded by Robert Pendleton and Emily Gore Grimes, has more than 150 stores in the Republic of Ireland. Apache Pizza is the largest Irish pizza franchise and is seeking new franchisees as part of its expansion plan.",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Apache Pizza – two founders • Robert Pendleton • Emily Gore Grimes",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Founder 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Founder 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      8
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q2-a-iv",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2022 CL Q2(a)(iv)",
+    "topicId": "lca-office-admin-and-customer-0-0",
+    "conceptId": "lca-office-admin-and-customer-franchising",
+    "questionText": "Fill in the missing word: Apache Pizza is the largest Irish pizza ___________________.",
+    "stem": "Apache Pizza, a chain of fast food pizza delivery restaurants, was launched in Dublin in 1996. The business, founded by Robert Pendleton and Emily Gore Grimes, has more than 150 stores in the Republic of Ireland. Apache Pizza is the largest Irish pizza franchise and is seeking new franchisees as part of its expansion plan.",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Missing word • Franchise",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      8
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q2-a-v",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2022 CL Q2(a)(v)",
+    "topicId": "lca-office-admin-and-customer-0-0",
+    "conceptId": "lca-office-admin-and-customer-franchising",
+    "questionText": "Explain the term ‘franchisee’:",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Franchisee • The person who rents a business name, formula and logo for a fee and a percentage of sales/profit from a franchisor.",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          4
+        ]
+      }
+    ],
+    "schemePages": [
+      8
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q2-b-i",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2022 CL Q2(b)(i)",
+    "topicId": "lca-office-admin-and-customer-0-0",
+    "conceptId": "lca-office-admin-and-customer-retail-sales",
+    "questionText": "Based on the information provided above, how many pizzas did Irish consumers order from Apache Pizza during the lockdown in 2021?",
+    "stem": "Irish consumers ordered 5.3 million pizzas from Apache Pizza during lockdown in 2021.",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Apache Pizza – number of pizzas ordered during lockdown in 2021 • 5.3 million",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      9
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q2-b-ii",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2022 CL Q2(b)(ii)",
+    "topicId": "lca-office-admin-and-customer-0-0",
+    "conceptId": "lca-office-admin-and-customer-cash-receipt",
+    "questionText": "Complete the following extract from a cash receipt by calculating the Total and the Change Due:",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Cash receipt",
+      "pages": [
+        6
+      ],
+      "regions": [
+        {
+          "p": 6,
+          "r": [
+            0.18481,
+            0.23634,
+            0.8165,
+            0.48931
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Cash receipt – calculation of Total and Change Due with workings • Total: 37.97 (3), Workings: 9.99 + 12.99 + 14.99 (1) • Change Due: 12.03 (3), Workings: 50.00 – 37.97 (1).",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Total",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Workings for total",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Change due",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Workings for change",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      9
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q2-b-iii",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2022 CL Q2(b)(iii)",
+    "topicId": "lca-office-admin-and-customer-0-0",
+    "conceptId": "lca-office-admin-and-customer-salesperson-qualities",
+    "questionText": "List three personal qualities needed by a salesperson working for Apache Pizza:",
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Personal qualities required by a salesperson (Apache Pizza) – three • Ability to listen • Pleasant/outgoing • Clarity of speech Other relevant quality includes: • Enthusiasm • Presentable • Product knowledge • Teamwork • Fast worker.",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Quality 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Quality 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Quality 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      9
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q2-b-iv",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2022 CL Q2(b)(iv)",
+    "topicId": "lca-office-admin-and-customer-0-0",
+    "conceptId": "lca-office-admin-and-customer-lifestyle-changes",
+    "questionText": "Due to Covid-19 restrictions there was a move from dining-out to dining-in, identify two other changes in lifestyle which have influenced retailing:",
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Changes in lifestyle and retailing – two other changes (2 x 3) • Increased demand for healthy food products and for health conscious foods, e.g. low fat/fat free products. • Increased popularity and demand for convenience foods, e.g. ready-made meals. Other relevant changes include: • Demand for ‘green products’, e.g. environmentally friendly products • Increased numbers working from home and shopping online • Sunday and Bank Holiday opening for retailers.",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Change 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Change 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      9
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q2-b-v",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2022 CL Q2(b)(v)",
+    "topicId": "lca-office-admin-and-customer-0-0",
+    "conceptId": "lca-office-admin-and-customer-franchising",
+    "questionText": "Explain one advantage of franchising:",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Franchising – one advantage (franchisee or franchisor perspective) • Risk (2) – less risk of business failure for franchisee (2). Other relevant advantages include: • Advertising – national advertising increases awareness of the business and brand • Support – relevant training provided by franchisor • Expansion – allows franchisor to expand a business formula rapidly.",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          2,
+          4
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Advantage",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Explanation",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      9
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q2-c-i",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2022 CL Q2(c)(i)",
+    "topicId": "lca-office-admin-and-customer-0-0",
+    "conceptId": "lca-office-admin-and-customer-data-protection",
+    "questionText": "What type of information was the data breach limited to?",
+    "stem": "In June 2021, Apache Pizza suffered a data breach. The breach was limited to delivery information. The breach concerned customers’ details such as: name, address, email address and telephone number. The data breach did not concern customers’ bank or credit card details. The data breach was reported to the Data Protection Commission who enforces the General Data Protection Regulation (GDPR) 2018.",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Type of information – data breach • Delivery information",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      10
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q2-c-ii",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2022 CL Q2(c)(ii)",
+    "topicId": "lca-office-admin-and-customer-0-0",
+    "conceptId": "lca-office-admin-and-customer-data-protection",
+    "questionText": "List four of the details about customers of Apache Pizza identified in the data breach:",
+    "stem": "In June 2021, Apache Pizza suffered a data breach. The breach was limited to delivery information. The breach concerned customers’ details such as: name, address, email address and telephone number. The data breach did not concern customers’ bank or credit card details. The data breach was reported to the Data Protection Commission who enforces the General Data Protection Regulation (GDPR) 2018.",
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Personal details of customers – data breach ([2 x 2] + [2 x 1]) • Name • Address • Email address • Telephone number",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Detail 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Detail 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Detail 3",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Detail 4",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      10
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q2-c-iii",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2022 CL Q2(c)(iii)",
+    "topicId": "lca-office-admin-and-customer-0-0",
+    "conceptId": "lca-office-admin-and-customer-data-protection",
+    "questionText": "Write True or False after each of the following statements:",
+    "stem": "In June 2021, Apache Pizza suffered a data breach. The breach was limited to delivery information. The breach concerned customers’ details such as: name, address, email address and telephone number. The data breach did not concern customers’ bank or credit card details. The data breach was reported to the Data Protection Commission who enforces the General Data Protection Regulation (GDPR) 2018.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Data breach statements",
+      "pages": [
+        7
+      ],
+      "regions": [
+        {
+          "p": 7,
+          "r": [
+            0.18481,
+            0.46793,
+            0.90891,
+            0.61995
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "True or False (3 x 2) • True • False • True",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Statement 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Statement 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Statement 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      10
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q2-c-iv",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2022 CL Q2(c)(iv) — Self-service",
+    "topicId": "lca-office-admin-and-customer-0-0",
+    "conceptId": "lca-office-admin-and-customer-selling-situations",
+    "questionText": "In the context of selling situations, distinguish between self-service and personal service:",
+    "practiceFocus": "Self-service",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Self-service • Customer – uses basket or trolley, selects goods on display and pays at checkout (2). • Sales assistant – looks after stock and guides customers to goods of interest (2).",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          2,
+          4
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Customer",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Sales assistant",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      10
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q2-c-iv-2",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2022 CL Q2(c)(iv) — Personal service",
+    "topicId": "lca-office-admin-and-customer-0-0",
+    "conceptId": "lca-office-admin-and-customer-selling-situations",
+    "questionText": "In the context of selling situations, distinguish between self-service and personal service:",
+    "practiceFocus": "Personal service",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Personal service • Customer – individual attention provided by sales assistant (2). • Sales assistant – attempts to satisfy needs of customer by showing product(s) and providing relevant advice (2).",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          2,
+          4
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Customer",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Sales assistant",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      10
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q3-a-i",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2022 CL Q3(a)(i)",
+    "topicId": "lca-office-admin-and-customer-1-0",
+    "conceptId": "lca-office-admin-and-customer-alphabetical-filing",
+    "questionText": "Place the following names in alphabetical order of surname and also, where necessary, in order of first name:",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Names to file",
+      "pages": [
+        8
+      ],
+      "regions": [
+        {
+          "p": 8,
+          "r": [
+            0.18649,
+            0.24228,
+            0.90219,
+            0.39074
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 20,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Names (10 x 2)\n(i) Nugent Carol\n(ii) Nyland Lorcan\n(iii) O’Beirne Danielle\n(iv) O’Donovan Denis\n(v) O’Donovan Denise\n(vi) O’Kane Matthew\n(vii) O’Leary Tara\n(viii) O’Malley Amanda\n(ix) O’Malley Eamonn\n(x) Phelan Sean",
+        "marks": 20,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12,
+          14,
+          16,
+          18,
+          20
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Position 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Position 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Position 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Position 4",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-5",
+            "verbatim": "Position 5",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-6",
+            "verbatim": "Position 6",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-7",
+            "verbatim": "Position 7",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-8",
+            "verbatim": "Position 8",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-9",
+            "verbatim": "Position 9",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-10",
+            "verbatim": "Position 10",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      11
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q3-a-ii",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2022 CL Q3(a)(ii) — Equipment",
+    "topicId": "lca-office-admin-and-customer-1-0",
+    "conceptId": "lca-office-admin-and-customer-office-equipment",
+    "questionText": "Identify the piece of office equipment shown and explain its main use in an office: Fax machine Franking machine (Tick (✓) the most appropriate box.)",
+    "practiceFocus": "Equipment",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Office equipment",
+      "pages": [
+        8
+      ],
+      "regions": [
+        {
+          "p": 8,
+          "r": [
+            0.64178,
+            0.57565,
+            0.90336,
+            0.72565
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Piece of office equipment • Franking machine (2)",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      11
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q3-a-ii-2",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2022 CL Q3(a)(ii) — Main use",
+    "topicId": "lca-office-admin-and-customer-1-0",
+    "conceptId": "lca-office-admin-and-customer-office-equipment",
+    "questionText": "Identify the piece of office equipment shown and explain its main use in an office: Fax machine Franking machine (Tick (✓) the most appropriate box.)",
+    "practiceFocus": "Main use",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Office equipment",
+      "pages": [
+        8
+      ],
+      "regions": [
+        {
+          "p": 8,
+          "r": [
+            0.64178,
+            0.57565,
+            0.90336,
+            0.72565
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Main use • Prepaid ink stamp (2): To stamp outgoing mail with a prepaid ink stamp for a business/organisation with a volume of mail (2).",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          2,
+          4
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Function",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Detail",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      11
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q3-b-i",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2022 CL Q3(b)(i)",
+    "topicId": "lca-office-admin-and-customer-1-0",
+    "conceptId": "lca-office-admin-and-customer-hybrid-working",
+    "questionText": "Name the telecommunications service provider that switched to a hybrid workplace on a full-time basis in September 2021:",
+    "stem": "IP Telecom, a telecommunications service provider, switched to a hybrid workplace on a full-time basis when offices reopened in September 2021. The hybrid working model allows for two days in office and remote working for the remainder of the week.",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Telecommunications service provider • IP Telecom",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      12
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q3-b-ii",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2022 CL Q3(b)(ii)",
+    "topicId": "lca-office-admin-and-customer-1-0",
+    "conceptId": "lca-office-admin-and-customer-hybrid-working",
+    "questionText": "Write True or False after each of the following statements:",
+    "stem": "IP Telecom, a telecommunications service provider, switched to a hybrid workplace on a full-time basis when offices reopened in September 2021. The hybrid working model allows for two days in office and remote working for the remainder of the week.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Hybrid workplace statements",
+      "pages": [
+        9
+      ],
+      "regions": [
+        {
+          "p": 9,
+          "r": [
+            0.18481,
+            0.30285,
+            0.90891,
+            0.41449
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "True or False (2 x 2) • True • True",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          2,
+          4
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Statement 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Statement 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      12
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q3-b-iii",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2022 CL Q3(b)(iii)",
+    "topicId": "lca-office-admin-and-customer-1-0",
+    "conceptId": "lca-office-admin-and-customer-office-layout",
+    "questionText": "Explain the term ‘closed office layout’:",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Office layout",
+      "pages": [
+        9
+      ],
+      "regions": [
+        {
+          "p": 9,
+          "r": [
+            0.68916,
+            0.43967,
+            0.9079,
+            0.5576
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Closed office layout • Separate office space (2): The closed office layout uses cubicles and panels to create separate enclosed office space for employees in an office. The layout is also known as private office layout (2).",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          2,
+          4
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Layout",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Explanation",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      12
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q3-b-iv",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2022 CL Q3(b)(iv)",
+    "topicId": "lca-office-admin-and-customer-1-0",
+    "conceptId": "lca-office-admin-and-customer-office-layout",
+    "questionText": "List two disadvantages of a closed office layout:",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Closed office layout – two disadvantages (2 x 2) • Difficult to supervise employees • Uses up a lot of space. Other relevant disadvantages include: • Costly and time-consuming to build • Less productive employees • Less communication amongst employees • Less unity amongst employees.",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          2,
+          4
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Disadvantage 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Disadvantage 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      12
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q3-b-v",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2022 CL Q3(b)(v)",
+    "topicId": "lca-office-admin-and-customer-1-0",
+    "conceptId": "lca-office-admin-and-customer-printers",
+    "questionText": "Name the two most common types of printers used in offices:",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Most common types of printers used in offices – two (2 x 2) • Inkjet • Laser Other relevant types of printers include: • Dot-matrix • All-in-One/Multifunction • Solid-Ink • LED • 3D • Plotter.",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          2,
+          4
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Printer 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Printer 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      12
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q3-c-i",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2022 CL Q3(c)(i)",
+    "topicId": "lca-office-admin-and-customer-1-0",
+    "conceptId": "lca-office-admin-and-customer-delivery-scam",
+    "questionText": "Name the company that has issued a warning about a scam:",
+    "stem": "An Post has issued a warning to customers about a scam. Scammers, using fake emails, pretend to be from An Post and demand money for a fake undelivered package. The email scam claims that the package could not be delivered due to an incomplete address and asks for a payment of €2.99, through a web link, to reprocess the delivery for the fake package.",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Warning about scam – company • An Post",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      13
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q3-c-ii",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2022 CL Q3(c)(ii)",
+    "topicId": "lca-office-admin-and-customer-1-0",
+    "conceptId": "lca-office-admin-and-customer-delivery-scam",
+    "questionText": "What method of electronic communication has been used in the scam?",
+    "stem": "An Post has issued a warning to customers about a scam. Scammers, using fake emails, pretend to be from An Post and demand money for a fake undelivered package. The email scam claims that the package could not be delivered due to an incomplete address and asks for a payment of €2.99, through a web link, to reprocess the delivery for the fake package.",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Method of electronic communication • Email",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      13
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q3-c-iii",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2022 CL Q3(c)(iii)",
+    "topicId": "lca-office-admin-and-customer-1-0",
+    "conceptId": "lca-office-admin-and-customer-memorandum",
+    "questionText": "Draft, using today’s date, the Memorandum (Memo) from Garrett Bridgeman, Managing Director (Parcels) making all customer service agents aware of a delivery charge scam affecting customers:",
+    "stem": "Tuesday, 14 June 2022\nAn Post has issued a warning to customers about a scam. Scammers, using fake emails, pretend to be from An Post and demand money for a fake undelivered package. The email scam claims that the package could not be delivered due to an incomplete address and asks for a payment of €2.99, through a web link, to reprocess the delivery for the fake package.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Memorandum",
+      "pages": [
+        10
+      ],
+      "regions": [
+        {
+          "p": 10,
+          "r": [
+            0.084,
+            0.42162,
+            0.91395,
+            0.64371
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "address",
+        "kind": "criterion",
+        "verbatim": "To: All customer service agents\nFrom: Garrett Bridgeman",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          0.5,
+          1
+        ],
+        "contextNote": "Each of these two details earns half a mark."
+      },
+      {
+        "id": "subject",
+        "kind": "criterion",
+        "verbatim": "Date: 14 June 2022\nRe: Delivery charge scam",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          0.5,
+          1
+        ],
+        "contextNote": "Each of these two details earns half a mark."
+      },
+      {
+        "id": "message",
+        "kind": "criterion",
+        "verbatim": "Message: A note to make you aware (½) of a delivery charge scam affecting customers (½).",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          0.5,
+          1
+        ],
+        "contextNote": "Each of these two details earns half a mark."
+      },
+      {
+        "id": "signature",
+        "kind": "criterion",
+        "verbatim": "Signed: Garrett Bridgeman\nTitle: Managing Director (Parcels)",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          0.5,
+          1
+        ],
+        "contextNote": "Each of these two details earns half a mark."
+      }
+    ],
+    "schemePages": [
+      13
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q3-c-iv",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2022 CL Q3(c)(iv)",
+    "topicId": "lca-office-admin-and-customer-1-0",
+    "conceptId": "lca-office-admin-and-customer-telephone-techniques",
+    "questionText": "Explain two ways a customer service agent can demonstrate an ability to use correct telephone techniques to present a good impression of an organisation when answering the telephone:",
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Answering the telephone – two ways to present a good impression • Greeting (2): Answer the telephone with a suitable greeting (2). • Tone of voice (2): Use a warm and polite tone of voice (2), Other relevant ways include: • Clarity: Be clear when speaking to the caller. • Listening: Listen carefully and give full attention to the caller • Questioning: Ask questions that are relevant and add to the conversation • Verifying: Check information when taking notes/details from the caller • Attitude: Maintain a positive attitude and be as helpful as possible • Slang: Do not use slang language • Information: Give accurate and up-to-date information when advice or help is sought. • Ending the call: End the call on a positive note by thanking the caller for the call.",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Technique 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Detail 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Technique 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Detail 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      13
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q4-a-i",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2022 CL Q4(a)(i)",
+    "topicId": "lca-office-admin-and-customer-1-0",
+    "conceptId": "lca-office-admin-and-customer-filing-methods",
+    "questionText": "Tick (✓) one of the boxes for each detail to show the most appropriate filing method:",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Filing methods",
+      "pages": [
+        11
+      ],
+      "regions": [
+        {
+          "p": 11,
+          "r": [
+            0.18313,
+            0.19715,
+            0.90891,
+            0.29216
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Method of filing (2 x 2) • 500-599: Numerical • Office Equipment: Subject",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          2,
+          4
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Detail 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Detail 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      14
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q4-a-ii",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2022 CL Q4(a)(ii)",
+    "topicId": "lca-office-admin-and-customer-1-0",
+    "conceptId": "lca-office-admin-and-customer-filing-methods",
+    "questionText": "Study the image provided and identify the relevant type of storage system: Electronic Filing Manual Filing (Tick (✓) the most appropriate box.)",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Storage system",
+      "pages": [
+        11
+      ],
+      "regions": [
+        {
+          "p": 11,
+          "r": [
+            0.74779,
+            0.31853,
+            0.90219,
+            0.43017
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Type of storage system • Manual Filing",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      14
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q4-a-iii",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2022 CL Q4(a)(iii)",
+    "topicId": "lca-office-admin-and-customer-1-0",
+    "conceptId": "lca-office-admin-and-customer-filing",
+    "questionText": "List three reasons why files are kept in an office:",
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Why files are kept in an office – three reasons (3 x 2) • To provide a permanent record of information, e.g. record of meetings. • To provide an information base, e.g. customer records. • To comply with legal regulations, e.g. VAT records. Other relevant reasons include: • To ensure documents do not get misplaced • To keep the environment in an office tidy • Confidentiality of information • Security of information.",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Reason 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Reason 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Reason 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      14
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q4-a-iv",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2022 CL Q4(a)(iv) — Equipment",
+    "topicId": "lca-office-admin-and-customer-1-0",
+    "conceptId": "lca-office-admin-and-customer-office-equipment",
+    "questionText": "Identify the piece of office equipment shown and explain its main use in an office:",
+    "practiceFocus": "Equipment",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Office equipment",
+      "pages": [
+        11
+      ],
+      "regions": [
+        {
+          "p": 11,
+          "r": [
+            0.67706,
+            0.5462,
+            0.89295,
+            0.68812
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Binder (2)",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      14
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q4-a-iv-2",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2022 CL Q4(a)(iv) — Main use",
+    "topicId": "lca-office-admin-and-customer-1-0",
+    "conceptId": "lca-office-admin-and-customer-office-equipment",
+    "questionText": "Identify the piece of office equipment shown and explain its main use in an office:",
+    "practiceFocus": "Main use",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Office equipment",
+      "pages": [
+        11
+      ],
+      "regions": [
+        {
+          "p": 11,
+          "r": [
+            0.67706,
+            0.5462,
+            0.89295,
+            0.68812
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Main use • Bound document (2): To pierce and bind a number of pages together into an easy to read document (2).",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          2,
+          4
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Function",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Detail",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      14
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q4-a-v",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2022 CL Q4(a)(v)",
+    "topicId": "lca-office-admin-and-customer-1-0",
+    "conceptId": "lca-office-admin-and-customer-sales-department",
+    "questionText": "Identify two of the main roles of the Sales Department in an office:",
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Sales Department in an office – two main roles • Making sure that orders are filled on time • Dealing with sales related queries. Other relevant role includes: • Making sure that customers are satisfied with the service offered.",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Role 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Role 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      14
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q4-b-i",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2022 CL Q4(b)(i)",
+    "topicId": "lca-office-admin-and-customer-1-0",
+    "conceptId": "lca-office-admin-and-customer-business-letter",
+    "questionText": "You are Eithne Fahy and work as an Office Administrator with Gallagher Estate Agents Ltd. You wish to inform Mr Phil Carroll of 15 An Grianan, Hilly Road, Drumshanbo, Co. Leitrim, N41 TU54 by letter that it has been necessary to cancel the appointment issued to him with Mr Dermot Sheridan (Sales Director) on 21 June 2022 at 10.30am. You state that he will be issued with a revised appointment as soon as possible. You also wish to apologise for any inconvenience caused. Using today’s date, draft the letter to be sent to Mr Carroll in the space provided below:",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Letterhead",
+      "pages": [
+        12
+      ],
+      "regions": [
+        {
+          "p": 12,
+          "r": [
+            0.18481,
+            0.2209,
+            0.91059,
+            0.3753
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 20,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Letter – ([7 x 1] + [3 x 3] + [1 x 4])\nRecipient’s Name, Address & Eircode\nMr Phil Carroll, 15 An Grianan, Hilly Road, Drumshanbo, Co. Leitrim. N41 TU54 (3)\nDate 14 June 2022 (1)\nRe: Cancellation of Appointment (1)\nOpening Dear Mr Carroll (1)\n1st Paragraph I wish to inform you that it has been necessary to cancel the appointment issued to you with Mr Dermot Sheridan (Sales Director) on 21 June 2022 at 10.30am. (4)\n2nd Paragraph You will be issued with a revised appointment as soon as possible. (3)\n3rd Paragraph I wish to apologise for any inconvenience caused. (3)\nClosing Yours sincerely (1)\nSignature Eithne Fahy (1)\nTitle Office Administrator (1)\nLayout (1)",
+        "marks": 20,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Recipient, address and Eircode",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Date",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Subject",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Opening",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-5",
+            "verbatim": "First paragraph",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-6",
+            "verbatim": "Second paragraph",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-7",
+            "verbatim": "Third paragraph",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-8",
+            "verbatim": "Closing",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-9",
+            "verbatim": "Signature",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-10",
+            "verbatim": "Title",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-11",
+            "verbatim": "Layout",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      15
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    },
+    "stem": "Tuesday, 14 June 2022"
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q4-b-ii",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2022 CL Q4(b)(ii)",
+    "topicId": "lca-office-admin-and-customer-1-0",
+    "conceptId": "lca-office-admin-and-customer-envelope-closure",
+    "questionText": "Explain one closure method for sealing envelopes:",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Closure method Gum Seal (2): The adhesive on the flap is moistened before sealing the envelope (2). Other relevant method includes: • Peel and Seal: The tape on the flap is peeled away before sealing the envelope. • Press Seal: Two layers of adhesive, on the flap and the body of the envelope, are pressed together to seal the envelope.",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          2,
+          4
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Method",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Explanation",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      16
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q4-c-i",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2022 CL Q4(c)(i)",
+    "topicId": "lca-office-admin-and-customer-1-0",
+    "conceptId": "lca-office-admin-and-customer-office-layout",
+    "questionText": "Study the image provided and identify the relevant type of office layout: Home Office Open Plan (Tick (✓) the most appropriate box.)",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Office layout",
+      "pages": [
+        13
+      ],
+      "regions": [
+        {
+          "p": 13,
+          "r": [
+            0.66967,
+            0.39644,
+            0.9079,
+            0.51247
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "False",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ],
+        "contextNote": "The picture shows an open-plan office. The scheme prints “False”, which is not an option on the paper. The matching box is Open Plan."
+      }
+    ],
+    "schemePages": [
+      16
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q4-c-ii",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2022 CL Q4(c)(ii)",
+    "topicId": "lca-office-admin-and-customer-1-0",
+    "conceptId": "lca-office-admin-and-customer-office-furniture",
+    "questionText": "Calculate the cost of purchasing the following items of office furniture:",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Office furniture costs",
+      "pages": [
+        13
+      ],
+      "regions": [
+        {
+          "p": 13,
+          "r": [
+            0.18481,
+            0.55819,
+            0.91059,
+            0.86698
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 10,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Office furniture – calculation with workings ([4 x 1] + 2) • Chair: 1,329.92 (2), Workings: 8 x 166.24 = 1,329.92 • Desk: 2,423.84 (2), Workings: 8 x 302.98 = 2,423.84 • Total (excluding VAT): 3,753.76 (2), Workings: 1329.92 + 2423.84 • VAT (23%): 863.36, Workings: 3753.76 x 23 ÷ 100 (2) = 863.36 • Total (including VAT): 4,617.12 (2), Workings 3,753.76 + 863.36",
+        "marks": 10,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Chairs",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Desks",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Total excluding VAT",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "VAT",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-5",
+            "verbatim": "Total including VAT",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ],
+        "contextNote": "The heading conflicts with the worked answer. The five entries each carry two marks, matching the ten marks for this part."
+      }
+    ],
+    "schemePages": [
+      16
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q5-a",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2022 CL Q5(a)",
+    "topicId": "lca-office-admin-and-customer-2-0",
+    "conceptId": "lca-office-admin-and-customer-analysed-receipts-and-payments",
+    "questionText": "You are Chris Finn, the treasurer of Fermoy Basketball Club. Record the following transactions in the Analysed Receipts and Payments Book of Fermoy Basketball Club for the month of May 2022. Balance the total columns and total each analysis column at the end of May.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "May transactions and analysed book",
+      "pages": [
+        14
+      ],
+      "regions": [
+        {
+          "p": 14,
+          "r": [
+            0.08736,
+            0.24941,
+            0.91059,
+            0.87411
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 40,
+    "tariffModel": {
+      "kind": "questionTotal"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Analysed Receipts and Payments Book of Fermoy Basketball Club\n2022 · Date, Details, Total €\n1 May Balance 1800\n2 May Match Receipts 640\n19 May Sponsorship 3000\n5440\n31 May Balance b/d 2964\n2022 · Date, Details, Ch. No., Total €, Equip, Rent, Travel, Other\n6 May Rent for hall 401 190 (Rent 190)\n10 May Coaching board 402 96 (Equip 96)\n11 May Insurance 403 500 (Other 500)\n16 May Indoor basketballs 404 370 (Equip 370)\n27 May Bus hire 405 260 (Travel 260)\n30 May Basketball posts 406 1060 (Equip 1060)\n31 May Balance c/d 2964\n5440 · Equip 1526 · Rent 190 · Travel 260 · Other 500"
+      }
+    ],
+    "schemePages": [
+      17
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q5-b-i",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2022 CL Q5(b)(i)",
+    "topicId": "lca-office-admin-and-customer-2-0",
+    "conceptId": "lca-office-admin-and-customer-petty-cash",
+    "questionText": "Fran Leonard uses a Petty Cash Book in her office. The chief cashier ensures that Fran has an imprest of €120 each month. During May 2022, she spent €98 out of petty cash. How much did she receive from the chief cashier on 1 June 2022? €120 €98 €22 (Tick (✓) the most appropriate box.)",
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Petty Cash – amount received from chief cashier €98",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          3
+        ]
+      }
+    ],
+    "schemePages": [
+      17
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q5-b-ii",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2022 CL Q5(b)(ii)",
+    "topicId": "lca-office-admin-and-customer-2-0",
+    "conceptId": "lca-office-admin-and-customer-petty-cash",
+    "questionText": "Explain the purpose of petty cash:",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Petty cash - purpose • Small expenditure (2): To record small items of expenditure (2).",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          2,
+          4
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Purpose",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Detail",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      17
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q5-c-i",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2022 CL Q5(c)(i)",
+    "topicId": "lca-office-admin-and-customer-2-0",
+    "conceptId": "lca-office-admin-and-customer-cheque-counterfoil",
+    "questionText": "Complete the following extract from the counterfoil of a cheque:",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Cheque counterfoil",
+      "pages": [
+        15
+      ],
+      "regions": [
+        {
+          "p": 15,
+          "r": [
+            0.18145,
+            0.38955,
+            0.91059,
+            0.53325
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Counterfoil of cheque – New Balance (3 + 1) • New Balance: 316 (3), Workings: 1745 – 1429 (1)",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          1,
+          3,
+          4
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "New balance",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Workings",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      17
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q5-c-ii",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2022 CL Q5(c)(ii)",
+    "topicId": "lca-office-admin-and-customer-2-0",
+    "conceptId": "lca-office-admin-and-customer-cheque-parties",
+    "questionText": "Tick (✓) one of the boxes for each description to identify the relevant parties to a cheque:",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Parties to a cheque",
+      "pages": [
+        15
+      ],
+      "regions": [
+        {
+          "p": 15,
+          "r": [
+            0.18145,
+            0.64727,
+            0.91059,
+            0.82185
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 9,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Parties to a cheque (3 x 3) • Person who signs the cheque: Drawer • Person named on the cheque to receive the money: Payee • Bank on which the cheque is drawn: Drawee.",
+        "marks": 9,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Description 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Description 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Description 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      17
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q6-a-i",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2022 CL Q6(a)(i)",
+    "topicId": "lca-office-admin-and-customer-2-0",
+    "conceptId": "lca-office-admin-and-customer-mail-sorting",
+    "questionText": "Identify the number of columns, rows and compartments in the mail sorter unit shown:",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Mail sorter unit",
+      "pages": [
+        16
+      ],
+      "regions": [
+        {
+          "p": 16,
+          "r": [
+            0.18313,
+            0.21259,
+            0.91059,
+            0.40261
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 5,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Mail sorter unit (1 + [2 x 2]) • Columns: 3 (1) • Rows: 6 (2) • Compartments: 18 (2).",
+        "marks": 5,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Columns",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Rows",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Compartments",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      18
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q6-a-ii",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2022 CL Q6(a)(ii)",
+    "topicId": "lca-office-admin-and-customer-2-0",
+    "conceptId": "lca-office-admin-and-customer-incoming-mail",
+    "questionText": "List three ways incoming mail could be sorted in a mail room:",
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Sorting incoming mail – three ways (3 x 2) • Name • Department/Section • Role/Title. Other relevant way includes: • Floor/Block.",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Method 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Method 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Method 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      18
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q6-a-iii",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2022 CL Q6(a)(iii)",
+    "topicId": "lca-office-admin-and-customer-2-0",
+    "conceptId": "lca-office-admin-and-customer-mail-sorter-cost",
+    "questionText": "Using the following information, calculate the price (including VAT) of a mail sorter unit:",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Mail sorter cost",
+      "pages": [
+        16
+      ],
+      "regions": [
+        {
+          "p": 16,
+          "r": [
+            0.17641,
+            0.58076,
+            0.91059,
+            0.72684
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 5,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Mail sorter unit – price (including VAT) • VAT (23%): 144.79 (2), Workings: 629.50 x 23 ÷ 100 = 144.785 • Price (including VAT): 774.29 (2), Workings: 629.50 + 144.79 (1)",
+        "marks": 5,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "VAT",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Price including VAT",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Workings",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      18
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q6-a-iv",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2022 CL Q6(a)(iv)",
+    "topicId": "lca-office-admin-and-customer-2-0",
+    "conceptId": "lca-office-admin-and-customer-incoming-mail",
+    "questionText": "Explain the procedure to be followed in a mail room for incoming mail marked ‘Confidential’:",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Incoming mail marked ‘Confidential’ – procedure • Unopened (2): Mail marked ‘Confidential’ should not be opened but should be handed to the named person (2).",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          2,
+          4
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Procedure",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Detail",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      18
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q6-b-i",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2022 CL Q6(b)(i)",
+    "topicId": "lca-office-admin-and-customer-2-0",
+    "conceptId": "lca-office-admin-and-customer-fire-safety",
+    "questionText": "Identify the relevant type of fire extinguisher from the image shown:",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Fire extinguisher",
+      "pages": [
+        17
+      ],
+      "regions": [
+        {
+          "p": 17,
+          "r": [
+            0.74527,
+            0.06496,
+            0.90706,
+            0.17993
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Type of fire extinguisher • Water",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      19
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q6-b-ii",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2022 CL Q6(b)(ii)",
+    "topicId": "lca-office-admin-and-customer-2-0",
+    "conceptId": "lca-office-admin-and-customer-fire-safety",
+    "questionText": "Study the images shown and write True or False after each statement:",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Fire extinguisher symbols and statements",
+      "pages": [
+        17
+      ],
+      "regions": [
+        {
+          "p": 17,
+          "r": [
+            0.18313,
+            0.2209,
+            0.91059,
+            0.40618
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "True or False (2 x 2) • True • False",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          2,
+          4
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Statement 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Statement 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      19
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q6-b-iii",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2022 CL Q6(b)(iii)",
+    "topicId": "lca-office-admin-and-customer-2-0",
+    "conceptId": "lca-office-admin-and-customer-health-and-safety",
+    "questionText": "Identify three duties of employees under the Safety, Health and Welfare at Work Act 2005:",
+    "kind": "question",
+    "totalMarks": 9,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Employees and SHWW Act 2005 – three duties (3 x 3) • Take reasonable care of their own safety and not pose a danger to the safety of colleagues by their own actions • Co-operate with employer on health and safety • Use protective clothing and equipment provided. Other relevant duty includes: • Report any defects which may cause hazards.",
+        "marks": 9,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Duty 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Duty 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Duty 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      19
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q6-b-iv",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2022 CL Q6(b)(iv)",
+    "topicId": "lca-office-admin-and-customer-2-0",
+    "conceptId": "lca-office-admin-and-customer-teamwork",
+    "questionText": "Explain two benefits of good teamwork for an organisation:",
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Good teamwork – two benefits for an organisation (2 x 4) • Increased output (2) – Good teams outperform individuals as teams bring different talents together in an organisation (2). • Goals/aims (2) – teams focus on specific tasks that help an organisation to achieve its main goals/aims (2). Other relevant benefits include: • Less risk by sharing work – An organisation does not rely on one person to do a particular task/job • Flexible workforce – teams offer more skills, knowledge, flexibility and together can achieve more for an organisation than any one person • Less duplication of work – teamwork avoids having several people doing the same work without realising it in an organisation • Communication – members of teams communicate with one another frequently and leads to better internal communication in an organisation • People’s strengths – An organisation puts people into roles suited to their strengths.",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Benefit 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Detail 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Benefit 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Detail 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      19
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q6-c-i",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2022 CL Q6(c)(i)",
+    "topicId": "lca-office-admin-and-customer-2-0",
+    "conceptId": "lca-office-admin-and-customer-postage-costs",
+    "questionText": "Record the appropriate Unit Cost (€) and calculate the Total (€) cost of postage:",
+    "stem": "Study the extract from the An Post Guide to Postal Rates and answer the questions which follow:",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "An Post rates and costs",
+      "pages": [
+        18
+      ],
+      "regions": [
+        {
+          "p": 18,
+          "r": [
+            0.0924,
+            0.10808,
+            0.91227,
+            0.32898
+          ]
+        },
+        {
+          "p": 18,
+          "r": [
+            0.18481,
+            0.36342,
+            0.91059,
+            0.48456
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Cost of postage (1 + 2) • Unit cost: 8.30 (1) • Total (€): 24.90 (2)",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Unit cost",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Total",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      20
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q6-c-ii",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2022 CL Q6(c)(ii)",
+    "topicId": "lca-office-admin-and-customer-2-0",
+    "conceptId": "lca-office-admin-and-customer-outgoing-mail",
+    "questionText": "List one piece of equipment used in processing outgoing mail:",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Processing outgoing mail – one piece of equipment • Postal scale • Franking machine",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          4
+        ]
+      }
+    ],
+    "schemePages": [
+      20
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q6-c-iii",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2022 CL Q6(c)(iii)",
+    "topicId": "lca-office-admin-and-customer-2-0",
+    "conceptId": "lca-office-admin-and-customer-vdu-safety",
+    "questionText": "Identify two procedures for the safe use of Visual Display Units in offices:",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Workstation",
+      "pages": [
+        18
+      ],
+      "regions": [
+        {
+          "p": 18,
+          "r": [
+            0.7745,
+            0.63694,
+            0.92974,
+            0.7361
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Safe use of Visual Display Units – two procedures (2 x 3) • Take regular breaks from VDUs • Arrange eye tests to monitor eyesight at regular intervals Other relevant procedures includes: • Analyse the impact of factors such as glare, reflection and light in the environment. • Reduce the workload at VDUs by changing activities, e.g. filing.",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Procedure 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Procedure 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      20
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q6-c-iv",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2022 CL Q6(c)(iv)",
+    "topicId": "lca-office-admin-and-customer-2-0",
+    "conceptId": "lca-office-admin-and-customer-work-attitudes",
+    "questionText": "Explain one way an employee can demonstrate a good attitude to work:",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Demonstrating a good attitude to work – one way for an employee • Punctuality (2): Being punctual/on time for work (2). Other relevant ways include: • Loyalty: Being loyal to the employer/business • Reliability: Being reliable/dependable • Flexibility: Being flexible/adaptable • Interest: Showing interest in the work/business.",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          2,
+          4
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Attitude",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Explanation",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      20
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q7-a-i",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2022 CL Q7(a)(i)",
+    "topicId": "lca-office-admin-and-customer-3-0",
+    "conceptId": "lca-office-admin-and-customer-consumer",
+    "questionText": "Define a consumer:",
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Consumer • A person who buys goods or services for his/her own use and not for resale.",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          3
+        ]
+      }
+    ],
+    "schemePages": [
+      21
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q7-a-ii",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2022 CL Q7(a)(ii)",
+    "topicId": "lca-office-admin-and-customer-3-0",
+    "conceptId": "lca-office-admin-and-customer-promotions",
+    "questionText": "Using the information provided, calculate the amount saved by a consumer who opts for the promotion rather than purchasing five of the products individually. Show your answer and workings.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Club Zero promotion",
+      "pages": [
+        19
+      ],
+      "regions": [
+        {
+          "p": 19,
+          "r": [
+            0.18481,
+            0.34561,
+            0.93411,
+            0.60333
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Amount saved with workings – calculation • Amount saved: 6.95 • Workings: 5 x 2.39 = 11.95 (3), 11.95 – 5.00 (2) = 6.95 (1)",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Regular price for five",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Subtraction",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Amount saved",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      21
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q7-a-iii",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2022 CL Q7(a)(iii)",
+    "topicId": "lca-office-admin-and-customer-3-0",
+    "conceptId": "lca-office-admin-and-customer-consumer-law",
+    "questionText": "Name two of the main pieces of consumer legislation in Ireland:",
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Main pieces of consumer legislation – two • Sale of Goods and Supply of Services Act 1980 • Consumer Protection Act 2007/Competition and Consumer Protection Act 2014",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          4,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Law 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Law 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      21
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q7-a-iv",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2022 CL Q7(a)(iv)",
+    "topicId": "lca-office-admin-and-customer-3-0",
+    "conceptId": "lca-office-admin-and-customer-consumer-redress",
+    "questionText": "Apart from a refund, explain one other form of redress a consumer may seek for seriously faulty goods:",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Redress for faulty goods – one other form • Replacement (2): Goods are exchanged for same or similar goods (2). Other relevant form of redress: • Repair (2): goods are fixed free of charge (2).",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          2,
+          4
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Form of redress",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Explanation",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      21
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q7-b-i",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2022 CL Q7(b)(i)",
+    "topicId": "lca-office-admin-and-customer-3-0",
+    "conceptId": "lca-office-admin-and-customer-cashless-retailing",
+    "questionText": "Identify the first major retail chain in Ireland to go permanently cashless:",
+    "stem": "Three, the mobile operator, is to become the first major retail chain in Ireland to go permanently cashless across its sixty nationwide stores. Three Ireland is upgrading its stores and shifting its retail focus to lifestyle products. The retail chain will continue to sell handsets and mobile broadband in its sixty stores. The layout of stores will be divided into four themes – home, work, music and play. Research indicated that consumers wanted a different experience.",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Major retail chain – permanently cashless • Three/3",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      22
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q7-b-ii",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2022 CL Q7(b)(ii)",
+    "topicId": "lca-office-admin-and-customer-3-0",
+    "conceptId": "lca-office-admin-and-customer-retail-products",
+    "questionText": "List the range of products stocked in the upgraded stores:",
+    "stem": "Three, the mobile operator, is to become the first major retail chain in Ireland to go permanently cashless across its sixty nationwide stores. Three Ireland is upgrading its stores and shifting its retail focus to lifestyle products. The retail chain will continue to sell handsets and mobile broadband in its sixty stores. The layout of stores will be divided into four themes – home, work, music and play. Research indicated that consumers wanted a different experience.",
+    "kind": "question",
+    "totalMarks": 5,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Range of products stocked – upgraded stores (2 + 2 + 1) • Handsets • Mobile broadband • Lifestyle products.",
+        "marks": 5,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Product 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Product 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Product 3",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      22
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q7-b-iii",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2022 CL Q7(b)(iii)",
+    "topicId": "lca-office-admin-and-customer-3-0",
+    "conceptId": "lca-office-admin-and-customer-desk-research",
+    "questionText": "Give two examples of desk research:",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Desk research – two examples (2 x 2) • Internet • Newspapers/Magazines Other relevant examples include: • Internal sales reports • Customer feedback • Trade reports • Government publications • Commercial Research Agencies.",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          2,
+          4
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Example 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Example 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      22
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q7-b-iv",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2022 CL Q7(b)(iv)",
+    "topicId": "lca-office-admin-and-customer-3-0",
+    "conceptId": "lca-office-admin-and-customer-retail-atmosphere",
+    "questionText": "Apart from themes, explain two other ways to create a good atmosphere in a retail organisation:",
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Creating a good atmosphere in a retail organisation – two ways • Colour (2): Colourful displays and the use of colour in the decoration of the retail organisation (2). • Background music: (2) Slow and mellow music to encourage shoppers to relax, take their time and browse, e.g. instrumental music (2). Other relevant ways include: • Spotlights: Targeted lighting from spotlights to help highlight selected products or specific areas in a retail organisation • Mirrors: Mirrors create the illusion of space and light, and make a small amount of stock look larger • Floor coverings: Different floor surfaces, such as coloured vinyl sheets or wood, identify different areas and add to the feel of the retail organisation • Soft furnishings and complimentary refreshments: Comfortable seating and complimentary refreshments provided to encourage consumers to relax and spend money.",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Method 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Detail 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Method 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Detail 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      22
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q7-c-i",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2022 CL Q7(c)(i)",
+    "topicId": "lca-office-admin-and-customer-3-0",
+    "conceptId": "lca-office-admin-and-customer-debit-cards",
+    "questionText": "What type of card did PayPal launch in September 2020?",
+    "stem": "In September 2020, PayPal launched its first Business Debit Mastercard in Ireland. The debit card offers Irish business account holders instant access to their available PayPal funds or PayPal balance. Cash can also be withdrawn from ATMs. The debit card has no monthly fees and offers unlimited cash back.",
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Type of card • Business Debit Mastercard",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          3
+        ]
+      }
+    ],
+    "schemePages": [
+      23
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q7-c-ii",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2022 CL Q7(c)(ii)",
+    "topicId": "lca-office-admin-and-customer-3-0",
+    "conceptId": "lca-office-admin-and-customer-debit-cards",
+    "questionText": "List three of the main features of the card:",
+    "stem": "In September 2020, PayPal launched its first Business Debit Mastercard in Ireland. The debit card offers Irish business account holders instant access to their available PayPal funds or PayPal balance. Cash can also be withdrawn from ATMs. The debit card has no monthly fees and offers unlimited cash back.",
+    "kind": "question",
+    "totalMarks": 5,
+    "tariffModel": {
+      "kind": "questionTotal"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Main features of the card – three • Instant access for Irish business account holders to their available PayPal funds or PayPal balance • Cash withdrawals from ATMs • No monthly fees Other relevant feature: • Unlimited cash back."
+      }
+    ],
+    "schemePages": [
+      23
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q7-c-iii",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2022 CL Q7(c)(iii)",
+    "topicId": "lca-office-admin-and-customer-3-0",
+    "conceptId": "lca-office-admin-and-customer-atm",
+    "questionText": "What do the letters ATM stand for? Automatic Teller Machine Automated Teller Machine (Tick (✓) the most appropriate box.)",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "ATM – letters • Automated Teller Machine",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      23
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q7-c-iv",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2022 CL Q7(c)(iv)",
+    "topicId": "lca-office-admin-and-customer-3-0",
+    "conceptId": "lca-office-admin-and-customer-contactless-payments",
+    "questionText": "Explain the correct procedure for a contactless debit card transaction:",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "questionTotal"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Contactless debit card transaction – procedure (allow for different perspectives) • The cardholder presents the contactless debit card for payment. • The cashier enters the amount to be paid, €50 or less. • The cardholder holds the contactless debit card over the contactless symbol on the terminal at the checkout. • The transaction is processed, authorised and confirmed by a beep or check mark. • The cashier provides a receipt to the cardholder."
+      }
+    ],
+    "schemePages": [
+      23
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q7-c-v",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2022 CL Q7(c)(v)",
+    "topicId": "lca-office-admin-and-customer-3-0",
+    "conceptId": "lca-office-admin-and-customer-employee-rights",
+    "questionText": "Identify two legal rights of an employee:",
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Legal rights of an employee – two (2 x 3) • To receive a fair wage, e.g. €10.50 per hour. • To work in a safe and healthy workplace. Other legal rights include: • To receive a written contract of employment • To join a trade union • To be treated fairly and equally • To receive the statutory number of days holidays.",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Right 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Right 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      23
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q8-a-i",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2022 CL Q8(a)(i)",
+    "topicId": "lca-office-admin-and-customer-3-0",
+    "conceptId": "lca-office-admin-and-customer-branding",
+    "questionText": "Using the images provided, name the top five favourite brands in the Shelflife and Kantar annual survey of the top 100 brands in Ireland:",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Favourite brands",
+      "pages": [
+        22
+      ],
+      "regions": [
+        {
+          "p": 22,
+          "r": [
+            0.13944,
+            0.21971,
+            0.91059,
+            0.37411
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 5,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Top favourite brands (5 x 1) • Brennans • Avonmore • Denny • Cadbury • Tayto",
+        "marks": 5,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Brand 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Brand 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Brand 3",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Brand 4",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-5",
+            "verbatim": "Brand 5",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      24
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q8-a-ii",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2022 CL Q8(a)(ii)",
+    "topicId": "lca-office-admin-and-customer-3-0",
+    "conceptId": "lca-office-admin-and-customer-survey",
+    "questionText": "Explain the term ‘survey’:",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Survey • Field /Primary research (2): Method of field research used to gather information from respondents (2).",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          2,
+          4
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Definition",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Detail",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      24
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q8-a-iii",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2022 CL Q8(a)(iii)",
+    "topicId": "lca-office-admin-and-customer-3-0",
+    "conceptId": "lca-office-admin-and-customer-advertising",
+    "questionText": "Apart from point of sale advertising, list three other common advertising media:",
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Advertising media – three (3 x 2) • Television • Newspapers • Radio Other relevant advertising media include: • Internet/Social media • Magazines • Public transport • Billboards/Posters • Cinema • Direct mail.",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Medium 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Medium 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Medium 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      24
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q8-a-iv",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2022 CL Q8(a)(iv)",
+    "topicId": "lca-office-admin-and-customer-3-0",
+    "conceptId": "lca-office-admin-and-customer-profit-and-mark-up",
+    "questionText": "Calculate the profit and percentage (%) mark-up on the following goods:",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Profit and percentage mark-up",
+      "pages": [
+        22
+      ],
+      "regions": [
+        {
+          "p": 22,
+          "r": [
+            0.18481,
+            0.64846,
+            0.91059,
+            0.87292
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Profit and percentage (%) mark-up with workings\nCost price €380 · Selling price €441 · Profit €61 · 16.05% (1) · 61 ÷ 380 x 100 (1)\nCost price €705 · Selling price €857 · Profit €152 · 21.56% (1) · 152 ÷ 705 x 100 (1)\nMarks 2 (1 + 1)  4 ([1 + 1] + [1 + 1])",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Profit on €380",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Profit on €705",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "First percentage",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "First workings",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-5",
+            "verbatim": "Second percentage",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-6",
+            "verbatim": "Second workings",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ],
+        "contextNote": "The scheme labels the column “Margin”. Its workings use the cost price, which gives the mark-up requested on the paper."
+      }
+    ],
+    "schemePages": [
+      24
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q8-b-i",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2022 CL Q8(b)(i)",
+    "topicId": "lca-office-admin-and-customer-3-0",
+    "conceptId": "lca-office-admin-and-customer-vat",
+    "questionText": "What do the following letters stand for?",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Abbreviations",
+      "pages": [
+        23
+      ],
+      "regions": [
+        {
+          "p": 23,
+          "r": [
+            0.18481,
+            0.27791,
+            0.91059,
+            0.37411
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 7,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Letters – EU and VAT (2 + 3 + 2) • European Union • Value Added Tax • Import One Stop Shop",
+        "marks": 7,
+        "permittedMarks": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "EU",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "VAT",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "IOSS",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      25
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q8-b-ii",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2022 CL Q8(b)(ii)",
+    "topicId": "lca-office-admin-and-customer-3-0",
+    "conceptId": "lca-office-admin-and-customer-import-one-stop-shop",
+    "questionText": "List one feature of the IOSS scheme for suppliers:",
+    "stem": "Since 1 July 2021, all goods arriving into Ireland from non-EU countries, including the UK, are now subject to VAT. The new VAT rule applies in all EU member states. In recognition of the change in the VAT rule, a special scheme called the Import One Stop Shop (IOSS) was introduced. The IOSS scheme allows suppliers to declare and pay import VAT on behalf of consumers. If a supplier uses the IOSS scheme, the total price paid for goods will include any Irish VAT due.",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Feature of the IOSS scheme • The scheme allows suppliers to declare and pay import VAT on behalf of consumers. Other relevant feature: • If a supplier uses the IOSS scheme, the total price paid for goods will include any Irish VAT due.",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      25
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q8-b-iii",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2022 CL Q8(b)(iii)",
+    "topicId": "lca-office-admin-and-customer-3-0",
+    "conceptId": "lca-office-admin-and-customer-vat",
+    "questionText": "Explain the impact of the new rule on online shoppers who buy from UK-based websites:",
+    "stem": "Since 1 July 2021, all goods arriving into Ireland from non-EU countries, including the UK, are now subject to VAT. The new VAT rule applies in all EU member states. In recognition of the change in the VAT rule, a special scheme called the Import One Stop Shop (IOSS) was introduced. The IOSS scheme allows suppliers to declare and pay import VAT on behalf of consumers. If a supplier uses the IOSS scheme, the total price paid for goods will include any Irish VAT due.",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Impact of new rule on online shoppers – UK-based websites • Cost (2): More costly to buy goods (2). Other relevant impact: • Delays: Delays can arise with deliveries.",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          2,
+          4
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Impact",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Explanation",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      25
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q8-b-iv",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2022 CL Q8(b)(iv)",
+    "topicId": "lca-office-admin-and-customer-3-0",
+    "conceptId": "lca-office-admin-and-customer-vat",
+    "questionText": "Calculate the total cost excluding VAT, VAT at 23% and the total cost for the following goods:",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Vacuum cleaner costs",
+      "pages": [
+        23
+      ],
+      "regions": [
+        {
+          "p": 23,
+          "r": [
+            0.18481,
+            0.66508,
+            0.91059,
+            0.8753
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 5,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "2 Vax Vacuum Cleaner · Cost per unit €64.99 · Total cost excluding VAT €129.98 (1) · VAT @ 23% €29.90 (2*) · Total cost €159.88 (2*)\nWorkings\nTotal cost excluding VAT: 2 x 64.99 = 129.98\nVAT @ 23%: 129.98 x 23 ÷ 100 = 29.8954 = 29.90*\nTotal cost: 129.98 + 29.90*",
+        "marks": 5,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Total excluding VAT",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "VAT",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Total cost",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      25
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q8-c-i",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2022 CL Q8(c)(i)",
+    "topicId": "lca-office-admin-and-customer-3-0",
+    "conceptId": "lca-office-admin-and-customer-redundancy",
+    "questionText": "What retailer is seeking voluntary redundancies?",
+    "stem": "Marks & Spencer is seeking 245 voluntary redundancies across its 18 Irish stores. The proposed redundancy plan, on which trade unions Mandate and SIPTU will ballot staff with a recommendation for acceptance, was necessary due to a sales decline.",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Retailer – seeking voluntary redundancies • Marks & Spencer",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      26
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q8-c-ii",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2022 CL Q8(c)(ii)",
+    "topicId": "lca-office-admin-and-customer-3-0",
+    "conceptId": "lca-office-admin-and-customer-declining-sales",
+    "questionText": "List two possible reasons for a sales decline in the retailer’s city centre stores:",
+    "stem": "Marks & Spencer is seeking 245 voluntary redundancies across its 18 Irish stores. The proposed redundancy plan, on which trade unions Mandate and SIPTU will ballot staff with a recommendation for acceptance, was necessary due to a sales decline.",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Reasons for sales decline in city centre stores – (2 x 2) • Less shoppers visiting the city centre • Increase in online shopping. Other relevant reason includes: • COVID-19 pandemic.",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          2,
+          4
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Reason 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Reason 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      26
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q8-c-iii",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2022 CL Q8(c)(iii) — Trade union",
+    "topicId": "lca-office-admin-and-customer-3-0",
+    "conceptId": "lca-office-admin-and-customer-trade-unions",
+    "questionText": "Name one of the trade unions involved and identify two functions of a trade union:",
+    "stem": "Marks & Spencer is seeking 245 voluntary redundancies across its 18 Irish stores. The proposed redundancy plan, on which trade unions Mandate and SIPTU will ballot staff with a recommendation for acceptance, was necessary due to a sales decline.",
+    "practiceFocus": "Trade union",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "One trade union involved • Mandate/SIPTU",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      26
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q8-c-iii-2",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2022 CL Q8(c)(iii) — Functions",
+    "topicId": "lca-office-admin-and-customer-3-0",
+    "conceptId": "lca-office-admin-and-customer-trade-unions",
+    "questionText": "Name one of the trade unions involved and identify two functions of a trade union:",
+    "stem": "Marks & Spencer is seeking 245 voluntary redundancies across its 18 Irish stores. The proposed redundancy plan, on which trade unions Mandate and SIPTU will ballot staff with a recommendation for acceptance, was necessary due to a sales decline.",
+    "practiceFocus": "Functions",
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Two functions of a trade union • To look for higher wages/salaries for members. • To look for better conditions of employment, e.g. longer holidays. Other relevant functions include: • To represent workers • To protect the jobs of members • To negotiate better redundancy payments for members.",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Function 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Function 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      26
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q8-c-iv",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2022 CL Q8(c)(iv) — Definition",
+    "topicId": "lca-office-admin-and-customer-3-0",
+    "conceptId": "lca-office-admin-and-customer-merchandising",
+    "questionText": "Define merchandising and explain one benefit of effective merchandising for a retail business:",
+    "practiceFocus": "Definition",
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Merchandising refers to the materials used to promote products in retail outlets, e.g. specially designed display stands (3).",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          3
+        ]
+      }
+    ],
+    "schemePages": [
+      26
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2022-cl-q8-c-iv-2",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2022,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2022 CL Q8(c)(iv) — Benefit",
+    "topicId": "lca-office-admin-and-customer-3-0",
+    "conceptId": "lca-office-admin-and-customer-merchandising",
+    "questionText": "Define merchandising and explain one benefit of effective merchandising for a retail business:",
+    "practiceFocus": "Benefit",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "One benefit of effective merchandising Sales (2): Increased awareness and sales of promoted product (2).",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          2,
+          4
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Benefit",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Explanation",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      26
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
   }
 ]
