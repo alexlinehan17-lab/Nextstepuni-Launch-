@@ -59355,5 +59355,5919 @@
       "humanReviewedBy": "agent-verified",
       "humanReviewedAt": "2026-12-31"
     }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2016-cl-q1-a-i",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2016,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2016 CL Q1(a)(i)",
+    "topicId": "lca-office-admin-and-customer-0-0",
+    "conceptId": "lca-office-admin-and-customer-money-off-voucher",
+    "questionText": "You work in the Marketing Department of Aldi. The following information will be used for a money-off voucher for customers: €10 off shop of €50, valid from Thursday 16 June 2016 until Sunday 19 June 2016, one voucher per single transaction, terms and conditions apply. Draft the money-off voucher in the space provided:",
+    "stem": "Ireland’s supermarkets have changed enormously in recent years. When it comes to attracting new customers Aldi is the fastest-growing supermarket.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Voucher",
+      "pages": [
+        2
+      ],
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0.44689,
+            0.23634,
+            0.90891,
+            0.44299
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2016 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 10,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Money-off voucher Relevant Piece of Information Marks €10 off shop of €50 Valid from Thursday 16 June 2016 until Sunday 19 June 2016 One voucher per single transaction Terms and conditions apply Neatness and Logical Presentation Breakdown of marks • €10 off (1) shop of €50 (1) • Valid from (1) Thursday 16 June 2016 (1) until Sunday 19 June 2016 (1) • One voucher (1) per single transaction (1) • Terms and conditions (1) apply (1) • Neatness and logical presentation (1)",
+        "marks": 10,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Amount off",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Spend",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Valid from",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Start date",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-5",
+            "verbatim": "End date",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-6",
+            "verbatim": "One voucher",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-7",
+            "verbatim": "Single transaction",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-8",
+            "verbatim": "Terms and conditions",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-9",
+            "verbatim": "Apply",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-10",
+            "verbatim": "Presentation",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      4
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2016-cl-q1-a-ii",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2016,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2016 CL Q1(a)(ii)",
+    "topicId": "lca-office-admin-and-customer-0-0",
+    "conceptId": "lca-office-admin-and-customer-supermarket-share",
+    "questionText": "Identify the two biggest supermarkets in Ireland from the pie chart shown:",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Grocery retailer market share",
+      "pages": [
+        2
+      ],
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0.60818,
+            0.45487,
+            0.95931,
+            0.64846
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2016 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Two biggest supermarkets from pie chart • Tesco (1) – (24.5) • SuperValu Group (1) – (24.5)",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Supermarket 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Supermarket 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      4
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2016-cl-q1-a-iii",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2016,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2016 CL Q1(a)(iii)",
+    "topicId": "lca-office-admin-and-customer-0-0",
+    "conceptId": "lca-office-admin-and-customer-supermarkets",
+    "questionText": "Explain three characteristics of supermarkets as types of retail outlets:",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "questionTotal"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Three characteristics of supermarkets • Wide range of goods. • Sell a wide range of goods, e.g. food and clothing. • No credit/cash sales only. • Competitive prices. Other relevant characteristics include: • Fresh goods: quick turnover of goods • Loss leaders: cutting prices below market prices (fruit and vegetables) • Open display: self-service • Pricing of items: typed label with barcode on shelf • Bulk buying: head office • Payment methods: cash and plastic cards • Facilities: car parking • Internet: online shopping • Checkouts: computerised for barcodes • Advertising/Promotions: regular and aggressive."
+      }
+    ],
+    "schemePages": [
+      4,
+      5
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2016-cl-q1-a-iv",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2016,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2016 CL Q1(a)(iv)",
+    "topicId": "lca-office-admin-and-customer-0-0",
+    "conceptId": "lca-office-admin-and-customer-supermarkets",
+    "questionText": "Give two disadvantages of supermarkets:",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "questionTotal"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Two disadvantages of supermarkets • Lack of personal service • Long delays at times dues to large queues at checkouts. Other relevant disadvantages include: • Temptation for impulse buying • Stealing can be a major problem – goods on open display."
+      }
+    ],
+    "schemePages": [
+      5
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2016-cl-q1-b-i",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2016,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2016 CL Q1(b)(i)",
+    "topicId": "lca-office-admin-and-customer-0-0",
+    "conceptId": "lca-office-admin-and-customer-franchise",
+    "questionText": "Identify the franchise bought by BWG Group in 2015 for €23 million:",
+    "stem": "BWG Group, an Irish retail and wholesale distribution company, bought the Londis franchise in 2015 for €23 million.",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Franchise Londis",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      5
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2016-cl-q1-b-ii",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2016,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2016 CL Q1(b)(ii)",
+    "topicId": "lca-office-admin-and-customer-0-0",
+    "conceptId": "lca-office-admin-and-customer-chain-of-distribution",
+    "questionText": "Fill in the three blank spaces in the following Chain of Distribution:",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Chain of distribution",
+      "pages": [
+        3
+      ],
+      "regions": [
+        {
+          "p": 3,
+          "r": [
+            0.08904,
+            0.33373,
+            0.96435,
+            0.40855
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2016 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Chain of Distribution (3 × 2) • Producer • Manufacturer • Consumer",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Blank 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Blank 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Blank 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      5
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2016-cl-q1-b-iii",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2016,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2016 CL Q1(b)(iii)",
+    "topicId": "lca-office-admin-and-customer-0-0",
+    "conceptId": "lca-office-admin-and-customer-wholesaling",
+    "questionText": "Explain two services provided by a wholesaler to a retailer:",
+    "kind": "question",
+    "totalMarks": 10,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Two services provided by wholesaler to retailer (2 × 5) • Breaks bulk/sells goods in small convenient quantities to retailer (5). • New products/keeps retailers informed about new products on the market (5). Other relevant services include: • Delivers goods to retailer • Gives credit to retailer • Provides goods from a variety of manufacturers.",
+        "marks": 10,
+        "permittedMarks": [
+          0,
+          5,
+          10
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Service 1",
+            "marks": 5,
+            "permittedMarks": [
+              0,
+              5
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Service 2",
+            "marks": 5,
+            "permittedMarks": [
+              0,
+              5
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      5
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2016-cl-q1-c-i",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2016,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2016 CL Q1(c)(i)",
+    "topicId": "lca-office-admin-and-customer-0-0",
+    "conceptId": "lca-office-admin-and-customer-electronic-point-of-sale",
+    "questionText": "Write True or False after the following sentence: EPOST stands for Electronic Point of Sale Terminal.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Till",
+      "pages": [
+        3
+      ],
+      "regions": [
+        {
+          "p": 3,
+          "r": [
+            0.79332,
+            0.62138,
+            0.90471,
+            0.70867
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2016 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "True or False (EPOST) True",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          4
+        ]
+      }
+    ],
+    "schemePages": [
+      5
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2016-cl-q1-c-ii",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2016,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2016 CL Q1(c)(ii)",
+    "topicId": "lca-office-admin-and-customer-0-0",
+    "conceptId": "lca-office-admin-and-customer-salesperson-qualities",
+    "questionText": "Explain two personal qualities needed by a salesperson in retailing:",
+    "kind": "question",
+    "totalMarks": 10,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Two personal qualities needed by salesperson (2 × 5) • Ability to listen, needs to listen carefully to establish needs of customer (5). • Pleasant/outgoing, enjoys meeting and dealing with customers (5) • Other relevant qualities include: • Clarity of speech • Enthusiasm.",
+        "marks": 10,
+        "permittedMarks": [
+          0,
+          5,
+          10
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Personal quality 1",
+            "marks": 5,
+            "permittedMarks": [
+              0,
+              5
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Personal quality 2",
+            "marks": 5,
+            "permittedMarks": [
+              0,
+              5
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      5
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2016-cl-q2-a-i",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2016,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2016 CL Q2(a)(i)",
+    "topicId": "lca-office-admin-and-customer-0-0",
+    "conceptId": "lca-office-admin-and-customer-order-form",
+    "questionText": "Mr Tom Ryan, an existing customer of Oxendales, has decided to order one of each of the following items from the Spring/Summer catalogue: Stone Cleaner (XW099R2), €10.49 and Waspinator (PZ817R2), €16.99. Complete the extract from the Order Form for Mr Ryan:",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Order form",
+      "pages": [
+        4
+      ],
+      "regions": [
+        {
+          "p": 4,
+          "r": [
+            0.18313,
+            0.22684,
+            0.91227,
+            0.38955
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2016 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Order Form (2 × 4) + (2 × 2)\nQTY · ITEM No. · ITEM · PRICE · Marks · €\n1 (1) · XW099R2 (1) · Stone Cleaner (1) · 10.49 (1) · 4 (4 × 1)\n1 (1) · PZ817R2 (1) · Waspinator (1) · 16.99 (1) · 4 (4 × 1)\n27.48\nStandard Delivery for existing customers · 4.99\nTOTAL · 32.47",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Quantity 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Number 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Item 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Price 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-5",
+            "verbatim": "Quantity 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-6",
+            "verbatim": "Number 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-7",
+            "verbatim": "Item 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-8",
+            "verbatim": "Price 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-9",
+            "verbatim": "Subtotal",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-10",
+            "verbatim": "Total",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      6
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2016-cl-q2-a-ii",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2016,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2016 CL Q2(a)(ii)",
+    "topicId": "lca-office-admin-and-customer-0-0",
+    "conceptId": "lca-office-admin-and-customer-non-shop-retailing",
+    "questionText": "What type of retailer is Oxendales?",
+    "stem": "Mr Tom Ryan, an existing customer of Oxendales, has decided to order one of each of the following items from the Spring/Summer catalogue: Stone Cleaner (XW099R2), €10.49 and Waspinator (PZ817R2), €16.99.",
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Type of retailer (3) • Mail order/online retailer • Non-shop retailer (maximum of 2 marks)",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          2,
+          3
+        ],
+        "contextNote": "The scheme limits “Non-shop retailer” to two marks and does not allow it to be repeated in parts (ii) and (iii)."
+      }
+    ],
+    "schemePages": [
+      6
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2016-cl-q2-a-iii",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2016,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2016 CL Q2(a)(iii)",
+    "topicId": "lca-office-admin-and-customer-0-0",
+    "conceptId": "lca-office-admin-and-customer-vending-machine",
+    "questionText": "Explain the term ‘vending machine’:",
+    "kind": "question",
+    "totalMarks": 5,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Vending machine (2 + 3) Non-shop retailer (2): Can operate 24 hours per day selling goods such as soft drinks and sweets in a convenient location for customers (3). Note: No repetition of non-shop retailer for (ii) and (iii) allowed.",
+        "marks": 5,
+        "permittedMarks": [
+          0,
+          2,
+          3,
+          5
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Type",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Explanation",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      6
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2016-cl-q2-b-i",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2016,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2016 CL Q2(b)(i)",
+    "topicId": "lca-office-admin-and-customer-0-0",
+    "conceptId": "lca-office-admin-and-customer-product-features",
+    "questionText": "Using the information provided below, identify two features of the BOSCH vacuum cleaner:",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Vacuum cleaner and specifications",
+      "pages": [
+        4
+      ],
+      "regions": [
+        {
+          "p": 4,
+          "r": [
+            0.19825,
+            0.57482,
+            0.80474,
+            0.69121
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2016 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Two features (4 + 4) • 4.5 Ltr Dust Capacity • 12 m Cord Length • 7.4 Kg weight",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          4,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Feature 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Feature 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ],
+        "contextNote": "The scheme repeats the label (a) here. The BOSCH question is printed as 2(b)(i) in the paper."
+      }
+    ],
+    "schemePages": [
+      6
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2016-cl-q2-b-ii",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2016,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2016 CL Q2(b)(ii) — Self-service",
+    "topicId": "lca-office-admin-and-customer-0-0",
+    "conceptId": "lca-office-admin-and-customer-selling-situations",
+    "questionText": "Distinguish between the following selling situations: self-service and counter service:",
+    "practiceFocus": "Self-service",
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Self-service: (2 + 1) • Customer – uses basket or trolley, selects goods on display and pays at checkout. • Sales assistant – look after stock and guide customer to products of interest.",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Customer",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Sales assistant",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      6
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2016-cl-q2-b-ii-2",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2016,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2016 CL Q2(b)(ii) — Counter service",
+    "topicId": "lca-office-admin-and-customer-0-0",
+    "conceptId": "lca-office-admin-and-customer-selling-situations",
+    "questionText": "Distinguish between the following selling situations: self-service and counter service:",
+    "practiceFocus": "Counter service",
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Counter service: (2 + 1) • Customer – individual attention provided by sales assistant • Sales assistant – attempts to satisfy needs of customer by showing products and providing relevant advice.",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Customer",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Sales assistant",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      6
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2016-cl-q2-c-i",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2016,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2016 CL Q2(c)(i)",
+    "topicId": "lca-office-admin-and-customer-0-0",
+    "conceptId": "lca-office-admin-and-customer-shop-notices",
+    "questionText": "Under Irish consumer law, are shops allowed to display the following notices? (Tick (✓) YES or NO in each case.)",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Shop notices",
+      "pages": [
+        5
+      ],
+      "regions": [
+        {
+          "p": 5,
+          "r": [
+            0.21169,
+            0.11283,
+            0.92571,
+            0.31354
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2016 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Shop Notices (2 × 3) • Yes: We do not accept cheques • No: Only Credit Notes on goods returned",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Notice 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Notice 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      7
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2016-cl-q2-c-ii",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2016,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2016 CL Q2(c)(ii) — Merchantable quality",
+    "topicId": "lca-office-admin-and-customer-0-0",
+    "conceptId": "lca-office-admin-and-customer-consumer-rights",
+    "questionText": "Explain the term ‘merchantable quality’:",
+    "stem": "Mr Tom Ryan bought a BOSCH vacuum cleaner from a local electrical shop on Black Friday for €69. When he tried to use it for the first time it did not work. He returned to the shop and made a complaint that the vacuum cleaner was not of merchantable quality.",
+    "practiceFocus": "Merchantable quality",
+    "kind": "question",
+    "totalMarks": 5,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Merchantable Quality: Goods should be of reasonable quality taking into account what they are meant to do, price paid and lasting ability.",
+        "marks": 5,
+        "permittedMarks": [
+          0,
+          5
+        ]
+      }
+    ],
+    "schemePages": [
+      7
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2016-cl-q2-c-ii-2",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2016,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2016 CL Q2(c)(ii) — Black Friday",
+    "topicId": "lca-office-admin-and-customer-0-0",
+    "conceptId": "lca-office-admin-and-customer-black-friday",
+    "questionText": "Explain the term ‘Black Friday’:",
+    "stem": "Mr Tom Ryan bought a BOSCH vacuum cleaner from a local electrical shop on Black Friday for €69. When he tried to use it for the first time it did not work. He returned to the shop and made a complaint that the vacuum cleaner was not of merchantable quality.",
+    "practiceFocus": "Black Friday",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Promotional sign",
+      "pages": [
+        5
+      ],
+      "regions": [
+        {
+          "p": 5,
+          "r": [
+            0.79802,
+            0.50713,
+            0.90891,
+            0.55819
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2016 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 5,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Black Friday: • Biggest shopping day of the year in the US after the Thanksgiving Holiday • Marketing scheme for unofficial start of Christmas shopping season – the day following Thanksgiving Day in the US, fourth Thursday of November • Retailers offer massively discounted prices to entice Christmas shoppers in shops and online • American tradition introduced to Ireland by Amazon over five years ago.",
+        "marks": 5,
+        "permittedMarks": [
+          0,
+          5
+        ]
+      }
+    ],
+    "schemePages": [
+      7
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2016-cl-q2-d",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2016,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2016 CL Q2(d)",
+    "topicId": "lca-office-admin-and-customer-0-0",
+    "conceptId": "lca-office-admin-and-customer-browsing",
+    "questionText": "Identify a suitable approach, in four steps, for a salesperson to take when dealing with a customer browsing in a retail store: (Note: The first step has been provided.) 1. Approach the customer",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Shopper",
+      "pages": [
+        5
+      ],
+      "regions": [
+        {
+          "p": 5,
+          "r": [
+            0.38809,
+            0.69002,
+            0.61322,
+            0.7981
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2016 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 10,
+    "tariffModel": {
+      "kind": "questionTotal"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Suitable approach for salesperson and browsing customer: • Greet the customer • Enquire if customer needs help • If customer does not need help, leave customer alone to browse."
+      }
+    ],
+    "schemePages": [
+      7
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2016-cl-q3-a",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2016,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2016 CL Q3(a)",
+    "topicId": "lca-office-admin-and-customer-1-0",
+    "conceptId": "lca-office-admin-and-customer-alphabetical-filing",
+    "questionText": "Place the following names in alphabetical order of surnames and also, where necessary, in order of first name for PF Wholesaling Ltd:",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Names to file",
+      "pages": [
+        6
+      ],
+      "regions": [
+        {
+          "p": 6,
+          "r": [
+            0.18145,
+            0.2304,
+            0.75434,
+            0.33373
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2016 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 20,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Names (10 × 2)\n(i) Santry Anna\n(ii) Sheahan James\n(iii) Sheahan Martin\n(iv) Shealy Chris\n(v) Shealy Una\n(vi) Sheehan Joe\n(vii) Sheehan Mary\n(viii) Shefflin Annette\n(ix) Sugrue Fionn\n(x) Sugrue Yvonne",
+        "marks": 20,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12,
+          14,
+          16,
+          18,
+          20
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Name 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Name 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Name 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Name 4",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-5",
+            "verbatim": "Name 5",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-6",
+            "verbatim": "Name 6",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-7",
+            "verbatim": "Name 7",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-8",
+            "verbatim": "Name 8",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-9",
+            "verbatim": "Name 9",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-10",
+            "verbatim": "Name 10",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      8
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2016-cl-q3-b-i",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2016,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2016 CL Q3(b)(i)",
+    "topicId": "lca-office-admin-and-customer-1-0",
+    "conceptId": "lca-office-admin-and-customer-organisation-chart",
+    "questionText": "PF Wholesaling Ltd is a private limited company with the following departments: sales, accounts, and purchasing. The shareholders have, recently, appointed Ms Anne-Marie Dempsey as the managing director of the company. Complete the organisational chart for PF Wholesaling Ltd:",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Organisation chart",
+      "pages": [
+        6
+      ],
+      "regions": [
+        {
+          "p": 6,
+          "r": [
+            0.126,
+            0.59382,
+            0.89379,
+            0.69834
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2016 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 10,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Organisation Chart (5 × 2)\nShareholders (2)\nManaging Director (2)\nSales Department (2) · Accounts Department (2) · Purchasing Department (2)",
+        "marks": 10,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Box 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Box 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Box 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Box 4",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-5",
+            "verbatim": "Box 5",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      8
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2016-cl-q3-b-ii",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2016,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2016 CL Q3(b)(ii)",
+    "topicId": "lca-office-admin-and-customer-1-0",
+    "conceptId": "lca-office-admin-and-customer-departments",
+    "questionText": "Column 1 is a list of departments in a private limited company. Column 2 is list of possible explanations of the main role of the departments. Match the two lists by placing the letter of the correct explanation under the relevant number below:",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Departments and explanations",
+      "pages": [
+        6
+      ],
+      "regions": [
+        {
+          "p": 6,
+          "r": [
+            0.15624,
+            0.75772,
+            0.80642,
+            0.82898
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2016 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Departments and Explanations (2 + 2) • B (1.) • A (2.)",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          2,
+          4
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Department 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Department 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      8
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2016-cl-q3-b-iii",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2016,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2016 CL Q3(b)(iii)",
+    "topicId": "lca-office-admin-and-customer-1-0",
+    "conceptId": "lca-office-admin-and-customer-sales-department",
+    "questionText": "Explain two of the main roles of the sales department in PF Wholesaling Ltd:",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Two main roles of sales department (2 × 2) • Ensuring orders are filled on time (2). • Dealing with queries with regard to sales (2). Other relevant role: • Ensuring customer satisfaction",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          2,
+          4
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Role 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Role 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      8
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2016-cl-q3-b-iv",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2016,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2016 CL Q3(b)(iv) — Equipment",
+    "topicId": "lca-office-admin-and-customer-1-0",
+    "conceptId": "lca-office-admin-and-customer-office-equipment",
+    "questionText": "Identify the following piece of office equipment and explain its main function in an office:",
+    "practiceFocus": "Equipment",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Equipment",
+      "pages": [
+        7
+      ],
+      "regions": [
+        {
+          "p": 7,
+          "r": [
+            0.82155,
+            0.18432,
+            0.93444,
+            0.262
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2016 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Piece of office equipment and main function (3 + 1) • Shredder (3)",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          3
+        ]
+      }
+    ],
+    "schemePages": [
+      8
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2016-cl-q3-b-iv-2",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2016,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2016 CL Q3(b)(iv) — Main function",
+    "topicId": "lca-office-admin-and-customer-1-0",
+    "conceptId": "lca-office-admin-and-customer-office-equipment",
+    "questionText": "Identify the following piece of office equipment and explain its main function in an office:",
+    "practiceFocus": "Main function",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Equipment",
+      "pages": [
+        7
+      ],
+      "regions": [
+        {
+          "p": 7,
+          "r": [
+            0.82155,
+            0.18432,
+            0.93444,
+            0.262
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2016 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "• To destroy confidential and sensitive documents (1)",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      8
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2016-cl-q3-c-i",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2016,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2016 CL Q3(c)(i)",
+    "topicId": "lca-office-admin-and-customer-1-0",
+    "conceptId": "lca-office-admin-and-customer-closed-door-office",
+    "questionText": "The type of office layout used in PF Wholesaling Ltd is ‘closed door style’. Identify the main feature of ‘closed door style’ as a type of office layout:",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Main feature of ‘closed door style’ office layout (2) Some staff have their own offices, e.g. Managing Director.",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      9
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2016-cl-q3-c-ii",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2016,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2016 CL Q3(c)(ii)",
+    "topicId": "lca-office-admin-and-customer-1-0",
+    "conceptId": "lca-office-admin-and-customer-hourly-rate",
+    "questionText": "Last week, Ms Úna Shealy’s gross pay for working 37 hours was €388.50. Calculate the rate per working hour:",
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Rate per working hour (3) Answer: €10.50 (1) Workings 388.50 (1) ÷ 37 (1)",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Answer",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Gross pay",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Hours",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      9
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2016-cl-q3-c-iii",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2016,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2016 CL Q3(c)(iii)",
+    "topicId": "lca-office-admin-and-customer-1-0",
+    "conceptId": "lca-office-admin-and-customer-minimum-wage",
+    "questionText": "Identify the national minimum hourly rate of pay for an experienced adult worker: €6.65 €8.65 €9.15 (Tick (✓) the most appropriate box.)",
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Identify the national minimum hourly rate of pay for an experienced adult worker:\n€6.65 · €8.65 · €9.15 ✓",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          3
+        ],
+        "contextNote": "Use the rate for the 2016 examination."
+      }
+    ],
+    "schemePages": [
+      9
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2016-cl-q3-c-iv",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2016,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2016 CL Q3(c)(iv) — Statutory deduction",
+    "topicId": "lca-office-admin-and-customer-1-0",
+    "conceptId": "lca-office-admin-and-customer-pay-and-deductions",
+    "questionText": "On a wage slip, identify one statutory deduction and one non-statutory deduction:",
+    "practiceFocus": "Statutory deduction",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "One statutory deduction: PAYE (2) Other relevant deductions include: PRSI, USC",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      9
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2016-cl-q3-c-iv-2",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2016,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2016 CL Q3(c)(iv) — Non-statutory deduction",
+    "topicId": "lca-office-admin-and-customer-1-0",
+    "conceptId": "lca-office-admin-and-customer-pay-and-deductions",
+    "questionText": "On a wage slip, identify one statutory deduction and one non-statutory deduction:",
+    "practiceFocus": "Non-statutory deduction",
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "One non-statutory deduction: Union fees (1) Other relevant deductions include: Health Insurance, Savings",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      9
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2016-cl-q3-c-v",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2016,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2016 CL Q3(c)(v)",
+    "topicId": "lca-office-admin-and-customer-1-0",
+    "conceptId": "lca-office-admin-and-customer-phone-memo",
+    "questionText": "You work as an office administrator in Barbara’s Fashion Outfitters. At 9.30am this morning, Mr Joe Sheehan of PF Wholesaling Ltd phoned and requested to speak with Ms Barbara Butler. As Ms Butler was not available at the time, Mr Sheehan left a message about ‘Marianne’ shoes with you. He requested that Ms Butler would call him back on 085-1331709 to talk about an issue with regard to the price of the new range of ‘Marianne’ shoes. Complete the blank phone memo below:",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Phone memo",
+      "pages": [
+        7
+      ],
+      "regions": [
+        {
+          "p": 7,
+          "r": [
+            0.13608,
+            0.76841,
+            0.92403,
+            0.94418
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2016 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 7.0,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "caller",
+        "kind": "criterion",
+        "verbatim": "To · Ms Barbara Butler · ½\nCaller · Mr Joe Sheehan, PF Wholesaling Ltd · ½, 1\nDate · 14 June 2016 · 1",
+        "marks": 3.0,
+        "permittedMarks": [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0,
+          2.5,
+          3.0
+        ]
+      },
+      {
+        "id": "message",
+        "kind": "criterion",
+        "verbatim": "Message · Please call (½) Mr Joe Sheehan (½) back on 085-1331709 (½) to talk about an issue (½) with regard to the price (½) of the new range of‘ Marianne shoes’(½). · 3",
+        "marks": 3.0,
+        "permittedMarks": [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0,
+          2.5,
+          3.0
+        ]
+      },
+      {
+        "id": "time-signature",
+        "kind": "criterion",
+        "verbatim": "Time · 9.30am · ½\nSigned · Candidate’s name · ½",
+        "marks": 1.0,
+        "permittedMarks": [
+          0.0,
+          0.5,
+          1.0
+        ]
+      }
+    ],
+    "schemePages": [
+      9
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    },
+    "stem": "Tuesday, 14 June 2016"
+  },
+  {
+    "id": "lca-office-admin-and-customer-2016-cl-q4-a-i",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2016,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2016 CL Q4(a)(i)",
+    "topicId": "lca-office-admin-and-customer-1-0",
+    "conceptId": "lca-office-admin-and-customer-letter-of-application",
+    "questionText": "On 13 June 2016, Mr Brian O’Doherty of 35 Well Court, Clonakilty, Co. Cork saw the following advertisement in the Appointments section of his local newspaper. Using today’s date, draft the letter of application for Mr Brian O’Doherty in the space provided below:",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Appointments advertisement",
+      "pages": [
+        8
+      ],
+      "regions": [
+        {
+          "p": 8,
+          "r": [
+            0.23185,
+            0.16983,
+            0.84675,
+            0.49762
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2016 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 25,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Letter of Application 35 Well Court, Clonakilty, Co. Cork. (2) Ms Niamh O’Reilly, Human Resources Manager, McCarthy Insurance Group, 6 Bridge Street, Skibbereen, Co. Cork. P 81 RX 68 (2) 14 June 2016 (2) Re: Job Vacancy for Experienced Office Administrator (1) Dear Ms O’Reilly, (2) Further to the recent advertisement in the Appointments section of the local newspaper (1), I wish to apply for the position of Office Administrator. (1) As an experienced Office Administrator (1), I am proficient in general office duties (1). I enjoy filing (1) and keeping records up-to-date (1). I have also been responsible for office equipment (1) and supplies (1) in my career to date. I am self-motivated (1) and target driven (1). I have excellent organisational (1) and time management skills (1). Thank you for considering my application for the position (1) and I look forward to hearing from you in the near future (1). Yours sincerely, (1) Brian O’Doherty (1) BRIAN O’DOHERTY",
+        "marks": 25,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Sender",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Recipient",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Date",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Re",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-5",
+            "verbatim": "Opening",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-6",
+            "verbatim": "Introduction",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "part-7",
+            "verbatim": "Duties and responsibilities",
+            "marks": 6,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "id": "part-8",
+            "verbatim": "Personal requirements",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "id": "part-9",
+            "verbatim": "Wrap-up",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "part-10",
+            "verbatim": "Closing and signature",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      10,
+      11
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    },
+    "stem": "Tuesday, 14 June 2016"
+  },
+  {
+    "id": "lca-office-admin-and-customer-2016-cl-q4-a-ii",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2016,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2016 CL Q4(a)(ii)",
+    "topicId": "lca-office-admin-and-customer-1-0",
+    "conceptId": "lca-office-admin-and-customer-addressing-envelopes",
+    "questionText": "Address the envelope for the letter of application to the McCarthy Insurance Group in the space provided below:",
+    "stem": "On 13 June 2016, Mr Brian O’Doherty of 35 Well Court, Clonakilty, Co. Cork saw the following advertisement in the Appointments section of his local newspaper.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Appointments advertisement",
+      "pages": [
+        8
+      ],
+      "regions": [
+        {
+          "p": 8,
+          "r": [
+            0.23185,
+            0.16983,
+            0.84675,
+            0.49762
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2016 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 5.0,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "recipient",
+        "kind": "criterion",
+        "verbatim": "Addressing of envelope 5 Ms Niamh O’Reilly, (1) Human Resources Manager, (1)",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Name",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Title",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "id": "address",
+        "kind": "criterion",
+        "verbatim": "McCarthy Insurance Group, (½) 6 Bridge Street, (½) Skibbereen, (½) Co. Cork. (½) P 81 RX 68",
+        "marks": 2.0,
+        "permittedMarks": [
+          0.0,
+          0.5,
+          1.0,
+          1.5,
+          2.0
+        ]
+      },
+      {
+        "id": "layout",
+        "kind": "criterion",
+        "verbatim": "Layout and Neatness (1)",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      11
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2016-cl-q4-b-i",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2016,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2016 CL Q4(b)(i)",
+    "topicId": "lca-office-admin-and-customer-1-0",
+    "conceptId": "lca-office-admin-and-customer-filing",
+    "questionText": "Explain two advantages of an efficient filing system in an office:",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "questionTotal"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Two advantages of an efficient filing system • Locating files: Easy to locate files when needed as files are not lost or misplaced. • Expansion: Easy to expand system (add new files) if needed."
+      }
+    ],
+    "schemePages": [
+      12
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2016-cl-q4-b-ii",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2016,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2016 CL Q4(b)(ii)",
+    "topicId": "lca-office-admin-and-customer-1-0",
+    "conceptId": "lca-office-admin-and-customer-filing-methods",
+    "questionText": "Suggest the most appropriate method of filing for each of the following types of information:",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Types of information",
+      "pages": [
+        10
+      ],
+      "regions": [
+        {
+          "p": 10,
+          "r": [
+            0.18649,
+            0.25416,
+            0.89715,
+            0.38124
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2016 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Method of filing (4 × 1) Type of Information Method of Filing 24, 25, 26 Numerical (1) Cork City, Skibbereen, Mitchelstown Geographical (1) Life, Motor, Health Subject (1) Doyle, Flynn, O’Doherty Alphabetical (1)",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Method 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Method 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Method 3",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Method 4",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      12
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2016-cl-q4-c-i",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2016,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2016 CL Q4(c)(i) — Equipment",
+    "topicId": "lca-office-admin-and-customer-1-0",
+    "conceptId": "lca-office-admin-and-customer-filing-equipment",
+    "questionText": "Identify the piece of filing equipment shown and explain its main use in an office:",
+    "practiceFocus": "Equipment",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Filing equipment",
+      "pages": [
+        10
+      ],
+      "regions": [
+        {
+          "p": 10,
+          "r": [
+            0.82171,
+            0.39893,
+            0.95713,
+            0.49454
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2016 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Office Equipment (2 + 3) • Piece of equipment: Filing cabinet (2)",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      12
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2016-cl-q4-c-i-2",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2016,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2016 CL Q4(c)(i) — Main use",
+    "topicId": "lca-office-admin-and-customer-1-0",
+    "conceptId": "lca-office-admin-and-customer-filing-equipment",
+    "questionText": "Identify the piece of filing equipment shown and explain its main use in an office:",
+    "practiceFocus": "Main use",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Filing equipment",
+      "pages": [
+        10
+      ],
+      "regions": [
+        {
+          "p": 10,
+          "r": [
+            0.82171,
+            0.39893,
+            0.95713,
+            0.49454
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2016 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "• Function: To store documents and information manually (3)",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          3
+        ]
+      }
+    ],
+    "schemePages": [
+      12
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2016-cl-q4-c-ii",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2016,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2016 CL Q4(c)(ii) — Total due",
+    "topicId": "lca-office-admin-and-customer-1-0",
+    "conceptId": "lca-office-admin-and-customer-cash-receipt",
+    "questionText": "Complete the following cash receipt from Rainey Office Supplies Ltd by calculating (i) the total due and (ii) the change due out of €20:",
+    "practiceFocus": "Total due",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Rainey Office Supplies receipt",
+      "pages": [
+        10
+      ],
+      "regions": [
+        {
+          "p": 10,
+          "r": [
+            0.31249,
+            0.56057,
+            0.68378,
+            0.73753
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2016 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Cash receipt (2 + 2)\nRainey Office Supplies Ltd · €\nA4 Lever Arch Files · 5.97\nPunched Pockets · 4.46\n(i) · TOTAL DUE · 10.43 (2)",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      12
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2016-cl-q4-c-ii-2",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2016,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2016 CL Q4(c)(ii) — Change due",
+    "topicId": "lca-office-admin-and-customer-1-0",
+    "conceptId": "lca-office-admin-and-customer-cash-receipt",
+    "questionText": "Complete the following cash receipt from Rainey Office Supplies Ltd by calculating (i) the total due and (ii) the change due out of €20:",
+    "practiceFocus": "Change due",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Rainey Office Supplies receipt",
+      "pages": [
+        10
+      ],
+      "regions": [
+        {
+          "p": 10,
+          "r": [
+            0.31249,
+            0.56057,
+            0.68378,
+            0.73753
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2016 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "CASH · 20.00\n(ii) CHANGE DUE · 9.57 (2)",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      12
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2016-cl-q4-c-iii",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2016,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2016 CL Q4(c)(iii)",
+    "topicId": "lca-office-admin-and-customer-1-0",
+    "conceptId": "lca-office-admin-and-customer-cash-rounding",
+    "questionText": "If rounding was used by Rainey Office Supplies Ltd, calculate the ‘CHANGE DUE’ to the nearest five cent:",
+    "stem": "Complete the following cash receipt from Rainey Office Supplies Ltd by calculating (i) the total due and (ii) the change due out of €20:",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Rainey Office Supplies receipt",
+      "pages": [
+        10
+      ],
+      "regions": [
+        {
+          "p": 10,
+          "r": [
+            0.31249,
+            0.56057,
+            0.68378,
+            0.73753
+          ]
+        },
+        {
+          "p": 10,
+          "r": [
+            0.71923,
+            0.75808,
+            0.88606,
+            0.87292
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2016 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "If rounding was used by Rainey Office Supplies Ltd, calculate the ‘CHANGE DUE’ to the nearest five cent: Answer: €9.55",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      12
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2016-cl-q4-c-iv",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2016,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2016 CL Q4(c)(iv)",
+    "topicId": "lca-office-admin-and-customer-1-0",
+    "conceptId": "lca-office-admin-and-customer-cash-rounding",
+    "questionText": "List one benefit of rounding for businesses:",
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "One benefit of rounding for businesses. (3) • Less need for 1 cent and 2 cent coins • Less counting of coins",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          3
+        ]
+      }
+    ],
+    "schemePages": [
+      12
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2016-cl-q5-a",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2016,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2016 CL Q5(a)",
+    "topicId": "lca-office-admin-and-customer-2-0",
+    "conceptId": "lca-office-admin-and-customer-analysed-receipts-and-payments",
+    "questionText": "You are Colm Connolly, the treasurer of Naomh Eoin GAA Club in Myshall, Co. Carlow. Record the following transactions in an Analysed Receipts and Payments Book for the month of May 2016. Balance the total columns and total each analysis column at the end of May.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Transactions and accounts",
+      "pages": [
+        11
+      ],
+      "regions": [
+        {
+          "p": 11,
+          "r": [
+            0.084,
+            0.22565,
+            0.93075,
+            0.91686
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2016 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 40,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Analysed Receipts and Payments Book of Naomh Eoin GAA Club\n2016 · Date · Details · Total €\nMay 1 · Balance · 2500\nMay 5 · Sponsorship · 1300\nMay 11 · Lotto Sales · 920\nMay 20 · Gate Receipts · 350\n5070\nJune 1 · Balance b/d · 2740\n2016 · Date · Details · Total € · Equipment · Club Lotto · Referees · Medical · Other\nMay 4 · Referee Expenses · 170 · Referees 170\nMay 16 · Medical Expenses · 410 · Medical 410\nMay 19 · Lotto Winner · 500 · Club Lotto 500\nMay 21 · Bus Hire · 250 · Other 250\nMay 23 · Goalposts · 900 · Equipment 900\nMay 27 · Postage Expenses · 100 · Other 100\nMay 31 · Balance c/d · 2740\n5070 · 900 · 500 · 170 · 410 · 350\nDates 2 (1 + 1) · Headings 9 (9 × 1) · Figures 15 (15 × 1) · Totals 7 (7 × 1) · Balances 6 (3 × 2) [1 mark for words and 1 mark for figure] · Neatness 1m",
+        "marks": 40,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Dates",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Headings",
+            "marks": 9,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Figures",
+            "marks": 15,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Totals",
+            "marks": 7,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "id": "part-5",
+            "verbatim": "Balances",
+            "marks": 6,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "id": "part-6",
+            "verbatim": "Neatness",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ],
+        "contextNote": "The paper dates the gate receipts 30 May. The scheme prints 20 May for the same €350. The totals are unchanged."
+      }
+    ],
+    "schemePages": [
+      13
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2016-cl-q5-b",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2016,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2016 CL Q5(b) — Lodgement slip",
+    "topicId": "lca-office-admin-and-customer-2-0",
+    "conceptId": "lca-office-admin-and-customer-bank-lodgement",
+    "questionText": "On 30 May 2016, the treasurer of Naomh Eoin GAA Club in Myshall, Co. Carlow lodged the gate receipts of €350 (€285 in notes and €65 in coin) with permanent tsb, Green Lane, Carlow. The sorting code is 990638 and the club’s account number is 6106112076. Complete the blank lodgement slip and lodgement receipt provided:",
+    "stem": "You are Colm Connolly, the treasurer of Naomh Eoin GAA Club in Myshall, Co. Carlow.",
+    "practiceFocus": "Lodgement slip",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Lodgement slip and receipt",
+      "pages": [
+        12
+      ],
+      "regions": [
+        {
+          "p": 12,
+          "r": [
+            0.02856,
+            0.13064,
+            0.97275,
+            0.4038
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2016 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 10,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Lodgement slip (10)\nMark(s) Summary\nSorting Code · 990638 · 1\nAccount Number · 6106112076 · 1\nAccount Name · Naomh Eoin GAA Club · 1\nAddress · Myshall, Co. Carlow · 1\nPaid in by · Colm Connolly · 1\nDate · 30 May 2016 · 1\nNotes · 285.00 · 1\nCoin · 65.00 · 1\nSub Total · 350.00 · 1\nTotal · 350.00 · 1",
+        "marks": 10,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Sorting code",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Account number",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Account name",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Address",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-5",
+            "verbatim": "Paid in by",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-6",
+            "verbatim": "Date",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-7",
+            "verbatim": "Notes",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-8",
+            "verbatim": "Coin",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-9",
+            "verbatim": "Subtotal",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-10",
+            "verbatim": "Total",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      14
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2016-cl-q5-b-2",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2016,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2016 CL Q5(b) — Lodgement receipt",
+    "topicId": "lca-office-admin-and-customer-2-0",
+    "conceptId": "lca-office-admin-and-customer-bank-lodgement",
+    "questionText": "On 30 May 2016, the treasurer of Naomh Eoin GAA Club in Myshall, Co. Carlow lodged the gate receipts of €350 (€285 in notes and €65 in coin) with permanent tsb, Green Lane, Carlow. The sorting code is 990638 and the club’s account number is 6106112076. Complete the blank lodgement slip and lodgement receipt provided:",
+    "stem": "You are Colm Connolly, the treasurer of Naomh Eoin GAA Club in Myshall, Co. Carlow.",
+    "practiceFocus": "Lodgement receipt",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Lodgement slip and receipt",
+      "pages": [
+        12
+      ],
+      "regions": [
+        {
+          "p": 12,
+          "r": [
+            0.02856,
+            0.13064,
+            0.97275,
+            0.4038
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2016 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Lodgement receipt (4)\nMark(s) Summary\nSorting Code · 990638 · 1\nAccount Number · 6106112076 · 1\nAccount Name · Naomh Eoin GAA Club · 1\nTotal · 350.00 · 1",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Sorting code",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Account number",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Account name",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Total",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      14
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2016-cl-q5-c",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2016,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2016 CL Q5(c)",
+    "topicId": "lca-office-admin-and-customer-2-0",
+    "conceptId": "lca-office-admin-and-customer-registered-post",
+    "questionText": "The total cost of postage for the month of May includes registered post: Explain the term ‘registered post’:",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Postal service",
+      "pages": [
+        12
+      ],
+      "regions": [
+        {
+          "p": 12,
+          "r": [
+            0.76106,
+            0.44537,
+            0.91059,
+            0.48456
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2016 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "orderedSplit",
+      "notation": "4 + 2"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Registered post (4 + 2) • Used for the secure delivery of valuable items or documents by An Post. • Items are insured to the value declared by sender to a maximum • Amount set by An Post. Other relevant points include: • Used where proof of delivery is required by sender • Receives priority handling by An Post • Unique reference number can be used to progress of the delivery through the An Post website.",
+        "marks": null
+      }
+    ],
+    "schemePages": [
+      14
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2016-cl-q6-a-i",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2016,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2016 CL Q6(a)(i) — Definition",
+    "topicId": "lca-office-admin-and-customer-2-0",
+    "conceptId": "lca-office-admin-and-customer-office-hazards",
+    "questionText": "Define a hazard and list four examples of hazards in the workplace presented below:",
+    "practiceFocus": "Definition",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Workplace",
+      "pages": [
+        13
+      ],
+      "regions": [
+        {
+          "p": 13,
+          "r": [
+            0.15725,
+            0.34311,
+            0.95007,
+            0.69596
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2016 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 5,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Hazard Anything at work which might cause an employee harm (5)",
+        "marks": 5,
+        "permittedMarks": [
+          0,
+          5
+        ]
+      }
+    ],
+    "schemePages": [
+      15
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2016-cl-q6-a-i-2",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2016,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2016 CL Q6(a)(i) — Examples",
+    "topicId": "lca-office-admin-and-customer-2-0",
+    "conceptId": "lca-office-admin-and-customer-office-hazards",
+    "questionText": "Define a hazard and list four examples of hazards in the workplace presented below:",
+    "practiceFocus": "Examples",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Workplace",
+      "pages": [
+        13
+      ],
+      "regions": [
+        {
+          "p": 13,
+          "r": [
+            0.15725,
+            0.34311,
+            0.95007,
+            0.69596
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2016 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Examples (4 × 2) • Filing cabinet - bottom drawer open • Exit door – person lifting box behind door • Electric cable – running across floor • Chair – person on phone rocking on chair with feet on desk Other relevant examples include: • Woman standing on foot stool at cabinet • Plant and fire extinguisher on floor • Overloaded power socket on wall • Person chatting and carrying four boxes • Kettle on desk boiling over • Person using knife to cut paper to size",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Hazard 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Hazard 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Hazard 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Hazard 4",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      15
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2016-cl-q6-a-ii",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2016,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2016 CL Q6(a)(ii)",
+    "topicId": "lca-office-admin-and-customer-2-0",
+    "conceptId": "lca-office-admin-and-customer-employee-duties",
+    "questionText": "Explain two duties of employees under the Safety, Health and Welfare at Work Act 2005:",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Duties of employees (2 × 2) • Own safety: To take reasonable care of their own safety and not pose a danger to the safety of colleagues by their own actions (2). • Co-operation: To co-operate with employer on health and safety (2). Other relevant duties include: • Clothing and Equipment: Use protective clothing and equipment provided. • Defects: Report any defects which may cause hazards. • Machines or Chemicals: Use machines or chemicals safely.",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          2,
+          4
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Duty 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Duty 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      15
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2016-cl-q6-b-i",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2016,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2016 CL Q6(b)(i)",
+    "topicId": "lca-office-admin-and-customer-2-0",
+    "conceptId": "lca-office-admin-and-customer-postal-services",
+    "questionText": "Name the state-owned provider of postal services in Ireland:",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "State provider of postal services in Ireland An Post (2)",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      16
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2016-cl-q6-b-ii",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2016,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2016 CL Q6(b)(ii)",
+    "topicId": "lca-office-admin-and-customer-2-0",
+    "conceptId": "lca-office-admin-and-customer-bar-chart",
+    "questionText": "A survey of the standard domestic letter stamp rate in Ireland revealed the following findings: Draw a bar chart to show the above information:",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Stamp rates and grid",
+      "pages": [
+        14
+      ],
+      "regions": [
+        {
+          "p": 14,
+          "r": [
+            0.18481,
+            0.14608,
+            0.93579,
+            0.19121
+          ]
+        },
+        {
+          "p": 14,
+          "r": [
+            0.07392,
+            0.25297,
+            0.94587,
+            0.66983
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2016 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 15,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Price of Stamps in Ireland 2003 - 2015\nSeptember 2003 · 48\nMarch 2007 · 55\nMarch 2012 · 60\nJuly 2014 · 68\nJuly 2015 · 70\nCost of stamps € · Dates and Years\nBar chart Marks Title 1 5 distinct bars 10 (5 × 2) Bars – correct order and consistent widths 2 (1 + 1) Vertical axis labels 1 Horizontal axis labels 1",
+        "marks": 15,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Title",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "September 2003",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "March 2007",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "March 2012",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-5",
+            "verbatim": "July 2014",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-6",
+            "verbatim": "July 2015",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-7",
+            "verbatim": "Order",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-8",
+            "verbatim": "Widths",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-9",
+            "verbatim": "Vertical axis",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-10",
+            "verbatim": "Horizontal axis",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ],
+        "contextNote": "The values on the paper are in cent. The chart in the scheme plots these values but labels the axis with a euro sign."
+      }
+    ],
+    "schemePages": [
+      16
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2016-cl-q6-b-iii",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2016,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2016 CL Q6(b)(iii)",
+    "topicId": "lca-office-admin-and-customer-2-0",
+    "conceptId": "lca-office-admin-and-customer-petty-cash",
+    "questionText": "Ms Susan Harrison uses a Petty Cash Book in her office. The chief cashier ensures that Ms Harrison has an imprest of €90 each month. During May 2016, she spent €68 out of petty cash. How much did she receive from the chief cashier on 1 June 2016? €90 €68 €22 (Tick (✓) the most appropriate box.)",
+    "kind": "question",
+    "totalMarks": 5,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Amount received from chief cashier €68 (5)",
+        "marks": 5,
+        "permittedMarks": [
+          0,
+          5
+        ]
+      }
+    ],
+    "schemePages": [
+      16
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2016-cl-q6-b-iv",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2016,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2016 CL Q6(b)(iv)",
+    "topicId": "lca-office-admin-and-customer-2-0",
+    "conceptId": "lca-office-admin-and-customer-imprest",
+    "questionText": "Explain the term ‘imprest’:",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Imprest (2) Fixed amount of money (float) (1) a Petty Cashier has at the start of a given period of time to cover small expenses in a business (1). Imprest system is normally used to record Petty Cash.",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Float",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Purpose",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      16
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2016-cl-q6-c-i",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2016,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2016 CL Q6(c)(i)",
+    "topicId": "lca-office-admin-and-customer-2-0",
+    "conceptId": "lca-office-admin-and-customer-record-of-visitors",
+    "questionText": "You work part-time as a receptionist. One of your duties is to keep a record of all visitors to the business. Using today’s date, record the visits to the business on the form provided. 9.00am John Ward from Wallace Logistics Ltd collected keys for the warehouse. He left after five minutes. 9.35am Harry Russell from Ace Safety Ltd called to check the security cameras. He left after twenty minutes. 10.40am Deirdre O’Malley from Gill Design Ltd delivered promotional materials. She left after ten minutes. 1.05pm Gail Barry from Catering World Ltd delivered sandwiches for staff. She left after 5 minutes.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Record of visitors",
+      "pages": [
+        15
+      ],
+      "regions": [
+        {
+          "p": 15,
+          "r": [
+            0.12096,
+            0.28504,
+            0.95931,
+            0.63539
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2016 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 15,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "See completed Record of Visitors form below\nRECORD OF VISITORS Marks\nDate: 14 June 2016 (3)\nName · Time In · Time Out · Organisation · Purpose of visit · Receptionist (Initials only)\nJohn Ward · 9.00 am · 9.05 am · Wallace Logistics Ltd · Collect key for warehouse · CN\nHarry Russell · 9.35 am · 9.55 am · Ace Safety Ltd · Check security cameras · CN\nDeirdre O’Malley · 10.40 am 10.50 am Gill Design Ltd · Deliver promotional materials · CN\nGail Barry · 1.05 pm · 1.10 pm · Catering World Ltd · Deliver sandwiches for staff · CN\n(2) · (2) · (2) · (2) · (2) · (2)",
+        "marks": 15,
+        "permittedMarks": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          15
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Date",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Name",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Time in",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Time out",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-5",
+            "verbatim": "Organisation",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-6",
+            "verbatim": "Purpose of visit",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-7",
+            "verbatim": "Receptionist",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      17
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    },
+    "stem": "Tuesday, 14 June 2016"
+  },
+  {
+    "id": "lca-office-admin-and-customer-2016-cl-q6-c-ii",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2016,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2016 CL Q6(c)(ii)",
+    "topicId": "lca-office-admin-and-customer-2-0",
+    "conceptId": "lca-office-admin-and-customer-grooming-and-hygiene",
+    "questionText": "Explain two factors that should be considered by a receptionist with regard to grooming and hygiene in the workplace:",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Grooming and hygiene in the workplace (2 × 2) • Clothes (1): Appropriate for the working environment, clean, neat and well- pressed (1). • Hair (1): Hair should be well-groomed and tidy with hairstyle appropriate for working environment (1).",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Factor 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Detail 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Factor 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Detail 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      17
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2016-cl-q7-a-i",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2016,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2016 CL Q7(a)(i)",
+    "topicId": "lca-office-admin-and-customer-3-0",
+    "conceptId": "lca-office-admin-and-customer-trader",
+    "questionText": "Define a trader:",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Trader (4) Person who buys goods or services for resale",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          4
+        ]
+      }
+    ],
+    "schemePages": [
+      18
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2016-cl-q7-a-ii",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2016,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2016 CL Q7(a)(ii)",
+    "topicId": "lca-office-admin-and-customer-3-0",
+    "conceptId": "lca-office-admin-and-customer-profit-and-markup",
+    "questionText": "Calculate the profit and percentage (%) mark-up on the following goods:",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Buying and selling prices",
+      "pages": [
+        16
+      ],
+      "regions": [
+        {
+          "p": 16,
+          "r": [
+            0.1344,
+            0.27791,
+            0.91395,
+            0.45724
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2016 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Calculation of profit and percentage mark-up (4 × 1) + (4 × 2)\nCost price € · Selling price € · Profit € · Percentage (%) Mark-Up\n125 · 185 · 60 (1) · 60 ÷ 125 × 100 = 48 (2)\n75 · 90 · 15 (1) · 15 ÷ 75 × 100 = 20 (2)\n12 · 36 · 24 (1) · 24 ÷ 12 × 100 = 200 (2)\n300 · 330 · 30 (1) · 30 ÷ 300 × 100 = 10 (2)\nMarks · 4 · 8",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Profit 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Mark-up 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Profit 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Mark-up 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-5",
+            "verbatim": "Profit 3",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-6",
+            "verbatim": "Mark-up 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-7",
+            "verbatim": "Profit 4",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-8",
+            "verbatim": "Mark-up 4",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      18
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2016-cl-q7-b-i",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2016,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2016 CL Q7(b)(i)",
+    "topicId": "lca-office-admin-and-customer-3-0",
+    "conceptId": "lca-office-admin-and-customer-employee-responsibilities",
+    "questionText": "Mr Senan Gleeson is employed as a sales administrator in P-H-B Suppliers Ltd, Cashel Road, Clonmel, Co. Tipperary. Explain two responsibilities of Mr Gleeson as an employee:",
+    "kind": "question",
+    "totalMarks": 5,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Responsibilities of an employee (Senan Gleeson) (3 + 2) • Day’s work: do an honest day’s work (3). • Property: respect employer’s property (2). Other relevant responsibilities include: • Interests of firm: Work at all times in interest of firm. • Information: Keep confidential appropriate information. • Punctuality: Arrive to work on time. • Health and Safety: Respect health and safety rules.",
+        "marks": 5,
+        "permittedMarks": [
+          0,
+          2,
+          3,
+          5
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Responsibility 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Responsibility 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      18
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2016-cl-q7-b-ii",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2016,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2016 CL Q7(b)(ii)",
+    "topicId": "lca-office-admin-and-customer-3-0",
+    "conceptId": "lca-office-admin-and-customer-credit-note",
+    "questionText": "EJ Fitzgerald Ltd of Clonmel Road, Cashel, Co. Tipperary returned the following badly scratched goods (Order No.: 603) to P-H-B Suppliers Ltd, Cashel Road, Clonmel, Co. Tipperary: Trade Discount on all the goods is 10% and VAT on all the goods is 23%. Using today’s date, complete the blank Credit Note (Number 422) provided on page 17:",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Returned goods and credit note",
+      "pages": [
+        16,
+        17
+      ],
+      "regions": [
+        {
+          "p": 16,
+          "r": [
+            0.1344,
+            0.77672,
+            0.92739,
+            0.83017
+          ]
+        },
+        {
+          "p": 17,
+          "r": [
+            0.0924,
+            0.038,
+            0.95091,
+            0.80523
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2016 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 17,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Credit Note\nP-H-B Suppliers Ltd\nCashel Road, Clonmel, Co. Tipperary\nCREDIT NOTE No: 422 (1)\nTelephone: 052- 6125151\nFax: · 052- 9146057\nVAT Reg. No. IE 3070113\nE-mail: · administration@p-h-bsuppliersltd.ie\nDate: 14 June 2016 (1)\nOrder No.: 603 (1)\nE J Fitzgerald (1)\nClonmel Road\nCashel (1)\nCo Tipperary\nQUANTITY · DESCRIPTION · MODEL No. · PRICE EACH € · TOTAL €\n2 (1) · 800 mm bi-fold doors (1) · BFD 800 (1) · 180.00 (1) · 360.00 (1)\nReason: Badly scratched (2)\nTotal (excluding VAT) · 360.00 (1)\nTrade Discount · 36.00 (1)\nSubtotal · 324.00 (1)\nVAT · 74.52 (1)\nE & O E\nTotal (including VAT) · 398.52 (1)",
+        "marks": 17,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Credit note number",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Date",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Order",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Name",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-5",
+            "verbatim": "Address",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-6",
+            "verbatim": "Quantity",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-7",
+            "verbatim": "Description",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-8",
+            "verbatim": "Model",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-9",
+            "verbatim": "Price",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-10",
+            "verbatim": "Total",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-11",
+            "verbatim": "Reason",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-12",
+            "verbatim": "Excluding VAT",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-13",
+            "verbatim": "Discount",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-14",
+            "verbatim": "Subtotal",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-15",
+            "verbatim": "VAT",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-16",
+            "verbatim": "Including VAT",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      19
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    },
+    "stem": "Tuesday, 14 June 2016"
+  },
+  {
+    "id": "lca-office-admin-and-customer-2016-cl-q7-c-i",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2016,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2016 CL Q7(c)(i)",
+    "topicId": "lca-office-admin-and-customer-3-0",
+    "conceptId": "lca-office-admin-and-customer-cheque",
+    "questionText": "Complete the following cheque by filling in the missing details:",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Cheque and counterfoil",
+      "pages": [
+        18
+      ],
+      "regions": [
+        {
+          "p": 18,
+          "r": [
+            0.08736,
+            0.07482,
+            0.93075,
+            0.32185
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2016 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 16,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Completing a cheque (16)\nDate: 14 June 2016 (3)\nPay: PP Oil Ltd (4)\nAmount in figures: 167.50 (3)\nAmount in words: One hundred and Sixty Seven euro, fifty cent (3)\nSignature: Fran Lawlor (3)",
+        "marks": 16,
+        "permittedMarks": [
+          0,
+          3,
+          4,
+          6,
+          7,
+          9,
+          10,
+          12,
+          13,
+          16
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Date",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Payee",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Figures",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Words",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-5",
+            "verbatim": "Signature",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      19
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2016-cl-q7-c-ii",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2016,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2016 CL Q7(c)(ii) — Drawer",
+    "topicId": "lca-office-admin-and-customer-3-0",
+    "conceptId": "lca-office-admin-and-customer-cheque-parties",
+    "questionText": "Study the cheque presented above. Identify the drawer and the payee:",
+    "practiceFocus": "Drawer",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Cheque and counterfoil",
+      "pages": [
+        18
+      ],
+      "regions": [
+        {
+          "p": 18,
+          "r": [
+            0.08736,
+            0.07482,
+            0.93075,
+            0.32185
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2016 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "• Drawer: Fran Lawlor (1)",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      19
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2016-cl-q7-c-ii-2",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2016,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2016 CL Q7(c)(ii) — Payee",
+    "topicId": "lca-office-admin-and-customer-3-0",
+    "conceptId": "lca-office-admin-and-customer-cheque-parties",
+    "questionText": "Study the cheque presented above. Identify the drawer and the payee:",
+    "practiceFocus": "Payee",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Cheque and counterfoil",
+      "pages": [
+        18
+      ],
+      "regions": [
+        {
+          "p": 18,
+          "r": [
+            0.08736,
+            0.07482,
+            0.93075,
+            0.32185
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2016 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "• Payee: PP Oil Ltd (1)",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      19
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2016-cl-q7-c-iii",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2016,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2016 CL Q7(c)(iii)",
+    "topicId": "lca-office-admin-and-customer-3-0",
+    "conceptId": "lca-office-admin-and-customer-accepting-cheques",
+    "questionText": "Explain two procedures for a business accepting cheques as payment for goods:",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Procedures for accepting cheques (2 × 2) • Date: Ensure that the date is valid (2). • Amount: Ensure amount in words matches amount in figures (2).",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          2,
+          4
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Procedure 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Procedure 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      19
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2016-cl-q8-a-i",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2016,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2016 CL Q8(a)(i)",
+    "topicId": "lca-office-admin-and-customer-3-0",
+    "conceptId": "lca-office-admin-and-customer-sales-promotion",
+    "questionText": "Products Sold Jointly is one of the main sales promotion techniques used in retailing. Calculate the amount saved by consumers opting for the promotion rather than purchasing two of the products individually. Show your answer and workings.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Promotion",
+      "pages": [
+        19
+      ],
+      "regions": [
+        {
+          "p": 19,
+          "r": [
+            0.22345,
+            0.18052,
+            0.77618,
+            0.35511
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2016 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 7,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Answer Workings Amount saved: €1.38 (2) 2 (1) × 2.29 (1) = 4.58 (1) – 3.20 (1) = 1.38 (1)",
+        "marks": 7,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Amount saved",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Quantity",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Price",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Normal cost",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-5",
+            "verbatim": "Offer",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-6",
+            "verbatim": "Difference",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      20
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2016-cl-q8-a-ii",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2016,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2016 CL Q8(a)(ii)",
+    "topicId": "lca-office-admin-and-customer-3-0",
+    "conceptId": "lca-office-admin-and-customer-sales-promotion",
+    "questionText": "Apart from products sold jointly and money-off vouchers, write down one other main sales promotion technique used in retailing:",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Sales Promotion technique (2) • Buy One Get One Free • Percentage extra free • Prize draws/competitions • Free samples • Savings stamps • Free gifts • Free delivery service • Personality promotions",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      20
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2016-cl-q8-a-iii",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2016,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2016 CL Q8(a)(iii)",
+    "topicId": "lca-office-admin-and-customer-3-0",
+    "conceptId": "lca-office-admin-and-customer-sales-promotion",
+    "questionText": "Explain the main aim of sales promotion:",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Main aim of sales promotion (2) Increase sales by providing an incentive to consumers to buy a particular product (2).",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      20
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2016-cl-q8-b-i",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2016,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2016 CL Q8(b)(i)",
+    "topicId": "lca-office-admin-and-customer-3-0",
+    "conceptId": "lca-office-admin-and-customer-retailing",
+    "questionText": "Tick (✓) one of the boxes for each sentence to show whether it is true or false:",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Retailing statements",
+      "pages": [
+        19
+      ],
+      "regions": [
+        {
+          "p": 19,
+          "r": [
+            0.13272,
+            0.71615,
+            0.88539,
+            0.92993
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2016 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 10,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "True or False (5 × 2) False, True, True, True, False",
+        "marks": 10,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Statement 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Statement 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Statement 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Statement 4",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-5",
+            "verbatim": "Statement 5",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      20
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2016-cl-q8-b-ii",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2016,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2016 CL Q8(b)(ii) — Entrance",
+    "topicId": "lca-office-admin-and-customer-3-0",
+    "conceptId": "lca-office-admin-and-customer-retail-layout",
+    "questionText": "Explain the importance of the following elements in the layout of a retail organisation: entrance and end of aisle.",
+    "practiceFocus": "Entrance",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Shop layout",
+      "pages": [
+        20
+      ],
+      "regions": [
+        {
+          "p": 20,
+          "r": [
+            0.19993,
+            0.10689,
+            0.96771,
+            0.45012
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2016 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 5,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "• Entrance: Located at one side of store to ensure shoppers walk down as many aisles (2) as possible before leaving the store (3).",
+        "marks": 5,
+        "permittedMarks": [
+          0,
+          2,
+          3,
+          5
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Explanation",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      20
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2016-cl-q8-b-ii-2",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2016,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2016 CL Q8(b)(ii) — End of aisle",
+    "topicId": "lca-office-admin-and-customer-3-0",
+    "conceptId": "lca-office-admin-and-customer-retail-layout",
+    "questionText": "Explain the importance of the following elements in the layout of a retail organisation: entrance and end of aisle.",
+    "practiceFocus": "End of aisle",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Shop layout",
+      "pages": [
+        20
+      ],
+      "regions": [
+        {
+          "p": 20,
+          "r": [
+            0.19993,
+            0.10689,
+            0.96771,
+            0.45012
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2016 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 5,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "• End of aisle: Often used for special offers (3 for 2) (2) or goods store wants to sell (near sell by date) (3).",
+        "marks": 5,
+        "permittedMarks": [
+          0,
+          2,
+          3,
+          5
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Explanation",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      20
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2016-cl-q8-c-i",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2016,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2016 CL Q8(c)(i)",
+    "topicId": "lca-office-admin-and-customer-3-0",
+    "conceptId": "lca-office-admin-and-customer-value-added-tax",
+    "questionText": "Calculate the total cost excluding VAT, VAT at 23% and the total cost for each of the following items:",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Items and VAT table",
+      "pages": [
+        20
+      ],
+      "regions": [
+        {
+          "p": 20,
+          "r": [
+            0.08568,
+            0.68765,
+            0.91563,
+            0.85629
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2016 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 20,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Table – Total Cost (4 × 1) + (4 × 2) + (4 × 2)\nQuantity · Description · Cost per unit · Total cost excluding VAT · VAT @ 23% · Total cost\n2 · Armchairs · 250 · 500 · 115 · 615\n12 · Reading Lamps · 36 · 432 · 99.36 · 531.36\n6 · Mirrors · 25 · 150 · 34.50 · 184.50\n8 · Coffee Tables · 45 · 360 · 82.80 · 442.80\nMarks · 4 (4 × 1) · 8 (4 × 2) · 8 (4 × 2)",
+        "marks": 20,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Armchairs excluding VAT",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Armchairs VAT",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Armchairs total",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Lamps excluding VAT",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-5",
+            "verbatim": "Lamps VAT",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-6",
+            "verbatim": "Lamps total",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-7",
+            "verbatim": "Mirrors excluding VAT",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-8",
+            "verbatim": "Mirrors VAT",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-9",
+            "verbatim": "Mirrors total",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-10",
+            "verbatim": "Tables excluding VAT",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-11",
+            "verbatim": "Tables VAT",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-12",
+            "verbatim": "Tables total",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      21
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2016-cl-q8-c-ii",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2016,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2016 CL Q8(c)(ii)",
+    "topicId": "lca-office-admin-and-customer-3-0",
+    "conceptId": "lca-office-admin-and-customer-industrial-relations",
+    "questionText": "Study the image provided and identify the two parties involved in an industrial relations dispute:",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Dispute",
+      "pages": [
+        21
+      ],
+      "regions": [
+        {
+          "p": 21,
+          "r": [
+            0.45748,
+            0.08112,
+            0.66278,
+            0.16924
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Office Administration and Customer Care 2016 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Parties involved in dispute (4 + 4) • Dunnes Stores (4) • Mandate (4)",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          4,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Party 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Party 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      21
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
+  },
+  {
+    "id": "lca-office-admin-and-customer-2016-cl-q8-c-iii",
+    "subjectId": "lca-office-admin-and-customer",
+    "year": 2016,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2016 CL Q8(c)(iii)",
+    "topicId": "lca-office-admin-and-customer-3-0",
+    "conceptId": "lca-office-admin-and-customer-shop-steward",
+    "questionText": "Explain the term ‘shop steward’:",
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Shop steward (1) Elected by workers as trade union representative in a workplace (1).",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      21
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2026-12-31"
+    }
   }
 ]

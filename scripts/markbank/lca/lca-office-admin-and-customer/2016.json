@@ -1,0 +1,251 @@
+{
+  "year": 2016,
+  "fileid": "LB847CLP000EV.pdf",
+  "paperSha256": "5be20b71082bc49b01c56d2cbf104832ee3e6235c391f5335217e709682fd08d",
+  "schemeSha256": "1f1c68996c56bcf8b49867cf616d6710f3f34b96694157718b616bd9886c25a7",
+  "directionsPage": 1,
+  "attempt": "Answer four questions, one from each of the four sections. Each question carries 60 marks. The paper carries 240 marks.",
+  "choiceReview": {
+    "1c1": "Write or tick true or false. Every printed statement counts.",
+    "8b1": "Write or tick true or false. Every printed statement counts.",
+    "8a2": "Other excludes the given example. All the additional answers requested count.",
+    "3a0": "File all ten names by surname and then by first name.",
+    "5a0": "Record all applicable transactions and totals. Other is a column in the book.",
+    "2b2": "The two selling situations have separate marks. Both are required.",
+    "7a2": "Work out profit and the requested percentage for every row.",
+    "8c1": "Calculate the three amounts in each row, including VAT and total cost.",
+    "3b4": "Identify the pictured item and answer the follow-up. Both portions have marks.",
+    "6b2": "Include every observation on the chart. The survey is one dataset.",
+    "1a1": "Use all relevant particulars for one voucher.",
+    "1a3": "Other belongs to the chart key. Give three characteristics.",
+    "1b2": "Complete all three spaces in the chain of distribution.",
+    "2a1": "Order one of each product and complete the form.",
+    "2c1": "Select yes or no separately for each notice.",
+    "3b1": "Complete all five positions on the organisation chart.",
+    "4a1": "Write one letter for the position advertised.",
+    "4b2": "Answer each filing example.",
+    "4c2": "Complete all missing receipt details.",
+    "6c1": "One of describes the job. Enter all the relevant visitor details.",
+    "7b2": "Include both the returned goods and all amounts on the credit note.",
+    "7c1": "Supply all missing cheque details.",
+    "7c3": "Or order belongs to the cheque. Give two procedures.",
+    "8a1": "One of describes the promotion. Calculate the saving on two products.",
+    "8b2": "Discuss every named element of the layout.",
+    "3c3": "Select a single response from the options printed with the question.",
+    "6b3": "Select a single response from the options printed with the question."
+  },
+  "pagesByQuestion": [
+    [
+      2,
+      3,
+      3
+    ],
+    [
+      4,
+      4,
+      5,
+      5
+    ],
+    [
+      6,
+      6,
+      7
+    ],
+    [
+      8,
+      10,
+      10
+    ],
+    [
+      11,
+      12,
+      12
+    ],
+    [
+      13,
+      14,
+      15
+    ],
+    [
+      16,
+      16,
+      18
+    ],
+    [
+      19,
+      19,
+      20
+    ]
+  ],
+  "marksByQuestion": [
+    [
+      28,
+      18,
+      14
+    ],
+    [
+      20,
+      14,
+      16,
+      10
+    ],
+    [
+      20,
+      22,
+      18
+    ],
+    [
+      30,
+      16,
+      14
+    ],
+    [
+      40,
+      14,
+      6
+    ],
+    [
+      17,
+      24,
+      19
+    ],
+    [
+      16,
+      22,
+      22
+    ],
+    [
+      11,
+      20,
+      29
+    ]
+  ],
+  "marksByRoman": [
+    [
+      [
+        10,
+        2,
+        12,
+        4
+      ],
+      [
+        2,
+        6,
+        10
+      ],
+      [
+        4,
+        10
+      ]
+    ],
+    [
+      [
+        12,
+        3,
+        5
+      ],
+      [
+        8,
+        6
+      ],
+      [
+        6,
+        10
+      ],
+      null
+    ],
+    [
+      null,
+      [
+        10,
+        4,
+        4,
+        4
+      ],
+      [
+        2,
+        3,
+        3,
+        3,
+        7
+      ]
+    ],
+    [
+      [
+        25,
+        5
+      ],
+      [
+        12,
+        4
+      ],
+      [
+        5,
+        4,
+        2,
+        3
+      ]
+    ],
+    [
+      null,
+      null,
+      null
+    ],
+    [
+      [
+        13,
+        4
+      ],
+      [
+        2,
+        15,
+        5,
+        2
+      ],
+      [
+        15,
+        4
+      ]
+    ],
+    [
+      [
+        4,
+        12
+      ],
+      [
+        5,
+        17
+      ],
+      [
+        16,
+        2,
+        4
+      ]
+    ],
+    [
+      [
+        7,
+        2,
+        2
+      ],
+      [
+        10,
+        10
+      ],
+      [
+        20,
+        8,
+        1
+      ]
+    ]
+  ],
+  "continuations": {
+    "1(a)(iv)": 3,
+    "3(b)(iii)": 7,
+    "3(b)(iv)": 7,
+    "4(a)(ii)": 9,
+    "8(b)(ii)": 20,
+    "8(c)(ii)": 21,
+    "8(c)(iii)": 21
+  }
+}
