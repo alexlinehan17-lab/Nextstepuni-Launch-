@@ -1,0 +1,249 @@
+{
+  "year": 2015,
+  "fileid": "LB847CLP000EV.pdf",
+  "paperSha256": "e3f63c60c2587109ea20d1ef8635991ddfad2d9176c386274d6e6075b06e9643",
+  "schemeSha256": "18f42f456fe386293a31098403cc236c0001105c9ffa7c5a7891f313caf3303e",
+  "directionsPage": 1,
+  "attempt": "Answer four questions, one from each of the four sections. Each question carries 60 marks. The paper carries 240 marks.",
+  "choiceReview": {
+    "4d3": "Write or tick true or false. Every printed statement counts.",
+    "8b1": "Write or tick true or false. Every printed statement counts.",
+    "2a2": "Other excludes the given example. All the additional answers requested count.",
+    "2b2": "Other excludes the given example. All the additional answers requested count.",
+    "3b2": "Other excludes the given example. All the additional answers requested count.",
+    "4c2": "Other excludes the given example. All the additional answers requested count.",
+    "6c2": "Other excludes the given example. All the additional answers requested count.",
+    "7b2": "Other excludes the given example. All the additional answers requested count.",
+    "3a0": "File all ten names by surname and then by first name.",
+    "5a0": "Record all applicable transactions and totals. Other is a column in the book.",
+    "1c2": "The two selling situations have separate marks. Both are required.",
+    "7a1": "Work out profit and the requested percentage for every row.",
+    "7a2": "Work out profit and the requested percentage for every row.",
+    "8b2": "Calculate the three amounts in each row, including VAT and total cost.",
+    "8a2": "Compare all pack sizes to determine best value.",
+    "4c1": "Identify the pictured item and answer the follow-up. Both portions have marks.",
+    "6b1": "Identify the pictured item and answer the follow-up. Both portions have marks.",
+    "6b3": "Give the full form of every abbreviation shown.",
+    "4a1": "Use the picture to identify the layout and complete the related task.",
+    "4b2": "Choose the appropriate filing term from the list.",
+    "6a2": "Answer both statements. The scheme names the two services but does not print the true or false key.",
+    "7c1": "Any describes the employee’s duties. Complete the whole contract."
+  },
+  "pagesByQuestion": [
+    [
+      2,
+      3,
+      3
+    ],
+    [
+      4,
+      4,
+      5
+    ],
+    [
+      6,
+      6,
+      7
+    ],
+    [
+      8,
+      8,
+      9,
+      9
+    ],
+    [
+      10,
+      11,
+      11
+    ],
+    [
+      12,
+      13,
+      13
+    ],
+    [
+      14,
+      14,
+      15
+    ],
+    [
+      17,
+      17,
+      18
+    ]
+  ],
+  "marksByQuestion": [
+    [
+      26,
+      18,
+      16
+    ],
+    [
+      10,
+      14,
+      36
+    ],
+    [
+      20,
+      25,
+      15
+    ],
+    [
+      16,
+      17,
+      12,
+      15
+    ],
+    [
+      40,
+      11,
+      9
+    ],
+    [
+      22,
+      22,
+      16
+    ],
+    [
+      14,
+      16,
+      30
+    ],
+    [
+      12,
+      31,
+      17
+    ]
+  ],
+  "marksByRoman": [
+    [
+      [
+        15,
+        10,
+        1
+      ],
+      [
+        12,
+        6
+      ],
+      [
+        14,
+        2
+      ]
+    ],
+    [
+      [
+        2,
+        8
+      ],
+      [
+        8,
+        6
+      ],
+      [
+        18,
+        6,
+        8,
+        4
+      ]
+    ],
+    [
+      null,
+      [
+        14,
+        5,
+        6
+      ],
+      [
+        5,
+        4,
+        5,
+        1
+      ]
+    ],
+    [
+      [
+        4,
+        12
+      ],
+      [
+        2,
+        6,
+        9
+      ],
+      [
+        6,
+        2,
+        4
+      ],
+      [
+        5,
+        4,
+        6
+      ]
+    ],
+    [
+      null,
+      [
+        5,
+        2,
+        4
+      ],
+      null
+    ],
+    [
+      [
+        1,
+        7,
+        6,
+        8
+      ],
+      [
+        9,
+        10,
+        3
+      ],
+      [
+        13,
+        3
+      ]
+    ],
+    [
+      [
+        6,
+        6,
+        2
+      ],
+      [
+        7,
+        3,
+        6
+      ],
+      [
+        26,
+        4
+      ]
+    ],
+    [
+      [
+        8,
+        4
+      ],
+      [
+        10,
+        21
+      ],
+      [
+        12,
+        3,
+        2
+      ]
+    ]
+  ],
+  "continuations": {
+    "3(b)(iii)": 7,
+    "7(b)(iii)": 15,
+    "7(c)(ii)": 16,
+    "8(b)(ii)": 18
+  }
+}
