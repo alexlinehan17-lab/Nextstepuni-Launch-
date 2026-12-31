@@ -1,0 +1,279 @@
+{
+  "year": 2018,
+  "fileid": "LB847CLP000EV.pdf",
+  "paperSha256": "6799cec8e68411564b496bfca54dc5e452b1633f4701753497022f78248851f7",
+  "schemeSha256": "826da970c3b9221e4c0d19cc4ab5b7c74357514ae92b9ecd76857067163238e4",
+  "directionsPage": 1,
+  "attempt": "Answer four questions, one from each of the four sections. Each question carries 60 marks. The paper carries 240 marks.",
+  "choiceReview": {
+    "1a1": "Indicate true or false on each statement. All statements are required.",
+    "4a2": "Indicate true or false on each statement. All statements are required.",
+    "4c4": "Indicate true or false on each statement. All statements are required.",
+    "8a1": "Indicate true or false on each statement. All statements are required.",
+    "1b3": "Other excludes the example or examples in the question. Keep the requested number of additional answers together.",
+    "2c4": "Other excludes the example or examples in the question. Keep the requested number of additional answers together.",
+    "4b3": "Other excludes the example or examples in the question. Keep the requested number of additional answers together.",
+    "7a3": "Other excludes the example or examples in the question. Keep the requested number of additional answers together.",
+    "7c3": "Other excludes the example or examples in the question. Keep the requested number of additional answers together.",
+    "8a4": "Other excludes the example or examples in the question. Keep the requested number of additional answers together.",
+    "8c3": "Other excludes the example or examples in the question. Keep the requested number of additional answers together.",
+    "4b0": "Alternatives mentioned in the shared passage do not reduce the number of items to answer.",
+    "8b0": "Alternatives mentioned in the shared passage do not reduce the number of items to answer.",
+    "3a0": "File all ten names by surname and then by first name.",
+    "5a0": "Record all applicable transactions and totals. Other is a column in the book.",
+    "3b2": "Match every detail to one category. All rows count.",
+    "8d1": "Calculate the profit and the requested percentage for each item.",
+    "7d2": "Calculate every missing amount in each row, including VAT and total cost.",
+    "2a2": "Complete the chain of distribution in order. Each space is required.",
+    "1b2": "Non-compliant or fake CE marks describes one safety issue. Give three issues.",
+    "1c3": "One of identifies the stage in the sales process. Give three ways to make an impression.",
+    "3b1": "Identify one item of filing equipment and list two features. Separately marked.",
+    "6a1": "Record both items of post in chronological order.",
+    "6b1": "Match every term. One unused description.",
+    "6c3": "Use the image to identify the type of extinguisher.",
+    "8d2": "Select a single response from the options printed with the question."
+  },
+  "pagesByQuestion": [
+    [
+      2,
+      2,
+      3
+    ],
+    [
+      4,
+      4,
+      5
+    ],
+    [
+      7,
+      7,
+      8
+    ],
+    [
+      9,
+      10,
+      11
+    ],
+    [
+      12,
+      13,
+      13
+    ],
+    [
+      14,
+      15,
+      16
+    ],
+    [
+      17,
+      18,
+      18,
+      19
+    ],
+    [
+      20,
+      21,
+      21,
+      22
+    ]
+  ],
+  "marksByQuestion": [
+    [
+      20,
+      18,
+      22
+    ],
+    [
+      16,
+      24,
+      20
+    ],
+    [
+      20,
+      19,
+      21
+    ],
+    [
+      20,
+      16,
+      24
+    ],
+    [
+      40,
+      14,
+      6
+    ],
+    [
+      30,
+      20,
+      10
+    ],
+    [
+      16,
+      16,
+      13,
+      15
+    ],
+    [
+      23,
+      14,
+      15,
+      8
+    ]
+  ],
+  "marksByRoman": [
+    [
+      [
+        11,
+        9
+      ],
+      [
+        8,
+        6,
+        4
+      ],
+      [
+        9,
+        4,
+        9
+      ]
+    ],
+    [
+      [
+        6,
+        6,
+        4
+      ],
+      [
+        4,
+        11,
+        9
+      ],
+      [
+        6,
+        6,
+        5,
+        3
+      ]
+    ],
+    [
+      null,
+      [
+        5,
+        10,
+        4
+      ],
+      [
+        4,
+        4,
+        9,
+        4
+      ]
+    ],
+    [
+      [
+        6,
+        4,
+        8,
+        2
+      ],
+      [
+        5,
+        5,
+        2,
+        4
+      ],
+      [
+        8,
+        8,
+        2,
+        4,
+        2
+      ]
+    ],
+    [
+      null,
+      [
+        12,
+        2
+      ],
+      null
+    ],
+    [
+      [
+        10,
+        5,
+        7,
+        8
+      ],
+      [
+        8,
+        4,
+        8
+      ],
+      [
+        4,
+        4,
+        2
+      ]
+    ],
+    [
+      [
+        5,
+        6,
+        1,
+        4
+      ],
+      [
+        4,
+        4,
+        3,
+        3,
+        2
+      ],
+      [
+        4,
+        3,
+        6
+      ],
+      [
+        3,
+        12
+      ]
+    ],
+    [
+      [
+        10,
+        4,
+        5,
+        4
+      ],
+      [
+        3,
+        3,
+        4,
+        4
+      ],
+      [
+        7,
+        6,
+        2
+      ],
+      [
+        6,
+        2
+      ]
+    ]
+  ],
+  "continuations": {
+    "1(b)(ii)": 3,
+    "1(b)(iii)": 3,
+    "2(b)(iii)": 5,
+    "2(c)(iv)": 6,
+    "3(b)(iii)": 8,
+    "6(a)(iv)": 15,
+    "7(c)(ii)": 19,
+    "7(c)(iii)": 19,
+    "8(c)(iii)": 22
+  }
+}
