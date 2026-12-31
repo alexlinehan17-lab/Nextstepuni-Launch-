@@ -1,0 +1,279 @@
+{
+  "year": 2017,
+  "fileid": "LB847CLP000EV.pdf",
+  "paperSha256": "53ce5e39ecd88e1ce9bf7f45e5881fb1fc95a9e10be0ec3150e5c622ff54ad5b",
+  "schemeSha256": "0fb7efca6654dca78b524e482b738b9c25cd5bf040252f5d87db158a3228e7e9",
+  "directionsPage": 1,
+  "attempt": "Answer four questions, one from each of the four sections. Each question carries 60 marks. The paper carries 240 marks.",
+  "choiceReview": {
+    "1c1": "Write or tick true or false. Every printed statement counts.",
+    "2d1": "Write or tick true or false. Every printed statement counts.",
+    "3b2": "Write or tick true or false. Every printed statement counts.",
+    "5c1": "Write or tick true or false. Every printed statement counts.",
+    "8b1": "Write or tick true or false. Every printed statement counts.",
+    "1b2": "Other excludes the given example. All the additional answers requested count.",
+    "2a2": "Other excludes the given example. All the additional answers requested count.",
+    "2c3": "Other excludes the given example. All the additional answers requested count.",
+    "2d2": "Other excludes the given example. All the additional answers requested count.",
+    "3d2": "Other excludes the given example. All the additional answers requested count.",
+    "4b3": "Other excludes the given example. All the additional answers requested count.",
+    "7b3": "Other excludes the given example. All the additional answers requested count.",
+    "3a0": "File all ten names by surname and then by first name.",
+    "5a0": "Record all applicable transactions and totals. Other is a column in the book.",
+    "1c2": "The two selling situations have separate marks. Both are required.",
+    "7a2": "Work out profit and the requested percentage for every row.",
+    "8c1": "Calculate the three amounts in each row, including VAT and total cost.",
+    "8a1": "Compare all pack sizes to determine best value.",
+    "3b4": "Identify the pictured item and answer the follow-up. Both portions have marks.",
+    "3d3": "Include every observation on the chart. The survey is one dataset.",
+    "6b1": "Give the full form of every abbreviation shown.",
+    "6a1": "Record all the items of post with the details and totals requested.",
+    "1a1": "Include all relevant information in the one advertisement.",
+    "1a2": "Choose two department stores from the printed list.",
+    "1c3": "Classify each greeting with one tick. Both count.",
+    "2a3": "Rank all of the top three firms in descending order.",
+    "4b1": "Identify the most suitable envelope size for each paper size.",
+    "6b2": "Match the two lists. Injury or ill-health is part of an explanation.",
+    "7b0": "The headline applies to the questions on consumer redress.",
+    "7b4": "Record all the returns and select the appropriate response on the form.",
+    "2c2": "Select a single response from the options printed with the question.",
+    "8c3": "Select a single response from the options printed with the question."
+  },
+  "pagesByQuestion": [
+    [
+      2,
+      3,
+      3
+    ],
+    [
+      4,
+      4,
+      5,
+      5
+    ],
+    [
+      6,
+      6,
+      7,
+      8
+    ],
+    [
+      9,
+      10,
+      11
+    ],
+    [
+      12,
+      13,
+      13
+    ],
+    [
+      14,
+      15,
+      16
+    ],
+    [
+      17,
+      17,
+      19
+    ],
+    [
+      20,
+      21,
+      21
+    ]
+  ],
+  "marksByQuestion": [
+    [
+      30,
+      14,
+      16
+    ],
+    [
+      18,
+      12,
+      18,
+      12
+    ],
+    [
+      20,
+      22,
+      5,
+      13
+    ],
+    [
+      24,
+      16,
+      20
+    ],
+    [
+      40,
+      7,
+      13
+    ],
+    [
+      29,
+      14,
+      17
+    ],
+    [
+      19,
+      24,
+      17
+    ],
+    [
+      12,
+      14,
+      34
+    ]
+  ],
+  "marksByRoman": [
+    [
+      [
+        13,
+        5,
+        12
+      ],
+      [
+        7,
+        7
+      ],
+      [
+        4,
+        8,
+        4
+      ]
+    ],
+    [
+      [
+        6,
+        3,
+        9
+      ],
+      [
+        6,
+        6
+      ],
+      [
+        7,
+        3,
+        8
+      ],
+      [
+        4,
+        8
+      ]
+    ],
+    [
+      null,
+      [
+        9,
+        5,
+        4,
+        4
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        4,
+        7
+      ]
+    ],
+    [
+      [
+        19,
+        5
+      ],
+      [
+        4,
+        4,
+        8
+      ],
+      [
+        4,
+        8,
+        4,
+        4
+      ]
+    ],
+    [
+      null,
+      [
+        3,
+        4
+      ],
+      [
+        9,
+        4
+      ]
+    ],
+    [
+      [
+        22,
+        4,
+        3
+      ],
+      [
+        2,
+        4,
+        8
+      ],
+      [
+        5,
+        8,
+        4
+      ]
+    ],
+    [
+      [
+        3,
+        16
+      ],
+      [
+        2,
+        2,
+        4,
+        16
+      ],
+      [
+        4,
+        5,
+        4,
+        4
+      ]
+    ],
+    [
+      [
+        5,
+        4,
+        3
+      ],
+      [
+        10,
+        4
+      ],
+      [
+        20,
+        2,
+        4,
+        8
+      ]
+    ]
+  ],
+  "continuations": {
+    "3(b)(ii)": 7,
+    "3(b)(iii)": 7,
+    "3(b)(iv)": 7,
+    "4(a)(ii)": 10,
+    "4(b)(iii)": 11,
+    "6(a)(ii)": 15,
+    "6(a)(iii)": 15,
+    "7(b)(iv)": 18,
+    "8(c)(ii)": 22,
+    "8(c)(iii)": 22,
+    "8(c)(iv)": 22
+  }
+}
