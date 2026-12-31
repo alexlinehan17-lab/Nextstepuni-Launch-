@@ -63,7 +63,7 @@ describe('Mark Bank advertised card totals', () => {
     { id: 'lca-hair-and-beauty', questions: 8, years: [2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026] },
     { id: 'lca-childcare-community-care', questions: 10, years: [2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026] },
     { id: 'lca-agriculture-horticulture', questions: 7, years: [2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026] },
-    { id: 'lca-office-admin-and-customer', questions: 8, years: [2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026] },
+    { id: 'lca-office-admin-and-customer', questions: 8, years: [2014, 2015, 2016, 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026] },
   ])('covers every choice on each $id paper with the printed part totals', async ({ id, questions, years }) => {
     const agriculture = id === 'lca-agriculture-horticulture';
     expect(isShownDeck(id)).toBe(true);

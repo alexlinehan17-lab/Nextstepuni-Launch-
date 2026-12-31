@@ -1,0 +1,249 @@
+{
+  "year": 2014,
+  "fileid": "LB847CLP000EV.pdf",
+  "paperSha256": "431f8d3856c9db151320e895407f23cfe84c9437e894d6331161d340dcce293f",
+  "schemeSha256": "6434d143d60f1c529e9c7647695c2d387bc1ec567e88adb28f37bb3eeaef57da",
+  "directionsPage": 1,
+  "attempt": "Answer four questions, one from each of the four sections. Each question carries 60 marks. The paper carries 240 marks.",
+  "choiceReview": {
+    "8b1": "Write or tick true or false. Every printed statement counts.",
+    "3b4": "Other excludes the given example. All the additional answers requested count.",
+    "3c1": "Other excludes the given example. All the additional answers requested count.",
+    "7b2": "Other excludes the given example. All the additional answers requested count.",
+    "3a0": "File all ten names by surname and then by first name.",
+    "5a0": "Record all applicable transactions and totals. Other is a column in the book.",
+    "1c2": "The two selling situations have separate marks. Both are required.",
+    "7a1": "Work out profit and the requested percentage for every row.",
+    "8c1": "Calculate the three amounts in each row, including VAT and total cost.",
+    "8a1": "Compare all pack sizes to determine best value.",
+    "4c1": "Identify the pictured item and answer the follow-up. Both portions have marks.",
+    "2c2": "Include every observation on the chart. The survey is one dataset.",
+    "3b3": "Give the full form of every abbreviation shown.",
+    "6d1": "Give the full form of every abbreviation shown.",
+    "6a0": "Record all the items of post with the details and totals requested.",
+    "1a1": "One of describes franchising. Use all the seminar details in one advertisement.",
+    "2b0": "Both returns situations must be answered. Each has a separate allowance.",
+    "2b2": "One of identifies the damaged shoe. Explain the response to the return.",
+    "3b1": "Any longer defines the overtime rate. Show basic pay, overtime and gross pay.",
+    "3c2": "Answering machine or voicemail describes a single task. Give four factors.",
+    "4a2": "Identify the one office layout shown.",
+    "4b2": "The names and numbers are two filing examples with separate marks.",
+    "4c2": "Explain both features. They are marked separately.",
+    "6d3": "Answer both statements, then identify three elements of the signs.",
+    "7b1": "Use the three books named to calculate the cost under the promotion.",
+    "8b2": "Explain the contactless card and give one advantage. Separately marked."
+  },
+  "pagesByQuestion": [
+    [
+      2,
+      3,
+      3
+    ],
+    [
+      4,
+      4,
+      4
+    ],
+    [
+      6,
+      6,
+      7
+    ],
+    [
+      8,
+      8,
+      9,
+      9
+    ],
+    [
+      10,
+      11,
+      11
+    ],
+    [
+      12,
+      13,
+      13,
+      14
+    ],
+    [
+      15,
+      15,
+      16
+    ],
+    [
+      18,
+      18,
+      19
+    ]
+  ],
+  "marksByQuestion": [
+    [
+      28,
+      18,
+      14
+    ],
+    [
+      9,
+      18,
+      33
+    ],
+    [
+      20,
+      26,
+      14
+    ],
+    [
+      16,
+      16,
+      14,
+      14
+    ],
+    [
+      40,
+      14,
+      6
+    ],
+    [
+      25,
+      10,
+      10,
+      15
+    ],
+    [
+      12,
+      12,
+      36
+    ],
+    [
+      12,
+      18,
+      30
+    ]
+  ],
+  "marksByRoman": [
+    [
+      [
+        22,
+        2,
+        2,
+        2
+      ],
+      [
+        4,
+        10,
+        4
+      ],
+      [
+        10,
+        4
+      ]
+    ],
+    [
+      null,
+      [
+        9,
+        9
+      ],
+      [
+        4,
+        21,
+        8
+      ]
+    ],
+    [
+      null,
+      [
+        6,
+        8,
+        7,
+        5
+      ],
+      [
+        6,
+        8
+      ]
+    ],
+    [
+      [
+        6,
+        2,
+        8
+      ],
+      [
+        4,
+        4,
+        8
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        9,
+        5
+      ]
+    ],
+    [
+      null,
+      [
+        10,
+        4
+      ],
+      null
+    ],
+    [
+      null,
+      [
+        4,
+        6
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        3,
+        4,
+        8
+      ]
+    ],
+    [
+      [
+        11,
+        1
+      ],
+      [
+        6,
+        6
+      ],
+      [
+        34,
+        2
+      ]
+    ],
+    [
+      [
+        8,
+        4
+      ],
+      [
+        15,
+        3
+      ],
+      [
+        24,
+        6
+      ]
+    ]
+  ],
+  "continuations": {
+    "2(c)(ii)": 5,
+    "2(c)(iii)": 5,
+    "3(b)(ii)": 7,
+    "3(b)(iii)": 7,
+    "3(b)(iv)": 7,
+    "7(c)(ii)": 17,
+    "8(b)(ii)": 19
+  }
+}
