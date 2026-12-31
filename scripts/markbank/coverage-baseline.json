@@ -888,19 +888,19 @@
     "refsHash": "c9acc1c97a2d715b"
   },
   "lca-office-admin-and-customer": {
-    "cards": 404,
-    "contentHash": "d57a7076ccb5700d",
+    "cards": 763,
+    "contentHash": "171e2c9ce25f11f1",
     "coveragePct": 100.0,
-    "covered": 386,
+    "covered": 727,
     "excluded": 0,
-    "leaves": 386,
+    "leaves": 727,
     "open": 0,
     "orphans": 0,
     "papers": {
-      "count": 4,
-      "hash": "f774d1623284b539"
+      "count": 8,
+      "hash": "38de364222123376"
     },
-    "refsHash": "a300127fc44a90ce"
+    "refsHash": "e17f6bf20830ebe6"
   },
   "lcvp": {
     "cards": 905,
