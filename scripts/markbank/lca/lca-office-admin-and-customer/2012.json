@@ -1,0 +1,200 @@
+{
+  "year": 2012,
+  "fileid": "LB847CLP000EV.pdf",
+  "paperSha256": "db5964b224187ba5d2cd61063cea1e3384d6c3d377b366e4d65e097575e60722",
+  "schemeSha256": "1f9188f0b7816f9f0160875bb42e2664ae0e6825b958557f54e76fee83875425",
+  "directionsPage": 1,
+  "attempt": "Answer four questions, one from each of the four sections. Each question carries 60 marks. The paper carries 240 marks.",
+  "choiceReview": {
+    "3a0": "File all ten names in surname order, then by first name where needed.",
+    "7a0": "Answer every statement with one tick, true or false.",
+    "7d0": "Work out profit and the requested percentage for every row.",
+    "8b0": "Complete the amounts in every row of the VAT table.",
+    "2b0": "Deal with each of the situations separately. Both have marks.",
+    "5a0": "Include the transactions and totals specified. Other is a column in the account.",
+    "6a1": "Enter all the items of post with the details and totals requested.",
+    "1c0": "The two sites are examples. Explain two security measures.",
+    "2b2": "Or describes the difference from what was advertised. Address the laptop complaint.",
+    "3c1": "Use the company details to complete all five positions on the chart.",
+    "4b0": "Provide a filing method with a reason for each situation.",
+    "4c0": "Both calling conditions lead to the same recorded message.",
+    "5b0": "Or order belongs to the cheque. Complete both the cheque and counterfoil.",
+    "8c0": "Define both roles in the chain of distribution."
+  },
+  "pagesByQuestion": [
+    [
+      2,
+      3,
+      3
+    ],
+    [
+      4,
+      4,
+      4
+    ],
+    [
+      6,
+      6,
+      7
+    ],
+    [
+      8,
+      8,
+      9,
+      9
+    ],
+    [
+      10,
+      11,
+      11
+    ],
+    [
+      12,
+      13,
+      13
+    ],
+    [
+      14,
+      14,
+      15,
+      15
+    ],
+    [
+      16,
+      16,
+      16
+    ]
+  ],
+  "marksByQuestion": [
+    [
+      30,
+      20,
+      10
+    ],
+    [
+      10,
+      30,
+      20
+    ],
+    [
+      30,
+      16,
+      14
+    ],
+    [
+      12,
+      20,
+      14,
+      14
+    ],
+    [
+      40,
+      12,
+      8
+    ],
+    [
+      40,
+      10,
+      10
+    ],
+    [
+      20,
+      12,
+      12,
+      16
+    ],
+    [
+      14,
+      36,
+      10
+    ]
+  ],
+  "marksByRoman": [
+    [
+      null,
+      [
+        10,
+        10
+      ],
+      null
+    ],
+    [
+      null,
+      [
+        15,
+        15
+      ],
+      [
+        12,
+        8
+      ]
+    ],
+    [
+      null,
+      [
+        12,
+        4
+      ],
+      [
+        10,
+        4
+      ]
+    ],
+    [
+      null,
+      [
+        7,
+        7,
+        6
+      ],
+      null,
+      [
+        6,
+        8
+      ]
+    ],
+    [
+      null,
+      null,
+      null
+    ],
+    [
+      [
+        35,
+        5
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        4,
+        6
+      ]
+    ],
+    [
+      null,
+      [
+        6,
+        6
+      ],
+      [
+        8,
+        4
+      ],
+      null
+    ],
+    [
+      [
+        9,
+        5
+      ],
+      null,
+      null
+    ]
+  ],
+  "continuations": {
+    "2(c)(ii)": 5,
+    "3(b)(ii)": 7
+  }
+}
