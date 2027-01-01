@@ -1,0 +1,4676 @@
+[
+  {
+    "id": "lca-hotel-catering-and-tourism-2026-cl-q1-a",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2026,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2026 CL Q1(a) — Savoury food items",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-service-station-food",
+    "questionText": "Name four different savoury food items and four different sweet food items sold at fast food counters in service stations.",
+    "stem": "Many service stations have fast food counters.",
+    "practiceFocus": "Savoury food items",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Service station",
+      "pages": [
+        4
+      ],
+      "regions": [
+        {
+          "p": 4,
+          "r": [
+            0.35779,
+            0.18066,
+            0.64201,
+            0.30217
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2026 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 4 different savoury food items @ 2 marks each (graded 2:1:0) salad sandwich; sausage roll; beef curry; savoury rice; chicken stir fry; beef burger; chips; tomato and cheese pizza; mixed salad; garlic bread; etc.",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Savoury item 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Savoury item 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Savoury item 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Savoury item 4",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      6
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2026-cl-q1-a-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2026,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2026 CL Q1(a) — Sweet food items",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-service-station-food",
+    "questionText": "Name four different savoury food items and four different sweet food items sold at fast food counters in service stations.",
+    "stem": "Many service stations have fast food counters.",
+    "practiceFocus": "Sweet food items",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Service station",
+      "pages": [
+        4
+      ],
+      "regions": [
+        {
+          "p": 4,
+          "r": [
+            0.35779,
+            0.18066,
+            0.64201,
+            0.30217
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2026 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 4 different sweet food items @ 2 marks each (graded 2:1:0) bluberry muffin; chocolate chip cookie; danish pastry; butter/amond croissant, pain au chocolat; raspberry smoothie; etc.",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Sweet item 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Sweet item 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Sweet item 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Sweet item 4",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      6
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2026-cl-q1-b",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2026,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2026 CL Q1(b)",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-fast-food-outlets",
+    "questionText": "Explain why service stations are popular options for fast food.",
+    "stem": "Many service stations have fast food counters.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Service station",
+      "pages": [
+        4
+      ],
+      "regions": [
+        {
+          "p": 4,
+          "r": [
+            0.35779,
+            0.18066,
+            0.64201,
+            0.30217
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2026 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 4 reasons @ 3 marks each (graded 3:2:0) quick/easily to access from the motorway/ allows drivers to take a break from driving; grocery section for other purchases/can purchase petrol and fast food in the same venue; can be good value; hot & cold foods available/varied styles/cuisines of food available/choice of eat in or takeaway/those with different dietary needs can have choices; play areas available for those travelling/eating with children; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Reason 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Reason 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Reason 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Reason 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      6
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2026-cl-q1-c",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2026,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2026 CL Q1(c)",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-meal-deal-poster",
+    "questionText": "Fast food ‘Meal Deals’ are often available in service stations. Design a poster board advertising a fast food meal deal.",
+    "stem": "Many service stations have fast food counters.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Poster board",
+      "pages": [
+        5
+      ],
+      "regions": [
+        {
+          "p": 5,
+          "r": [
+            0.26725,
+            0.1069,
+            0.77924,
+            0.39754
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2026 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 10,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 4 pieces of information @ 1 mark (graded 1:0) Credit design @ 3 marks (graded 3:2:1:0) Credit advertising/ promotion @ 3 marks (graded 3:2:1:0)",
+        "marks": 10,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Piece of information 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Piece of information 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Piece of information 3",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Piece of information 4",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-5",
+            "verbatim": "Design",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "part-6",
+            "verbatim": "Advertising / promotion",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      6
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2026-cl-q1-d",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2026,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2026 CL Q1(d)",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-packaging",
+    "questionText": "Explain why paper / cardboard is commonly used as a packaging material for fast food and drinks.",
+    "stem": "Many service stations have fast food counters.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Fast food packaging",
+      "pages": [
+        5
+      ],
+      "regions": [
+        {
+          "p": 5,
+          "r": [
+            0.26238,
+            0.43567,
+            0.77404,
+            0.5687
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2026 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 4 reasons @ 3 marks each (graded 3:2:1:0) slows staling/ keeps food fresh; can accommodate see through section so food is visible; treated to hold liquids; comes in many forms/shapes, boxes/tubs/containers with lids etc; can be made from recyclable material; biodegradable; reusable; cheap for the food retailer; hygienic/protects food from customers/staff handling the food; lightweight; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Reason 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Reason 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Reason 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Reason 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      6
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2026-cl-q2-a",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2026,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2026 CL Q2(a)",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-foods-for-frying",
+    "questionText": "Name six different foods that can be fried.",
+    "stem": "Many different types of food can be fried.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Frying equipment",
+      "pages": [
+        6
+      ],
+      "regions": [
+        {
+          "p": 6,
+          "r": [
+            0.1668,
+            0.13137,
+            0.84291,
+            0.21451
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2026 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect names of 6 foods @ 2 marks each (graded 2:1:0) pork/turkey/vegetarian sausages; streaky bacon; black/ white pudding; eggs; whole chicken; chicken goujons/pieces; fish fingers; round steak; lamb chops; potato slices/cubes; chips; hash browns; tomato halves; pepper strips; sliced onions; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Food 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Food 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Food 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Food 4",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "part-5",
+            "verbatim": "Food 5",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "part-6",
+            "verbatim": "Food 6",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      7
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2026-cl-q2-b",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2026,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2026 CL Q2(b) — Stir frying",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-stir-frying",
+    "questionText": "Describe each of the following methods of frying.",
+    "stem": "Many different types of food can be fried.",
+    "practiceFocus": "Stir frying",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Stir frying: Expect 2 points @ 2 marks each (graded 2:1:0) cooking in hot oil; very small amount of oil used; food is cooked on the wok base and pushed up the sides; important that food is tossed/stirred frequently; etc.",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      7
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2026-cl-q2-b-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2026,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2026 CL Q2(b) — Shallow frying",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-shallow-frying",
+    "questionText": "Describe each of the following methods of frying.",
+    "stem": "Many different types of food can be fried.",
+    "practiceFocus": "Shallow frying",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Shallow frying: Expect 2 points @ 2 marks each (graded 2:1:0) cooking in hot oil; small amount of oil used; food is cooked through contact with the base of the hot pan; food is turned to cook the other side; etc.",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      7
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2026-cl-q2-c",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2026,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2026 CL Q2(c) — Coatings",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-frying-coatings",
+    "questionText": "Name two coatings used for fried foods.",
+    "stem": "Many different types of food can be fried.",
+    "practiceFocus": "Coatings",
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 2 coatings @ 3 marks each (graded 3:2:1:0) flour; batter; egg & breadcrumbs; egg & cornflakes; cornflakes/doritos/crisps pressed onto moist surface; etc.",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Coating 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Coating 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      7
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2026-cl-q2-c-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2026,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2026 CL Q2(c) — Reasons for coating",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-frying-coatings",
+    "questionText": "Explain why food is coated before frying.",
+    "stem": "Many different types of food can be fried.",
+    "practiceFocus": "Reasons for coating",
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 2 reasons @ 3 marks each (graded 3:2:0) adds flavour; adds texture; improves the appearance; protects the food; helps to keep the food together/intact; etc.",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Reason 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Reason 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      7
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2026-cl-q2-d",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2026,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2026 CL Q2(d)",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-frying-safety",
+    "questionText": "Describe three safety guidelines to follow when frying food.",
+    "stem": "Many different types of food can be fried.",
+    "kind": "question",
+    "totalMarks": 9,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 3 guidelines @ 3 marks each (graded 3:2:0) don’t leave frying pans unattended; avoid overheating oil; be careful of hot oil spattering; don’t overfill a frying pan with oil; keep frying pan handles turned inwards; remember that frying pan handle may be hot; do not use electrical fryer with wet hands; avoid trailing flexes; follow manufacturers’ instructions; be particularly careful when children are around; keep filters clean/ replaced as necessary; etc.",
+        "marks": 9,
+        "permittedMarks": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Guideline 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Guideline 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Guideline 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      7
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2026-cl-q2-e",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2026,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2026 CL Q2(e)",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-air-frying",
+    "questionText": "Outline the advantages of using an air fryer to cook food.",
+    "stem": "Many different types of food can be fried.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Air fryer",
+      "pages": [
+        7
+      ],
+      "regions": [
+        {
+          "p": 7,
+          "r": [
+            0.34284,
+            0.40277,
+            0.65696,
+            0.56858
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2026 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 9,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 3 advantages @ 3 marks each (graded 3:2:0) fast cooking times; healthier cooking option; excellent crispy/ tender, etc. results; timers make undercooking/overcooking less likely; little skill needed/easy to use; dual section –two types of food cooked simultaneously, energy efficient; etc.",
+        "marks": 9,
+        "permittedMarks": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Advantage 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Advantage 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Advantage 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      7
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2026-cl-q3-a",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2026,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2026 CL Q3(a) — Irish breakfast food items",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-irish-breakfast",
+    "questionText": "Name four different food items on an Irish breakfast menu and four different food items on a continental breakfast menu.",
+    "stem": "Hotels offer both Irish and continental breakfast options to guests.",
+    "practiceFocus": "Irish breakfast food items",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Irish breakfast",
+      "pages": [
+        8
+      ],
+      "regions": [
+        {
+          "p": 8,
+          "r": [
+            0.18813,
+            0.18054,
+            0.48696,
+            0.32438
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2026 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 4 different Irish breakfast food items @ 2 marks each (graded 2:1:0) pork sausage; back bacon; black/white pudding; poached/fried/scrambled egg; breakfast mushrooms; grilled/fried tomato halves; baked beans; hash browns; potato cubes; potato cakes; etc.",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Food item 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Food item 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Food item 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Food item 4",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      8
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2026-cl-q3-a-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2026,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2026 CL Q3(a) — Continental breakfast food items",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-continental-breakfast",
+    "questionText": "Name four different food items on an Irish breakfast menu and four different food items on a continental breakfast menu.",
+    "stem": "Hotels offer both Irish and continental breakfast options to guests.",
+    "practiceFocus": "Continental breakfast food items",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Continental breakfast",
+      "pages": [
+        8
+      ],
+      "regions": [
+        {
+          "p": 8,
+          "r": [
+            0.56239,
+            0.18078,
+            0.84341,
+            0.32402
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2026 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 4 different Continental breakfast food items @ 2 marks each (graded 2:1:0) butter/almond croissants; pain au chocolat; Danish pastries; types of breads/baguettes; pancakes; breakfast cereals; muesli; granola; selection of yoghurts; fruit compotes; prepared/sliced fruits; sliced sausage meats; sliced/wedges cheese; smoked fish/mackerel/salmon; hard boiled eggs; olives; roasted peppers; chutneys/relishes; etc.",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Food item 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Food item 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Food item 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Food item 4",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      8
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2026-cl-q3-b",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2026,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2026 CL Q3(b) — Methods",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-cooking-eggs",
+    "questionText": "Name three different methods of cooking eggs for breakfast.",
+    "stem": "Hotels offer both Irish and continental breakfast options to guests.",
+    "practiceFocus": "Methods",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Eggs at breakfast",
+      "pages": [
+        8
+      ],
+      "regions": [
+        {
+          "p": 8,
+          "r": [
+            0.72129,
+            0.56074,
+            0.90808,
+            0.66063
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2026 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 3 methods @ 2 marks each (graded 2:1:0) boiled; poached; scrambled; fried; baked; omelette; etc.",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Method 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Method 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Method 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      8
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2026-cl-q3-b-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2026,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2026 CL Q3(b) — Popularity",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-eggs-at-breakfast",
+    "questionText": "Explain why eggs are a popular choice on breakfast menus.",
+    "stem": "Hotels offer both Irish and continental breakfast options to guests.",
+    "practiceFocus": "Popularity",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Eggs at breakfast",
+      "pages": [
+        8
+      ],
+      "regions": [
+        {
+          "p": 8,
+          "r": [
+            0.72129,
+            0.56074,
+            0.90808,
+            0.66063
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2026 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 2 reasons @ 3 marks each (graded 3:2:0) high protein; cheap; versatile; fast to cook; liked by most people; nutritious; etc.",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Reason 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Reason 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      8
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2026-cl-q3-c",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2026,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2026 CL Q3(c) — Advantages for a hotel",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-breakfast-service",
+    "questionText": "Outline the advantages for a hotel and the advantages for a hotel guest of buffet style service for breakfast.",
+    "stem": "Hotels offer both Irish and continental breakfast options to guests.",
+    "practiceFocus": "Advantages for a hotel",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Breakfast buffet",
+      "pages": [
+        9
+      ],
+      "regions": [
+        {
+          "p": 9,
+          "r": [
+            0.31344,
+            0.10334,
+            0.73406,
+            0.22092
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2026 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 2 advantages for hotel @ 4 marks each (graded 4:2:0) meets customers’ expectations/ traditional/ popular/common; may mean less food waste; easy for an hotel to serve a large number of people; reduces labour costs for a hotel; needs fewer staff/ less need to employ/train/manage staff; etc.",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Advantage 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Advantage 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      8
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2026-cl-q3-c-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2026,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2026 CL Q3(c) — Advantages for a hotel guest",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-breakfast-service",
+    "questionText": "Outline the advantages for a hotel and the advantages for a hotel guest of buffet style service for breakfast.",
+    "stem": "Hotels offer both Irish and continental breakfast options to guests.",
+    "practiceFocus": "Advantages for a hotel guest",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Breakfast buffet",
+      "pages": [
+        9
+      ],
+      "regions": [
+        {
+          "p": 9,
+          "r": [
+            0.31344,
+            0.10334,
+            0.73406,
+            0.22092
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2026 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 2 advantages for hotel guest @ 4 marks each (graded 4:2:0) relaxed, informal style, no pressure to eat quickly; guests may perceive it as good value; can suit own dietary preferences as can chose own foods; caters for different dietary needs; guest can control portion size; offers a wide variety of food choices which is useful for families with children; etc.",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Advantage 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Advantage 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      8
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2026-cl-q3-d",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2026,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2026 CL Q3(d)",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-breakfast-fibre",
+    "questionText": "Describe two ways of increasing the fibre content of breakfast.",
+    "stem": "Hotels offer both Irish and continental breakfast options to guests.",
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 2 ways @ 3 marks each (graded 3:2:1:0) use wholegrain/brown bread instead of white bread; chose high fibre breakfast cereals; add fruit to porridge; add seed/nuts to yoghurt; add chia seeds to overnight oats; drink fruit/ vegetable smoothies instead of tea or coffee; include vegetables i.e. grilled tomatoes/ mushrooms; etc.",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Way 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Way 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      8
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2026-cl-q4-a",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2026,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2026 CL Q4(a)",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-restaurant-bookings",
+    "questionText": "List five pieces of information that restaurant staff will need to know when taking the dinner booking.",
+    "stem": "A group are going on a hill walk and will have their dinner in a local restaurant.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Hill walkers",
+      "pages": [
+        10
+      ],
+      "regions": [
+        {
+          "p": 10,
+          "r": [
+            0.25852,
+            0.1069,
+            0.73523,
+            0.24385
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2026 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 10,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 5 pieces of information @ 2 marks each (graded 2:1:0) time of dinner booking; date of dinner booking; number of people; contact name; contact phone number; contact email address; details of dietary restrictions, if any; details of special accommodations, if any; etc.",
+        "marks": 10,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Detail 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Detail 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Detail 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Detail 4",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "part-5",
+            "verbatim": "Detail 5",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      9
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2026-cl-q4-b",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2026,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2026 CL Q4(b)",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-table-d-hote",
+    "questionText": "Set out a three-course table d’hôte dinner menu for the group. Include the cost of the meal.",
+    "stem": "A group are going on a hill walk and will have their dinner in a local restaurant.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Dinner menu",
+      "pages": [
+        10
+      ],
+      "regions": [
+        {
+          "p": 10,
+          "r": [
+            0.14446,
+            0.4953,
+            0.90036,
+            0.88726
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2026 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 16,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "starter @ 2 marks (graded 2:1:0) dessert @ 2 marks (graded 2:1:0) main course @ 4 marks (graded 4:2:0) cost @ 4 marks (graded 4:2:0) balance @ 2 marks (graded 2:0) format @ 2 marks (graded 2:1:0)",
+        "marks": 16,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Starter",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Dessert",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Main course",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Cost",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-5",
+            "verbatim": "Balance",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-6",
+            "verbatim": "Format",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      9
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2026-cl-q4-c",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2026,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2026 CL Q4(c) — Tasks on the arrival of the group of diners",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-waiting-service",
+    "questionText": "Describe the tasks the waiting staff should carry out on the arrival of the group of diners, during the meal and at the end of the meal.",
+    "stem": "A group are going on a hill walk and will have their dinner in a local restaurant.",
+    "practiceFocus": "Tasks on the arrival of the group of diners",
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Tasks on arrival of the diners: Expect 3 duties @ 2 marks (each graded 2:1:0) welcome guests/guide to table /seat guests /take coats; present food/drinks menus; answer customers questions; take orders/write docket; check for guests with allergies; etc.",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Duty 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Duty 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Duty 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      9
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2026-cl-q4-c-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2026,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2026 CL Q4(c) — Tasks during the meal",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-waiting-service",
+    "questionText": "Describe the tasks the waiting staff should carry out on the arrival of the group of diners, during the meal and at the end of the meal.",
+    "stem": "A group are going on a hill walk and will have their dinner in a local restaurant.",
+    "practiceFocus": "Tasks during the meal",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Restaurant service",
+      "pages": [
+        11
+      ],
+      "regions": [
+        {
+          "p": 11,
+          "r": [
+            0.74128,
+            0.29456,
+            0.90926,
+            0.37676
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2026 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Tasks during the meal: Expect 3 duties @ 2 marks each (graded 2:1:0) serve food/drinks; remove dishes when guests are finished eating; check in regularly; bring additional items as necessary; keep dining area organised/ clean/tidy; etc.",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Duty 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Duty 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Duty 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      9
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2026-cl-q4-c-3",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2026,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2026 CL Q4(c) — Tasks at the end of the meal",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-waiting-service",
+    "questionText": "Describe the tasks the waiting staff should carry out on the arrival of the group of diners, during the meal and at the end of the meal.",
+    "stem": "A group are going on a hill walk and will have their dinner in a local restaurant.",
+    "practiceFocus": "Tasks at the end of the meal",
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Tasks at the end of the meal: Expect 3 duties @ 2 marks each (graded 2:1:0) remove last dishes from table; check if guests are satisfied with meal; collate/print off the bill; present bill; take payment; retrieve coats/show guests out; etc.",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Duty 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Duty 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Duty 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      9
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2026-cl-q4-d",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2026,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2026 CL Q4(d)",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-service-charge",
+    "questionText": "Explain the term ‘service charge’.",
+    "stem": "A group are going on a hill walk and will have their dinner in a local restaurant.",
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 2 points of explanation @ 3 marks each (graded 3:2:0) additional charge applied to food bill in restaurants/hotels; 10% added to the bill; sometimes applied only to large groups; can replace a traditional tip for the staff; etc.",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      9
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2026-cl-q5-a",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2026,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2026 CL Q5(a)",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-music-tourism",
+    "questionText": "Give reasons why Dublin is an attractive city for staging music events / concerts.",
+    "stem": "Large music events / concerts attract thousands of tourists to Dublin each year.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Music event",
+      "pages": [
+        12
+      ],
+      "regions": [
+        {
+          "p": 12,
+          "r": [
+            0.39844,
+            0.17353,
+            0.68484,
+            0.28589
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2026 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 4 reasons @ 3 marks each (graded 3:2:0) international airport; variety of accommodation at different price points; variety of public transport options; other tourist attractions and activities in the area; variety of food and eating out options; pub culture; many suitable indoor and outdoor venues available; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Reason 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Reason 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Reason 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Reason 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      10
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2026-cl-q5-b",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2026,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2026 CL Q5(b)",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-events-publicity",
+    "questionText": "Design a poster to advertise a music event in your local area.",
+    "stem": "Large music events / concerts attract thousands of tourists to Dublin each year.",
+    "kind": "question",
+    "totalMarks": 10,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 4 pieces of information @1 mark each (graded 1:0) Credit design @ 3 marks (graded 3:2:1:0) Credit advertising/promotion @ 3 marks each (graded 3:2:1:0)",
+        "marks": 10,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Piece of information 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Piece of information 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Piece of information 3",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Piece of information 4",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-5",
+            "verbatim": "Design",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "part-6",
+            "verbatim": "Advertising / promotion",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ]
+          }
+        ],
+        "contextNote": "The paper asks for a poster. The scheme specifies “for use on social media” and awards marks for information, design and advertising or promotion."
+      }
+    ],
+    "schemePages": [
+      10
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2026-cl-q5-c",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2026,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2026 CL Q5(c)",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-event-services",
+    "questionText": "Describe four services that should be provided for concert goers to ensure a music event is enjoyable and successful.",
+    "stem": "Large music events / concerts attract thousands of tourists to Dublin each year.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Concert venue",
+      "pages": [
+        13
+      ],
+      "regions": [
+        {
+          "p": 13,
+          "r": [
+            0.36921,
+            0.36975,
+            0.67745,
+            0.48378
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2026 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 4 descriptions of services @ 3 marks each (graded 3:2:0) food outlets/restaurants/cafes/food trucks, etc; water fountains; merchandise shops; ATM machine; public transport/taxi/ bus; sufficient parking; designated park & ride facilities; disability access and facilities (toilets, lifts etc); first aid personnel/stations; security, cameras/personnel, etc.; lockers/cloakroom for storage of personal items; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Service 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Service 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Service 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Service 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      10
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2026-cl-q5-d",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2026,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2026 CL Q5(d)",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-impacts-of-tourism",
+    "questionText": "Outline the negative impacts of large music events / concerts on the local community and on the environment.",
+    "stem": "Large music events / concerts attract thousands of tourists to Dublin each year.",
+    "kind": "question",
+    "totalMarks": 16,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 4 negative impacts @ 4 marks each (graded 4:2:0) local residents and their visitors can have issues finding parking near their homes; safety concerns; anti-social behaviour; creates noise for local residents; causes traffic congestion; concert goers leave litter; may damage/vandalise the area; etc.",
+        "marks": 16,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12,
+          14,
+          16
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Impact 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Impact 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Impact 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Impact 4",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      10
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2026-cl-q6-a",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2026,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2026 CL Q6(a)",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-visitor-attractions",
+    "questionText": "Discuss reasons why Dublin Zoo is a popular tourist attraction.",
+    "stem": "Dublin Zoo is one of the most visited tourist attractions in Ireland.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Dublin Zoo",
+      "pages": [
+        14
+      ],
+      "regions": [
+        {
+          "p": 14,
+          "r": [
+            0.24676,
+            0.1069,
+            0.75304,
+            0.20905
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2026 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 4 reasons @ 3 marks (graded 3:2:0) easy to access by car & public transport; rare species of animals; animals well cared for; suitable for all family members and children of all ages; possible to interact with animals; easy & enjoyable walking routes/ trails; keeper talks; variety of restaurants/cafes on site; behind the scene tours; disability access; safe environment; souvenir shop available; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Reason 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Reason 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Reason 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Reason 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      11
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2026-cl-q6-b",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2026,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2026 CL Q6(b) — Symbol 1",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-visitor-symbols",
+    "questionText": "Explain what each of the following symbols mean.",
+    "stem": "Dublin Zoo is one of the most visited tourist attractions in Ireland.",
+    "practiceFocus": "Symbol 1",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Symbol 1",
+      "pages": [
+        14
+      ],
+      "regions": [
+        {
+          "p": 14,
+          "r": [
+            0.15084,
+            0.64923,
+            0.22425,
+            0.6946
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2026 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "picnic area",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          2,
+          3
+        ],
+        "contextNote": "Expect 4 explanations @ 3 marks each (graded 3:2:0)"
+      }
+    ],
+    "schemePages": [
+      11
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2026-cl-q6-b-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2026,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2026 CL Q6(b) — Symbol 2",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-visitor-symbols",
+    "questionText": "Explain what each of the following symbols mean.",
+    "stem": "Dublin Zoo is one of the most visited tourist attractions in Ireland.",
+    "practiceFocus": "Symbol 2",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Symbol 2",
+      "pages": [
+        14
+      ],
+      "regions": [
+        {
+          "p": 14,
+          "r": [
+            0.15084,
+            0.70114,
+            0.22425,
+            0.74556
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2026 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "restaurant",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          2,
+          3
+        ],
+        "contextNote": "Expect 4 explanations @ 3 marks each (graded 3:2:0)"
+      }
+    ],
+    "schemePages": [
+      11
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2026-cl-q6-b-3",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2026,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2026 CL Q6(b) — Symbol 3",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-visitor-symbols",
+    "questionText": "Explain what each of the following symbols mean.",
+    "stem": "Dublin Zoo is one of the most visited tourist attractions in Ireland.",
+    "practiceFocus": "Symbol 3",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Symbol 3",
+      "pages": [
+        14
+      ],
+      "regions": [
+        {
+          "p": 14,
+          "r": [
+            0.14614,
+            0.75007,
+            0.22643,
+            0.79687
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2026 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "do not feed the animals",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          2,
+          3
+        ],
+        "contextNote": "Expect 4 explanations @ 3 marks each (graded 3:2:0)"
+      }
+    ],
+    "schemePages": [
+      11
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2026-cl-q6-b-4",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2026,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2026 CL Q6(b) — Symbol 4",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-visitor-symbols",
+    "questionText": "Explain what each of the following symbols mean.",
+    "stem": "Dublin Zoo is one of the most visited tourist attractions in Ireland.",
+    "practiceFocus": "Symbol 4",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Symbol 4",
+      "pages": [
+        14
+      ],
+      "regions": [
+        {
+          "p": 14,
+          "r": [
+            0.14614,
+            0.8021,
+            0.22828,
+            0.8483
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2026 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "disability parking.",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          2,
+          3
+        ],
+        "contextNote": "Expect 4 explanations @ 3 marks each (graded 3:2:0)"
+      }
+    ],
+    "schemePages": [
+      11
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2026-cl-q6-c",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2026,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2026 CL Q6(c) — Online ticket price for a family with 2 children",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-zoo-tickets",
+    "questionText": "Using the information above, complete the following.",
+    "stem": "Below are the ticket prices for entry into Dublin Zoo.",
+    "practiceFocus": "Online ticket price for a family with 2 children",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Dublin Zoo ticket prices",
+      "pages": [
+        15
+      ],
+      "regions": [
+        {
+          "p": 15,
+          "r": [
+            0.19821,
+            0.08671,
+            0.80461,
+            0.28387
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2026 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Online ticket price for a family with 2 children: @ 2 marks (graded 2:0) €68.00",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      11
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2026-cl-q6-c-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2026,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2026 CL Q6(c) — Online ticket price for a student",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-zoo-tickets",
+    "questionText": "Using the information above, complete the following.",
+    "stem": "Below are the ticket prices for entry into Dublin Zoo.",
+    "practiceFocus": "Online ticket price for a student",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Dublin Zoo ticket prices",
+      "pages": [
+        15
+      ],
+      "regions": [
+        {
+          "p": 15,
+          "r": [
+            0.19821,
+            0.08671,
+            0.80461,
+            0.28387
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2026 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Online ticket price for a student: @ 2 marks (graded 2:0) €18.50",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      11
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2026-cl-q6-c-3",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2026,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2026 CL Q6(c) — Valid ID",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-visitor-terms",
+    "questionText": "Explain the following terms.",
+    "stem": "Below are the ticket prices for entry into Dublin Zoo.",
+    "practiceFocus": "Valid ID",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Dublin Zoo ticket prices",
+      "pages": [
+        15
+      ],
+      "regions": [
+        {
+          "p": 15,
+          "r": [
+            0.19821,
+            0.08671,
+            0.80461,
+            0.28387
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2026 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect explanation @ 3 marks (graded 3:2:0) Valid ID: in date proof of identification with name and photograph; signature; e.g. student card; passport; etc.",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          2,
+          3
+        ]
+      }
+    ],
+    "schemePages": [
+      11
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2026-cl-q6-c-4",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2026,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2026 CL Q6(c) — Senior citizen",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-visitor-terms",
+    "questionText": "Explain the following terms.",
+    "stem": "Below are the ticket prices for entry into Dublin Zoo.",
+    "practiceFocus": "Senior citizen",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Dublin Zoo ticket prices",
+      "pages": [
+        15
+      ],
+      "regions": [
+        {
+          "p": 15,
+          "r": [
+            0.19821,
+            0.08671,
+            0.80461,
+            0.28387
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2026 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect explanation @ 3 marks (graded 3:2:0) Senior citizen: a person over 65, with proof of age; a person who has reached retirement age; e.gs. of proof of age e.g. passport; travel pass; social services card; driver’s licence; etc.",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          2,
+          3
+        ]
+      }
+    ],
+    "schemePages": [
+      11
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2026-cl-q6-c-5",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2026,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2026 CL Q6(c) — Annual family pass",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-visitor-terms",
+    "questionText": "Explain the following terms.",
+    "stem": "Below are the ticket prices for entry into Dublin Zoo.",
+    "practiceFocus": "Annual family pass",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Dublin Zoo ticket prices",
+      "pages": [
+        15
+      ],
+      "regions": [
+        {
+          "p": 15,
+          "r": [
+            0.19821,
+            0.08671,
+            0.80461,
+            0.28387
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2026 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect explanation @ 4 marks (graded 4:2:0) Annual family pass: a ticket that allows entry to the zoo for a family for a year.",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          2,
+          4
+        ]
+      }
+    ],
+    "schemePages": [
+      11
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2026-cl-q6-d",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2026,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2026 CL Q6(d)",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-tourism-jobs",
+    "questionText": "Describe four job opportunities available at Dublin Zoo.",
+    "stem": "Dublin Zoo is one of the most visited tourist attractions in Ireland.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 4 descriptions @ 3 marks (graded 3:2:1:0) ticket office staff; animal keeper; car park attendant; animal vet; restaurant chef; gift shop assistant; café waiting staff; tour guide; office administrator; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Job 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Job 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Job 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Job 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      11
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2026-cl-q7-a",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2026,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2026 CL Q7(a)",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-coronary-heart-disease",
+    "questionText": "Explain why people are at risk of developing coronary heart disease.",
+    "stem": "The Irish Heart Foundation supports people who have been affected by coronary heart disease.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Irish Heart Foundation",
+      "pages": [
+        16
+      ],
+      "regions": [
+        {
+          "p": 16,
+          "r": [
+            0.39071,
+            0.18422,
+            0.60824,
+            0.24563
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2026 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 2 explanation points @ 3 marks each (graded 3:2:0) high fat and high saturated fat diets; high sugar diets; low intake of unsaturated fats; family history, disposition, low intake of fibre; high stress levels; CHD is linked to smoking; sedentary lifestyle; alcohol intake increases the risk; etc.",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      12
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2026-cl-q7-b",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2026,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2026 CL Q7(b)",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-coronary-heart-disease",
+    "questionText": "Describe four guidelines that should be followed to reduce the risk of coronary heart disease.",
+    "stem": "The Irish Heart Foundation supports people who have been affected by coronary heart disease.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 4 guidelines @ 3 marks each (graded 3:2:0) focus on healthy diet; reduce saturated fat in the diet; increase unsaturated fat intake; increase fibre intake; eat more fruit and vegetables; watch portion size; avoid sugary foods; avoid smoking; avoid alcohol; reduce stress; increase exercise; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Guideline 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Guideline 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Guideline 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Guideline 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      12
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2026-cl-q7-c",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2026,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2026 CL Q7(c) — Lunch menu",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-heart-healthy-menus",
+    "questionText": "Plan a two-course lunch menu and a two-course dinner menu for a person at risk of coronary heart disease.",
+    "stem": "The Irish Heart Foundation supports people who have been affected by coronary heart disease.",
+    "practiceFocus": "Lunch menu",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Lunch menu: expect 2 courses starter/dessert @ 2 marks (graded 2:1:0) main course @ 4 marks (graded 4:2:0) balance @ 2 marks (graded 2:0) menu related to diet @ 4 marks (graded 4:2:0)",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Starter / dessert",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Main course",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Balance",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Suitability",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      12
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2026-cl-q7-c-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2026,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2026 CL Q7(c) — Dinner menu",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-heart-healthy-menus",
+    "questionText": "Plan a two-course lunch menu and a two-course dinner menu for a person at risk of coronary heart disease.",
+    "stem": "The Irish Heart Foundation supports people who have been affected by coronary heart disease.",
+    "practiceFocus": "Dinner menu",
+    "kind": "question",
+    "totalMarks": 14,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Dinner menu: expect 2 courses starter/dessert @ 2 marks (graded 2:1:0) main course @ 4 marks (graded 4:2:0) balance @ 2 marks (graded 2:0) menu related to diet @ 4 marks (graded 4:2:0) format @2 marks (graded 2:1:0)",
+        "marks": 14,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Starter / dessert",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Main course",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Balance",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Suitability",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-5",
+            "verbatim": "Format",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      12
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2026-cl-q7-d",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2026,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2026 CL Q7(d)",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-nutritive-value",
+    "questionText": "Evaluate the nutritive value of the dinner menu you have planned.",
+    "stem": "Plan a two-course lunch menu and a two-course dinner menu for a person at risk of coronary heart disease.",
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 2 evaluative points @ 3 marks each (graded 3:2:0)",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      12
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2026-cl-q8-a",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2026,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2026 CL Q8(a)",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-event-invitations",
+    "questionText": "Design the invitation card that you would use for the event.",
+    "stem": "Your class are hosting an Asian themed lunch for guests to your school.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Asian themed lunch",
+      "pages": [
+        18
+      ],
+      "regions": [
+        {
+          "p": 18,
+          "r": [
+            0.18309,
+            0.10334,
+            0.8382,
+            0.22686
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2026 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 10,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 7 pieces of information @ 1 mark each (graded 1:0) statement of invite; name of invitee; details/name of event; date of event; event start time; venue/location; RSVP; contact details; etc. Credit design @ 3 marks (graded 3:2:1:0)",
+        "marks": 10,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Detail 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Detail 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Detail 3",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Detail 4",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-5",
+            "verbatim": "Detail 5",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-6",
+            "verbatim": "Detail 6",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-7",
+            "verbatim": "Detail 7",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-8",
+            "verbatim": "Design",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      13
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2026-cl-q8-b",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2026,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2026 CL Q8(b) — Flavouring ingredients",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-asian-flavourings",
+    "questionText": "Name three flavouring ingredients and three methods of cooking commonly used in Asian cuisine.",
+    "stem": "Your class are hosting an Asian themed lunch for guests to your school.",
+    "practiceFocus": "Flavouring ingredients",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Table setting",
+      "pages": [
+        18
+      ],
+      "regions": [
+        {
+          "p": 18,
+          "r": [
+            0.63126,
+            0.62037,
+            0.90808,
+            0.74389
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2026 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect names of 3 appropriate flavouring ingredients @ 2 marks each (graded 2:1:0) garlic; ginger; soy sauce; chilli; oyster sauce; five spice; Szechuan pepper; star anise; fish sauce; galangal; turmeric; lemongrass; etc.",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Ingredient 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Ingredient 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Ingredient 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      13
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2026-cl-q8-b-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2026,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2026 CL Q8(b) — Methods of cooking",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-asian-cooking",
+    "questionText": "Name three flavouring ingredients and three methods of cooking commonly used in Asian cuisine.",
+    "stem": "Your class are hosting an Asian themed lunch for guests to your school.",
+    "practiceFocus": "Methods of cooking",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Cooking equipment",
+      "pages": [
+        18
+      ],
+      "regions": [
+        {
+          "p": 18,
+          "r": [
+            0.63932,
+            0.76088,
+            0.90741,
+            0.88168
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2026 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect names of 3 appropriate methods of cooking @ 2 marks each (graded 2:1:0) stir-frying; steaming; boiling; stewing; baking; grilling; roasting; deep-frying; etc.",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Method 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Method 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Method 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      13
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2026-cl-q8-c",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2026,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2026 CL Q8(c)",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-asian-menu",
+    "questionText": "Plan a two-course Asian themed lunch menu for the event.",
+    "stem": "Your class are hosting an Asian themed lunch for guests to your school.",
+    "kind": "question",
+    "totalMarks": 16,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "starter/dessert @ 2 marks (graded 2:1:0) main course @ 4 marks (graded 4:2:0) balance @ 2 marks (graded 2:0) format @ 2 marks (graded 2:1:0) menu related to theme @ 6 marks (graded 6:4:2:0)",
+        "marks": 16,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Starter / dessert",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Main course",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Balance",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Format",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "part-5",
+            "verbatim": "Theme",
+            "marks": 6,
+            "permittedMarks": [
+              0,
+              2,
+              4,
+              6
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      13
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2026-cl-q8-d",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2026,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2026 CL Q8(d)",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-venue-decoration",
+    "questionText": "Give details of how you would decorate the venue to emphasise the Asian theme.",
+    "stem": "Your class are hosting an Asian themed lunch for guests to your school.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 4 points @ 3 marks (graded 3:2:1:0) flags; table delph- ceramic/ramen /rice bowls, sushi plates; table cutlery, chopsticks, etc; displays of woks, bamboo steamers; displays of Asian cookery books; posters/banners; table mats/table cloths/runners/napkins/serviettes; lights/light fittings/lanterns/candles; streamers/balloons; teapots; etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Point 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Point 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      13
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  }
+]
