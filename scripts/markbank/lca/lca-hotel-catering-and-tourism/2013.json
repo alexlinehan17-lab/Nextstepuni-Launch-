@@ -1,0 +1,126 @@
+{
+  "year": 2013,
+  "fileid": "LB833CLP000EV.pdf",
+  "paperSha256": "887ebb87915ca3434f1763254cd14677a6bd0324fa93f40487d14de33b1e6998",
+  "schemeSha256": "90e305e3450009688811bac8411c7fbae89742ef3caa9943a648ab7fc4122c8e",
+  "directionsPage": 1,
+  "attempt": "Answer four questions, one from each of the four sections. Each question carries 50 marks. The paper carries 200 marks.",
+  "choiceReview": {
+    "1d": "Explain all three terms. Each has a separate four-mark allowance.",
+    "3a": "Choose describes the guests’ decision. Use the details of Oak Lodge in giving reasons.",
+    "3b": "Explain both terms from the guest house website.",
+    "4b": "Include each heading of the canteen profile. Keep the final heading from the next scheme page.",
+    "6a": "All the details, both terms and two stop-off points with reasons are required. The same advert supports every response.",
+    "6c": "Other excludes the method already described. Name two additional ways to advertise."
+  },
+  "pagesByQuestion": [
+    [
+      2,
+      2,
+      2,
+      3,
+      3
+    ],
+    [
+      4,
+      4,
+      5,
+      5,
+      5
+    ],
+    [
+      6,
+      7,
+      7,
+      7
+    ],
+    [
+      8,
+      8,
+      9,
+      9
+    ],
+    [
+      10,
+      10,
+      11,
+      11
+    ],
+    [
+      12,
+      13,
+      13,
+      13,
+      13
+    ],
+    [
+      14,
+      14,
+      15,
+      15,
+      15
+    ],
+    [
+      16,
+      16,
+      17,
+      17,
+      17
+    ]
+  ],
+  "marksByQuestion": [
+    [
+      4,
+      6,
+      16,
+      12,
+      12
+    ],
+    [
+      12,
+      12,
+      8,
+      12,
+      6
+    ],
+    [
+      18,
+      6,
+      12,
+      14
+    ],
+    [
+      9,
+      20,
+      12,
+      9
+    ],
+    [
+      8,
+      15,
+      15,
+      12
+    ],
+    [
+      16,
+      6,
+      4,
+      16,
+      8
+    ],
+    [
+      12,
+      12,
+      16,
+      6,
+      4
+    ],
+    [
+      16,
+      12,
+      9,
+      4,
+      9
+    ]
+  ]
+}
