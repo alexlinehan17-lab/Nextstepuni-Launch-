@@ -917,6 +917,21 @@
     },
     "refsHash": "cec3a12f52e86d57"
   },
+  "lca-social-education": {
+    "cards": 255,
+    "contentHash": "2600fde00f84b25a",
+    "coveragePct": 100.0,
+    "covered": 255,
+    "excluded": 0,
+    "leaves": 255,
+    "open": 0,
+    "orphans": 0,
+    "papers": {
+      "count": 4,
+      "hash": "352247ca50c841e6"
+    },
+    "refsHash": "7bfdeddc6393ca70"
+  },
   "lcvp": {
     "cards": 905,
     "contentHash": "a24ce1d268f6c0ab",
