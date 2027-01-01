@@ -888,19 +888,19 @@
     "refsHash": "c9acc1c97a2d715b"
   },
   "lca-hotel-catering-and-tourism": {
-    "cards": 241,
-    "contentHash": "8ac0b356d7a38b44",
+    "cards": 474,
+    "contentHash": "35b5e09771bd84b9",
     "coveragePct": 100.0,
-    "covered": 140,
+    "covered": 284,
     "excluded": 0,
-    "leaves": 140,
+    "leaves": 284,
     "open": 0,
     "orphans": 0,
     "papers": {
-      "count": 4,
-      "hash": "f2d8e7a03f0e3cfa"
+      "count": 8,
+      "hash": "7d56ddc3bf7b3482"
     },
-    "refsHash": "f86bedf599c316cc"
+    "refsHash": "b57c52768f6cdb3c"
   },
   "lca-office-admin-and-customer": {
     "cards": 1191,
