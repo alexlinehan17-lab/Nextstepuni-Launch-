@@ -1,0 +1,125 @@
+{
+  "year": 2011,
+  "fileid": "LB833CLP000EV.pdf",
+  "paperSha256": "f0aebe284f40209375b218553913daaf36df30e529c4160860d0b46cd2d27651",
+  "schemeSha256": "a847a04db004cb6e81e6c805201c776b0d09321c1b7cf31002e1d8a501eab59b",
+  "directionsPage": 1,
+  "attempt": "Answer four questions, one from each of the four sections. Each question carries 50 marks. The paper carries 200 marks.",
+  "choiceReview": {
+    "2d": "Give instructions for both microwave tasks. Each task carries separate marks.",
+    "3a": "Other excludes guests already named. Add three more guests.",
+    "3e": "Other calls for three additional ways to improve the occasion.",
+    "4b": "The recipe supplies the quantities and ingredients for every response. Cover both diets in the modification table.",
+    "4c": "Explain all three terms used in preparing soup.",
+    "5a": "Cover all six rows. A national park or reserve counts as one category, as does a museum or gallery.",
+    "5b": "Select two attractions. Write a promotional paragraph for each selection.",
+    "6a": "Explain each of the four items from the holiday advertisement.",
+    "6b": "Select describes the family’s decision. Explain why the offer suits them.",
+    "8a": "Beef and lamb are alternatives for the dish in each country. The dish and its accompaniment each have marks.",
+    "8c": "Give a different use for each of the eight named ingredients."
+  },
+  "pagesByQuestion": [
+    [
+      2,
+      2,
+      2,
+      3,
+      3
+    ],
+    [
+      4,
+      4,
+      4,
+      5
+    ],
+    [
+      6,
+      6,
+      6,
+      7,
+      7
+    ],
+    [
+      8,
+      8,
+      9,
+      9
+    ],
+    [
+      10,
+      10,
+      11,
+      11
+    ],
+    [
+      12,
+      12,
+      13,
+      13
+    ],
+    [
+      14,
+      14,
+      15,
+      15
+    ],
+    [
+      16,
+      16,
+      17,
+      17
+    ]
+  ],
+  "marksByQuestion": [
+    [
+      8,
+      12,
+      14,
+      12,
+      4
+    ],
+    [
+      8,
+      12,
+      6,
+      24
+    ],
+    [
+      3,
+      6,
+      18,
+      14,
+      9
+    ],
+    [
+      6,
+      15,
+      15,
+      14
+    ],
+    [
+      12,
+      14,
+      12,
+      12
+    ],
+    [
+      12,
+      21,
+      6,
+      11
+    ],
+    [
+      12,
+      15,
+      14,
+      9
+    ],
+    [
+      20,
+      8,
+      16,
+      6
+    ]
+  ]
+}

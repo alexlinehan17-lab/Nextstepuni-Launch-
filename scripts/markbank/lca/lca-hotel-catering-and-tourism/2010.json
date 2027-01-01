@@ -1,0 +1,124 @@
+{
+  "year": 2010,
+  "fileid": "LB833CLP000EV.pdf",
+  "paperSha256": "e6fd1f7e07ddd97cad3ac0086efa1bd4ed86190e8660b208d303ca045afa88dc",
+  "schemeSha256": "b7e212a81100395ab70b1e64f0dd29cb672e7fddacf2229981d595d44dcdfc1c",
+  "directionsPage": 1,
+  "attempt": "Answer four questions, one from each of the four sections. Each question carries 50 marks. The paper carries 200 marks.",
+  "choiceReview": {
+    "1b": "Choose describes the decision to eat out. Give four reasons.",
+    "1c": "Describe both kinds of service. Each carries four marks.",
+    "2b": "Choose three salads from the list in part (a). Give two key ingredients for each salad.",
+    "6b": "Select one job from part (a) and identify five duties for that job.",
+    "7c": "List three starters and three main courses. On the next page select one of the main courses. Give its country of origin and an accompaniment.",
+    "8b": "Explain both diets. Each carries five marks."
+  },
+  "pagesByQuestion": [
+    [
+      2,
+      2,
+      3,
+      3
+    ],
+    [
+      4,
+      4,
+      4,
+      5,
+      5
+    ],
+    [
+      6,
+      6,
+      7,
+      7
+    ],
+    [
+      8,
+      8,
+      8,
+      9,
+      9
+    ],
+    [
+      10,
+      10,
+      11,
+      11,
+      11
+    ],
+    [
+      12,
+      12,
+      12,
+      13,
+      13
+    ],
+    [
+      14,
+      14,
+      14,
+      15
+    ],
+    [
+      16,
+      16,
+      17,
+      17
+    ]
+  ],
+  "marksByQuestion": [
+    [
+      16,
+      8,
+      8,
+      18
+    ],
+    [
+      12,
+      12,
+      4,
+      6,
+      16
+    ],
+    [
+      6,
+      12,
+      20,
+      12
+    ],
+    [
+      5,
+      12,
+      12,
+      12,
+      9
+    ],
+    [
+      8,
+      8,
+      14,
+      16,
+      4
+    ],
+    [
+      6,
+      10,
+      12,
+      16,
+      6
+    ],
+    [
+      10,
+      12,
+      16,
+      12
+    ],
+    [
+      15,
+      10,
+      16,
+      9
+    ]
+  ]
+}
