@@ -1,0 +1,120 @@
+{
+  "year": 2025,
+  "fileid": "LB833CLP000EV.pdf",
+  "paperSha256": "6cee57bd1c106c7bbfb7546088ef314555e4c5795a65b52fe49c8664dc620822",
+  "schemeSha256": "ca688ed759890cb3b9ca2655e5338798e74450e0db5392920e0ff11c39cdfdfc",
+  "directionsPage": 1,
+  "attempt": "Answer four questions, one from each of the four sections. Each question carries 50 marks. The paper carries 200 marks.",
+  "choiceReview": {
+    "5a": "Choose one departure time from the timetable and justify that selection.",
+    "5d": "Explain all four service symbols.",
+    "6b": "Identify both tourist symbols.",
+    "8b": "Choose one staple food. Address storage, cooking and serving for the same food."
+  },
+  "pagesByQuestion": [
+    [
+      2,
+      3,
+      3,
+      3
+    ],
+    [
+      4,
+      4,
+      4,
+      5
+    ],
+    [
+      6,
+      6,
+      7,
+      7
+    ],
+    [
+      8,
+      8,
+      9,
+      9,
+      9
+    ],
+    [
+      10,
+      11,
+      11,
+      11,
+      11
+    ],
+    [
+      12,
+      12,
+      12,
+      13,
+      13
+    ],
+    [
+      14,
+      14,
+      15,
+      15
+    ],
+    [
+      16,
+      16,
+      17,
+      17
+    ]
+  ],
+  "marksByQuestion": [
+    [
+      16,
+      18,
+      10,
+      6
+    ],
+    [
+      12,
+      6,
+      16,
+      16
+    ],
+    [
+      16,
+      10,
+      12,
+      12
+    ],
+    [
+      12,
+      8,
+      12,
+      6,
+      12
+    ],
+    [
+      10,
+      8,
+      8,
+      12,
+      12
+    ],
+    [
+      12,
+      6,
+      8,
+      12,
+      12
+    ],
+    [
+      6,
+      12,
+      26,
+      6
+    ],
+    [
+      8,
+      18,
+      8,
+      16
+    ]
+  ]
+}
