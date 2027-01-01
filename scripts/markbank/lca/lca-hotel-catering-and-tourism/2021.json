@@ -1,0 +1,125 @@
+{
+  "year": 2021,
+  "fileid": "LB833CLP000EV.pdf",
+  "paperSha256": "eaa5fff39a620f94bec1492a6cee0c0f8d7eca6b36fabc89b6ca0e6d43970ecb",
+  "schemeSha256": "af35d37dbcba73c34e1403223cd6079e21ba0d62ed79fbc840629b24bfa9159e",
+  "directionsPage": 1,
+  "attempt": "Answer four questions, one from each of the four sections. Each question carries 50 marks. The paper carries 200 marks.",
+  "choiceReview": {
+    "1b": "All three burgers require a sauce, a topping and a price.",
+    "2c": "All three terms require an explanation, including those on the next page.",
+    "5a": "Give reasons for the texts, then name two additional promotional methods.",
+    "5d": "Explain each of the three offer terms.",
+    "6b": "Other excludes the reception job. Four more careers."
+  },
+  "pagesByQuestion": [
+    [
+      2,
+      3,
+      3,
+      3
+    ],
+    [
+      4,
+      4,
+      4,
+      5,
+      5
+    ],
+    [
+      6,
+      6,
+      6,
+      7,
+      7
+    ],
+    [
+      8,
+      8,
+      8,
+      9,
+      9
+    ],
+    [
+      10,
+      10,
+      11,
+      11,
+      11
+    ],
+    [
+      12,
+      12,
+      12,
+      13,
+      13
+    ],
+    [
+      14,
+      14,
+      15,
+      15
+    ],
+    [
+      16,
+      16,
+      17,
+      17
+    ]
+  ],
+  "marksByQuestion": [
+    [
+      12,
+      18,
+      12,
+      8
+    ],
+    [
+      10,
+      10,
+      12,
+      9,
+      9
+    ],
+    [
+      4,
+      16,
+      6,
+      18,
+      6
+    ],
+    [
+      10,
+      6,
+      8,
+      18,
+      8
+    ],
+    [
+      12,
+      12,
+      10,
+      12,
+      4
+    ],
+    [
+      12,
+      8,
+      14,
+      10,
+      6
+    ],
+    [
+      6,
+      12,
+      26,
+      6
+    ],
+    [
+      20,
+      12,
+      6,
+      12
+    ]
+  ]
+}

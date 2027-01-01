@@ -5907,4 +5907,6340 @@ export const CARDS: SecCard[] = [
     { id: "answer", kind: "criterion", verbatim: "Serving serve hot food hot, be careful to keep the temperature of hot meat dishes above the danger zone, use clean utensils/ serving dishes, food handlers follow personal hygiene; etc", marks: 3, contextNote: "5 @ 3 marks each (graded 3:2:0)", permittedMarks: [0,2,3] },
     ],
   } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2022 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2022-cl-q1-a", topicId: "lca-hotel-catering-and-tourism-0-0", conceptId: "lca-hotel-catering-and-tourism-coffee-types",
+    section: "Q1", questionRef: "2022 CL Q1(a) — Americano · Description",
+    stem: "Coffee shops and mobile coffee vans offer customers a range of types of coffee.",
+    questionText: "Describe each of the following types of coffee and give an approximate cost for each coffee.",
+    practiceFocus: "Americano · Description",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect four full descriptions 4 @ 4 marks each (graded 4:2:0)", marks: 4, contextNote: "One of four descriptions. The scheme gives the scale but leaves this cell blank.", permittedMarks: [0,2,4] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Coffee shop and mobile coffee van",
+          "pages": [
+                2
+          ],
+          "regions": [
+                {
+                      "p": 2,
+                      "r": [
+                            0.11122,
+                            0.18634,
+                            0.88438,
+                            0.34323
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2022 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2022-cl-q1-a-2", topicId: "lca-hotel-catering-and-tourism-0-0", conceptId: "lca-hotel-catering-and-tourism-coffee-types",
+    section: "Q1", questionRef: "2022 CL Q1(a) — Cappuccino · Description",
+    stem: "Coffee shops and mobile coffee vans offer customers a range of types of coffee.",
+    questionText: "Describe each of the following types of coffee and give an approximate cost for each coffee.",
+    practiceFocus: "Cappuccino · Description",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect four full descriptions 4 @ 4 marks each (graded 4:2:0)", marks: 4, contextNote: "One of four descriptions. The scheme gives the scale but leaves this cell blank.", permittedMarks: [0,2,4] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Coffee shop and mobile coffee van",
+          "pages": [
+                2
+          ],
+          "regions": [
+                {
+                      "p": 2,
+                      "r": [
+                            0.11122,
+                            0.18634,
+                            0.88438,
+                            0.34323
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2022 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2022-cl-q1-a-3", topicId: "lca-hotel-catering-and-tourism-0-0", conceptId: "lca-hotel-catering-and-tourism-coffee-types",
+    section: "Q1", questionRef: "2022 CL Q1(a) — Espresso · Description",
+    stem: "Coffee shops and mobile coffee vans offer customers a range of types of coffee.",
+    questionText: "Describe each of the following types of coffee and give an approximate cost for each coffee.",
+    practiceFocus: "Espresso · Description",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect four full descriptions 4 @ 4 marks each (graded 4:2:0)", marks: 4, contextNote: "One of four descriptions. The scheme gives the scale but leaves this cell blank.", permittedMarks: [0,2,4] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Coffee shop and mobile coffee van",
+          "pages": [
+                2
+          ],
+          "regions": [
+                {
+                      "p": 2,
+                      "r": [
+                            0.11122,
+                            0.18634,
+                            0.88438,
+                            0.34323
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2022 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2022-cl-q1-a-4", topicId: "lca-hotel-catering-and-tourism-0-0", conceptId: "lca-hotel-catering-and-tourism-coffee-types",
+    section: "Q1", questionRef: "2022 CL Q1(a) — Iced coffee · Description",
+    stem: "Coffee shops and mobile coffee vans offer customers a range of types of coffee.",
+    questionText: "Describe each of the following types of coffee and give an approximate cost for each coffee.",
+    practiceFocus: "Iced coffee · Description",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect four full descriptions 4 @ 4 marks each (graded 4:2:0)", marks: 4, contextNote: "One of four descriptions. The scheme gives the scale but leaves this cell blank.", permittedMarks: [0,2,4] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Coffee shop and mobile coffee van",
+          "pages": [
+                2
+          ],
+          "regions": [
+                {
+                      "p": 2,
+                      "r": [
+                            0.11122,
+                            0.18634,
+                            0.88438,
+                            0.34323
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2022 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2022-cl-q1-a-5", topicId: "lca-hotel-catering-and-tourism-0-0", conceptId: "lca-hotel-catering-and-tourism-coffee-prices",
+    section: "Q1", questionRef: "2022 CL Q1(a) — Americano · Cost",
+    stem: "Coffee shops and mobile coffee vans offer customers a range of types of coffee.",
+    questionText: "Describe each of the following types of coffee and give an approximate cost for each coffee.",
+    practiceFocus: "Americano · Cost",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect four accurate costs 4 @ 2 marks each (graded 2:1:0)", marks: 2, contextNote: "One of four costs. The scheme gives the scale but leaves this cell blank.", permittedMarks: [0,1,2] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Coffee shop and mobile coffee van",
+          "pages": [
+                2
+          ],
+          "regions": [
+                {
+                      "p": 2,
+                      "r": [
+                            0.11122,
+                            0.18634,
+                            0.88438,
+                            0.34323
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2022 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2022-cl-q1-a-6", topicId: "lca-hotel-catering-and-tourism-0-0", conceptId: "lca-hotel-catering-and-tourism-coffee-prices",
+    section: "Q1", questionRef: "2022 CL Q1(a) — Cappuccino · Cost",
+    stem: "Coffee shops and mobile coffee vans offer customers a range of types of coffee.",
+    questionText: "Describe each of the following types of coffee and give an approximate cost for each coffee.",
+    practiceFocus: "Cappuccino · Cost",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect four accurate costs 4 @ 2 marks each (graded 2:1:0)", marks: 2, contextNote: "One of four costs. The scheme gives the scale but leaves this cell blank.", permittedMarks: [0,1,2] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Coffee shop and mobile coffee van",
+          "pages": [
+                2
+          ],
+          "regions": [
+                {
+                      "p": 2,
+                      "r": [
+                            0.11122,
+                            0.18634,
+                            0.88438,
+                            0.34323
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2022 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2022-cl-q1-a-7", topicId: "lca-hotel-catering-and-tourism-0-0", conceptId: "lca-hotel-catering-and-tourism-coffee-prices",
+    section: "Q1", questionRef: "2022 CL Q1(a) — Espresso · Cost",
+    stem: "Coffee shops and mobile coffee vans offer customers a range of types of coffee.",
+    questionText: "Describe each of the following types of coffee and give an approximate cost for each coffee.",
+    practiceFocus: "Espresso · Cost",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect four accurate costs 4 @ 2 marks each (graded 2:1:0)", marks: 2, contextNote: "One of four costs. The scheme gives the scale but leaves this cell blank.", permittedMarks: [0,1,2] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Coffee shop and mobile coffee van",
+          "pages": [
+                2
+          ],
+          "regions": [
+                {
+                      "p": 2,
+                      "r": [
+                            0.11122,
+                            0.18634,
+                            0.88438,
+                            0.34323
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2022 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2022-cl-q1-a-8", topicId: "lca-hotel-catering-and-tourism-0-0", conceptId: "lca-hotel-catering-and-tourism-coffee-prices",
+    section: "Q1", questionRef: "2022 CL Q1(a) — Iced coffee · Cost",
+    stem: "Coffee shops and mobile coffee vans offer customers a range of types of coffee.",
+    questionText: "Describe each of the following types of coffee and give an approximate cost for each coffee.",
+    practiceFocus: "Iced coffee · Cost",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect four accurate costs 4 @ 2 marks each (graded 2:1:0)", marks: 2, contextNote: "One of four costs. The scheme gives the scale but leaves this cell blank.", permittedMarks: [0,1,2] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Coffee shop and mobile coffee van",
+          "pages": [
+                2
+          ],
+          "regions": [
+                {
+                      "p": 2,
+                      "r": [
+                            0.11122,
+                            0.18634,
+                            0.88438,
+                            0.34323
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2022 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2022-cl-q1-b", topicId: "lca-hotel-catering-and-tourism-0-0", conceptId: "lca-hotel-catering-and-tourism-coffee-choice",
+    section: "Q1", questionRef: "2022 CL Q1(b)",
+    stem: "Coffee shops and mobile coffee vans offer customers a range of types of coffee.",
+    questionText: "Outline why a variety of coffee is offered in cafes and coffee vans.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect four reasons 4 @ 3 marks each (graded 3:2:0) Suits different tastes, allows people to try new coffees/experiment, people may prefer to customise their coffee extra hot/extra shot, coffee available at different price points, some people may choose decaffeinated coffee on occasion, etc.", marks: 12, permittedMarks: [0,2,3,4,5,6,7,8,9,10,11,12], parts: [{"id":"part-1","verbatim":"Reason 1","marks":3,"permittedMarks":[0,2,3]},{"id":"part-2","verbatim":"Reason 2","marks":3,"permittedMarks":[0,2,3]},{"id":"part-3","verbatim":"Reason 3","marks":3,"permittedMarks":[0,2,3]},{"id":"part-4","verbatim":"Reason 4","marks":3,"permittedMarks":[0,2,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2022 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2022-cl-q1-c", topicId: "lca-hotel-catering-and-tourism-0-0", conceptId: "lca-hotel-catering-and-tourism-coffee-shop-food",
+    section: "Q1", questionRef: "2022 CL Q1(c) — Sweet food",
+    stem: "Coffee shops and mobile coffee vans offer customers a range of types of coffee.",
+    questionText: "Name one sweet food and one savoury food a customer could choose to have with a coffee.",
+    practiceFocus: "Sweet food",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect one sweet food and one savoury food 2 @ 3 marks each (graded 3:2:0)", marks: 3, permittedMarks: [0,2,3] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2022 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2022-cl-q1-c-2", topicId: "lca-hotel-catering-and-tourism-0-0", conceptId: "lca-hotel-catering-and-tourism-coffee-shop-food",
+    section: "Q1", questionRef: "2022 CL Q1(c) — Savoury food",
+    stem: "Coffee shops and mobile coffee vans offer customers a range of types of coffee.",
+    questionText: "Name one sweet food and one savoury food a customer could choose to have with a coffee.",
+    practiceFocus: "Savoury food",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect one sweet food and one savoury food 2 @ 3 marks each (graded 3:2:0)", marks: 3, permittedMarks: [0,2,3] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2022 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2022-cl-q1-d", topicId: "lca-hotel-catering-and-tourism-0-0", conceptId: "lca-hotel-catering-and-tourism-coffee-promotion",
+    section: "Q1", questionRef: "2022 CL Q1(d)",
+    stem: "Coffee shops and mobile coffee vans offer customers a range of types of coffee.",
+    questionText: "Suggest four ways coffee shop owners could promote their business.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect four ways 4 @ 2 marks each (graded 2:1:0) Radio/ T.V/internet advertising, social media/Facebook Instagram, sponsorship local teams, sponsor local charities, flyers/ notices, sandwich stand outside, seating outside the door, offer value for money, offer quality coffee, provide good service, offer loyalty schemes, offer special offers, etc.", marks: 8, permittedMarks: [0,1,2,3,4,5,6,7,8], parts: [{"id":"part-1","verbatim":"Way 1","marks":2,"permittedMarks":[0,1,2]},{"id":"part-2","verbatim":"Way 2","marks":2,"permittedMarks":[0,1,2]},{"id":"part-3","verbatim":"Way 3","marks":2,"permittedMarks":[0,1,2]},{"id":"part-4","verbatim":"Way 4","marks":2,"permittedMarks":[0,1,2]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2022 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2022-cl-q2-a", topicId: "lca-hotel-catering-and-tourism-0-0", conceptId: "lca-hotel-catering-and-tourism-safety-risks",
+    section: "Q2", questionRef: "2022 CL Q2(a) — Safety risks to staff",
+    stem: "A safety statement and first aid training help to reduce the safety risks for staff and customers in fast food outlets.",
+    questionText: "Describe possible safety risks to staff and to customers in fast food outlets.",
+    practiceFocus: "Safety risks to staff",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Safety risks to staff Expect three described safety risks 3 @ 3 marks each (graded 3:2:0) Risks of cuts from sharp knives, risks of burns from hot ovens/ hobs, risks of scalds from steam/boiling water, risk of slips liquid on floor, risks of trips items left lying around, risk from toxic/ harmful cleaning agents, etc.", marks: 9, permittedMarks: [0,2,3,4,5,6,7,8,9], parts: [{"id":"part-1","verbatim":"Risk 1","marks":3,"permittedMarks":[0,2,3]},{"id":"part-2","verbatim":"Risk 2","marks":3,"permittedMarks":[0,2,3]},{"id":"part-3","verbatim":"Risk 3","marks":3,"permittedMarks":[0,2,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Safety signs",
+          "pages": [
+                4
+          ],
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.27452,
+                            0.12078,
+                            0.72629,
+                            0.26259
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2022 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2022-cl-q2-a-2", topicId: "lca-hotel-catering-and-tourism-0-0", conceptId: "lca-hotel-catering-and-tourism-safety-risks",
+    section: "Q2", questionRef: "2022 CL Q2(a) — Safety risks to customers",
+    stem: "A safety statement and first aid training help to reduce the safety risks for staff and customers in fast food outlets.",
+    questionText: "Describe possible safety risks to staff and to customers in fast food outlets.",
+    practiceFocus: "Safety risks to customers",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Safety risks to customers Expect three described safety risks 3 @ 3 marks each (graded 3:2:0) Risks of burns from hot plates/serving surfaces, risks of scalds from steam/boiling drinks/ soups, risk of slips liquid on floor, risks of trips items left lying around, risk from toxic/ harmful cleaning agents carelessly stored, risk of food poisoning, risk of contracting covid, etc.", marks: 9, permittedMarks: [0,2,3,4,5,6,7,8,9], parts: [{"id":"part-1","verbatim":"Risk 1","marks":3,"permittedMarks":[0,2,3]},{"id":"part-2","verbatim":"Risk 2","marks":3,"permittedMarks":[0,2,3]},{"id":"part-3","verbatim":"Risk 3","marks":3,"permittedMarks":[0,2,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Safety signs",
+          "pages": [
+                4
+          ],
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.27452,
+                            0.12078,
+                            0.72629,
+                            0.26259
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2022 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2022-cl-q2-b", topicId: "lca-hotel-catering-and-tourism-0-0", conceptId: "lca-hotel-catering-and-tourism-first-aid",
+    section: "Q2", questionRef: "2022 CL Q2(b)",
+    stem: "A safety statement and first aid training help to reduce the safety risks for staff and customers in fast food outlets.",
+    questionText: "Explain what is meant by the term first aid.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect full explanation 1 @ 5 marks (graded 5:3:0) Treatment of minor/less serious injuries, treatment of injury immediately/temporarily until full/hospital treatment is accessed, aim is to stop major injuries getting worse.", marks: 5, permittedMarks: [0,3,5] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2022 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2022-cl-q2-c", topicId: "lca-hotel-catering-and-tourism-0-0", conceptId: "lca-hotel-catering-and-tourism-first-aid",
+    section: "Q2", questionRef: "2022 CL Q2(c)",
+    stem: "A safety statement and first aid training help to reduce the safety risks for staff and customers in fast food outlets.",
+    questionText: "List five items for inclusion in a first aid box.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect any five items 5 @ 1 mark each (graded 1:0) Band aids, bandages, tweezers, steri-strips, disinfectant wash, burn spray, cotton wool, insect bite salve/lotion, sling, ice-pack, etc.", marks: 5, permittedMarks: [0,1,2,3,4,5], parts: [{"id":"part-1","verbatim":"Item 1","marks":1,"permittedMarks":[0,1]},{"id":"part-2","verbatim":"Item 2","marks":1,"permittedMarks":[0,1]},{"id":"part-3","verbatim":"Item 3","marks":1,"permittedMarks":[0,1]},{"id":"part-4","verbatim":"Item 4","marks":1,"permittedMarks":[0,1]},{"id":"part-5","verbatim":"Item 5","marks":1,"permittedMarks":[0,1]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "First aid box",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.78122,
+                            0.09145,
+                            0.86355,
+                            0.13064
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2022 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2022-cl-q2-d", topicId: "lca-hotel-catering-and-tourism-0-0", conceptId: "lca-hotel-catering-and-tourism-fire-safety",
+    section: "Q2", questionRef: "2022 CL Q2(d) — Fire blanket",
+    stem: "A safety statement and first aid training help to reduce the safety risks for staff and customers in fast food outlets.",
+    questionText: "Describe the guidelines to follow when using each of the following pieces of safety equipment.",
+    practiceFocus: "Fire blanket",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Fire blanket Expect three points 3 @ 2 marks each (graded 2:1:0) Use for appropriate fire, pull both straps firmly to remove from cover, using blanket to shield user, place gently over fire, covering completely, leave in place until the fire is fully extinguished", marks: 6, permittedMarks: [0,1,2,3,4,5,6], parts: [{"id":"part-1","verbatim":"Point 1","marks":2,"permittedMarks":[0,1,2]},{"id":"part-2","verbatim":"Point 2","marks":2,"permittedMarks":[0,1,2]},{"id":"part-3","verbatim":"Point 3","marks":2,"permittedMarks":[0,1,2]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Fire blanket",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.80642,
+                            0.27078,
+                            0.88539,
+                            0.32542
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2022 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2022-cl-q2-d-2", topicId: "lca-hotel-catering-and-tourism-0-0", conceptId: "lca-hotel-catering-and-tourism-fire-safety",
+    section: "Q2", questionRef: "2022 CL Q2(d) — Fire Extinguisher",
+    stem: "A safety statement and first aid training help to reduce the safety risks for staff and customers in fast food outlets.",
+    questionText: "Describe the guidelines to follow when using each of the following pieces of safety equipment.",
+    practiceFocus: "Fire Extinguisher",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Fire Extinguisher Expect three points 3 @ 2 marks each (graded 2:1:0) Use for appropriate fire, remove from wall, remove pin/ latch, squeeze handle, hold top of hose firmly, aim hose/spray at the base of the fire, ensure you are at a safe distance, ensure you have a clear exit.", marks: 6, permittedMarks: [0,1,2,3,4,5,6], parts: [{"id":"part-1","verbatim":"Point 1","marks":2,"permittedMarks":[0,1,2]},{"id":"part-2","verbatim":"Point 2","marks":2,"permittedMarks":[0,1,2]},{"id":"part-3","verbatim":"Point 3","marks":2,"permittedMarks":[0,1,2]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Fire Extinguisher",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.7997,
+                            0.48812,
+                            0.88035,
+                            0.55463
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2022 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2022-cl-q2-e", topicId: "lca-hotel-catering-and-tourism-0-0", conceptId: "lca-hotel-catering-and-tourism-safety-statement",
+    section: "Q2", questionRef: "2022 CL Q2(e)",
+    stem: "A safety statement and first aid training help to reduce the safety risks for staff and customers in fast food outlets.",
+    questionText: "Explain why a safety statement is necessary in fast food outlets.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect two explanation points 2 @ 5 marks each (graded 5:3:0) Shows the premises’ commitment to safety, contains an assessment of risks, demonstrates planning for an emergency, needed by law, needed to keep employees and customers safe, etc.", marks: 10, permittedMarks: [0,3,5,6,8,10], parts: [{"id":"part-1","verbatim":"Explanation 1","marks":5,"permittedMarks":[0,3,5]},{"id":"part-2","verbatim":"Explanation 2","marks":5,"permittedMarks":[0,3,5]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2022 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2022-cl-q3-a", topicId: "lca-hotel-catering-and-tourism-1-0", conceptId: "lca-hotel-catering-and-tourism-buffet-service",
+    section: "Q3", questionRef: "2022 CL Q3(a)",
+    stem: "Buffet style service is a popular style of food service in hotels, restaurants and institutions.",
+    questionText: "Describe buffet style food service.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect description 1 @ 4 marks (graded 4:2:0) Food is laid out to tables, cutlery and plates etc. arranged alongside, guests help themselves", marks: 4, permittedMarks: [0,2,4] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Buffet service",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.5603,
+                            0.20796,
+                            0.88471,
+                            0.30594
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2022 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2022-cl-q3-b", topicId: "lca-hotel-catering-and-tourism-1-0", conceptId: "lca-hotel-catering-and-tourism-buffet-menu",
+    section: "Q3", questionRef: "2022 CL Q3(b)",
+    stem: "Buffet style service is a popular style of food service in hotels, restaurants and institutions.",
+    questionText: "Design a buffet menu suitable for an 18th birthday party. Include savoury dishes, sweet dishes and beverages.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 20,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect 3 savoury dishes @ 2 marks each (graded 2:1:0) Expect 3 sweet dishes @ 2 marks each (graded 2:1:0) Balance @ 2 marks (graded 2:0) Format @ 2 marks (graded 2:1:0) Expect four beverages @ 1 mark each (graded 1:0)", marks: 20, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20], parts: [{"id":"part-1","verbatim":"Savoury dish 1","marks":2,"permittedMarks":[0,1,2]},{"id":"part-2","verbatim":"Savoury dish 2","marks":2,"permittedMarks":[0,1,2]},{"id":"part-3","verbatim":"Savoury dish 3","marks":2,"permittedMarks":[0,1,2]},{"id":"part-4","verbatim":"Sweet dish 1","marks":2,"permittedMarks":[0,1,2]},{"id":"part-5","verbatim":"Sweet dish 2","marks":2,"permittedMarks":[0,1,2]},{"id":"part-6","verbatim":"Sweet dish 3","marks":2,"permittedMarks":[0,1,2]},{"id":"part-7","verbatim":"Balance","marks":2,"permittedMarks":[0,2]},{"id":"part-8","verbatim":"Format","marks":2,"permittedMarks":[0,1,2]},{"id":"part-9","verbatim":"Beverage 1","marks":1,"permittedMarks":[0,1]},{"id":"part-10","verbatim":"Beverage 2","marks":1,"permittedMarks":[0,1]},{"id":"part-11","verbatim":"Beverage 3","marks":1,"permittedMarks":[0,1]},{"id":"part-12","verbatim":"Beverage 4","marks":1,"permittedMarks":[0,1]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "18th Birthday Party Buffet Menu",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.1344,
+                            0.50238,
+                            0.87531,
+                            0.90736
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2022 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2022-cl-q3-c", topicId: "lca-hotel-catering-and-tourism-1-0", conceptId: "lca-hotel-catering-and-tourism-buffet-menu",
+    section: "Q3", questionRef: "2022 CL Q3(c)",
+    stem: "Design a buffet menu suitable for an 18th birthday party. Include savoury dishes, sweet dishes and beverages.",
+    questionText: "Give three reasons why the dishes you have chosen are suitable for buffet style service.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect three explained reasons why the dishes are suitable for buffet style service 3 @ 3 marks each (graded 3:2:0) Easy to portion, easy to serve, easy to eat, easy to keep hot/cool, don’t deteriorate during service, etc.", marks: 9, permittedMarks: [0,2,3,4,5,6,7,8,9], parts: [{"id":"part-1","verbatim":"Reason 1","marks":3,"permittedMarks":[0,2,3]},{"id":"part-2","verbatim":"Reason 2","marks":3,"permittedMarks":[0,2,3]},{"id":"part-3","verbatim":"Reason 3","marks":3,"permittedMarks":[0,2,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2022 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2022-cl-q3-d", topicId: "lca-hotel-catering-and-tourism-1-0", conceptId: "lca-hotel-catering-and-tourism-buffet-layout",
+    section: "Q3", questionRef: "2022 CL Q3(d) — Sketch",
+    stem: "Design a buffet menu suitable for an 18th birthday party. Include savoury dishes, sweet dishes and beverages.",
+    questionText: "Sketch and describe the buffet layout for the meal you have planned.",
+    practiceFocus: "Sketch",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect five pieces of information on diagram 5 @ 1 mark each (graded 1:0)", marks: 5, permittedMarks: [0,1,2,3,4,5], parts: [{"id":"part-1","verbatim":"Detail 1","marks":1,"permittedMarks":[0,1]},{"id":"part-2","verbatim":"Detail 2","marks":1,"permittedMarks":[0,1]},{"id":"part-3","verbatim":"Detail 3","marks":1,"permittedMarks":[0,1]},{"id":"part-4","verbatim":"Detail 4","marks":1,"permittedMarks":[0,1]},{"id":"part-5","verbatim":"Detail 5","marks":1,"permittedMarks":[0,1]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Buffet layout",
+          "pages": [
+                7
+          ],
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.14499,
+                            0.32886,
+                            0.8832,
+                            0.51663
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2022 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2022-cl-q3-d-2", topicId: "lca-hotel-catering-and-tourism-1-0", conceptId: "lca-hotel-catering-and-tourism-buffet-layout",
+    section: "Q3", questionRef: "2022 CL Q3(d) — Description",
+    stem: "Design a buffet menu suitable for an 18th birthday party. Include savoury dishes, sweet dishes and beverages.",
+    questionText: "Sketch and describe the buffet layout for the meal you have planned.",
+    practiceFocus: "Description",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Description Expect three description points 3 @ 2 marks each (graded 2:1:0)", marks: 6, permittedMarks: [0,1,2,3,4,5,6], parts: [{"id":"part-1","verbatim":"Description point 1","marks":2,"permittedMarks":[0,1,2]},{"id":"part-2","verbatim":"Description point 2","marks":2,"permittedMarks":[0,1,2]},{"id":"part-3","verbatim":"Description point 3","marks":2,"permittedMarks":[0,1,2]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Buffet layout",
+          "pages": [
+                7
+          ],
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.14499,
+                            0.32886,
+                            0.8832,
+                            0.51663
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2022 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2022-cl-q3-e", topicId: "lca-hotel-catering-and-tourism-1-0", conceptId: "lca-hotel-catering-and-tourism-buffet-service",
+    section: "Q3", questionRef: "2022 CL Q3(e) — Advantage",
+    stem: "Buffet style service is a popular style of food service in hotels, restaurants and institutions.",
+    questionText: "Outline one advantage and one disadvantage of buffet style service for guests.",
+    practiceFocus: "Advantage",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Advantage Expect one advantage in relation to guests 1 @ 3 marks (graded 3:2:0) Relaxed/informal style, can choose more of dishes you like, generally good value for money, allows people to circulate while eating, etc.", marks: 3, permittedMarks: [0,2,3] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2022 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2022-cl-q3-e-2", topicId: "lca-hotel-catering-and-tourism-1-0", conceptId: "lca-hotel-catering-and-tourism-buffet-service",
+    section: "Q3", questionRef: "2022 CL Q3(e) — Disadvantage",
+    stem: "Buffet style service is a popular style of food service in hotels, restaurants and institutions.",
+    questionText: "Outline one advantage and one disadvantage of buffet style service for guests.",
+    practiceFocus: "Disadvantage",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Disadvantage Expect one disadvantage in relation to guests 1 @ 3 marks (graded 3:2:0) Difficult for older people/those with disabilities to select food, queuing can be slow, food looks less attractive for late comers, difficult to eat while standing, buffet events are more informal, some foods/tastier foods run out faster/guests may not get their favourite foods, etc.", marks: 3, permittedMarks: [0,2,3] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2022 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2022-cl-q4-a", topicId: "lca-hotel-catering-and-tourism-1-0", conceptId: "lca-hotel-catering-and-tourism-restaurant-bookings",
+    section: "Q4", questionRef: "2022 CL Q4(a)",
+    stem: "A restaurant staff member is taking a dinner booking for a group.",
+    questionText: "Outline the information the staff member will need to ask for when taking the booking.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect six pieces of information 6 @ 1 mark each (graded 1:0) Name, phone number, email address, time, number of guests, special dietary requirements, allergies, special occasion, seating requirements/those with disability/high chair for children, etc.", marks: 6, permittedMarks: [0,1,2,3,4,5,6], parts: [{"id":"part-1","verbatim":"Detail 1","marks":1,"permittedMarks":[0,1]},{"id":"part-2","verbatim":"Detail 2","marks":1,"permittedMarks":[0,1]},{"id":"part-3","verbatim":"Detail 3","marks":1,"permittedMarks":[0,1]},{"id":"part-4","verbatim":"Detail 4","marks":1,"permittedMarks":[0,1]},{"id":"part-5","verbatim":"Detail 5","marks":1,"permittedMarks":[0,1]},{"id":"part-6","verbatim":"Detail 6","marks":1,"permittedMarks":[0,1]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Dinner booking",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.68697,
+                            0.07827,
+                            0.88035,
+                            0.17625
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2022 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2022-cl-q4-b", topicId: "lca-hotel-catering-and-tourism-1-0", conceptId: "lca-hotel-catering-and-tourism-restaurant-atmosphere",
+    section: "Q4", questionRef: "2022 CL Q4(b)",
+    stem: "A restaurant staff member is taking a dinner booking for a group.",
+    questionText: "Describe how restaurant management and staff can create a welcoming and comfortable atmosphere for diners.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect four descriptions 4 @ 3 marks each (graded 3:2:0) Attractive décor, comfortable seating, attractive/comfortable/subdued lighting, suitable music, friendly/welcoming/attentive service, adequate/comfortable space between tables, etc.", marks: 12, permittedMarks: [0,2,3,4,5,6,7,8,9,10,11,12], parts: [{"id":"part-1","verbatim":"Description 1","marks":3,"permittedMarks":[0,2,3]},{"id":"part-2","verbatim":"Description 2","marks":3,"permittedMarks":[0,2,3]},{"id":"part-3","verbatim":"Description 3","marks":3,"permittedMarks":[0,2,3]},{"id":"part-4","verbatim":"Description 4","marks":3,"permittedMarks":[0,2,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Restaurant interior",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.66765,
+                            0.39667,
+                            0.88236,
+                            0.48955
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2022 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2022-cl-q4-c", topicId: "lca-hotel-catering-and-tourism-1-0", conceptId: "lca-hotel-catering-and-tourism-table-setting",
+    section: "Q4", questionRef: "2022 CL Q4(c)",
+    stem: "A restaurant staff member is taking a dinner booking for a group.",
+    questionText: "List five items that should be on the dining table at the start of the meal.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect five items 5 @ 1 mark each (graded 1:0) Cutlery- fork, knife, spoon, etc., table mats, table cloth, napkins/serviettes, salt/pepper/ condiments, food menu, drinks menu, glasses, side plates, water, etc.", marks: 5, permittedMarks: [0,1,2,3,4,5], parts: [{"id":"part-1","verbatim":"Item 1","marks":1,"permittedMarks":[0,1]},{"id":"part-2","verbatim":"Item 2","marks":1,"permittedMarks":[0,1]},{"id":"part-3","verbatim":"Item 3","marks":1,"permittedMarks":[0,1]},{"id":"part-4","verbatim":"Item 4","marks":1,"permittedMarks":[0,1]},{"id":"part-5","verbatim":"Item 5","marks":1,"permittedMarks":[0,1]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Dining table",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.70512,
+                            0.79062,
+                            0.91176,
+                            0.90368
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2022 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2022-cl-q4-d", topicId: "lca-hotel-catering-and-tourism-1-0", conceptId: "lca-hotel-catering-and-tourism-waiting-service",
+    section: "Q4", questionRef: "2022 CL Q4(d) — Tasks on the arrival of the diners",
+    stem: "A restaurant staff member is taking a dinner booking for a group.",
+    questionText: "Outline the tasks to be carried out by waiting staff on the arrival of the diners, during the meal and at the end of the meal.",
+    practiceFocus: "Tasks on the arrival of the diners",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Tasks on the arrival of the diners Expect three tasks 3 @ 2 marks each (graded 2:1:0) Greet guests, check booking, bring guests to the table, give out menu, tell the customers what the specials are, take food orders, take drinks orders, remove unwanted cutlery/ bring necessary cutlery, bring drinks/ water for the table, etc.", marks: 6, permittedMarks: [0,1,2,3,4,5,6], parts: [{"id":"part-1","verbatim":"Task 1","marks":2,"permittedMarks":[0,1,2]},{"id":"part-2","verbatim":"Task 2","marks":2,"permittedMarks":[0,1,2]},{"id":"part-3","verbatim":"Task 3","marks":2,"permittedMarks":[0,1,2]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2022 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2022-cl-q4-d-2", topicId: "lca-hotel-catering-and-tourism-1-0", conceptId: "lca-hotel-catering-and-tourism-waiting-service",
+    section: "Q4", questionRef: "2022 CL Q4(d) — Tasks during the meal",
+    stem: "A restaurant staff member is taking a dinner booking for a group.",
+    questionText: "Outline the tasks to be carried out by waiting staff on the arrival of the diners, during the meal and at the end of the meal.",
+    practiceFocus: "Tasks during the meal",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Tasks during the meal Expect three tasks 3 @ 2 marks each (graded 2:1:0) Bring each course at the appropriate time, remove plates, check if there are further requests, top up wine, top up water, check if everyone is satisfied, etc.", marks: 6, permittedMarks: [0,1,2,3,4,5,6], parts: [{"id":"part-1","verbatim":"Task 1","marks":2,"permittedMarks":[0,1,2]},{"id":"part-2","verbatim":"Task 2","marks":2,"permittedMarks":[0,1,2]},{"id":"part-3","verbatim":"Task 3","marks":2,"permittedMarks":[0,1,2]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Waiting staff",
+          "pages": [
+                9
+          ],
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.76274,
+                            0.3171,
+                            0.88724,
+                            0.40629
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2022 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2022-cl-q4-d-3", topicId: "lca-hotel-catering-and-tourism-1-0", conceptId: "lca-hotel-catering-and-tourism-waiting-service",
+    section: "Q4", questionRef: "2022 CL Q4(d) — Tasks at the end of the meal",
+    stem: "A restaurant staff member is taking a dinner booking for a group.",
+    questionText: "Outline the tasks to be carried out by waiting staff on the arrival of the diners, during the meal and at the end of the meal.",
+    practiceFocus: "Tasks at the end of the meal",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Tasks at the end of the meal Expect three tasks 3 @ 2 marks each (graded 2:1:0) Check if everything was ok, compile bill, take payment, bring coats, thank the guests, re-set the table as necessary, etc.", marks: 6, permittedMarks: [0,1,2,3,4,5,6], parts: [{"id":"part-1","verbatim":"Task 1","marks":2,"permittedMarks":[0,1,2]},{"id":"part-2","verbatim":"Task 2","marks":2,"permittedMarks":[0,1,2]},{"id":"part-3","verbatim":"Task 3","marks":2,"permittedMarks":[0,1,2]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2022 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2022-cl-q4-e", topicId: "lca-hotel-catering-and-tourism-1-0", conceptId: "lca-hotel-catering-and-tourism-diner-feedback",
+    section: "Q4", questionRef: "2022 CL Q4(e)",
+    stem: "A restaurant staff member is taking a dinner booking for a group.",
+    questionText: "Suggest three comment card headings that could be used to get feedback from diners.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect three headings 3 @ 3 marks each (graded 3:2:0) Taste/ flavour of food/ portion size, prompt/attentiveness service/politeness, of staff, value for money, quality of surroundings/décor, rating the experience (star/scale), likelihood of return visit, possibility of recommendation, suggestions for improvement, etc.", marks: 9, permittedMarks: [0,2,3,4,5,6,7,8,9], parts: [{"id":"part-1","verbatim":"Heading 1","marks":3,"permittedMarks":[0,2,3]},{"id":"part-2","verbatim":"Heading 2","marks":3,"permittedMarks":[0,2,3]},{"id":"part-3","verbatim":"Heading 3","marks":3,"permittedMarks":[0,2,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Diner comment card",
+          "pages": [
+                9
+          ],
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.1008,
+                            0.73634,
+                            0.89043,
+                            0.92458
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2022 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2022-cl-q5-a", topicId: "lca-hotel-catering-and-tourism-2-0", conceptId: "lca-hotel-catering-and-tourism-domestic-tourism",
+    section: "Q5", questionRef: "2022 CL Q5(a)",
+    stem: "Current advertising campaigns are encouraging people to staycation in Ireland.",
+    questionText: "Give reasons why people choose to holiday in Ireland.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect five reasons 5 @ 3 marks each (graded 3:2:0) May be cheaper, fear of flying, less luggage restrictions, may use opportunity to visit family, international travel restrictions, lots to do/attractive activities in Ireland, scenic attractions in Ireland, successful advertising campaigns, support local jobs/industries, staycationing suits shorter breaks, Irish hospitality/welcome, mild climate, etc.", marks: 15, permittedMarks: [0,2,3,4,5,6,7,8,9,10,11,12,13,14,15], parts: [{"id":"part-1","verbatim":"Reason 1","marks":3,"permittedMarks":[0,2,3]},{"id":"part-2","verbatim":"Reason 2","marks":3,"permittedMarks":[0,2,3]},{"id":"part-3","verbatim":"Reason 3","marks":3,"permittedMarks":[0,2,3]},{"id":"part-4","verbatim":"Reason 4","marks":3,"permittedMarks":[0,2,3]},{"id":"part-5","verbatim":"Reason 5","marks":3,"permittedMarks":[0,2,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Staycation",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.65304,
+                            0.16603,
+                            0.85985,
+                            0.25891
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2022 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2022-cl-q5-b", topicId: "lca-hotel-catering-and-tourism-2-0", conceptId: "lca-hotel-catering-and-tourism-irish-culture",
+    section: "Q5", questionRef: "2022 CL Q5(b)",
+    stem: "Current advertising campaigns are encouraging people to staycation in Ireland.",
+    questionText: "Name three aspects of Irish life and culture that could be highlighted when advertising holidays in Ireland.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect three aspects of Irish life and culture 3 @ 2 marks each (graded 2:1:0) Friendliness, traditional music, traditional foods/dishes, storytelling culture, vernacular buildings/stone walls, literary culture, artistic culture, Georgian architecture, Neolithic sites, monastic heritage sites, etc.", marks: 6, permittedMarks: [0,1,2,3,4,5,6], parts: [{"id":"part-1","verbatim":"Aspect 1","marks":2,"permittedMarks":[0,1,2]},{"id":"part-2","verbatim":"Aspect 2","marks":2,"permittedMarks":[0,1,2]},{"id":"part-3","verbatim":"Aspect 3","marks":2,"permittedMarks":[0,1,2]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2022 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2022-cl-q5-c", topicId: "lca-hotel-catering-and-tourism-2-0", conceptId: "lca-hotel-catering-and-tourism-tourism-promotion",
+    section: "Q5", questionRef: "2022 CL Q5(c)",
+    stem: "Current advertising campaigns are encouraging people to staycation in Ireland.",
+    questionText: "Design an attractive promotional billboard to encourage people to holiday in Ireland.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect five pieces of information / graphics 5 @ 1 mark each (graded 1:0) Attractive format @ 2 marks (graded 2:1:0) Holidaying in Ireland promotional aspect @ 3 marks (graded 3:2:1:0)", marks: 10, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10], parts: [{"id":"part-1","verbatim":"Detail 1","marks":1,"permittedMarks":[0,1]},{"id":"part-2","verbatim":"Detail 2","marks":1,"permittedMarks":[0,1]},{"id":"part-3","verbatim":"Detail 3","marks":1,"permittedMarks":[0,1]},{"id":"part-4","verbatim":"Detail 4","marks":1,"permittedMarks":[0,1]},{"id":"part-5","verbatim":"Detail 5","marks":1,"permittedMarks":[0,1]},{"id":"part-6","verbatim":"Format","marks":2,"permittedMarks":[0,1,2]},{"id":"part-7","verbatim":"Promotion","marks":3,"permittedMarks":[0,1,2,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Billboard",
+          "pages": [
+                11
+          ],
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0.13776,
+                            0.11401,
+                            0.86859,
+                            0.39786
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2022 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2022-cl-q5-d", topicId: "lca-hotel-catering-and-tourism-2-0", conceptId: "lca-hotel-catering-and-tourism-holiday-planning",
+    section: "Q5", questionRef: "2022 CL Q5(d)",
+    stem: "Current advertising campaigns are encouraging people to staycation in Ireland.",
+    questionText: "Outline the steps involved in planning a holiday.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect description of five steps 5 @ 2 marks each (graded 2:1:0) Decide when/duration, saving/arrange money, research holiday options, select destination/accommodation, book, pay deposit, buy essentials, pack, etc.", marks: 10, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10], parts: [{"id":"part-1","verbatim":"Step 1","marks":2,"permittedMarks":[0,1,2]},{"id":"part-2","verbatim":"Step 2","marks":2,"permittedMarks":[0,1,2]},{"id":"part-3","verbatim":"Step 3","marks":2,"permittedMarks":[0,1,2]},{"id":"part-4","verbatim":"Step 4","marks":2,"permittedMarks":[0,1,2]},{"id":"part-5","verbatim":"Step 5","marks":2,"permittedMarks":[0,1,2]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2022 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2022-cl-q5-e", topicId: "lca-hotel-catering-and-tourism-2-0", conceptId: "lca-hotel-catering-and-tourism-holiday-planning",
+    section: "Q5", questionRef: "2022 CL Q5(e)",
+    stem: "Current advertising campaigns are encouraging people to staycation in Ireland.",
+    questionText: "Describe how using the internet can help tourists to plan their holiday accommodation and holiday activities.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect three descriptions in relation to use of the internet when planning accommodation and activities 3 @ 3 marks each (graded 3:2:0) Decide/make judgements on holiday accommodation/activities by looking at images/ photos on websites, gather information about facilities/activities proximity quickly & easily, research quality of accommodation/activities through reviews on social media, get personal recommendations from friends in private social media groups, compare prices through price comparison sites, book online, etc.", marks: 9, permittedMarks: [0,2,3,4,5,6,7,8,9], parts: [{"id":"part-1","verbatim":"Description 1","marks":3,"permittedMarks":[0,2,3]},{"id":"part-2","verbatim":"Description 2","marks":3,"permittedMarks":[0,2,3]},{"id":"part-3","verbatim":"Description 3","marks":3,"permittedMarks":[0,2,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2022 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2022-cl-q6-a", topicId: "lca-hotel-catering-and-tourism-2-0", conceptId: "lca-hotel-catering-and-tourism-water-tourism",
+    section: "Q6", questionRef: "2022 CL Q6(a)",
+    stem: "Ireland’s coast line, beaches, lakes, rivers and canals attract tourists all year round.",
+    questionText: "Explain why Ireland’s coasts, beaches, lakes, rivers and canals are attractive to tourists.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect four reasons 4 @ 3 marks each (graded 3:2:0) Beautiful /attractive scenery, wide range of activities available, high water quality/clean / approved beaches, being close to water is relaxing/helps to de-stress, increased investment in advertising e.g. wild Atlantic way, range of facilities available/ surf schools/boat hire/ barge hire, Ireland is a small island the coast is easy to get to and tour in a short time, Atlantic conditions suit surfing, etc.", marks: 12, permittedMarks: [0,2,3,4,5,6,7,8,9,10,11,12], parts: [{"id":"part-1","verbatim":"Reason 1","marks":3,"permittedMarks":[0,2,3]},{"id":"part-2","verbatim":"Reason 2","marks":3,"permittedMarks":[0,2,3]},{"id":"part-3","verbatim":"Reason 3","marks":3,"permittedMarks":[0,2,3]},{"id":"part-4","verbatim":"Reason 4","marks":3,"permittedMarks":[0,2,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Water based activities",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.14616,
+                            0.10333,
+                            0.83465,
+                            0.22957
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2022 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2022-cl-q6-b", topicId: "lca-hotel-catering-and-tourism-2-0", conceptId: "lca-hotel-catering-and-tourism-water-activities",
+    section: "Q6", questionRef: "2022 CL Q6(b) — Water based activities",
+    stem: "Ireland’s coast line, beaches, lakes, rivers and canals attract tourists all year round.",
+    questionText: "Name five different water based activities and give a different location in Ireland where tourists could participate in each activity.",
+    practiceFocus: "Water based activities",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect five different water based activities 5 @ 1 mark each (graded 1:0) Swimming, canoeing, surfing, kayaking, kite surfing, rowing, scuba diving, yachting/ sailing, fishing/angling, river/coastal cruises, canal barge trips, water parks/water slides, etc.", marks: 5, permittedMarks: [0,1,2,3,4,5], parts: [{"id":"part-1","verbatim":"Activity 1","marks":1,"permittedMarks":[0,1]},{"id":"part-2","verbatim":"Activity 2","marks":1,"permittedMarks":[0,1]},{"id":"part-3","verbatim":"Activity 3","marks":1,"permittedMarks":[0,1]},{"id":"part-4","verbatim":"Activity 4","marks":1,"permittedMarks":[0,1]},{"id":"part-5","verbatim":"Activity 5","marks":1,"permittedMarks":[0,1]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2022 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2022-cl-q6-b-2", topicId: "lca-hotel-catering-and-tourism-2-0", conceptId: "lca-hotel-catering-and-tourism-water-activities",
+    section: "Q6", questionRef: "2022 CL Q6(b) — Location in Ireland",
+    stem: "Ireland’s coast line, beaches, lakes, rivers and canals attract tourists all year round.",
+    questionText: "Name five different water based activities and give a different location in Ireland where tourists could participate in each activity.",
+    practiceFocus: "Location in Ireland",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect five different locations in Ireland 5 @ 2 marks each (graded 2:1:0)", marks: 10, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10], parts: [{"id":"part-1","verbatim":"Location 1","marks":2,"permittedMarks":[0,1,2]},{"id":"part-2","verbatim":"Location 2","marks":2,"permittedMarks":[0,1,2]},{"id":"part-3","verbatim":"Location 3","marks":2,"permittedMarks":[0,1,2]},{"id":"part-4","verbatim":"Location 4","marks":2,"permittedMarks":[0,1,2]},{"id":"part-5","verbatim":"Location 5","marks":2,"permittedMarks":[0,1,2]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2022 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2022-cl-q6-c", topicId: "lca-hotel-catering-and-tourism-2-0", conceptId: "lca-hotel-catering-and-tourism-visitor-symbols",
+    section: "Q6", questionRef: "2022 CL Q6(c) — Symbol 1",
+    stem: "Ireland’s coast line, beaches, lakes, rivers and canals attract tourists all year round.",
+    questionText: "Explain each of the following tourist symbols.",
+    practiceFocus: "Symbol 1",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Kayaking", marks: 2, contextNote: "Expect four explanations 4 @ 2 marks each (graded 2:1:0)", permittedMarks: [0,1,2] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Tourist symbol 1",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.13491,
+                            0.11223,
+                            0.24562,
+                            0.18931
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2022 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2022-cl-q6-c-2", topicId: "lca-hotel-catering-and-tourism-2-0", conceptId: "lca-hotel-catering-and-tourism-visitor-symbols",
+    section: "Q6", questionRef: "2022 CL Q6(c) — Symbol 2",
+    stem: "Ireland’s coast line, beaches, lakes, rivers and canals attract tourists all year round.",
+    questionText: "Explain each of the following tourist symbols.",
+    practiceFocus: "Symbol 2",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "No diving", marks: 2, contextNote: "Expect four explanations 4 @ 2 marks each (graded 2:1:0)", permittedMarks: [0,1,2] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Tourist symbol 2",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.49545,
+                            0.11283,
+                            0.60717,
+                            0.19537
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2022 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2022-cl-q6-c-3", topicId: "lca-hotel-catering-and-tourism-2-0", conceptId: "lca-hotel-catering-and-tourism-visitor-symbols",
+    section: "Q6", questionRef: "2022 CL Q6(c) — Symbol 3",
+    stem: "Ireland’s coast line, beaches, lakes, rivers and canals attract tourists all year round.",
+    questionText: "Explain each of the following tourist symbols.",
+    practiceFocus: "Symbol 3",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Angling", marks: 2, contextNote: "Expect four explanations 4 @ 2 marks each (graded 2:1:0)", permittedMarks: [0,1,2] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Tourist symbol 3",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.13575,
+                            0.22589,
+                            0.24361,
+                            0.30226
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2022 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2022-cl-q6-c-4", topicId: "lca-hotel-catering-and-tourism-2-0", conceptId: "lca-hotel-catering-and-tourism-visitor-symbols",
+    section: "Q6", questionRef: "2022 CL Q6(c) — Symbol 4",
+    stem: "Ireland’s coast line, beaches, lakes, rivers and canals attract tourists all year round.",
+    questionText: "Explain each of the following tourist symbols.",
+    practiceFocus: "Symbol 4",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Beach", marks: 2, contextNote: "Expect four explanations 4 @ 2 marks each (graded 2:1:0)", permittedMarks: [0,1,2] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Tourist symbol 4",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.50637,
+                            0.22565,
+                            0.61423,
+                            0.30428
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2022 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2022-cl-q6-d", topicId: "lca-hotel-catering-and-tourism-2-0", conceptId: "lca-hotel-catering-and-tourism-beach-tourism",
+    section: "Q6", questionRef: "2022 CL Q6(d)",
+    stem: "Ireland’s coast line, beaches, lakes, rivers and canals attract tourists all year round.",
+    questionText: "Outline the negative effects on the community and the environment when a local beach is very busy.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect two negative effects 2 @ 3 marks each (graded 3:2:0) Litter, water pollution, pet fouling, injury to animal/marine life, damage to flora, noise in the area, loss of ecosystems/ dunes, increased building on coasts/visual pollution, increase in traffic in the area/ people park badly/on private property, etc.", marks: 6, permittedMarks: [0,2,3,4,5,6], parts: [{"id":"part-1","verbatim":"Effect 1","marks":3,"permittedMarks":[0,2,3]},{"id":"part-2","verbatim":"Effect 2","marks":3,"permittedMarks":[0,2,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2022 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2022-cl-q6-e", topicId: "lca-hotel-catering-and-tourism-2-0", conceptId: "lca-hotel-catering-and-tourism-beach-tourism",
+    section: "Q6", questionRef: "2022 CL Q6(e)",
+    stem: "Ireland’s coast line, beaches, lakes, rivers and canals attract tourists all year round.",
+    questionText: "Describe the facilities tourists would expect to see in a beach amenity.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect description of three facilities 3 @ 3 marks each (graded 3:2:0) Lifeguard station/lifeguard on duty, public toilets, shower/changing facilities, bins and bin collection, designated signposted parking, access for those with disabilities, mobile food trucks/ ice cream vans, pier, boardwalk/paved/surfaced beach walkway, viewing spot, telescope, chairs/parasols for hire, etc.", marks: 9, permittedMarks: [0,2,3,4,5,6,7,8,9], parts: [{"id":"part-1","verbatim":"Facility 1","marks":3,"permittedMarks":[0,2,3]},{"id":"part-2","verbatim":"Facility 2","marks":3,"permittedMarks":[0,2,3]},{"id":"part-3","verbatim":"Facility 3","marks":3,"permittedMarks":[0,2,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2022 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2022-cl-q7-a", topicId: "lca-hotel-catering-and-tourism-3-0", conceptId: "lca-hotel-catering-and-tourism-gluten-intolerance",
+    section: "Q7", questionRef: "2022 CL Q7(a)",
+    stem: "Certain cereals are unsuitable for people with an intolerance to gluten.",
+    questionText: "Name the disease associated with gluten intolerance.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect coeliac disease 1 @ 5 marks (graded 5:0)", marks: 5, permittedMarks: [0,5] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2022 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2022-cl-q7-b", topicId: "lca-hotel-catering-and-tourism-3-0", conceptId: "lca-hotel-catering-and-tourism-gluten-intolerance",
+    section: "Q7", questionRef: "2022 CL Q7(b) — Wheaten meal flour · Unsuitable / Suitable",
+    stem: "Certain cereals are unsuitable for people with an intolerance to gluten.",
+    questionText: "Indicate with a tick (✓) which of the following foods or ingredients are unsuitable or suitable for a person who is intolerant to gluten.",
+    practiceFocus: "Wheaten meal flour · Unsuitable / Suitable",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect five correct answers 5 @ 2 marks each (graded 2:0)", marks: 2, contextNote: "The scheme prints a two-mark scale for each food. The tick boxes are blank.", permittedMarks: [0,2] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2022 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2022-cl-q7-b-2", topicId: "lca-hotel-catering-and-tourism-3-0", conceptId: "lca-hotel-catering-and-tourism-gluten-intolerance",
+    section: "Q7", questionRef: "2022 CL Q7(b) — Gluten free bread · Unsuitable / Suitable",
+    stem: "Certain cereals are unsuitable for people with an intolerance to gluten.",
+    questionText: "Indicate with a tick (✓) which of the following foods or ingredients are unsuitable or suitable for a person who is intolerant to gluten.",
+    practiceFocus: "Gluten free bread · Unsuitable / Suitable",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect five correct answers 5 @ 2 marks each (graded 2:0)", marks: 2, contextNote: "The scheme prints a two-mark scale for each food. The tick boxes are blank.", permittedMarks: [0,2] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2022 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2022-cl-q7-b-3", topicId: "lca-hotel-catering-and-tourism-3-0", conceptId: "lca-hotel-catering-and-tourism-gluten-intolerance",
+    section: "Q7", questionRef: "2022 CL Q7(b) — Durum wheat spaghetti · Unsuitable / Suitable",
+    stem: "Certain cereals are unsuitable for people with an intolerance to gluten.",
+    questionText: "Indicate with a tick (✓) which of the following foods or ingredients are unsuitable or suitable for a person who is intolerant to gluten.",
+    practiceFocus: "Durum wheat spaghetti · Unsuitable / Suitable",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect five correct answers 5 @ 2 marks each (graded 2:0)", marks: 2, contextNote: "The scheme prints a two-mark scale for each food. The tick boxes are blank.", permittedMarks: [0,2] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2022 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2022-cl-q7-b-4", topicId: "lca-hotel-catering-and-tourism-3-0", conceptId: "lca-hotel-catering-and-tourism-gluten-intolerance",
+    section: "Q7", questionRef: "2022 CL Q7(b) — Cornflour · Unsuitable / Suitable",
+    stem: "Certain cereals are unsuitable for people with an intolerance to gluten.",
+    questionText: "Indicate with a tick (✓) which of the following foods or ingredients are unsuitable or suitable for a person who is intolerant to gluten.",
+    practiceFocus: "Cornflour · Unsuitable / Suitable",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect five correct answers 5 @ 2 marks each (graded 2:0)", marks: 2, contextNote: "The scheme prints a two-mark scale for each food. The tick boxes are blank.", permittedMarks: [0,2] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2022 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2022-cl-q7-b-5", topicId: "lca-hotel-catering-and-tourism-3-0", conceptId: "lca-hotel-catering-and-tourism-gluten-intolerance",
+    section: "Q7", questionRef: "2022 CL Q7(b) — Long grain rice · Unsuitable / Suitable",
+    stem: "Certain cereals are unsuitable for people with an intolerance to gluten.",
+    questionText: "Indicate with a tick (✓) which of the following foods or ingredients are unsuitable or suitable for a person who is intolerant to gluten.",
+    practiceFocus: "Long grain rice · Unsuitable / Suitable",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect five correct answers 5 @ 2 marks each (graded 2:0)", marks: 2, contextNote: "The scheme prints a two-mark scale for each food. The tick boxes are blank.", permittedMarks: [0,2] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2022 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2022-cl-q7-c", topicId: "lca-hotel-catering-and-tourism-3-0", conceptId: "lca-hotel-catering-and-tourism-gluten-free-symbol",
+    section: "Q7", questionRef: "2022 CL Q7(c) — Sketch",
+    stem: "Certain cereals are unsuitable for people with an intolerance to gluten.",
+    questionText: "Sketch and describe the symbol found on gluten-free cereal products.",
+    practiceFocus: "Sketch",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect drawing 1 @ 4 marks (graded 4:2:0)", marks: 4, permittedMarks: [0,2,4] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2022 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2022-cl-q7-c-2", topicId: "lca-hotel-catering-and-tourism-3-0", conceptId: "lca-hotel-catering-and-tourism-gluten-free-symbol",
+    section: "Q7", questionRef: "2022 CL Q7(c) — Description",
+    stem: "Certain cereals are unsuitable for people with an intolerance to gluten.",
+    questionText: "Sketch and describe the symbol found on gluten-free cereal products.",
+    practiceFocus: "Description",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect two descriptive points 2 @ 3 marks each (graded 3:2:0)", marks: 6, permittedMarks: [0,2,3,4,5,6], parts: [{"id":"part-1","verbatim":"Descriptive point 1","marks":3,"permittedMarks":[0,2,3]},{"id":"part-2","verbatim":"Descriptive point 2","marks":3,"permittedMarks":[0,2,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2022 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2022-cl-q7-d", topicId: "lca-hotel-catering-and-tourism-3-0", conceptId: "lca-hotel-catering-and-tourism-gluten-free-menu",
+    section: "Q7", questionRef: "2022 CL Q7(d)",
+    stem: "Certain cereals are unsuitable for people with an intolerance to gluten.",
+    questionText: "Plan a three-course dinner menu suitable for a gluten-free diet.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 16,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect starter @ 2 marks (graded 2:1:0) Expect main course @ 4 marks (graded 4:2:0) Expect dessert @ 2 marks (graded 2:1:0) Balance @ 2 marks (graded 2:0) Menu related to diet @ 4 marks (graded 4:0) Format @ 2 marks (graded 2:1:0)", marks: 16, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16], parts: [{"id":"part-1","verbatim":"Starter","marks":2,"permittedMarks":[0,1,2]},{"id":"part-2","verbatim":"Main course","marks":4,"permittedMarks":[0,2,4]},{"id":"part-3","verbatim":"Dessert","marks":2,"permittedMarks":[0,1,2]},{"id":"part-4","verbatim":"Balance","marks":2,"permittedMarks":[0,2]},{"id":"part-5","verbatim":"Suitability","marks":4,"permittedMarks":[0,4]},{"id":"part-6","verbatim":"Format","marks":2,"permittedMarks":[0,1,2]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Dinner menu",
+          "pages": [
+                15
+          ],
+          "regions": [
+                {
+                      "p": 15,
+                      "r": [
+                            0.13776,
+                            0.10926,
+                            0.88539,
+                            0.54157
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2022 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2022-cl-q7-e", topicId: "lca-hotel-catering-and-tourism-3-0", conceptId: "lca-hotel-catering-and-tourism-nutritive-value",
+    section: "Q7", questionRef: "2022 CL Q7(e)",
+    stem: "Plan a three-course dinner menu suitable for a gluten-free diet.",
+    questionText: "Evaluate the nutritive value of the dinner menu you have planned.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect three points 3 @ 3 marks each (graded 3:2:0)", marks: 9, permittedMarks: [0,2,3,4,5,6,7,8,9], parts: [{"id":"part-1","verbatim":"Point 1","marks":3,"permittedMarks":[0,2,3]},{"id":"part-2","verbatim":"Point 2","marks":3,"permittedMarks":[0,2,3]},{"id":"part-3","verbatim":"Point 3","marks":3,"permittedMarks":[0,2,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2022 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2022-cl-q8-a", topicId: "lca-hotel-catering-and-tourism-3-0", conceptId: "lca-hotel-catering-and-tourism-international-cuisine",
+    section: "Q8", questionRef: "2022 CL Q8(a)",
+    stem: "Hotels and restaurants in Ireland offer a variety of Irish and International styles of cuisine.",
+    questionText: "Outline why a variety of Irish and international dishes are served in hotels and restaurants in Ireland.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect four reasons 4 @ 3 marks each (graded 3:2:0) Ireland is multicultural so food choices are wider, gives a better/more familiar range of dishes for tourists, people are more willing to experiment and try out new foods and hotel chefs are aware of that, some people perhaps older people may choose traditional Irish foods, influence of foreign travel inspires customers, influence of social media/ TV/food programmes/cookery books means customers are more knowledgeable and interested in new tastes, chefs take advantage of increased availability of ingredients, society/ people in general see the advantage in trying out new tastes, helps build a reputation for the hotel/restaurant/makes money/increases custom, etc.", marks: 12, permittedMarks: [0,2,3,4,5,6,7,8,9,10,11,12], parts: [{"id":"part-1","verbatim":"Reason 1","marks":3,"permittedMarks":[0,2,3]},{"id":"part-2","verbatim":"Reason 2","marks":3,"permittedMarks":[0,2,3]},{"id":"part-3","verbatim":"Reason 3","marks":3,"permittedMarks":[0,2,3]},{"id":"part-4","verbatim":"Reason 4","marks":3,"permittedMarks":[0,2,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Irish and international dishes",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.08299,
+                            0.13409,
+                            0.89564,
+                            0.30689
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2022 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2022-cl-q8-b", topicId: "lca-hotel-catering-and-tourism-3-0", conceptId: "lca-hotel-catering-and-tourism-international-dishes",
+    section: "Q8", questionRef: "2022 CL Q8(b) — Dish",
+    stem: "Hotels and restaurants in Ireland offer a variety of Irish and International styles of cuisine.",
+    questionText: "Match the following Irish and international dishes with their associated countries.",
+    practiceFocus: "Dish",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect six dishes above matched correctly 6 @ 2 mark each (graded 2:0)", marks: 12, permittedMarks: [0,2,4,6,8,10,12], parts: [{"id":"part-1","verbatim":"Match 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Match 2","marks":2,"permittedMarks":[0,2]},{"id":"part-3","verbatim":"Match 3","marks":2,"permittedMarks":[0,2]},{"id":"part-4","verbatim":"Match 4","marks":2,"permittedMarks":[0,2]},{"id":"part-5","verbatim":"Match 5","marks":2,"permittedMarks":[0,2]},{"id":"part-6","verbatim":"Match 6","marks":2,"permittedMarks":[0,2]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Irish and international dishes",
+          "pages": [
+                17
+          ],
+          "regions": [
+                {
+                      "p": 17,
+                      "r": [
+                            0.13272,
+                            0.10926,
+                            0.85683,
+                            0.50475
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2022 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2022-cl-q8-b-2", topicId: "lca-hotel-catering-and-tourism-3-0", conceptId: "lca-hotel-catering-and-tourism-international-dishes",
+    section: "Q8", questionRef: "2022 CL Q8(b) — Serving suggestion",
+    stem: "Match the following Irish and international dishes with their associated countries.",
+    questionText: "Describe a different serving suggestion for each of the dishes.",
+    practiceFocus: "Serving suggestion",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect description of six different serving suggestions for each correctly matched dish 6 @ 2 marks each (graded 2:1:0)", marks: 12, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12], parts: [{"id":"part-1","verbatim":"Serving suggestion 1","marks":2,"permittedMarks":[0,1,2]},{"id":"part-2","verbatim":"Serving suggestion 2","marks":2,"permittedMarks":[0,1,2]},{"id":"part-3","verbatim":"Serving suggestion 3","marks":2,"permittedMarks":[0,1,2]},{"id":"part-4","verbatim":"Serving suggestion 4","marks":2,"permittedMarks":[0,1,2]},{"id":"part-5","verbatim":"Serving suggestion 5","marks":2,"permittedMarks":[0,1,2]},{"id":"part-6","verbatim":"Serving suggestion 6","marks":2,"permittedMarks":[0,1,2]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Irish and international dishes",
+          "pages": [
+                17
+          ],
+          "regions": [
+                {
+                      "p": 17,
+                      "r": [
+                            0.13272,
+                            0.10926,
+                            0.85683,
+                            0.50475
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2022 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2022-cl-q8-c", topicId: "lca-hotel-catering-and-tourism-3-0", conceptId: "lca-hotel-catering-and-tourism-ethnic-cuisine",
+    section: "Q8", questionRef: "2022 CL Q8(c) — Name of country/region",
+    stem: "Hotels and restaurants in Ireland offer a variety of Irish and International styles of cuisine.",
+    questionText: "Name a country or region of ethnic cuisine you have studied.",
+    practiceFocus: "Name of country/region",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Name of country/region Expect name of country/ region 1 @ 2 marks (graded 2:0)", marks: 2, permittedMarks: [0,2] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2022 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2022-cl-q8-c-2", topicId: "lca-hotel-catering-and-tourism-3-0", conceptId: "lca-hotel-catering-and-tourism-ethnic-cuisine",
+    section: "Q8", questionRef: "2022 CL Q8(c) — Description",
+    stem: "Name a country or region of ethnic cuisine you have studied.",
+    questionText: "Describe the cuisine of the country or region named.",
+    practiceFocus: "Description",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Description Expect three characteristics 3 @ 4 marks each (graded 4:2:0) Suggestion re widely used (staple) ingredients, common/ popular flavouring ingredients, traditional/associated cooking methods, common pieces of cooking equipment, styles of service, table etiquette, /cutlery", marks: 12, permittedMarks: [0,2,4,6,8,10,12], parts: [{"id":"part-1","verbatim":"Characteristic 1","marks":4,"permittedMarks":[0,2,4]},{"id":"part-2","verbatim":"Characteristic 2","marks":4,"permittedMarks":[0,2,4]},{"id":"part-3","verbatim":"Characteristic 3","marks":4,"permittedMarks":[0,2,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2021, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2021 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2021-cl-q1-a", topicId: "lca-hotel-catering-and-tourism-0-0", conceptId: "lca-hotel-catering-and-tourism-burgers",
+    section: "Q1", questionRef: "2021 CL Q1(a)",
+    stem: "Best Burgers, a mobile fast food outlet offers a range of burgers to their customers.",
+    questionText: "Explain why burgers are a popular choice in fast food outlets.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect four reasons 4 @ 3 marks each Can suit individual tastes as variety/choice available generally reasonably priced good flavours/tasty/ filing easy/fast to cook for staff in the food outlet fast/easy to eat lend themselves to being adapted to different diets- gluten free/vegetarian/vegan/dairy free, allergies, etc.", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Reason 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Reason 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Reason 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Reason 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Best Burgers",
+          "pages": [
+                2
+          ],
+          "regions": [
+                {
+                      "p": 2,
+                      "r": [
+                            0.12936,
+                            0.17102,
+                            0.88707,
+                            0.46912
+                      ]
+                },
+                {
+                      "p": 2,
+                      "r": [
+                            0.17137,
+                            0.50356,
+                            0.84675,
+                            0.58432
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2021 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2021, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2021 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2021-cl-q1-b", topicId: "lca-hotel-catering-and-tourism-0-0", conceptId: "lca-hotel-catering-and-tourism-burger-sauce",
+    section: "Q1", questionRef: "2021 CL Q1(b) — Sauce",
+    stem: "Best Burgers, a mobile fast food outlet offers a range of burgers to their customers.",
+    questionText: "Name a different sauce suitable for each of the following burgers. Suggest a different topping and an approximate cost for each burger.",
+    practiceFocus: "Sauce",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect 3 different sauces @ 2 marks each 3 @ 2 marks each Sauce Tomato ketchup, mayonnaise, mustard, relish, pesto, chutney, BBQ sauce, chilli sauce, hummus, etc.", marks: 6, permittedMarks: [0,2,4,6], parts: [{"id":"part-1","verbatim":"Classic beef","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Italian chicken","marks":2,"permittedMarks":[0,2]},{"id":"part-3","verbatim":"Spicy vegetarian","marks":2,"permittedMarks":[0,2]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Type of Burger",
+          "pages": [
+                2,
+                3
+          ],
+          "regions": [
+                {
+                      "p": 2,
+                      "r": [
+                            0.12936,
+                            0.17102,
+                            0.88707,
+                            0.46912
+                      ]
+                },
+                {
+                      "p": 3,
+                      "r": [
+                            0.1512,
+                            0.1152,
+                            0.87531,
+                            0.33492
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2021 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2021, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2021 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2021-cl-q1-b-2", topicId: "lca-hotel-catering-and-tourism-0-0", conceptId: "lca-hotel-catering-and-tourism-burger-topping",
+    section: "Q1", questionRef: "2021 CL Q1(b) — Topping",
+    stem: "Best Burgers, a mobile fast food outlet offers a range of burgers to their customers.",
+    questionText: "Name a different sauce suitable for each of the following burgers. Suggest a different topping and an approximate cost for each burger.",
+    practiceFocus: "Topping",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect 3 different sauces @ 2 marks each 3 @ 2 marks each Topping Tomato, Cheese, Lettuce, Onion, Coleslaw Bacon, etc.", marks: 6, contextNote: "The scheme repeats “sauces” on the second line. The paper and the scheme table label this column “Topping”.", permittedMarks: [0,2,4,6], parts: [{"id":"part-1","verbatim":"Classic beef","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Italian chicken","marks":2,"permittedMarks":[0,2]},{"id":"part-3","verbatim":"Spicy vegetarian","marks":2,"permittedMarks":[0,2]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Type of Burger",
+          "pages": [
+                2,
+                3
+          ],
+          "regions": [
+                {
+                      "p": 2,
+                      "r": [
+                            0.12936,
+                            0.17102,
+                            0.88707,
+                            0.46912
+                      ]
+                },
+                {
+                      "p": 3,
+                      "r": [
+                            0.1512,
+                            0.1152,
+                            0.87531,
+                            0.33492
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2021 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2021, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2021 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2021-cl-q1-b-3", topicId: "lca-hotel-catering-and-tourism-0-0", conceptId: "lca-hotel-catering-and-tourism-burger-cost",
+    section: "Q1", questionRef: "2021 CL Q1(b) — Cost",
+    stem: "Best Burgers, a mobile fast food outlet offers a range of burgers to their customers.",
+    questionText: "Name a different sauce suitable for each of the following burgers. Suggest a different topping and an approximate cost for each burger.",
+    practiceFocus: "Cost",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect 3 costs @ 2 marks each 3 @ 2 marks each Cost Accept approx. costs", marks: 6, permittedMarks: [0,2,4,6], parts: [{"id":"part-1","verbatim":"Classic beef","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Italian chicken","marks":2,"permittedMarks":[0,2]},{"id":"part-3","verbatim":"Spicy vegetarian","marks":2,"permittedMarks":[0,2]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Type of Burger",
+          "pages": [
+                2,
+                3
+          ],
+          "regions": [
+                {
+                      "p": 2,
+                      "r": [
+                            0.12936,
+                            0.17102,
+                            0.88707,
+                            0.46912
+                      ]
+                },
+                {
+                      "p": 3,
+                      "r": [
+                            0.1512,
+                            0.1152,
+                            0.87531,
+                            0.33492
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2021 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2021, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2021 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2021-cl-q1-c", topicId: "lca-hotel-catering-and-tourism-0-0", conceptId: "lca-hotel-catering-and-tourism-burger-hygiene",
+    section: "Q1", questionRef: "2021 CL Q1(c)",
+    stem: "Best Burgers, a mobile fast food outlet offers a range of burgers to their customers.",
+    questionText: "Describe the hygiene guidelines that should be followed when preparing, cooking and serving burgers.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect six guidelines 6 @ 2 marks Preparing Choose good quality meat/reputable supplier/HACCP compliant, ensure meat is in date, keep refrigerated before use and after making, clean surfaces and equipment, avoid cross contamination, staff follow hygienic food handling practices, etc. Cooking Staff follow hygienic food handling practices, ensure burger is fully cooked (no pink/ temp probe, etc.), once cooked keep hot, keep away from raw burgers, etc. Serving Staff follow hygienic food handling practices, serving equipment/utensils are clean, serve immediately, keep above 63⁰C /out of temperature danger zone, reminder to customer to eat within 90 mins (label), etc.", marks: 12, contextNote: "Cover preparing, cooking and serving. The scheme awards six guidelines overall.", permittedMarks: [0,2,4,6,8,10,12], parts: [{"id":"part-1","verbatim":"Guideline 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Guideline 2","marks":2,"permittedMarks":[0,2]},{"id":"part-3","verbatim":"Guideline 3","marks":2,"permittedMarks":[0,2]},{"id":"part-4","verbatim":"Guideline 4","marks":2,"permittedMarks":[0,2]},{"id":"part-5","verbatim":"Guideline 5","marks":2,"permittedMarks":[0,2]},{"id":"part-6","verbatim":"Guideline 6","marks":2,"permittedMarks":[0,2]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2021, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2021 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2021-cl-q1-d", topicId: "lca-hotel-catering-and-tourism-0-0", conceptId: "lca-hotel-catering-and-tourism-environmental-protection",
+    section: "Q1", questionRef: "2021 CL Q1(d)",
+    stem: "Best Burgers, a mobile fast food outlet offers a range of burgers to their customers.",
+    questionText: "Explain how mobile fast food operators could help to protect the environment.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect four guidelines 4 @ 2 marks Energy efficient vehicles/electric vehicles, choose organic suppliers, choose local suppliers, avoid waste, compost/recycle food waste, recycle oil, use recycled packaging where possible, use recyclable packaging/recycle, provide litter bins, contribute to repak, sponsor/participate in tidy towns/clean up, etc.", marks: 8, permittedMarks: [0,2,4,6,8], parts: [{"id":"part-1","verbatim":"Guideline 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Guideline 2","marks":2,"permittedMarks":[0,2]},{"id":"part-3","verbatim":"Guideline 3","marks":2,"permittedMarks":[0,2]},{"id":"part-4","verbatim":"Guideline 4","marks":2,"permittedMarks":[0,2]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2021, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2021 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2021-cl-q2-a", topicId: "lca-hotel-catering-and-tourism-0-0", conceptId: "lca-hotel-catering-and-tourism-frying",
+    section: "Q2", questionRef: "2021 CL Q2(a)",
+    stem: "Fast food outlets serve a range of coated and uncoated fried foods.",
+    questionText: "Name five different foods that can be fried.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect five foods 5 @ 2 marks Chips, sausages bacon, eggs, pudding, fish, potatoes, tomatoes, chicken, fish fingers, peppers, vegetables, etc.", marks: 10, permittedMarks: [0,2,4,6,8,10], parts: [{"id":"part-1","verbatim":"Food 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Food 2","marks":2,"permittedMarks":[0,2]},{"id":"part-3","verbatim":"Food 3","marks":2,"permittedMarks":[0,2]},{"id":"part-4","verbatim":"Food 4","marks":2,"permittedMarks":[0,2]},{"id":"part-5","verbatim":"Food 5","marks":2,"permittedMarks":[0,2]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Frying equipment",
+          "pages": [
+                4
+          ],
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.71805,
+                            0.13183,
+                            0.88673,
+                            0.30226
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2021 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2021, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2021 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2021-cl-q2-b", topicId: "lca-hotel-catering-and-tourism-0-0", conceptId: "lca-hotel-catering-and-tourism-frying-coatings",
+    section: "Q2", questionRef: "2021 CL Q2(b) — Reasons for coating",
+    stem: "Fast food outlets serve a range of coated and uncoated fried foods.",
+    questionText: "Explain why food is sometimes coated before it is fried.",
+    practiceFocus: "Reasons for coating",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect three reasons 3 @ 2 marks Add flavour, add texture, improve the appearance/add colour, protect the food, keep food together, add variety to the menu, etc.", marks: 6, permittedMarks: [0,2,4,6], parts: [{"id":"part-1","verbatim":"Reason 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Reason 2","marks":2,"permittedMarks":[0,2]},{"id":"part-3","verbatim":"Reason 3","marks":2,"permittedMarks":[0,2]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2021, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2021 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2021-cl-q2-b-2", topicId: "lca-hotel-catering-and-tourism-0-0", conceptId: "lca-hotel-catering-and-tourism-frying-coatings",
+    section: "Q2", questionRef: "2021 CL Q2(b) — Coatings",
+    stem: "Fast food outlets serve a range of coated and uncoated fried foods.",
+    questionText: "Name two coatings used for fried food.",
+    practiceFocus: "Coatings",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect two coatings 2 @ 2 marks Flour, egg and breadcrumbs, batter, cornflakes, etc.", marks: 4, permittedMarks: [0,2,4], parts: [{"id":"part-1","verbatim":"Coating 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Coating 2","marks":2,"permittedMarks":[0,2]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2021, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2021 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2021-cl-q2-c", topicId: "lca-hotel-catering-and-tourism-0-0", conceptId: "lca-hotel-catering-and-tourism-frying-terms",
+    section: "Q2", questionRef: "2021 CL Q2(c) — Shallow frying",
+    stem: "Fast food outlets serve a range of coated and uncoated fried foods.",
+    questionText: "Explain each of the following:",
+    practiceFocus: "Shallow frying",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Shallow frying Cooking in hot oil, small amount of oil, food is cooked through contact with the pan, food is turned to cook the other side.", marks: 4, contextNote: "Expect three explanations 3 @ 4 marks", permittedMarks: [0,4] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2021, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2021 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2021-cl-q2-c-2", topicId: "lca-hotel-catering-and-tourism-0-0", conceptId: "lca-hotel-catering-and-tourism-frying-terms",
+    section: "Q2", questionRef: "2021 CL Q2(c) — Stir frying",
+    stem: "Fast food outlets serve a range of coated and uncoated fried foods.",
+    questionText: "Explain each of the following:",
+    practiceFocus: "Stir frying",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Stir frying Cooking in hot oil, small amount of oil, food is tossed/stirred frequently, food cooks on the move.", marks: 4, contextNote: "Expect three explanations 3 @ 4 marks", permittedMarks: [0,4] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2021, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2021 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2021-cl-q2-c-3", topicId: "lca-hotel-catering-and-tourism-0-0", conceptId: "lca-hotel-catering-and-tourism-frying-terms",
+    section: "Q2", questionRef: "2021 CL Q2(c) — Non-stick wok",
+    stem: "Fast food outlets serve a range of coated and uncoated fried foods.",
+    questionText: "Explain each of the following:",
+    practiceFocus: "Non-stick wok",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Non-stick wok Rounded/flat bottom pan shaped/with high sides, coated to prevent food sticking and burning.", marks: 4, contextNote: "Expect three explanations 3 @ 4 marks", permittedMarks: [0,4] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2021, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2021 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2021-cl-q2-d", topicId: "lca-hotel-catering-and-tourism-0-0", conceptId: "lca-hotel-catering-and-tourism-frying-temperature",
+    section: "Q2", questionRef: "2021 CL Q2(d)",
+    stem: "Fast food outlets serve a range of coated and uncoated fried foods.",
+    questionText: "Outline why oil should be at the correct temperature when frying food.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect three reasons 3 @ 3 marks Oil that is too cold is absorbed making food greasy, oil that is too hot burns food/food cooks on the outside before the inside is fully cooked, oil that is too hot can go on fire, oil that is too hot can cause serious burns, etc.", marks: 9, permittedMarks: [0,3,6,9], parts: [{"id":"part-1","verbatim":"Reason 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Reason 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Reason 3","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2021, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2021 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2021-cl-q2-e", topicId: "lca-hotel-catering-and-tourism-0-0", conceptId: "lca-hotel-catering-and-tourism-frying-safety",
+    section: "Q2", questionRef: "2021 CL Q2(e)",
+    stem: "Fast food outlets serve a range of coated and uncoated fried foods.",
+    questionText: "Describe three safety guidelines to follow when using a deep fat fryer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect three guidelines 3 @ 3 marks Follow manufactures instructions, ensure appliance is wired correctly, remember appliance gets hot, be careful with hot oil, do not use with wet hands, unplug before cleaning, do not immerse base in water, do not overfill/be aware of maximum load line, etc.", marks: 9, permittedMarks: [0,3,6,9], parts: [{"id":"part-1","verbatim":"Guideline 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Guideline 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Guideline 3","marks":3,"permittedMarks":[0,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Deep fat fryer",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.75518,
+                            0.67375,
+                            0.8869,
+                            0.76876
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2021 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2021, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2021 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2021-cl-q3-a", topicId: "lca-hotel-catering-and-tourism-1-0", conceptId: "lca-hotel-catering-and-tourism-breakfast-beverages",
+    section: "Q3", questionRef: "2021 CL Q3(a)",
+    stem: "Hotels offer a wide variety of beverages and breakfast food items on their breakfast menus.",
+    questionText: "List four different beverages commonly served at breakfast.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect four different beverages 4 @ 1 mark each Regular tea, fruit tea, green tea, mint tea, regular coffee, espresso, cappuccino, latte, hot chocolate, orange juice, apple juice, water, etc.", marks: 4, permittedMarks: [0,1,2,3,4], parts: [{"id":"part-1","verbatim":"Beverage 1","marks":1,"permittedMarks":[0,1]},{"id":"part-2","verbatim":"Beverage 2","marks":1,"permittedMarks":[0,1]},{"id":"part-3","verbatim":"Beverage 3","marks":1,"permittedMarks":[0,1]},{"id":"part-4","verbatim":"Beverage 4","marks":1,"permittedMarks":[0,1]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Breakfast beverages",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.72578,
+                            0.25178,
+                            0.86523,
+                            0.39549
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2021 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2021, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2021 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2021-cl-q3-b", topicId: "lca-hotel-catering-and-tourism-1-0", conceptId: "lca-hotel-catering-and-tourism-irish-breakfast",
+    section: "Q3", questionRef: "2021 CL Q3(b) — Irish breakfast",
+    stem: "Hotels offer a wide variety of beverages and breakfast food items on their breakfast menus.",
+    questionText: "Name four different food items found on an Irish breakfast menu and four different food items found on a continental breakfast menu.",
+    practiceFocus: "Irish breakfast",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect four different Irish breakfast food items 4 @ 2 marks Sausages, bacon, black pudding, white pudding, poached, fried, scrambled egg, mushrooms, grilled/ fried tomato, baked beans, porridge, fried potato, hash browns, etc.", marks: 8, permittedMarks: [0,2,4,6,8], parts: [{"id":"part-1","verbatim":"Food item 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Food item 2","marks":2,"permittedMarks":[0,2]},{"id":"part-3","verbatim":"Food item 3","marks":2,"permittedMarks":[0,2]},{"id":"part-4","verbatim":"Food item 4","marks":2,"permittedMarks":[0,2]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2021, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2021 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2021-cl-q3-b-2", topicId: "lca-hotel-catering-and-tourism-1-0", conceptId: "lca-hotel-catering-and-tourism-continental-breakfast",
+    section: "Q3", questionRef: "2021 CL Q3(b) — Continental breakfast",
+    stem: "Hotels offer a wide variety of beverages and breakfast food items on their breakfast menus.",
+    questionText: "Name four different food items found on an Irish breakfast menu and four different food items found on a continental breakfast menu.",
+    practiceFocus: "Continental breakfast",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect four different continental breakfast food items 4 @ 2 marks 1. Croissants, pain au chocolat, danish pastries, different types of breads/ baguettes, types of cereals, types of yogurt, fruit compote, types of fruit, fruit platter, fruit salad, sliced meats, hams, cheeses, cold sausage, smoked fish, sundried tomatoes, olives, cold boiled eggs, etc.", marks: 8, permittedMarks: [0,2,4,6,8], parts: [{"id":"part-1","verbatim":"Food item 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Food item 2","marks":2,"permittedMarks":[0,2]},{"id":"part-3","verbatim":"Food item 3","marks":2,"permittedMarks":[0,2]},{"id":"part-4","verbatim":"Food item 4","marks":2,"permittedMarks":[0,2]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2021, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2021 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2021-cl-q3-c", topicId: "lca-hotel-catering-and-tourism-1-0", conceptId: "lca-hotel-catering-and-tourism-room-service",
+    section: "Q3", questionRef: "2021 CL Q3(c)",
+    stem: "Hotels offer a wide variety of beverages and breakfast food items on their breakfast menus.",
+    questionText: "Explain the term ‘room service’.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect full explanation 1 @ 6 marks Facility available in hotels to order food/meals from hotel kitchen and have it delivered to customer to eat in their room, rooms are serviced as items/pillows/iron/ironing board/hairdryer are brought to room if requested, rooms are cleaned during the stay.", marks: 6, permittedMarks: [0,6] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2021, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2021 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2021-cl-q3-d", topicId: "lca-hotel-catering-and-tourism-1-0", conceptId: "lca-hotel-catering-and-tourism-breakfast-menu",
+    section: "Q3", questionRef: "2021 CL Q3(d)",
+    stem: "Hotels offer a wide variety of beverages and breakfast food items on their breakfast menus.",
+    questionText: "Describe the factors a head chef should consider when planning hotel breakfast menus.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 18,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect six factors 6 @ 3 marks each Quality / star rating of the hotel, chef’s preferences, cost of ingredients, space available to serve breakfasts, number of guests in the hotel, skills of the staff, number of staff employed, customer age/tastes/likes/dislikes, customer special diets, time of the year, availability of foods, variety of food, environmental considerations organic/local, etc.", marks: 18, permittedMarks: [0,3,6,9,12,15,18], parts: [{"id":"part-1","verbatim":"Factor 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Factor 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Factor 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Factor 4","marks":3,"permittedMarks":[0,3]},{"id":"part-5","verbatim":"Factor 5","marks":3,"permittedMarks":[0,3]},{"id":"part-6","verbatim":"Factor 6","marks":3,"permittedMarks":[0,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Hotel breakfast",
+          "pages": [
+                7
+          ],
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.74947,
+                            0.13824,
+                            0.88522,
+                            0.24905
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2021 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2021, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2021 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2021-cl-q3-e", topicId: "lca-hotel-catering-and-tourism-1-0", conceptId: "lca-hotel-catering-and-tourism-vegan-breakfast",
+    section: "Q3", questionRef: "2021 CL Q3(e)",
+    stem: "Hotels offer a wide variety of beverages and breakfast food items on their breakfast menus.",
+    questionText: "Outline how a breakfast menu could be adapted to meet the needs of a vegan customer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect two points 2 @ 3 marks each Omelettes/scrambled egg made with egg substitutes, nut/oat/soya milk provided to use with cereals, vegan cheese used, ready-made/processed vegan alternatives e.g. sausages provided, provide vegetable based dishes courses, care taken to check for and exclude hidden meat/animal foods,etc.", marks: 6, permittedMarks: [0,3,6], parts: [{"id":"part-1","verbatim":"Adaptation 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Adaptation 2","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2021, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2021 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2021-cl-q4-a", topicId: "lca-hotel-catering-and-tourism-1-0", conceptId: "lca-hotel-catering-and-tourism-healthy-lunch",
+    section: "Q4", questionRef: "2021 CL Q4(a) — Lunch dishes",
+    stem: "As part of your school’s HEALTHY EATING WEEK, your class have been asked to complete a cookery demonstration of healthy lunch dishes.",
+    questionText: "Name two lunch dishes that are suitable for the HEALTHY EATING WEEK demonstration.",
+    practiceFocus: "Lunch dishes",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect two lunch dishes 2 @ 2 marks each", marks: 4, permittedMarks: [0,2,4], parts: [{"id":"part-1","verbatim":"Lunch dish 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Lunch dish 2","marks":2,"permittedMarks":[0,2]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Healthy Eating Week",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.13776,
+                            0.11401,
+                            0.85011,
+                            0.23753
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2021 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2021, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2021 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2021-cl-q4-a-2", topicId: "lca-hotel-catering-and-tourism-1-0", conceptId: "lca-hotel-catering-and-tourism-healthy-lunch",
+    section: "Q4", questionRef: "2021 CL Q4(a) — Suitability",
+    stem: "As part of your school’s HEALTHY EATING WEEK, your class have been asked to complete a cookery demonstration of healthy lunch dishes. Name two lunch dishes that are suitable for the HEALTHY EATING WEEK demonstration.",
+    questionText: "Give a reason why each dish is suitable.",
+    practiceFocus: "Suitability",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect any two relevant reasons 2 @ 3 marks each Healthy choice, easy to cook, suit the skills in the class, reasonable cost, easy to get the ingredients, suit the tastes of the target audience, etc.", marks: 6, permittedMarks: [0,3,6], parts: [{"id":"part-1","verbatim":"Reason 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Reason 2","marks":3,"permittedMarks":[0,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Healthy Eating Week",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.13776,
+                            0.11401,
+                            0.85011,
+                            0.23753
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2021 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2021, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2021 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2021-cl-q4-b", topicId: "lca-hotel-catering-and-tourism-1-0", conceptId: "lca-hotel-catering-and-tourism-recipe-sources",
+    section: "Q4", questionRef: "2021 CL Q4(b)",
+    stem: "As part of your school’s HEALTHY EATING WEEK, your class have been asked to complete a cookery demonstration of healthy lunch dishes.",
+    questionText: "Recommend two sources of information which could be used when selecting the dishes to cook.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect two sources of information 2 @ 3 marks each Home Economics text books, Teacher’s opinion/recommendations, cookery books, internet recipe searches, cookery websites, social media sites, cookery programmes, etc.", marks: 6, permittedMarks: [0,3,6], parts: [{"id":"part-1","verbatim":"Source 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Source 2","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2021, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2021 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2021-cl-q4-c", topicId: "lca-hotel-catering-and-tourism-1-0", conceptId: "lca-hotel-catering-and-tourism-event-advertising",
+    section: "Q4", questionRef: "2021 CL Q4(c)",
+    stem: "As part of your school’s HEALTHY EATING WEEK, your class have been asked to complete a cookery demonstration of healthy lunch dishes.",
+    questionText: "Suggest how HEALTHY EATING WEEK could be advertised among the school community.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect four suggestions 4 @ 2 marks each Posters in school, intercom announcements, students visit classrooms, mentioned on school website, mentioned on school app, word of mouth, email to parents, teachers pass on information to classes and students, etc.", marks: 8, permittedMarks: [0,2,4,6,8], parts: [{"id":"part-1","verbatim":"Suggestion 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Suggestion 2","marks":2,"permittedMarks":[0,2]},{"id":"part-3","verbatim":"Suggestion 3","marks":2,"permittedMarks":[0,2]},{"id":"part-4","verbatim":"Suggestion 4","marks":2,"permittedMarks":[0,2]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2021, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2021 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2021-cl-q4-d", topicId: "lca-hotel-catering-and-tourism-1-0", conceptId: "lca-hotel-catering-and-tourism-cookery-demonstration",
+    section: "Q4", questionRef: "2021 CL Q4(d)",
+    stem: "As part of your school’s HEALTHY EATING WEEK, your class have been asked to complete a cookery demonstration of healthy lunch dishes.",
+    questionText: "Describe the tasks to be carried out before the cookery demonstration and on the day of the cookery demonstration.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 18,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect six tasks 6 @ 3 marks each Before the cookery demonstration Research healthy eating/diets/dishes, select the venue/date/day/time, allocate the tasks, organise tickets, invite guests, choose the dishes, practice cooking the selected dishes, purchase the ingredients, draw up a work plan, gather the equipment, set up the venue, etc. On the day of the cookery demonstration Set up the unit, set up the venue, welcome/seat guests, prepare ingredients in advance, cook any advance dishes needed, perform the demonstration, wash up/tidy, serve if required, evaluate, etc.", marks: 18, contextNote: "Give tasks for both stages. The scheme sets one total of six tasks across the two stages.", permittedMarks: [0,3,6,9,12,15,18], parts: [{"id":"part-1","verbatim":"Task 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Task 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Task 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Task 4","marks":3,"permittedMarks":[0,3]},{"id":"part-5","verbatim":"Task 5","marks":3,"permittedMarks":[0,3]},{"id":"part-6","verbatim":"Task 6","marks":3,"permittedMarks":[0,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Cookery demonstration",
+          "pages": [
+                9
+          ],
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.67706,
+                            0.43705,
+                            0.88808,
+                            0.53492
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2021 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2021, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2021 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2021-cl-q4-e", topicId: "lca-hotel-catering-and-tourism-1-0", conceptId: "lca-hotel-catering-and-tourism-event-evaluation",
+    section: "Q4", questionRef: "2021 CL Q4(e)",
+    stem: "As part of your school’s HEALTHY EATING WEEK, your class have been asked to complete a cookery demonstration of healthy lunch dishes.",
+    questionText: "Suggest how you would evaluate the success of HEALTHY EATING WEEK.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect two points 2 @ 4 marks each Reflect on the challenges, consider the success of the food demonstration/quality of the food, comments/reactions of the class group, comments of the teacher, reaction of audience, questionnaire, comment box, comments from principal, comments from other teachers, number of people who heard about it, online likes, survey if people changed their eating habits, etc.", marks: 8, permittedMarks: [0,4,8], parts: [{"id":"part-1","verbatim":"Point 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Point 2","marks":4,"permittedMarks":[0,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2021, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2021 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2021-cl-q5-a", topicId: "lca-hotel-catering-and-tourism-2-0", conceptId: "lca-hotel-catering-and-tourism-hotel-promotion",
+    section: "Q5", questionRef: "2021 CL Q5(a) — Promotional text messages",
+    stem: "Hotels often promote special offers by sending text messages to previous customers.",
+    questionText: "Suggest why The River Hotel has chosen to send promotional text messages to previous customers.",
+    practiceFocus: "Promotional text messages",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect four reasons 4 @ 2 marks each Texts are cheap to send, texts are fast for staff to use, focused advertising always works best/previous customers already know the hotel, previous residents may have enjoyed their stay so they would want to return, encourage staycationing, build publicity for the hotel, reminder customers that the hotel is open, etc.", marks: 8, permittedMarks: [0,2,4,6,8], parts: [{"id":"part-1","verbatim":"Reason 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Reason 2","marks":2,"permittedMarks":[0,2]},{"id":"part-3","verbatim":"Reason 3","marks":2,"permittedMarks":[0,2]},{"id":"part-4","verbatim":"Reason 4","marks":2,"permittedMarks":[0,2]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "The River Hotel",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.25369,
+                            0.17577,
+                            0.80138,
+                            0.37173
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2021 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2021, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2021 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2021-cl-q5-a-2", topicId: "lca-hotel-catering-and-tourism-2-0", conceptId: "lca-hotel-catering-and-tourism-hotel-promotion",
+    section: "Q5", questionRef: "2021 CL Q5(a) — Other methods",
+    stem: "Hotels often promote special offers by sending text messages to previous customers.",
+    questionText: "Name two other methods used to promote special offers.",
+    practiceFocus: "Other methods",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect two methods 2 @ 2 marks each Hotel website, pop up ads on internet, TV advertising, radio advertising, magazine ads, flyers in hotel/local area, posters in hotel/local area, email shot, posts on social media, etc.", marks: 4, permittedMarks: [0,2,4], parts: [{"id":"part-1","verbatim":"Method 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Method 2","marks":2,"permittedMarks":[0,2]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "The River Hotel",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.25369,
+                            0.17577,
+                            0.80138,
+                            0.37173
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2021 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2021, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2021 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2021-cl-q5-b", topicId: "lca-hotel-catering-and-tourism-2-0", conceptId: "lca-hotel-catering-and-tourism-family-offers",
+    section: "Q5", questionRef: "2021 CL Q5(b)",
+    stem: "Hotels often promote special offers by sending text messages to previous customers.",
+    questionText: "Suggest why this hotel break would appeal to families with young children.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect four relevant reasons 4 @ 3 marks each Good value/special offer, kids’ activities, supervision provided by kids’ club, under 12 s free, family rooms available, family bonding time, relieve stresses etc.", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Reason 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Reason 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Reason 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Reason 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "The River Hotel",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.25369,
+                            0.17577,
+                            0.80138,
+                            0.37173
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2021 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2021, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2021 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2021-cl-q5-c", topicId: "lca-hotel-catering-and-tourism-2-0", conceptId: "lca-hotel-catering-and-tourism-hotel-bookings",
+    section: "Q5", questionRef: "2021 CL Q5(c) — Methods",
+    stem: "Hotels often promote special offers by sending text messages to previous customers.",
+    questionText: "State two different methods of booking hotel accommodation and give one advantage of each method.",
+    practiceFocus: "Methods",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect two methods 2 @ 2 marks each Methods of making hotel reservation over the phone, on the internet, by post, in person, etc.", marks: 4, permittedMarks: [0,2,4], parts: [{"id":"part-1","verbatim":"Method 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Method 2","marks":2,"permittedMarks":[0,2]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2021, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2021 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2021-cl-q5-c-2", topicId: "lca-hotel-catering-and-tourism-2-0", conceptId: "lca-hotel-catering-and-tourism-hotel-bookings",
+    section: "Q5", questionRef: "2021 CL Q5(c) — Advantages",
+    stem: "Hotels often promote special offers by sending text messages to previous customers.",
+    questionText: "State two different methods of booking hotel accommodation and give one advantage of each method.",
+    practiceFocus: "Advantages",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect two advantages 2 @ 3 marks each Advantages fast, easy, instant confirmation, useful if you don’t have a computer/internet access etc.", marks: 6, permittedMarks: [0,3,6], parts: [{"id":"part-1","verbatim":"Advantage 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Advantage 2","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2021, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2021 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2021-cl-q5-d", topicId: "lca-hotel-catering-and-tourism-2-0", conceptId: "lca-hotel-catering-and-tourism-hotel-terms",
+    section: "Q5", questionRef: "2021 CL Q5(d) — B&B",
+    stem: "Hotels often promote special offers by sending text messages to previous customers.",
+    questionText: "Explain the following terms:",
+    practiceFocus: "B&B",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "B&B Accommodation term bed and breakfast, room and breakfast included in price", marks: 4, contextNote: "Expect three explanations 3 @ 4 marks each", permittedMarks: [0,4] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "The River Hotel",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.25369,
+                            0.17577,
+                            0.80138,
+                            0.37173
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2021 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2021, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2021 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2021-cl-q5-d-2", topicId: "lca-hotel-catering-and-tourism-2-0", conceptId: "lca-hotel-catering-and-tourism-hotel-terms",
+    section: "Q5", questionRef: "2021 CL Q5(d) — pps",
+    stem: "Hotels often promote special offers by sending text messages to previous customers.",
+    questionText: "Explain the following terms:",
+    practiceFocus: "pps",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "pps per person sharing, price given is per person sharing a room.", marks: 4, contextNote: "Expect three explanations 3 @ 4 marks each", permittedMarks: [0,4] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "The River Hotel",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.25369,
+                            0.17577,
+                            0.80138,
+                            0.37173
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2021 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2021, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2021 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2021-cl-q5-d-3", topicId: "lca-hotel-catering-and-tourism-2-0", conceptId: "lca-hotel-catering-and-tourism-hotel-terms",
+    section: "Q5", questionRef: "2021 CL Q5(d) — Limited availability",
+    stem: "Hotels often promote special offers by sending text messages to previous customers.",
+    questionText: "Explain the following terms:",
+    practiceFocus: "Limited availability",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Limited availability There is a small number of places available, it encourages booking - as first come first served.", marks: 4, contextNote: "Expect three explanations 3 @ 4 marks each", permittedMarks: [0,4] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "The River Hotel",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.25369,
+                            0.17577,
+                            0.80138,
+                            0.37173
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2021 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2021, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2021 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2021-cl-q5-e", topicId: "lca-hotel-catering-and-tourism-2-0", conceptId: "lca-hotel-catering-and-tourism-failte-ireland",
+    section: "Q5", questionRef: "2021 CL Q5(e)",
+    stem: "Hotels often promote special offers by sending text messages to previous customers.",
+    questionText: "State the role of Fáilte Ireland.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect description of role 1 @ 4 marks Organisation responsible for promotion of tourism, supporting/advising Irish tourist industry, providing tourist information.", marks: 4, permittedMarks: [0,4] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Fáilte Ireland",
+          "pages": [
+                11
+          ],
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0.66362,
+                            0.86461,
+                            0.90051,
+                            0.90261
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2021 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2021, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2021 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2021-cl-q6-a", topicId: "lca-hotel-catering-and-tourism-2-0", conceptId: "lca-hotel-catering-and-tourism-hotel-reception",
+    section: "Q6", questionRef: "2021 CL Q6(a)",
+    stem: "The hotel receptionist is a key member of the hospitality staff in a hotel.",
+    questionText: "Describe four duties of hotel receptionists.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect description of four duties 4 @ 3 marks each Answer phones, takes reservations, welcomes guests, check in/check out guests, finalise bills, take payment, complete paperwork/ administration, handle queries/requests, solve issues, handle complaints, etc.", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Duty 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Duty 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Duty 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Duty 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Hotel reception",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.63254,
+                            0.08575,
+                            0.8827,
+                            0.17423
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2021 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2021, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2021 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2021-cl-q6-b", topicId: "lca-hotel-catering-and-tourism-2-0", conceptId: "lca-hotel-catering-and-tourism-hotel-careers",
+    section: "Q6", questionRef: "2021 CL Q6(b)",
+    stem: "The hotel receptionist is a key member of the hospitality staff in a hotel.",
+    questionText: "Name four other careers in the hotel industry.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect four careers 4 @ 2 marks each Hotel manager, bar staff, waitress/waiter, chef, kitchen porter, chambermaid, etc.", marks: 8, permittedMarks: [0,2,4,6,8], parts: [{"id":"part-1","verbatim":"Career 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Career 2","marks":2,"permittedMarks":[0,2]},{"id":"part-3","verbatim":"Career 3","marks":2,"permittedMarks":[0,2]},{"id":"part-4","verbatim":"Career 4","marks":2,"permittedMarks":[0,2]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2021, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2021 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2021-cl-q6-c", topicId: "lca-hotel-catering-and-tourism-2-0", conceptId: "lca-hotel-catering-and-tourism-compliments",
+    section: "Q6", questionRef: "2021 CL Q6(c) — Steps in handling a compliment",
+    stem: "The hotel receptionist is a key member of the hospitality staff in a hotel.",
+    questionText: "Outline the steps to be followed by a hotel receptionist when: 1. handling a compliment",
+    practiceFocus: "Steps in handling a compliment",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "1. Steps in handling a compliment Expect three steps 3 @ 2 marks each Listen to the customer, thank the customer, take notes/record, pass on the compliment to the person, pass on the compliment to the manager", marks: 6, permittedMarks: [0,2,4,6], parts: [{"id":"part-1","verbatim":"Step 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Step 2","marks":2,"permittedMarks":[0,2]},{"id":"part-3","verbatim":"Step 3","marks":2,"permittedMarks":[0,2]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2021, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2021 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2021-cl-q6-c-2", topicId: "lca-hotel-catering-and-tourism-2-0", conceptId: "lca-hotel-catering-and-tourism-complaints",
+    section: "Q6", questionRef: "2021 CL Q6(c) — Steps in handling a complaint",
+    stem: "The hotel receptionist is a key member of the hospitality staff in a hotel.",
+    questionText: "Outline the steps to be followed by a hotel receptionist when: 2. handling a complaint from a hotel guest.",
+    practiceFocus: "Steps in handling a complaint",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "2. Steps in handling a complaint Expect four steps 4 @ 2 marks each Listen to the customer, remain polite, thank the customer, take notes/record, try to solve the issue immediately if possible, offer repeat service/money back/compensation, call the manager if necessary, etc.", marks: 8, permittedMarks: [0,2,4,6,8], parts: [{"id":"part-1","verbatim":"Step 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Step 2","marks":2,"permittedMarks":[0,2]},{"id":"part-3","verbatim":"Step 3","marks":2,"permittedMarks":[0,2]},{"id":"part-4","verbatim":"Step 4","marks":2,"permittedMarks":[0,2]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2021, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2021 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2021-cl-q6-d", topicId: "lca-hotel-catering-and-tourism-2-0", conceptId: "lca-hotel-catering-and-tourism-tourism-jobs",
+    section: "Q6", questionRef: "2021 CL Q6(d)",
+    stem: "The hotel receptionist is a key member of the hospitality staff in a hotel.",
+    questionText: "Outline the personal qualities needed to work in the tourism industry.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect five qualities 5 @ 2 marks each Warm/friendly, outgoing/good with people. clear/effective communicator, punctual, eye for detail, hard worker, work well and calmly in a busy environment, etc.", marks: 10, permittedMarks: [0,2,4,6,8,10], parts: [{"id":"part-1","verbatim":"Quality 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Quality 2","marks":2,"permittedMarks":[0,2]},{"id":"part-3","verbatim":"Quality 3","marks":2,"permittedMarks":[0,2]},{"id":"part-4","verbatim":"Quality 4","marks":2,"permittedMarks":[0,2]},{"id":"part-5","verbatim":"Quality 5","marks":2,"permittedMarks":[0,2]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2021, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2021 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2021-cl-q6-e", topicId: "lca-hotel-catering-and-tourism-2-0", conceptId: "lca-hotel-catering-and-tourism-hospitality",
+    section: "Q6", questionRef: "2021 CL Q6(e)",
+    stem: "The hotel receptionist is a key member of the hospitality staff in a hotel.",
+    questionText: "Explain what is meant by the term ‘hospitality’ in tourism.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect full explanation 1 @ 6 marks Customers/ guests treated with genuine warmth and welcome, all of customers’ needs met in a comfortable efficient way.", marks: 6, permittedMarks: [0,6] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2021, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2021 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2021-cl-q7-a", topicId: "lca-hotel-catering-and-tourism-3-0", conceptId: "lca-hotel-catering-and-tourism-diet-health",
+    section: "Q7", questionRef: "2021 CL Q7(a)",
+    stem: "Being overweight and obese carries many health risks.",
+    questionText: "Outline the health risks associated with being overweight and obese.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect three health risks 3 @ 2 marks each Increased risk of diabetes, increased risk heart disease, increased risk stroke, increased risk high blood pressure, joint issues, mobility issues, arthritis, stress, mental health issues, esteem issues, sores/rashes on skin, etc.", marks: 6, permittedMarks: [0,2,4,6], parts: [{"id":"part-1","verbatim":"Risk 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Risk 2","marks":2,"permittedMarks":[0,2]},{"id":"part-3","verbatim":"Risk 3","marks":2,"permittedMarks":[0,2]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2021, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2021 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2021-cl-q7-b", topicId: "lca-hotel-catering-and-tourism-3-0", conceptId: "lca-hotel-catering-and-tourism-diet-health",
+    section: "Q7", questionRef: "2021 CL Q7(b) — Lifestyle changes",
+    stem: "Being overweight and obese carries many health risks.",
+    questionText: "Describe the lifestyle changes and the dietary changes you would recommend to someone who wishes to lose weight.",
+    practiceFocus: "Lifestyle changes",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect three lifestyle changes 3 @ 2 marks each Lifestyle, try to increase daily activity, exercise regularly, use a fitness tracker/app, avoid alcohol, get enough sleep/have regular sleep routine, avoid takeaways/ ready meals/ processed food and cook from scratch, avoid snacking/eat regular meals during the day etc.", marks: 6, permittedMarks: [0,2,4,6], parts: [{"id":"part-1","verbatim":"Change 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Change 2","marks":2,"permittedMarks":[0,2]},{"id":"part-3","verbatim":"Change 3","marks":2,"permittedMarks":[0,2]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2021, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2021 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2021-cl-q7-b-2", topicId: "lca-hotel-catering-and-tourism-3-0", conceptId: "lca-hotel-catering-and-tourism-diet-health",
+    section: "Q7", questionRef: "2021 CL Q7(b) — Dietary changes",
+    stem: "Being overweight and obese carries many health risks.",
+    questionText: "Describe the lifestyle changes and the dietary changes you would recommend to someone who wishes to lose weight.",
+    practiceFocus: "Dietary changes",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect three dietary changes 3 @ 2 marks each Diet, reduce fat/fried food/ steam/boil instead, avoid sugary drinks/choose water/milk instead, eat more fruit and vegetables, avoid takeaways/ready meals/ processed food and cook from scratch, increase fibre intake, avoid snacking/ eat regularly during the day choose low gi foods, etc.", marks: 6, permittedMarks: [0,2,4,6], parts: [{"id":"part-1","verbatim":"Change 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Change 2","marks":2,"permittedMarks":[0,2]},{"id":"part-3","verbatim":"Change 3","marks":2,"permittedMarks":[0,2]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2021, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2021 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2021-cl-q7-c", topicId: "lca-hotel-catering-and-tourism-3-0", conceptId: "lca-hotel-catering-and-tourism-healthy-menus",
+    section: "Q7", questionRef: "2021 CL Q7(c) — Lunch Menu",
+    stem: "Being overweight and obese carries many health risks.",
+    questionText: "Plan a two course lunch menu and a two course dinner menu suitable for a person who wishes to reduce their risk of being overweight/obese.",
+    practiceFocus: "Lunch Menu",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Lunch Menu Expect starter/dessert @ 2 marks Expect main course @ 4 marks Balance @ 2 marks Menu related to diet @ 4 marks", marks: 12, permittedMarks: [0,2,4,6,8,10,12], parts: [{"id":"part-1","verbatim":"Starter / dessert","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Main course","marks":4,"permittedMarks":[0,4]},{"id":"part-3","verbatim":"Balance","marks":2,"permittedMarks":[0,2]},{"id":"part-4","verbatim":"Suitability","marks":4,"permittedMarks":[0,4]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Lunch Menu",
+          "pages": [
+                15
+          ],
+          "regions": [
+                {
+                      "p": 15,
+                      "r": [
+                            0.19321,
+                            0.11164,
+                            0.88539,
+                            0.40024
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2021 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2021, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2021 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2021-cl-q7-c-2", topicId: "lca-hotel-catering-and-tourism-3-0", conceptId: "lca-hotel-catering-and-tourism-healthy-menus",
+    section: "Q7", questionRef: "2021 CL Q7(c) — Dinner Menu",
+    stem: "Being overweight and obese carries many health risks.",
+    questionText: "Plan a two course lunch menu and a two course dinner menu suitable for a person who wishes to reduce their risk of being overweight/obese.",
+    practiceFocus: "Dinner Menu",
+    tariffModel: {"kind":"fixed"}, totalMarks: 14,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Format @ 2 marks Dinner Menu Expect starter/dessert @ 2 marks Expect main course @ 4 marks Balance @ 2 marks Menu related to diet @ 4 marks", marks: 14, contextNote: "The format mark applies once across both menus. Count it here.", permittedMarks: [0,2,4,6,8,10,12,14], parts: [{"id":"part-1","verbatim":"Format","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Starter / dessert","marks":2,"permittedMarks":[0,2]},{"id":"part-3","verbatim":"Main course","marks":4,"permittedMarks":[0,4]},{"id":"part-4","verbatim":"Balance","marks":2,"permittedMarks":[0,2]},{"id":"part-5","verbatim":"Suitability","marks":4,"permittedMarks":[0,4]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Dinner Menu",
+          "pages": [
+                15
+          ],
+          "regions": [
+                {
+                      "p": 15,
+                      "r": [
+                            0.19321,
+                            0.41568,
+                            0.88539,
+                            0.70309
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2021 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2021, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2021 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2021-cl-q7-d", topicId: "lca-hotel-catering-and-tourism-3-0", conceptId: "lca-hotel-catering-and-tourism-nutritive-value",
+    section: "Q7", questionRef: "2021 CL Q7(d)",
+    stem: "Plan a two course lunch menu and a two course dinner menu suitable for a person who wishes to reduce their risk of being overweight/obese.",
+    questionText: "Evaluate the nutritive value of the dinner menu you have planned.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect two points 2 @ 3 marks each", marks: 6, permittedMarks: [0,3,6], parts: [{"id":"part-1","verbatim":"Point 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Point 2","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2021, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2021 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2021-cl-q8-a", topicId: "lca-hotel-catering-and-tourism-3-0", conceptId: "lca-hotel-catering-and-tourism-staple-foods",
+    section: "Q8", questionRef: "2021 CL Q8(a) — Country",
+    stem: "Staple foods such as potatoes, breads and other cereal foods make up a key part of diets worldwide.",
+    questionText: "Name a different country where each staple food listed below is widely used.",
+    practiceFocus: "Country",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect five different relevant countries 5 @ 2 marks each", marks: 10, permittedMarks: [0,2,4,6,8,10], parts: [{"id":"part-1","verbatim":"Potatoes","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Pasta","marks":2,"permittedMarks":[0,2]},{"id":"part-3","verbatim":"Rice","marks":2,"permittedMarks":[0,2]},{"id":"part-4","verbatim":"Noodles","marks":2,"permittedMarks":[0,2]},{"id":"part-5","verbatim":"Corn tortillas","marks":2,"permittedMarks":[0,2]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Staple foods",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.16599,
+                            0.11734,
+                            0.85296,
+                            0.28254
+                      ]
+                },
+                {
+                      "p": 16,
+                      "r": [
+                            0.14616,
+                            0.36461,
+                            0.89043,
+                            0.61876
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2021 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2021, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2021 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2021-cl-q8-a-2", topicId: "lca-hotel-catering-and-tourism-3-0", conceptId: "lca-hotel-catering-and-tourism-staple-foods",
+    section: "Q8", questionRef: "2021 CL Q8(a) — Dish",
+    stem: "Staple foods such as potatoes, breads and other cereal foods make up a key part of diets worldwide.",
+    questionText: "Suggest a different dish that can be made using each of the staple foods.",
+    practiceFocus: "Dish",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect five different correct dishes 5 @ 2 marks each", marks: 10, permittedMarks: [0,2,4,6,8,10], parts: [{"id":"part-1","verbatim":"Potatoes","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Pasta","marks":2,"permittedMarks":[0,2]},{"id":"part-3","verbatim":"Rice","marks":2,"permittedMarks":[0,2]},{"id":"part-4","verbatim":"Noodles","marks":2,"permittedMarks":[0,2]},{"id":"part-5","verbatim":"Corn tortillas","marks":2,"permittedMarks":[0,2]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Staple foods",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.16599,
+                            0.11734,
+                            0.85296,
+                            0.28254
+                      ]
+                },
+                {
+                      "p": 16,
+                      "r": [
+                            0.14616,
+                            0.36461,
+                            0.89043,
+                            0.61876
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2021 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2021, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2021 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2021-cl-q8-b", topicId: "lca-hotel-catering-and-tourism-3-0", conceptId: "lca-hotel-catering-and-tourism-staple-nutrients",
+    section: "Q8", questionRef: "2021 CL Q8(b) — Nutrients",
+    stem: "Staple foods such as potatoes, breads and other cereal foods make up a key part of diets worldwide.",
+    questionText: "Name two nutrients found in the staple foods listed above and give the function of each nutrient.",
+    practiceFocus: "Nutrients",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect two nutrients 2 @ 3 marks each Nutrient carbohydrate- starch, fibre, vitamin B, LBV protein, unsaturated fat, etc.", marks: 6, permittedMarks: [0,3,6], parts: [{"id":"part-1","verbatim":"Nutrient 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Nutrient 2","marks":3,"permittedMarks":[0,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Staple foods",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.16599,
+                            0.11734,
+                            0.85296,
+                            0.28254
+                      ]
+                },
+                {
+                      "p": 16,
+                      "r": [
+                            0.14616,
+                            0.36461,
+                            0.89043,
+                            0.61876
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2021 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2021, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2021 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2021-cl-q8-b-2", topicId: "lca-hotel-catering-and-tourism-3-0", conceptId: "lca-hotel-catering-and-tourism-staple-nutrients",
+    section: "Q8", questionRef: "2021 CL Q8(b) — Functions",
+    stem: "Staple foods such as potatoes, breads and other cereal foods make up a key part of diets worldwide.",
+    questionText: "Name two nutrients found in the staple foods listed above and give the function of each nutrient.",
+    practiceFocus: "Functions",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect two correct functions 2 @ 3 marks each Function Accept correct relevant function", marks: 6, permittedMarks: [0,3,6], parts: [{"id":"part-1","verbatim":"Function 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Function 2","marks":3,"permittedMarks":[0,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Staple foods",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.16599,
+                            0.11734,
+                            0.85296,
+                            0.28254
+                      ]
+                },
+                {
+                      "p": 16,
+                      "r": [
+                            0.14616,
+                            0.36461,
+                            0.89043,
+                            0.61876
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2021 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2021, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2021 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2021-cl-q8-c", topicId: "lca-hotel-catering-and-tourism-3-0", conceptId: "lca-hotel-catering-and-tourism-al-dente",
+    section: "Q8", questionRef: "2021 CL Q8(c)",
+    stem: "Staple foods such as potatoes, breads and other cereal foods make up a key part of diets worldwide.",
+    questionText: "Explain the term ‘al dente’.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect full explanation 1 @ 6 marks Term used to describe the correct cooking of pasta/vegetables, with a bite, cooked but firm texture, etc.", marks: 6, permittedMarks: [0,6] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2021, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2021 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2021-cl-q8-d", topicId: "lca-hotel-catering-and-tourism-3-0", conceptId: "lca-hotel-catering-and-tourism-staple-foods",
+    section: "Q8", questionRef: "2021 CL Q8(d)",
+    stem: "Staple foods such as potatoes, breads and other cereal foods make up a key part of diets worldwide.",
+    questionText: "Outline why different types of staple foods are popular across different countries and regions.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect four points 4 @ 3 marks each Tradition, climate /soil, income levels, beliefs, influence of foreign travel, peoples’ tastes, versatility, easy to store/long shelf life, etc.", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Point 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Point 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Point 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Point 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "World map",
+          "pages": [
+                17
+          ],
+          "regions": [
+                {
+                      "p": 17,
+                      "r": [
+                            0.63489,
+                            0.28207,
+                            0.85783,
+                            0.36722
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2021 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2019, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2019 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2019-cl-q1-a", topicId: "lca-hotel-catering-and-tourism-0-0", conceptId: "lca-hotel-catering-and-tourism-fast-food",
+    section: "Q1", questionRef: "2019 CL Q1(a)",
+    stem: "Coffee shops are a popular fast food option for customers who wish to eat out at lunchtime.",
+    questionText: "Name two other types of fast food outlets.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect names of two types of fast food outlets 2 @2 marks each pubs/ bars, delicatessens, mobile fast food outlets, take-aways.", marks: 4, permittedMarks: [0,2,4], parts: [{"id":"part-1","verbatim":"Outlet 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Outlet 2","marks":2,"permittedMarks":[0,2]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2019, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2019 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2019-cl-q1-b", topicId: "lca-hotel-catering-and-tourism-0-0", conceptId: "lca-hotel-catering-and-tourism-coffee-shop-food",
+    section: "Q1", questionRef: "2019 CL Q1(b) — Hot food items",
+    stem: "Coffee shops are a popular fast food option for customers who wish to eat out at lunchtime.",
+    questionText: "List four different hot food items and four different cold food items commonly sold in coffee shops.",
+    practiceFocus: "Hot food items",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect four different hot food items 4 @2 marks each hot – soup, toasted sandwiches, paninis, wraps, quiche, lasagne, croissants, scones, fruit crumbles, etc.", marks: 8, permittedMarks: [0,2,4,6,8], parts: [{"id":"part-1","verbatim":"Food item 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Food item 2","marks":2,"permittedMarks":[0,2]},{"id":"part-3","verbatim":"Food item 3","marks":2,"permittedMarks":[0,2]},{"id":"part-4","verbatim":"Food item 4","marks":2,"permittedMarks":[0,2]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2019, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2019 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2019-cl-q1-b-2", topicId: "lca-hotel-catering-and-tourism-0-0", conceptId: "lca-hotel-catering-and-tourism-coffee-shop-food",
+    section: "Q1", questionRef: "2019 CL Q1(b) — Cold food items",
+    stem: "Coffee shops are a popular fast food option for customers who wish to eat out at lunchtime.",
+    questionText: "List four different hot food items and four different cold food items commonly sold in coffee shops.",
+    practiceFocus: "Cold food items",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect four different cold food items 4 @2 marks each cold- croissants, scones, cookies, cakes, sandwiches, wraps, salads, etc.", marks: 8, permittedMarks: [0,2,4,6,8], parts: [{"id":"part-1","verbatim":"Food item 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Food item 2","marks":2,"permittedMarks":[0,2]},{"id":"part-3","verbatim":"Food item 3","marks":2,"permittedMarks":[0,2]},{"id":"part-4","verbatim":"Food item 4","marks":2,"permittedMarks":[0,2]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2019, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2019 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2019-cl-q1-c", topicId: "lca-hotel-catering-and-tourism-0-0", conceptId: "lca-hotel-catering-and-tourism-coffee-shop-profile",
+    section: "Q1", questionRef: "2019 CL Q1(c) — Opening hours",
+    stem: "Coffee shops are a popular fast food option for customers who wish to eat out at lunchtime.",
+    questionText: "Draw up a profile of a coffee shop under the following headings:",
+    practiceFocus: "Opening hours",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Opening hours Expect two points 2 @2 marks each opening time, closing time, open late on some evenings, opening times in shopping centres determined by shopping centre opening and closing times, opening times to suit peak passing trade/ events /higher footfall, etc.", marks: 4, permittedMarks: [0,2,4], parts: [{"id":"part-1","verbatim":"Point 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Point 2","marks":2,"permittedMarks":[0,2]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Coffee shop",
+          "pages": [
+                2
+          ],
+          "regions": [
+                {
+                      "p": 2,
+                      "r": [
+                            0.41161,
+                            0.57363,
+                            0.89547,
+                            0.75297
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2019 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2019, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2019 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2019-cl-q1-c-2", topicId: "lca-hotel-catering-and-tourism-0-0", conceptId: "lca-hotel-catering-and-tourism-coffee-shop-profile",
+    section: "Q1", questionRef: "2019 CL Q1(c) — Style of Service",
+    stem: "Coffee shops are a popular fast food option for customers who wish to eat out at lunchtime.",
+    questionText: "Draw up a profile of a coffee shop under the following headings:",
+    practiceFocus: "Style of Service",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Style of Service Expect two points 2 @2 marks each self-service, counter service, waitress / table service,", marks: 4, permittedMarks: [0,2,4], parts: [{"id":"part-1","verbatim":"Point 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Point 2","marks":2,"permittedMarks":[0,2]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Coffee shop",
+          "pages": [
+                2
+          ],
+          "regions": [
+                {
+                      "p": 2,
+                      "r": [
+                            0.41161,
+                            0.57363,
+                            0.89547,
+                            0.75297
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2019 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2019, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2019 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2019-cl-q1-c-3", topicId: "lca-hotel-catering-and-tourism-0-0", conceptId: "lca-hotel-catering-and-tourism-coffee-shop-profile",
+    section: "Q1", questionRef: "2019 CL Q1(c) — Décor and furniture",
+    stem: "Coffee shops are a popular fast food option for customers who wish to eat out at lunchtime.",
+    questionText: "Draw up a profile of a coffee shop under the following headings:",
+    practiceFocus: "Décor and furniture",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Décor and furniture Expect two points 2 @2 marks each comfortable chairs, café tables of different sizes, relaxed décor, modern décor, interesting features, armchairs and coffee tables, etc.", marks: 4, permittedMarks: [0,2,4], parts: [{"id":"part-1","verbatim":"Point 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Point 2","marks":2,"permittedMarks":[0,2]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Coffee shop",
+          "pages": [
+                2
+          ],
+          "regions": [
+                {
+                      "p": 2,
+                      "r": [
+                            0.41161,
+                            0.57363,
+                            0.89547,
+                            0.75297
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2019 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2019, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2019 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2019-cl-q1-c-4", topicId: "lca-hotel-catering-and-tourism-0-0", conceptId: "lca-hotel-catering-and-tourism-coffee-shop-profile",
+    section: "Q1", questionRef: "2019 CL Q1(c) — Catering equipment used",
+    stem: "Coffee shops are a popular fast food option for customers who wish to eat out at lunchtime.",
+    questionText: "Draw up a profile of a coffee shop under the following headings:",
+    practiceFocus: "Catering equipment used",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Catering equipment used Expect two points 2 @2 marks each barista coffee machines, milk steamer, boiling water dispenser/ burco, microwave, oven, refrigerated units, toasters, hot plates, soup kettle, dishwasher, saucepans/frying pansetc.", marks: 4, permittedMarks: [0,2,4], parts: [{"id":"part-1","verbatim":"Point 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Point 2","marks":2,"permittedMarks":[0,2]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Coffee shop",
+          "pages": [
+                2
+          ],
+          "regions": [
+                {
+                      "p": 2,
+                      "r": [
+                            0.41161,
+                            0.57363,
+                            0.89547,
+                            0.75297
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2019 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2019, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2019 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2019-cl-q1-c-5", topicId: "lca-hotel-catering-and-tourism-0-0", conceptId: "lca-hotel-catering-and-tourism-coffee-shop-profile",
+    section: "Q1", questionRef: "2019 CL Q1(c) — Customer expectations",
+    stem: "Coffee shops are a popular fast food option for customers who wish to eat out at lunchtime.",
+    questionText: "Draw up a profile of a coffee shop under the following headings:",
+    practiceFocus: "Customer expectations",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Customer expectations Expect two points 2 @2 marks each fast efficient service, courteous staff, variety of teas / coffees, selection of food items, good quality food, safe premises, hygienic premises, value for money, loyalty schemes, free wifi, etc.", marks: 4, permittedMarks: [0,2,4], parts: [{"id":"part-1","verbatim":"Point 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Point 2","marks":2,"permittedMarks":[0,2]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Coffee shop",
+          "pages": [
+                2
+          ],
+          "regions": [
+                {
+                      "p": 2,
+                      "r": [
+                            0.41161,
+                            0.57363,
+                            0.89547,
+                            0.75297
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2019 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2019, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2019 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2019-cl-q1-d", topicId: "lca-hotel-catering-and-tourism-0-0", conceptId: "lca-hotel-catering-and-tourism-food-waste",
+    section: "Q1", questionRef: "2019 CL Q1(d)",
+    stem: "Coffee shops are a popular fast food option for customers who wish to eat out at lunchtime.",
+    questionText: "Describe how food waste can be reduced in coffee shops.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect two points 2 @5 marks each order wisely based on knowledge of customer base, efficient stock control, plan menus to use up leftovers, provide appropriate size portions, provide take home bags to customers, give left over food to charity etc.", marks: 10, permittedMarks: [0,5,10], parts: [{"id":"part-1","verbatim":"Point 1","marks":5,"permittedMarks":[0,5]},{"id":"part-2","verbatim":"Point 2","marks":5,"permittedMarks":[0,5]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2019, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2019 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2019-cl-q2-a", topicId: "lca-hotel-catering-and-tourism-0-0", conceptId: "lca-hotel-catering-and-tourism-poisoning-prevention",
+    section: "Q2", questionRef: "2019 CL Q2(a) — Cleaning",
+    stem: "Safefood Ireland promotes correct cleaning methods, chilling and cooking of food to reduce the risk of food poisoning.",
+    questionText: "Describe how to reduce the risk of food poisoning in fast food outlets when: cleaning, chilling and cooking food.",
+    practiceFocus: "Cleaning",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Cleaning Expect two points re cleaning 2 @ 2 marks each keep surfaces clean, use hot water and appropriate detergent for washing, empty bins regularly, use clean utensils and equipment, etc.", marks: 4, permittedMarks: [0,2,4], parts: [{"id":"part-1","verbatim":"Point 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Point 2","marks":2,"permittedMarks":[0,2]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Safefood",
+          "pages": [
+                4
+          ],
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.1512,
+                            0.10333,
+                            0.88539,
+                            0.38812
+                      ]
+                },
+                {
+                      "p": 4,
+                      "r": [
+                            0.78626,
+                            0.46318,
+                            0.90723,
+                            0.53302
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2019 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2019, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2019 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2019-cl-q2-a-2", topicId: "lca-hotel-catering-and-tourism-0-0", conceptId: "lca-hotel-catering-and-tourism-poisoning-prevention",
+    section: "Q2", questionRef: "2019 CL Q2(a) — Chilling food",
+    stem: "Safefood Ireland promotes correct cleaning methods, chilling and cooking of food to reduce the risk of food poisoning.",
+    questionText: "Describe how to reduce the risk of food poisoning in fast food outlets when: cleaning, chilling and cooking food.",
+    practiceFocus: "Chilling food",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Chilling food Expect two points re chilling food 2 @ 2 marks each store perishable food in the fridge, cool cooked food quickly, etc.", marks: 4, permittedMarks: [0,2,4], parts: [{"id":"part-1","verbatim":"Point 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Point 2","marks":2,"permittedMarks":[0,2]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Safefood",
+          "pages": [
+                4
+          ],
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.1512,
+                            0.10333,
+                            0.88539,
+                            0.38812
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2019 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2019, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2019 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2019-cl-q2-a-3", topicId: "lca-hotel-catering-and-tourism-0-0", conceptId: "lca-hotel-catering-and-tourism-poisoning-prevention",
+    section: "Q2", questionRef: "2019 CL Q2(a) — Cooking food",
+    stem: "Safefood Ireland promotes correct cleaning methods, chilling and cooking of food to reduce the risk of food poisoning.",
+    questionText: "Describe how to reduce the risk of food poisoning in fast food outlets when: cleaning, chilling and cooking food.",
+    practiceFocus: "Cooking food",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Cooking food Expect two points re cooking food 2 @ 2 marks each cook food thoroughly, check temp with temp probe, reheat fully, etc.", marks: 4, permittedMarks: [0,2,4], parts: [{"id":"part-1","verbatim":"Point 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Point 2","marks":2,"permittedMarks":[0,2]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Safefood",
+          "pages": [
+                4
+          ],
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.1512,
+                            0.10333,
+                            0.88539,
+                            0.38812
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2019 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2019, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2019 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2019-cl-q2-b", topicId: "lca-hotel-catering-and-tourism-0-0", conceptId: "lca-hotel-catering-and-tourism-food-poisoning",
+    section: "Q2", questionRef: "2019 CL Q2(b) — Groups most at risk",
+    stem: "Safefood Ireland promotes correct cleaning methods, chilling and cooking of food to reduce the risk of food poisoning.",
+    questionText: "Identify two groups of people most at risk from food poisoning and give two symptoms of food poisoning.",
+    practiceFocus: "Groups most at risk",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect two groups of people at risk of food poisoning 2 @ 2 marks each elderly people, pregnant women, children, those with a weakened immune system, etc.", marks: 4, permittedMarks: [0,2,4], parts: [{"id":"part-1","verbatim":"Group 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Group 2","marks":2,"permittedMarks":[0,2]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2019, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2019 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2019-cl-q2-b-2", topicId: "lca-hotel-catering-and-tourism-0-0", conceptId: "lca-hotel-catering-and-tourism-food-poisoning",
+    section: "Q2", questionRef: "2019 CL Q2(b) — Symptoms",
+    stem: "Safefood Ireland promotes correct cleaning methods, chilling and cooking of food to reduce the risk of food poisoning.",
+    questionText: "Identify two groups of people most at risk from food poisoning and give two symptoms of food poisoning.",
+    practiceFocus: "Symptoms",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect two symptoms of food poisoning 2 @ 2 marks each nausea, vomiting, abdominal cramps, diarrhoea, high temperature etc.", marks: 4, permittedMarks: [0,2,4], parts: [{"id":"part-1","verbatim":"Symptom 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Symptom 2","marks":2,"permittedMarks":[0,2]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2019, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2019 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2019-cl-q2-c", topicId: "lca-hotel-catering-and-tourism-0-0", conceptId: "lca-hotel-catering-and-tourism-bacteria",
+    section: "Q2", questionRef: "2019 CL Q2(c) — Food poisoning bacterium",
+    stem: "Safefood Ireland promotes correct cleaning methods, chilling and cooking of food to reduce the risk of food poisoning.",
+    questionText: "Name one food poisoning bacteria and describe the conditions needed for the growth of bacteria.",
+    practiceFocus: "Food poisoning bacterium",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect one food poisoning bacteria 1 @ 3 marks salmonella, listeria, E.coli, staphylococcus, etc.", marks: 3, permittedMarks: [0,3] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2019, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2019 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2019-cl-q2-c-2", topicId: "lca-hotel-catering-and-tourism-0-0", conceptId: "lca-hotel-catering-and-tourism-bacteria",
+    section: "Q2", questionRef: "2019 CL Q2(c) — Conditions for growth",
+    stem: "Safefood Ireland promotes correct cleaning methods, chilling and cooking of food to reduce the risk of food poisoning.",
+    questionText: "Name one food poisoning bacteria and describe the conditions needed for the growth of bacteria.",
+    practiceFocus: "Conditions for growth",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect description of three conditions 3 @ 3 marks each food, warmth, moisture, correct ph, correct oxygen level, time.", marks: 9, permittedMarks: [0,3,6,9], parts: [{"id":"part-1","verbatim":"Condition 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Condition 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Condition 3","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2019, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2019 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2019-cl-q2-d", topicId: "lca-hotel-catering-and-tourism-0-0", conceptId: "lca-hotel-catering-and-tourism-food-complaints",
+    section: "Q2", questionRef: "2019 CL Q2(d)",
+    stem: "Safefood Ireland promotes correct cleaning methods, chilling and cooking of food to reduce the risk of food poisoning.",
+    questionText: "Outline how a customer’s complaint about a food hygiene issue should be dealt with by staff in a fast food outlet.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect four points on dealing with a complaint 4 @ 3 marks each listen carefully, thank the customer, remain calm and polite, take notes if necessary, attempt to resolve the issue if required, call manager if necessary, offer repeat service, / product/ refund as appropriate, make a note of the time and date, take customer’s name, rectify the situation to avoid reoccurrence in the future,", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Point 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Point 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Point 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Point 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2019, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2019 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2019-cl-q2-e", topicId: "lca-hotel-catering-and-tourism-0-0", conceptId: "lca-hotel-catering-and-tourism-high-risk-food",
+    section: "Q2", questionRef: "2019 CL Q2(e) — Explanation",
+    stem: "Safefood Ireland promotes correct cleaning methods, chilling and cooking of food to reduce the risk of food poisoning.",
+    questionText: "Explain the food poisoning term high risk food and give an example of a high risk food.",
+    practiceFocus: "Explanation",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect explanation of high risk food 1 @ 3 marks a food most likely to have been contaminated by food poisoning bacteria, food high in water, food high in protein.", marks: 3, permittedMarks: [0,3] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2019, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2019 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2019-cl-q2-e-2", topicId: "lca-hotel-catering-and-tourism-0-0", conceptId: "lca-hotel-catering-and-tourism-high-risk-food",
+    section: "Q2", questionRef: "2019 CL Q2(e) — Example",
+    stem: "Safefood Ireland promotes correct cleaning methods, chilling and cooking of food to reduce the risk of food poisoning.",
+    questionText: "Explain the food poisoning term high risk food and give an example of a high risk food.",
+    practiceFocus: "Example",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect example/ name of high risk food 1 @ 3 marks meat, chicken, shellfish, cook chill food, undercooked food, etc.", marks: 3, permittedMarks: [0,3] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2019, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2019 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2019-cl-q3-a", topicId: "lca-hotel-catering-and-tourism-1-0", conceptId: "lca-hotel-catering-and-tourism-soup",
+    section: "Q3", questionRef: "2019 CL Q3(a)",
+    stem: "Soup is always a popular choice on hotel menus.",
+    questionText: "List four different types of soup found on hotel menus.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect four different types of soup 4 @2 marks each mixed vegetable, potato and leek, mushroom, tomato, chicken, etc.", marks: 8, permittedMarks: [0,2,4,6,8], parts: [{"id":"part-1","verbatim":"Soup 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Soup 2","marks":2,"permittedMarks":[0,2]},{"id":"part-3","verbatim":"Soup 3","marks":2,"permittedMarks":[0,2]},{"id":"part-4","verbatim":"Soup 4","marks":2,"permittedMarks":[0,2]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Soup",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.7913,
+                            0.25891,
+                            0.91227,
+                            0.35748
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2019 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2019, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2019 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2019-cl-q3-b", topicId: "lca-hotel-catering-and-tourism-1-0", conceptId: "lca-hotel-catering-and-tourism-soup-equipment",
+    section: "Q3", questionRef: "2019 CL Q3(b) — Equipment 1 · Name",
+    stem: "Soup is always a popular choice on hotel menus.",
+    questionText: "Name each of the following pieces of equipment.",
+    practiceFocus: "Equipment 1 · Name",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Name of equipment 1 @ 2 marks hand / stick blender", marks: 2, permittedMarks: [0,2] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Equipment 1",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.7913,
+                            0.47387,
+                            0.92235,
+                            0.58314
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2019 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2019, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2019 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2019-cl-q3-b-2", topicId: "lca-hotel-catering-and-tourism-1-0", conceptId: "lca-hotel-catering-and-tourism-soup-equipment",
+    section: "Q3", questionRef: "2019 CL Q3(b) — Equipment 1 · Use",
+    stem: "Soup is always a popular choice on hotel menus.",
+    questionText: "Explain how each is used when making or serving soup.",
+    practiceFocus: "Equipment 1 · Use",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect one point of explanation 1 @ 3 marks used to blend / liquidise soup, remove lumps, give smooth consistency,", marks: 3, permittedMarks: [0,3] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Equipment 1",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.7913,
+                            0.47387,
+                            0.92235,
+                            0.58314
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2019 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2019, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2019 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2019-cl-q3-b-3", topicId: "lca-hotel-catering-and-tourism-1-0", conceptId: "lca-hotel-catering-and-tourism-soup-equipment",
+    section: "Q3", questionRef: "2019 CL Q3(b) — Equipment 2 · Name",
+    stem: "Soup is always a popular choice on hotel menus.",
+    questionText: "Name each of the following pieces of equipment.",
+    practiceFocus: "Equipment 2 · Name",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Name of equipment 1 @ 2 marks ladle", marks: 2, permittedMarks: [0,2] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Equipment 2",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.79802,
+                            0.6247,
+                            0.90555,
+                            0.72209
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2019 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2019, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2019 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2019-cl-q3-b-4", topicId: "lca-hotel-catering-and-tourism-1-0", conceptId: "lca-hotel-catering-and-tourism-soup-equipment",
+    section: "Q3", questionRef: "2019 CL Q3(b) — Equipment 2 · Use",
+    stem: "Soup is always a popular choice on hotel menus.",
+    questionText: "Explain how each is used when making or serving soup.",
+    practiceFocus: "Equipment 2 · Use",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect one point of explanation 1 @ 3 marks Use to fill soup bowl neatly, use to fill soup bowl safely, measure portion evenly,", marks: 3, permittedMarks: [0,3] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Equipment 2",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.79802,
+                            0.6247,
+                            0.90555,
+                            0.72209
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2019 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2019, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2019 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2019-cl-q3-b-5", topicId: "lca-hotel-catering-and-tourism-1-0", conceptId: "lca-hotel-catering-and-tourism-soup-equipment",
+    section: "Q3", questionRef: "2019 CL Q3(b) — Equipment 3 · Name",
+    stem: "Soup is always a popular choice on hotel menus.",
+    questionText: "Name each of the following pieces of equipment.",
+    practiceFocus: "Equipment 3 · Name",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Name of equipment 1 @ 2 marks soup kettle", marks: 2, permittedMarks: [0,2] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Equipment 3",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.78794,
+                            0.78029,
+                            0.91563,
+                            0.89667
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2019 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2019, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2019 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2019-cl-q3-b-6", topicId: "lca-hotel-catering-and-tourism-1-0", conceptId: "lca-hotel-catering-and-tourism-soup-equipment",
+    section: "Q3", questionRef: "2019 CL Q3(b) — Equipment 3 · Use",
+    stem: "Soup is always a popular choice on hotel menus.",
+    questionText: "Explain how each is used when making or serving soup.",
+    practiceFocus: "Equipment 3 · Use",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect one point of explanation 1 @ 3 marks use to keep soup hot for sale", marks: 3, permittedMarks: [0,3] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Equipment 3",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.78794,
+                            0.78029,
+                            0.91563,
+                            0.89667
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2019 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2019, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2019 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2019-cl-q3-c", topicId: "lca-hotel-catering-and-tourism-1-0", conceptId: "lca-hotel-catering-and-tourism-soup-terms",
+    section: "Q3", questionRef: "2019 CL Q3(c) — Dice",
+    stem: "Soup is always a popular choice on hotel menus.",
+    questionText: "Explain each of the following cookery terms:",
+    practiceFocus: "Dice",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Dice cut / chop food into even sixed cubes.", marks: 3, contextNote: "Expect five explanations 5 @3 marks each", permittedMarks: [0,3] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2019, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2019 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2019-cl-q3-c-2", topicId: "lca-hotel-catering-and-tourism-1-0", conceptId: "lca-hotel-catering-and-tourism-soup-terms",
+    section: "Q3", questionRef: "2019 CL Q3(c) — Sauté",
+    stem: "Soup is always a popular choice on hotel menus.",
+    questionText: "Explain each of the following cookery terms:",
+    practiceFocus: "Sauté",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Sauté cook in hot oil to release flavour.", marks: 3, contextNote: "Expect five explanations 5 @3 marks each", permittedMarks: [0,3] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2019, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2019 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2019-cl-q3-c-3", topicId: "lca-hotel-catering-and-tourism-1-0", conceptId: "lca-hotel-catering-and-tourism-soup-terms",
+    section: "Q3", questionRef: "2019 CL Q3(c) — Roux",
+    stem: "Soup is always a popular choice on hotel menus.",
+    questionText: "Explain each of the following cookery terms:",
+    practiceFocus: "Roux",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Roux equal mixture of fat and flour, mixture used to thicken soups or sauces.", marks: 3, contextNote: "Expect five explanations 5 @3 marks each", permittedMarks: [0,3] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2019, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2019 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2019-cl-q3-c-4", topicId: "lca-hotel-catering-and-tourism-1-0", conceptId: "lca-hotel-catering-and-tourism-soup-terms",
+    section: "Q3", questionRef: "2019 CL Q3(c) — Stock",
+    stem: "Soup is always a popular choice on hotel menus.",
+    questionText: "Explain each of the following cookery terms:",
+    practiceFocus: "Stock",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Stock well flavoured liquid, convenience stock cube mixed / dissolved with hot water, liquid made by boiling bones, meat scraps, vegetables and flavourings.", marks: 3, contextNote: "Expect five explanations 5 @3 marks each", permittedMarks: [0,3] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2019, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2019 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2019-cl-q3-c-5", topicId: "lca-hotel-catering-and-tourism-1-0", conceptId: "lca-hotel-catering-and-tourism-soup-terms",
+    section: "Q3", questionRef: "2019 CL Q3(c) — Accompaniment",
+    stem: "Soup is always a popular choice on hotel menus.",
+    questionText: "Explain each of the following cookery terms:",
+    practiceFocus: "Accompaniment",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Accompaniment a food suitable to serve or generally served / paired with a food, to balance / add colour / flavour.", marks: 3, contextNote: "Expect five explanations 5 @3 marks each", permittedMarks: [0,3] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2019, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2019 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2019-cl-q3-d", topicId: "lca-hotel-catering-and-tourism-1-0", conceptId: "lca-hotel-catering-and-tourism-gluten-free",
+    section: "Q3", questionRef: "2019 CL Q3(d) — Gluten-free soup",
+    stem: "Soup is always a popular choice on hotel menus.",
+    questionText: "Outline how you could: 1. Make a soup gluten free",
+    practiceFocus: "Gluten-free soup",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect one point 1 @ 6 marks do not use wheat flour to thicken, instead use starchy vegetable or cornflour.", marks: 6, permittedMarks: [0,6] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2019, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2019 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2019-cl-q3-d-2", topicId: "lca-hotel-catering-and-tourism-1-0", conceptId: "lca-hotel-catering-and-tourism-soup-garnish",
+    section: "Q3", questionRef: "2019 CL Q3(d) — Garnish",
+    stem: "Soup is always a popular choice on hotel menus.",
+    questionText: "Outline how you could: 2. Garnish a soup creatively",
+    practiceFocus: "Garnish",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect one point 1 @ 6 marks a neat attractive swirl of cream, chopped herbs, crisscrossed chives, cheesy croutons, crispy chorizo, flavoured oil, yoghurt, etc.", marks: 6, permittedMarks: [0,6] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2019, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2019 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2019-cl-q4-a", topicId: "lca-hotel-catering-and-tourism-1-0", conceptId: "lca-hotel-catering-and-tourism-afternoon-tea",
+    section: "Q4", questionRef: "2019 CL Q4(a) — Savoury",
+    stem: "The River Hotel offers afternoon tea to residents and non-residents of the hotel.",
+    questionText: "Set out an afternoon tea menu. Include details of savoury, sweet dishes and the beverages to be served.",
+    practiceFocus: "Savoury",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect three savoury food items @ 2 marks each", marks: 6, permittedMarks: [0,2,4,6], parts: [{"id":"part-1","verbatim":"Item 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Item 2","marks":2,"permittedMarks":[0,2]},{"id":"part-3","verbatim":"Item 3","marks":2,"permittedMarks":[0,2]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "The River Hotel",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.24697,
+                            0.09026,
+                            0.7913,
+                            0.2209
+                      ]
+                },
+                {
+                      "p": 8,
+                      "r": [
+                            0.14112,
+                            0.30285,
+                            0.91059,
+                            0.70071
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2019 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2019, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2019 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2019-cl-q4-a-2", topicId: "lca-hotel-catering-and-tourism-1-0", conceptId: "lca-hotel-catering-and-tourism-afternoon-tea",
+    section: "Q4", questionRef: "2019 CL Q4(a) — Sweet",
+    stem: "The River Hotel offers afternoon tea to residents and non-residents of the hotel.",
+    questionText: "Set out an afternoon tea menu. Include details of savoury, sweet dishes and the beverages to be served.",
+    practiceFocus: "Sweet",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect three sweet food items @ 2 marks each", marks: 6, permittedMarks: [0,2,4,6], parts: [{"id":"part-1","verbatim":"Item 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Item 2","marks":2,"permittedMarks":[0,2]},{"id":"part-3","verbatim":"Item 3","marks":2,"permittedMarks":[0,2]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "The River Hotel",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.24697,
+                            0.09026,
+                            0.7913,
+                            0.2209
+                      ]
+                },
+                {
+                      "p": 8,
+                      "r": [
+                            0.14112,
+                            0.30285,
+                            0.91059,
+                            0.70071
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2019 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2019, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2019 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2019-cl-q4-a-3", topicId: "lca-hotel-catering-and-tourism-1-0", conceptId: "lca-hotel-catering-and-tourism-afternoon-tea",
+    section: "Q4", questionRef: "2019 CL Q4(a) — Beverages",
+    stem: "The River Hotel offers afternoon tea to residents and non-residents of the hotel.",
+    questionText: "Set out an afternoon tea menu. Include details of savoury, sweet dishes and the beverages to be served.",
+    practiceFocus: "Beverages",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect three beverages @ 1 mark each", marks: 3, permittedMarks: [0,1,2,3], parts: [{"id":"part-1","verbatim":"Item 1","marks":1,"permittedMarks":[0,1]},{"id":"part-2","verbatim":"Item 2","marks":1,"permittedMarks":[0,1]},{"id":"part-3","verbatim":"Item 3","marks":1,"permittedMarks":[0,1]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "The River Hotel",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.24697,
+                            0.09026,
+                            0.7913,
+                            0.2209
+                      ]
+                },
+                {
+                      "p": 8,
+                      "r": [
+                            0.14112,
+                            0.30285,
+                            0.91059,
+                            0.70071
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2019 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2019, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2019 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2019-cl-q4-a-4", topicId: "lca-hotel-catering-and-tourism-1-0", conceptId: "lca-hotel-catering-and-tourism-afternoon-tea",
+    section: "Q4", questionRef: "2019 CL Q4(a) — Cost per person",
+    stem: "The River Hotel offers afternoon tea to residents and non-residents of the hotel. Set out an afternoon tea menu. Include details of savoury, sweet dishes and the beverages to be served.",
+    questionText: "Suggest an appropriate cost per person for the afternoon tea.",
+    practiceFocus: "Cost per person",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect cost @ 2 marks", marks: 2, permittedMarks: [0,2] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "The River Hotel",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.24697,
+                            0.09026,
+                            0.7913,
+                            0.2209
+                      ]
+                },
+                {
+                      "p": 8,
+                      "r": [
+                            0.14112,
+                            0.30285,
+                            0.91059,
+                            0.70071
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2019 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2019, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2019 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2019-cl-q4-b", topicId: "lca-hotel-catering-and-tourism-1-0", conceptId: "lca-hotel-catering-and-tourism-tea-service",
+    section: "Q4", questionRef: "2019 CL Q4(b)",
+    stem: "The River Hotel offers afternoon tea to residents and non-residents of the hotel.",
+    questionText: "Describe the guidelines to follow when preparing, presenting and serving afternoon tea to ensure customer satisfaction.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect five guidelines 5 @ 3 marks each prepare hygienically, have a good variety of items, make and bake correctly, finesse needed in assembly, serve neatly, serve hot foods hot, portion evenly, garnish attractively, serve attentively, offer refills of tea / coffee, etc.", marks: 15, contextNote: "Give five guidelines in total across preparing, presenting and serving.", permittedMarks: [0,3,6,9,12,15], parts: [{"id":"part-1","verbatim":"Guideline 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Guideline 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Guideline 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Guideline 4","marks":3,"permittedMarks":[0,3]},{"id":"part-5","verbatim":"Guideline 5","marks":3,"permittedMarks":[0,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "The River Hotel",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.24697,
+                            0.09026,
+                            0.7913,
+                            0.2209
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2019 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2019, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2019 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2019-cl-q4-c", topicId: "lca-hotel-catering-and-tourism-1-0", conceptId: "lca-hotel-catering-and-tourism-hotel-promotion",
+    section: "Q4", questionRef: "2019 CL Q4(c)",
+    stem: "The River Hotel offers afternoon tea to residents and non-residents of the hotel.",
+    questionText: "Suggest different ways in which hotel staff could promote the sale of afternoon tea.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect four points 4 @3 marks each general advertising / newspapers / local radio, posters / flyers, include details on social media / Facebook / Instagram / hotel’s own website, inform / encourage / promote to customers when checking in, provide flyers at reception / in bedrooms / place posters in foyer / lifts, give special deals when booking accommodation, etc.", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Point 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Point 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Point 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Point 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "The River Hotel",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.24697,
+                            0.09026,
+                            0.7913,
+                            0.2209
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2019 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2019, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2019 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2019-cl-q4-d", topicId: "lca-hotel-catering-and-tourism-1-0", conceptId: "lca-hotel-catering-and-tourism-booking",
+    section: "Q4", questionRef: "2019 CL Q4(d)",
+    stem: "The River Hotel offers afternoon tea to residents and non-residents of the hotel.",
+    questionText: "Explain why hotels usually require afternoon tea to be booked in advance.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect two points 2 @3 marks each afternoon tea requires time to prepare so staff need to know in advance, to ensure the place isn’t over booked, to allow for any special dietary requirements, to minimise the waiting time for customers, hotels may need extra waiting staff to serve and will need to know in advance. hotels wish to avoid waste so food is prepared to order.", marks: 6, permittedMarks: [0,3,6], parts: [{"id":"part-1","verbatim":"Point 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Point 2","marks":3,"permittedMarks":[0,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "The River Hotel",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.24697,
+                            0.09026,
+                            0.7913,
+                            0.2209
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2019 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2019, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2019 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2019-cl-q5-a", topicId: "lca-hotel-catering-and-tourism-2-0", conceptId: "lca-hotel-catering-and-tourism-bike-hire",
+    section: "Q5", questionRef: "2019 CL Q5(a) — Adult",
+    stem: "Cycling and walking along Ireland’s Greenways are an increasingly popular tourist activity.",
+    questionText: "Using the information from the website, complete the following: Cost of bike hire:",
+    practiceFocus: "Adult",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Adults €15", marks: 3, contextNote: "Expect two costs 2 @ 3marks each", permittedMarks: [0,3] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Greenway Bike Hire",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.12096,
+                            0.1734,
+                            0.91731,
+                            0.59501
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2019 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2019, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2019 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2019-cl-q5-a-2", topicId: "lca-hotel-catering-and-tourism-2-0", conceptId: "lca-hotel-catering-and-tourism-bike-hire",
+    section: "Q5", questionRef: "2019 CL Q5(a) — Child",
+    stem: "Cycling and walking along Ireland’s Greenways are an increasingly popular tourist activity.",
+    questionText: "Using the information from the website, complete the following: Cost of bike hire:",
+    practiceFocus: "Child",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Children €10", marks: 3, contextNote: "Expect two costs 2 @ 3marks each", permittedMarks: [0,3] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Greenway Bike Hire",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.12096,
+                            0.1734,
+                            0.91731,
+                            0.59501
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2019 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2019, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2019 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2019-cl-q5-b", topicId: "lca-hotel-catering-and-tourism-2-0", conceptId: "lca-hotel-catering-and-tourism-bike-hire-terms",
+    section: "Q5", questionRef: "2019 CL Q5(b) — Free roadside assistance",
+    stem: "Cycling and walking along Ireland’s Greenways are an increasingly popular tourist activity.",
+    questionText: "Explain what is meant by:",
+    practiceFocus: "Free roadside assistance",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Free roadside assistance assistance is given along the route without charge in the event of an accident.", marks: 4, contextNote: "Expect three explanations 3 @ 4 marks each", permittedMarks: [0,4] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Greenway Bike Hire",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.12096,
+                            0.1734,
+                            0.91731,
+                            0.59501
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2019 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2019, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2019 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2019-cl-q5-b-2", topicId: "lca-hotel-catering-and-tourism-2-0", conceptId: "lca-hotel-catering-and-tourism-bike-hire-terms",
+    section: "Q5", questionRef: "2019 CL Q5(b) — Fáilte Ireland approved accommodation",
+    stem: "Cycling and walking along Ireland’s Greenways are an increasingly popular tourist activity.",
+    questionText: "Explain what is meant by:",
+    practiceFocus: "Fáilte Ireland approved accommodation",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Fáilte Ireland approved accommodation the quality of the accommodation is at a high level as required by Fáilte Ireland.", marks: 4, contextNote: "Expect three explanations 3 @ 4 marks each", permittedMarks: [0,4] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Greenway Bike Hire",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.12096,
+                            0.1734,
+                            0.91731,
+                            0.59501
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2019 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2019, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2019 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2019-cl-q5-b-3", topicId: "lca-hotel-catering-and-tourism-2-0", conceptId: "lca-hotel-catering-and-tourism-bike-hire-terms",
+    section: "Q5", questionRef: "2019 CL Q5(b) — Baggage transfer",
+    stem: "Cycling and walking along Ireland’s Greenways are an increasingly popular tourist activity.",
+    questionText: "Explain what is meant by:",
+    practiceFocus: "Baggage transfer",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Baggage transfer luggage will be transported for the cyclist to their accommodation.", marks: 4, contextNote: "Expect three explanations 3 @ 4 marks each", permittedMarks: [0,4] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Greenway Bike Hire",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.12096,
+                            0.1734,
+                            0.91731,
+                            0.59501
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2019 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2019, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2019 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2019-cl-q5-c", topicId: "lca-hotel-catering-and-tourism-2-0", conceptId: "lca-hotel-catering-and-tourism-greenways",
+    section: "Q5", questionRef: "2019 CL Q5(c)",
+    stem: "Cycling and walking along Ireland’s Greenways are an increasingly popular tourist activity.",
+    questionText: "Describe the advantages of booking on-line.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect two points 2 @ 3 marks each generally faster, easier to do from abroad, websites often provide visual information / chance to see what it is you’re booking, there is sometimes discounts available, etc.", marks: 6, permittedMarks: [0,3,6], parts: [{"id":"part-1","verbatim":"Point 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Point 2","marks":3,"permittedMarks":[0,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Greenway Bike Hire",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.12096,
+                            0.1734,
+                            0.91731,
+                            0.59501
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2019 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2019, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2019 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2019-cl-q5-d", topicId: "lca-hotel-catering-and-tourism-2-0", conceptId: "lca-hotel-catering-and-tourism-greenways",
+    section: "Q5", questionRef: "2019 CL Q5(d) — Families with young children",
+    stem: "Cycling and walking along Ireland’s Greenways are an increasingly popular tourist activity.",
+    questionText: "Suggest different reasons why the greenway is an appealing attraction for families with young children and older tourists.",
+    practiceFocus: "Families with young children",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Families with young children Expect two points 2 @ 4 marks each accept reference to information from the website and any other relevant information.", marks: 8, contextNote: "Expect different points. Accept a point once only", permittedMarks: [0,4,8], parts: [{"id":"part-1","verbatim":"Point 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Point 2","marks":4,"permittedMarks":[0,4]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Greenway Bike Hire",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.12096,
+                            0.1734,
+                            0.91731,
+                            0.59501
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2019 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2019, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2019 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2019-cl-q5-d-2", topicId: "lca-hotel-catering-and-tourism-2-0", conceptId: "lca-hotel-catering-and-tourism-greenways",
+    section: "Q5", questionRef: "2019 CL Q5(d) — Older tourists",
+    stem: "Cycling and walking along Ireland’s Greenways are an increasingly popular tourist activity.",
+    questionText: "Suggest different reasons why the greenway is an appealing attraction for families with young children and older tourists.",
+    practiceFocus: "Older tourists",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Older tourists Expect two points 2 @ 4 marks each accept reference to information from the website and any other relevant information.", marks: 8, contextNote: "Expect different points. Accept a point once only", permittedMarks: [0,4,8], parts: [{"id":"part-1","verbatim":"Point 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Point 2","marks":4,"permittedMarks":[0,4]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Greenway Bike Hire",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.12096,
+                            0.1734,
+                            0.91731,
+                            0.59501
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2019 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2019, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2019 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2019-cl-q5-e", topicId: "lca-hotel-catering-and-tourism-2-0", conceptId: "lca-hotel-catering-and-tourism-greenways",
+    section: "Q5", questionRef: "2019 CL Q5(e)",
+    stem: "Cycling and walking along Ireland’s Greenways are an increasingly popular tourist activity.",
+    questionText: "Outline the reasons why there has been an increase in Government funding for greenways.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect two points 2 @5 marks each government wishes to capitalise on active tourism market, governments wish to support infrastructure developments, acts as a means of promoting rural Ireland, influence of local politicians, general economic growth is stronger so the government has more money to spend, complements the government’s healthy Ireland initiative.", marks: 10, permittedMarks: [0,5,10], parts: [{"id":"part-1","verbatim":"Point 1","marks":5,"permittedMarks":[0,5]},{"id":"part-2","verbatim":"Point 2","marks":5,"permittedMarks":[0,5]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2019, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2019 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2019-cl-q6-a", topicId: "lca-hotel-catering-and-tourism-2-0", conceptId: "lca-hotel-catering-and-tourism-domestic-tourism",
+    section: "Q6", questionRef: "2019 CL Q6(a)",
+    stem: "In 2017, Irish residents spent over €1.1 billion on holidaying in Ireland. (Irish Tourism Industry Confederation)",
+    questionText: "Explain why Irish residents choose to holiday in Ireland.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect three points 3 @3 marks each may be seen as a cheaper option, there is lots to see and do in Ireland, greater investment in marketing of Ireland to Irish people themselves, tourists may wish to support Irish jobs, some people do not like to fly, etc.", marks: 9, permittedMarks: [0,3,6,9], parts: [{"id":"part-1","verbatim":"Reason 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Reason 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Reason 3","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2019, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2019 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2019-cl-q6-b", topicId: "lca-hotel-catering-and-tourism-2-0", conceptId: "lca-hotel-catering-and-tourism-tourism-advertising",
+    section: "Q6", questionRef: "2019 CL Q6(b)",
+    stem: "In 2017, Irish residents spent over €1.1 billion on holidaying in Ireland. (Irish Tourism Industry Confederation)",
+    questionText: "Design an advertising billboard to encourage Irish residents to holiday in Ireland.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect 6 graphics / pieces of information 6 @1 mark each Format @ 3 marks", marks: 9, permittedMarks: [0,1,2,3,4,5,6,7,8,9], parts: [{"id":"part-1","verbatim":"Element 1","marks":1,"permittedMarks":[0,1]},{"id":"part-2","verbatim":"Element 2","marks":1,"permittedMarks":[0,1]},{"id":"part-3","verbatim":"Element 3","marks":1,"permittedMarks":[0,1]},{"id":"part-4","verbatim":"Element 4","marks":1,"permittedMarks":[0,1]},{"id":"part-5","verbatim":"Element 5","marks":1,"permittedMarks":[0,1]},{"id":"part-6","verbatim":"Element 6","marks":1,"permittedMarks":[0,1]},{"id":"part-7","verbatim":"Format","marks":3,"permittedMarks":[0,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Billboard",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.18481,
+                            0.56176,
+                            0.89043,
+                            0.93468
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2019 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2019, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2019 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2019-cl-q6-c", topicId: "lca-hotel-catering-and-tourism-2-0", conceptId: "lca-hotel-catering-and-tourism-holiday-costs",
+    section: "Q6", questionRef: "2019 CL Q6(c)",
+    stem: "In 2017, Irish residents spent over €1.1 billion on holidaying in Ireland. (Irish Tourism Industry Confederation)",
+    questionText: "List six different costs for tourists when on holiday.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect six expenses 6 @ 2marks each Flights, ferry, car hire, holiday insurance, bus/ rail tickets, taxis, accommodation, food, drinks, entry fees, activities, petrol, clothing, sun cream, etc.", marks: 12, permittedMarks: [0,2,4,6,8,10,12], parts: [{"id":"part-1","verbatim":"Cost 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Cost 2","marks":2,"permittedMarks":[0,2]},{"id":"part-3","verbatim":"Cost 3","marks":2,"permittedMarks":[0,2]},{"id":"part-4","verbatim":"Cost 4","marks":2,"permittedMarks":[0,2]},{"id":"part-5","verbatim":"Cost 5","marks":2,"permittedMarks":[0,2]},{"id":"part-6","verbatim":"Cost 6","marks":2,"permittedMarks":[0,2]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Holiday costs",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.11928,
+                            0.09739,
+                            0.21337,
+                            0.1734
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2019 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2019, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2019 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2019-cl-q6-d", topicId: "lca-hotel-catering-and-tourism-2-0", conceptId: "lca-hotel-catering-and-tourism-holiday-budget",
+    section: "Q6", questionRef: "2019 CL Q6(d)",
+    stem: "In 2017, Irish residents spent over €1.1 billion on holidaying in Ireland. (Irish Tourism Industry Confederation)",
+    questionText: "Outline how tourists could reduce their costs when holidaying in Ireland.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect four suggestions to reduce costs 4 @ 3 marks each plan the budget and stick to it, pompare prices and shop around for best value, take advantage of free attractions / activities / parks, open days, take advantage of special offers on accommodation, use loyalty points, travel off-season, choose self-catering options, take picnic lunches, take advantage of free sites and attractions, buy year-long family tickets, etc.", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Suggestion 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Suggestion 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Suggestion 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Suggestion 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2019, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2019 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2019-cl-q6-e", topicId: "lca-hotel-catering-and-tourism-2-0", conceptId: "lca-hotel-catering-and-tourism-tourism-quality",
+    section: "Q6", questionRef: "2019 CL Q6(e)",
+    stem: "In 2017, Irish residents spent over €1.1 billion on holidaying in Ireland. (Irish Tourism Industry Confederation)",
+    questionText: "Describe how Irish hotels can maintain high hospitality standards.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect 2 points 2 @ 4 marks each employ good managers and staff, provide training for staff, set high standards of service, ensure hygiene and safety standards are high, invest in the hotel facilities, encourage customers to give feedback /review on travel websites and improve in light of feedback, apply and compete for awards and prizes, provide rewards / bonuses for staff who perform well etc.", marks: 8, permittedMarks: [0,4,8], parts: [{"id":"part-1","verbatim":"Point 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Point 2","marks":4,"permittedMarks":[0,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2019, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2019 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2019-cl-q7-a", topicId: "lca-hotel-catering-and-tourism-3-0", conceptId: "lca-hotel-catering-and-tourism-dietary-fibre",
+    section: "Q7", questionRef: "2019 CL Q7(a)",
+    stem: "Fibre in the diet helps to promote good health.",
+    questionText: "Describe how fibre in the diet contributes to good health.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect 4 points 3 @ 4 marks each reduces constipation, reduces risk of bowel cancer, reduces risk of CHD, reduces risk of stroke, high fibre foods are low G.I – helping to manage diabetes, filling- helps avoid unhealthy snacking,", marks: 12, contextNote: "The scheme says “Expect 4 points” but prices three at four marks each. The printed total is 12 marks.", permittedMarks: [0,4,8,12], parts: [{"id":"part-1","verbatim":"Point 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Point 2","marks":4,"permittedMarks":[0,4]},{"id":"part-3","verbatim":"Point 3","marks":4,"permittedMarks":[0,4]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2019, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2019 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2019-cl-q7-b", topicId: "lca-hotel-catering-and-tourism-3-0", conceptId: "lca-hotel-catering-and-tourism-dietary-fibre",
+    section: "Q7", questionRef: "2019 CL Q7(b)",
+    stem: "Fibre in the diet helps to promote good health.",
+    questionText: "Name one disease that is linked with a low intake of dietary fibre.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect name of disease 1 @ 6 marks diverticulitis, bowel cancer, irritable bowel syndrome / IBS, constipation etc", marks: 6, permittedMarks: [0,6] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2019, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2019 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2019-cl-q7-c", topicId: "lca-hotel-catering-and-tourism-3-0", conceptId: "lca-hotel-catering-and-tourism-fibre-menus",
+    section: "Q7", questionRef: "2019 CL Q7(c) — Lunch Menu",
+    stem: "Fibre in the diet helps to promote good health.",
+    questionText: "Plan a two course lunch menu and a two course dinner menu suitable for a person who wishes to increase the amount of fibre in their diet.",
+    practiceFocus: "Lunch Menu",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Lunch Menu Expect starter / dessert @ 2 marks Expect main course @ 4 marks Balance @ 2 marks Menu related to diet @ 4 marks", marks: 12, permittedMarks: [0,2,4,6,8,10,12], parts: [{"id":"part-1","verbatim":"Starter / dessert","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Main course","marks":4,"permittedMarks":[0,4]},{"id":"part-3","verbatim":"Balance","marks":2,"permittedMarks":[0,2]},{"id":"part-4","verbatim":"Suitability","marks":4,"permittedMarks":[0,4]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Lunch Menu",
+          "pages": [
+                15
+          ],
+          "regions": [
+                {
+                      "p": 15,
+                      "r": [
+                            0.19321,
+                            0.11164,
+                            0.88539,
+                            0.40024
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2019 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2019, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2019 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2019-cl-q7-c-2", topicId: "lca-hotel-catering-and-tourism-3-0", conceptId: "lca-hotel-catering-and-tourism-fibre-menus",
+    section: "Q7", questionRef: "2019 CL Q7(c) — Dinner Menu",
+    stem: "Fibre in the diet helps to promote good health.",
+    questionText: "Plan a two course lunch menu and a two course dinner menu suitable for a person who wishes to increase the amount of fibre in their diet.",
+    practiceFocus: "Dinner Menu",
+    tariffModel: {"kind":"fixed"}, totalMarks: 14,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Dinner Menu Expect starter / dessert @ 2 marks Expect main course @ 4marks Balance @ 2 marks Menu related to diet @ 4 marks Overall format @ 2 marks", marks: 14, contextNote: "The format mark applies once across both menus. Count it here.", permittedMarks: [0,2,4,6,8,10,12,14], parts: [{"id":"part-1","verbatim":"Format","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Starter / dessert","marks":2,"permittedMarks":[0,2]},{"id":"part-3","verbatim":"Main course","marks":4,"permittedMarks":[0,4]},{"id":"part-4","verbatim":"Balance","marks":2,"permittedMarks":[0,2]},{"id":"part-5","verbatim":"Suitability","marks":4,"permittedMarks":[0,4]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Dinner Menu",
+          "pages": [
+                15
+          ],
+          "regions": [
+                {
+                      "p": 15,
+                      "r": [
+                            0.19321,
+                            0.41568,
+                            0.88539,
+                            0.70309
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2019 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2019, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2019 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2019-cl-q7-d", topicId: "lca-hotel-catering-and-tourism-3-0", conceptId: "lca-hotel-catering-and-tourism-nutritive-value",
+    section: "Q7", questionRef: "2019 CL Q7(d)",
+    stem: "Plan a two course lunch menu and a two course dinner menu suitable for a person who wishes to increase the amount of fibre in their diet.",
+    questionText: "Evaluate the nutritive value of the dinner menu you have planned.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect reference to two nutrients 2 @ 3 marks each", marks: 6, permittedMarks: [0,3,6], parts: [{"id":"part-1","verbatim":"Nutrient 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Nutrient 2","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2019, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2019 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2019-cl-q8-a", topicId: "lca-hotel-catering-and-tourism-3-0", conceptId: "lca-hotel-catering-and-tourism-early-bird",
+    section: "Q8", questionRef: "2019 CL Q8(a)",
+    stem: "The following is the early bird menu from The Spice of India restaurant.",
+    questionText: "Explain the term early bird menu.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect explanation 2 @ 3 marks set menu, at reduced price, available only on selected days and times / not peak times", marks: 6, permittedMarks: [0,3,6], parts: [{"id":"part-1","verbatim":"Point 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Point 2","marks":3,"permittedMarks":[0,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "The Spice of India",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.15456,
+                            0.0962,
+                            0.88539,
+                            0.55107
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2019 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2019, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2019 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2019-cl-q8-b", topicId: "lca-hotel-catering-and-tourism-3-0", conceptId: "lca-hotel-catering-and-tourism-flavourings",
+    section: "Q8", questionRef: "2019 CL Q8(b) — Flavouring ingredients",
+    stem: "The following is the early bird menu from The Spice of India restaurant.",
+    questionText: "Name four flavouring ingredients from the “Spice of India” early bird menu.",
+    practiceFocus: "Flavouring ingredients",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect four flavouring ingredients 4 @2 marks each onion, garlic, ginger, cumin, coriander, chilli, cardamom, garam masala, coconut, mint, etc.", marks: 8, permittedMarks: [0,2,4,6,8], parts: [{"id":"part-1","verbatim":"Ingredient 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Ingredient 2","marks":2,"permittedMarks":[0,2]},{"id":"part-3","verbatim":"Ingredient 3","marks":2,"permittedMarks":[0,2]},{"id":"part-4","verbatim":"Ingredient 4","marks":2,"permittedMarks":[0,2]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "The Spice of India",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.15456,
+                            0.0962,
+                            0.88539,
+                            0.55107
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2019 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2019, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2019 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2019-cl-q8-b-2", topicId: "lca-hotel-catering-and-tourism-3-0", conceptId: "lca-hotel-catering-and-tourism-staple-foods",
+    section: "Q8", questionRef: "2019 CL Q8(b) — Staple cereal foods",
+    stem: "The following is the early bird menu from The Spice of India restaurant.",
+    questionText: "Name two staple cereal foods commonly served with Indian main course dishes.",
+    practiceFocus: "Staple cereal foods",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect two staple foods 2 @3 marks each Naan bread, rice, poppadum, chapatti, etc", marks: 6, permittedMarks: [0,3,6], parts: [{"id":"part-1","verbatim":"Food 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Food 2","marks":3,"permittedMarks":[0,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "The Spice of India",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.15456,
+                            0.0962,
+                            0.88539,
+                            0.55107
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2019 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2019, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2019 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2019-cl-q8-b-3", topicId: "lca-hotel-catering-and-tourism-3-0", conceptId: "lca-hotel-catering-and-tourism-vegetarian-cuisine",
+    section: "Q8", questionRef: "2019 CL Q8(b) — Starter",
+    stem: "The following is the early bird menu from The Spice of India restaurant.",
+    questionText: "Name one starter and one main course from Indian cuisine suitable for vegetarians.",
+    practiceFocus: "Starter",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect one starter and one main course 2 @ 3 marks each", marks: 3, permittedMarks: [0,3] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "The Spice of India",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.15456,
+                            0.0962,
+                            0.88539,
+                            0.55107
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2019 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2019, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2019 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2019-cl-q8-b-4", topicId: "lca-hotel-catering-and-tourism-3-0", conceptId: "lca-hotel-catering-and-tourism-vegetarian-cuisine",
+    section: "Q8", questionRef: "2019 CL Q8(b) — Main course",
+    stem: "The following is the early bird menu from The Spice of India restaurant.",
+    questionText: "Name one starter and one main course from Indian cuisine suitable for vegetarians.",
+    practiceFocus: "Main course",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect one starter and one main course 2 @ 3 marks each", marks: 3, permittedMarks: [0,3] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "The Spice of India",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.15456,
+                            0.0962,
+                            0.88539,
+                            0.55107
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2019 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2019, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2019 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2019-cl-q8-c", topicId: "lca-hotel-catering-and-tourism-3-0", conceptId: "lca-hotel-catering-and-tourism-ethnic-restaurants",
+    section: "Q8", questionRef: "2019 CL Q8(c)",
+    stem: "The following is the early bird menu from The Spice of India restaurant.",
+    questionText: "Explain why eating out in ethnic restaurants is popular in Ireland.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect three reasons 3 @3 marks each people eat out more in general, Irish people now are more curious and have more adventurous tastes, Irish people travel more and want to eat the foods they ate abroad at home also, there are more ethic groups in Ireland, there is more availability and choice of restaurant, ethnic cuisine is improving in quality all the time, etc.", marks: 9, permittedMarks: [0,3,6,9], parts: [{"id":"part-1","verbatim":"Reason 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Reason 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Reason 3","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2019, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2019 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2019-cl-q8-d", topicId: "lca-hotel-catering-and-tourism-3-0", conceptId: "lca-hotel-catering-and-tourism-restaurant-experience",
+    section: "Q8", questionRef: "2019 CL Q8(d)",
+    stem: "The following is the early bird menu from The Spice of India restaurant.",
+    questionText: "Outline how restaurant staff and restaurant décor help create an enjoyable dining experience.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect five outlined points 5 @3 marks each Restaurant staff warm pleasant welcome / politeness / courtesy, attentive service, efficient but not pushy service, knowledge of the menu etc. Restaurant décor pleasant music, candles, soft lighting, comfortable chairs, visually interesting décor, clean/ hygienic facilities, provisions made for those with disabilities, etc.", marks: 15, contextNote: "Cover restaurant staff and décor. The scheme awards five points overall.", permittedMarks: [0,3,6,9,12,15], parts: [{"id":"part-1","verbatim":"Point 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Point 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Point 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Point 4","marks":3,"permittedMarks":[0,3]},{"id":"part-5","verbatim":"Point 5","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2018, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2018 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2018-cl-q1-a", topicId: "lca-hotel-catering-and-tourism-0-0", conceptId: "lca-hotel-catering-and-tourism-delicatessen",
+    section: "Q1", questionRef: "2018 CL Q1(a)",
+    stem: "Various food items / dishes are available for sale at delicatessen counters.",
+    questionText: "List food items / dishes available for sale at delicatessen counters.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 16,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect 8 food items / dishes @ 2 marks each", marks: 16, permittedMarks: [0,2,4,6,8,10,12,14,16], parts: [{"id":"part-1","verbatim":"Food item 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Food item 2","marks":2,"permittedMarks":[0,2]},{"id":"part-3","verbatim":"Food item 3","marks":2,"permittedMarks":[0,2]},{"id":"part-4","verbatim":"Food item 4","marks":2,"permittedMarks":[0,2]},{"id":"part-5","verbatim":"Food item 5","marks":2,"permittedMarks":[0,2]},{"id":"part-6","verbatim":"Food item 6","marks":2,"permittedMarks":[0,2]},{"id":"part-7","verbatim":"Food item 7","marks":2,"permittedMarks":[0,2]},{"id":"part-8","verbatim":"Food item 8","marks":2,"permittedMarks":[0,2]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Deli Menu",
+          "pages": [
+                2
+          ],
+          "regions": [
+                {
+                      "p": 2,
+                      "r": [
+                            0.79987,
+                            0.12209,
+                            0.91832,
+                            0.17435
+                      ]
+                },
+                {
+                      "p": 2,
+                      "r": [
+                            0.14482,
+                            0.212,
+                            0.9042,
+                            0.55166
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2018 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2018, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2018 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2018-cl-q1-b", topicId: "lca-hotel-catering-and-tourism-0-0", conceptId: "lca-hotel-catering-and-tourism-food-hygiene",
+    section: "Q1", questionRef: "2018 CL Q1(b) — Preparing food",
+    stem: "Various food items / dishes are available for sale at delicatessen counters.",
+    questionText: "Outline the food safety and hygiene guidelines that should be followed at a delicatessen counter when preparing, storing / displaying and serving food.",
+    practiceFocus: "Preparing food",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Preparing food Expect two guidelines 2 @ 2 marks each food handlers should follow personal hygiene rules, avoid cross contamination and examples of correct practice, wash vegetables to remove pesticides / soil, cook food thoroughly, etc.", marks: 4, permittedMarks: [0,2,4], parts: [{"id":"part-1","verbatim":"Guideline 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Guideline 2","marks":2,"permittedMarks":[0,2]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2018, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2018 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2018-cl-q1-b-2", topicId: "lca-hotel-catering-and-tourism-0-0", conceptId: "lca-hotel-catering-and-tourism-food-hygiene",
+    section: "Q1", questionRef: "2018 CL Q1(b) — Storing / displaying food",
+    stem: "Various food items / dishes are available for sale at delicatessen counters.",
+    questionText: "Outline the food safety and hygiene guidelines that should be followed at a delicatessen counter when preparing, storing / displaying and serving food.",
+    practiceFocus: "Storing / displaying food",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Storing / displaying food Expect two guidelines 2 @ 2 marks each food handlers should follow personal hygiene rules, avoid cross contamination, keep hot food at the correct temperature, keep cold food at the correct temperature, use clean serving bowls and utensils, keep covered, protect from flies, use tongs, use gloves as appropriate, etc.", marks: 4, permittedMarks: [0,2,4], parts: [{"id":"part-1","verbatim":"Guideline 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Guideline 2","marks":2,"permittedMarks":[0,2]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2018, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2018 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2018-cl-q1-b-3", topicId: "lca-hotel-catering-and-tourism-0-0", conceptId: "lca-hotel-catering-and-tourism-food-hygiene",
+    section: "Q1", questionRef: "2018 CL Q1(b) — Serving food",
+    stem: "Various food items / dishes are available for sale at delicatessen counters.",
+    questionText: "Outline the food safety and hygiene guidelines that should be followed at a delicatessen counter when preparing, storing / displaying and serving food.",
+    practiceFocus: "Serving food",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Serving food Expect two guidelines 2 @ 2 marks each food handlers should follow personal hygiene rules, avoid cross contamination, keep raw and cooked food apart, use gloves as appropriate, use clean serving bowls / utensils, serve food at the correct temperature, etc.", marks: 4, permittedMarks: [0,2,4], parts: [{"id":"part-1","verbatim":"Guideline 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Guideline 2","marks":2,"permittedMarks":[0,2]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2018, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2018 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2018-cl-q1-c", topicId: "lca-hotel-catering-and-tourism-0-0", conceptId: "lca-hotel-catering-and-tourism-plastic-packaging",
+    section: "Q1", questionRef: "2018 CL Q1(c) — Advantages",
+    stem: "Various food items / dishes are available for sale at delicatessen counters.",
+    questionText: "Outline three advantages and three disadvantages of plastic as a packaging material.",
+    practiceFocus: "Advantages",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Advantages Expect three advantages 3 @ 2 marks each lightweight, in some cases transparent, hygienic, non-toxic, in some cases recyclable, odourless / tasteless, can be printed on, waterproof, in some cases resalable, etc.", marks: 6, permittedMarks: [0,2,4,6], parts: [{"id":"part-1","verbatim":"Point 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Point 2","marks":2,"permittedMarks":[0,2]},{"id":"part-3","verbatim":"Point 3","marks":2,"permittedMarks":[0,2]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Plastic packaging",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.26377,
+                            0.2209,
+                            0.37801,
+                            0.26366
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2018 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2018, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2018 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2018-cl-q1-c-2", topicId: "lca-hotel-catering-and-tourism-0-0", conceptId: "lca-hotel-catering-and-tourism-plastic-packaging",
+    section: "Q1", questionRef: "2018 CL Q1(c) — Disadvantages",
+    stem: "Various food items / dishes are available for sale at delicatessen counters.",
+    questionText: "Outline three advantages and three disadvantages of plastic as a packaging material.",
+    practiceFocus: "Disadvantages",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Disadvantages Expect three disadvantages 3 @ 2 marks each pollutant / litter, danger to wildlife / fish, not always recyclable, adds to cost of product, not biodegradable, some plastics do not tolerate heat, etc.", marks: 6, permittedMarks: [0,2,4,6], parts: [{"id":"part-1","verbatim":"Point 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Point 2","marks":2,"permittedMarks":[0,2]},{"id":"part-3","verbatim":"Point 3","marks":2,"permittedMarks":[0,2]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Plastic packaging",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.26377,
+                            0.2209,
+                            0.37801,
+                            0.26366
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2018 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2018, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2018 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2018-cl-q1-d", topicId: "lca-hotel-catering-and-tourism-0-0", conceptId: "lca-hotel-catering-and-tourism-prepared-food",
+    section: "Q1", questionRef: "2018 CL Q1(d)",
+    stem: "Various food items / dishes are available for sale at delicatessen counters.",
+    questionText: "Delicatessen owners often buy ready-prepared food items for resale in their outlets. Give two reasons for this practice.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect two reasons 2 @ 5 marks each reduces need for skilled staff, avoids need for more specialised equipment, product taste and quality may be more consistent, avoids need for larger premises, saves time, saves labour, sometimes cheaper, etc.", marks: 10, permittedMarks: [0,5,10], parts: [{"id":"part-1","verbatim":"Reason 1","marks":5,"permittedMarks":[0,5]},{"id":"part-2","verbatim":"Reason 2","marks":5,"permittedMarks":[0,5]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2018, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2018 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2018-cl-q2-a", topicId: "lca-hotel-catering-and-tourism-0-0", conceptId: "lca-hotel-catering-and-tourism-safety-risks",
+    section: "Q2", questionRef: "2018 CL Q2(a) — Safety risks to staff",
+    stem: "The personal safety of staff and customers is very important in fast food outlets.",
+    questionText: "Describe some possible safety risks to staff and customers in fast food outlets.",
+    practiceFocus: "Safety risks to staff",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Safety risks to staff Expect two risks 2 @ 3 marks each burns from hot items in kitchens, scalds from hot liquids, trips over items on floor / rugs / uneven flooring, slips on spilled liquids, risks relating to chemical cleaners, cuts from sharp knives, electric shock, inhaling fumes, cuts / injury from electric equipment, carelessness, etc.", marks: 6, permittedMarks: [0,3,6], parts: [{"id":"part-1","verbatim":"Risk 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Risk 2","marks":3,"permittedMarks":[0,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Safety signs",
+          "pages": [
+                4
+          ],
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.29737,
+                            0.09406,
+                            0.74829,
+                            0.17886
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2018 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2018, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2018 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2018-cl-q2-a-2", topicId: "lca-hotel-catering-and-tourism-0-0", conceptId: "lca-hotel-catering-and-tourism-safety-risks",
+    section: "Q2", questionRef: "2018 CL Q2(a) — Safety risks to customers",
+    stem: "The personal safety of staff and customers is very important in fast food outlets.",
+    questionText: "Describe some possible safety risks to staff and customers in fast food outlets.",
+    practiceFocus: "Safety risks to customers",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Safety risks to customers Expect two risks 2 @ 3 marks each trips over items on floor, unsecured mats / rugs, uneven flooring, slips on spilled liquids, burns from hot plates, scalds from liquids, etc.", marks: 6, permittedMarks: [0,3,6], parts: [{"id":"part-1","verbatim":"Risk 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Risk 2","marks":3,"permittedMarks":[0,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Safety signs",
+          "pages": [
+                4
+          ],
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.29737,
+                            0.09406,
+                            0.74829,
+                            0.17886
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2018 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2018, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2018 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2018-cl-q2-b", topicId: "lca-hotel-catering-and-tourism-0-0", conceptId: "lca-hotel-catering-and-tourism-accident-prevention",
+    section: "Q2", questionRef: "2018 CL Q2(b)",
+    stem: "The personal safety of staff and customers is very important in fast food outlets.",
+    questionText: "Outline the precautions that should be taken to prevent accidents in fast food outlets.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect two precautions 2 @ 5 marks each appropriate / full staff training, warning signs / wet floor / hot surface, spills wiped up quickly, hazards repaired promptly, protective clothing and equipment for staff, safety guards / features on slicers / blenders, responsible staff, watchful customers, etc.", marks: 10, permittedMarks: [0,5,10], parts: [{"id":"part-1","verbatim":"Precaution 1","marks":5,"permittedMarks":[0,5]},{"id":"part-2","verbatim":"Precaution 2","marks":5,"permittedMarks":[0,5]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Safety signs",
+          "pages": [
+                4
+          ],
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.29737,
+                            0.09406,
+                            0.74829,
+                            0.17886
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2018 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2018, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2018 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2018-cl-q2-c", topicId: "lca-hotel-catering-and-tourism-0-0", conceptId: "lca-hotel-catering-and-tourism-first-aid",
+    section: "Q2", questionRef: "2018 CL Q2(c)",
+    stem: "The personal safety of staff and customers is very important in fast food outlets.",
+    questionText: "List six items that should be found in a first aid box.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect six items 6 @ 1 mark each sterile gauze, antiseptic wipes, adhesive dressings / plasters (blue) scissors, tweezers, burn gel, disposable gloves, bandages, steri-strips, etc.", marks: 6, permittedMarks: [0,1,2,3,4,5,6], parts: [{"id":"part-1","verbatim":"Item 1","marks":1,"permittedMarks":[0,1]},{"id":"part-2","verbatim":"Item 2","marks":1,"permittedMarks":[0,1]},{"id":"part-3","verbatim":"Item 3","marks":1,"permittedMarks":[0,1]},{"id":"part-4","verbatim":"Item 4","marks":1,"permittedMarks":[0,1]},{"id":"part-5","verbatim":"Item 5","marks":1,"permittedMarks":[0,1]},{"id":"part-6","verbatim":"Item 6","marks":1,"permittedMarks":[0,1]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "First aid box",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.17708,
+                            0.09501,
+                            0.30392,
+                            0.17114
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2018 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2018, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2018 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2018-cl-q2-d", topicId: "lca-hotel-catering-and-tourism-0-0", conceptId: "lca-hotel-catering-and-tourism-fire-safety",
+    section: "Q2", questionRef: "2018 CL Q2(d) — Fire Extinguisher",
+    stem: "The personal safety of staff and customers is very important in fast food outlets.",
+    questionText: "List the guidelines to be followed when using a fire extinguisher and a fire blanket in the kitchen.",
+    practiceFocus: "Fire Extinguisher",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Fire Extinguisher Expect four guidelines 4 @ 2 marks each use extinguisher type as appropriate for type of fire / burning material, remove clip, direct the spray at the base of the flames, continue until fire is extinguished avoid being trapped by the fire, etc.", marks: 8, permittedMarks: [0,2,4,6,8], parts: [{"id":"part-1","verbatim":"Guideline 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Guideline 2","marks":2,"permittedMarks":[0,2]},{"id":"part-3","verbatim":"Guideline 3","marks":2,"permittedMarks":[0,2]},{"id":"part-4","verbatim":"Guideline 4","marks":2,"permittedMarks":[0,2]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Fire Extinguisher",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.18649,
+                            0.25012,
+                            0.28326,
+                            0.31247
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2018 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2018, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2018 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2018-cl-q2-d-2", topicId: "lca-hotel-catering-and-tourism-0-0", conceptId: "lca-hotel-catering-and-tourism-fire-safety",
+    section: "Q2", questionRef: "2018 CL Q2(d) — Fire Blanket",
+    stem: "The personal safety of staff and customers is very important in fast food outlets.",
+    questionText: "List the guidelines to be followed when using a fire extinguisher and a fire blanket in the kitchen.",
+    practiceFocus: "Fire Blanket",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Fire Blanket Expect three guidelines 3 @ 2 marks each remove from wall attachment / cover, hold high to protect face, place over flames to completely cover,", marks: 6, permittedMarks: [0,2,4,6], parts: [{"id":"part-1","verbatim":"Guideline 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Guideline 2","marks":2,"permittedMarks":[0,2]},{"id":"part-3","verbatim":"Guideline 3","marks":2,"permittedMarks":[0,2]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Fire Blanket",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.19153,
+                            0.4943,
+                            0.28981,
+                            0.55665
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2018 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2018, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2018 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2018-cl-q2-e", topicId: "lca-hotel-catering-and-tourism-0-0", conceptId: "lca-hotel-catering-and-tourism-safety-statement",
+    section: "Q2", questionRef: "2018 CL Q2(e) — Purpose",
+    stem: "The personal safety of staff and customers is very important in fast food outlets.",
+    questionText: "Fast food outlets are required to have a safety statement. Explain why a safety statement is required.",
+    practiceFocus: "Purpose",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect explanation of why a safety statement is required 1 @ 4 marks by law, to identify potential hazards, increase awareness among staff, to prevent accidents,", marks: 4, permittedMarks: [0,4] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2018, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2018 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2018-cl-q2-e-2", topicId: "lca-hotel-catering-and-tourism-0-0", conceptId: "lca-hotel-catering-and-tourism-safety-statement",
+    section: "Q2", questionRef: "2018 CL Q2(e) — Contents",
+    stem: "The personal safety of staff and customers is very important in fast food outlets. Fast food outlets are required to have a safety statement.",
+    questionText: "Describe the information found on a safety statement.",
+    practiceFocus: "Contents",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect piece of information found on a safety statement 1 @ 4 mark identified hazards, action to be taken in the event of an accident, etc.", marks: 4, permittedMarks: [0,4] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2018, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2018 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2018-cl-q3-a", topicId: "lca-hotel-catering-and-tourism-1-0", conceptId: "lca-hotel-catering-and-tourism-event-poster",
+    section: "Q3", questionRef: "2018 CL Q3(a)",
+    stem: "Your class are organising a charity fundraising Bake off and Cake Sale Competition in your school. One of the class members has designed the following poster.",
+    questionText: "List five additional pieces of information about the Bake off and Cake Sale Competition that should be included on the poster.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect five additional pieces of information 5 @ 1 mark each venue, date, organising group, details of prizes, how to enter, cost of entry, name / details of charity supported by the cake sale, entry requirements, etc.", marks: 5, permittedMarks: [0,1,2,3,4,5], parts: [{"id":"part-1","verbatim":"Piece of information 1","marks":1,"permittedMarks":[0,1]},{"id":"part-2","verbatim":"Piece of information 2","marks":1,"permittedMarks":[0,1]},{"id":"part-3","verbatim":"Piece of information 3","marks":1,"permittedMarks":[0,1]},{"id":"part-4","verbatim":"Piece of information 4","marks":1,"permittedMarks":[0,1]},{"id":"part-5","verbatim":"Piece of information 5","marks":1,"permittedMarks":[0,1]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Bake off and Cake Sale Competition",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.1423,
+                            0.22553,
+                            0.81936,
+                            0.4291
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2018 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2018, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2018 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2018-cl-q3-b", topicId: "lca-hotel-catering-and-tourism-1-0", conceptId: "lca-hotel-catering-and-tourism-event-participation",
+    section: "Q3", questionRef: "2018 CL Q3(b)",
+    stem: "Your class are organising a charity fundraising Bake off and Cake Sale Competition in your school. One of the class members has designed the following poster.",
+    questionText: "Describe how your class could encourage students, staff and parents to participate in the Bake off and Cake Sale Competition.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect three descriptions 3 @ 4marks each publicise the charity, posters in school, intercom / classroom announcements in school, details on school’s website, details on facebook page, details on school’s app, students visit classrooms to announce the bake-off / cake sale, posters / fliers in local community, letter / text to parents, emphasise the fun aspect, competitive aspect / prizes, etc.", marks: 12, permittedMarks: [0,4,8,12], parts: [{"id":"part-1","verbatim":"Description 1","marks":4,"permittedMarks":[0,4]},{"id":"part-2","verbatim":"Description 2","marks":4,"permittedMarks":[0,4]},{"id":"part-3","verbatim":"Description 3","marks":4,"permittedMarks":[0,4]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Bake off and Cake Sale Competition",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.1423,
+                            0.22553,
+                            0.81936,
+                            0.4291
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2018 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2018, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2018 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2018-cl-q3-c", topicId: "lca-hotel-catering-and-tourism-1-0", conceptId: "lca-hotel-catering-and-tourism-event-planning",
+    section: "Q3", questionRef: "2018 CL Q3(c) — Before the event",
+    stem: "Your class are organising a charity fundraising Bake off and Cake Sale Competition in your school. One of the class members has designed the following poster.",
+    questionText: "Outline the tasks that class members must carry out, before the event and on the day of the event, to ensure that the Bake off and Cake Sale Competition is a success.",
+    practiceFocus: "Before the event",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Tasks carried out before the Bake off and Cake Sale Competition Expect outline of four tasks 4 @ 3 marks each get permission, make announcements / arrangements to have announcements made, advertise the event, / fliers, posters, decide on number of prizes, allocate tasks, organise judges, organise prizes, find a venue, distribute entry forms, collate entries, collect entry fees, etc.", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Task 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Task 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Task 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Task 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Bake off and Cake Sale Competition",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.1423,
+                            0.22553,
+                            0.81936,
+                            0.4291
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2018 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2018, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2018 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2018-cl-q3-c-2", topicId: "lca-hotel-catering-and-tourism-1-0", conceptId: "lca-hotel-catering-and-tourism-event-planning",
+    section: "Q3", questionRef: "2018 CL Q3(c) — On the day",
+    stem: "Your class are organising a charity fundraising Bake off and Cake Sale Competition in your school. One of the class members has designed the following poster.",
+    questionText: "Outline the tasks that class members must carry out, before the event and on the day of the event, to ensure that the Bake off and Cake Sale Competition is a success.",
+    practiceFocus: "On the day",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Tasks carried out on the day of the Bake off and Cake Sale Competition Expect outline of four tasks 4 @ 3 marks each allocate tasks, set up the venue, ensure clean / hygienic area, ensure safe place to work, create a tasting area, check those who entered are present, ensure all equipment / ingredients are available, collect entry fees, greet contestants, receive judges / organise judging, decorate venue, set up cake sale stalls, sell cakes, announce winners, present prizes, thank those who entered, tidy up, take down the posters / decorations, thank the judges, count the money for charity, etc.", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Task 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Task 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Task 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Task 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Bake off and Cake Sale Competition",
+          "pages": [
+                6,
+                7
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.1423,
+                            0.22553,
+                            0.81936,
+                            0.4291
+                      ]
+                },
+                {
+                      "p": 7,
+                      "r": [
+                            0.80911,
+                            0.4158,
+                            0.91176,
+                            0.48242
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2018 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2018, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2018 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2018-cl-q3-d", topicId: "lca-hotel-catering-and-tourism-1-0", conceptId: "lca-hotel-catering-and-tourism-event-evaluation",
+    section: "Q3", questionRef: "2018 CL Q3(d)",
+    stem: "Your class are organising a charity fundraising Bake off and Cake Sale Competition in your school. One of the class members has designed the following poster.",
+    questionText: "Describe how you would evaluate the success of the Bake off and Cake Sale Competition.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect description of two evaluation criteria 1 @ 5 marks 1 @ 4 marks distribute evaluation forms / surveys / questionnaires, ask for feedback from students, get feedback from teachers, judge based on the amount of money raised, judge based on the quality of the cakes, etc.", marks: 9, permittedMarks: [0,4,5,9], parts: [{"id":"part-1","verbatim":"Criterion 1","marks":5,"permittedMarks":[0,5]},{"id":"part-2","verbatim":"Criterion 2","marks":4,"permittedMarks":[0,4]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Bake off and Cake Sale Competition",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.1423,
+                            0.22553,
+                            0.81936,
+                            0.4291
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2018 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2018, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2018 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2018-cl-q4-a", topicId: "lca-hotel-catering-and-tourism-1-0", conceptId: "lca-hotel-catering-and-tourism-restaurant-booking",
+    section: "Q4", questionRef: "2018 CL Q4(a)",
+    stem: "A tour guide has contacted a restaurant to arrange a table d’hôte evening meal for a large group of hill walkers.",
+    questionText: "List four pieces of information that the restaurant staff will need to know when taking the booking.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect four pieces of information 4 @ 1 mark each time, date, number of people, name of person, contact details of person, any dietary restrictions, etc.", marks: 4, permittedMarks: [0,1,2,3,4], parts: [{"id":"part-1","verbatim":"Detail 1","marks":1,"permittedMarks":[0,1]},{"id":"part-2","verbatim":"Detail 2","marks":1,"permittedMarks":[0,1]},{"id":"part-3","verbatim":"Detail 3","marks":1,"permittedMarks":[0,1]},{"id":"part-4","verbatim":"Detail 4","marks":1,"permittedMarks":[0,1]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Hill walkers",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.7745,
+                            0.0867,
+                            0.88707,
+                            0.13183
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2018 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2018, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2018 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2018-cl-q4-b", topicId: "lca-hotel-catering-and-tourism-1-0", conceptId: "lca-hotel-catering-and-tourism-menu-planning",
+    section: "Q4", questionRef: "2018 CL Q4(b)",
+    stem: "A tour guide has contacted a restaurant to arrange a table d’hôte evening meal for a large group of hill walkers.",
+    questionText: "Describe the factors that the head chef should consider when planning the menu for the group of hill walkers.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect description of four factors 4 @ 3 marks each time of year, number of people in the group, availability of ingredients, in season, skills of the catering staff, budget and price charged, dietary restrictions, equipment available in the kitchen, food is good quality / of the standard expected, etc.", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Factor 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Factor 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Factor 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Factor 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Hill walkers",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.7745,
+                            0.0867,
+                            0.88707,
+                            0.13183
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2018 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2018, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2018 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2018-cl-q4-c", topicId: "lca-hotel-catering-and-tourism-1-0", conceptId: "lca-hotel-catering-and-tourism-dinner-menu",
+    section: "Q4", questionRef: "2018 CL Q4(c)",
+    stem: "A tour guide has contacted a restaurant to arrange a table d’hôte evening meal for a large group of hill walkers.",
+    questionText: "Set out a three course table d’hôte dinner menu for the group of hill walkers.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect starter @ 2 marks Expect main course @ 4 marks Expect dessert @ 2 marks Balance @ 2 marks Format @ 2 marks", marks: 12, permittedMarks: [0,2,4,6,8,10,12], parts: [{"id":"part-1","verbatim":"Starter","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Main course","marks":4,"permittedMarks":[0,4]},{"id":"part-3","verbatim":"Dessert","marks":2,"permittedMarks":[0,2]},{"id":"part-4","verbatim":"Balance","marks":2,"permittedMarks":[0,2]},{"id":"part-5","verbatim":"Format","marks":2,"permittedMarks":[0,2]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Dinner Menu",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.20497,
+                            0.60214,
+                            0.85851,
+                            0.9228
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2018 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2018, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2018 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2018-cl-q4-d", topicId: "lca-hotel-catering-and-tourism-1-0", conceptId: "lca-hotel-catering-and-tourism-head-chef",
+    section: "Q4", questionRef: "2018 CL Q4(d)",
+    stem: "A tour guide has contacted a restaurant to arrange a table d’hôte evening meal for a large group of hill walkers.",
+    questionText: "Describe the duties carried out by the head chef in a restaurant.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect description of three duties 3 @ 2 marks each hiring staff, training staff, planning menus, ordering food, stock control / portion control, cooking, checking for hygiene compliance (HACCP), meeting customers / guests, maintaining standards / quality of the food, time management, etc.", marks: 6, permittedMarks: [0,2,4,6], parts: [{"id":"part-1","verbatim":"Duty 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Duty 2","marks":2,"permittedMarks":[0,2]},{"id":"part-3","verbatim":"Duty 3","marks":2,"permittedMarks":[0,2]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2018, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2018 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2018-cl-q4-e", topicId: "lca-hotel-catering-and-tourism-1-0", conceptId: "lca-hotel-catering-and-tourism-late-arrivals",
+    section: "Q4", questionRef: "2018 CL Q4(e)",
+    stem: "A tour guide has contacted a restaurant to arrange a table d’hôte evening meal for a large group of hill walkers.",
+    questionText: "Outline how the waiter / waitress should deal appropriately with two hill walkers who arrive late.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect five steps 5 @ 2 marks each greet politely, check if space is available at the table, set up another table if required and available, seat the guests, give them the menu, take any drink orders, take their food orders as quickly as possible,", marks: 10, permittedMarks: [0,2,4,6,8,10], parts: [{"id":"part-1","verbatim":"Step 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Step 2","marks":2,"permittedMarks":[0,2]},{"id":"part-3","verbatim":"Step 3","marks":2,"permittedMarks":[0,2]},{"id":"part-4","verbatim":"Step 4","marks":2,"permittedMarks":[0,2]},{"id":"part-5","verbatim":"Step 5","marks":2,"permittedMarks":[0,2]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2018, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2018 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2018-cl-q4-f", topicId: "lca-hotel-catering-and-tourism-1-0", conceptId: "lca-hotel-catering-and-tourism-restaurant-service",
+    section: "Q4", questionRef: "2018 CL Q4(f)",
+    stem: "A tour guide has contacted a restaurant to arrange a table d’hôte evening meal for a large group of hill walkers.",
+    questionText: "Give two examples of situations during the service of a meal that requires a waiter / waitress to be observant.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect two examples 2 @ 3 marks each when customers have made their selection from the menu, for any special requests, if customers are unhappy with the food, when customers want to order any additional items / drinks, when customers want to get the bill, etc.", marks: 6, permittedMarks: [0,3,6], parts: [{"id":"part-1","verbatim":"Example 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Example 2","marks":3,"permittedMarks":[0,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Hiking Club",
+          "pages": [
+                9
+          ],
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.65068,
+                            0.7791,
+                            0.86153,
+                            0.90202
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2018 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2018, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2018 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2018-cl-q5-a", topicId: "lca-hotel-catering-and-tourism-2-0", conceptId: "lca-hotel-catering-and-tourism-accommodation",
+    section: "Q5", questionRef: "2018 CL Q5(a)",
+    stem: "There is a variety of holiday accommodation available in Ireland, to suit different tastes and budgets.",
+    questionText: "List six different types of holiday accommodation available in Ireland.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect six accommodation types 6 @ 1 mark each hotel, guest house, B&B, hostel, caravan site, campsite, airbnb, self-catering apartments, glamping, etc.", marks: 6, permittedMarks: [0,1,2,3,4,5,6], parts: [{"id":"part-1","verbatim":"Type 1","marks":1,"permittedMarks":[0,1]},{"id":"part-2","verbatim":"Type 2","marks":1,"permittedMarks":[0,1]},{"id":"part-3","verbatim":"Type 3","marks":1,"permittedMarks":[0,1]},{"id":"part-4","verbatim":"Type 4","marks":1,"permittedMarks":[0,1]},{"id":"part-5","verbatim":"Type 5","marks":1,"permittedMarks":[0,1]},{"id":"part-6","verbatim":"Type 6","marks":1,"permittedMarks":[0,1]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2018, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2018 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2018-cl-q5-b", topicId: "lca-hotel-catering-and-tourism-2-0", conceptId: "lca-hotel-catering-and-tourism-accommodation-choice",
+    section: "Q5", questionRef: "2018 CL Q5(b)",
+    stem: "There is a variety of holiday accommodation available in Ireland, to suit different tastes and budgets.",
+    questionText: "Describe the factors that influence tourists when choosing holiday accommodation.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect description of five factors 5 @ 3 marks each cost budget / money available / special offers, number of people in the party, personal preferences / likes / dislikes, location, pictures on the internet / website, access requirements, quality rating of the accommodation / online reviews, interests of guests, family / friends’ recommendation, smoking/ non-smoking, length of stay, advertising, transport facilities / transfers / parking available, facilities in place, activities, food included, age of guests, etc.", marks: 15, permittedMarks: [0,3,6,9,12,15], parts: [{"id":"part-1","verbatim":"Factor 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Factor 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Factor 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Factor 4","marks":3,"permittedMarks":[0,3]},{"id":"part-5","verbatim":"Factor 5","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2018, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2018 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2018-cl-q5-c", topicId: "lca-hotel-catering-and-tourism-2-0", conceptId: "lca-hotel-catering-and-tourism-accommodation-terms",
+    section: "Q5", questionRef: "2018 CL Q5(c) — ***** (5 star)",
+    stem: "There is a variety of holiday accommodation available in Ireland, to suit different tastes and budgets.",
+    questionText: "Explain each of the following holiday accommodation terms:",
+    practiceFocus: "***** (5 star)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "***** (5 star) rating system used to measure the quality of hotel facilities, high quality,", marks: 3, contextNote: "Expect explanation of each term 4 @ 3 marks each", permittedMarks: [0,3] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2018, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2018 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2018-cl-q5-c-2", topicId: "lca-hotel-catering-and-tourism-2-0", conceptId: "lca-hotel-catering-and-tourism-accommodation-terms",
+    section: "Q5", questionRef: "2018 CL Q5(c) — Single supplement",
+    stem: "There is a variety of holiday accommodation available in Ireland, to suit different tastes and budgets.",
+    questionText: "Explain each of the following holiday accommodation terms:",
+    practiceFocus: "Single supplement",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Single supplement an additional charge paid for single occupancy / one guest in a twin or double room", marks: 3, contextNote: "Expect explanation of each term 4 @ 3 marks each", permittedMarks: [0,3] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2018, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2018 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2018-cl-q5-c-3", topicId: "lca-hotel-catering-and-tourism-2-0", conceptId: "lca-hotel-catering-and-tourism-accommodation-terms",
+    section: "Q5", questionRef: "2018 CL Q5(c) — Half Board",
+    stem: "There is a variety of holiday accommodation available in Ireland, to suit different tastes and budgets.",
+    questionText: "Explain each of the following holiday accommodation terms:",
+    practiceFocus: "Half Board",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Half Board term used to describe an accommodation package that includes breakfast and another meal.", marks: 3, contextNote: "Expect explanation of each term 4 @ 3 marks each", permittedMarks: [0,3] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2018, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2018 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2018-cl-q5-c-4", topicId: "lca-hotel-catering-and-tourism-2-0", conceptId: "lca-hotel-catering-and-tourism-accommodation-terms",
+    section: "Q5", questionRef: "2018 CL Q5(c) — Airbnb",
+    stem: "There is a variety of holiday accommodation available in Ireland, to suit different tastes and budgets.",
+    questionText: "Explain each of the following holiday accommodation terms:",
+    practiceFocus: "Airbnb",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Airbnb short term holiday accommodation available in local people’s own home, sourced through Airbnb website.", marks: 3, contextNote: "Expect explanation of each term 4 @ 3 marks each", permittedMarks: [0,3] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2018, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2018 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2018-cl-q5-d", topicId: "lca-hotel-catering-and-tourism-2-0", conceptId: "lca-hotel-catering-and-tourism-online-booking",
+    section: "Q5", questionRef: "2018 CL Q5(d) — Advantages",
+    stem: "There is a variety of holiday accommodation available in Ireland, to suit different tastes and budgets.",
+    questionText: "Outline the advantages and disadvantages of booking holiday accommodation on-line.",
+    practiceFocus: "Advantages",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Advantages Expect two advantages 2 @ 3 marks each fast if you have high speed internet access, generally easy and straightforward, pictures of the area and accommodation are given which makes choosing easier, ratings / reviews are generally available, online deals, etc.", marks: 6, permittedMarks: [0,3,6], parts: [{"id":"part-1","verbatim":"Point 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Point 2","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2018, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2018 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2018-cl-q5-d-2", topicId: "lca-hotel-catering-and-tourism-2-0", conceptId: "lca-hotel-catering-and-tourism-online-booking",
+    section: "Q5", questionRef: "2018 CL Q5(d) — Disadvantages",
+    stem: "There is a variety of holiday accommodation available in Ireland, to suit different tastes and budgets.",
+    questionText: "Outline the advantages and disadvantages of booking holiday accommodation on-line.",
+    practiceFocus: "Disadvantages",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Disadvantages Expect two disadvantages 2 @ 3 marks each debit / credit card needed, internet access needed, risk of misleading pictures, slow unless there is high speed broadband, less protection in the event of a problem than booking through a travel agent, open to credit card fraud, etc.", marks: 6, permittedMarks: [0,3,6], parts: [{"id":"part-1","verbatim":"Point 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Point 2","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2018, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2018 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2018-cl-q5-e", topicId: "lca-hotel-catering-and-tourism-2-0", conceptId: "lca-hotel-catering-and-tourism-price-comparison",
+    section: "Q5", questionRef: "2018 CL Q5(e)",
+    stem: "There is a variety of holiday accommodation available in Ireland, to suit different tastes and budgets.",
+    questionText: "Explain the role of a price comparison website when searching for holiday accommodation.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect explanation of role 1 @ 5 marks allows customers to easily compare the cost of the same hotel accommodation across many different booking websites to get the best prices.", marks: 5, permittedMarks: [0,5] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2018, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2018 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2018-cl-q6-a", topicId: "lca-hotel-catering-and-tourism-2-0", conceptId: "lca-hotel-catering-and-tourism-film-tourism",
+    section: "Q6", questionRef: "2018 CL Q6(a) — Scenic locations",
+    stem: "Many well known films and television series have been located in Ireland. Stunning scenery is one of the reasons why Ireland is a popular choice for filming.",
+    questionText: "Name any five scenic locations in Ireland that could feature in television or film.",
+    practiceFocus: "Scenic locations",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect five scenic locations 5 @ 2 marks each.", marks: 10, permittedMarks: [0,2,4,6,8,10], parts: [{"id":"part-1","verbatim":"Location 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Location 2","marks":2,"permittedMarks":[0,2]},{"id":"part-3","verbatim":"Location 3","marks":2,"permittedMarks":[0,2]},{"id":"part-4","verbatim":"Location 4","marks":2,"permittedMarks":[0,2]},{"id":"part-5","verbatim":"Location 5","marks":2,"permittedMarks":[0,2]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Filming locations in Ireland",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.18363,
+                            0.10333,
+                            0.82575,
+                            0.3443
+                      ]
+                },
+                {
+                      "p": 12,
+                      "r": [
+                            0.17305,
+                            0.41093,
+                            0.91059,
+                            0.61639
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2018 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2018, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2018 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2018-cl-q6-a-2", topicId: "lca-hotel-catering-and-tourism-2-0", conceptId: "lca-hotel-catering-and-tourism-film-tourism",
+    section: "Q6", questionRef: "2018 CL Q6(a) — Counties",
+    stem: "Many well known films and television series have been located in Ireland. Stunning scenery is one of the reasons why Ireland is a popular choice for filming.",
+    questionText: "Name any five scenic locations in Ireland that could feature in television or film. Name the county in which each scenic location is found.",
+    practiceFocus: "Counties",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect accurate county 5 @ 1 mark each", marks: 5, permittedMarks: [0,1,2,3,4,5], parts: [{"id":"part-1","verbatim":"County 1","marks":1,"permittedMarks":[0,1]},{"id":"part-2","verbatim":"County 2","marks":1,"permittedMarks":[0,1]},{"id":"part-3","verbatim":"County 3","marks":1,"permittedMarks":[0,1]},{"id":"part-4","verbatim":"County 4","marks":1,"permittedMarks":[0,1]},{"id":"part-5","verbatim":"County 5","marks":1,"permittedMarks":[0,1]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Filming locations in Ireland",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.18363,
+                            0.10333,
+                            0.82575,
+                            0.3443
+                      ]
+                },
+                {
+                      "p": 12,
+                      "r": [
+                            0.17305,
+                            0.41093,
+                            0.91059,
+                            0.61639
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2018 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2018, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2018 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2018-cl-q6-b", topicId: "lca-hotel-catering-and-tourism-2-0", conceptId: "lca-hotel-catering-and-tourism-film-facilities",
+    section: "Q6", questionRef: "2018 CL Q6(b)",
+    stem: "Many well known films and television series have been located in Ireland. Stunning scenery is one of the reasons why Ireland is a popular choice for filming.",
+    questionText: "Outline the facilities and services that film crews may need when filming in Ireland.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect four facilities / services 4 @ 2 marks each. accommodation, catering / food, parking facilities, car / van hire, make up, drivers, marquee/ tents, technical supports, leisure facilities, electricians / carpenters, etc.", marks: 8, permittedMarks: [0,2,4,6,8], parts: [{"id":"part-1","verbatim":"Facility or service 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Facility or service 2","marks":2,"permittedMarks":[0,2]},{"id":"part-3","verbatim":"Facility or service 3","marks":2,"permittedMarks":[0,2]},{"id":"part-4","verbatim":"Facility or service 4","marks":2,"permittedMarks":[0,2]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Filming locations in Ireland",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.18363,
+                            0.10333,
+                            0.82575,
+                            0.3443
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2018 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2018, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2018 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2018-cl-q6-c", topicId: "lca-hotel-catering-and-tourism-2-0", conceptId: "lca-hotel-catering-and-tourism-film-tourism",
+    section: "Q6", questionRef: "2018 CL Q6(c)",
+    stem: "Many well known films and television series have been located in Ireland. Stunning scenery is one of the reasons why Ireland is a popular choice for filming.",
+    questionText: "Describe the benefits of film tourism to Ireland.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect description of four benefits. 4 @ 3 marks each acts as general advertising for Ireland, promotes specific sites in Ireland, provides employment in tourism sector, provides employment outside tourism sector, raises tourism standards, boosts / encourages self-pride in Ireland brings investment in roads and infrastructure, etc.", marks: 12, permittedMarks: [0,3,6,9,12], parts: [{"id":"part-1","verbatim":"Benefit 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Benefit 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Benefit 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Benefit 4","marks":3,"permittedMarks":[0,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2018, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2018 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2018-cl-q6-d", topicId: "lca-hotel-catering-and-tourism-2-0", conceptId: "lca-hotel-catering-and-tourism-tourism-in-ireland",
+    section: "Q6", questionRef: "2018 CL Q6(d)",
+    stem: "Many well known films and television series have been located in Ireland. Stunning scenery is one of the reasons why Ireland is a popular choice for filming.",
+    questionText: "Outline the reasons why Ireland is a popular tourist destination.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect three reasons 3 @ 5 marks each scenery, history / heritage, culture, large numbers of tourists identify as being Irish, reputation for hospitality and friendliness, ease of access / plane / ferry, advertising e.g. the Wild Atlantic Way is promoted abroad increasing Ireland’s popularity, English speaking, variety of accommodation at every price point, reputation abroad, etc.", marks: 15, permittedMarks: [0,5,10,15], parts: [{"id":"part-1","verbatim":"Reason 1","marks":5,"permittedMarks":[0,5]},{"id":"part-2","verbatim":"Reason 2","marks":5,"permittedMarks":[0,5]},{"id":"part-3","verbatim":"Reason 3","marks":5,"permittedMarks":[0,5]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2018, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2018 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2018-cl-q7-a", topicId: "lca-hotel-catering-and-tourism-3-0", conceptId: "lca-hotel-catering-and-tourism-heart-health",
+    section: "Q7", questionRef: "2018 CL Q7(a)",
+    stem: "In Ireland approximately 10,000 people die each year from cardiovascular disease – including coronary heart disease, stroke and other circulatory diseases. (www.irishheart.ie)",
+    questionText: "Describe the lifestyle and dietary choices that can help to reduce the risk of coronary heart disease and stroke.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 18,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect description of six relevant lifestyle and dietary choices 6 @ 3 marks each Expect at least one lifestyle and one diet point exercise, avoid smoking, drink alcohol in moderation, avoid stress, avoid high fat foods maintain a healthy weight, get enough sleep, increase unsaturated fats intake, maintain healthy gums / teeth, avoid trans -fats and saturated fat, increase fibre intake, include foods containing plant sterol esters e.g. benecol, establish regular eating pattern, avoid snacking, increase fruit and vegetable intake, reduce sugar intake, reduce salt intake, etc.", marks: 18, contextNote: "Include at least one lifestyle choice and at least one dietary choice within the six answers.", permittedMarks: [0,3,6,9,12,15,18], parts: [{"id":"part-1","verbatim":"Choice 1","marks":3,"permittedMarks":[0,3]},{"id":"part-2","verbatim":"Choice 2","marks":3,"permittedMarks":[0,3]},{"id":"part-3","verbatim":"Choice 3","marks":3,"permittedMarks":[0,3]},{"id":"part-4","verbatim":"Choice 4","marks":3,"permittedMarks":[0,3]},{"id":"part-5","verbatim":"Choice 5","marks":3,"permittedMarks":[0,3]},{"id":"part-6","verbatim":"Choice 6","marks":3,"permittedMarks":[0,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Heart health",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.70865,
+                            0.21425,
+                            0.8207,
+                            0.30107
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2018 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2018, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2018 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2018-cl-q7-b", topicId: "lca-hotel-catering-and-tourism-3-0", conceptId: "lca-hotel-catering-and-tourism-heart-healthy-menus",
+    section: "Q7", questionRef: "2018 CL Q7(b) — Lunch Menu",
+    stem: "In Ireland approximately 10,000 people die each year from cardiovascular disease – including coronary heart disease, stroke and other circulatory diseases. (www.irishheart.ie)",
+    questionText: "Plan a two course lunch and a two course dinner menu suitable for a person who wishes to reduce their risk of coronary heart disease and stroke.",
+    practiceFocus: "Lunch Menu",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Lunch Menu Expect starter/ dessert @ 2 marks Expect main course @ 4 marks Balance @ 2 marks Menu related to diet @ 4 marks", marks: 12, permittedMarks: [0,2,4,6,8,10,12], parts: [{"id":"part-1","verbatim":"Starter / dessert","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Main course","marks":4,"permittedMarks":[0,4]},{"id":"part-3","verbatim":"Balance","marks":2,"permittedMarks":[0,2]},{"id":"part-4","verbatim":"Suitability","marks":4,"permittedMarks":[0,4]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Lunch Menu",
+          "pages": [
+                15
+          ],
+          "regions": [
+                {
+                      "p": 15,
+                      "r": [
+                            0.18817,
+                            0.11164,
+                            0.88203,
+                            0.4038
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2018 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2018, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2018 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2018-cl-q7-b-2", topicId: "lca-hotel-catering-and-tourism-3-0", conceptId: "lca-hotel-catering-and-tourism-heart-healthy-menus",
+    section: "Q7", questionRef: "2018 CL Q7(b) — Dinner Menu",
+    stem: "In Ireland approximately 10,000 people die each year from cardiovascular disease – including coronary heart disease, stroke and other circulatory diseases. (www.irishheart.ie)",
+    questionText: "Plan a two course lunch and a two course dinner menu suitable for a person who wishes to reduce their risk of coronary heart disease and stroke.",
+    practiceFocus: "Dinner Menu",
+    tariffModel: {"kind":"fixed"}, totalMarks: 14,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Dinner Menu Expect starter/ dessert @ 2 marks Expect main course @ 4 marks Balance @ 2 marks Menu related to diet @ 4 marks Overall format @ 2 marks", marks: 14, contextNote: "The format mark applies once across both menus. Count it here.", permittedMarks: [0,2,4,6,8,10,12,14], parts: [{"id":"part-1","verbatim":"Format","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Starter / dessert","marks":2,"permittedMarks":[0,2]},{"id":"part-3","verbatim":"Main course","marks":4,"permittedMarks":[0,4]},{"id":"part-4","verbatim":"Balance","marks":2,"permittedMarks":[0,2]},{"id":"part-5","verbatim":"Suitability","marks":4,"permittedMarks":[0,4]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Dinner Menu",
+          "pages": [
+                15
+          ],
+          "regions": [
+                {
+                      "p": 15,
+                      "r": [
+                            0.18817,
+                            0.40736,
+                            0.88203,
+                            0.68646
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2018 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2018, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2018 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2018-cl-q7-c", topicId: "lca-hotel-catering-and-tourism-3-0", conceptId: "lca-hotel-catering-and-tourism-cholesterol",
+    section: "Q7", questionRef: "2018 CL Q7(c)",
+    stem: "In Ireland approximately 10,000 people die each year from cardiovascular disease – including coronary heart disease, stroke and other circulatory diseases. (www.irishheart.ie)",
+    questionText: "Explain why having high cholesterol can cause coronary heart disease.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect explanation 1 @ 6 marks cholesterol can damage coronary arteries reducing blood flow to heart muscle.", marks: 6, permittedMarks: [0,6] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2018, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2018 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2018-cl-q8-a", topicId: "lca-hotel-catering-and-tourism-3-0", conceptId: "lca-hotel-catering-and-tourism-vegetables",
+    section: "Q8", questionRef: "2018 CL Q8(a) — Name of vegetable",
+    questionText: "Name a different vegetable and a different flavouring ingredient used in each of the following vegetable dishes.",
+    practiceFocus: "Name of vegetable",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect name of four different vegetables 4 @ 2 marks each", marks: 8, permittedMarks: [0,2,4,6,8], parts: [{"id":"part-1","verbatim":"Roast root vegetables","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Chinese stir-fried vegetables","marks":2,"permittedMarks":[0,2]},{"id":"part-3","verbatim":"Potato gratin","marks":2,"permittedMarks":[0,2]},{"id":"part-4","verbatim":"Middle Eastern Hummus","marks":2,"permittedMarks":[0,2]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Vegetable dishes",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.1344,
+                            0.06532,
+                            0.90723,
+                            0.35986
+                      ]
+                },
+                {
+                      "p": 16,
+                      "r": [
+                            0.17137,
+                            0.44656,
+                            0.90219,
+                            0.77316
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2018 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2018, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2018 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2018-cl-q8-a-2", topicId: "lca-hotel-catering-and-tourism-3-0", conceptId: "lca-hotel-catering-and-tourism-flavourings",
+    section: "Q8", questionRef: "2018 CL Q8(a) — Flavouring ingredient",
+    questionText: "Name a different vegetable and a different flavouring ingredient used in each of the following vegetable dishes.",
+    practiceFocus: "Flavouring ingredient",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect name of four different flavouring ingredients 4 @ 2 marks each", marks: 8, permittedMarks: [0,2,4,6,8], parts: [{"id":"part-1","verbatim":"Roast root vegetables","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Chinese stir-fried vegetables","marks":2,"permittedMarks":[0,2]},{"id":"part-3","verbatim":"Potato gratin","marks":2,"permittedMarks":[0,2]},{"id":"part-4","verbatim":"Middle Eastern Hummus","marks":2,"permittedMarks":[0,2]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Vegetable dishes",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.1344,
+                            0.06532,
+                            0.90723,
+                            0.35986
+                      ]
+                },
+                {
+                      "p": 16,
+                      "r": [
+                            0.17137,
+                            0.44656,
+                            0.90219,
+                            0.77316
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2018 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2018, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2018 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2018-cl-q8-a-3", topicId: "lca-hotel-catering-and-tourism-3-0", conceptId: "lca-hotel-catering-and-tourism-serving-suggestions",
+    section: "Q8", questionRef: "2018 CL Q8(a) — Serving suggestion",
+    questionText: "Give a different serving suggestion for each vegetable dish.",
+    practiceFocus: "Serving suggestion",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect four different serving suggestions 4 @ 2 marks each", marks: 8, permittedMarks: [0,2,4,6,8], parts: [{"id":"part-1","verbatim":"Roast root vegetables","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Chinese stir-fried vegetables","marks":2,"permittedMarks":[0,2]},{"id":"part-3","verbatim":"Potato gratin","marks":2,"permittedMarks":[0,2]},{"id":"part-4","verbatim":"Middle Eastern Hummus","marks":2,"permittedMarks":[0,2]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Vegetable dishes",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.1344,
+                            0.06532,
+                            0.90723,
+                            0.35986
+                      ]
+                },
+                {
+                      "p": 16,
+                      "r": [
+                            0.17137,
+                            0.44656,
+                            0.90219,
+                            0.77316
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2018 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The original image from the question paper."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2018, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2018 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2018-cl-q8-b", topicId: "lca-hotel-catering-and-tourism-3-0", conceptId: "lca-hotel-catering-and-tourism-vegetable-nutrients",
+    section: "Q8", questionRef: "2018 CL Q8(b) — Nutrients",
+    stem: "There are many different types of vegetables and vegetable dishes eaten around the world.",
+    questionText: "Name two nutrients found in vegetables and give the function of each.",
+    practiceFocus: "Nutrients",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect name of two nutrients 2 @ 2 marks each", marks: 4, permittedMarks: [0,2,4], parts: [{"id":"part-1","verbatim":"Nutrient 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Nutrient 2","marks":2,"permittedMarks":[0,2]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2018, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2018 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2018-cl-q8-b-2", topicId: "lca-hotel-catering-and-tourism-3-0", conceptId: "lca-hotel-catering-and-tourism-vegetable-nutrients",
+    section: "Q8", questionRef: "2018 CL Q8(b) — Functions",
+    stem: "There are many different types of vegetables and vegetable dishes eaten around the world.",
+    questionText: "Name two nutrients found in vegetables and give the function of each.",
+    practiceFocus: "Functions",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect two functions 2 @ 2 marks each", marks: 4, permittedMarks: [0,2,4], parts: [{"id":"part-1","verbatim":"Function 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Function 2","marks":2,"permittedMarks":[0,2]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2018, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2018 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2018-cl-q8-c", topicId: "lca-hotel-catering-and-tourism-3-0", conceptId: "lca-hotel-catering-and-tourism-food-terms",
+    section: "Q8", questionRef: "2018 CL Q8(c) — in-season vegetables",
+    stem: "There are many different types of vegetables and vegetable dishes eaten around the world.",
+    questionText: "Explain the following food terms:",
+    practiceFocus: "in-season vegetables",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "in-season vegetables vegetables grown / ripe at a particular time, cheaper, more nutritious, better flavour,", marks: 4, contextNote: "Expect two explanations 2 @ 4 marks each", permittedMarks: [0,4] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2018, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2018 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2018-cl-q8-c-2", topicId: "lca-hotel-catering-and-tourism-3-0", conceptId: "lca-hotel-catering-and-tourism-food-terms",
+    section: "Q8", questionRef: "2018 CL Q8(c) — al dente",
+    stem: "There are many different types of vegetables and vegetable dishes eaten around the world.",
+    questionText: "Explain the following food terms:",
+    practiceFocus: "al dente",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "al dente with a bite, firm to eat/ not soggy or overcooked,", marks: 4, contextNote: "Expect two explanations 2 @ 4 marks each", permittedMarks: [0,4] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2027-01-01"}, kind: "question",
+    year: 2018, level: "common",
+    paperFileid: "LB833CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Leaving Certificate Applied Hotel Catering & Tourism 2018 Common Level — © State Examinations Commission.",
+    id: "lca-hotel-catering-and-tourism-2018-cl-q8-d", topicId: "lca-hotel-catering-and-tourism-3-0", conceptId: "lca-hotel-catering-and-tourism-food-choices",
+    section: "Q8", questionRef: "2018 CL Q8(d)",
+    stem: "There are many different types of vegetables and vegetable dishes eaten around the world.",
+    questionText: "Describe the factors that influence food choices and eating habits around the world.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "answer", kind: "criterion", verbatim: "Expect description of five factors 5 @ 2 marks each climate affects which foods grow well, people chose foods to suit the weather conditions, lifestyle, tradition of eating patterns / festivals /celebrations, values –vegetarian / vegan / fair-trade / organic/ buying local, availability of ingredients, cost / money available, religion, family tastes, curiosity, etc.", marks: 10, permittedMarks: [0,2,4,6,8,10], parts: [{"id":"part-1","verbatim":"Factor 1","marks":2,"permittedMarks":[0,2]},{"id":"part-2","verbatim":"Factor 2","marks":2,"permittedMarks":[0,2]},{"id":"part-3","verbatim":"Factor 3","marks":2,"permittedMarks":[0,2]},{"id":"part-4","verbatim":"Factor 4","marks":2,"permittedMarks":[0,2]},{"id":"part-5","verbatim":"Factor 5","marks":2,"permittedMarks":[0,2]}] },
+    ],
+  } as SecCard,
 ];

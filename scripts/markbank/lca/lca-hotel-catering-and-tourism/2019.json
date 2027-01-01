@@ -1,0 +1,122 @@
+{
+  "year": 2019,
+  "fileid": "LB833CLP000EV.pdf",
+  "paperSha256": "f0d218f5b0dab979b15768157cf237b54ab7cd9ac792022b86a85f504a03fb8b",
+  "schemeSha256": "a84b3c10a34b786d6b042be69755b3668862e055e6259d91f8e0d3d0b712775e",
+  "directionsPage": 1,
+  "attempt": "Answer four questions, one from each of the four sections. Each question carries 50 marks. The paper carries 200 marks.",
+  "choiceReview": {
+    "1a": "Name two outlets other than coffee shops.",
+    "1c": "All five profile headings, including the four on the next page. Two points apiece.",
+    "3b": "Name and explain the use of every item. The use can involve making or serving soup.",
+    "3c": "Each of the five cookery terms is separately marked.",
+    "5a": "Both the adult and the child price are required.",
+    "6a": "Choose is part of the question about residents. Explain all three reasons."
+  },
+  "pagesByQuestion": [
+    [
+      2,
+      2,
+      2,
+      3
+    ],
+    [
+      4,
+      5,
+      5,
+      5,
+      5
+    ],
+    [
+      6,
+      6,
+      7,
+      7
+    ],
+    [
+      8,
+      8,
+      9,
+      9
+    ],
+    [
+      10,
+      10,
+      11,
+      11,
+      11
+    ],
+    [
+      12,
+      12,
+      13,
+      13,
+      13
+    ],
+    [
+      14,
+      14,
+      15,
+      15
+    ],
+    [
+      16,
+      16,
+      17,
+      17
+    ]
+  ],
+  "marksByQuestion": [
+    [
+      4,
+      16,
+      20,
+      10
+    ],
+    [
+      12,
+      8,
+      12,
+      12,
+      6
+    ],
+    [
+      8,
+      15,
+      15,
+      12
+    ],
+    [
+      17,
+      15,
+      12,
+      6
+    ],
+    [
+      6,
+      12,
+      6,
+      16,
+      10
+    ],
+    [
+      9,
+      9,
+      12,
+      12,
+      8
+    ],
+    [
+      12,
+      6,
+      26,
+      6
+    ],
+    [
+      6,
+      20,
+      9,
+      15
+    ]
+  ]
+}

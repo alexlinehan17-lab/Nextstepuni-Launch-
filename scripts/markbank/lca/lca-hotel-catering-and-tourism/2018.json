@@ -1,0 +1,120 @@
+{
+  "year": 2018,
+  "fileid": "LB833CLP000EV.pdf",
+  "paperSha256": "ad24609f88e7b1764bc64a4c02c90a25dfd912839af057a66ebd03d0dd9b4e6d",
+  "schemeSha256": "9bc5439d03dd4d010d0a25809906f4540670cc71a940d9646a30a251cc1d4403",
+  "directionsPage": 1,
+  "attempt": "Answer four questions, one from each of the four sections. Each question carries 50 marks. The paper carries 200 marks.",
+  "choiceReview": {
+    "5c": "Explain all four accommodation terms. The final three are printed on the next page.",
+    "6a": "Any five locations from either medium. Pair each location with its county.",
+    "8a": "Four dishes. For each, enter a different vegetable, flavouring and serving suggestion.",
+    "8c": "Explain both terms."
+  },
+  "pagesByQuestion": [
+    [
+      2,
+      2,
+      3,
+      3
+    ],
+    [
+      4,
+      4,
+      5,
+      5,
+      5
+    ],
+    [
+      6,
+      6,
+      7,
+      7
+    ],
+    [
+      8,
+      8,
+      8,
+      9,
+      9,
+      9
+    ],
+    [
+      10,
+      10,
+      10,
+      11,
+      11
+    ],
+    [
+      12,
+      12,
+      13,
+      13
+    ],
+    [
+      14,
+      15,
+      15
+    ],
+    [
+      16,
+      16,
+      17,
+      17
+    ]
+  ],
+  "marksByQuestion": [
+    [
+      16,
+      12,
+      12,
+      10
+    ],
+    [
+      12,
+      10,
+      6,
+      14,
+      8
+    ],
+    [
+      5,
+      12,
+      24,
+      9
+    ],
+    [
+      4,
+      12,
+      12,
+      6,
+      10,
+      6
+    ],
+    [
+      6,
+      15,
+      12,
+      12,
+      5
+    ],
+    [
+      15,
+      8,
+      12,
+      15
+    ],
+    [
+      18,
+      26,
+      6
+    ],
+    [
+      24,
+      8,
+      8,
+      10
+    ]
+  ]
+}

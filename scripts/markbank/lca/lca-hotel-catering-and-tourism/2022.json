@@ -1,0 +1,128 @@
+{
+  "year": 2022,
+  "fileid": "LB833CLP000EV.pdf",
+  "paperSha256": "a5b1250536fd92e9b928142fb879a758f68fefc5c86cd912d8b5a7ad90c66c49",
+  "schemeSha256": "6c3fd0a8a1829bc90a6c7b3b884e95fd3a4dad340bc39d061cdee8047e9a6864",
+  "directionsPage": 1,
+  "attempt": "Answer four questions, one from each of the four sections. Each question carries 50 marks. The paper carries 200 marks.",
+  "choiceReview": {
+    "1a": "For each coffee give the description and a price. Both columns are assessed.",
+    "1c": "A customer might choose either type. Name one sweet food and one savoury food.",
+    "2d": "Give guidelines for both types of equipment.",
+    "5a": "Choose describes holidaymakers’ decisions. Give the reasons.",
+    "6c": "Explain every tourist symbol.",
+    "7b": "Classify each item as suitable or unsuitable. A single tick per item.",
+    "8b": "For each dish, match a country and provide a different serving suggestion.",
+    "8c": "Choose one location, then describe three characteristics of its cuisine."
+  },
+  "pagesByQuestion": [
+    [
+      2,
+      3,
+      3,
+      3
+    ],
+    [
+      4,
+      4,
+      5,
+      5,
+      5
+    ],
+    [
+      6,
+      6,
+      7,
+      7,
+      7
+    ],
+    [
+      8,
+      8,
+      8,
+      9,
+      9
+    ],
+    [
+      10,
+      10,
+      11,
+      11,
+      11
+    ],
+    [
+      12,
+      12,
+      13,
+      13,
+      13
+    ],
+    [
+      14,
+      14,
+      14,
+      15,
+      15
+    ],
+    [
+      16,
+      17,
+      17
+    ]
+  ],
+  "marksByQuestion": [
+    [
+      24,
+      12,
+      6,
+      8
+    ],
+    [
+      18,
+      5,
+      5,
+      12,
+      10
+    ],
+    [
+      4,
+      20,
+      9,
+      11,
+      6
+    ],
+    [
+      6,
+      12,
+      5,
+      18,
+      9
+    ],
+    [
+      15,
+      6,
+      10,
+      10,
+      9
+    ],
+    [
+      12,
+      15,
+      8,
+      6,
+      9
+    ],
+    [
+      5,
+      10,
+      10,
+      16,
+      9
+    ],
+    [
+      12,
+      24,
+      14
+    ]
+  ]
+}
