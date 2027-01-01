@@ -43282,5 +43282,4937 @@
       "humanReviewedBy": "agent-verified",
       "humanReviewedAt": "2027-01-01"
     }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2016-cl-q1-a",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2016,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2016 CL Q1(a) — Sandwiches",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-pub-menu",
+    "questionText": "Set out the menu offered at The Wild Atlantic Inn. Suggest a cost for each food item.",
+    "stem": "The Wild Atlantic Inn, a pub / bar in a busy seaside town offers a choice of sandwiches, main meals, desserts and beverages to its customers.",
+    "practiceFocus": "Sandwiches",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "The Wild Atlantic Inn",
+      "pages": [
+        2
+      ],
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0.15624,
+            0.20071,
+            0.89379,
+            0.74228
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2016 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect two types of sandwiches 2 @ 2 marks each",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          2,
+          4
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Item 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Item 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      4
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2016-cl-q1-a-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2016,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2016 CL Q1(a) — Main meals",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-pub-menu",
+    "questionText": "Set out the menu offered at The Wild Atlantic Inn. Suggest a cost for each food item.",
+    "stem": "The Wild Atlantic Inn, a pub / bar in a busy seaside town offers a choice of sandwiches, main meals, desserts and beverages to its customers.",
+    "practiceFocus": "Main meals",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "The Wild Atlantic Inn",
+      "pages": [
+        2
+      ],
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0.15624,
+            0.20071,
+            0.89379,
+            0.74228
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2016 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect two main meals 2 @ 2 marks each",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          2,
+          4
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Item 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Item 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      4
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2016-cl-q1-a-3",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2016,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2016 CL Q1(a) — Desserts",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-pub-menu",
+    "questionText": "Set out the menu offered at The Wild Atlantic Inn. Suggest a cost for each food item.",
+    "stem": "The Wild Atlantic Inn, a pub / bar in a busy seaside town offers a choice of sandwiches, main meals, desserts and beverages to its customers.",
+    "practiceFocus": "Desserts",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "The Wild Atlantic Inn",
+      "pages": [
+        2
+      ],
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0.15624,
+            0.20071,
+            0.89379,
+            0.74228
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2016 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect two desserts 2 @ 2 marks each",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          2,
+          4
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Item 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Item 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      4
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2016-cl-q1-a-4",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2016,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2016 CL Q1(a) — Beverages",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-pub-menu",
+    "questionText": "Set out the menu offered at The Wild Atlantic Inn. Suggest a cost for each food item.",
+    "stem": "The Wild Atlantic Inn, a pub / bar in a busy seaside town offers a choice of sandwiches, main meals, desserts and beverages to its customers.",
+    "practiceFocus": "Beverages",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "The Wild Atlantic Inn",
+      "pages": [
+        2
+      ],
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0.15624,
+            0.20071,
+            0.89379,
+            0.74228
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2016 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect two beverages 2 @ 2 mark each",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          2,
+          4
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Item 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Item 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      4
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2016-cl-q1-a-5",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2016,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2016 CL Q1(a) — Cost",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-menu-pricing",
+    "questionText": "Set out the menu offered at The Wild Atlantic Inn. Suggest a cost for each food item.",
+    "stem": "The Wild Atlantic Inn, a pub / bar in a busy seaside town offers a choice of sandwiches, main meals, desserts and beverages to its customers.",
+    "practiceFocus": "Cost",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "The Wild Atlantic Inn",
+      "pages": [
+        2
+      ],
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0.15624,
+            0.20071,
+            0.89379,
+            0.74228
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2016 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect six costs 6 @ 1 mark each",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Cost 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Cost 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Cost 3",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Cost 4",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-5",
+            "verbatim": "Cost 5",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-6",
+            "verbatim": "Cost 6",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      4
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2016-cl-q1-b",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2016,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2016 CL Q1(b) — Customers",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-pub-customers",
+    "questionText": "Describe two types of customers who would choose to eat in The Wild Atlantic Inn.",
+    "stem": "The Wild Atlantic Inn, a pub / bar in a busy seaside town offers a choice of sandwiches, main meals, desserts and beverages to its customers.",
+    "practiceFocus": "Customers",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect two customers 2@ 1 mark each and four reasons 4 @ 2 marks each",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Customer 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Customer 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      4,
+      5
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2016-cl-q1-b-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2016,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2016 CL Q1(b) — Reasons",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-pub-customers",
+    "questionText": "Describe two types of customers who would choose to eat in The Wild Atlantic Inn. Give two reasons why each customer might choose this option for eating out.",
+    "stem": "The Wild Atlantic Inn, a pub / bar in a busy seaside town offers a choice of sandwiches, main meals, desserts and beverages to its customers.",
+    "practiceFocus": "Reasons",
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect two customers 2@ 1 mark each and four reasons 4 @ 2 marks each",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Customer 1 · Reason 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Customer 1 · Reason 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Customer 2 · Reason 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Customer 2 · Reason 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      4,
+      5
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2016-cl-q1-c",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2016,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2016 CL Q1(c)",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-seasonal-menu",
+    "questionText": "Explain why the menu offered in a pub / bar is different in summer and winter.",
+    "stem": "The Wild Atlantic Inn, a pub / bar in a busy seaside town offers a choice of sandwiches, main meals, desserts and beverages to its customers.",
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect two reasons 2 @ 3 marks each Foods are more available when in season, Certain foods are cheaper when in season; In older weather -warmer foods/ summer-salads, To meet customer expectations i.e. at Christmas people like turkey/ Easter...lamb etc Regular customers like and expect variety",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Reason 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Reason 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      5
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2016-cl-q1-d",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2016,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2016 CL Q1(d)",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-customer-service",
+    "questionText": "Describe how the management and staff of a pub / bar could make the customer experience enjoyable and appealing.",
+    "stem": "The Wild Atlantic Inn, a pub / bar in a busy seaside town offers a choice of sandwiches, main meals, desserts and beverages to its customers.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect three points 3 @ 4 marks each Comfortable decor furnishings, good quality food and beverages, Pleasant welcoming staff, Clean environment and public spaces –bathrooms- outside spaces/ patio area, Food is good value for money, etc",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          4,
+          8,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Point 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      5
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2016-cl-q2-a",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2016,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2016 CL Q2(a) — Dish",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-pastry-dishes",
+    "questionText": "Name a different dish made from each of the following types of pastry and give a different serving suggestion in each case.",
+    "stem": "The wide range of pastry available allows it to be used in many dishes.",
+    "practiceFocus": "Dish",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Types of pastry",
+      "pages": [
+        4
+      ],
+      "regions": [
+        {
+          "p": 4,
+          "r": [
+            0.1176,
+            0.07482,
+            0.84843,
+            0.12945
+          ]
+        },
+        {
+          "p": 4,
+          "r": [
+            0.1596,
+            0.20428,
+            0.84675,
+            0.47506
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2016 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 10,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect five different dishes made from each type of pastry 5 @ 2 marks each,",
+        "marks": 10,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Shortcrust pastry",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Wholemeal pastry",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Puff pastry",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Choux pastry",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-5",
+            "verbatim": "Filo pastry",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      6
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2016-cl-q2-a-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2016,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2016 CL Q2(a) — Serving suggestion",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-pastry-dishes",
+    "questionText": "Name a different dish made from each of the following types of pastry and give a different serving suggestion in each case.",
+    "stem": "The wide range of pastry available allows it to be used in many dishes.",
+    "practiceFocus": "Serving suggestion",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Types of pastry",
+      "pages": [
+        4
+      ],
+      "regions": [
+        {
+          "p": 4,
+          "r": [
+            0.1176,
+            0.07482,
+            0.84843,
+            0.12945
+          ]
+        },
+        {
+          "p": 4,
+          "r": [
+            0.1596,
+            0.20428,
+            0.84675,
+            0.47506
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2016 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 5,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect five different serving suggestions 5 @ 1 mark each",
+        "marks": 5,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Shortcrust pastry",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Wholemeal pastry",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Puff pastry",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Choux pastry",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-5",
+            "verbatim": "Filo pastry",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      6
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2016-cl-q2-b",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2016,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2016 CL Q2(b)",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-pastry-ingredients",
+    "questionText": "Name three ingredients in pastry.",
+    "stem": "The wide range of pastry available allows it to be used in many dishes.",
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect three ingredients 3 @ 2 marks each 1. Flour 2., fat,(butter margarine suet) 3. egg, sugar, water",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Ingredient 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Ingredient 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Ingredient 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      6
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2016-cl-q2-c",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2016,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2016 CL Q2(c) — Preparing",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-pastry-preparation",
+    "questionText": "Describe the guidelines that should be followed when preparing and baking pastry.",
+    "stem": "The wide range of pastry available allows it to be used in many dishes.",
+    "practiceFocus": "Preparing",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Preparing",
+      "pages": [
+        4
+      ],
+      "regions": [
+        {
+          "p": 4,
+          "r": [
+            0.62498,
+            0.63539,
+            0.74426,
+            0.70784
+          ]
+        },
+        {
+          "p": 4,
+          "r": [
+            0.77786,
+            0.67577,
+            0.85683,
+            0.7399
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2016 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect four points 4 @ 3 marks each Preparing Use cold ingredients, weigh accurately, sieve flour, Rub in /add butter/margarine correctly, handle lightly and as little as possible, Ensure hands are cool, allow pastry to relax in the fridge, roll in one direction only, avoid stretching the pastry, glaze as appropriate etc Choux pastry: bring water to the boil, shoot in flour, beat well after each addition etc",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Point 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Point 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      6
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2016-cl-q2-c-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2016,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2016 CL Q2(c) — Baking",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-pastry-baking",
+    "questionText": "Describe the guidelines that should be followed when preparing and baking pastry.",
+    "stem": "The wide range of pastry available allows it to be used in many dishes.",
+    "practiceFocus": "Baking",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Baking",
+      "pages": [
+        5
+      ],
+      "regions": [
+        {
+          "p": 5,
+          "r": [
+            0.75149,
+            0.19525,
+            0.85649,
+            0.26651
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2016 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 9,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Baking Expect three points 3 @ 3 marks each Preheat oven, line tin, glaze as appropriate, bake at high temperature, adjust temp, Time baking carefully, cool on wire tray or in tin as appropriate, etc Choux pastry; use a dampened tin, slit to allow the steam to escape etc.",
+        "marks": 9,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Point 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      6,
+      7
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2016-cl-q2-d",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2016,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2016 CL Q2(d) — Glaze",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-pastry-terms",
+    "questionText": "Explain what is meant by each of the following baking terms.",
+    "stem": "The wide range of pastry available allows it to be used in many dishes.",
+    "practiceFocus": "Glaze",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Glaze Brushing with egg or milk before baking to create a brown attractive appearance when baked",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          4
+        ],
+        "contextNote": "Expect two explanations 2 @ 4 marks each"
+      }
+    ],
+    "schemePages": [
+      7
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2016-cl-q2-d-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2016,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2016 CL Q2(d) — Baking blind",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-pastry-terms",
+    "questionText": "Explain what is meant by each of the following baking terms.",
+    "stem": "The wide range of pastry available allows it to be used in many dishes.",
+    "practiceFocus": "Baking blind",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Baking blind Using greaseproof paper, with rice or baking beans on top, while baking to create a flat pastry case.",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          4
+        ],
+        "contextNote": "Expect two explanations 2 @ 4 marks each"
+      }
+    ],
+    "schemePages": [
+      7
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2016-cl-q3-a",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2016,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2016 CL Q3(a)",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-party-food",
+    "questionText": "Outline the factors that would influence you when deciding what foods / dishes to prepare and serve for the occasion.",
+    "stem": "You and a friend are planning and catering for a 5th birthday party for a group of twenty children.",
+    "kind": "question",
+    "totalMarks": 18,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 6 factors 6 @ 3 marks each Cost, time available, skills of the cooks, equipment available, number of guests, Tastes of the guests, foods appropriate to the birthday, time of the year Foods appropriate to the ages of the guests, dietary restrictions, style of service. etc",
+        "marks": 18,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9,
+          12,
+          15,
+          18
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Factor 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Factor 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Factor 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Factor 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-5",
+            "verbatim": "Factor 5",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-6",
+            "verbatim": "Factor 6",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      8
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2016-cl-q3-b",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2016,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2016 CL Q3(b)",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-party-menu",
+    "questionText": "Plan the menu for the event.",
+    "stem": "You and a friend are planning and catering for a 5th birthday party for a group of twenty children.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Party Menu",
+      "pages": [
+        6
+      ],
+      "regions": [
+        {
+          "p": 6,
+          "r": [
+            0.15792,
+            0.63183,
+            0.85011,
+            0.95368
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2016 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Party Menu Expect two savoury dishes 2 @ 2 marks each two sweet dishes 2 @ 2 marks each one beverage 1 @ 2 marks Menu Format 2 marks",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Savoury 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Savoury 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Sweet 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Sweet 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-5",
+            "verbatim": "Beverage",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-6",
+            "verbatim": "Format",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      8
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2016-cl-q3-c",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2016,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2016 CL Q3(c) — Preparing and serving food",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-party-safety",
+    "questionText": "Describe the safety precautions that should be taken to reduce the risk of accidents when preparing and serving the food for the party and the safety precautions for guests attending the party.",
+    "stem": "You and a friend are planning and catering for a 5th birthday party for a group of twenty children.",
+    "practiceFocus": "Preparing and serving food",
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Safety precautions when preparing and serving food Expect three safety precautions 3 @ 2 marks each Be careful with sharp knives, avoid carrying hot water in the kitchen, Use oven gloves, wear protective clothing, wipe up spills at once, Use electrical equipment safely, Turn off appliances when not in use, etc Turn saucepan handles in, never run in the kitchen,, Do not leave saucepans with hot fat unattended, First Aid box, etc",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Safety precaution 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Safety precaution 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Safety precaution 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      9
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2016-cl-q3-c-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2016,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2016 CL Q3(c) — Guests attending the party",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-party-safety",
+    "questionText": "Describe the safety precautions that should be taken to reduce the risk of accidents when preparing and serving the food for the party and the safety precautions for guests attending the party.",
+    "stem": "You and a friend are planning and catering for a 5th birthday party for a group of twenty children.",
+    "practiceFocus": "Guests attending the party",
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Safety precautions for guests Expect three safety precautions 3 @ 2 marks each Be aware of any food allergies, Remove all bones from food which might be a choking hazard, No running indoors, be careful not to slam doors, Don’t leave jackets/ toys carelessly on the floor Remove all bones from food which might be a choking hazard, Keep cleaning agents and medicines away from children etc.",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Safety precaution 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Safety precaution 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Safety precaution 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      9
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2016-cl-q3-d",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2016,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2016 CL Q3(d) — Minor burn",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-first-aid",
+    "questionText": "Explain how you would treat the following injuries.",
+    "stem": "You and a friend are planning and catering for a 5th birthday party for a group of twenty children.",
+    "practiceFocus": "Minor burn",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Minor burn Remove tight clothing / jewellery, immerse immediately in cold water, Leave for 10 mins, use burn spray or gel as directed, to reduce infection cover with a clean dressing, do not burst blisters",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          4
+        ],
+        "contextNote": "Expect two explanations 2 @ 4 marks This is the 2016 marking guidance only. It is not current medical advice."
+      }
+    ],
+    "schemePages": [
+      9
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2016-cl-q3-d-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2016,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2016 CL Q3(d) — Nose bleed",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-first-aid",
+    "questionText": "Explain how you would treat the following injuries.",
+    "stem": "You and a friend are planning and catering for a 5th birthday party for a group of twenty children.",
+    "practiceFocus": "Nose bleed",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Nose bleed Sit patient down, hold tissue to nose till the bleeding stops, Apply light pressure or something cold to bridge of the nose, do not lie the patient back etc",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          4
+        ],
+        "contextNote": "Expect two explanations 2 @ 4 marks This is the 2016 marking guidance only. It is not current medical advice."
+      }
+    ],
+    "schemePages": [
+      9
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2016-cl-q4-a",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2016,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2016 CL Q4(a)",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-celebrity-chef",
+    "questionText": "How does a Celebrity Chef become well known?",
+    "stem": "An award winning restaurant run by a well-known Celebrity Chef offers a table d’hôte dinner menu and an à la carte dinner menu.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Celebrity Chef",
+      "pages": [
+        8
+      ],
+      "regions": [
+        {
+          "p": 8,
+          "r": [
+            0.70394,
+            0.02969,
+            0.87867,
+            0.11283
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2016 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 5,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect explanation @ 5 marks Through television cookery programmes, cookery presentations, judging cookery competitions, writing books / articles, celebrity guests on chat/reality shows etc",
+        "marks": 5,
+        "permittedMarks": [
+          0,
+          5
+        ]
+      }
+    ],
+    "schemePages": [
+      10
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2016-cl-q4-b",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2016,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2016 CL Q4(b) — Decor of the premises",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-restaurant-profile",
+    "questionText": "Profile this restaurant under the following headings:",
+    "stem": "An award winning restaurant run by a well-known Celebrity Chef offers a table d’hôte dinner menu and an à la carte dinner menu.",
+    "practiceFocus": "Decor of the premises",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Decor of the premises Expect two points 2 @ 2 marks each",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          2,
+          4
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      10
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2016-cl-q4-b-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2016,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2016 CL Q4(b) — Quality of the food",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-restaurant-profile",
+    "questionText": "Profile this restaurant under the following headings:",
+    "stem": "An award winning restaurant run by a well-known Celebrity Chef offers a table d’hôte dinner menu and an à la carte dinner menu.",
+    "practiceFocus": "Quality of the food",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Quality of the food Expect two points 2 @ 2 marks each",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          2,
+          4
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      10
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2016-cl-q4-b-3",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2016,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2016 CL Q4(b) — Cost",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-restaurant-profile",
+    "questionText": "Profile this restaurant under the following headings:",
+    "stem": "An award winning restaurant run by a well-known Celebrity Chef offers a table d’hôte dinner menu and an à la carte dinner menu.",
+    "practiceFocus": "Cost",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Cost Expect one point 1 @ 4 marks",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          4
+        ]
+      }
+    ],
+    "schemePages": [
+      10
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2016-cl-q4-c",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2016,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2016 CL Q4(c) — Table d’hôte",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-restaurant-terms",
+    "questionText": "Explain the following terms:",
+    "stem": "An award winning restaurant run by a well-known Celebrity Chef offers a table d’hôte dinner menu and an à la carte dinner menu.",
+    "practiceFocus": "Table d’hôte",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Table d’hôte Type of menu- It has limited choice at a set price, usually cheaper than à la carte",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          4
+        ],
+        "contextNote": "Expect three explanations 3 @ 4 marks each"
+      }
+    ],
+    "schemePages": [
+      10
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2016-cl-q4-c-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2016,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2016 CL Q4(c) — À la carte",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-restaurant-terms",
+    "questionText": "Explain the following terms:",
+    "stem": "An award winning restaurant run by a well-known Celebrity Chef offers a table d’hôte dinner menu and an à la carte dinner menu.",
+    "practiceFocus": "À la carte",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "À la carte Menu with more choice, all foods item/ courses are priced separately, more expensive",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          4
+        ],
+        "contextNote": "Expect three explanations 3 @ 4 marks each"
+      }
+    ],
+    "schemePages": [
+      10
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2016-cl-q4-c-3",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2016,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2016 CL Q4(c) — Order docket",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-restaurant-terms",
+    "questionText": "Explain the following terms:",
+    "stem": "An award winning restaurant run by a well-known Celebrity Chef offers a table d’hôte dinner menu and an à la carte dinner menu.",
+    "practiceFocus": "Order docket",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Order docket Slip of paper used to record food order taken from customers to give to kitchen staff, cooking instructions, bill is calculated from the docket",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          4
+        ],
+        "contextNote": "Expect three explanations 3 @ 4 marks each"
+      }
+    ],
+    "schemePages": [
+      10
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2016-cl-q4-d",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2016,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2016 CL Q4(d) — Personal qualities",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-restaurant-staff",
+    "questionText": "Describe the personal qualities, skills and qualifications that are needed by staff to work in this restaurant",
+    "stem": "An award winning restaurant run by a well-known Celebrity Chef offers a table d’hôte dinner menu and an à la carte dinner menu.",
+    "practiceFocus": "Personal qualities",
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Personal qualities Expect two points 2 @ 3 marks each",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      11
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2016-cl-q4-d-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2016,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2016 CL Q4(d) — Skills",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-restaurant-staff",
+    "questionText": "Describe the personal qualities, skills and qualifications that are needed by staff to work in this restaurant",
+    "stem": "An award winning restaurant run by a well-known Celebrity Chef offers a table d’hôte dinner menu and an à la carte dinner menu.",
+    "practiceFocus": "Skills",
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Skills Expect one point 1 @ 3 marks",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          3
+        ]
+      }
+    ],
+    "schemePages": [
+      11
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2016-cl-q4-d-3",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2016,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2016 CL Q4(d) — Qualifications",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-restaurant-staff",
+    "questionText": "Describe the personal qualities, skills and qualifications that are needed by staff to work in this restaurant",
+    "stem": "An award winning restaurant run by a well-known Celebrity Chef offers a table d’hôte dinner menu and an à la carte dinner menu.",
+    "practiceFocus": "Qualifications",
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Qualifications Expect one point 1 @ 3 marks",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          3
+        ]
+      }
+    ],
+    "schemePages": [
+      11
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2016-cl-q4-e",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2016,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2016 CL Q4(e)",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-local-community",
+    "questionText": "Explain how this restaurant benefits the local community.",
+    "stem": "An award winning restaurant run by a well-known Celebrity Chef offers a table d’hôte dinner menu and an à la carte dinner menu.",
+    "kind": "question",
+    "totalMarks": 9,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect three points 3 @ 3 marks each Increases local employment as local people work in the restaurant, Publicises the area/increases visitor numbers for other tourist attractions in the area, Creates more employment in spin off businesses accommodation etc Creates a feel good factor/ people feel better about their local area, etc",
+        "marks": 9,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Point 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      11
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2016-cl-q5-a",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2016,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2016 CL Q5(a)",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-irish-welcome",
+    "questionText": "Explain what is meant by an Irish welcome.",
+    "stem": "Over 25,000 people will travel to Dublin for the Aer Lingus American College Football Classic game in the Aviva Stadium on September 3rd 2016. “There is no better welcome than an Irish welcome.”",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Irish welcome",
+      "pages": [
+        10
+      ],
+      "regions": [
+        {
+          "p": 10,
+          "r": [
+            0.62498,
+            0.14846,
+            0.85347,
+            0.23159
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2016 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect explanation 1 @ 4 marks Well known, warm friendly welcoming reception shown by Irish people to tourists/ guests",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          4
+        ]
+      }
+    ],
+    "schemePages": [
+      12
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2016-cl-q5-b",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2016,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2016 CL Q5(b)",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-sporting-events",
+    "questionText": "Name four other sporting events held in Ireland which attract tourists.",
+    "stem": "Over 25,000 people will travel to Dublin for the Aer Lingus American College Football Classic game in the Aviva Stadium on September 3rd 2016. “There is no better welcome than an Irish welcome.”",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect any four other sporting events 4 @ 3 marks each GAA matches, Rugby tournaments, Soccer internationals, Irish Grand National, Dublin Horse Show, Irish Open, etc",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Event 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Event 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Event 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Event 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      12
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2016-cl-q5-c",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2016,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2016 CL Q5(c) — Why the Aviva stadium was chosen for the event?",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-sport-tourism",
+    "questionText": "Outline the reasons for the following:",
+    "stem": "Over 25,000 people will travel to Dublin for the Aer Lingus American College Football Classic game in the Aviva Stadium on September 3rd 2016. “There is no better welcome than an Irish welcome.”",
+    "practiceFocus": "Why the Aviva stadium was chosen for the event?",
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Why the Aviva stadium was chosen for the event? Expect 2 reasons 2 @ 3 marks each Large stadium, high quality facilities, easy transport links, Commonly holds large events, etc",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Reason 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Reason 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      12
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2016-cl-q5-c-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2016,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2016 CL Q5(c) — Why Dublin is a suitable city for the event?",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-sport-tourism",
+    "questionText": "Outline the reasons for the following:",
+    "stem": "Over 25,000 people will travel to Dublin for the Aer Lingus American College Football Classic game in the Aviva Stadium on September 3rd 2016. “There is no better welcome than an Irish welcome.”",
+    "practiceFocus": "Why Dublin is a suitable city for the event?",
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Why Dublin is a suitable city for the event? Expect 2 reasons 2 @ 3 marks each International airport many direct and interconnecting flights, lots of accommodation, Americans has an affinity with Ireland/ Dublin, Good transport, lots of other activities and attraction in the area, etc",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Reason 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Reason 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      12
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2016-cl-q5-c-3",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2016,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2016 CL Q5(c) — Why Aer Lingus chose to sponsor the event?",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-sponsorship",
+    "questionText": "Outline the reasons for the following:",
+    "stem": "Over 25,000 people will travel to Dublin for the Aer Lingus American College Football Classic game in the Aviva Stadium on September 3rd 2016. “There is no better welcome than an Irish welcome.”",
+    "practiceFocus": "Why Aer Lingus chose to sponsor the event?",
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Why Aer Lingus chose to sponsor the event? Expect two points 2 @ 3 marks each The airline has regular flights between America and Ireland, Aer Lingus is seen as the national carrier, acts as a form of advertising, etc",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Reason 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Reason 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      12,
+      13
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2016-cl-q5-d",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2016,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2016 CL Q5(d) — Name",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-dublin-attractions",
+    "questionText": "Name and describe four tourist activities / attractions in Dublin.",
+    "stem": "Over 25,000 people will travel to Dublin for the Aer Lingus American College Football Classic game in the Aviva Stadium on September 3rd 2016. “There is no better welcome than an Irish welcome.”",
+    "practiceFocus": "Name",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect four names 4 @1 mark each and four descriptions 4 @ 3 marks each",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Name 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Name 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Name 3",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Name 4",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      13
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2016-cl-q5-d-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2016,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2016 CL Q5(d) — Description",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-dublin-attractions",
+    "questionText": "Name and describe four tourist activities / attractions in Dublin.",
+    "stem": "Over 25,000 people will travel to Dublin for the Aer Lingus American College Football Classic game in the Aviva Stadium on September 3rd 2016. “There is no better welcome than an Irish welcome.”",
+    "practiceFocus": "Description",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect four names 4 @1 mark each and four descriptions 4 @ 3 marks each",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Description 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Description 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Description 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Description 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      13
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2016-cl-q6-a",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2016,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2016 CL Q6(a) — First train",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-train-timetable",
+    "questionText": "Departure time of first train from Galway",
+    "stem": "The following is a section of the Galway to Dublin train timetable. (www.irishrail.ie) Using the timetable above, answer the following questions.",
+    "practiceFocus": "First train",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Galway to Dublin",
+      "pages": [
+        12
+      ],
+      "regions": [
+        {
+          "p": 12,
+          "r": [
+            0.1176,
+            0.07363,
+            0.86691,
+            0.68884
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2016 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Departure time of first train from Galway 5.30",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ],
+        "contextNote": "Expect two departure times 2 @ 2 marks each"
+      }
+    ],
+    "schemePages": [
+      14
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2016-cl-q6-a-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2016,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2016 CL Q6(a) — Last train",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-train-timetable",
+    "questionText": "Departure time of last train from Galway",
+    "stem": "The following is a section of the Galway to Dublin train timetable. (www.irishrail.ie) Using the timetable above, answer the following questions.",
+    "practiceFocus": "Last train",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Galway to Dublin",
+      "pages": [
+        12
+      ],
+      "regions": [
+        {
+          "p": 12,
+          "r": [
+            0.1176,
+            0.07363,
+            0.86691,
+            0.68884
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2016 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Departure time of last train from Galway 19.20",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ],
+        "contextNote": "Expect two departure times 2 @ 2 marks each"
+      }
+    ],
+    "schemePages": [
+      14
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2016-cl-q6-a-3",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2016,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2016 CL Q6(a) — Symbol 1",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-timetable-symbols",
+    "questionText": "Explain what the following symbols on the timetable mean.",
+    "stem": "The following is a section of the Galway to Dublin train timetable. (www.irishrail.ie) Using the timetable above, answer the following questions.",
+    "practiceFocus": "Symbol 1",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Timetable and symbol",
+      "pages": [
+        12
+      ],
+      "regions": [
+        {
+          "p": 12,
+          "r": [
+            0.1176,
+            0.07363,
+            0.86691,
+            0.68884
+          ]
+        },
+        {
+          "p": 12,
+          "r": [
+            0.1512,
+            0.83967,
+            0.21673,
+            0.88955
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2016 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Luas tram link",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          3
+        ],
+        "contextNote": "Expect four explanations 4 @ 3 marks each"
+      }
+    ],
+    "schemePages": [
+      14
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2016-cl-q6-a-4",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2016,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2016 CL Q6(a) — Symbol 2",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-timetable-symbols",
+    "questionText": "Explain what the following symbols on the timetable mean.",
+    "stem": "The following is a section of the Galway to Dublin train timetable. (www.irishrail.ie) Using the timetable above, answer the following questions.",
+    "practiceFocus": "Symbol 2",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Timetable and symbol",
+      "pages": [
+        12
+      ],
+      "regions": [
+        {
+          "p": 12,
+          "r": [
+            0.1176,
+            0.07363,
+            0.86691,
+            0.68884
+          ]
+        },
+        {
+          "p": 12,
+          "r": [
+            0.50402,
+            0.83967,
+            0.57122,
+            0.88955
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2016 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "bus link to Dublin airport",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          3
+        ],
+        "contextNote": "Expect four explanations 4 @ 3 marks each"
+      }
+    ],
+    "schemePages": [
+      14
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2016-cl-q6-a-5",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2016,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2016 CL Q6(a) — Symbol 3",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-timetable-symbols",
+    "questionText": "Explain what the following symbols on the timetable mean.",
+    "stem": "The following is a section of the Galway to Dublin train timetable. (www.irishrail.ie) Using the timetable above, answer the following questions.",
+    "practiceFocus": "Symbol 3",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Timetable and symbol",
+      "pages": [
+        12
+      ],
+      "regions": [
+        {
+          "p": 12,
+          "r": [
+            0.1176,
+            0.07363,
+            0.86691,
+            0.68884
+          ]
+        },
+        {
+          "p": 12,
+          "r": [
+            0.14952,
+            0.89311,
+            0.21841,
+            0.93468
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2016 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "tea and coffee facilties",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          3
+        ],
+        "contextNote": "Expect four explanations 4 @ 3 marks each"
+      }
+    ],
+    "schemePages": [
+      14
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2016-cl-q6-a-6",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2016,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2016 CL Q6(a) — Symbol 4",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-timetable-symbols",
+    "questionText": "Explain what the following symbols on the timetable mean.",
+    "stem": "The following is a section of the Galway to Dublin train timetable. (www.irishrail.ie) Using the timetable above, answer the following questions.",
+    "practiceFocus": "Symbol 4",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Timetable and symbol",
+      "pages": [
+        12
+      ],
+      "regions": [
+        {
+          "p": 12,
+          "r": [
+            0.1176,
+            0.07363,
+            0.86691,
+            0.68884
+          ]
+        },
+        {
+          "p": 12,
+          "r": [
+            0.5057,
+            0.8943,
+            0.57122,
+            0.94418
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2016 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "First class",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          3
+        ],
+        "contextNote": "Expect four explanations 4 @ 3 marks each"
+      }
+    ],
+    "schemePages": [
+      14
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2016-cl-q6-a-7",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2016,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2016 CL Q6(a) — Train to Dublin",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-train-timetable",
+    "questionText": "Which train would you recommend for a tourist who wishes to travel from Galway to Dublin to arrive in Dublin as close as possible to 18.00 hrs.",
+    "stem": "The following is a section of the Galway to Dublin train timetable. (www.irishrail.ie)",
+    "practiceFocus": "Train to Dublin",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Galway to Dublin",
+      "pages": [
+        12
+      ],
+      "regions": [
+        {
+          "p": 12,
+          "r": [
+            0.1176,
+            0.07363,
+            0.86691,
+            0.68884
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2016 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect departure time and arrival time 2 @ 3 marks each Depart Galway 15.05 Arrive Dublin 17.42",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Depart Galway",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Arrive Dublin",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      14,
+      15
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2016-cl-q6-a-8",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2016,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2016 CL Q6(a) — Bicycle",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-train-timetable",
+    "questionText": "What advice would you give to a passenger who wishes to bring a bicycle on board?",
+    "stem": "The following is a section of the Galway to Dublin train timetable. (www.irishrail.ie)",
+    "practiceFocus": "Bicycle",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Galway to Dublin",
+      "pages": [
+        12
+      ],
+      "regions": [
+        {
+          "p": 12,
+          "r": [
+            0.1176,
+            0.07363,
+            0.86691,
+            0.68884
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2016 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect advice 1 @ 4 marks To contact the rail service before travelling to ensure they can accommodate the bike",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          4
+        ]
+      }
+    ],
+    "schemePages": [
+      14,
+      15
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2016-cl-q6-b",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2016,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2016 CL Q6(b) — Advantages",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-rail-travel",
+    "questionText": "Outline three advantages and three disadvantages of travelling by train.",
+    "stem": "The following is a section of the Galway to Dublin train timetable. (www.irishrail.ie)",
+    "practiceFocus": "Advantages",
+    "kind": "question",
+    "totalMarks": 9,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect three advantages 3 @ 3 marks each Advantages 1. Easier than driving, No traffic delays, wifi available, can sleep on the train, can do work on the train Tea / coffee/ food available, certain people have reduced fares / free travel, etc 2. 3.",
+        "marks": 9,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Point 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      15
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2016-cl-q6-b-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2016,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2016 CL Q6(b) — Disadvantages",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-rail-travel",
+    "questionText": "Outline three advantages and three disadvantages of travelling by train.",
+    "stem": "The following is a section of the Galway to Dublin train timetable. (www.irishrail.ie)",
+    "practiceFocus": "Disadvantages",
+    "kind": "question",
+    "totalMarks": 9,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Disadvantages Expect three disadvantages 3@ 3 marks each 1. More expensive for large groups travelling together than a car, Further transport may be needed to destination, difficult to bring lots of luggage, Limited routes, some trains are slow, etc 2. 3.",
+        "marks": 9,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Point 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      15
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2016-cl-q6-c",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2016,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2016 CL Q6(c)",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-rail-operator",
+    "questionText": "Name the organisation that operates train services in Ireland.",
+    "stem": "The following is a section of the Galway to Dublin train timetable. (www.irishrail.ie)",
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect name @ 6 marks Irish rail / Trans link",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          6
+        ]
+      }
+    ],
+    "schemePages": [
+      15
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2016-cl-q7-a",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2016,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2016 CL Q7(a)",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-gluten",
+    "questionText": "Name this disease.",
+    "stem": "People can be diagnosed with a disease where their body cannot tolerate a protein called gluten.",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect coeliac disease 1 @ 4 marks",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          4
+        ]
+      }
+    ],
+    "schemePages": [
+      16
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2016-cl-q7-b",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2016,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2016 CL Q7(b) — Foods which should not be eaten",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-gluten-free-foods",
+    "questionText": "Name two different types of foods which should not be eaten by people who cannot tolerate gluten. In each case suggest a gluten free alternative food.",
+    "stem": "People can be diagnosed with a disease where their body cannot tolerate a protein called gluten.",
+    "practiceFocus": "Foods which should not be eaten",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Foods and alternatives",
+      "pages": [
+        14
+      ],
+      "regions": [
+        {
+          "p": 14,
+          "r": [
+            0.15456,
+            0.31948,
+            0.85011,
+            0.42755
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2016 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Foods which should not be eaten 1. Wheat flour biscuits, cakes, breads 2. Stuffing, sausages, pasta, gravy, sauces, breaded meats etc",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          2,
+          4
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Food 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Food 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ],
+        "contextNote": "Expect two different foods which should not be eaten and two gluten free alternative foods ( 2@ 2) x2 marks each"
+      }
+    ],
+    "schemePages": [
+      16
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2016-cl-q7-b-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2016,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2016 CL Q7(b) — Gluten free alternative food",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-gluten-free-foods",
+    "questionText": "Name two different types of foods which should not be eaten by people who cannot tolerate gluten. In each case suggest a gluten free alternative food.",
+    "stem": "People can be diagnosed with a disease where their body cannot tolerate a protein called gluten.",
+    "practiceFocus": "Gluten free alternative food",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Foods and alternatives",
+      "pages": [
+        14
+      ],
+      "regions": [
+        {
+          "p": 14,
+          "r": [
+            0.15456,
+            0.31948,
+            0.85011,
+            0.42755
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2016 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Gluten free alternative food 1. gluten free bread/ cakes/ biscuits 2. gluten free pasta/ noodles, rice,potatoes etc",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          2,
+          4
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Food 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Food 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ],
+        "contextNote": "Expect two different foods which should not be eaten and two gluten free alternative foods ( 2@ 2) x2 marks each"
+      }
+    ],
+    "schemePages": [
+      16
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2016-cl-q7-c",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2016,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2016 CL Q7(c) — Breakfast Menu",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-gluten-free-menu",
+    "questionText": "Plan a two course breakfast menu and a two course packed lunch menu suitable for a person who cannot tolerate gluten.",
+    "stem": "People can be diagnosed with a disease where their body cannot tolerate a protein called gluten.",
+    "practiceFocus": "Breakfast Menu",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Breakfast Menu",
+      "pages": [
+        14
+      ],
+      "regions": [
+        {
+          "p": 14,
+          "r": [
+            0.14952,
+            0.50119,
+            0.84507,
+            0.8753
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2016 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 13,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Breakfast Menu Expect 2 courses 1st/3rd course @ 3 marks Main course @ 4 marks Balance @ 2 marks Menu related to diet @ 4 marks",
+        "marks": 13,
+        "permittedMarks": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          13
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "1st/3rd course",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Main course",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Balance",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Menu related to diet",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ],
+        "contextNote": "The paper prints “(26 marks)”. The two menus already total 26 at 3 + 4 + 2 + 4 each. The scheme also prints “Expect menu format @ 2 marks”. The printed total of 26 is retained."
+      }
+    ],
+    "schemePages": [
+      16,
+      17
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2016-cl-q7-c-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2016,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2016 CL Q7(c) — Packed Lunch Menu",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-gluten-free-menu",
+    "questionText": "Plan a two course breakfast menu and a two course packed lunch menu suitable for a person who cannot tolerate gluten.",
+    "stem": "People can be diagnosed with a disease where their body cannot tolerate a protein called gluten.",
+    "practiceFocus": "Packed Lunch Menu",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Packed Lunch Menu",
+      "pages": [
+        15
+      ],
+      "regions": [
+        {
+          "p": 15,
+          "r": [
+            0.1428,
+            0.03444,
+            0.85179,
+            0.40143
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2016 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 13,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Packed Lunch Menu Expect 2 courses 1st/3rd course @ 3 marks Main course @ 4 marks Balance @ 2 marks Menu related to diet @ 4 marks Expect menu format @ 2 marks",
+        "marks": 13,
+        "permittedMarks": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          13
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "1st/3rd course",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Main course",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Balance",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Menu related to diet",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ],
+        "contextNote": "The paper prints “(26 marks)”. The two menus already total 26 at 3 + 4 + 2 + 4 each. The scheme also prints “Expect menu format @ 2 marks”. The printed total of 26 is retained."
+      }
+    ],
+    "schemePages": [
+      16,
+      17
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2016-cl-q7-d",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2016,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2016 CL Q7(d)",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-lunch-nutrition",
+    "questionText": "Evaluate the nutritive value of the lunch menu you have planned.",
+    "stem": "People can be diagnosed with a disease where their body cannot tolerate a protein called gluten. Plan a two course breakfast menu and a two course packed lunch menu suitable for a person who cannot tolerate gluten.",
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 2 points 2 @ 3 marks each",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      17
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2016-cl-q7-e",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2016,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2016 CL Q7(e) — Sketch",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-gluten-free-symbol",
+    "questionText": "Sketch and describe the gluten free symbol found on gluten free products.",
+    "stem": "People can be diagnosed with a disease where their body cannot tolerate a protein called gluten.",
+    "practiceFocus": "Sketch",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Gluten free symbol",
+      "pages": [
+        15
+      ],
+      "regions": [
+        {
+          "p": 15,
+          "r": [
+            0.1512,
+            0.6829,
+            0.83331,
+            0.92993
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2016 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect description at 3 marks and sketch @ 3 marks",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          3
+        ]
+      }
+    ],
+    "schemePages": [
+      17
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2016-cl-q7-e-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2016,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2016 CL Q7(e) — Description",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-gluten-free-symbol",
+    "questionText": "Sketch and describe the gluten free symbol found on gluten free products.",
+    "stem": "People can be diagnosed with a disease where their body cannot tolerate a protein called gluten.",
+    "practiceFocus": "Description",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Gluten free symbol",
+      "pages": [
+        15
+      ],
+      "regions": [
+        {
+          "p": 15,
+          "r": [
+            0.1512,
+            0.6829,
+            0.83331,
+            0.92993
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2016 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect description at 3 marks and sketch @ 3 marks",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          3
+        ]
+      }
+    ],
+    "schemePages": [
+      17
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2016-cl-q8-a",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2016,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2016 CL Q8(a)",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-meat-dishes",
+    "questionText": "Explain why beef and lamb are popular ingredients in Irish and International cuisine.",
+    "stem": "Irish beef and lamb are popular ingredients in Irish and International cuisine.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Beef and lamb",
+      "pages": [
+        16
+      ],
+      "regions": [
+        {
+          "p": 16,
+          "r": [
+            0.7409,
+            0.05582,
+            0.97947,
+            0.11164
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2016 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 4 points 4 @ 3 marks each Versatile, traditional in Ireland, our climate means they are easily produced, nutritious, Suits all budgets-cheaper types and cuts of beef and lamb available, tasty/good flavour, Relatively easy to prepare/cook, etc",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Point 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Point 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      18
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2016-cl-q8-b",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2016,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2016 CL Q8(b) — Nutrient 1",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-meat-nutrients",
+    "questionText": "Name two nutrients found in beef and lamb and give the function of each nutrient.",
+    "stem": "Irish beef and lamb are popular ingredients in Irish and International cuisine.",
+    "practiceFocus": "Nutrient 1",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect name of nutrient 1@ 2 marks",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      18
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2016-cl-q8-b-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2016,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2016 CL Q8(b) — Function of nutrient 1",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-meat-nutrients",
+    "questionText": "Name two nutrients found in beef and lamb and give the function of each nutrient.",
+    "stem": "Irish beef and lamb are popular ingredients in Irish and International cuisine.",
+    "practiceFocus": "Function of nutrient 1",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect function 1@ 2 marks",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      18
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2016-cl-q8-b-3",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2016,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2016 CL Q8(b) — Nutrient 2",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-meat-nutrients",
+    "questionText": "Name two nutrients found in beef and lamb and give the function of each nutrient.",
+    "stem": "Irish beef and lamb are popular ingredients in Irish and International cuisine.",
+    "practiceFocus": "Nutrient 2",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect name of nutrient 1@ 2 marks",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      18
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2016-cl-q8-b-4",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2016,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2016 CL Q8(b) — Function of nutrient 2",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-meat-nutrients",
+    "questionText": "Name two nutrients found in beef and lamb and give the function of each nutrient.",
+    "stem": "Irish beef and lamb are popular ingredients in Irish and International cuisine.",
+    "practiceFocus": "Function of nutrient 2",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect function 1@ 2 marks",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      18
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2016-cl-q8-c",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2016,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2016 CL Q8(c) — Country",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-international-dishes",
+    "questionText": "Name a different country associated with each of the following beef and lamb dishes.",
+    "stem": "Irish beef and lamb are popular ingredients in Irish and International cuisine.",
+    "practiceFocus": "Country",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Beef and lamb dishes",
+      "pages": [
+        17
+      ],
+      "regions": [
+        {
+          "p": 17,
+          "r": [
+            0.15792,
+            0.10689,
+            0.84675,
+            0.37648
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2016 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 7,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect the name of a different country in each case 7 @ 1 mark each",
+        "marks": 7,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Roast Leg of Lamb",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Beefburger",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Lasagne al Forno",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Lamb Roghan Josh",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-5",
+            "verbatim": "Steak and Kidney Pie",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-6",
+            "verbatim": "Beef Satay",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-7",
+            "verbatim": "Chilli con Carne",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      19
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2016-cl-q8-c-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2016,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2016 CL Q8(c) — Accompaniment",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-international-dishes",
+    "questionText": "Suggest a different accompaniment suitable for each dish.",
+    "stem": "Irish beef and lamb are popular ingredients in Irish and International cuisine.",
+    "practiceFocus": "Accompaniment",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Beef and lamb dishes",
+      "pages": [
+        17
+      ],
+      "regions": [
+        {
+          "p": 17,
+          "r": [
+            0.15792,
+            0.10689,
+            0.84675,
+            0.37648
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2016 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 14,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "and a different accompaniment in each case 7 @ 2 marks each",
+        "marks": 14,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12,
+          14
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Roast Leg of Lamb",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Beefburger",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Lasagne al Forno",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Lamb Roghan Josh",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-5",
+            "verbatim": "Steak and Kidney Pie",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-6",
+            "verbatim": "Beef Satay",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-7",
+            "verbatim": "Chilli con Carne",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      19
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2016-cl-q8-d",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2016,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2016 CL Q8(d)",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-meat-flavour",
+    "questionText": "Choose one of the above beef or lamb dishes and describe three ways of maximising the flavour of the dish.",
+    "stem": "Irish beef and lamb are popular ingredients in Irish and International cuisine.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Beef and lamb dishes",
+      "pages": [
+        17
+      ],
+      "regions": [
+        {
+          "p": 17,
+          "r": [
+            0.15792,
+            0.10689,
+            0.84675,
+            0.37648
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2016 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 9,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect three descriptions 3 @ 3 marks each 1. Browning the meat well for flavour, correct seasoning, marinating, Avoid overcooking/ burning, slow cooking to intensify the flavour, Addition of herbs, spices, chilli, soy sauce, etc 2. 3.",
+        "marks": 9,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Description 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Description 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Description 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      19
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
   }
 ]
