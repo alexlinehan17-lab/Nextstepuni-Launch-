@@ -1,0 +1,126 @@
+{
+  "year": 2012,
+  "fileid": "LB833CLP000EV.pdf",
+  "paperSha256": "8e1c797f6ae384a1700bf809981ef74217ad8f57cfb6342999c6f56c9d33a1ba",
+  "schemeSha256": "253eaea30d30ecc3311fab31dabcedd52faea9ffc15c7f520e96c2b21cd1c952",
+  "directionsPage": 1,
+  "attempt": "Answer four questions, one from each of the four sections. Each question carries 50 marks. The paper carries 200 marks.",
+  "choiceReview": {
+    "4d": "All four service terms are required, with separate marks.",
+    "5c": "Explain all four symbols. Each has an individual answer and two marks.",
+    "8c": "Both country and serving suggestion are required for each dish.",
+    "8d": "Choose one country from the dishes in part (c). The marks cover the features of its cuisine."
+  },
+  "pagesByQuestion": [
+    [
+      2,
+      2,
+      3,
+      3,
+      3
+    ],
+    [
+      4,
+      4,
+      5,
+      5,
+      5
+    ],
+    [
+      6,
+      6,
+      7,
+      7,
+      7
+    ],
+    [
+      8,
+      8,
+      8,
+      9,
+      9
+    ],
+    [
+      10,
+      10,
+      11,
+      11,
+      11
+    ],
+    [
+      12,
+      12,
+      13,
+      13,
+      13
+    ],
+    [
+      14,
+      14,
+      14,
+      15
+    ],
+    [
+      16,
+      16,
+      17,
+      17
+    ]
+  ],
+  "marksByQuestion": [
+    [
+      8,
+      20,
+      6,
+      8,
+      8
+    ],
+    [
+      12,
+      10,
+      14,
+      6,
+      8
+    ],
+    [
+      6,
+      18,
+      10,
+      12,
+      4
+    ],
+    [
+      4,
+      10,
+      10,
+      20,
+      6
+    ],
+    [
+      15,
+      15,
+      8,
+      8,
+      4
+    ],
+    [
+      10,
+      16,
+      8,
+      8,
+      8
+    ],
+    [
+      4,
+      5,
+      32,
+      9
+    ],
+    [
+      9,
+      15,
+      18,
+      8
+    ]
+  ]
+}
