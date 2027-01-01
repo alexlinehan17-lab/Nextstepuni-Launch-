@@ -1,0 +1,115 @@
+{
+  "year": 2026,
+  "fileid": "LB833CLP000EV.pdf",
+  "paperSha256": "bb79a1296f83f189d57eb50600b44189eab1b312726448f1e6bb848e0afecb22",
+  "schemeSha256": "9d5395dc1d486693209c2d3e07d28278dee3584efacc4891393389842a67d400",
+  "directionsPage": 3,
+  "attempt": "Answer four questions, one from each of the four sections. Each question carries 50 marks. The paper carries 200 marks.",
+  "choiceReview": {
+    "2b": "Both named frying methods are required and separately marked.",
+    "6b": "Explain each of the four symbols. No selection.",
+    "6c": "Use the same price table for the two prices and explain all three terms. Five separate responses."
+  },
+  "pagesByQuestion": [
+    [
+      4,
+      4,
+      5,
+      5
+    ],
+    [
+      6,
+      6,
+      6,
+      7,
+      7
+    ],
+    [
+      8,
+      8,
+      9,
+      9
+    ],
+    [
+      10,
+      10,
+      11,
+      11
+    ],
+    [
+      12,
+      12,
+      13,
+      13
+    ],
+    [
+      14,
+      14,
+      15,
+      15
+    ],
+    [
+      16,
+      16,
+      17,
+      17
+    ],
+    [
+      18,
+      18,
+      19,
+      19
+    ]
+  ],
+  "marksByQuestion": [
+    [
+      16,
+      12,
+      10,
+      12
+    ],
+    [
+      12,
+      8,
+      12,
+      9,
+      9
+    ],
+    [
+      16,
+      12,
+      16,
+      6
+    ],
+    [
+      10,
+      16,
+      18,
+      6
+    ],
+    [
+      12,
+      10,
+      12,
+      16
+    ],
+    [
+      12,
+      12,
+      14,
+      12
+    ],
+    [
+      6,
+      12,
+      26,
+      6
+    ],
+    [
+      10,
+      12,
+      16,
+      12
+    ]
+  ]
+}

@@ -17,6 +17,7 @@ describe('Mark Bank advertised card totals', () => {
         ['lca-childcare-community-care', 'common'],
         ['lca-agriculture-horticulture', 'common'],
         ['lca-office-admin-and-customer', 'common'],
+        ['lca-hotel-catering-and-tourism', 'common'],
       ]));
     for (const { subjectId, level } of decks) {
       const cards = await loadCards(subjectId, level);
@@ -63,9 +64,11 @@ describe('Mark Bank advertised card totals', () => {
     { id: 'lca-hair-and-beauty', questions: 8, years: [2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026] },
     { id: 'lca-childcare-community-care', questions: 10, years: [2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026] },
     { id: 'lca-agriculture-horticulture', questions: 7, years: [2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026] },
+    { id: 'lca-hotel-catering-and-tourism', questions: 8, years: [2023, 2024, 2025, 2026] },
     { id: 'lca-office-admin-and-customer', questions: 8, years: [2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026] },
   ])('covers every choice on each $id paper with the printed part totals', async ({ id, questions, years }) => {
     const agriculture = id === 'lca-agriculture-horticulture';
+    const perQuestion = id === 'lca-hotel-catering-and-tourism' ? 50 : 60;
     expect(isShownDeck(id)).toBe(true);
     const cards = await loadCards(id, 'common');
     expect([...new Set(cards.map(card => card.year))].sort()).toEqual(years);
@@ -100,7 +103,7 @@ describe('Mark Bank advertised card totals', () => {
       if (agriculture && year === 2021) expect(marks[4]).toEqual([3, 6, 11, 10]);
       expect(review.pagesByQuestion).toHaveLength(questions);
       const sitting = cards.filter(card => card.year === year);
-      expect(sitting.reduce((sum, card) => sum + card.totalMarks, 0)).toBe(agriculture ? 360 : questions * 60);
+      expect(sitting.reduce((sum, card) => sum + card.totalMarks, 0)).toBe(agriculture ? 360 : questions * perQuestion);
       for (const card of sitting) {
         if (card.sourceMaterial) {
           expect(card.sourceMaterial.displayInline, card.id).toBe(true);
@@ -110,7 +113,7 @@ describe('Mark Bank advertised card totals', () => {
       let counted = 0;
       marks.forEach((tariffs, index) => {
         expect(tariffs).toHaveLength(review.pagesByQuestion[index].length);
-        const available = agriculture ? (index === 0 ? 180 : 30) : 60;
+        const available = agriculture ? (index === 0 ? 180 : 30) : perQuestion;
         expect(tariffs.reduce((sum, tariff) => sum + tariff, 0)).toBe(available);
         tariffs.forEach((tariff, offset) => {
           const ref = `${year} CL Q${index + 1}(${String.fromCharCode(97 + offset)})`;

@@ -1,0 +1,124 @@
+{
+  "year": 2023,
+  "fileid": "LB833CLP000EV.pdf",
+  "paperSha256": "982533e57a2b4148f75f4107699107f962c38cebfb6a404b80afd15a8ae72727",
+  "schemeSha256": "6994061d354ab269a20ffeebf9816229f27275d29da9fb7763045eea425fa4e2",
+  "directionsPage": 1,
+  "attempt": "Answer four questions, one from each of the four sections. Each question carries 50 marks. The paper carries 200 marks.",
+  "choiceReview": {
+    "2c": "All four muffin preparation steps are required, including cooling on the next page.",
+    "2d": "Choosing ready-made muffins is the decision to explain. All five reasons count.",
+    "3d": "Explain all four cookery terms.",
+    "4c": "Describe all three aspects of the canteen.",
+    "5b": "Explain all five terms, including the business rate on the next page.",
+    "6b": "Choose one Irish tourist attraction. Name, description, popularity and typical visitor profile are separately marked.",
+    "7d": "Provide one higher fibre version for each of the three snack foods.",
+    "8b": "All four dishes need entries in each of the three columns. Use different answers as instructed."
+  },
+  "pagesByQuestion": [
+    [
+      2,
+      3,
+      3,
+      3
+    ],
+    [
+      4,
+      4,
+      4,
+      5,
+      5
+    ],
+    [
+      6,
+      6,
+      6,
+      7,
+      7
+    ],
+    [
+      8,
+      8,
+      9,
+      9
+    ],
+    [
+      10,
+      10,
+      11,
+      11
+    ],
+    [
+      12,
+      12,
+      13,
+      13,
+      13
+    ],
+    [
+      14,
+      14,
+      15,
+      15
+    ],
+    [
+      16,
+      16,
+      17,
+      17
+    ]
+  ],
+  "marksByQuestion": [
+    [
+      24,
+      12,
+      6,
+      8
+    ],
+    [
+      8,
+      4,
+      16,
+      15,
+      7
+    ],
+    [
+      12,
+      4,
+      10,
+      12,
+      12
+    ],
+    [
+      6,
+      20,
+      12,
+      12
+    ],
+    [
+      12,
+      15,
+      15,
+      8
+    ],
+    [
+      12,
+      14,
+      8,
+      8,
+      8
+    ],
+    [
+      9,
+      29,
+      6,
+      6
+    ],
+    [
+      9,
+      20,
+      6,
+      15
+    ]
+  ]
+}

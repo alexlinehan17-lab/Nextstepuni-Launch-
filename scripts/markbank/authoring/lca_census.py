@@ -10,9 +10,11 @@ ARCHIVE = Path(os.environ.get('PAPER_TRAIL_CORPUS', ROOT / 'paper-trail-corpus')
 
 
 AGRICULTURE = 'lca-agriculture-horticulture'
+HOTEL = 'lca-hotel-catering-and-tourism'
 OFFICE = 'lca-office-admin-and-customer'
 ROMANS = ('i', 'ii', 'iii', 'iv', 'v', 'vi', 'vii', 'viii', 'ix', 'x', 'xi', 'xii')
 BOOKLETS = {
+    HOTEL: ('LB833CLP000EV.pdf', 8),
     OFFICE: ('LB847CLP000EV.pdf', 8),
     AGRICULTURE: ('LB832CLP000EV.pdf', 7),
     'lca-hair-and-beauty': ('LB850CLP000EV.pdf', 8),
@@ -47,7 +49,7 @@ def census_applied(subject):
     for review in reviewed_sittings(subject):
         # A practice deck includes all the choices. In Agriculture students
         # answer 12 of Q1's 18 parts and four of Q2–7. Other booklets ask
-        # for four whole questions. Both formats carry 240 marks.
+        # for four whole questions. Hotel carries 200 marks, the rest 240.
         pages = review['pagesByQuestion']
         if subject == 'lca-hair-and-beauty' and review['year'] >= 2023:
             marks = [[12] * 5 for _ in range(n)]
@@ -76,7 +78,7 @@ def census_applied(subject):
             raise ValueError(f"{review['year']} missing Office subparts")
         leaves = []
         for q, (page_row, mark_row) in enumerate(zip(pages, marks), 1):
-            expected = (180 if q == 1 else 30) if agriculture else 60
+            expected = (180 if q == 1 else 30) if agriculture else (50 if subject == HOTEL else 60)
             if (not 1 <= len(page_row) <= 26 or len(page_row) != len(mark_row)
                     or any(type(m) is not int or m <= 0 for m in mark_row) or sum(mark_row) != expected
                     or any(type(page) is not int or page < 1 for page in page_row)):
@@ -98,7 +100,7 @@ def census_applied(subject):
                     leaves.append({'key': [q, letter, roman], 'page': start, 'marks': value})
         papers.append({'year': review['year'], 'level': 'cl', 'paper': None,
                        'fileid': review['fileid'], 'leaves': leaves, 'leafCount': len(leaves),
-                       'marksSum': 240, 'marksQuestions': 5 if agriculture else 4,
+                       'marksSum': 200 if subject == HOTEL else 240, 'marksQuestions': 5 if agriculture else 4,
                        'availableMarks': sum(map(sum, marks)), 'flags': []})
     if not papers:
         raise ValueError(f'No reviewed LCA papers for {subject}')
