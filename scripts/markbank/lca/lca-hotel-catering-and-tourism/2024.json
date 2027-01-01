@@ -1,0 +1,129 @@
+{
+  "year": 2024,
+  "fileid": "LB833CLP000EV.pdf",
+  "paperSha256": "b64c1c2ea0ecabe89de57cc4bd6e3234bcc8a61f101bc44696d8ca079ab300ec",
+  "schemeSha256": "841df697a2d7e3f08056971fa4ea46600aead7d28df8bb0dbda26b10e554732f",
+  "directionsPage": 1,
+  "attempt": "Answer four questions, one from each of the four sections. Each question carries 50 marks. The paper carries 200 marks.",
+  "choiceReview": {
+    "1c": "The four named terms each need an explanation.",
+    "3a": "Other excludes the given example. Give four additional careers.",
+    "4d": "All five restaurant terms count.",
+    "5b": "Choose one event, either music or sport. Give the event and location, reasons and description for the same event.",
+    "5c": "Either music or sport provides a suitable setting. Give all four job opportunities.",
+    "5d": "One social media post about a music or sporting event. Six elements count towards the same design.",
+    "6a": "Choose concerns family decisions. Give all four reasons.",
+    "8d": "Use one country or region for all three courses. Each of the six dishes and the chosen location count.",
+    "8e": "Explain each of the three named influences."
+  },
+  "pagesByQuestion": [
+    [
+      2,
+      2,
+      3,
+      3,
+      3
+    ],
+    [
+      4,
+      4,
+      4,
+      5,
+      5
+    ],
+    [
+      6,
+      6,
+      7,
+      7,
+      7
+    ],
+    [
+      8,
+      8,
+      9,
+      9
+    ],
+    [
+      10,
+      10,
+      11,
+      11,
+      11
+    ],
+    [
+      12,
+      12,
+      13,
+      13,
+      13
+    ],
+    [
+      14,
+      14,
+      15
+    ],
+    [
+      16,
+      16,
+      16,
+      17,
+      17
+    ]
+  ],
+  "marksByQuestion": [
+    [
+      16,
+      5,
+      16,
+      4,
+      9
+    ],
+    [
+      10,
+      12,
+      8,
+      16,
+      4
+    ],
+    [
+      8,
+      12,
+      12,
+      12,
+      6
+    ],
+    [
+      16,
+      4,
+      10,
+      20
+    ],
+    [
+      12,
+      10,
+      8,
+      12,
+      8
+    ],
+    [
+      12,
+      8,
+      6,
+      16,
+      8
+    ],
+    [
+      12,
+      26,
+      12
+    ],
+    [
+      6,
+      5,
+      10,
+      14,
+      15
+    ]
+  ]
+}
