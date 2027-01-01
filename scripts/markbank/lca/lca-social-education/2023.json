@@ -1,0 +1,211 @@
+{
+  "year": 2023,
+  "fileid": "LB815CLP000EV.pdf",
+  "paperSha256": "35ed15ef70c0edf1df533867f7c1685f8c375207696ec4478aaf24226fa84083",
+  "schemeSha256": "5f74cc21e42e467f276dc345d91a7ec47c5a08d452d47a03dca78d1b77c61580",
+  "directionsPage": 1,
+  "attempt": "Section A is a 35-mark aural test. For the written 65 marks answer ten of the 15 questions in Section B, then C1 and two of C2, C3 and C4. Practice includes all 90 available written marks.",
+  "choiceReview": {
+    "13a": "Family member or close friend sets the context. Carry the substance named in (a) into (b). The opinion in (c) has a separate two marks.",
+    "13b": "Family member or close friend sets the context. Carry the substance named in (a) into (b). The opinion in (c) has a separate two marks.",
+    "13c": "Family member or close friend sets the context. Carry the substance named in (a) into (b). The opinion in (c) has a separate two marks.",
+    "32a": "One of describes the cost of living. Each task carries marks.",
+    "32b": "One of describes the cost of living. Each task carries marks.",
+    "33a": "Name the leader for each of two of the four parties.",
+    "34b": "Give a family action different from the school action in (a).",
+    "35a": "Select one organisation other than Age Action Ireland and use it for the rest of the question. Give two actions besides lobbying.",
+    "35b": "Select one organisation other than Age Action Ireland and use it for the rest of the question. Give two actions besides lobbying.",
+    "35c": "Select one organisation other than Age Action Ireland and use it for the rest of the question. Give two actions besides lobbying.",
+    "B1": "Select one of the three printed options for two marks.",
+    "B2": "Select one of the three printed options for two marks.",
+    "B3": "Select one of the three printed options for two marks.",
+    "B4": "Select one of the three printed options for two marks.",
+    "B5": "Select one of the three printed options for two marks.",
+    "B6": "Select one of the three printed options for two marks.",
+    "B7": "Select one of the three printed options for two marks.",
+    "B8": "Select one of the three printed options for two marks.",
+    "B9": "Select one of the three printed options for two marks.",
+    "B10": "Select one of the three printed options for two marks.",
+    "B11": "Select one of the three printed options for two marks.",
+    "B12": "Select one of the three printed options for two marks.",
+    "B13": "Select one of the three printed options for two marks.",
+    "B14": "Select one of the three printed options for two marks.",
+    "B15": "Select one of the three printed options for two marks."
+  },
+  "multipleChoicePages": [
+    6,
+    6,
+    6,
+    7,
+    7,
+    7,
+    7,
+    8,
+    8,
+    8,
+    8,
+    9,
+    9,
+    9,
+    9
+  ],
+  "writtenQuestions": [
+    [
+      [
+        10,
+        [
+          2,
+          1
+        ]
+      ],
+      [
+        10,
+        [
+          1,
+          1
+        ]
+      ],
+      [
+        11,
+        [
+          1,
+          1,
+          2
+        ]
+      ],
+      [
+        11,
+        [
+          1,
+          2
+        ]
+      ],
+      [
+        12,
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    ],
+    [
+      [
+        13,
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      [
+        13,
+        [
+          1,
+          1
+        ]
+      ],
+      [
+        14,
+        [
+          2,
+          2
+        ]
+      ],
+      [
+        14,
+        [
+          2,
+          1
+        ]
+      ],
+      [
+        15,
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    ],
+    [
+      [
+        16,
+        [
+          1,
+          1,
+          2
+        ]
+      ],
+      [
+        16,
+        [
+          1,
+          1
+        ]
+      ],
+      [
+        17,
+        [
+          2,
+          1
+        ]
+      ],
+      [
+        17,
+        [
+          1,
+          1
+        ]
+      ],
+      [
+        18,
+        [
+          1,
+          1,
+          2
+        ]
+      ]
+    ],
+    [
+      [
+        19,
+        [
+          1,
+          2,
+          1
+        ]
+      ],
+      [
+        19,
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      [
+        20,
+        [
+          2,
+          1,
+          1
+        ]
+      ],
+      [
+        20,
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      [
+        21,
+        [
+          1
+        ]
+      ]
+    ]
+  ]
+}

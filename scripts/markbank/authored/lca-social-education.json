@@ -10743,5 +10743,3231 @@
       "humanReviewedBy": "agent-verified",
       "humanReviewedAt": "2027-01-01"
     }
+  },
+  {
+    "id": "lca-social-education-2023-cl-b-q1",
+    "subjectId": "lca-social-education",
+    "year": 2023,
+    "level": "common",
+    "section": "QB.1",
+    "questionRef": "2023 CL Section B Q1",
+    "topicId": "lca-social-education-1-0",
+    "conceptId": "lca-social-education-pregnancy",
+    "questionText": "A typical pregnancy lasts",
+    "stem": "Tick ✓ the box beside the correct answer for each question.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Answer choices",
+      "pages": [
+        6
+      ],
+      "regions": [
+        {
+          "p": 6,
+          "r": [
+            0.08064,
+            0.25249,
+            0.92571,
+            0.41473
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2023 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "40 weeks",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      7
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-social-education-2023-cl-b-q2",
+    "subjectId": "lca-social-education",
+    "year": 2023,
+    "level": "common",
+    "section": "QB.2",
+    "questionRef": "2023 CL Section B Q2",
+    "topicId": "lca-social-education-1-0",
+    "conceptId": "lca-social-education-census",
+    "questionText": "The census is carried out every",
+    "stem": "Tick ✓ the box beside the correct answer for each question.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Answer choices",
+      "pages": [
+        6
+      ],
+      "regions": [
+        {
+          "p": 6,
+          "r": [
+            0.08064,
+            0.44442,
+            0.92571,
+            0.66283
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2023 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "5 years",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      7
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-social-education-2023-cl-b-q3",
+    "subjectId": "lca-social-education",
+    "year": 2023,
+    "level": "common",
+    "section": "QB.3",
+    "questionRef": "2023 CL Section B Q3",
+    "topicId": "lca-social-education-1-0",
+    "conceptId": "lca-social-education-elections",
+    "questionText": "A bye‐election is held when a Teachta Dála (TD)",
+    "stem": "Tick ✓ the box beside the correct answer for each question.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Answer choices",
+      "pages": [
+        6
+      ],
+      "regions": [
+        {
+          "p": 6,
+          "r": [
+            0.08064,
+            0.73219,
+            0.92571,
+            0.88171
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2023 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "resigns or dies",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      7
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-social-education-2023-cl-b-q4",
+    "subjectId": "lca-social-education",
+    "year": 2023,
+    "level": "common",
+    "section": "QB.4",
+    "questionRef": "2023 CL Section B Q4",
+    "topicId": "lca-social-education-1-0",
+    "conceptId": "lca-social-education-courts",
+    "questionText": "In Ireland, the Director of Public Prosecutions (DPP)",
+    "stem": "Tick ✓ the box beside the correct answer for each question.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Answer choices",
+      "pages": [
+        7
+      ],
+      "regions": [
+        {
+          "p": 7,
+          "r": [
+            0.08064,
+            0.09311,
+            0.92571,
+            0.19774
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2023 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "decides to prosecute or not to prosecute an alleged crime",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      8
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-social-education-2023-cl-b-q5",
+    "subjectId": "lca-social-education",
+    "year": 2023,
+    "level": "common",
+    "section": "QB.5",
+    "questionRef": "2023 CL Section B Q5",
+    "topicId": "lca-social-education-1-0",
+    "conceptId": "lca-social-education-communication",
+    "questionText": "An assertive person is someone who",
+    "stem": "Tick ✓ the box beside the correct answer for each question.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Answer choices",
+      "pages": [
+        7
+      ],
+      "regions": [
+        {
+          "p": 7,
+          "r": [
+            0.08064,
+            0.2342,
+            0.92571,
+            0.44026
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2023 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "has the confidence to say respectfully what they want",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      8
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-social-education-2023-cl-b-q6",
+    "subjectId": "lca-social-education",
+    "year": 2023,
+    "level": "common",
+    "section": "QB.6",
+    "questionRef": "2023 CL Section B Q6",
+    "topicId": "lca-social-education-1-0",
+    "conceptId": "lca-social-education-government",
+    "questionText": "The government department responsible for the annual budget for Ireland is",
+    "stem": "Tick ✓ the box beside the correct answer for each question.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Answer choices",
+      "pages": [
+        7
+      ],
+      "regions": [
+        {
+          "p": 7,
+          "r": [
+            0.08064,
+            0.49323,
+            0.92571,
+            0.64323
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2023 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "The Department of Finance",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      8
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-social-education-2023-cl-b-q7",
+    "subjectId": "lca-social-education",
+    "year": 2023,
+    "level": "common",
+    "section": "QB.7",
+    "questionRef": "2023 CL Section B Q7",
+    "topicId": "lca-social-education-1-0",
+    "conceptId": "lca-social-education-addiction",
+    "questionText": "Narcotics Anonymous provides support to those suffering from addiction to",
+    "stem": "Tick ✓ the box beside the correct answer for each question.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Answer choices",
+      "pages": [
+        7
+      ],
+      "regions": [
+        {
+          "p": 7,
+          "r": [
+            0.08064,
+            0.69679,
+            0.92571,
+            0.86318
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2023 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Drugs",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      8
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-social-education-2023-cl-b-q8",
+    "subjectId": "lca-social-education",
+    "year": 2023,
+    "level": "common",
+    "section": "QB.8",
+    "questionRef": "2023 CL Section B Q8",
+    "topicId": "lca-social-education-1-0",
+    "conceptId": "lca-social-education-european-union",
+    "questionText": "Which of the following politicians is a Member of the European Parliament?",
+    "stem": "Tick ✓ the box beside the correct answer for each question.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Answer choices",
+      "pages": [
+        8
+      ],
+      "regions": [
+        {
+          "p": 8,
+          "r": [
+            0.08064,
+            0.09679,
+            0.92571,
+            0.24264
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2023 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Mick Wallace",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      9
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-social-education-2023-cl-b-q9",
+    "subjectId": "lca-social-education",
+    "year": 2023,
+    "level": "common",
+    "section": "QB.9",
+    "questionRef": "2023 CL Section B Q9",
+    "topicId": "lca-social-education-1-0",
+    "conceptId": "lca-social-education-insurance",
+    "questionText": "An insurance premium is",
+    "stem": "Tick ✓ the box beside the correct answer for each question.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Answer choices",
+      "pages": [
+        8
+      ],
+      "regions": [
+        {
+          "p": 8,
+          "r": [
+            0.08064,
+            0.2829,
+            0.92571,
+            0.3905
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2023 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "The amount the consumer pays for the insurance policy",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      9
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-social-education-2023-cl-b-q10",
+    "subjectId": "lca-social-education",
+    "year": 2023,
+    "level": "common",
+    "section": "QB.10",
+    "questionRef": "2023 CL Section B Q10",
+    "topicId": "lca-social-education-1-0",
+    "conceptId": "lca-social-education-money-advice",
+    "questionText": "People who need financial advice can go to",
+    "stem": "Tick ✓ the box beside the correct answer for each question.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Answer choices",
+      "pages": [
+        8
+      ],
+      "regions": [
+        {
+          "p": 8,
+          "r": [
+            0.08064,
+            0.4399,
+            0.92571,
+            0.62399
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2023 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "MABS",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      9
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-social-education-2023-cl-b-q11",
+    "subjectId": "lca-social-education",
+    "year": 2023,
+    "level": "common",
+    "section": "Q11",
+    "questionRef": "2023 CL Section B Q11",
+    "topicId": "lca-social-education-1-0",
+    "conceptId": "lca-social-education-interest",
+    "questionText": "In banking, APR means",
+    "stem": "Tick ✓ the box beside the correct answer for each question.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Answer choices",
+      "pages": [
+        8
+      ],
+      "regions": [
+        {
+          "p": 8,
+          "r": [
+            0.08064,
+            0.67957,
+            0.92571,
+            0.85036
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2023 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Annual Percentage Rate",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      9
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-social-education-2023-cl-b-q12",
+    "subjectId": "lca-social-education",
+    "year": 2023,
+    "level": "common",
+    "section": "Q12",
+    "questionRef": "2023 CL Section B Q12",
+    "topicId": "lca-social-education-1-0",
+    "conceptId": "lca-social-education-nutrition",
+    "questionText": "Calcium is important in our diet for",
+    "stem": "Tick ✓ the box beside the correct answer for each question.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Answer choices",
+      "pages": [
+        9
+      ],
+      "regions": [
+        {
+          "p": 9,
+          "r": [
+            0.08064,
+            0.08895,
+            0.92571,
+            0.25024
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2023 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "bone health",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      10
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-social-education-2023-cl-b-q13",
+    "subjectId": "lca-social-education",
+    "year": 2023,
+    "level": "common",
+    "section": "Q13",
+    "questionRef": "2023 CL Section B Q13",
+    "topicId": "lca-social-education-1-0",
+    "conceptId": "lca-social-education-rights",
+    "questionText": "The right to a fair trial is a",
+    "stem": "Tick ✓ the box beside the correct answer for each question.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Answer choices",
+      "pages": [
+        9
+      ],
+      "regions": [
+        {
+          "p": 9,
+          "r": [
+            0.08064,
+            0.29477,
+            0.92571,
+            0.43254
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2023 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "civil right",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      10
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-social-education-2023-cl-b-q14",
+    "subjectId": "lca-social-education",
+    "year": 2023,
+    "level": "common",
+    "section": "Q14",
+    "questionRef": "2023 CL Section B Q14",
+    "topicId": "lca-social-education-1-0",
+    "conceptId": "lca-social-education-community-services",
+    "questionText": "Libraries offer which of the following services",
+    "stem": "Tick ✓ the box beside the correct answer for each question.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Answer choices",
+      "pages": [
+        9
+      ],
+      "regions": [
+        {
+          "p": 9,
+          "r": [
+            0.08064,
+            0.48325,
+            0.92571,
+            0.68385
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2023 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Internet access",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      10
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-social-education-2023-cl-b-q15",
+    "subjectId": "lca-social-education",
+    "year": 2023,
+    "level": "common",
+    "section": "Q15",
+    "questionRef": "2023 CL Section B Q15",
+    "topicId": "lca-social-education-1-0",
+    "conceptId": "lca-social-education-reproduction",
+    "questionText": "In the male body, semen is produced in the",
+    "stem": "Tick ✓ the box beside the correct answer for each question.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Answer choices",
+      "pages": [
+        9
+      ],
+      "regions": [
+        {
+          "p": 9,
+          "r": [
+            0.08064,
+            0.70677,
+            0.92571,
+            0.84869
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2023 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "testicles",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      10
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-social-education-2023-cl-c1-q1-a",
+    "subjectId": "lca-social-education",
+    "year": 2023,
+    "level": "common",
+    "section": "QC.1",
+    "questionRef": "2023 CL Section C1 Q1(a)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-physical-health",
+    "questionText": "Describe two ways a person can maintain physical health.",
+    "stem": "Maintaining good physical health is essential for wellbeing and happiness.",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Exercise, healthy and balanced diet, moderate alcohol consumption, avoid taking illegal drugs, attend medical professionals, etc.",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      11
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-social-education-2023-cl-c1-q1-b",
+    "subjectId": "lca-social-education",
+    "year": 2023,
+    "level": "common",
+    "section": "QC.1",
+    "questionRef": "2023 CL Section C1 Q1(b)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-physical-health",
+    "questionText": "Name one illness caused by lifestyle factors.",
+    "stem": "Lifestyle factors have the potential to threaten the health gains made by medicine in recent years.",
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Diabetes, obesity, heart disease, stroke, certain cancers, cirrhosis of the liver, etc.",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      11
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-social-education-2023-cl-c1-q2-a",
+    "subjectId": "lca-social-education",
+    "year": 2023,
+    "level": "common",
+    "section": "QC.1",
+    "questionRef": "2023 CL Section C1 Q2(a)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-infections",
+    "questionText": "Name one sexually transmitted infection (STI).",
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "HIV, HPV, chlamydia, gonorrhoea, genital herpes, syphilis, pelvic inflammatory disease (PID).",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      11
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-social-education-2023-cl-c1-q2-b",
+    "subjectId": "lca-social-education",
+    "year": 2023,
+    "level": "common",
+    "section": "QC.1",
+    "questionRef": "2023 CL Section C1 Q2(b)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-infections",
+    "questionText": "Outline one action the government can take to reduce the spread of sexually transmitted infections (STIs).",
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Fund/increase number of treatment centres, screening services advertising campaigns, mandatory education about sexual health in schools, screening at festivals, free condoms, etc.",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      11
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-social-education-2023-cl-c1-q3-a",
+    "subjectId": "lca-social-education",
+    "year": 2023,
+    "level": "common",
+    "section": "QC.1",
+    "questionRef": "2023 CL Section C1 Q3(a)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-addiction",
+    "questionText": "Name one addictive substance.",
+    "stem": "A new poll by Merchants Quay Ireland has reported that 59% of people in Ireland have direct experience of addiction, whether that be themselves, a family member or a close friend.",
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Name any addictive substance, must specify a particular substance.",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      12
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-social-education-2023-cl-c1-q3-b",
+    "subjectId": "lca-social-education",
+    "year": 2023,
+    "level": "common",
+    "section": "QC.1",
+    "questionRef": "2023 CL Section C1 Q3(b)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-addiction",
+    "questionText": "Describe one physical effect of addiction to this substance on the body.",
+    "stem": "A new poll by Merchants Quay Ireland has reported that 59% of people in Ireland have direct experience of addiction, whether that be themselves, a family member or a close friend. Name one addictive substance.",
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Any valid effect of the substance named.",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      12
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-social-education-2023-cl-c1-q3-c",
+    "subjectId": "lca-social-education",
+    "year": 2023,
+    "level": "common",
+    "section": "QC.1",
+    "questionRef": "2023 CL Section C1 Q3(c)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-addiction",
+    "questionText": "Why do you think the number of people using illegal drugs has increased?",
+    "stem": "A new poll by Merchants Quay Ireland has reported that 59% of people in Ireland have direct experience of addiction, whether that be themselves, a family member or a close friend.",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "More drugs available, easier to access, peer pressure, lower stigma attached, Covid-19 isolation, increased anxiety, etc.",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      12
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-social-education-2023-cl-c1-q4-a",
+    "subjectId": "lca-social-education",
+    "year": 2023,
+    "level": "common",
+    "section": "QC.1",
+    "questionRef": "2023 CL Section C1 Q4(a)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-parenting",
+    "questionText": "Describe one responsibility a parent of a three‐year‐old child must fulfil.",
+    "stem": "Caring for children is a major responsibility.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Question illustration",
+      "pages": [
+        11
+      ],
+      "regions": [
+        {
+          "p": 11,
+          "r": [
+            0.55761,
+            0.47162,
+            0.90387,
+            0.63634
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2023 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Any parental responsibility, accept social, emotional, physical or psychological care needs.",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      12
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-social-education-2023-cl-c1-q4-b",
+    "subjectId": "lca-social-education",
+    "year": 2023,
+    "level": "common",
+    "section": "QC.1",
+    "questionRef": "2023 CL Section C1 Q4(b)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-parenting",
+    "questionText": "Describe two ways parents can ensure the safety of a three‐year‐old child.",
+    "stem": "Caring for children is a major responsibility.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Question illustration",
+      "pages": [
+        11
+      ],
+      "regions": [
+        {
+          "p": 11,
+          "r": [
+            0.55761,
+            0.47162,
+            0.90387,
+            0.63634
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2023 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Gates, plug covers, medicines and cleaning agents out of reach, no exposed wires, etc.",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      12
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-social-education-2023-cl-c1-q5-a",
+    "subjectId": "lca-social-education",
+    "year": 2023,
+    "level": "common",
+    "section": "QC.1",
+    "questionRef": "2023 CL Section C1 Q5(a)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-conflict",
+    "questionText": "Identify one cause of conflict between teenagers and parents.",
+    "stem": "Family conflict can cause distress, anxiety and anger. To manage this, we must recognise the causes of conflict and the steps we can take to resolve it.",
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Phones, friend groups, social lives, household chores, schoolwork, involvement in substance misuse, etc.",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      13
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-social-education-2023-cl-c1-q5-b",
+    "subjectId": "lca-social-education",
+    "year": 2023,
+    "level": "common",
+    "section": "QC.1",
+    "questionRef": "2023 CL Section C1 Q5(b)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-conflict",
+    "questionText": "Describe one positive piece of advice you would give to a young person involved in a family conflict.",
+    "stem": "Family conflict can cause distress, anxiety and anger. To manage this, we must recognise the causes of conflict and the steps we can take to resolve it.",
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Discuss calmly using ‘I’ statements, attend counselling, agree compromise, write out feelings, etc.",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      13
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-social-education-2023-cl-c1-q5-c",
+    "subjectId": "lca-social-education",
+    "year": 2023,
+    "level": "common",
+    "section": "QC.1",
+    "questionRef": "2023 CL Section C1 Q5(c)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-conflict",
+    "questionText": "Name one organisation that provides support for families experiencing difficulty.",
+    "stem": "Family conflict can cause distress, anxiety and anger. To manage this, we must recognise the causes of conflict and the steps we can take to resolve it.",
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Barnardo’s, Irish Society for Protection of Cruelty to Children (ISPCC), CAMHS, family resource centres, HSE, etc.",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      13
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-social-education-2023-cl-c2-q1-a",
+    "subjectId": "lca-social-education",
+    "year": 2023,
+    "level": "common",
+    "section": "QC.2",
+    "questionRef": "2023 CL Section C2 Q1(a)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-tourism",
+    "questionText": "Name one amenity that attracts tourists to your area.",
+    "stem": "In 2019, the tourism industry was worth approximately 9.3 billion euro to the Irish economy.",
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Any local amenity that would attract tourists.",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      14
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-social-education-2023-cl-c2-q1-b",
+    "subjectId": "lca-social-education",
+    "year": 2023,
+    "level": "common",
+    "section": "QC.2",
+    "questionRef": "2023 CL Section C2 Q1(b)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-tourism",
+    "questionText": "Explain why this amenity is a tourist attraction.",
+    "stem": "In 2019, the tourism industry was worth approximately 9.3 billion euro to the Irish economy. Name one amenity that attracts tourists to your area.",
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Any valid reason the amenity would attract tourists. E.g., historical, cultural, social interest.",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      14
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-social-education-2023-cl-c2-q1-c",
+    "subjectId": "lca-social-education",
+    "year": 2023,
+    "level": "common",
+    "section": "QC.2",
+    "questionRef": "2023 CL Section C2 Q1(c)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-tourism",
+    "questionText": "Describe one event your community could organise to attract more tourists to your area.",
+    "stem": "In 2019, the tourism industry was worth approximately 9.3 billion euro to the Irish economy.",
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Festival, fundraiser, historical re-enactment, food event, sporting event, etc.",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      14
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-social-education-2023-cl-c2-q2-a",
+    "subjectId": "lca-social-education",
+    "year": 2023,
+    "level": "common",
+    "section": "QC.2",
+    "questionRef": "2023 CL Section C2 Q2(a)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-research",
+    "questionText": "Name one document that gives us details about life in Ireland in the past.",
+    "stem": "Historical documents can tell us many details about what life was like in Ireland in the past.",
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Old newspapers, marriage, birth and death records, census, old diaries and letters, etc.",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      14
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-social-education-2023-cl-c2-q2-b",
+    "subjectId": "lca-social-education",
+    "year": 2023,
+    "level": "common",
+    "section": "QC.2",
+    "questionRef": "2023 CL Section C2 Q2(b)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-research",
+    "questionText": "List one example of the information this document provides.",
+    "stem": "Historical documents can tell us many details about what life was like in Ireland in the past. Name one document that gives us details about life in Ireland in the past.",
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Birth dates, size of family etc. Information must match document named above.",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      14
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-social-education-2023-cl-c2-q3-a",
+    "subjectId": "lca-social-education",
+    "year": 2023,
+    "level": "common",
+    "section": "QC.2",
+    "questionRef": "2023 CL Section C2 Q3(a)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-transport",
+    "questionText": "Name two modes of transport in the photograph above.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Question illustration",
+      "pages": [
+        14
+      ],
+      "regions": [
+        {
+          "p": 14,
+          "r": [
+            0.1754,
+            0.08242,
+            0.82121,
+            0.24798
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2023 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Cycling, car, walking, tram, horse and cart, bus etc.",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      15
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-social-education-2023-cl-c2-q3-b",
+    "subjectId": "lca-social-education",
+    "year": 2023,
+    "level": "common",
+    "section": "QC.2",
+    "questionRef": "2023 CL Section C2 Q3(b)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-transport",
+    "questionText": "Name one advantage and one disadvantage of the development of transport in Ireland.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Question illustration",
+      "pages": [
+        14
+      ],
+      "regions": [
+        {
+          "p": 14,
+          "r": [
+            0.1754,
+            0.08242,
+            0.82121,
+            0.24798
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2023 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Trade, healthcare, emergency services faster, greater freedom of movement, etc. Pollution, noise, accidents, etc.",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Advantage",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Disadvantage",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      15
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-social-education-2023-cl-c2-q4-a",
+    "subjectId": "lca-social-education",
+    "year": 2023,
+    "level": "common",
+    "section": "QC.2",
+    "questionRef": "2023 CL Section C2 Q4(a)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-local-authorities",
+    "questionText": "Name two services provided by local authorities.",
+    "stem": "Local authorities provide key services to an area. There are 31 local authorities in Ireland.",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Refuse collection, recycling centres, planning, road maintenance, dog control, water supply, social housing, playgrounds, libraries, etc.",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      15
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-social-education-2023-cl-c2-q4-b",
+    "subjectId": "lca-social-education",
+    "year": 2023,
+    "level": "common",
+    "section": "QC.2",
+    "questionRef": "2023 CL Section C2 Q4(b)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-local-authorities",
+    "questionText": "Describe one way your local authority can support tourism in your area.",
+    "stem": "Local authorities provide key services to an area. There are 31 local authorities in Ireland.",
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Keep towns tidy, provide walking paths, provide public car parking and transport links, provide playgrounds, advertise the area, signage, etc.",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      15
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-social-education-2023-cl-c2-q5-a",
+    "subjectId": "lca-social-education",
+    "year": 2023,
+    "level": "common",
+    "section": "QC.2",
+    "questionRef": "2023 CL Section C2 Q5(a)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-industry",
+    "questionText": "Name one example of a secondary industry.",
+    "stem": "There are 3 different types of industry. These are primary industry, secondary industry and service industry.",
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Any food processing or manufacturing or energy production industry.",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      16
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-social-education-2023-cl-c2-q5-b",
+    "subjectId": "lca-social-education",
+    "year": 2023,
+    "level": "common",
+    "section": "QC.2",
+    "questionRef": "2023 CL Section C2 Q5(b)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-industry",
+    "questionText": "Name one example of a service industry in your area.",
+    "stem": "There are 3 different types of industry. These are primary industry, secondary industry and service industry.",
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Any industry that provides a service rather than producing goods, e.g., hairdressing, beauticians, transport, retail, hospitality industries, etc.",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      16
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-social-education-2023-cl-c2-q5-c",
+    "subjectId": "lca-social-education",
+    "year": 2023,
+    "level": "common",
+    "section": "QC.2",
+    "questionRef": "2023 CL Section C2 Q5(c)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-industry",
+    "questionText": "Describe one advantage of industry for your area.",
+    "stem": "There are 3 different types of industry. These are primary industry, secondary industry and service industry.",
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Employment, benefits to other businesses, creates other businesses and services for the community, etc.",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      16
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-social-education-2023-cl-c3-q1-a",
+    "subjectId": "lca-social-education",
+    "year": 2023,
+    "level": "common",
+    "section": "QC.3",
+    "questionRef": "2023 CL Section C3 Q1(a)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-human-rights",
+    "questionText": "Name one human right that is denied due to the gender pay gap.",
+    "stem": "Gender Pay Gap In 2020, women’s gross hourly earnings were on average 13% lower than those of men in the EU.",
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Equality.",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      17
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-social-education-2023-cl-c3-q1-b",
+    "subjectId": "lca-social-education",
+    "year": 2023,
+    "level": "common",
+    "section": "QC.3",
+    "questionRef": "2023 CL Section C3 Q1(b)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-human-rights",
+    "questionText": "Name the document that lists human rights.",
+    "stem": "Gender Pay Gap In 2020, women’s gross hourly earnings were on average 13% lower than those of men in the EU.",
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Universal Declaration of Human Rights.",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      17
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-social-education-2023-cl-c3-q1-c",
+    "subjectId": "lca-social-education",
+    "year": 2023,
+    "level": "common",
+    "section": "QC.3",
+    "questionRef": "2023 CL Section C3 Q1(c)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-human-rights",
+    "questionText": "Explain one reason why there is a gender pay gap in Ireland.",
+    "stem": "Gender Pay Gap In 2020, women’s gross hourly earnings were on average 13% lower than those of men in the EU.",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Women carry out most of the family caring responsibilities/ women are more likely to work part-time/ women are more likely to leave the workforce to raise families/ men occupy the majority of the higher paid roles in industry, etc.",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      17
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-social-education-2023-cl-c3-q2-a",
+    "subjectId": "lca-social-education",
+    "year": 2023,
+    "level": "common",
+    "section": "QC.3",
+    "questionRef": "2023 CL Section C3 Q2(a)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-poverty",
+    "questionText": "Name one voluntary organisation that provides help for people living in poverty in Ireland.",
+    "stem": "The rising cost of living has forced some households into extreme poverty. The cost of living is one of the most important issues facing our society today.",
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "SVP, Oxfam, Barnardo’s, Children’s Rights Alliance, Combat Poverty Alliance, accept local agencies if verified, etc.",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      17
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-social-education-2023-cl-c3-q2-b",
+    "subjectId": "lca-social-education",
+    "year": 2023,
+    "level": "common",
+    "section": "QC.3",
+    "questionRef": "2023 CL Section C3 Q2(b)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-poverty",
+    "questionText": "Name one action the government can take to positively impact the lives of people living in poverty.",
+    "stem": "The rising cost of living has forced some households into extreme poverty. The cost of living is one of the most important issues facing our society today.",
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Increase social welfare payments, increase the living alone allowance, provide free services to pensioners, create employment/ foreign direct investment, fund training programmes, subsidise childcare to make work attractive, etc.",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      17
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-social-education-2023-cl-c3-q3-a",
+    "subjectId": "lca-social-education",
+    "year": 2023,
+    "level": "common",
+    "section": "QC.3",
+    "questionRef": "2023 CL Section C3 Q3(a)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-elections",
+    "questionText": "Choose two of the political parties from the box above. Name the leader of each party.",
+    "stem": "Green Party\nSinn Féin\nFine Gael\nFianna Fáil",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "The Green Party- Eamon Ryan Sinn Fein- Mary Lou McDonald Fine Gael- Leo Varadkar Fianna Fail- Michéal Martin",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      18
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-social-education-2023-cl-c3-q3-b",
+    "subjectId": "lca-social-education",
+    "year": 2023,
+    "level": "common",
+    "section": "QC.3",
+    "questionRef": "2023 CL Section C3 Q3(b)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-elections",
+    "questionText": "What is the Register of Electors?",
+    "stem": "The Register of Electors is updated each year. It can be viewed at www.checktheregister.ie",
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "The register of electors is a list of all citizens eligible to vote.",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      18
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-social-education-2023-cl-c3-q4-a",
+    "subjectId": "lca-social-education",
+    "year": 2023,
+    "level": "common",
+    "section": "QC.3",
+    "questionRef": "2023 CL Section C3 Q4(a)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-climate-change",
+    "questionText": "Name one action schools could take to positively impact this issue.",
+    "stem": "Climate change is the biggest challenge facing humanity in the 21st century.",
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Green Flag, awareness campaign, recycling drive, walk to school initiative, etc.",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      18
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-social-education-2023-cl-c3-q4-b",
+    "subjectId": "lca-social-education",
+    "year": 2023,
+    "level": "common",
+    "section": "QC.3",
+    "questionRef": "2023 CL Section C3 Q4(b)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-climate-change",
+    "questionText": "Describe one other action families could take to positively impact this issue.",
+    "stem": "Climate change is the biggest challenge facing humanity in the 21st century. Name one action schools could take to positively impact this issue.",
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Insulate homes, buy electric car, walk/cycle instead of drive, install solar panels, etc.",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      18
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-social-education-2023-cl-c3-q5-a",
+    "subjectId": "lca-social-education",
+    "year": 2023,
+    "level": "common",
+    "section": "QC.3",
+    "questionRef": "2023 CL Section C3 Q5(a)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-lobbying",
+    "questionText": "Other than Age Action Ireland, name one organisation that might lobby the government.",
+    "stem": "Age Action Ireland lobbies the government to increase the State Pension paid to the elderly in Ireland.",
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Any relevant organisation.",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      19
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-social-education-2023-cl-c3-q5-b",
+    "subjectId": "lca-social-education",
+    "year": 2023,
+    "level": "common",
+    "section": "QC.3",
+    "questionRef": "2023 CL Section C3 Q5(b)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-lobbying",
+    "questionText": "Explain why the organisation you have named might lobby the government.",
+    "stem": "Age Action Ireland lobbies the government to increase the State Pension paid to the elderly in Ireland. Other than Age Action Ireland, name one organisation that might lobby the government.",
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Reason and organisation must match.",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      19
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-social-education-2023-cl-c3-q5-c",
+    "subjectId": "lca-social-education",
+    "year": 2023,
+    "level": "common",
+    "section": "QC.3",
+    "questionRef": "2023 CL Section C3 Q5(c)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-lobbying",
+    "questionText": "Other than lobbying, describe two ways the organisation you have named provides help to people.",
+    "stem": "Age Action Ireland lobbies the government to increase the State Pension paid to the elderly in Ireland. Other than Age Action Ireland, name one organisation that might lobby the government.",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "The help provided must match the organisation named above.",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      19
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-social-education-2023-cl-c4-q1-a",
+    "subjectId": "lca-social-education",
+    "year": 2023,
+    "level": "common",
+    "section": "QC.4",
+    "questionRef": "2023 CL Section C4 Q1(a)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-budget",
+    "questionText": "What is a household budget?",
+    "stem": "A household budget is essential for all households.",
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "A plan of income and expenditure. Must refer to income and expenditure.",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      20
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-social-education-2023-cl-c4-q1-b",
+    "subjectId": "lca-social-education",
+    "year": 2023,
+    "level": "common",
+    "section": "QC.4",
+    "questionRef": "2023 CL Section C4 Q1(b)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-budget",
+    "questionText": "List two items that should be included in a household budget.",
+    "stem": "A household budget is essential for all households.",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Rent, mortgage, utilities, transport, food, discretionary expenditure, etc.",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      20
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-social-education-2023-cl-c4-q1-c",
+    "subjectId": "lca-social-education",
+    "year": 2023,
+    "level": "common",
+    "section": "QC.4",
+    "questionRef": "2023 CL Section C4 Q1(c)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-budget",
+    "questionText": "Describe one risk of not budgeting.",
+    "stem": "A household budget is essential for all households.",
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Debt, poor credit rating, not having enough money to buy essentials, overspending etc.",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      20
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-social-education-2023-cl-c4-q2-a",
+    "subjectId": "lca-social-education",
+    "year": 2023,
+    "level": "common",
+    "section": "QC.4",
+    "questionRef": "2023 CL Section C4 Q2(a)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-insurance",
+    "questionText": "Explain what third party motor insurance is.",
+    "stem": "Irish motorists are legally obliged to have third party motor insurance to drive on Irish roads.",
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Insurance against injury of third parties and the car belonging to the other party in an accident. Does not cover the policy holder’s car if the policy holder caused the accident.",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      20
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-social-education-2023-cl-c4-q2-b",
+    "subjectId": "lca-social-education",
+    "year": 2023,
+    "level": "common",
+    "section": "QC.4",
+    "questionRef": "2023 CL Section C4 Q2(b)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-insurance",
+    "questionText": "Name one insurance you must have when purchasing a house with a mortgage.",
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Life insurance, home insurance, mortgage protection.",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      20
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-social-education-2023-cl-c4-q2-c",
+    "subjectId": "lca-social-education",
+    "year": 2023,
+    "level": "common",
+    "section": "QC.4",
+    "questionRef": "2023 CL Section C4 Q2(c)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-insurance",
+    "questionText": "Explain why this is a compulsory insurance in Ireland.",
+    "stem": "Name one insurance you must have when purchasing a house with a mortgage.",
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Life/Mortgage Protection: To protect the bank against loss in the event of a death to protect the individual against inability to pay in the event of the death of the mortgage holder. Secures ownership of home by clearing outstanding balance if individual dies. Building/Home insurance: Protection to repair or rebuild your home in the event fire, flooding etc. Answer must link with the insurance listed above in (b).",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      20
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-social-education-2023-cl-c4-q3-a",
+    "subjectId": "lca-social-education",
+    "year": 2023,
+    "level": "common",
+    "section": "QC.4",
+    "questionRef": "2023 CL Section C4 Q3(a)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-payment",
+    "questionText": "List two reasons why card payments are becoming more popular than cash payments.",
+    "stem": "Card payments are now the most popular form of payment. 64% of payments for goods and services were made using a card payment in 2020; a 3% increase from 2019.",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Convenience, security, increase in online purchases, track spending etc.",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      21
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-social-education-2023-cl-c4-q3-b",
+    "subjectId": "lca-social-education",
+    "year": 2023,
+    "level": "common",
+    "section": "QC.4",
+    "questionRef": "2023 CL Section C4 Q3(b)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-payment",
+    "questionText": "Name one difference between a debit card and a credit card.",
+    "stem": "Card payments are now the most popular form of payment. 64% of payments for goods and services were made using a card payment in 2020; a 3% increase from 2019.",
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "A credit card allows you spend money to a pre-agreed limit that must be repaid by a certain date or interest is owed. A debit card spending limit is tied to the amount in your account or overdraft amount pre-agreed with the bank.",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      21
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-social-education-2023-cl-c4-q3-c",
+    "subjectId": "lca-social-education",
+    "year": 2023,
+    "level": "common",
+    "section": "QC.4",
+    "questionRef": "2023 CL Section C4 Q3(c)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-payment",
+    "questionText": "Explain one reason a person must be 18 to be approved for their own personal credit card.",
+    "stem": "Card payments are now the most popular form of payment. 64% of payments for goods and services were made using a card payment in 2020; a 3% increase from 2019.",
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "A person who is 18 can be held legally responsible for their debt/ Until 18 a person cannot legally enter a binding contract.",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      21
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-social-education-2023-cl-c4-q4-a",
+    "subjectId": "lca-social-education",
+    "year": 2023,
+    "level": "common",
+    "section": "QC.4",
+    "questionRef": "2023 CL Section C4 Q4(a)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-renting",
+    "questionText": "When renting a property, it is advised to take photographs of the property before moving in. Describe how this advice protects tenants.",
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "To prove any damage was there when you moved in, to avoid disputes over return of deposit, to prove what was provided in the property, etc.",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      21
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-social-education-2023-cl-c4-q4-b",
+    "subjectId": "lca-social-education",
+    "year": 2023,
+    "level": "common",
+    "section": "QC.4",
+    "questionRef": "2023 CL Section C4 Q4(b)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-renting",
+    "questionText": "Rent increases are capped at 4% per year in rent pressure zones. Explain what the term ‘rent pressure zone’ means.",
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "An area where rent increases are limited to the rate of inflation or 2% per annum if inflation is higher.",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "contextNote": "The paper gives a 4% cap. The marking scheme describes a limit of inflation or 2%, whichever is lower."
+      }
+    ],
+    "schemePages": [
+      21
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-social-education-2023-cl-c4-q4-c",
+    "subjectId": "lca-social-education",
+    "year": 2023,
+    "level": "common",
+    "section": "QC.4",
+    "questionRef": "2023 CL Section C4 Q4(c)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-renting",
+    "questionText": "Name one item that must be included in a lease agreement by law.",
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Amount of rent/deposit, contact details of landlord/tenant, inventory of contents, length of lease, etc.",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      21
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-social-education-2023-cl-c4-q5",
+    "subjectId": "lca-social-education",
+    "year": 2023,
+    "level": "common",
+    "section": "QC.4",
+    "questionRef": "2023 CL Section C4 Q5",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-consumers",
+    "questionText": "Explain one possible advantage of moving utility suppliers once the contract has ended.",
+    "stem": "Consumer experts advise us to move utility (gas, electricity, phone, broadband) suppliers at the end of a contract.",
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Cheaper rates, free equipment offers, etc.",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      22
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
   }
 ]
