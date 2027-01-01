@@ -1,0 +1,128 @@
+{
+  "year": 2014,
+  "fileid": "LB833CLP000EV.pdf",
+  "paperSha256": "41ba3ade1a62b81a6114365c2878d9592c2c8d41bd67962107d67f190e3d48d4",
+  "schemeSha256": "5eaa5eef95b9b24ac660bcb563ca7aa2f73c1539c7e600899b4d888c7c2033c8",
+  "directionsPage": 1,
+  "attempt": "Answer four questions, one from each of the four sections. Each question carries 50 marks. The paper carries 200 marks.",
+  "choiceReview": {
+    "1b": "Give a description and a price for each of the three coffees.",
+    "1c": "Both takeaway products require a description of their packaging.",
+    "1d": "Explain both terms on the coffee house menu.",
+    "2c": "All four explanations are required, two on each page.",
+    "3d": "Put all eight instructions in order. The work plan and the complete list appear together.",
+    "6b": "Explain both symbols. Each earns three marks.",
+    "7a": "Choose describes the decision to become vegetarian. Give four reasons.",
+    "7b": "Explain both types of vegetarian diet.",
+    "8b": "Choose one of the five staples. Explain both how to cook and how to serve that food.",
+    "8d": "Countries or regions are alternative settings for the same three points."
+  },
+  "pagesByQuestion": [
+    [
+      2,
+      3,
+      3,
+      3
+    ],
+    [
+      4,
+      4,
+      4,
+      5,
+      5
+    ],
+    [
+      6,
+      6,
+      6,
+      7,
+      7
+    ],
+    [
+      8,
+      8,
+      9,
+      9,
+      9
+    ],
+    [
+      10,
+      10,
+      11,
+      11,
+      11
+    ],
+    [
+      12,
+      12,
+      13,
+      13
+    ],
+    [
+      14,
+      14,
+      15,
+      15
+    ],
+    [
+      16,
+      16,
+      17,
+      17
+    ]
+  ],
+  "marksByQuestion": [
+    [
+      12,
+      18,
+      8,
+      12
+    ],
+    [
+      6,
+      10,
+      16,
+      9,
+      9
+    ],
+    [
+      15,
+      4,
+      8,
+      16,
+      7
+    ],
+    [
+      7,
+      15,
+      3,
+      16,
+      9
+    ],
+    [
+      6,
+      15,
+      12,
+      12,
+      5
+    ],
+    [
+      8,
+      6,
+      24,
+      12
+    ],
+    [
+      8,
+      10,
+      26,
+      6
+    ],
+    [
+      20,
+      10,
+      8,
+      12
+    ]
+  ]
+}
