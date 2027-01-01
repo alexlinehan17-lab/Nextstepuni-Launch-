@@ -72925,5 +72925,4163 @@
       "humanReviewedBy": "agent-verified",
       "humanReviewedAt": "2027-01-01"
     }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2010-cl-q1-a",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2010,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2010 CL Q1(a) — Hot food items",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-pub-lunch",
+    "questionText": "Create a list of hot food items and cold food items served in bars / pubs at lunch time.",
+    "stem": "Bars / pubs serve a range of hot and cold food items at lunch time.",
+    "practiceFocus": "Hot food items",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Hot and cold food items",
+      "pages": [
+        2
+      ],
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0.15624,
+            0.19596,
+            0.87363,
+            0.45368
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2010 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Accept 4 correct hot and 4 correct cold food items @ 2 marks each Hot food items Soups, roasted meats, sausages, chips, burgers, toasted sandwiches Lasagne, quiche, scones, Hot desserts apple crumble, etc",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Item 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Item 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Item 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Item 4",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      3
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2010-cl-q1-a-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2010,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2010 CL Q1(a) — Cold food items",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-pub-lunch",
+    "questionText": "Create a list of hot food items and cold food items served in bars / pubs at lunch time.",
+    "stem": "Bars / pubs serve a range of hot and cold food items at lunch time.",
+    "practiceFocus": "Cold food items",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Hot and cold food items",
+      "pages": [
+        2
+      ],
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0.15624,
+            0.19596,
+            0.87363,
+            0.45368
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2010 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Accept 4 correct hot and 4 correct cold food items @ 2 marks each Cold food items sandwiches, rolls, wraps, muffins, scones, apple tart, etc cold desserts, etc",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Item 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Item 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Item 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Item 4",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      3
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2010-cl-q1-b",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2010,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2010 CL Q1(b)",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-lunch-out",
+    "questionText": "Explain the reasons why people choose to eat out at lunch time.",
+    "stem": "Bars / pubs serve a range of hot and cold food items at lunch time.",
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 4 reasons @2 marks each People may work in the locality, business people may entertain clients, people may use lunch as opportunity to meet friends, people may be shopping in the locality, people may like a change from lunching at home/ or bringing a packed lunch to work",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Reason 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Reason 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Reason 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Reason 4",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      3
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2010-cl-q1-c",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2010,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2010 CL Q1(c) — Table service",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-pub-service",
+    "questionText": "Describe the following styles of service commonly used in bars / pubs.",
+    "stem": "Bars / pubs serve a range of hot and cold food items at lunch time.",
+    "practiceFocus": "Table service",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect explanation for each type of service @ 4 marks each Table service Customers are seated, orders are taken at the table and food etc is brought to the customer, bills are calculated and brought to customers at the end of the meal",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          4
+        ]
+      }
+    ],
+    "schemePages": [
+      4
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2010-cl-q1-c-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2010,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2010 CL Q1(c) — Carvery",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-pub-service",
+    "questionText": "Describe the following styles of service commonly used in bars / pubs.",
+    "stem": "Bars / pubs serve a range of hot and cold food items at lunch time.",
+    "practiceFocus": "Carvery",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect explanation for each type of service @ 4 marks each Carvery Customers queue at hot counter, portions of meat are carved as ordered by a chef usually from a roasted joint, the meat portions are served with a selection of vegetables and potatoes, payment is made usually before sitting down",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          4
+        ]
+      }
+    ],
+    "schemePages": [
+      4
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2010-cl-q1-d",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2010,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2010 CL Q1(d) — Bar owners · Positive",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-smoking-ban",
+    "questionText": "Outline the positive effects and negative effects the smoking ban has had on bar owners, employees and customers.",
+    "stem": "Bars / pubs serve a range of hot and cold food items at lunch time.",
+    "practiceFocus": "Bar owners · Positive",
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 1 positive effect and 1 negative effect @ 3marks each Less need for expensive ventilation systems, less frequent redecoration, less health risks for owners who work in the bars/pubs, etc,",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          3
+        ]
+      }
+    ],
+    "schemePages": [
+      4
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2010-cl-q1-d-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2010,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2010 CL Q1(d) — Bar owners · Negative",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-smoking-ban",
+    "questionText": "Outline the positive effects and negative effects the smoking ban has had on bar owners, employees and customers.",
+    "stem": "Bars / pubs serve a range of hot and cold food items at lunch time.",
+    "practiceFocus": "Bar owners · Negative",
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 1 positive effect and 1 negative effect @ 3marks each Reduction in customers/loss in profits, problems/ difficulties in enforcing the ban, Need to provide outside space for smokers, need to deal with litter and noise outside premises, etc,",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          3
+        ]
+      }
+    ],
+    "schemePages": [
+      4
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2010-cl-q1-d-3",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2010,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2010 CL Q1(d) — Employees · Positive",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-smoking-ban",
+    "questionText": "Outline the positive effects and negative effects the smoking ban has had on bar owners, employees and customers.",
+    "stem": "Bars / pubs serve a range of hot and cold food items at lunch time.",
+    "practiceFocus": "Employees · Positive",
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 1 positive effect and 1 negative effect @ 3marks each Less health risks, less smell of smoke on hair /clothes,",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          3
+        ]
+      }
+    ],
+    "schemePages": [
+      4
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2010-cl-q1-d-4",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2010,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2010 CL Q1(d) — Employees · Negative",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-smoking-ban",
+    "questionText": "Outline the positive effects and negative effects the smoking ban has had on bar owners, employees and customers.",
+    "stem": "Bars / pubs serve a range of hot and cold food items at lunch time.",
+    "practiceFocus": "Employees · Negative",
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 1 positive effect and 1 negative effect @ 3marks each Risk of job losses in bars/pubs as profits go down, etc,",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          3
+        ]
+      }
+    ],
+    "schemePages": [
+      4
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2010-cl-q1-d-5",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2010,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2010 CL Q1(d) — Customers · Positive",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-smoking-ban",
+    "questionText": "Outline the positive effects and negative effects the smoking ban has had on bar owners, employees and customers.",
+    "stem": "Bars / pubs serve a range of hot and cold food items at lunch time.",
+    "practiceFocus": "Customers · Positive",
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 1 positive effect and 1 negative effect @ 3marks each Less health risks, less smell of smoke on hair /clothes,",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          3
+        ]
+      }
+    ],
+    "schemePages": [
+      4
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2010-cl-q1-d-6",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2010,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2010 CL Q1(d) — Customers · Negative",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-smoking-ban",
+    "questionText": "Outline the positive effects and negative effects the smoking ban has had on bar owners, employees and customers.",
+    "stem": "Bars / pubs serve a range of hot and cold food items at lunch time.",
+    "practiceFocus": "Customers · Negative",
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 1 positive effect and 1 negative effect @ 3marks each Smokers have to leave friends and go outside to smoke reducing enjoyment on night out, etc",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          3
+        ]
+      }
+    ],
+    "schemePages": [
+      4
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2010-cl-q2-a",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2010,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2010 CL Q2(a)",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-salad-bar",
+    "questionText": "List a variety of salads suitable for sale in salad bars.",
+    "stem": "Salad bars in convenience stores provide healthy, attractive fast food options.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect any 6 suitable salads @ 2 marks each apple and celery, pasta salad ,coleslaw potato salad, egg salad, rice salad, green salad, couscous salad, etc,",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Salad 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Salad 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Salad 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Salad 4",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-5",
+            "verbatim": "Salad 5",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-6",
+            "verbatim": "Salad 6",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      5
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2010-cl-q2-b",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2010,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2010 CL Q2(b) — Salad 1",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-salad-ingredients",
+    "questionText": "Give the key ingredients in any three of the salads you have listed.",
+    "stem": "Salad bars in convenience stores provide healthy, attractive fast food options. List a variety of salads suitable for sale in salad bars.",
+    "practiceFocus": "Salad 1",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 2 correct key ingredients in each salad @ 2 marks each",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          2,
+          4
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Key ingredient 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Key ingredient 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      5
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2010-cl-q2-b-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2010,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2010 CL Q2(b) — Salad 2",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-salad-ingredients",
+    "questionText": "Give the key ingredients in any three of the salads you have listed.",
+    "stem": "Salad bars in convenience stores provide healthy, attractive fast food options. List a variety of salads suitable for sale in salad bars.",
+    "practiceFocus": "Salad 2",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 2 correct key ingredients in each salad @ 2 marks each",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          2,
+          4
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Key ingredient 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Key ingredient 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      5
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2010-cl-q2-b-3",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2010,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2010 CL Q2(b) — Salad 3",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-salad-ingredients",
+    "questionText": "Give the key ingredients in any three of the salads you have listed.",
+    "stem": "Salad bars in convenience stores provide healthy, attractive fast food options. List a variety of salads suitable for sale in salad bars.",
+    "practiceFocus": "Salad 3",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 2 correct key ingredients in each salad @ 2 marks each",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          2,
+          4
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Key ingredient 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Key ingredient 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      5
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2010-cl-q2-c",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2010,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2010 CL Q2(c)",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-salad-dressings",
+    "questionText": "Name two salad dressings.",
+    "stem": "Salad bars in convenience stores provide healthy, attractive fast food options.",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect names of 2 salad dressings @ 2 marks each Mayonnaise, french dressing, caesar dressing, thousand island, etc",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          2,
+          4
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Dressing 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Dressing 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      5
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2010-cl-q2-d",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2010,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2010 CL Q2(d)",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-salad-equipment",
+    "questionText": "List six pieces of equipment used in the preparation of salads.",
+    "stem": "Salad bars in convenience stores provide healthy, attractive fast food options.",
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 6 pieces of equipment @ 1 mark each Chopping board, sharp knife, peeler, salad spinner, melon baller, mandolin/slicer, egg slicer, grater, food processor, blender, etc",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Item 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Item 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Item 3",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Item 4",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-5",
+            "verbatim": "Item 5",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-6",
+            "verbatim": "Item 6",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      6
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2010-cl-q2-e",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2010,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2010 CL Q2(e) — Preparing Salads",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-salad-hygiene",
+    "questionText": "Outline the hygiene precautions that should be taken when preparing and displaying salads.",
+    "stem": "Salad bars in convenience stores provide healthy, attractive fast food options.",
+    "practiceFocus": "Preparing Salads",
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 4 points @ 2 marks each Preparing Salads Wash all salad ingredients thoroughly to remove soil and pests, follow all personal hygiene rules, Use the correct colour knives and chopping boards when chopping, Keep salad ingredients and cooked ingredients and away from raw meats and fish Ensure ingredients are stored at the correct temperatures, Cook meat and fish for salads thoroughly, chill cooked foods for salads quickly after cooking ,etc",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Point 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Point 4",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      6
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2010-cl-q2-e-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2010,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2010 CL Q2(e) — Displaying Salads",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-salad-hygiene",
+    "questionText": "Outline the hygiene precautions that should be taken when preparing and displaying salads.",
+    "stem": "Salad bars in convenience stores provide healthy, attractive fast food options.",
+    "practiceFocus": "Displaying Salads",
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 4 points @ 2 marks each Displaying Salads Display salads in refrigerated units, ensure fridges and display cabinets are at the correct temperature, keep salads away from raw meats and fish, ensure display cases and refrigerators are kept clean, ensure that there are serving spoons for each salad, keep salads covered and away from flies, etc",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Point 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Point 4",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      6
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2010-cl-q3-a",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2010,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2010 CL Q3(a)",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-frying-foods",
+    "questionText": "List six foods that are suitable for frying.",
+    "stem": "Frying is a method of cooking frequently used in hotels and restaurants.",
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 6 foods @ 1 mark each Potatoes, eggs, sausages, bacon, tomatoes Breaded/battered fish and chicken, liver, Vegetables (peppers/ onions etc) in stir fries Steaks, chops, strips of meat (beef, pork etc) in stir fries, Onion rings, etc",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Food 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Food 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Food 3",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Food 4",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-5",
+            "verbatim": "Food 5",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-6",
+            "verbatim": "Food 6",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      7
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2010-cl-q3-b",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2010,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2010 CL Q3(b) — Advantages",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-frying",
+    "questionText": "Give three advantages and three disadvantages of frying as a method of cooking.",
+    "stem": "Frying is a method of cooking frequently used in hotels and restaurants.",
+    "practiceFocus": "Advantages",
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Advantages Expect 3 advantages @ 2 marks each Fast method of cooking, adds flavour to plainer foods, adds texture as frying allows food to become crispy on the outside and stay soft on the inside, relatively easy to do, expensive equipment not necessary, etc",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Point 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      7
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2010-cl-q3-b-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2010,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2010 CL Q3(b) — Disadvantages",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-frying",
+    "questionText": "Give three advantages and three disadvantages of frying as a method of cooking.",
+    "stem": "Frying is a method of cooking frequently used in hotels and restaurants.",
+    "practiceFocus": "Disadvantages",
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Disadvantages Expect 3 disadvantages @ 2 marks each Unhealthy method of cooking as it adds fat and calories, Frying can be dangerous as spatters can cause burns, also dangerous as overheating an unattended pan can cause fires, Temperature of oil/fat needs to be carefully monitored for best results, Short cooking time means food can easily overcook/ burn, etc",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Point 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      7
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2010-cl-q3-c",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2010,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2010 CL Q3(c) — Shallow frying · Description",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-frying-methods",
+    "questionText": "Describe shallow frying and stir frying as methods of cooking.",
+    "stem": "Frying is a method of cooking frequently used in hotels and restaurants.",
+    "practiceFocus": "Shallow frying · Description",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 2 full descriptions @ 4 marks each Shallow frying Carried out using a shallow frying pan- thin pieces of food–hot oil- food cooked on both sides- removed and drained of excess oil",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          4
+        ]
+      }
+    ],
+    "schemePages": [
+      8
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2010-cl-q3-c-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2010,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2010 CL Q3(c) — Stir frying · Description",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-frying-methods",
+    "questionText": "Describe shallow frying and stir frying as methods of cooking.",
+    "stem": "Frying is a method of cooking frequently used in hotels and restaurants.",
+    "practiceFocus": "Stir frying · Description",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 2 full descriptions @ 4 marks each Stir frying Carried out using a wok- small amount of hot oil –even sized pieces of food - hardest foods cooked first – as food cooks it is pushed up sides of wok and uncooked food added - food is kept moving (stirred) as it cooks.",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          4
+        ]
+      }
+    ],
+    "schemePages": [
+      8
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2010-cl-q3-c-3",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2010,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2010 CL Q3(c) — Shallow frying · Guidelines",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-frying-guidelines",
+    "questionText": "Outline the guidelines that should be followed when using each of the methods you have described.",
+    "stem": "Frying is a method of cooking frequently used in hotels and restaurants. Describe shallow frying and stir frying as methods of cooking.",
+    "practiceFocus": "Shallow frying · Guidelines",
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 2 guidelines at 3 marks each Shallow frying Heat oil before adding food, cook food on one side before turning over to cook the other side, avoid turning food (especially fish) often as it increases the likelihood of food falling apart, oil is more successful than some solid fats, avoid over using the same oil, drain on kitchen paper to remove excess oil, etc",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Guideline 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Guideline 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      8
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2010-cl-q3-c-4",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2010,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2010 CL Q3(c) — Stir frying · Guidelines",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-frying-guidelines",
+    "questionText": "Outline the guidelines that should be followed when using each of the methods you have described.",
+    "stem": "Frying is a method of cooking frequently used in hotels and restaurants. Describe shallow frying and stir frying as methods of cooking.",
+    "practiceFocus": "Stir frying · Guidelines",
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 2 guidelines at 3 marks each Stir frying Heat oil before adding food, ensure food is cut into even sized strips, Cook hardest food first, push cooked food up the sides of the wok as you add uncooked food, keep food moving to prevent burning, etc",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Guideline 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Guideline 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      8
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2010-cl-q3-d",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2010,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2010 CL Q3(d)",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-frying-safety",
+    "questionText": "What safety precautions should be followed when frying food?",
+    "stem": "Frying is a method of cooking frequently used in hotels and restaurants.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 3 precautions @ 4 marks each Do not leave frying pan unattended while cooking, be careful not to allow oil to overheat, use a spatter guard to prevent burning, Dry wet foods before frying to reduce spitting and risk of burning Follow manufacturer’s instructions when using an electric deep fat fryer, In case of fire use fire blanket correctly to put out flames, Do not unplug deep fat fryer with wet hands, etc,",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          4,
+          8,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Precaution 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Precaution 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Precaution 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      8
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2010-cl-q4-a",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2010,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2010 CL Q4(a)",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-buffet",
+    "questionText": "Explain the term buffet.",
+    "stem": "Buffet style breakfasts are popular choices in many hotels.",
+    "kind": "question",
+    "totalMarks": 5,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect correct explanation @ 5 marks Hot and cold food items and beverages, plates and cutlery are displayed on a table or counter and people help themselves.",
+        "marks": 5,
+        "permittedMarks": [
+          0,
+          5
+        ]
+      }
+    ],
+    "schemePages": [
+      9
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2010-cl-q4-b",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2010,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2010 CL Q4(b)",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-buffet-setup",
+    "questionText": "Outline the rules that should be adhered to when setting up buffet tables.",
+    "stem": "Buffet style breakfasts are popular choices in many hotels.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 3 rules @ 4 marks each Set up buffet table in a accessible part of the room with lots of space around it to and allow people to queue and move easily, arrange food attractively, keep hot food hot cold food cold, group main course dishes, desserts and beverages together, group foods near their accompaniments , arrange the appropriate delph and cutlery near to each food, provide serviettes at regular intervals, ensure that foods chosen are easy to eat while standing etc",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          4,
+          8,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Rule 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Rule 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Rule 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      9
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2010-cl-q4-c",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2010,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2010 CL Q4(c)",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-buffet-food",
+    "questionText": "Recommend some food items and beverages suitable for a buffet style breakfast.",
+    "stem": "Buffet style breakfasts are popular choices in many hotels.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Any 12 suitable food items and or suitable beverages @ 1 mark each",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Item 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Item 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Item 3",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Item 4",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-5",
+            "verbatim": "Item 5",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-6",
+            "verbatim": "Item 6",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-7",
+            "verbatim": "Item 7",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-8",
+            "verbatim": "Item 8",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-9",
+            "verbatim": "Item 9",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-10",
+            "verbatim": "Item 10",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-11",
+            "verbatim": "Item 11",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-12",
+            "verbatim": "Item 12",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      9
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2010-cl-q4-d",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2010,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2010 CL Q4(d) — Advantage for hotel",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-buffet-service",
+    "questionText": "Give one advantage and one disadvantage of buffet style service for the hotel and for guests.",
+    "stem": "Buffet style breakfasts are popular choices in many hotels.",
+    "practiceFocus": "Advantage for hotel",
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 1 advantage and one disadvantage of each @ 3 marks each Advantage for hotel Less staff required to serve breakfast, service is faster and room can be tidied more quickly for lunch service, no need to print menus, unavailable foods can be replaced or omitted easily, all of the food can be prepared in advance, etc",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          3
+        ]
+      }
+    ],
+    "schemePages": [
+      10
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2010-cl-q4-d-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2010,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2010 CL Q4(d) — Disadvantage for hotel",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-buffet-service",
+    "questionText": "Give one advantage and one disadvantage of buffet style service for the hotel and for guests.",
+    "stem": "Buffet style breakfasts are popular choices in many hotels.",
+    "practiceFocus": "Disadvantage for hotel",
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 1 advantage and one disadvantage of each @ 3 marks each Disadvantage for hotel Some wastage of food as not everything is eaten, customers may take food to their rooms to eat later requiring more cleaning of rooms,",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          3
+        ]
+      }
+    ],
+    "schemePages": [
+      10
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2010-cl-q4-d-3",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2010,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2010 CL Q4(d) — Advantage for guests",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-buffet-service",
+    "questionText": "Give one advantage and one disadvantage of buffet style service for the hotel and for guests.",
+    "stem": "Buffet style breakfasts are popular choices in many hotels.",
+    "practiceFocus": "Advantage for guests",
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 1 advantage and one disadvantage of each @ 3 marks each Advantage for guests Good value as guests can eat as much as they want, guests see all of the food on offer and chose exactly want they wish to eat, greater selection of food available than on set menu",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          3
+        ]
+      }
+    ],
+    "schemePages": [
+      10
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2010-cl-q4-d-4",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2010,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2010 CL Q4(d) — Disadvantage for guests",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-buffet-service",
+    "questionText": "Give one advantage and one disadvantage of buffet style service for the hotel and for guests.",
+    "stem": "Buffet style breakfasts are popular choices in many hotels.",
+    "practiceFocus": "Disadvantage for guests",
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 1 advantage and one disadvantage of each @ 3 marks each Disadvantage for guests Overall cost of stay may be increased to pay for wasted food, can encourage overeating and larger portions,",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          3
+        ]
+      }
+    ],
+    "schemePages": [
+      10
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2010-cl-q4-e",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2010,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2010 CL Q4(e)",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-hot-buffet",
+    "questionText": "Describe how food is kept hot for buffets.",
+    "stem": "Buffet style breakfasts are popular choices in many hotels.",
+    "kind": "question",
+    "totalMarks": 9,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 2 methods of keeping food hot @ 5 marks and 4 marks Bain Marie -metal container containing hot water- containers of food are suspended in the water keeping them hot, Heated display unit- food is kept warm using a heat lamp that is focused on the food Soup kettle- large container with an internal electric element which keeps food hot Metal containers with wire frame on top -night light candles inside",
+        "marks": 9,
+        "permittedMarks": [
+          0,
+          4,
+          5,
+          9
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Method 1",
+            "marks": 5,
+            "permittedMarks": [
+              0,
+              5
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Method 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      10
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2010-cl-q5-a",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2010,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2010 CL Q5(a)",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-tourism-advertising",
+    "questionText": "Describe four methods of advertising that the Irish Tourism Industry could use to encourage more tourists to holiday in Ireland.",
+    "stem": "The Irish Tourism Industry is endeavouring to increase the number of tourists who holiday in Ireland.",
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect relevant description of any 4 methods of advertising @ 2 marks each Television ads showing people experiencing Irish culture, 2. Radio advertisements informing public about special offers in hotels, Billboards showing scenic views, web sites describing places of national interest Newspaper/ magazine advertisements for restaurants, posters advertising upcoming concerts and festivals, etc",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Method 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Method 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Method 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Method 4",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      11
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2010-cl-q5-b",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2010,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2010 CL Q5(b)",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-irish-life",
+    "questionText": "What unique aspects of Irish life and culture could be highlighted in a promotional advertising campaign?",
+    "stem": "The Irish Tourism Industry is endeavouring to increase the number of tourists who holiday in Ireland.",
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect reference to 2 aspects of Irish life and culture @4 marks each Welcome/ friendliness of Irish people, relaxed easy going pace of life, Fun “craic” of Irish pubs and events, Irish music and dancing, Unique sports and national games, history of storytelling/ literature and lives of Irish writers",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          4,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Aspect 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Aspect 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      11
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2010-cl-q5-c",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2010,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2010 CL Q5(c) — Tourist attraction · Name",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-tourist-attractions",
+    "questionText": "Name and describe one Irish tourist attraction and one national event that would appeal to tourists.",
+    "stem": "The Irish Tourism Industry is endeavouring to increase the number of tourists who holiday in Ireland.",
+    "practiceFocus": "Tourist attraction · Name",
+    "kind": "question",
+    "totalMarks": 5,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect name of Irish Tourist attraction @ 5 marks",
+        "marks": 5,
+        "permittedMarks": [
+          0,
+          5
+        ]
+      }
+    ],
+    "schemePages": [
+      12
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2010-cl-q5-c-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2010,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2010 CL Q5(c) — Tourist attraction · Description",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-tourist-attractions",
+    "questionText": "Name and describe one Irish tourist attraction and one national event that would appeal to tourists.",
+    "stem": "The Irish Tourism Industry is endeavouring to increase the number of tourists who holiday in Ireland.",
+    "practiceFocus": "Tourist attraction · Description",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect one description of Irish Tourist attraction @ 2 marks",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      12
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2010-cl-q5-c-3",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2010,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2010 CL Q5(c) — National event · Name",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-tourist-attractions",
+    "questionText": "Name and describe one Irish tourist attraction and one national event that would appeal to tourists.",
+    "stem": "The Irish Tourism Industry is endeavouring to increase the number of tourists who holiday in Ireland.",
+    "practiceFocus": "National event · Name",
+    "kind": "question",
+    "totalMarks": 5,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect name of National event @ 5 marks",
+        "marks": 5,
+        "permittedMarks": [
+          0,
+          5
+        ]
+      }
+    ],
+    "schemePages": [
+      12
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2010-cl-q5-c-4",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2010,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2010 CL Q5(c) — National event · Description",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-tourist-attractions",
+    "questionText": "Name and describe one Irish tourist attraction and one national event that would appeal to tourists.",
+    "stem": "The Irish Tourism Industry is endeavouring to increase the number of tourists who holiday in Ireland.",
+    "practiceFocus": "National event · Description",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect one description of National event @ 2 marks",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      12
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2010-cl-q5-d",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2010,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2010 CL Q5(d)",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-tourism-benefits",
+    "questionText": "Explain how tourism can benefit a country.",
+    "stem": "The Irish Tourism Industry is endeavouring to increase the number of tourists who holiday in Ireland.",
+    "kind": "question",
+    "totalMarks": 16,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 4 points @ 4 marks each Job creation, brings money into the economy, creates an open society as people learn, about difference, boosts provision of leisure / recreational facilities, encourages native population to value what is unique about their own culture, etc",
+        "marks": 16,
+        "permittedMarks": [
+          0,
+          4,
+          8,
+          12,
+          16
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Point 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Point 4",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      12
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2010-cl-q5-e",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2010,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2010 CL Q5(e)",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-tourism-promotion",
+    "questionText": "Name the organisation responsible for promoting Ireland as a tourist destination.",
+    "stem": "The Irish Tourism Industry is endeavouring to increase the number of tourists who holiday in Ireland.",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect Failte Ireland @ 4 marks",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          4
+        ]
+      }
+    ],
+    "schemePages": [
+      12
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2010-cl-q6-a",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2010,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2010 CL Q6(a)",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-hotel-jobs",
+    "questionText": "List six employment opportunities associated with the hotel industry.",
+    "stem": "Hotels require highly skilled employees in order to provide quality accommodation, dining, conference and leisure facilities.",
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect six employment opportunities @ 1 mark each Chef, receptionist, waiter/waitress/ bar person, chambermaid, porter, manager, housekeeper, lifeguard, gym staff. keep fit tutors, etc,",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Job 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Job 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Job 3",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Job 4",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-5",
+            "verbatim": "Job 5",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-6",
+            "verbatim": "Job 6",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      13
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2010-cl-q6-b",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2010,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2010 CL Q6(b)",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-hotel-duties",
+    "questionText": "Select one of the employment opportunities you have listed and identify the main duties associated with it.",
+    "stem": "Hotels require highly skilled employees in order to provide quality accommodation, dining, conference and leisure facilities. List six employment opportunities associated with the hotel industry.",
+    "kind": "question",
+    "totalMarks": 10,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 5 duties associated with the employment opportunity selected @ 2 marks each",
+        "marks": 10,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Duty 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Duty 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Duty 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Duty 4",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-5",
+            "verbatim": "Duty 5",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      13
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2010-cl-q6-c",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2010,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2010 CL Q6(c)",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-personal-qualities",
+    "questionText": "Explain six personal qualities that are required when working in the hotel industry.",
+    "stem": "Hotels require highly skilled employees in order to provide quality accommodation, dining, conference and leisure facilities.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect explanation of six personal qualities @ 2 marks each Friendly/approachable, polite/ courteous, patient/ deal with complaints well hard-working, reliable, methodical, punctual, calm under stress etc",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Quality 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Quality 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Quality 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Quality 4",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-5",
+            "verbatim": "Quality 5",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-6",
+            "verbatim": "Quality 6",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      13
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2010-cl-q6-d",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2010,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2010 CL Q6(d) — Positive comment",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-customer-comments",
+    "questionText": "Describe how a hotel employee should deal with positive comments and complaints from customers.",
+    "stem": "Hotels require highly skilled employees in order to provide quality accommodation, dining, conference and leisure facilities.",
+    "practiceFocus": "Positive comment",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Positive comment Expect 2 points @ 2 marks each Listen carefully to the positive comment to ensure it is understood, note the staff, member concerned if applicable, thank the customer for their positive feedback pass on the positive comment to the relevant staff member or appropriate supervisor, etc",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          2,
+          4
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      14
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2010-cl-q6-d-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2010,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2010 CL Q6(d) — Complaint",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-customer-comments",
+    "questionText": "Describe how a hotel employee should deal with positive comments and complaints from customers.",
+    "stem": "Hotels require highly skilled employees in order to provide quality accommodation, dining, conference and leisure facilities.",
+    "practiceFocus": "Complaint",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Complaint Expect 4 points @ 3 marks each Listen carefully to details of the complaint, stay calm and polite do not contradict or argue, ask what the customer would like done, try to handle the complaint appropriately yourself if that is not possible refer the matter to your supervisor, thank the customer for bringing the matter to your attention, etc",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Point 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Point 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      14
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2010-cl-q6-e",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2010,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2010 CL Q6(e)",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-hospitality",
+    "questionText": "Explain what is meant by the term hospitality in relation to tourism.",
+    "stem": "Hotels require highly skilled employees in order to provide quality accommodation, dining, conference and leisure facilities.",
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "A genuine sense of being welcomed and valued, which is passed on by the best tourist industry personnel, to guests/ customers / tourists",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          6
+        ]
+      }
+    ],
+    "schemePages": [
+      14
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2010-cl-q7-a",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2010,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2010 CL Q7(a)",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-poultry-popularity",
+    "questionText": "Outline the reasons why chicken and duckling are popular ingredients.",
+    "stem": "Chicken and duckling are popular ingredients in ethnic cuisine.",
+    "kind": "question",
+    "totalMarks": 10,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 5 reasons @ 2 marks each Chicken is cheap, chicken can be used in a variety of dishes, suits many cooking methods, many people like the taste of chicken, chicken and ducking often locally produced so are readily available in many countries, duckling has an interesting full flavoured taste, etc,",
+        "marks": 10,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Reason 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Reason 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Reason 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Reason 4",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-5",
+            "verbatim": "Reason 5",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      15
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2010-cl-q7-b",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2010,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2010 CL Q7(b)",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-poultry-ingredients",
+    "questionText": "Name some ingredients used to vary chicken and duckling dishes in ethnic cuisine.",
+    "stem": "Chicken and duckling are popular ingredients in ethnic cuisine.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Ingredients for chicken and duckling",
+      "pages": [
+        14
+      ],
+      "regions": [
+        {
+          "p": 14,
+          "r": [
+            0.18649,
+            0.50831,
+            0.90555,
+            0.65914
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2010 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect any 6 relevant ingredients @ 2 marks each Ingredients (Chicken) Spices (coriander, cumin, turmeric, etc) garlic, onion, , nuts (cashew/peanut), chilli, Batter, herbs,( coriander, Thai basil), Ingredients (Duckling) 1. plum sauce, hoisin sauce orange, ginger, soy sauce, etc",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Ingredient 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Ingredient 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Ingredient 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Ingredient 4",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-5",
+            "verbatim": "Ingredient 5",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-6",
+            "verbatim": "Ingredient 6",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      15
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2010-cl-q7-c",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2010,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2010 CL Q7(c) — Starters",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-ethnic-dishes",
+    "questionText": "Name three starter dishes and three main course dishes usually served in ethnic restaurants.",
+    "stem": "Chicken and duckling are popular ingredients in ethnic cuisine.",
+    "practiceFocus": "Starters",
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Starters Expect 3 starters @ 2 marks each",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Starter 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Starter 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Starter 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      15
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2010-cl-q7-c-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2010,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2010 CL Q7(c) — Main Course",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-ethnic-dishes",
+    "questionText": "Name three starter dishes and three main course dishes usually served in ethnic restaurants.",
+    "stem": "Chicken and duckling are popular ingredients in ethnic cuisine.",
+    "practiceFocus": "Main Course",
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Main Course Expect 3 main course dishes @ 2 marks each",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Main course 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Main course 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Main course 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      15,
+      16
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2010-cl-q7-c-3",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2010,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2010 CL Q7(c) — Country of origin",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-ethnic-dishes",
+    "questionText": "Select one of the main course dishes named, state it’s country of origin and suggest a suitable accompaniment of the dish.",
+    "stem": "Chicken and duckling are popular ingredients in ethnic cuisine. Name three starter dishes and three main course dishes usually served in ethnic restaurants.",
+    "practiceFocus": "Country of origin",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect country of origin @ 2 marks",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      15,
+      16
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2010-cl-q7-c-4",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2010,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2010 CL Q7(c) — Accompaniment",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-ethnic-dishes",
+    "questionText": "Select one of the main course dishes named, state it’s country of origin and suggest a suitable accompaniment of the dish.",
+    "stem": "Chicken and duckling are popular ingredients in ethnic cuisine. Name three starter dishes and three main course dishes usually served in ethnic restaurants.",
+    "practiceFocus": "Accompaniment",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect suitable accompaniment @ 2marks",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      15,
+      16
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2010-cl-q7-d",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2010,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2010 CL Q7(d) — Storing",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-poultry-safety",
+    "questionText": "Outline the food safety and hygiene guidelines that should be followed when storing, preparing and cooking poultry.",
+    "stem": "Chicken and duckling are popular ingredients in ethnic cuisine.",
+    "practiceFocus": "Storing",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 1 point @ 4 marks Storing Store in fridge until needed, ensure fridge is at correct temperature, use within use by date, if raw store away from cooked food to prevent cross contamination, etc,",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          4
+        ]
+      }
+    ],
+    "schemePages": [
+      16
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2010-cl-q7-d-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2010,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2010 CL Q7(d) — Preparing",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-poultry-safety",
+    "questionText": "Outline the food safety and hygiene guidelines that should be followed when storing, preparing and cooking poultry.",
+    "stem": "Chicken and duckling are popular ingredients in ethnic cuisine.",
+    "practiceFocus": "Preparing",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 1 point @ 4 marks Preparing Remove from fridge just before cooking, use correct colour boards and knives when preparing, follow all personal hygiene rules, if raw prepare on surfaces that will not be used for cooked foods",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          4
+        ]
+      }
+    ],
+    "schemePages": [
+      16
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2010-cl-q7-d-3",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2010,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2010 CL Q7(d) — Cooking",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-poultry-safety",
+    "questionText": "Outline the food safety and hygiene guidelines that should be followed when storing, preparing and cooking poultry.",
+    "stem": "Chicken and duckling are popular ingredients in ethnic cuisine.",
+    "practiceFocus": "Cooking",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 1 point @ 4 marks Cooking Cook thoroughly, if serving immediately keep above critical temperature, if not serving immediately chill quickly, reheat poultry foods until piping hot, etc",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          4
+        ]
+      }
+    ],
+    "schemePages": [
+      16
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2010-cl-q8-a",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2010,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2010 CL Q8(a)",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-vegetarianism",
+    "questionText": "Outline the reasons why teenagers might become vegetarian.",
+    "stem": "Teenagers often opt to become lacto-vegetarian or vegan.",
+    "kind": "question",
+    "totalMarks": 15,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 5 points @ 3 marks each May feel it s cruel to animals, may be influenced by peer group, may feel it helps to, reduce calorie intake, may be concerns about health scares in meat, may dislike taste may be a phase- rebellion or wish to experiment and show independence from parents, etc",
+        "marks": 15,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9,
+          12,
+          15
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Reason 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Reason 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Reason 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Reason 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-5",
+            "verbatim": "Reason 5",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      17
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2010-cl-q8-b",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2010,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2010 CL Q8(b) — Lacto-vegetarian",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-vegetarian-diets",
+    "questionText": "Explain what is meant by each of the following.",
+    "stem": "Teenagers often opt to become lacto-vegetarian or vegan.",
+    "practiceFocus": "Lacto-vegetarian",
+    "kind": "question",
+    "totalMarks": 5,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect explanation of both headings @ 5 marks each Lacto-vegetarian Diet which includes plant foods cereals vegetables etc and includes animal products e.g. milk yogurt etc but omits meat, fish poultry etc",
+        "marks": 5,
+        "permittedMarks": [
+          0,
+          5
+        ]
+      }
+    ],
+    "schemePages": [
+      17
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2010-cl-q8-b-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2010,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2010 CL Q8(b) — Vegan",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-vegetarian-diets",
+    "questionText": "Explain what is meant by each of the following.",
+    "stem": "Teenagers often opt to become lacto-vegetarian or vegan.",
+    "practiceFocus": "Vegan",
+    "kind": "question",
+    "totalMarks": 5,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect explanation of both headings @ 5 marks each Vegan Diet which includes plant foods cereals vegetables but omits animal products e.g milk yogurt and meat, fish poultry etc.",
+        "marks": 5,
+        "permittedMarks": [
+          0,
+          5
+        ]
+      }
+    ],
+    "schemePages": [
+      17
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2010-cl-q8-c",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2010,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2010 CL Q8(c)",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-vegetarian-menu",
+    "questionText": "Plan a three course dinner menu for a lacto-vegetarian.",
+    "stem": "Teenagers often opt to become lacto-vegetarian or vegan.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Dinner Menu",
+      "pages": [
+        17
+      ],
+      "regions": [
+        {
+          "p": 17,
+          "r": [
+            0.18985,
+            0.09382,
+            0.89547,
+            0.63658
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2010 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 16,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Dinner Menu Expect three courses 1st course @ 2 marks Main course @ 4 marks 3rd course @ 2 marks Expect balanced menu @ 3 marks Expect correct layout/sequence @ 3 marks Menu related to diet @ 2 marks",
+        "marks": 16,
+        "permittedMarks": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          16
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "1st course",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Main course",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "3rd course",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Balance",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-5",
+            "verbatim": "Layout / sequence",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-6",
+            "verbatim": "Menu related to diet",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      18
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2010-cl-q8-d",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2010,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2010 CL Q8(d)",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-menu-evaluation",
+    "questionText": "Analyse the nutritive value of the menu.",
+    "stem": "Teenagers often opt to become lacto-vegetarian or vegan. Plan a three course dinner menu for a lacto-vegetarian.",
+    "kind": "question",
+    "totalMarks": 9,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 3 points on the nutritive value of the menu @ 3 marks each",
+        "marks": 9,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Point 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      18
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
   }
 ]
