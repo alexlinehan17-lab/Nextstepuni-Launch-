@@ -1,0 +1,211 @@
+{
+  "year": 2026,
+  "fileid": "LB815CLP000EV.pdf",
+  "paperSha256": "5dc52021a35244ad275fe4e23a34f3bfc4562d2945cc21d5f4cc4d33cbccfbb5",
+  "schemeSha256": "6e0601bee948fd12cc74b1f44da46c4a9f0929c13f90e7ce58fc53cbf9af6bf1",
+  "directionsPage": 2,
+  "attempt": "Section A is a 35-mark aural test. For the written 65 marks answer ten of the 15 questions in Section B, then C1 and two of C2, C3 and C4. Practice includes all 90 available written marks.",
+  "choiceReview": {
+    "12a": "Give another addiction besides the one involving a smart phone or device. Carry that addiction into (b) and exclude the HSE.",
+    "12b": "Give another addiction besides the one involving a smart phone or device. Carry that addiction into (b) and exclude the HSE.",
+    "13a": "Marriage or relationship specifies the context. Answer each part once.",
+    "13b": "Marriage or relationship specifies the context. Answer each part once.",
+    "15c": "One agency other than the HSE.",
+    "21a": "Two services apart from posting letters or parcels.",
+    "22a": "Two ways apart from unplugging.",
+    "25a": "Give two ways other than visits to historical sites.",
+    "33a": "Choose one of the three election terms and explain it.",
+    "34a": "One of describes the housing issue. An action and an organisation have separate tariffs.",
+    "34b": "One of describes the housing issue. An action and an organisation have separate tariffs.",
+    "42a": "Choose and explain two of the three insurance terms.",
+    "43": "For one payment option give one advantage and one disadvantage.",
+    "B1": "Select one of the three printed options for two marks.",
+    "B2": "Select one of the three printed options for two marks.",
+    "B3": "Select one of the three printed options for two marks.",
+    "B4": "Select one of the three printed options for two marks.",
+    "B5": "Select one of the three printed options for two marks.",
+    "B6": "Select one of the three printed options for two marks.",
+    "B7": "Select one of the three printed options for two marks.",
+    "B8": "Select one of the three printed options for two marks.",
+    "B9": "Select one of the three printed options for two marks.",
+    "B10": "Select one of the three printed options for two marks.",
+    "B11": "Select one of the three printed options for two marks.",
+    "B12": "Select one of the three printed options for two marks.",
+    "B13": "Select one of the three printed options for two marks.",
+    "B14": "Select one of the three printed options for two marks.",
+    "B15": "Select one of the three printed options for two marks."
+  },
+  "multipleChoicePages": [
+    7,
+    7,
+    7,
+    8,
+    8,
+    8,
+    8,
+    9,
+    9,
+    9,
+    9,
+    10,
+    10,
+    10,
+    10
+  ],
+  "writtenQuestions": [
+    [
+      [
+        11,
+        [
+          2,
+          1
+        ]
+      ],
+      [
+        11,
+        [
+          1,
+          1
+        ]
+      ],
+      [
+        12,
+        [
+          2,
+          1
+        ]
+      ],
+      [
+        12,
+        [
+          1,
+          2
+        ]
+      ],
+      [
+        13,
+        [
+          1,
+          2,
+          1
+        ]
+      ]
+    ],
+    [
+      [
+        14,
+        [
+          2,
+          1
+        ]
+      ],
+      [
+        14,
+        [
+          2,
+          1
+        ]
+      ],
+      [
+        15,
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      [
+        15,
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      [
+        16,
+        [
+          2,
+          1
+        ]
+      ]
+    ],
+    [
+      [
+        17,
+        [
+          2,
+          2
+        ]
+      ],
+      [
+        17,
+        [
+          2,
+          1
+        ]
+      ],
+      [
+        18,
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      [
+        18,
+        [
+          1,
+          1
+        ]
+      ],
+      [
+        19,
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    ],
+    [
+      [
+        20,
+        [
+          1,
+          1,
+          2
+        ]
+      ],
+      [
+        20,
+        [
+          2,
+          1
+        ]
+      ],
+      [
+        21,
+        [
+          2
+        ]
+      ],
+      [
+        21,
+        [
+          1,
+          2
+        ]
+      ],
+      [
+        22,
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    ]
+  ]
+}
