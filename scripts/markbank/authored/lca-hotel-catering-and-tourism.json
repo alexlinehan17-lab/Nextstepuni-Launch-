@@ -14241,5 +14241,4928 @@
       "humanReviewedBy": "agent-verified",
       "humanReviewedAt": "2027-01-01"
     }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2023-cl-q1-a",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2023,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2023 CL Q1(a) — Sandwiches",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-pub-menu",
+    "questionText": "Set out a pub lunch menu. Include three sandwiches, three salads, one vegetarian main course and one carvery roast meat special. Suggest a cost for each item on the menu.",
+    "stem": "Pubs offer a selection of sandwiches, salads and daily lunch specials to their customers.",
+    "practiceFocus": "Sandwiches",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Pub lunch menu",
+      "pages": [
+        2
+      ],
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0.13541,
+            0.16865,
+            0.84691,
+            0.31283
+          ]
+        },
+        {
+          "p": 2,
+          "r": [
+            0.12096,
+            0.38242,
+            0.90387,
+            0.91924
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2023 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect three types of sandwiches 3 @ 2 marks each (graded 2:1:0)",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Sandwich 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Sandwich 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Sandwich 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      4
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2023-cl-q1-a-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2023,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2023 CL Q1(a) — Salads",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-pub-menu",
+    "questionText": "Set out a pub lunch menu. Include three sandwiches, three salads, one vegetarian main course and one carvery roast meat special. Suggest a cost for each item on the menu.",
+    "stem": "Pubs offer a selection of sandwiches, salads and daily lunch specials to their customers.",
+    "practiceFocus": "Salads",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Pub lunch menu",
+      "pages": [
+        2
+      ],
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0.13541,
+            0.16865,
+            0.84691,
+            0.31283
+          ]
+        },
+        {
+          "p": 2,
+          "r": [
+            0.12096,
+            0.38242,
+            0.90387,
+            0.91924
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2023 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect three types of salads 3@ 2 marks each (graded 2:1:0)",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Salad 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Salad 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Salad 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      4
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2023-cl-q1-a-3",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2023,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2023 CL Q1(a) — Vegetarian main course",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-pub-menu",
+    "questionText": "Set out a pub lunch menu. Include three sandwiches, three salads, one vegetarian main course and one carvery roast meat special. Suggest a cost for each item on the menu.",
+    "stem": "Pubs offer a selection of sandwiches, salads and daily lunch specials to their customers.",
+    "practiceFocus": "Vegetarian main course",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Pub lunch menu",
+      "pages": [
+        2
+      ],
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0.13541,
+            0.16865,
+            0.84691,
+            0.31283
+          ]
+        },
+        {
+          "p": 2,
+          "r": [
+            0.12096,
+            0.38242,
+            0.90387,
+            0.91924
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2023 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect one vegetarian main course 1 @ 2 marks (graded 2:1:0)",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      4
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2023-cl-q1-a-4",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2023,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2023 CL Q1(a) — Carvery roast meat special",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-pub-menu",
+    "questionText": "Set out a pub lunch menu. Include three sandwiches, three salads, one vegetarian main course and one carvery roast meat special. Suggest a cost for each item on the menu.",
+    "stem": "Pubs offer a selection of sandwiches, salads and daily lunch specials to their customers.",
+    "practiceFocus": "Carvery roast meat special",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Pub lunch menu",
+      "pages": [
+        2
+      ],
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0.13541,
+            0.16865,
+            0.84691,
+            0.31283
+          ]
+        },
+        {
+          "p": 2,
+          "r": [
+            0.12096,
+            0.38242,
+            0.90387,
+            0.91924
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2023 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect one roast meat special 1 @ 2 marks (graded 2:1:0)",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      4
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2023-cl-q1-a-5",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2023,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2023 CL Q1(a) — Cost",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-pub-menu",
+    "questionText": "Set out a pub lunch menu. Include three sandwiches, three salads, one vegetarian main course and one carvery roast meat special. Suggest a cost for each item on the menu.",
+    "stem": "Pubs offer a selection of sandwiches, salads and daily lunch specials to their customers.",
+    "practiceFocus": "Cost",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Pub lunch menu",
+      "pages": [
+        2
+      ],
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0.13541,
+            0.16865,
+            0.84691,
+            0.31283
+          ]
+        },
+        {
+          "p": 2,
+          "r": [
+            0.12096,
+            0.38242,
+            0.90387,
+            0.91924
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2023 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect one cost for each item on the menu 8 @ 1 mark each (graded 1:0)",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Cost 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Cost 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Cost 3",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Cost 4",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-5",
+            "verbatim": "Cost 5",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-6",
+            "verbatim": "Cost 6",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-7",
+            "verbatim": "Cost 7",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-8",
+            "verbatim": "Cost 8",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      4
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2023-cl-q1-b",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2023,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2023 CL Q1(b) — Daily lunch special",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-pub-lunch-terms",
+    "questionText": "Explain the terms:",
+    "stem": "Pubs offer a selection of sandwiches, salads and daily lunch specials to their customers.",
+    "practiceFocus": "Daily lunch special",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Daily lunch special lunch dish served by a café/restaurant hotel which changes according to ingredient availability. Can change at different times of the year, may be a house / chef speciality.",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          2,
+          4
+        ],
+        "contextNote": "3 @ 4 marks each (graded 4:2:0)"
+      }
+    ],
+    "schemePages": [
+      5
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2023-cl-q1-b-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2023,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2023 CL Q1(b) — Carvery",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-pub-lunch-terms",
+    "questionText": "Explain the terms:",
+    "stem": "Pubs offer a selection of sandwiches, salads and daily lunch specials to their customers.",
+    "practiceFocus": "Carvery",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Carvery style of food service- serving main course dishes, roast meat carved to order by a chef, accompaniments available, served by kitchen staff, available in pubs/ hotels at set times,",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          2,
+          4
+        ],
+        "contextNote": "3 @ 4 marks each (graded 4:2:0)"
+      }
+    ],
+    "schemePages": [
+      5
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2023-cl-q1-b-3",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2023,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2023 CL Q1(b) — Accompaniment",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-pub-lunch-terms",
+    "questionText": "Explain the terms:",
+    "stem": "Pubs offer a selection of sandwiches, salads and daily lunch specials to their customers.",
+    "practiceFocus": "Accompaniment",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Accompaniment food items served with a main course dish, chosen to complement the flavour, create a balanced meal, etc.",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          2,
+          4
+        ],
+        "contextNote": "3 @ 4 marks each (graded 4:2:0)"
+      }
+    ],
+    "schemePages": [
+      5
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2023-cl-q1-c",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2023,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2023 CL Q1(c)",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-pub-lunch",
+    "questionText": "Outline two reasons why pubs offer food options to customers at lunchtime.",
+    "stem": "Pubs offer a selection of sandwiches, salads and daily lunch specials to their customers.",
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "2 @ 3 marks each (graded 3:2:0) increase profits, provide work during the day for staff, diversify business, meet customers’ needs, encourages repeat/regular custom, marries well with beverage offered/served by pubs, etc.",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Reason 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Reason 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      5
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2023-cl-q1-d",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2023,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2023 CL Q1(d)",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-pub-lunch",
+    "questionText": "Explain the importance of controlling portion size in fast food outlets.",
+    "stem": "Pubs offer a selection of sandwiches, salads and daily lunch specials to their customers.",
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "2 @ 4 marks each (graded 4:2:0) reduces food waste- more environmentally friendly, reducing food waste- reduces losses for business owners, customers need to feel that portion size was adequate to feel that they got value for money,",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      5
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2023-cl-q2-a",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2023,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2023 CL Q2(a)",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-muffin-types",
+    "questionText": "List four different types of muffins available in cafés.",
+    "stem": "Muffins are widely sold in cafés. Café owners can choose to buy them ready-made from suppliers or make them on the premises.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Muffins",
+      "pages": [
+        4
+      ],
+      "regions": [
+        {
+          "p": 4,
+          "r": [
+            0.13978,
+            0.13076,
+            0.90857,
+            0.27482
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2023 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect four different types of muffins 4 @2 marks each (graded 2:1:0) bran, chocolate, blueberry, raspberry etc. gluten free, dairy free, etc",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Muffin 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Muffin 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Muffin 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Muffin 4",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      6
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2023-cl-q2-b",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2023,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2023 CL Q2(b)",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-muffin-ingredients",
+    "questionText": "Name four key ingredients used to make muffins.",
+    "stem": "Muffins are widely sold in cafés. Café owners can choose to buy them ready-made from suppliers or make them on the premises.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Muffin ingredients",
+      "pages": [
+        4
+      ],
+      "regions": [
+        {
+          "p": 4,
+          "r": [
+            0.58634,
+            0.43349,
+            0.88539,
+            0.57126
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2023 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "4 @1 mark each (graded 1:0) Expect four key ingredients wheat flour, caster sugar, brown sugar, butter, margarine, oil, baking powder, bread soda, eggs, milk, etc.",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Ingredient 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Ingredient 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Ingredient 3",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Ingredient 4",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      6
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2023-cl-q2-c",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2023,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2023 CL Q2(c) — Weighing ingredients accurately",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-making-muffins",
+    "questionText": "Describe how the following steps contribute to successful results when making muffins.",
+    "stem": "Muffins are widely sold in cafés. Café owners can choose to buy them ready-made from suppliers or make them on the premises.",
+    "practiceFocus": "Weighing ingredients accurately",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Weighing ingredients accurately correct quantities- proportions are important for the correct balance of flavour, important for correct texture/ avoids heavy textured muffins, etc,",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          2,
+          4
+        ],
+        "contextNote": "4 @ 4 marks each (graded 4:2:0)"
+      }
+    ],
+    "schemePages": [
+      6
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2023-cl-q2-c-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2023,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2023 CL Q2(c) — Pre-heating the oven",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-making-muffins",
+    "questionText": "Describe how the following steps contribute to successful results when making muffins.",
+    "stem": "Muffins are widely sold in cafés. Café owners can choose to buy them ready-made from suppliers or make them on the premises.",
+    "practiceFocus": "Pre-heating the oven",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Pre-heating the oven Muffins will rise properly, muffins will brown well and evenly,",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          2,
+          4
+        ],
+        "contextNote": "4 @ 4 marks each (graded 4:2:0)"
+      }
+    ],
+    "schemePages": [
+      6
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2023-cl-q2-c-3",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2023,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2023 CL Q2(c) — Sieving flour",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-making-muffins",
+    "questionText": "Describe how the following steps contribute to successful results when making muffins.",
+    "stem": "Muffins are widely sold in cafés. Café owners can choose to buy them ready-made from suppliers or make them on the premises.",
+    "practiceFocus": "Sieving flour",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Sieving flour the air introduced contributes to well risen muffins, combining the ingredients is easier, avoids lumps of flour in final muffins, etc.",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          2,
+          4
+        ],
+        "contextNote": "4 @ 4 marks each (graded 4:2:0)"
+      }
+    ],
+    "schemePages": [
+      6
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2023-cl-q2-c-4",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2023,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2023 CL Q2(c) — Cooling on a wire rack",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-making-muffins",
+    "questionText": "Describe how the following steps contribute to successful results when making muffins.",
+    "stem": "Muffins are widely sold in cafés. Café owners can choose to buy them ready-made from suppliers or make them on the premises.",
+    "practiceFocus": "Cooling on a wire rack",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Cooling on a wire rack contributes to a better texture on the outside of the muffin, etc.",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          2,
+          4
+        ],
+        "contextNote": "4 @ 4 marks each (graded 4:2:0)"
+      }
+    ],
+    "schemePages": [
+      6
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2023-cl-q2-d",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2023,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2023 CL Q2(d)",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-muffin-supply",
+    "questionText": "Explain why café owners might choose to buy ready-made muffins to sell in the café.",
+    "stem": "Muffins are widely sold in cafés. Café owners can choose to buy them ready-made from suppliers or make them on the premises.",
+    "kind": "question",
+    "totalMarks": 15,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "5 @ 3 marks each (graded 3:2:0) wider range of flavours/ types available/provides more customer choice, lack of space available in the cafe for preparation and baking, lack of equipment, cost of equipment, staff need more training and experience, staff need to work longer hours, more staff needed, etc.",
+        "marks": 15,
+        "permittedMarks": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Reason 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Reason 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Reason 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Reason 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "part-5",
+            "verbatim": "Reason 5",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      6
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2023-cl-q2-e",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2023,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2023 CL Q2(e) — Material",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-muffin-packaging",
+    "questionText": "Recommend a type of packaging material suitable for a take-away muffin.",
+    "stem": "Muffins are widely sold in cafés. Café owners can choose to buy them ready-made from suppliers or make them on the premises.",
+    "practiceFocus": "Material",
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect one name of type of packaging 1 @ 1 mark (graded 1:0) paper bag, plastic packet, etc.",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      6
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2023-cl-q2-e-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2023,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2023 CL Q2(e) — Reasons",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-muffin-packaging",
+    "questionText": "Give two reasons for your recommendation.",
+    "stem": "Recommend a type of packaging material suitable for a take-away muffin.",
+    "practiceFocus": "Reasons",
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect two reasons 2 @ 3 marks each (graded 3:2:0)",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Reason 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Reason 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      6
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2023-cl-q3-a",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2023,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2023 CL Q3(a)",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-soup",
+    "questionText": "Explain why soup is a popular choice on hotel menus.",
+    "stem": "Soup is always a popular choice when eating out.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Soup",
+      "pages": [
+        6
+      ],
+      "regions": [
+        {
+          "p": 6,
+          "r": [
+            0.5729,
+            0.24561,
+            0.8916,
+            0.35451
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2023 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "4 @ 3 marks each (graded 3:2:0) suits most people’s taste, range of types/ flavours, easily made, fast to consume, suits all ages, warming in cooler weather, price, smaller portion option, etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Reason 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Reason 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Reason 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Reason 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      7
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2023-cl-q3-b",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2023,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2023 CL Q3(b)",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-soup-types",
+    "questionText": "Name four different types of soup.",
+    "stem": "Soup is always a popular choice when eating out.",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect names of four types of soup 4 @ 1 mark each (graded 1:0) mixed vegetable, tomato, chicken, mushroom, etc.",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Type 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Type 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Type 3",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Type 4",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      7
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2023-cl-q3-c",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2023,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2023 CL Q3(c) — Accompaniments",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-serving-soup",
+    "questionText": "Give two accompaniments and two garnishes suitable for soup.",
+    "stem": "Soup is always a popular choice when eating out.",
+    "practiceFocus": "Accompaniments",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect names of two accompaniments 2 @ 2 marks each (graded 2:1:0) Accompaniments, bread roll, slice of brown bread, sandwich, salad, crackers, etc.",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Accompaniment 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Accompaniment 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      7
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2023-cl-q3-c-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2023,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2023 CL Q3(c) — Garnishes",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-serving-soup",
+    "questionText": "Give two accompaniments and two garnishes suitable for soup.",
+    "stem": "Soup is always a popular choice when eating out.",
+    "practiceFocus": "Garnishes",
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect names of two garnishes 2 @ 3 marks each (graded 3:2:0) Garnish herbs, parsley, basil, cream, croutons, yogurt, etc.",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Garnish 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Garnish 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      7
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2023-cl-q3-d",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2023,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2023 CL Q3(d) — Dice",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-cookery-terms",
+    "questionText": "Explain the following cookery terms:",
+    "stem": "Soup is always a popular choice when eating out.",
+    "practiceFocus": "Dice",
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Dice chop items with a knife into small cubes/pieces",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          2,
+          3
+        ],
+        "contextNote": "4 @ 3 marks each (graded 3:2:0)"
+      }
+    ],
+    "schemePages": [
+      7
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2023-cl-q3-d-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2023,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2023 CL Q3(d) — Sauté",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-cookery-terms",
+    "questionText": "Explain the following cookery terms:",
+    "stem": "Soup is always a popular choice when eating out.",
+    "practiceFocus": "Sauté",
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Sauté cooking food in a frying pan/ sauté pan, in hot oil on a medium heat, cooking this way releases flavour.",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          2,
+          3
+        ],
+        "contextNote": "4 @ 3 marks each (graded 3:2:0)"
+      }
+    ],
+    "schemePages": [
+      7
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2023-cl-q3-d-3",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2023,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2023 CL Q3(d) — Roux",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-cookery-terms",
+    "questionText": "Explain the following cookery terms:",
+    "stem": "Soup is always a popular choice when eating out.",
+    "practiceFocus": "Roux",
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Roux equal quantities of fat and flour, used to thicken sauces/soups, name also used to describe a group/class of sauces.",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          2,
+          3
+        ],
+        "contextNote": "4 @ 3 marks each (graded 3:2:0)"
+      }
+    ],
+    "schemePages": [
+      7
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2023-cl-q3-d-4",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2023,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2023 CL Q3(d) — Homemade stock",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-cookery-terms",
+    "questionText": "Explain the following cookery terms:",
+    "stem": "Soup is always a popular choice when eating out.",
+    "practiceFocus": "Homemade stock",
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Homemade stock flavoured liquid, made from bones/vegetables, seasoned with herbs,",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          2,
+          3
+        ],
+        "contextNote": "4 @ 3 marks each (graded 3:2:0)"
+      }
+    ],
+    "schemePages": [
+      7
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2023-cl-q3-e",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2023,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2023 CL Q3(e) — Preparing",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-soup-safety",
+    "questionText": "Describe how the use of ready-prepared and convenience food items can make preparing, cooking and serving soup easier and faster.",
+    "stem": "Soup is always a popular choice when eating out.",
+    "practiceFocus": "Preparing",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Preparing ready-made soups just need heating up, ready –chopped/ frozen veg make preparation faster etc.",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          2,
+          4
+        ],
+        "contextNote": "3 @ 4 marks each (graded 4:2:0)"
+      }
+    ],
+    "schemePages": [
+      7
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2023-cl-q3-e-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2023,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2023 CL Q3(e) — Cooking",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-soup-safety",
+    "questionText": "Describe how the use of ready-prepared and convenience food items can make preparing, cooking and serving soup easier and faster.",
+    "stem": "Soup is always a popular choice when eating out.",
+    "practiceFocus": "Cooking",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Cooking stock cubes avoid the need to make stock, homemade stock can be purchased fresh, dried herbs makes seasoning easier, etc.",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          2,
+          4
+        ],
+        "contextNote": "3 @ 4 marks each (graded 4:2:0)"
+      }
+    ],
+    "schemePages": [
+      7
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2023-cl-q3-e-3",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2023,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2023 CL Q3(e) — Serving",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-soup-safety",
+    "questionText": "Describe how the use of ready-prepared and convenience food items can make preparing, cooking and serving soup easier and faster.",
+    "stem": "Soup is always a popular choice when eating out.",
+    "practiceFocus": "Serving",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Serving ready-made croutons make serving easier, ready-chopped herbs, ready whipped cream, etc.",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          2,
+          4
+        ],
+        "contextNote": "3 @ 4 marks each (graded 4:2:0)"
+      }
+    ],
+    "schemePages": [
+      7
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2023-cl-q4-a",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2023,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2023 CL Q4(a)",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-canteens",
+    "questionText": "Name two institutions that provide canteen facilities.",
+    "stem": "The dining experience offered in a restaurant differs from the experience of eating in a canteen.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Restaurant and canteen",
+      "pages": [
+        8
+      ],
+      "regions": [
+        {
+          "p": 8,
+          "r": [
+            0.13911,
+            0.11437,
+            0.89933,
+            0.2595
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2023 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "2 @ 3 marks each (graded 3:2:0) schools, colleges/universities, factories, hospitals, etc.",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Institution 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Institution 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      8
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2023-cl-q4-b",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2023,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2023 CL Q4(b)",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-canteen-menu",
+    "questionText": "Design a canteen lunch menu. Suggest two starters, two main courses and two desserts.",
+    "stem": "The dining experience offered in a restaurant differs from the experience of eating in a canteen.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Canteen lunch menu",
+      "pages": [
+        8
+      ],
+      "regions": [
+        {
+          "p": 8,
+          "r": [
+            0.13608,
+            0.44893,
+            0.88035,
+            0.85867
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2023 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 20,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Canteen Lunch Menu Starters Main Courses Desserts Expect two starters 2 @ 2 marks (graded 2:1:0) Expect two main course 2 @ 4 marks (graded 4:2:0) Expect two desserts 2 @ 2 marks (graded 2:1:0) Balance @ 2 marks 1 @2 marks (graded 2:0) Format @ 2 marks 1 @2 marks (graded 2:0)",
+        "marks": 20,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Starter 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Starter 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Main course 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Main course 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-5",
+            "verbatim": "Dessert 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "part-6",
+            "verbatim": "Dessert 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "part-7",
+            "verbatim": "Balance",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-8",
+            "verbatim": "Format",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      8
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2023-cl-q4-c",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2023,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2023 CL Q4(c) — Decoration and furniture",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-canteens",
+    "questionText": "Draw up a profile of a canteen under each of the following headings:",
+    "stem": "The dining experience offered in a restaurant differs from the experience of eating in a canteen.",
+    "practiceFocus": "Decoration and furniture",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Decoration and furniture basic decoration, functional furniture, often bright colours, designed to be easy to clean, etc.",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          2,
+          4
+        ],
+        "contextNote": "3 @ 4 marks each (graded 4:2:0)"
+      }
+    ],
+    "schemePages": [
+      8
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2023-cl-q4-c-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2023,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2023 CL Q4(c) — Opening hours",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-canteens",
+    "questionText": "Draw up a profile of a canteen under each of the following headings:",
+    "stem": "The dining experience offered in a restaurant differs from the experience of eating in a canteen.",
+    "practiceFocus": "Opening hours",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Opening hours opening hours linked to hours of business, open for breakfast- lunch -dinner, etc",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          2,
+          4
+        ],
+        "contextNote": "3 @ 4 marks each (graded 4:2:0)"
+      }
+    ],
+    "schemePages": [
+      8
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2023-cl-q4-c-3",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2023,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2023 CL Q4(c) — Style of service",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-canteens",
+    "questionText": "Draw up a profile of a canteen under each of the following headings:",
+    "stem": "The dining experience offered in a restaurant differs from the experience of eating in a canteen.",
+    "practiceFocus": "Style of service",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Style of service generally self-service, counter service, staff numbers often low, canteen users generally stack / return used utensils/trays themselves, etc.",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          2,
+          4
+        ],
+        "contextNote": "3 @ 4 marks each (graded 4:2:0)"
+      }
+    ],
+    "schemePages": [
+      8
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2023-cl-q4-d",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2023,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2023 CL Q4(d)",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-canteens",
+    "questionText": "Describe the benefits to staff of workplace canteen facilities.",
+    "stem": "The dining experience offered in a restaurant differs from the experience of eating in a canteen.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "3 @ 4 marks each (graded 4:2:0) saves the employee time at lunch- faster than leaving the building, easier than planning and bringing their own food/ lunch, cheaper- generally subsidised by the employer, allows space/ area to socialise chat to co-workers, builds staff contacts/ boosts morale, encourages staff to eat away from desk-wellbeing, etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Benefit 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Benefit 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Benefit 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      8
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2023-cl-q5-a",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2023,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2023 CL Q5(a)",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-accommodation",
+    "questionText": "List six different types of holiday accommodation available in Ireland.",
+    "stem": "There is an increasing variety of tourist accommodation available in Ireland.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Tourism",
+      "pages": [
+        10
+      ],
+      "regions": [
+        {
+          "p": 10,
+          "r": [
+            0.65152,
+            0.169,
+            0.86237,
+            0.28302
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2023 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "6 @ 2 marks each (graded 2:1:0) hotels, guest houses, B & B’s, hostels, campsites, caravan sites, glamping, Air BnB, house swop, etc.",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Type of accommodation 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Type of accommodation 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Type of accommodation 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Type of accommodation 4",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "part-5",
+            "verbatim": "Type of accommodation 5",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "part-6",
+            "verbatim": "Type of accommodation 6",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      9
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2023-cl-q5-b",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2023,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2023 CL Q5(b) — En suite bedroom",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-accommodation-terms",
+    "questionText": "Explain each of the following accommodation terms:",
+    "stem": "There is an increasing variety of tourist accommodation available in Ireland.",
+    "practiceFocus": "En suite bedroom",
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Ensuite bedroom bedroom with its own bathroom",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          2,
+          3
+        ],
+        "contextNote": "5 @ 3 marks each (graded 3:2:0)"
+      }
+    ],
+    "schemePages": [
+      9
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2023-cl-q5-b-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2023,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2023 CL Q5(b) — ***** (five star)",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-accommodation-terms",
+    "questionText": "Explain each of the following accommodation terms:",
+    "stem": "There is an increasing variety of tourist accommodation available in Ireland.",
+    "practiceFocus": "***** (five star)",
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "***** (five star) grading system used by hotels, based on facilities offered, high standards,",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          2,
+          3
+        ],
+        "contextNote": "5 @ 3 marks each (graded 3:2:0)"
+      }
+    ],
+    "schemePages": [
+      9
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2023-cl-q5-b-3",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2023,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2023 CL Q5(b) — Single supplement",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-accommodation-terms",
+    "questionText": "Explain each of the following accommodation terms:",
+    "stem": "There is an increasing variety of tourist accommodation available in Ireland.",
+    "practiceFocus": "Single supplement",
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Single supplement extra charge for a double room if only one person uses the room,",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          2,
+          3
+        ],
+        "contextNote": "5 @ 3 marks each (graded 3:2:0)"
+      }
+    ],
+    "schemePages": [
+      9
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2023-cl-q5-b-4",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2023,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2023 CL Q5(b) — Full board",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-accommodation-terms",
+    "questionText": "Explain each of the following accommodation terms:",
+    "stem": "There is an increasing variety of tourist accommodation available in Ireland.",
+    "practiceFocus": "Full board",
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Full board type of accommodation where all meals breakfast- lunch- dinner are included in the cost of the accommodation,",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          2,
+          3
+        ],
+        "contextNote": "5 @ 3 marks each (graded 3:2:0)"
+      }
+    ],
+    "schemePages": [
+      9
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2023-cl-q5-b-5",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2023,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2023 CL Q5(b) — Corporate / business rate",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-accommodation-terms",
+    "questionText": "Explain each of the following accommodation terms:",
+    "stem": "There is an increasing variety of tourist accommodation available in Ireland.",
+    "practiceFocus": "Corporate / business rate",
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Corporate/business rate reduced accommodation price, given to business people who are frequent guests, linked with the company they work for, etc.",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          2,
+          3
+        ],
+        "contextNote": "5 @ 3 marks each (graded 3:2:0)"
+      }
+    ],
+    "schemePages": [
+      9
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2023-cl-q5-c",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2023,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2023 CL Q5(c)",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-family-holidays",
+    "questionText": "Describe the factors that would influence a family consisting of grandparents, parents and young children when choosing holiday accommodation.",
+    "stem": "There is an increasing variety of tourist accommodation available in Ireland.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Family holiday",
+      "pages": [
+        11
+      ],
+      "regions": [
+        {
+          "p": 11,
+          "r": [
+            0.68697,
+            0.26817,
+            0.88001,
+            0.36295
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2023 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 15,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "3 @ 5 marks each (graded 5:3:0) cost, distance to travel, leisure club/ pool/ gym available, kids club available in the hotel, room service available, good quality food available in the bar/ restaurant, recreation activities available in the area suitable for all age groups, type of accommodation- self-catering may suit better, scenic area, etc.",
+        "marks": 15,
+        "permittedMarks": [
+          0,
+          3,
+          5,
+          6,
+          8,
+          9,
+          10,
+          11,
+          13,
+          15
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Factor 1",
+            "marks": 5,
+            "permittedMarks": [
+              0,
+              3,
+              5
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Factor 2",
+            "marks": 5,
+            "permittedMarks": [
+              0,
+              3,
+              5
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Factor 3",
+            "marks": 5,
+            "permittedMarks": [
+              0,
+              3,
+              5
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      9
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2023-cl-q5-d",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2023,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2023 CL Q5(d)",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-family-holidays",
+    "questionText": "Outline the facilities and services that guests with disabilities may need when staying in holiday accommodation.",
+    "stem": "There is an increasing variety of tourist accommodation available in Ireland.",
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "2 @ 4 marks each (graded 4:2:0) wheelchair accessible bathrooms, ramps at doorways, even walkways and paths, grab rails in shower cubicles, lower level check in counters, lockers in leisure suits, space to move around the hotel room, seating in shower cubicle, easily accessible switches and power points, etc.",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      9
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2023-cl-q6-a",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2023,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2023 CL Q6(a) — Irish Tourist Attraction",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-irish-attractions",
+    "questionText": "Name four Irish tourist attractions. Give the location in Ireland of each attraction.",
+    "stem": "Fáilte Ireland supports the tourist industry across Ireland.",
+    "practiceFocus": "Irish Tourist Attraction",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Fáilte Ireland",
+      "pages": [
+        12
+      ],
+      "regions": [
+        {
+          "p": 12,
+          "r": [
+            0.27973,
+            0.08884,
+            0.79534,
+            0.25095
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2023 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect names of four Irish tourist attractions 4 @ 1 mark each (graded 1:0)",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Attraction 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Attraction 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Attraction 3",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Attraction 4",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      10
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2023-cl-q6-a-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2023,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2023 CL Q6(a) — Location in Ireland",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-irish-attractions",
+    "questionText": "Name four Irish tourist attractions. Give the location in Ireland of each attraction.",
+    "stem": "Fáilte Ireland supports the tourist industry across Ireland.",
+    "practiceFocus": "Location in Ireland",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Fáilte Ireland",
+      "pages": [
+        12
+      ],
+      "regions": [
+        {
+          "p": 12,
+          "r": [
+            0.27973,
+            0.08884,
+            0.79534,
+            0.25095
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2023 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect four correct locations 4 @ 2 marks each (graded 2:1:0)",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Location 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Location 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Location 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Location 4",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      10
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2023-cl-q6-b",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2023,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2023 CL Q6(b) — Name of tourist attraction",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-irish-attractions",
+    "questionText": "Choose one Irish tourist attraction and describe it under the following headings:",
+    "stem": "Fáilte Ireland supports the tourist industry across Ireland.",
+    "practiceFocus": "Name of tourist attraction",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Name of tourist attraction Expect name of tourist attraction 1 @ 2 marks (graded 2:1:0)",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      10
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2023-cl-q6-b-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2023,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2023 CL Q6(b) — Description of the attraction",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-irish-attractions",
+    "questionText": "Choose one Irish tourist attraction and describe it under the following headings:",
+    "stem": "Fáilte Ireland supports the tourist industry across Ireland.",
+    "practiceFocus": "Description of the attraction",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Description of the attraction Expect two description points 2 @ 2 marks each (graded 2:1:0)",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Descriptive point 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Descriptive point 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      10
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2023-cl-q6-b-3",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2023,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2023 CL Q6(b) — Reasons for its popularity",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-irish-attractions",
+    "questionText": "Choose one Irish tourist attraction and describe it under the following headings:",
+    "stem": "Fáilte Ireland supports the tourist industry across Ireland.",
+    "practiceFocus": "Reasons for its popularity",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Reasons for its popularity Expect two reasons for popularity 2 @ 2 marks each (graded 2:1:0)",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Reason 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Reason 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      10
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2023-cl-q6-b-4",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2023,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2023 CL Q6(b) — Profile a typical visitor to the attraction",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-irish-attractions",
+    "questionText": "Choose one Irish tourist attraction and describe it under the following headings:",
+    "stem": "Fáilte Ireland supports the tourist industry across Ireland.",
+    "practiceFocus": "Profile a typical visitor to the attraction",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Profile a typical visitor to the attraction Expect two profile points 2 @ 2 marks each (graded 2:1:0)",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Profile point 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Profile point 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      10
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2023-cl-q6-c",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2023,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2023 CL Q6(c)",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-tourist-services",
+    "questionText": "Outline the facilities and services required to meet the needs of tourists.",
+    "stem": "Fáilte Ireland supports the tourist industry across Ireland.",
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect four facilities/services needed for tourists 4 @ 2 marks each (graded 2:1:0) accommodation, cafes/ restaurants, public transport, taxis/uber, public toilets, tourist activities, guides/information, etc",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Facility or service 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Facility or service 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Facility or service 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Facility or service 4",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      10
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2023-cl-q6-d",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2023,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2023 CL Q6(d)",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-tourist-business",
+    "questionText": "Suggest how a tourist business could encourage visitors to become regular customers.",
+    "stem": "Fáilte Ireland supports the tourist industry across Ireland.",
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "2 @ 4 marks each (graded 4:2:0) high quality products, high quality service, value for money, promotions/special offers for repeat customers, yearly memberships, email/ mail shots, advertising, etc.",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Suggestion 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Suggestion 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      10
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2023-cl-q6-e",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2023,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2023 CL Q6(e)",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-tourist-business",
+    "questionText": "Describe the challenges that have impacted on the Irish tourist industry recently.",
+    "stem": "Fáilte Ireland supports the tourist industry across Ireland.",
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "2 @ 4 marks each (graded 4:2:0) impact of covid, impact of high energy costs, impact of extreme weather/climate changes- storms/ flooding, impact of staff shortages, impact of housing shortage, availability of accommodation, etc.",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Challenge 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Challenge 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      10
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2023-cl-q7-a",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2023,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2023 CL Q7(a)",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-dietary-fibre",
+    "questionText": "Describe three ways a fibre rich diet contributes to good health.",
+    "stem": "A diet rich in fibre contributes to good health.",
+    "kind": "question",
+    "totalMarks": 9,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect three ways 3 @ 3 marks each (graded 3:2:0) reduces risk of constipation, reduces risk of bowel disease, reduces cholesterol levels, lowers fat intake, helps maintain a healthy weight, etc.",
+        "marks": 9,
+        "permittedMarks": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Way 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Way 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Way 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      11
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2023-cl-q7-b",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2023,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2023 CL Q7(b) — Lunch Menu",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-fibre-menus",
+    "questionText": "Plan a two-course lunch menu and a two-course dinner menu suitable for a person who wishes to increase the fibre content of their diet.",
+    "stem": "A diet rich in fibre contributes to good health.",
+    "practiceFocus": "Lunch Menu",
+    "kind": "question",
+    "totalMarks": 13,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Lunch Menu Expect starter/ dessert @ 3 marks (graded 3:2:0) Expect main course @ 4 marks (graded 4:2:0) Balance @ 2 marks (graded 2:0) Menu related to diet @ 4 marks (graded 4:0)",
+        "marks": 13,
+        "permittedMarks": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Starter / dessert",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Main course",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Balance",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Suitability",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      11
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2023-cl-q7-b-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2023,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2023 CL Q7(b) — Dinner Menu",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-fibre-menus",
+    "questionText": "Plan a two-course lunch menu and a two-course dinner menu suitable for a person who wishes to increase the fibre content of their diet.",
+    "stem": "A diet rich in fibre contributes to good health.",
+    "practiceFocus": "Dinner Menu",
+    "kind": "question",
+    "totalMarks": 16,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Dinner Menu Expect starter/ dessert @ 3 marks (graded 3:2:0) Expect main course @ 4 marks (graded 4:2:0) Balance @ 2 marks (graded 2:0) Menu related to diet @ 4 marks (graded 4:0) Overall format @ 3 marks (graded 3:2:0)",
+        "marks": 16,
+        "permittedMarks": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Starter / dessert",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Main course",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              2,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Balance",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Suitability",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-5",
+            "verbatim": "Format",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          }
+        ],
+        "contextNote": "Count overall format once across the menus."
+      }
+    ],
+    "schemePages": [
+      11
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2023-cl-q7-c",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2023,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2023 CL Q7(c)",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-nutritive-value",
+    "questionText": "Evaluate the nutritive value of the dinner menu you have planned.",
+    "stem": "Plan a two-course lunch menu and a two-course dinner menu suitable for a person who wishes to increase the fibre content of their diet.",
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect two points 2 @ 3 marks each (graded 3:2:0) Nutrient and relevant evaluation",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      11
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2023-cl-q7-d",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2023,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2023 CL Q7(d) — Cream crackers",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-fibre-snacks",
+    "questionText": "Name a higher fibre version of the following snack foods.",
+    "stem": "A diet rich in fibre contributes to good health.",
+    "practiceFocus": "Cream crackers",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Cream crackers wholemeal crackers, seeded crackers, ryvita, etc",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "contextNote": "3 @2 marks each (graded 2:1:0)"
+      }
+    ],
+    "schemePages": [
+      11
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2023-cl-q7-d-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2023,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2023 CL Q7(d) — Peeled and prepared apple slices",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-fibre-snacks",
+    "questionText": "Name a higher fibre version of the following snack foods.",
+    "stem": "A diet rich in fibre contributes to good health.",
+    "practiceFocus": "Peeled and prepared apple slices",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Peeled and prepared apple slices whole (unpeeled) apple",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "contextNote": "3 @2 marks each (graded 2:1:0)"
+      }
+    ],
+    "schemePages": [
+      11
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2023-cl-q7-d-3",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2023,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2023 CL Q7(d) — Chocolate yogurt",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-fibre-snacks",
+    "questionText": "Name a higher fibre version of the following snack foods.",
+    "stem": "A diet rich in fibre contributes to good health.",
+    "practiceFocus": "Chocolate yogurt",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Chocolate yogurt hazelnut yogurt, seeded yogurt, yogurt packaged with muesli on side, fruit yogurt, etc.",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "contextNote": "3 @2 marks each (graded 2:1:0)"
+      }
+    ],
+    "schemePages": [
+      11
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2023-cl-q8-a",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2023,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2023 CL Q8(a)",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-international-cuisine",
+    "questionText": "Outline three reasons why Irish beef and lamb are popular ingredients in Irish and international cuisine.",
+    "stem": "Irish beef and lamb are used to make a variety of high-quality Irish and international dishes.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Chef",
+      "pages": [
+        16
+      ],
+      "regions": [
+        {
+          "p": 16,
+          "r": [
+            0.31585,
+            0.11698,
+            0.69151,
+            0.26829
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2023 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 9,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect three reasons 3 @ 3 marks each (graded 3:2:0) high quality, easily available, versatile, good value- cheaper versions available, traceable, often promoted- well advertised, traditionally eaten, etc",
+        "marks": 9,
+        "permittedMarks": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Reason 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Reason 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Reason 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              2,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      12
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2023-cl-q8-b",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2023,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2023 CL Q8(b) — Country",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-international-dishes",
+    "questionText": "Name a different country associated with each of the following dishes.",
+    "stem": "Irish beef and lamb are used to make a variety of high-quality Irish and international dishes.",
+    "practiceFocus": "Country",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Dishes",
+      "pages": [
+        16
+      ],
+      "regions": [
+        {
+          "p": 16,
+          "r": [
+            0.14448,
+            0.5867,
+            0.89043,
+            0.85629
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2023 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect four correct different countries 4 @ 1 mark each (graded 1:0) Roast Rib of Beef Ireland, England, USA Spaghetti Bolognaise Italy, etc. Lamb Rogan Josh Curry India, Pakistan, etc. Beef burger USA, Ireland, etc.",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Country 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Country 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Country 3",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Country 4",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      12
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2023-cl-q8-b-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2023,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2023 CL Q8(b) — Flavouring ingredient",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-international-dishes",
+    "questionText": "Suggest a different flavouring ingredient and a different accompaniment for each dish.",
+    "stem": "Irish beef and lamb are used to make a variety of high-quality Irish and international dishes.",
+    "practiceFocus": "Flavouring ingredient",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Dishes",
+      "pages": [
+        16
+      ],
+      "regions": [
+        {
+          "p": 16,
+          "r": [
+            0.14448,
+            0.5867,
+            0.89043,
+            0.85629
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2023 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect four different correct flavouring ingredients 4 @ 2 marks each (graded 2:1:0) Roast Rib of Beef salt, pepper, herbs, etc. Spaghetti Bolognaise salt , pepper, oregano, garlic, tomatoes, onion, etc. Lamb Rogan Josh Curry curry powder, cumin, coriander powder, ginger, garlic, salt , coriander herb, pepper, etc. Beef burger salt, pepper, onion, herbs, garlic, paprika, etc.",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Flavouring ingredient 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Flavouring ingredient 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Flavouring ingredient 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Flavouring ingredient 4",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      12
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2023-cl-q8-b-3",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2023,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2023 CL Q8(b) — Accompaniment",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-international-dishes",
+    "questionText": "Suggest a different flavouring ingredient and a different accompaniment for each dish.",
+    "stem": "Irish beef and lamb are used to make a variety of high-quality Irish and international dishes.",
+    "practiceFocus": "Accompaniment",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Dishes",
+      "pages": [
+        16
+      ],
+      "regions": [
+        {
+          "p": 16,
+          "r": [
+            0.14448,
+            0.5867,
+            0.89043,
+            0.85629
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2023 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect four correct different accompaniments 4 @ 2 marks each (graded 2:1:0) Roast Rib of Beef roast potatoes, gravy, Yorkshire pudding, etc Spaghetti Bolognaise garlic bread, side salad, etc. Lamb Rogan Josh Curry boiled rice, naan bread, salad, raita, etc. Beef burger burger bun, sliced onion, sliced tomato, grilled bacon, lettuce, coleslaw, etc.",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Accompaniment 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Accompaniment 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Accompaniment 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Accompaniment 4",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      12
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2023-cl-q8-c",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2023,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2023 CL Q8(c) — Nutrient",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-meat-nutrients",
+    "questionText": "Name one nutrient found in beef and lamb.",
+    "stem": "Irish beef and lamb are used to make a variety of high-quality Irish and international dishes.",
+    "practiceFocus": "Nutrient",
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect one correct nutrient 1 @ 3 marks (graded 3:2:0)",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          2,
+          3
+        ]
+      }
+    ],
+    "schemePages": [
+      12
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2023-cl-q8-c-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2023,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2023 CL Q8(c) — Function",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-meat-nutrients",
+    "questionText": "Give one function of the nutrient named.",
+    "stem": "Name one nutrient found in beef and lamb.",
+    "practiceFocus": "Function",
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect one correct function 1 @ 3 marks (graded 3:2:0)",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          2,
+          3
+        ]
+      }
+    ],
+    "schemePages": [
+      12
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2023-cl-q8-d",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2023,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2023 CL Q8(d) — Sourcing",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-meat-safety",
+    "questionText": "Outline the guidelines that should be followed by staff when sourcing, storing, preparing, cooking and serving meat to ensure high standards of food safety and hygiene for customers.",
+    "stem": "Irish beef and lamb are used to make a variety of high-quality Irish and international dishes.",
+    "practiceFocus": "Sourcing",
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Sourcing buy from a reputable supplier, buy meat with quality assured mark, buy Irish traceable meat.",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          2,
+          3
+        ],
+        "contextNote": "5 @ 3 marks each (graded 3:2:0)"
+      }
+    ],
+    "schemePages": [
+      13
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2023-cl-q8-d-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2023,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2023 CL Q8(d) — Storing",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-meat-safety",
+    "questionText": "Outline the guidelines that should be followed by staff when sourcing, storing, preparing, cooking and serving meat to ensure high standards of food safety and hygiene for customers.",
+    "stem": "Irish beef and lamb are used to make a variety of high-quality Irish and international dishes.",
+    "practiceFocus": "Storing",
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Storing store in a refrigerator below 5oC, take care to avoid cross contamination, remove from fridge just before using, storing hot meat dishes above the danger zone temperature, chill left overs quickly then keep leftovers in a fridge, etc.",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          2,
+          3
+        ],
+        "contextNote": "5 @ 3 marks each (graded 3:2:0)"
+      }
+    ],
+    "schemePages": [
+      13
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2023-cl-q8-d-3",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2023,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2023 CL Q8(d) — Preparing",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-meat-safety",
+    "questionText": "Outline the guidelines that should be followed by staff when sourcing, storing, preparing, cooking and serving meat to ensure high standards of food safety and hygiene for customers.",
+    "stem": "Irish beef and lamb are used to make a variety of high-quality Irish and international dishes.",
+    "practiceFocus": "Preparing",
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Preparing avoid cross contamination, handlers should follow personal hygiene rules, use clean utensils/ chopping boards, etc.",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          2,
+          3
+        ],
+        "contextNote": "5 @ 3 marks each (graded 3:2:0)"
+      }
+    ],
+    "schemePages": [
+      13
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2023-cl-q8-d-4",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2023,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2023 CL Q8(d) — Cooking",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-meat-safety",
+    "questionText": "Outline the guidelines that should be followed by staff when sourcing, storing, preparing, cooking and serving meat to ensure high standards of food safety and hygiene for customers.",
+    "stem": "Irish beef and lamb are used to make a variety of high-quality Irish and international dishes.",
+    "practiceFocus": "Cooking",
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Cooking cook thoroughly, use a temperature probe to check that meat is fully cooked, check for traces of pink in chicken and pork, etc.",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          2,
+          3
+        ],
+        "contextNote": "5 @ 3 marks each (graded 3:2:0)"
+      }
+    ],
+    "schemePages": [
+      13
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2023-cl-q8-d-5",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2023,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2023 CL Q8(d) — Serving",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-meat-safety",
+    "questionText": "Outline the guidelines that should be followed by staff when sourcing, storing, preparing, cooking and serving meat to ensure high standards of food safety and hygiene for customers.",
+    "stem": "Irish beef and lamb are used to make a variety of high-quality Irish and international dishes.",
+    "practiceFocus": "Serving",
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Serving serve hot food hot, be careful to keep the temperature of hot meat dishes above the danger zone, use clean utensils/ serving dishes, food handlers follow personal hygiene; etc",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          2,
+          3
+        ],
+        "contextNote": "5 @ 3 marks each (graded 3:2:0)"
+      }
+    ],
+    "schemePages": [
+      13
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
   }
 ]
