@@ -1,0 +1,116 @@
+{
+  "year": 2015,
+  "fileid": "LB833CLP000EV.pdf",
+  "paperSha256": "0ee73edb158a912c7e44ae4faa6d98953751e209aeb2de57808598f31b4cfb4f",
+  "schemeSha256": "a9042366ff0abb61bbaa23f693574ab47324928438dafb313e7ae4598563467c",
+  "directionsPage": 1,
+  "attempt": "Answer four questions, one from each of the four sections. Each question carries 50 marks. The paper carries 200 marks.",
+  "choiceReview": {
+    "2d": "All three microwave terms are compulsory.",
+    "3d": "Explain both terms in the hotel offer.",
+    "5b": "Any three attractions. Give a name, location and description for each.",
+    "6c": "Explain every requirement from the job advertisement. Courteous / polite is one requirement.",
+    "6d": "Explain both terms in the advertisement.",
+    "8c": "Explain all four terms from the restaurant menu."
+  },
+  "pagesByQuestion": [
+    [
+      2,
+      2,
+      3,
+      3
+    ],
+    [
+      4,
+      4,
+      5,
+      5
+    ],
+    [
+      6,
+      6,
+      7,
+      7
+    ],
+    [
+      8,
+      8,
+      8,
+      9,
+      9
+    ],
+    [
+      10,
+      10,
+      11
+    ],
+    [
+      12,
+      12,
+      13,
+      13
+    ],
+    [
+      14,
+      14,
+      15,
+      15
+    ],
+    [
+      16,
+      16,
+      17,
+      17
+    ]
+  ],
+  "marksByQuestion": [
+    [
+      18,
+      12,
+      12,
+      8
+    ],
+    [
+      6,
+      14,
+      18,
+      12
+    ],
+    [
+      14,
+      15,
+      11,
+      10
+    ],
+    [
+      4,
+      10,
+      16,
+      10,
+      10
+    ],
+    [
+      12,
+      18,
+      20
+    ],
+    [
+      18,
+      6,
+      18,
+      8
+    ],
+    [
+      9,
+      26,
+      6,
+      9
+    ],
+    [
+      12,
+      8,
+      16,
+      14
+    ]
+  ]
+}

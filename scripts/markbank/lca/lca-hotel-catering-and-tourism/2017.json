@@ -1,0 +1,131 @@
+{
+  "year": 2017,
+  "fileid": "LB833CLP000EV.pdf",
+  "paperSha256": "5df25ffcf2bd9fe91cc297fb4a4c79d76990cec7fb66b3b1afb2401ca012b3b5",
+  "schemeSha256": "6b2162c9adb3e58d2b99a93eee5f866473c833186301627dc042d595cebe39ae",
+  "directionsPage": 1,
+  "attempt": "Answer four questions, one from each of the four sections. Each question carries 50 marks. The paper carries 200 marks.",
+  "choiceReview": {
+    "1c": "Choose two beverages. Describe how to make and serve each of the two.",
+    "2a": "Option refers to sandwiches as a meal. Give the reasons for their popularity.",
+    "3d": "Explain each of the four printed terms from the guest house menu.",
+    "4a": "Other excludes schools. Name two institutions.",
+    "4d": "Choose describes the people eating in the canteen. Explain their reasons.",
+    "4e": "Self service and bain-marie each require an explanation.",
+    "5c": "Explain all four tourism symbols. Each symbol has its own marks."
+  },
+  "pagesByQuestion": [
+    [
+      2,
+      2,
+      3,
+      3
+    ],
+    [
+      4,
+      4,
+      5,
+      5,
+      5
+    ],
+    [
+      6,
+      7,
+      7,
+      7
+    ],
+    [
+      8,
+      8,
+      8,
+      9,
+      9,
+      9
+    ],
+    [
+      10,
+      10,
+      11,
+      11,
+      11
+    ],
+    [
+      12,
+      13,
+      13,
+      13,
+      13
+    ],
+    [
+      14,
+      14,
+      15,
+      15,
+      15
+    ],
+    [
+      16,
+      16,
+      17,
+      17,
+      17
+    ]
+  ],
+  "marksByQuestion": [
+    [
+      18,
+      12,
+      12,
+      8
+    ],
+    [
+      8,
+      6,
+      12,
+      12,
+      12
+    ],
+    [
+      16,
+      9,
+      9,
+      16
+    ],
+    [
+      4,
+      6,
+      16,
+      10,
+      8,
+      6
+    ],
+    [
+      18,
+      9,
+      8,
+      10,
+      5
+    ],
+    [
+      18,
+      8,
+      12,
+      4,
+      8
+    ],
+    [
+      9,
+      8,
+      17,
+      6,
+      10
+    ],
+    [
+      8,
+      9,
+      15,
+      6,
+      12
+    ]
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "year": 2016,
+  "fileid": "LB833CLP000EV.pdf",
+  "paperSha256": "50aeb512a2bbf7716476b8f68f248bbcb4d931017542116fc16cbe59eed5c658",
+  "schemeSha256": "13e46c62ef522d01939582ddbcd19a85e85ce0127b854d721827346d51808ef7",
+  "directionsPage": 1,
+  "attempt": "Answer four questions, one from each of the four sections. Each question carries 50 marks. The paper carries 200 marks.",
+  "choiceReview": {
+    "1b": "Two customers. Give two reasons for each customer choosing to eat there.",
+    "2a": "For each pastry name a different dish and give a different serving suggestion.",
+    "2d": "Both baking terms require an explanation.",
+    "3d": "The scheme gives a separate allowance for each of the two injuries.",
+    "4b": "All three headings refer to the same restaurant chosen for the profile.",
+    "4c": "Explain both menu terms.",
+    "5b": "Name four events apart from the football game in the introduction.",
+    "5c": "Explain both the choice of stadium and the suitability of the city.",
+    "6a": "All parts refer to one timetable. Include every symbol and the questions on the next page.",
+    "8c": "Both a country and an accompaniment are required for every dish in the table.",
+    "8d": "Choose one dish in the preceding table and give three ways to maximise its flavour."
+  },
+  "pagesByQuestion": [
+    [
+      2,
+      2,
+      3,
+      3
+    ],
+    [
+      4,
+      4,
+      4,
+      5
+    ],
+    [
+      6,
+      6,
+      7,
+      7
+    ],
+    [
+      8,
+      8,
+      8,
+      9,
+      9
+    ],
+    [
+      10,
+      10,
+      10,
+      11
+    ],
+    [
+      12,
+      13,
+      13
+    ],
+    [
+      14,
+      14,
+      14,
+      15,
+      15
+    ],
+    [
+      16,
+      16,
+      17,
+      17
+    ]
+  ],
+  "marksByQuestion": [
+    [
+      22,
+      10,
+      6,
+      12
+    ],
+    [
+      15,
+      6,
+      21,
+      8
+    ],
+    [
+      18,
+      12,
+      12,
+      8
+    ],
+    [
+      5,
+      12,
+      12,
+      12,
+      9
+    ],
+    [
+      4,
+      12,
+      18,
+      16
+    ],
+    [
+      26,
+      18,
+      6
+    ],
+    [
+      4,
+      8,
+      26,
+      6,
+      6
+    ],
+    [
+      12,
+      8,
+      21,
+      9
+    ]
+  ]
+}
