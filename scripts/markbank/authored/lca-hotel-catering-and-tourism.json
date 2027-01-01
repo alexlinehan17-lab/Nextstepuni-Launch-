@@ -48214,5 +48214,4712 @@
       "humanReviewedBy": "agent-verified",
       "humanReviewedAt": "2027-01-01"
     }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2015-cl-q1-a",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2015,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2015 CL Q1(a) — Food item",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-mobile-food",
+    "questionText": "Name six different types of food offered for sale in mobile fast food outlets.",
+    "stem": "Mobile fast food outlets at festivals, concerts and sports events, offer a wider range of food than ever before.",
+    "practiceFocus": "Food item",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Food item and cost",
+      "pages": [
+        2
+      ],
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0.14616,
+            0.20903,
+            0.85347,
+            0.43349
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2015 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect six foods @ 2 marks each and six approximate costs @1 mark each 1. Chips, burgers, sausages, battered fish, Soup, hot dogs, crepes, bagels, Panini/filled rolls/baps/sandwiches, s Sausage rolls, muffins scones, Ice cream etc",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Food 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Food 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Food 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Food 4",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-5",
+            "verbatim": "Food 5",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-6",
+            "verbatim": "Food 6",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      4
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2015-cl-q1-a-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2015,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2015 CL Q1(a) — Cost",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-mobile-pricing",
+    "questionText": "Name six different types of food offered for sale in mobile fast food outlets. Suggest an approximate cost for each food item.",
+    "stem": "Mobile fast food outlets at festivals, concerts and sports events, offer a wider range of food than ever before.",
+    "practiceFocus": "Cost",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Food item and cost",
+      "pages": [
+        2
+      ],
+      "regions": [
+        {
+          "p": 2,
+          "r": [
+            0.14616,
+            0.20903,
+            0.85347,
+            0.43349
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2015 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect six foods @ 2 marks each and six approximate costs @1 mark each",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Cost 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Cost 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Cost 3",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Cost 4",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-5",
+            "verbatim": "Cost 5",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-6",
+            "verbatim": "Cost 6",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      4
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2015-cl-q1-b",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2015,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2015 CL Q1(b) — Advantages",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-mobile-outlets",
+    "questionText": "Give two advantages and two disadvantages of choosing food from mobile fast food outlets.",
+    "stem": "Mobile fast food outlets at festivals, concerts and sports events, offer a wider range of food than ever before.",
+    "practiceFocus": "Advantages",
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Advantages Expect two advantages @ 3 marks each 1. Easier- no need to worry about bringing food, take away suits a lot of different tastes, Wide variety available, etc 2. Often cheap, part of the experience at concerts and festivals, Can be easy to have own preferences catered to, etc",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      4
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2015-cl-q1-b-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2015,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2015 CL Q1(b) — Disadvantages",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-mobile-outlets",
+    "questionText": "Give two advantages and two disadvantages of choosing food from mobile fast food outlets.",
+    "stem": "Mobile fast food outlets at festivals, concerts and sports events, offer a wider range of food than ever before.",
+    "practiceFocus": "Disadvantages",
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Disadvantages Expect two disadvantages @ 3 marks each 1. May be poor quality food, Food may be high in fat/ sugar/ salt, 2. Food may deteriorate during storage i.e. hot food may dry out, Food may be over priced, there may be a risk of food poisoning, etc",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      4
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2015-cl-q1-c",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2015,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2015 CL Q1(c) — Storing",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-food-hygiene",
+    "questionText": "Outline the guidelines that should be followed by mobile fast food operators in order to ensure good standards of food hygiene when storing, cooking and serving food.",
+    "stem": "Mobile fast food outlets at festivals, concerts and sports events, offer a wider range of food than ever before.",
+    "practiceFocus": "Storing",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect two guidelines @ 2 marks each Storing Keep raw and cooked food separate, cover food, keep food away from flies, Food handlers should follow personal hygiene rules, Keep hot food above 63°C Keep salads and cold food chilled, Food should be transported to the venue in refrigerated trucks, etc",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          2,
+          4
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Guideline 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Guideline 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      5
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2015-cl-q1-c-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2015,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2015 CL Q1(c) — Cooking",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-food-hygiene",
+    "questionText": "Outline the guidelines that should be followed by mobile fast food operators in order to ensure good standards of food hygiene when storing, cooking and serving food.",
+    "stem": "Mobile fast food outlets at festivals, concerts and sports events, offer a wider range of food than ever before.",
+    "practiceFocus": "Cooking",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect two guidelines @ 2 marks each Cooking Cook food thoroughly, check for traces of pink in chicken/pork/ juices should run clear Food handlers should follow personal hygiene rules, Stews/ soups should be piping hot, etc",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          2,
+          4
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Guideline 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Guideline 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      5
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2015-cl-q1-c-3",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2015,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2015 CL Q1(c) — Serving",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-food-hygiene",
+    "questionText": "Outline the guidelines that should be followed by mobile fast food operators in order to ensure good standards of food hygiene when storing, cooking and serving food.",
+    "stem": "Mobile fast food outlets at festivals, concerts and sports events, offer a wider range of food than ever before.",
+    "practiceFocus": "Serving",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect two guidelines @ 2 marks each Serving Keep raw food away from cooked food, Ensure food is at the correct temperature Keep food covered, food handlers should follow food hygiene rules, Use clean serving utensils and tools, etc",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          2,
+          4
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Guideline 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Guideline 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      5
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2015-cl-q1-d",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2015,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2015 CL Q1(d)",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-environment",
+    "questionText": "Describe how mobile fast food operators could help to protect the environment.",
+    "stem": "Mobile fast food outlets at festivals, concerts and sports events, offer a wider range of food than ever before.",
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 2 points @ 4 marks each Use packaging made from recycled materials, use non ozone damaging polystyrene, Provide litter bins nearby/ ensure correct disposal reminders are printed on packaging, Recycle packaging materials, recycle food waste, Recycle/dispose of food/oil responsibly, Use energy efficient vans,, etc",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          4,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      5
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2015-cl-q2-a",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2015,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2015 CL Q2(a)",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-microwave-uses",
+    "questionText": "Outline the various uses of microwave cookers in the production of fast food.",
+    "stem": "Microwave cookers are widely used in the production of fast food.",
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect three uses @ 2 marks each Cooking, reheating, defrosting, melting, combination baking and microwave, etc",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Use 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Use 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Use 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      6
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2015-cl-q2-b",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2015,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2015 CL Q2(b) — Foods",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-microwave-suitability",
+    "questionText": "Name two foods that are unsuitable for microwave cooking.",
+    "stem": "Microwave cookers are widely used in the production of fast food.",
+    "practiceFocus": "Foods",
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect two foods @ 3 marks each 1. Large joints of meat, sausages, etc 2. Whole eggs/tomatoes, pastry, etc",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Food 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Food 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      6
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2015-cl-q2-b-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2015,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2015 CL Q2(b) — Reasons",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-microwave-suitability",
+    "questionText": "State why the foods you have named are unsuitable for cooking by this method.",
+    "stem": "Microwave cookers are widely used in the production of fast food. Name two foods that are unsuitable for microwave cooking.",
+    "practiceFocus": "Reasons",
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect two reasons @ 4 marks each Tomatoes/eggs in their shell explode; meats/ cakes don’t brown, High fat foods over heat and can be dangerous, pastry becomes soggy, Large joints of meats do not cook properly, etc",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          4,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Reason 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Reason 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      6
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2015-cl-q2-c",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2015,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2015 CL Q2(c) — Using",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-microwave-care",
+    "questionText": "Give the instructions that should be followed when using and cleaning a microwave cooker.",
+    "stem": "Microwave cookers are widely used in the production of fast food.",
+    "practiceFocus": "Using",
+    "kind": "question",
+    "totalMarks": 9,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Using Expect three guidelines @ 3 marks each Only use microwave safe cookware, cover foods, allow standing time, stir food often, Defrost fully before cooking, reheat fully, pierce potatoes, arrange food in a circle, etc",
+        "marks": 9,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Guideline 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Guideline 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Guideline 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      7
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2015-cl-q2-c-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2015,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2015 CL Q2(c) — Cleaning",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-microwave-care",
+    "questionText": "Give the instructions that should be followed when using and cleaning a microwave cooker.",
+    "stem": "Microwave cookers are widely used in the production of fast food.",
+    "practiceFocus": "Cleaning",
+    "kind": "question",
+    "totalMarks": 9,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Cleaning Expect three guidelines @ 3 marks each Unplug switch off, remove turntable (and ring), wash in hot soapy water, rinse, dry, Wash inside with hot soapy water, rinse, dry, wash around door seal, Replace turntable (and ring).",
+        "marks": 9,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Guideline 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Guideline 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Guideline 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      7
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2015-cl-q2-d",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2015,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2015 CL Q2(d) — Microwave turntable",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-microwave-terms",
+    "questionText": "Explain what is meant by each of the following:",
+    "stem": "Microwave cookers are widely used in the production of fast food.",
+    "practiceFocus": "Microwave turntable",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Microwave turntable Rotating glass plate in the microwave, allows food to cook evenly",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          4
+        ],
+        "contextNote": "Expect three explanations @ 4 marks each"
+      }
+    ],
+    "schemePages": [
+      7
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2015-cl-q2-d-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2015,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2015 CL Q2(d) — Automatic defrost",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-microwave-terms",
+    "questionText": "Explain what is meant by each of the following:",
+    "stem": "Microwave cookers are widely used in the production of fast food.",
+    "practiceFocus": "Automatic defrost",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Automatic defrost Programme on some microwaves which allows food to be defrosted more accurately.",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          4
+        ],
+        "contextNote": "Expect three explanations @ 4 marks each"
+      }
+    ],
+    "schemePages": [
+      7
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2015-cl-q2-d-3",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2015,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2015 CL Q2(d) — Standing time",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-microwave-terms",
+    "questionText": "Explain what is meant by each of the following:",
+    "stem": "Microwave cookers are widely used in the production of fast food.",
+    "practiceFocus": "Standing time",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Standing time A stage in the cooking process when foods must be left (outside the microwave) to complete the cooking process",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          4
+        ],
+        "contextNote": "Expect three explanations @ 4 marks each"
+      }
+    ],
+    "schemePages": [
+      7
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2015-cl-q3-a",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2015,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2015 CL Q3(a)",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-celebration-menu",
+    "questionText": "Plan a three course lunch menu suitable for a family celebration.",
+    "stem": "A hotel is offering a special family celebration lunch menu.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "The Lake Hotel and lunch menu",
+      "pages": [
+        6
+      ],
+      "regions": [
+        {
+          "p": 6,
+          "r": [
+            0.09744,
+            0.16746,
+            0.87699,
+            0.45131
+          ]
+        },
+        {
+          "p": 6,
+          "r": [
+            0.14112,
+            0.52494,
+            0.85515,
+            0.80998
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2015 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 14,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Lunch Menu Starter @ 3 marks Main course @ 4 marks Dessert @ 3 marks Balance @ 2 marks Format@ 2 marks",
+        "marks": 14,
+        "permittedMarks": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          14
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Starter",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Main course",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Dessert",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Balance",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-5",
+            "verbatim": "Format",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      8
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2015-cl-q3-b",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2015,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2015 CL Q3(b)",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-lunch-reservation",
+    "questionText": "Give details of the information a customer would discuss with staff in the hotel when making a reservation for this lunch.",
+    "stem": "A hotel is offering a special family celebration lunch menu.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "The Lake Hotel",
+      "pages": [
+        6
+      ],
+      "regions": [
+        {
+          "p": 6,
+          "r": [
+            0.09744,
+            0.16746,
+            0.87699,
+            0.45131
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2015 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 15,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect one piece of information @ 3 marks and six @ 2 marks each Date, time, number of guests, name of person, any special dietary needs, Contact number, message on the cake, any access requirements, etc,",
+        "marks": 15,
+        "permittedMarks": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          15
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Detail 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Detail 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Detail 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Detail 4",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-5",
+            "verbatim": "Detail 5",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-6",
+            "verbatim": "Detail 6",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-7",
+            "verbatim": "Detail 7",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      8,
+      9
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2015-cl-q3-c",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2015,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2015 CL Q3(c) — Name of occasion",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-celebration-cake",
+    "questionText": "Name a family celebration for which this offer would be suitable and sketch an appropriately decorated cake.",
+    "stem": "A hotel is offering a special family celebration lunch menu.",
+    "practiceFocus": "Name of occasion",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "The Lake Hotel",
+      "pages": [
+        6
+      ],
+      "regions": [
+        {
+          "p": 6,
+          "r": [
+            0.09744,
+            0.16746,
+            0.87699,
+            0.45131
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2015 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect name of occasion @ 2 marks",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      9
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2015-cl-q3-c-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2015,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2015 CL Q3(c) — Sketch",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-celebration-cake",
+    "questionText": "Name a family celebration for which this offer would be suitable and sketch an appropriately decorated cake.",
+    "stem": "A hotel is offering a special family celebration lunch menu.",
+    "practiceFocus": "Sketch",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Offer and cake",
+      "pages": [
+        6,
+        7
+      ],
+      "regions": [
+        {
+          "p": 6,
+          "r": [
+            0.09744,
+            0.16746,
+            0.87699,
+            0.45131
+          ]
+        },
+        {
+          "p": 7,
+          "r": [
+            0.23689,
+            0.48575,
+            0.79466,
+            0.6829
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2015 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 9,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect three decorative features @ 2 marks each Format @ 3 marks",
+        "marks": 9,
+        "permittedMarks": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          9
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Feature 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Feature 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Feature 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Format",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      9
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2015-cl-q3-d",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2015,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2015 CL Q3(d) — Service charge",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-reservation-terms",
+    "questionText": "Explain what is meant by each of the following:",
+    "stem": "A hotel is offering a special family celebration lunch menu.",
+    "practiceFocus": "Service charge",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "The Lake Hotel",
+      "pages": [
+        6
+      ],
+      "regions": [
+        {
+          "p": 6,
+          "r": [
+            0.09744,
+            0.16746,
+            0.87699,
+            0.45131
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2015 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 5,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Service charge Expect explanation@ 5 marks Additional charge on food bill /maybe calculated as 10% /sometimes applied to larger groups",
+        "marks": 5,
+        "permittedMarks": [
+          0,
+          5
+        ]
+      }
+    ],
+    "schemePages": [
+      9
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2015-cl-q3-d-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2015,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2015 CL Q3(d) — Special dietary requirements",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-reservation-terms",
+    "questionText": "Explain what is meant by each of the following:",
+    "stem": "A hotel is offering a special family celebration lunch menu.",
+    "practiceFocus": "Special dietary requirements",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "The Lake Hotel",
+      "pages": [
+        6
+      ],
+      "regions": [
+        {
+          "p": 6,
+          "r": [
+            0.09744,
+            0.16746,
+            0.87699,
+            0.45131
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2015 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 5,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Special dietary requirements Expect explanation@ 5 marks Guests may have a particular dietary need or request i.e. allergies/ vegetarian/ coeliac, etc",
+        "marks": 5,
+        "permittedMarks": [
+          0,
+          5
+        ]
+      }
+    ],
+    "schemePages": [
+      9
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2015-cl-q4-a",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2015,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2015 CL Q4(a)",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-buffet-service",
+    "questionText": "Outline what is meant by the term buffet style service.",
+    "stem": "Buffet style service is commonly used in hotels for breakfasts, large gatherings and parties.",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect explanation @ 4 marks Hot and cold dishes/foods, plates & cutlery are laid on a table, people help themselves.",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          4
+        ]
+      }
+    ],
+    "schemePages": [
+      10
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2015-cl-q4-b",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2015,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2015 CL Q4(b)",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-buffet-dishes",
+    "questionText": "List the guidelines that should be followed when selecting dishes to be served buffet style.",
+    "stem": "Buffet style service is commonly used in hotels for breakfasts, large gatherings and parties.",
+    "kind": "question",
+    "totalMarks": 10,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 5 guidelines @ 2 marks each Dishes should be easy to portion and serve; dishes should be easy to eat, Dishes should not deteriorate if prepared in advance, Dishes should appeal to a wide number of people/ suit many tastes, Dishes should be served with appropriate accompaniments; Dishes should be garnished /attractive, Consider the age of the guests- children –older people etc, Consider special dietary needs dishes may need to be nut free, vegetarian etc, Ensure dishes chosen are within budget, There should be sufficient choice and quantities, etc",
+        "marks": 10,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Guideline 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Guideline 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Guideline 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Guideline 4",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-5",
+            "verbatim": "Guideline 5",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      10
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2015-cl-q4-c",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2015,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2015 CL Q4(c) — Advantages",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-buffet-service",
+    "questionText": "Give four advantages and four disadvantages of buffet style service for hotels and for guests.",
+    "stem": "Buffet style service is commonly used in hotels for breakfasts, large gatherings and parties.",
+    "practiceFocus": "Advantages",
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Advantages Expect four advantages @ 2 marks each 1. Less staff needed, no need to print many copies of menu, 2. Good value for guests as they can eat as much as they want 3. Guests can see all of the food and select exactly what they want 4. Easier for hotel much of the food can prepared in advance, etc,",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Advantage 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Advantage 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Advantage 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Advantage 4",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      10
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2015-cl-q4-c-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2015,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2015 CL Q4(c) — Disadvantages",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-buffet-service",
+    "questionText": "Give four advantages and four disadvantages of buffet style service for hotels and for guests.",
+    "stem": "Buffet style service is commonly used in hotels for breakfasts, large gatherings and parties.",
+    "practiceFocus": "Disadvantages",
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Disadvantages Expect four disadvantages @ 2 marks each 1. More difficult for elderly those with disabilities or young children, Suitable only for less formal occasions 2. Food may be wasted, May be difficult to keep food at a safe temperature, 3 Difficult to ensure high standards are applied for all guests, 4. Choice on buffet menus may be limited, difficult for those with special dietary needs,",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Disadvantage 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Disadvantage 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Disadvantage 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Disadvantage 4",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      10,
+      11
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2015-cl-q4-d",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2015,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2015 CL Q4(d) — Sketch",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-buffet-layout",
+    "questionText": "Sketch and describe the layout for a buffet style meal in a hotel.",
+    "stem": "Buffet style service is commonly used in hotels for breakfasts, large gatherings and parties.",
+    "practiceFocus": "Sketch",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Buffet layout",
+      "pages": [
+        9
+      ],
+      "regions": [
+        {
+          "p": 9,
+          "r": [
+            0.15288,
+            0.37411,
+            0.85683,
+            0.64846
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2015 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 7,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect four layout features @ 1 mark each (Food items, cutlery, equipment, etc) Format @ 3 marks",
+        "marks": 7,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Feature 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Feature 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Feature 3",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Feature 4",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-5",
+            "verbatim": "Format",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      11
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2015-cl-q4-d-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2015,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2015 CL Q4(d) — Description",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-buffet-layout",
+    "questionText": "Sketch and describe the layout for a buffet style meal in a hotel.",
+    "stem": "Buffet style service is commonly used in hotels for breakfasts, large gatherings and parties.",
+    "practiceFocus": "Description",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Buffet layout",
+      "pages": [
+        9
+      ],
+      "regions": [
+        {
+          "p": 9,
+          "r": [
+            0.15288,
+            0.37411,
+            0.85683,
+            0.64846
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2015 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Description Expect one point @ 3 marks",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          3
+        ]
+      }
+    ],
+    "schemePages": [
+      11
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2015-cl-q4-e",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2015,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2015 CL Q4(e)",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-buffet-temperatures",
+    "questionText": "Describe two ways in which food served on a buffet is kept at the correct temperature.",
+    "stem": "Buffet style service is commonly used in hotels for breakfasts, large gatherings and parties.",
+    "kind": "question",
+    "totalMarks": 10,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect two descriptions @ 5 marks each 1. Bain Marie, Heated cabinet, Chaffing dishes with night lights, Soup kettle, 2. Open chill cabinet, glass door refrigerated unit, etc",
+        "marks": 10,
+        "permittedMarks": [
+          0,
+          5,
+          10
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Description 1",
+            "marks": 5,
+            "permittedMarks": [
+              0,
+              5
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Description 2",
+            "marks": 5,
+            "permittedMarks": [
+              0,
+              5
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      11
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2015-cl-q5-a",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2015,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2015 CL Q5(a) — Airport",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-international-transport",
+    "questionText": "Name three airports and three ferry ports in Ireland.",
+    "stem": "Ireland attracts a large number of international tourists each year.",
+    "practiceFocus": "Airport",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Airports and ferry ports",
+      "pages": [
+        10
+      ],
+      "regions": [
+        {
+          "p": 10,
+          "r": [
+            0.14616,
+            0.19121,
+            0.87195,
+            0.33135
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2015 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect three airports and three ferry ports in Ireland @ 2 marks each Airport 1.Dublin, Cork, Kerry, Shannon, 2. Belfast, Ireland West (Knock), 3. Galway, Donegal, Waterford, Sligo,",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Airport 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Airport 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Airport 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      12
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2015-cl-q5-a-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2015,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2015 CL Q5(a) — Ferry port",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-international-transport",
+    "questionText": "Name three airports and three ferry ports in Ireland.",
+    "stem": "Ireland attracts a large number of international tourists each year.",
+    "practiceFocus": "Ferry port",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Airports and ferry ports",
+      "pages": [
+        10
+      ],
+      "regions": [
+        {
+          "p": 10,
+          "r": [
+            0.14616,
+            0.19121,
+            0.87195,
+            0.33135
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2015 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect three airports and three ferry ports in Ireland @ 2 marks each Ferry port 1.Rosslare, Dublin, Cork, 2.Belfast, Larne, etc 3. Accept any other local ferry port",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Ferry port 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Ferry port 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Ferry port 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      12
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2015-cl-q5-b",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2015,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2015 CL Q5(b) — Name",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-tourist-attractions",
+    "questionText": "Name, give the location and describe any three Irish tourist attractions popular with international tourists.",
+    "stem": "Ireland attracts a large number of international tourists each year.",
+    "practiceFocus": "Name",
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect name @ 1 mark",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Name 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Name 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Name 3",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      12,
+      13
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2015-cl-q5-b-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2015,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2015 CL Q5(b) — Location",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-tourist-attractions",
+    "questionText": "Name, give the location and describe any three Irish tourist attractions popular with international tourists.",
+    "stem": "Ireland attracts a large number of international tourists each year.",
+    "practiceFocus": "Location",
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect location @ 2 marks",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Location 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Location 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Location 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      12,
+      13
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2015-cl-q5-b-3",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2015,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2015 CL Q5(b) — Description",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-tourist-attractions",
+    "questionText": "Name, give the location and describe any three Irish tourist attractions popular with international tourists.",
+    "stem": "Ireland attracts a large number of international tourists each year.",
+    "practiceFocus": "Description",
+    "kind": "question",
+    "totalMarks": 9,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect description @ 3 marks",
+        "marks": 9,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Description 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Description 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Description 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      12,
+      13
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2015-cl-q5-c",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2015,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2015 CL Q5(c) — Countries",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-tourist-markets",
+    "questionText": "Recommend four foreign countries in which to promote Ireland as a tourist destination.",
+    "stem": "Ireland attracts a large number of international tourists each year.",
+    "practiceFocus": "Countries",
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect name of country @ 2 marks and reason @ 3 marks",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Country 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Country 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Country 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Country 4",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      13
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2015-cl-q5-c-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2015,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2015 CL Q5(c) — Reasons",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-tourist-markets",
+    "questionText": "Recommend four foreign countries in which to promote Ireland as a tourist destination. Give a different reason why Ireland would be popular in each of the countries.",
+    "stem": "Ireland attracts a large number of international tourists each year.",
+    "practiceFocus": "Reasons",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect name of country @ 2 marks and reason @ 3 marks",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Reason 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Reason 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Reason 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Reason 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      13
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2015-cl-q6-a",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2015,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2015 CL Q6(a)",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-receptionist-tasks",
+    "questionText": "Describe the tasks a hotel receptionist would be required to carry out.",
+    "stem": "The following is an advertisement from a recruitment website.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Recruitment advertisement",
+      "pages": [
+        12
+      ],
+      "regions": [
+        {
+          "p": 12,
+          "r": [
+            0.14952,
+            0.05938,
+            0.85683,
+            0.31948
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2015 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 18,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect six task descriptions @ 3 marks each Greeting guests, answering phone, taking bookings, answering queries, Resolving issues for guests, taking dinner bookings for restaurant, Booking taxis, typing menu for dining room, handling complaints, Giving directions, recommending tourist sites/ restaurants, Facilitating checkout, collating/calculating bills/ presenting bills, etc",
+        "marks": 18,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9,
+          12,
+          15,
+          18
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Task 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Task 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Task 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Task 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-5",
+            "verbatim": "Task 5",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-6",
+            "verbatim": "Task 6",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      14
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2015-cl-q6-b",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2015,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2015 CL Q6(b)",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-interview-preparation",
+    "questionText": "Describe how a person who is interested in applying for this job might prepare for the interview.",
+    "stem": "The following is an advertisement from a recruitment website.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Recruitment advertisement",
+      "pages": [
+        12
+      ],
+      "regions": [
+        {
+          "p": 12,
+          "r": [
+            0.14952,
+            0.05938,
+            0.85683,
+            0.31948
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2015 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 2 points @ 3 marks each Download and study the job description from the web site, Prepare answers to expected questions, have a practice interview, Plan what to wear, Plan travel/ journey to interview, Prepare references, etc",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      14
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2015-cl-q6-c",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2015,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2015 CL Q6(c) — Previous experience",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-receptionist-requirements",
+    "questionText": "Outline why each of the following is required.",
+    "stem": "The following is an advertisement from a recruitment website.",
+    "practiceFocus": "Previous experience",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Recruitment advertisement",
+      "pages": [
+        12
+      ],
+      "regions": [
+        {
+          "p": 12,
+          "r": [
+            0.14952,
+            0.05938,
+            0.85683,
+            0.31948
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2015 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Previous experience Expect one outlined point @ 3 marks",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          3
+        ]
+      }
+    ],
+    "schemePages": [
+      15
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2015-cl-q6-c-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2015,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2015 CL Q6(c) — Good knowledge of IT",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-receptionist-requirements",
+    "questionText": "Outline why each of the following is required.",
+    "stem": "The following is an advertisement from a recruitment website.",
+    "practiceFocus": "Good knowledge of IT",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Recruitment advertisement",
+      "pages": [
+        12
+      ],
+      "regions": [
+        {
+          "p": 12,
+          "r": [
+            0.14952,
+            0.05938,
+            0.85683,
+            0.31948
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2015 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Good knowledge of IT Expect one outlined point @ 3 marks",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          3
+        ]
+      }
+    ],
+    "schemePages": [
+      15
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2015-cl-q6-c-3",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2015,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2015 CL Q6(c) — Highly motivated",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-receptionist-requirements",
+    "questionText": "Outline why each of the following is required.",
+    "stem": "The following is an advertisement from a recruitment website.",
+    "practiceFocus": "Highly motivated",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Recruitment advertisement",
+      "pages": [
+        12
+      ],
+      "regions": [
+        {
+          "p": 12,
+          "r": [
+            0.14952,
+            0.05938,
+            0.85683,
+            0.31948
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2015 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Highly motivated Expect one outlined point @ 3 marks",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          3
+        ]
+      }
+    ],
+    "schemePages": [
+      15
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2015-cl-q6-c-4",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2015,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2015 CL Q6(c) — Team player",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-receptionist-requirements",
+    "questionText": "Outline why each of the following is required.",
+    "stem": "The following is an advertisement from a recruitment website.",
+    "practiceFocus": "Team player",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Recruitment advertisement",
+      "pages": [
+        12
+      ],
+      "regions": [
+        {
+          "p": 12,
+          "r": [
+            0.14952,
+            0.05938,
+            0.85683,
+            0.31948
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2015 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Team player Expect one outlined point @ 3 marks",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          3
+        ]
+      }
+    ],
+    "schemePages": [
+      15
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2015-cl-q6-c-5",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2015,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2015 CL Q6(c) — Efficient",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-receptionist-requirements",
+    "questionText": "Outline why each of the following is required.",
+    "stem": "The following is an advertisement from a recruitment website.",
+    "practiceFocus": "Efficient",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Recruitment advertisement",
+      "pages": [
+        12
+      ],
+      "regions": [
+        {
+          "p": 12,
+          "r": [
+            0.14952,
+            0.05938,
+            0.85683,
+            0.31948
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2015 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Efficient Expect one outlined point @ 3 marks",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          3
+        ]
+      }
+    ],
+    "schemePages": [
+      15
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2015-cl-q6-c-6",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2015,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2015 CL Q6(c) — Courteous / polite",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-receptionist-requirements",
+    "questionText": "Outline why each of the following is required.",
+    "stem": "The following is an advertisement from a recruitment website.",
+    "practiceFocus": "Courteous / polite",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Recruitment advertisement",
+      "pages": [
+        12
+      ],
+      "regions": [
+        {
+          "p": 12,
+          "r": [
+            0.14952,
+            0.05938,
+            0.85683,
+            0.31948
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2015 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Courteous / polite Expect one outlined point @ 3 marks",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          3
+        ]
+      }
+    ],
+    "schemePages": [
+      15
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2015-cl-q6-d",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2015,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2015 CL Q6(d) — 4*",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-recruitment-terms",
+    "questionText": "Explain the following terms used in the advertisement.",
+    "stem": "The following is an advertisement from a recruitment website.",
+    "practiceFocus": "4*",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Recruitment advertisement",
+      "pages": [
+        12
+      ],
+      "regions": [
+        {
+          "p": 12,
+          "r": [
+            0.14952,
+            0.05938,
+            0.85683,
+            0.31948
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2015 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "4* Four Star- rating -standard mark for hotels.",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          4
+        ],
+        "contextNote": "Expect two explanations @ 4 marks each"
+      }
+    ],
+    "schemePages": [
+      15
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2015-cl-q6-d-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2015,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2015 CL Q6(d) — Equal opportunities employer",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-recruitment-terms",
+    "questionText": "Explain the following terms used in the advertisement.",
+    "stem": "The following is an advertisement from a recruitment website.",
+    "practiceFocus": "Equal opportunities employer",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Recruitment advertisement",
+      "pages": [
+        12
+      ],
+      "regions": [
+        {
+          "p": 12,
+          "r": [
+            0.14952,
+            0.05938,
+            0.85683,
+            0.31948
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2015 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Equal opportunities employer Prospective employees are all treated the same and are not discriminated against.",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          4
+        ],
+        "contextNote": "Expect two explanations @ 4 marks each"
+      }
+    ],
+    "schemePages": [
+      15
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2015-cl-q7-a",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2015,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2015 CL Q7(a)",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-dietary-fibre",
+    "questionText": "Explain how fibre in the diet helps to promote good health.",
+    "stem": "Fibre forms an essential part of a healthy diet.",
+    "kind": "question",
+    "totalMarks": 9,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect three explanations @ 3 marks Reduces constipation, reduces risk bowel disorders/ colon cancer, Some fibre reduces cholesterol and the risk of CHD and stroke, High fibre foods are low G.I/ release energy slowly- reduce energy slump, Fibre fills you up reducing unhealthy snacking/ helps to maintain a healthy weight, etc",
+        "marks": 9,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Explanation 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Explanation 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Explanation 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      16
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2015-cl-q7-b",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2015,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2015 CL Q7(b) — Breakfast Menu",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-fibre-menu",
+    "questionText": "Plan a two course breakfast and a two course dinner menu suitable for a person who wishes to increase the fibre content of their diet.",
+    "stem": "Fibre forms an essential part of a healthy diet.",
+    "practiceFocus": "Breakfast Menu",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Breakfast Menu",
+      "pages": [
+        14
+      ],
+      "regions": [
+        {
+          "p": 14,
+          "r": [
+            0.1596,
+            0.61876,
+            0.81314,
+            0.93824
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2015 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Breakfast Menu Expect 1st /3rd course @ 3 marks Expect main course @ 4 marks Balance @ 2 marks Menu related to diet @ 3 marks",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "1st / 3rd course",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Main course",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Balance",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Menu related to diet",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      16
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2015-cl-q7-b-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2015,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2015 CL Q7(b) — Dinner Menu",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-fibre-menu",
+    "questionText": "Plan a two course breakfast and a two course dinner menu suitable for a person who wishes to increase the fibre content of their diet.",
+    "stem": "Fibre forms an essential part of a healthy diet.",
+    "practiceFocus": "Dinner Menu",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Dinner Menu",
+      "pages": [
+        15
+      ],
+      "regions": [
+        {
+          "p": 15,
+          "r": [
+            0.16633,
+            0.04157,
+            0.82323,
+            0.3943
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2015 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Dinner Menu Expect 1st / 3rd course @ 3 marks Expect main course @ 4 marks Balance @ 2 marks Menu related to diet @ 3 marks",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "1st / 3rd course",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Main course",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Balance",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Menu related to diet",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      16,
+      17
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2015-cl-q7-b-3",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2015,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2015 CL Q7(b) — Format",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-menu-format",
+    "questionText": "Plan a two course breakfast and a two course dinner menu suitable for a person who wishes to increase the fibre content of their diet.",
+    "stem": "Fibre forms an essential part of a healthy diet.",
+    "practiceFocus": "Format",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Breakfast and dinner menus",
+      "pages": [
+        14,
+        15
+      ],
+      "regions": [
+        {
+          "p": 14,
+          "r": [
+            0.1596,
+            0.61876,
+            0.81314,
+            0.93824
+          ]
+        },
+        {
+          "p": 15,
+          "r": [
+            0.16633,
+            0.04157,
+            0.82323,
+            0.3943
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2015 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Format @ 2 marks",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      16,
+      17
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2015-cl-q7-c",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2015,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2015 CL Q7(c)",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-dinner-nutrition",
+    "questionText": "Evaluate the nutritive value of the dinner menu you have planned.",
+    "stem": "Fibre forms an essential part of a healthy diet. Plan a two course breakfast and a two course dinner menu suitable for a person who wishes to increase the fibre content of their diet.",
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect two points @ 3 marks each",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      17
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2015-cl-q7-d",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2015,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2015 CL Q7(d)",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-fibre-snacks",
+    "questionText": "Describe three ways of introducing high fibre snack foods into the diet of children.",
+    "stem": "Fibre forms an essential part of a healthy diet.",
+    "kind": "question",
+    "totalMarks": 9,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect three descriptions @ 3 marks each 1. Small boxes of raisins, Sliced apple banana or other fruits, Wholemeal crackers/toast 2. Seeds /nuts in yogurt, carrot/ cucumber / celery sticks, halved cherry tomatoes, etc 3.",
+        "marks": 9,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Description 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Description 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Description 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      17
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2015-cl-q8-a",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2015,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2015 CL Q8(a) — Pasta",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-types-of-pasta",
+    "questionText": "Name and describe three types of pasta included on this menu.",
+    "stem": "Italian cuisine is one of the most popular international styles of cuisine in Ireland. This is a section of an Italian restaurant menu.",
+    "practiceFocus": "Pasta",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Menu and pasta table",
+      "pages": [
+        16
+      ],
+      "regions": [
+        {
+          "p": 16,
+          "r": [
+            0.13608,
+            0.07601,
+            0.85179,
+            0.54632
+          ]
+        },
+        {
+          "p": 16,
+          "r": [
+            0.14784,
+            0.61758,
+            0.85683,
+            0.84323
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2015 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect three types of pasta @ 1 mark each and three descriptions @ 3 marks each",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Pasta 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Pasta 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Pasta 3",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      18
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2015-cl-q8-a-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2015,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2015 CL Q8(a) — Description",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-types-of-pasta",
+    "questionText": "Name and describe three types of pasta included on this menu.",
+    "stem": "Italian cuisine is one of the most popular international styles of cuisine in Ireland. This is a section of an Italian restaurant menu.",
+    "practiceFocus": "Description",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Menu and pasta table",
+      "pages": [
+        16
+      ],
+      "regions": [
+        {
+          "p": 16,
+          "r": [
+            0.13608,
+            0.07601,
+            0.85179,
+            0.54632
+          ]
+        },
+        {
+          "p": 16,
+          "r": [
+            0.14784,
+            0.61758,
+            0.85683,
+            0.84323
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2015 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 9,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect three types of pasta @ 1 mark each and three descriptions @ 3 marks each",
+        "marks": 9,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Description 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Description 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Description 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      18
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2015-cl-q8-b",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2015,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2015 CL Q8(b)",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-italian-herbs",
+    "questionText": "Name four herbs from the menu.",
+    "stem": "Italian cuisine is one of the most popular international styles of cuisine in Ireland. This is a section of an Italian restaurant menu.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Ristorante Roma",
+      "pages": [
+        16
+      ],
+      "regions": [
+        {
+          "p": 16,
+          "r": [
+            0.13608,
+            0.07601,
+            0.85179,
+            0.54632
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2015 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect names of four herbs @ 2 marks each Chives, oregano, basil, marjoram, sage.",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Herb 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Herb 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Herb 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Herb 4",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      18
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2015-cl-q8-c",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2015,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2015 CL Q8(c) — Bruschetta",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-italian-terms",
+    "questionText": "Describe each of the following:",
+    "stem": "Italian cuisine is one of the most popular international styles of cuisine in Ireland. This is a section of an Italian restaurant menu.",
+    "practiceFocus": "Bruschetta",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Ristorante Roma",
+      "pages": [
+        16
+      ],
+      "regions": [
+        {
+          "p": 16,
+          "r": [
+            0.13608,
+            0.07601,
+            0.85179,
+            0.54632
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2015 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Bruschetta Starter dish made from toasted ciabatta bread- olive oil –garlic-tomatoes",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          4
+        ],
+        "contextNote": "Expect four explanations @ 4 marks each"
+      }
+    ],
+    "schemePages": [
+      19
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2015-cl-q8-c-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2015,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2015 CL Q8(c) — Mozarella",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-italian-terms",
+    "questionText": "Describe each of the following:",
+    "stem": "Italian cuisine is one of the most popular international styles of cuisine in Ireland. This is a section of an Italian restaurant menu.",
+    "practiceFocus": "Mozarella",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Ristorante Roma",
+      "pages": [
+        16
+      ],
+      "regions": [
+        {
+          "p": 16,
+          "r": [
+            0.13608,
+            0.07601,
+            0.85179,
+            0.54632
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2015 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Mozarella Italian soft cheese-sometimes made from buffalo milk- often used on pizzas,",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          4
+        ],
+        "contextNote": "Expect four explanations @ 4 marks each"
+      }
+    ],
+    "schemePages": [
+      19
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2015-cl-q8-c-3",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2015,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2015 CL Q8(c) — Al dente",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-italian-terms",
+    "questionText": "Describe each of the following:",
+    "stem": "Italian cuisine is one of the most popular international styles of cuisine in Ireland. This is a section of an Italian restaurant menu.",
+    "practiceFocus": "Al dente",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Ristorante Roma",
+      "pages": [
+        16
+      ],
+      "regions": [
+        {
+          "p": 16,
+          "r": [
+            0.13608,
+            0.07601,
+            0.85179,
+            0.54632
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2015 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Al dente Cooked with a bite- some texture left in the food after cooking.",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          4
+        ],
+        "contextNote": "Expect four explanations @ 4 marks each"
+      }
+    ],
+    "schemePages": [
+      19
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2015-cl-q8-c-4",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2015,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2015 CL Q8(c) — Gelato",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-italian-terms",
+    "questionText": "Describe each of the following:",
+    "stem": "Italian cuisine is one of the most popular international styles of cuisine in Ireland. This is a section of an Italian restaurant menu.",
+    "practiceFocus": "Gelato",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Ristorante Roma",
+      "pages": [
+        16
+      ],
+      "regions": [
+        {
+          "p": 16,
+          "r": [
+            0.13608,
+            0.07601,
+            0.85179,
+            0.54632
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2015 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Gelato Italian ice cream generally good quality – creamy – well flavoured,",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          4
+        ],
+        "contextNote": "Expect four explanations @ 4 marks each"
+      }
+    ],
+    "schemePages": [
+      19
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2015-cl-q8-d",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2015,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2015 CL Q8(d)",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-italian-cuisine",
+    "questionText": "Outline the reasons why Italian foods and ingredients are becoming more popular in Ireland.",
+    "stem": "Italian cuisine is one of the most popular international styles of cuisine in Ireland. This is a section of an Italian restaurant menu.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Ristorante Roma",
+      "pages": [
+        16
+      ],
+      "regions": [
+        {
+          "p": 16,
+          "r": [
+            0.13608,
+            0.07601,
+            0.85179,
+            0.54632
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2015 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 14,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect three reasons @ 4 marks each and one reason @ 2 marks Italian foods have flavouring ingredients that people like, People who have travelled to Italy may wish to try food they have eaten there, Italian ingredients are easily available -pasta- tomatoes- garlic, More good quality Italian restaurants, More inspiration / cookery programmes on television/ internet/ blogs, etc Italian food is generally easy to cook, Great variety of ready-meals/ ready-made sauces/filled pastas available for low skills cooks, etc",
+        "marks": 14,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12,
+          14
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Reason 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Reason 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Reason 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Reason 4",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      19
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
   }
 ]
