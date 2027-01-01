@@ -67937,5 +67937,4993 @@
       "humanReviewedBy": "agent-verified",
       "humanReviewedAt": "2027-01-01"
     }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2011-cl-q1-a",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2011,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2011 CL Q1(a)",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-speciality-teas",
+    "questionText": "Explain why speciality teas are increasing in popularity.",
+    "stem": "Customers are becoming more selective when choosing tea as a beverage in cafes.",
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 2 reasons @ 4 marks each People wish to experiment / try out new things/ curiosity, Some teas may be healthier / higher in antioxidants. May prefer decaffeinated drinks People may like the taste, people travel more and may have tried these teas abroad Some teas are thought to have a detox / cleansing effect, more flavours / types available These teas are thought to be less dehydrating than regular teas and coffees, Some teas help to soothe digestive / stomach disorders,",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          4,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Reason 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Reason 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      4
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2011-cl-q1-b",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2011,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2011 CL Q1(b)",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-tea-types",
+    "questionText": "Name six different types of tea.",
+    "stem": "Customers are becoming more selective when choosing tea as a beverage in cafes.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 6 types @ 2 marks each Black, green, white, jasmine, Earl Grey, Assam, Darjeeling Pu-erh, rooibos, peppermint, camomile, Fennel, dandelion, ginseng, Fruit Apple, cranberry and orange Raspberry, lemon and ginger, etc",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Type 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Type 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Type 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Type 4",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-5",
+            "verbatim": "Type 5",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-6",
+            "verbatim": "Type 6",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      4
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2011-cl-q1-c",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2011,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2011 CL Q1(c)",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-tea-service",
+    "questionText": "Outline the guidelines that should be followed when making and serving: 1. a traditional tea and 2. a speciality tea.",
+    "stem": "Customers are becoming more selective when choosing tea as a beverage in cafes.",
+    "kind": "question",
+    "totalMarks": 14,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 7 points @ 2 marks each 1. a traditional tea Use fresh tea leaves / bags, Warm the teapot. Use once boiled water, use at boiling point, consider likes and dislikes -use correct quantities of tea per person, allow to brew /infuse for 5 minutes , Serve with milk, sugar, lemon 2. a speciality tea Follow instructions as given on packet, Use water that is off the boil for green tea and white tea, infuse for 2 / 3 minutes,, sweeten with honey, serve hot or cold if served cold add ice, serve fruit teas with lime or pieces of fresh fruit",
+        "marks": 14,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12,
+          14
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Point 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Point 4",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-5",
+            "verbatim": "Point 5",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-6",
+            "verbatim": "Point 6",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-7",
+            "verbatim": "Point 7",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ],
+        "contextNote": "The seven points cover both teas together."
+      }
+    ],
+    "schemePages": [
+      4,
+      5
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2011-cl-q1-d",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2011,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2011 CL Q1(d) — Advantages",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-tea-bags",
+    "questionText": "Give two advantages and two disadvantages of tea bags.",
+    "stem": "Customers are becoming more selective when choosing tea as a beverage in cafes.",
+    "practiceFocus": "Advantages",
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Advantages Expect 2 advantages @ 3 marks each 1. Prevent loose tea getting into cup / mug, already measured / portioned Allows people to cater for their own individual taste, 2.",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Advantage 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Advantage 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      5
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2011-cl-q1-d-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2011,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2011 CL Q1(d) — Disadvantages",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-tea-bags",
+    "questionText": "Give two advantages and two disadvantages of tea bags.",
+    "stem": "Customers are becoming more selective when choosing tea as a beverage in cafes.",
+    "practiceFocus": "Disadvantages",
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Disadvantages Expect 2 disadvantages @ 3 marks each 1. Flavour not as good as with loose tea, tea is more processed, Tea bags not fully biodegradable, creates mess as tea bags are discarded 2.",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Disadvantage 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Disadvantage 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      5
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2011-cl-q2-a",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2011,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2011 CL Q2(a) — Advantages",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-microwave-cooking",
+    "questionText": "Give two advantages and two disadvantages of using microwave cookers.",
+    "stem": "Microwave cookers are used in many Fast Food outlets.",
+    "practiceFocus": "Advantages",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Advantages Expect 2 advantages @ 2 marks each 1. Food cooks faster, easy to use for unskilled cooks, wide variety of microwave ready -meals available, food can be cooked in advance and simply reheated, 2. Energy efficient, useful for defrosting, melting, heating",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          2,
+          4
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Advantage 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Advantage 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      6
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2011-cl-q2-a-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2011,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2011 CL Q2(a) — Disadvantages",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-microwave-cooking",
+    "questionText": "Give two advantages and two disadvantages of using microwave cookers.",
+    "stem": "Microwave cookers are used in many Fast Food outlets.",
+    "practiceFocus": "Disadvantages",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Disadvantages Expect 2 disadvantages @ 2 marks each 1. Not suitable for all foods, food poisoning may occur if food is not piping hot, Microwaves can cook and reheat unevenly unless care is taken, don’t brown foods, 2. Hot spots can occur which might cause burning, high fat foods can burn easily Not all cooking containers are suitable for use in microwave cookers",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          2,
+          4
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Disadvantage 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Disadvantage 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      6
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2011-cl-q1-e",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2011,
+    "level": "common",
+    "section": "Q1",
+    "questionRef": "2011 CL Q1(e)",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-tea-storage",
+    "questionText": "Describe how loose tea should be stored.",
+    "stem": "Customers are becoming more selective when choosing tea as a beverage in cafes.",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 2 points @ 2 marks each Store in an airtight tin, Use the original packaging if airtight, Keep in a dry place",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          2,
+          4
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      5
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2011-cl-q2-b",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2011,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2011 CL Q2(b) — Suitable materials",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-microwave-materials",
+    "questionText": "Name three materials that are suitable for use in a microwave cooker and three materials that are unsuitable for use in a microwave cooker.",
+    "stem": "Microwave cookers are used in many Fast Food outlets.",
+    "practiceFocus": "Suitable materials",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Microwave materials",
+      "pages": [
+        4
+      ],
+      "regions": [
+        {
+          "p": 4,
+          "r": [
+            0.14952,
+            0.55938,
+            0.86691,
+            0.69359
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2011 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 6 @ 2 marks each SUITABLE MATERIALS 1. Glass, plastic, paper 2.Microwaveable cling film 3.Silicone",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Material 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Material 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Material 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      6
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2011-cl-q2-b-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2011,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2011 CL Q2(b) — Unsuitable materials",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-microwave-materials",
+    "questionText": "Name three materials that are suitable for use in a microwave cooker and three materials that are unsuitable for use in a microwave cooker.",
+    "stem": "Microwave cookers are used in many Fast Food outlets.",
+    "practiceFocus": "Unsuitable materials",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Microwave materials",
+      "pages": [
+        4
+      ],
+      "regions": [
+        {
+          "p": 4,
+          "r": [
+            0.14952,
+            0.55938,
+            0.86691,
+            0.69359
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2011 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 6 @ 2 marks each UNSUITABLE MATERIALS 1.Metals, gold / silver rimmed plates 2.Non-microwaveable cling film 3.Tin foil containers, some soft plastics",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Material 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Material 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Material 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      6
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2011-cl-q2-c",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2011,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2011 CL Q2(c)",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-microwave-cookware",
+    "questionText": "Explain why some cookware materials are not suitable for use in a microwave cooker.",
+    "stem": "Microwave cookers are used in many Fast Food outlets.",
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 2 points @ 3 marks each Metals are unsuitable as microwaves are reflected by them causing sparks and a risk of fire, some plastics may melt due to the heat of the food, Non microwaveable cling film may leach toxins on the food it is in contact with",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      6
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2011-cl-q2-d",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2011,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2011 CL Q2(d) — 1. making porridge",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-microwave-techniques",
+    "questionText": "Give clear instructions for each of the following using a microwave cooker, 1. making porridge, 2. defrosting a pork chop, 3. reheating a plated dinner and 4. melting chocolate.",
+    "stem": "Microwave cookers are used in many Fast Food outlets.",
+    "practiceFocus": "1. making porridge",
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "1. making porridge Expect 3 points @ 2 marks each Measure quantities, put into suitable container, cover, set power level, set time, cook, stop microwave cooker and stir during cooking, allow standing time",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Point 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      7
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2011-cl-q2-d-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2011,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2011 CL Q2(d) — 2. defrosting a pork chop",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-microwave-techniques",
+    "questionText": "Give clear instructions for each of the following using a microwave cooker, 1. making porridge, 2. defrosting a pork chop, 3. reheating a plated dinner and 4. melting chocolate.",
+    "stem": "Microwave cookers are used in many Fast Food outlets.",
+    "practiceFocus": "2. defrosting a pork chop",
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "2. defrosting a pork chop Expect 3 points @ 2 marks each Put meat in suitable container, cover, set reduced power level or defrost function, Set time, turn on, allow standing time",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Point 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      7
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2011-cl-q2-d-3",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2011,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2011 CL Q2(d) — 3. reheating a plated dinner",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-microwave-techniques",
+    "questionText": "Give clear instructions for each of the following using a microwave cooker, 1. making porridge, 2. defrosting a pork chop, 3. reheating a plated dinner and 4. melting chocolate.",
+    "stem": "Microwave cookers are used in many Fast Food outlets.",
+    "practiceFocus": "3. reheating a plated dinner",
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "3. reheating a plated dinner Expect 3 points @ 2 marks each Arrange so thickest food is on the outside, cover the food, set time, set power level, cook, move food around on plate if necessary, allow standing time",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Point 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      7
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2011-cl-q2-d-4",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2011,
+    "level": "common",
+    "section": "Q2",
+    "questionRef": "2011 CL Q2(d) — 4. melting chocolate",
+    "topicId": "lca-hotel-catering-and-tourism-0-0",
+    "conceptId": "lca-hotel-catering-and-tourism-microwave-techniques",
+    "questionText": "Give clear instructions for each of the following using a microwave cooker, 1. making porridge, 2. defrosting a pork chop, 3. reheating a plated dinner and 4. melting chocolate.",
+    "stem": "Microwave cookers are used in many Fast Food outlets.",
+    "practiceFocus": "4. melting chocolate",
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "4. melting chocolate Expect 3 points @ 2 marks each Put chocolate into suitable container, set time, set power level, cover Stop microwave and check chocolate is not burning, stir often,",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Point 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      7
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2011-cl-q3-a",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2011,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2011 CL Q3(a)",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-guest-list",
+    "questionText": "Suggest three other guests that should be included on the guest list.",
+    "stem": "Your class group has been asked to cater for a graduation celebration in your school. Each graduate may invite two guests.",
+    "kind": "question",
+    "totalMarks": 3,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 3 guests @ 1 mark each Principal, Deputy Principal, Chairperson / representative of Board of Management Parent’s representative, Chaplain, Teachers, etc,",
+        "marks": 3,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Guest 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Guest 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Guest 3",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      8
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2011-cl-q3-b",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2011,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2011 CL Q3(b)",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-graduation-invitation",
+    "questionText": "Design an invitation card for the celebration.",
+    "stem": "Your class group has been asked to cater for a graduation celebration in your school. Each graduate may invite two guests.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Invitation",
+      "pages": [
+        6
+      ],
+      "regions": [
+        {
+          "p": 6,
+          "r": [
+            0.14784,
+            0.36698,
+            0.89043,
+            0.63539
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2011 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Invitation Expect any 4 pieces of information @1 mark each Name of event, venue, date, time, r.s.v.p Format 2 marks",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Information 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Information 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Information 3",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Information 4",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-5",
+            "verbatim": "Format",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      8
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2011-cl-q3-c",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2011,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2011 CL Q3(c)",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-menu-planning",
+    "questionText": "Outline the factors that should be considered when planning the menu for the occasion.",
+    "stem": "Your class group has been asked to cater for a graduation celebration in your school. Each graduate may invite two guests.",
+    "kind": "question",
+    "totalMarks": 18,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 6 factors @ 3 marks each Time available to cook the meal, culinary skills, number of people attending, Budget / cost of ingredients, equipment/ space available, type of service table / buffet, Special diets / allergies, likes and dislikes, time of the day / year, Vary ingredients/ texture/ colour / cooking methods, etc,",
+        "marks": 18,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9,
+          12,
+          15,
+          18
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Factor 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Factor 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Factor 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Factor 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-5",
+            "verbatim": "Factor 5",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-6",
+            "verbatim": "Factor 6",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      8
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2011-cl-q3-d",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2011,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2011 CL Q3(d) — Cover Page",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-souvenir-menu",
+    "questionText": "Plan a three course souvenir menu for the occasion.",
+    "stem": "Your class group has been asked to cater for a graduation celebration in your school. Each graduate may invite two guests.",
+    "practiceFocus": "Cover Page",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Cover Page and Menu",
+      "pages": [
+        7
+      ],
+      "regions": [
+        {
+          "p": 7,
+          "r": [
+            0.10248,
+            0.30404,
+            0.87027,
+            0.70071
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2011 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Souvenir aspect @ 2 marks Format @ 2 marks",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          2,
+          4
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Souvenir aspect",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Format",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      9
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2011-cl-q3-d-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2011,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2011 CL Q3(d) — Menu",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-souvenir-menu",
+    "questionText": "Plan a three course souvenir menu for the occasion.",
+    "stem": "Your class group has been asked to cater for a graduation celebration in your school. Each graduate may invite two guests.",
+    "practiceFocus": "Menu",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Cover Page and Menu",
+      "pages": [
+        7
+      ],
+      "regions": [
+        {
+          "p": 7,
+          "r": [
+            0.10248,
+            0.30404,
+            0.87027,
+            0.70071
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2011 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 10,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect a three course menu Starter @ 2 marks Main course @ 4 marks Dessert @ 2 marks Balance @ 2 marks",
+        "marks": 10,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Starter",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Main course",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Dessert",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Balance",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      9
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2011-cl-q3-e",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2011,
+    "level": "common",
+    "section": "Q3",
+    "questionRef": "2011 CL Q3(e)",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-graduation-celebration",
+    "questionText": "Suggest three other ways of making the event a more enjoyable and memorable occasion.",
+    "stem": "Your class group has been asked to cater for a graduation celebration in your school. Each graduate may invite two guests.",
+    "kind": "question",
+    "totalMarks": 9,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 3 ways @ 3 marks each Banners/ decorations, slide show / display of photographs from 1sy yr on, Photographer, lively music,",
+        "marks": 9,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Way 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Way 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Way 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      9
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2011-cl-q4-a",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2011,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2011 CL Q4(a)",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-soup-of-the-day",
+    "questionText": "Explain what is meant by ‘Soup of the day’.",
+    "stem": "Soup is often referred to as ‘Soup of the day’ on a menu.",
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 1 point @ 6 marks Term used on menus to refer to any type of soup, used when the type of soup offered varies daily",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          6
+        ]
+      }
+    ],
+    "schemePages": [
+      10
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2011-cl-q4-b",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2011,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2011 CL Q4(b) — Seasoning",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-soup-seasoning",
+    "questionText": "1. Suggest appropriate seasoning for this soup.",
+    "stem": "The following is a recipe for White Winter Vegetable soup. 1 small onion 200g parsnip 300g celeriac 1 small potato 25g butter 25g flour 400ml homemade chicken stock 100ml milk Seasoning",
+    "practiceFocus": "Seasoning",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Salt, pepper.",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      10
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2011-cl-q4-b-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2011,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2011 CL Q4(b) — Garnish",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-soup-presentation",
+    "questionText": "2. Suggest a garnish and an accompaniment for the soup.",
+    "stem": "The following is a recipe for White Winter Vegetable soup. 1 small onion 200g parsnip 300g celeriac 1 small potato 25g butter 25g flour 400ml homemade chicken stock 100ml milk Seasoning",
+    "practiceFocus": "Garnish",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 1 garnish @ 2 marks Garnish",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      10
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2011-cl-q4-b-3",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2011,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2011 CL Q4(b) — Accompaniment",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-soup-presentation",
+    "questionText": "2. Suggest a garnish and an accompaniment for the soup.",
+    "stem": "The following is a recipe for White Winter Vegetable soup. 1 small onion 200g parsnip 300g celeriac 1 small potato 25g butter 25g flour 400ml homemade chicken stock 100ml milk Seasoning",
+    "practiceFocus": "Accompaniment",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 1 accompaniment @ 2 marks Accompaniment",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      10
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2011-cl-q4-b-4",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2011,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2011 CL Q4(b) — Modification",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-soup-modifications",
+    "questionText": "3. Explain how the ingredients for the soup could be modified to suit: 1. a lacto- vegetarian and 2. a coeliac.",
+    "stem": "The following is a recipe for White Winter Vegetable soup. 1 small onion 200g parsnip 300g celeriac 1 small potato 25g butter 25g flour 400ml homemade chicken stock 100ml milk Seasoning",
+    "practiceFocus": "Modification",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Modification",
+      "pages": [
+        8
+      ],
+      "regions": [
+        {
+          "p": 8,
+          "r": [
+            0.14952,
+            0.65439,
+            0.86859,
+            0.89786
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2011 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 9,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 3 modifications @ 3 marks each MODIFICATION Lacto-vegetarian Omit chicken stock, replace with vegetable stock or water Coeliac Omit wheat flour, replace with corn flour use potato to thicken",
+        "marks": 9,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Modification 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Modification 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Modification 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ],
+        "contextNote": "The three modifications cover the two diets together."
+      }
+    ],
+    "schemePages": [
+      10
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2011-cl-q4-c",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2011,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2011 CL Q4(c) — Sauté",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-cookery-terms",
+    "questionText": "Explain the following terms – Sauté, Roux and Blend.",
+    "stem": "Soup is often referred to as ‘Soup of the day’ on a menu.",
+    "practiceFocus": "Sauté",
+    "kind": "question",
+    "totalMarks": 5,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect explanation @ 5 marks Sauté Term used to describe cooking in a little oil or butter to gently soften, sweat vegetables Used when making soup- develops flavour",
+        "marks": 5,
+        "permittedMarks": [
+          0,
+          5
+        ]
+      }
+    ],
+    "schemePages": [
+      11
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2011-cl-q4-c-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2011,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2011 CL Q4(c) — Roux",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-cookery-terms",
+    "questionText": "Explain the following terms – Sauté, Roux and Blend.",
+    "stem": "Soup is often referred to as ‘Soup of the day’ on a menu.",
+    "practiceFocus": "Roux",
+    "kind": "question",
+    "totalMarks": 5,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect explanation @ 5 marks Roux Equal quantities of fat (butter / marg) and flour- used to thicken sauces and soups",
+        "marks": 5,
+        "permittedMarks": [
+          0,
+          5
+        ]
+      }
+    ],
+    "schemePages": [
+      11
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2011-cl-q4-c-3",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2011,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2011 CL Q4(c) — Blend",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-cookery-terms",
+    "questionText": "Explain the following terms – Sauté, Roux and Blend.",
+    "stem": "Soup is often referred to as ‘Soup of the day’ on a menu.",
+    "practiceFocus": "Blend",
+    "kind": "question",
+    "totalMarks": 5,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect explanation @ 5 marks Blend Removal of lumps- making a mixture smooth- i.e. corn flour and liquid Cooked vegetables pureed using a liquidiser / hand blender",
+        "marks": 5,
+        "permittedMarks": [
+          0,
+          5
+        ]
+      }
+    ],
+    "schemePages": [
+      11
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2011-cl-q4-d",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2011,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2011 CL Q4(d) — Ingredients",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-chicken-stock",
+    "questionText": "Give the ingredients and the instructions for making chicken stock.",
+    "stem": "Soup is often referred to as ‘Soup of the day’ on a menu.",
+    "practiceFocus": "Ingredients",
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect any 2 ingredients @ 3 mark each Ingredients Chicken bones,water salt, peppercorns, onion, root vegetable, e.g. carrot Celery, herbs, bouquet garni, thyme, parsley, bay leaf, chicken stock cube",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Ingredient 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Ingredient 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      11
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2011-cl-q4-d-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2011,
+    "level": "common",
+    "section": "Q4",
+    "questionRef": "2011 CL Q4(d) — Instructions",
+    "topicId": "lca-hotel-catering-and-tourism-1-0",
+    "conceptId": "lca-hotel-catering-and-tourism-chicken-stock",
+    "questionText": "Give the ingredients and the instructions for making chicken stock.",
+    "stem": "Soup is often referred to as ‘Soup of the day’ on a menu.",
+    "practiceFocus": "Instructions",
+    "kind": "question",
+    "totalMarks": 8,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect any 2 points @ 4 marks each Instructions Stock depending on the ingredients must be correctly made.",
+        "marks": 8,
+        "permittedMarks": [
+          0,
+          4,
+          8
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      11
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2011-cl-q5-a",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2011,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2011 CL Q5(a) — a concert venue",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-irish-attractions",
+    "questionText": "Give one example of each of the following Irish tourist attractions.",
+    "stem": "Many national and local organisations hold special events during National Heritage Week to highlight tourist attractions in Ireland.",
+    "practiceFocus": "a concert venue",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Tourist attractions",
+      "pages": [
+        10
+      ],
+      "regions": [
+        {
+          "p": 10,
+          "r": [
+            0.11424,
+            0.19596,
+            0.86691,
+            0.42399
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2011 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "a concert venue Accept any venue @ 2 marks",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      12
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2011-cl-q5-a-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2011,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2011 CL Q5(a) — a heritage site",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-irish-attractions",
+    "questionText": "Give one example of each of the following Irish tourist attractions.",
+    "stem": "Many national and local organisations hold special events during National Heritage Week to highlight tourist attractions in Ireland.",
+    "practiceFocus": "a heritage site",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Tourist attractions",
+      "pages": [
+        10
+      ],
+      "regions": [
+        {
+          "p": 10,
+          "r": [
+            0.11424,
+            0.19596,
+            0.86691,
+            0.42399
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2011 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "a heritage site Accept any heritage site @ 2 marks",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      12
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2011-cl-q5-a-3",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2011,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2011 CL Q5(a) — an offshore attraction",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-irish-attractions",
+    "questionText": "Give one example of each of the following Irish tourist attractions.",
+    "stem": "Many national and local organisations hold special events during National Heritage Week to highlight tourist attractions in Ireland.",
+    "practiceFocus": "an offshore attraction",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Tourist attractions",
+      "pages": [
+        10
+      ],
+      "regions": [
+        {
+          "p": 10,
+          "r": [
+            0.11424,
+            0.19596,
+            0.86691,
+            0.42399
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2011 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "an offshore attraction Accept any offshore attraction @ 2 marks",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      12
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2011-cl-q5-a-4",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2011,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2011 CL Q5(a) — a National Park or Reserve",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-irish-attractions",
+    "questionText": "Give one example of each of the following Irish tourist attractions.",
+    "stem": "Many national and local organisations hold special events during National Heritage Week to highlight tourist attractions in Ireland.",
+    "practiceFocus": "a National Park or Reserve",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Tourist attractions",
+      "pages": [
+        10
+      ],
+      "regions": [
+        {
+          "p": 10,
+          "r": [
+            0.11424,
+            0.19596,
+            0.86691,
+            0.42399
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2011 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "a National Park or Reserve Accept any National park/ reserve @ 2 marks",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      12
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2011-cl-q5-a-5",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2011,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2011 CL Q5(a) — a Museum or Gallery",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-irish-attractions",
+    "questionText": "Give one example of each of the following Irish tourist attractions.",
+    "stem": "Many national and local organisations hold special events during National Heritage Week to highlight tourist attractions in Ireland.",
+    "practiceFocus": "a Museum or Gallery",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Tourist attractions",
+      "pages": [
+        10
+      ],
+      "regions": [
+        {
+          "p": 10,
+          "r": [
+            0.11424,
+            0.19596,
+            0.86691,
+            0.42399
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2011 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "a Museum or Gallery Accept any museum / gallery @ 2 marks",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      12
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2011-cl-q5-a-6",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2011,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2011 CL Q5(a) — a walking trail",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-irish-attractions",
+    "questionText": "Give one example of each of the following Irish tourist attractions.",
+    "stem": "Many national and local organisations hold special events during National Heritage Week to highlight tourist attractions in Ireland.",
+    "practiceFocus": "a walking trail",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Tourist attractions",
+      "pages": [
+        10
+      ],
+      "regions": [
+        {
+          "p": 10,
+          "r": [
+            0.11424,
+            0.19596,
+            0.86691,
+            0.42399
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2011 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "a walking trail Accept any walking trail @ 2 marks",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      12
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2011-cl-q5-b",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2011,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2011 CL Q5(b) — Tourist attraction 1",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-heritage-promotion",
+    "questionText": "Write a promotional paragraph on any two tourist attractions that could be included in the National Heritage Week events guide.",
+    "stem": "Many national and local organisations hold special events during National Heritage Week to highlight tourist attractions in Ireland.",
+    "practiceFocus": "Tourist attraction 1",
+    "kind": "question",
+    "totalMarks": 7,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect name of attraction @ 3 marks Expect 2 points @ 2 marks each",
+        "marks": 7,
+        "permittedMarks": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Name of attraction",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Point 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      12
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2011-cl-q5-b-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2011,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2011 CL Q5(b) — Tourist attraction 2",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-heritage-promotion",
+    "questionText": "Write a promotional paragraph on any two tourist attractions that could be included in the National Heritage Week events guide.",
+    "stem": "Many national and local organisations hold special events during National Heritage Week to highlight tourist attractions in Ireland.",
+    "practiceFocus": "Tourist attraction 2",
+    "kind": "question",
+    "totalMarks": 7,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect name of attraction @ 3 marks Expect 2 points @ 2 marks each",
+        "marks": 7,
+        "permittedMarks": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Name of attraction",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Point 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      12
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2011-cl-q5-c",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2011,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2011 CL Q5(c)",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-heritage-site",
+    "questionText": "Outline the information a tourist would need to successfully plan a visit to a heritage site.",
+    "stem": "Many national and local organisations hold special events during National Heritage Week to highlight tourist attractions in Ireland.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 4 points @ 3 marks each Map of the area/ directions to the heritage site, opening/ closing times of the site, Car parking facilities, availability of public transport, public transport timetable, Access for those with disabilities, cost of entry, cafe / restaurant, toilet facilities, Indoor or outdoor site, etc",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Point 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Point 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      13
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2011-cl-q5-d",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2011,
+    "level": "common",
+    "section": "Q5",
+    "questionRef": "2011 CL Q5(d)",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-heritage-presentations",
+    "questionText": "Explain why interactive audio and visual presentations are often provided in visitors’ centres at heritage sites.",
+    "stem": "Many national and local organisations hold special events during National Heritage Week to highlight tourist attractions in Ireland.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 3 points @ 4 marks each Helps visitors understanding of the significance of the site, provides enjoyment, Provides an activity for children, Provides an activity if the weather is wet Useful for people with disabilities who may not be able to access the site, etc",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          4,
+          8,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Point 3",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      13
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2011-cl-q6-a",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2011,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2011 CL Q6(a) — pps",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-holiday-terms",
+    "questionText": "Explain the following terms used in the advertisement.",
+    "stem": "The following advertisement appeared in the travel supplement of a national newspaper. COSTA DEL SOL, SPAIN, 7 nights, €615 pps, 3*, 2 bed, S / C apartment, sun terrace, air-conditioning, swimming pool, free nightly entertainment programme, 2 mins walk to shops and beach, children under 2 free, direct flights from Ireland, price pps includes taxes, charges and transfers.",
+    "practiceFocus": "pps",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect explanation @ 2 marks pps per person sharing",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      14
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2011-cl-q6-a-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2011,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2011 CL Q6(a) — 3*",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-holiday-terms",
+    "questionText": "Explain the following terms used in the advertisement.",
+    "stem": "The following advertisement appeared in the travel supplement of a national newspaper. COSTA DEL SOL, SPAIN, 7 nights, €615 pps, 3*, 2 bed, S / C apartment, sun terrace, air-conditioning, swimming pool, free nightly entertainment programme, 2 mins walk to shops and beach, children under 2 free, direct flights from Ireland, price pps includes taxes, charges and transfers.",
+    "practiceFocus": "3*",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect explanation @ 2 marks 3* three star, system used to grade hotels and accommodation",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      14
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2011-cl-q6-a-3",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2011,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2011 CL Q6(a) — S / C",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-holiday-terms",
+    "questionText": "Explain the following terms used in the advertisement.",
+    "stem": "The following advertisement appeared in the travel supplement of a national newspaper. COSTA DEL SOL, SPAIN, 7 nights, €615 pps, 3*, 2 bed, S / C apartment, sun terrace, air-conditioning, swimming pool, free nightly entertainment programme, 2 mins walk to shops and beach, children under 2 free, direct flights from Ireland, price pps includes taxes, charges and transfers.",
+    "practiceFocus": "S / C",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect explanation @ 2 marks S / C Self catering / facilities available for cooking",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      14
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2011-cl-q6-a-4",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2011,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2011 CL Q6(a) — includes taxes, charges and transfers",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-holiday-terms",
+    "questionText": "Explain the following terms used in the advertisement.",
+    "stem": "The following advertisement appeared in the travel supplement of a national newspaper. COSTA DEL SOL, SPAIN, 7 nights, €615 pps, 3*, 2 bed, S / C apartment, sun terrace, air-conditioning, swimming pool, free nightly entertainment programme, 2 mins walk to shops and beach, children under 2 free, direct flights from Ireland, price pps includes taxes, charges and transfers.",
+    "practiceFocus": "includes taxes, charges and transfers",
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect explanation @ 6 marks includes taxes, charges and transfers",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          6
+        ]
+      }
+    ],
+    "schemePages": [
+      14
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2011-cl-q6-b",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2011,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2011 CL Q6(b)",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-family-holidays",
+    "questionText": "Explain why a family of two adults and two children might select this holiday.",
+    "stem": "The following advertisement appeared in the travel supplement of a national newspaper. COSTA DEL SOL, SPAIN, 7 nights, €615 pps, 3*, 2 bed, S / C apartment, sun terrace, air-conditioning, swimming pool, free nightly entertainment programme, 2 mins walk to shops and beach, children under 2 free, direct flights from Ireland, price pps includes taxes, charges and transfers.",
+    "kind": "question",
+    "totalMarks": 21,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 7 reasons @ 3 marks each 2 bedroom, self catering, air conditioning, swimming pool, free nightly entertainment, Near shops and beach, children under 2 free, direct flights, transfers included",
+        "marks": 21,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9,
+          12,
+          15,
+          18,
+          21
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Reason 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Reason 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Reason 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Reason 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-5",
+            "verbatim": "Reason 5",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-6",
+            "verbatim": "Reason 6",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-7",
+            "verbatim": "Reason 7",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      14
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2011-cl-q6-c",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2011,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2011 CL Q6(c)",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-holiday-essentials",
+    "questionText": "List the essential and important items the family should take with them on holiday.",
+    "stem": "The following advertisement appeared in the travel supplement of a national newspaper. COSTA DEL SOL, SPAIN, 7 nights, €615 pps, 3*, 2 bed, S / C apartment, sun terrace, air-conditioning, swimming pool, free nightly entertainment programme, 2 mins walk to shops and beach, children under 2 free, direct flights from Ireland, price pps includes taxes, charges and transfers. Explain why a family of two adults and two children might select this holiday.",
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 3 items @ 2 marks each Passport, money / credit / debit cards, tickets, medication, clothes, Baby food (if needed),",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Item 1",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Item 2",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Item 3",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      15
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2011-cl-q6-d",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2011,
+    "level": "common",
+    "section": "Q6",
+    "questionRef": "2011 CL Q6(d)",
+    "topicId": "lca-hotel-catering-and-tourism-2-0",
+    "conceptId": "lca-hotel-catering-and-tourism-holiday-value",
+    "questionText": "Suggest some ways in which a family could get value for money when planning a holiday.",
+    "stem": "The following advertisement appeared in the travel supplement of a national newspaper. COSTA DEL SOL, SPAIN, 7 nights, €615 pps, 3*, 2 bed, S / C apartment, sun terrace, air-conditioning, swimming pool, free nightly entertainment programme, 2 mins walk to shops and beach, children under 2 free, direct flights from Ireland, price pps includes taxes, charges and transfers.",
+    "kind": "question",
+    "totalMarks": 11,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 2 developed points 1 point @ 6 marks 1 point @ 5 marks Shop around for best prices when booking, Take advantage of family rates / tickets Travel / visit during off peak times, choose self catering options, Avoid buying holiday clothes / sun creams on holiday Stock up during sales / at home, Use money off coupons / discount cards, etc",
+        "marks": 11,
+        "permittedMarks": [
+          0,
+          5,
+          6,
+          11
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Developed point 1",
+            "marks": 6,
+            "permittedMarks": [
+              0,
+              6
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Developed point 2",
+            "marks": 5,
+            "permittedMarks": [
+              0,
+              5
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      15
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2011-cl-q7-a",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2011,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2011 CL Q7(a)",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-weight-and-health",
+    "questionText": "Outline the health problems commonly associated with being overweight.",
+    "stem": "Health professionals warn that overweight and obesity can cause serious health problems.",
+    "kind": "question",
+    "totalMarks": 12,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 4 points @ 3 marks each Coronary heart disease, high blood pressure, diabetes, gallstones, joint / back pain, Arthritis, mobility problems, low self esteem",
+        "marks": 12,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9,
+          12
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Point 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Point 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      16
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2011-cl-q7-b",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2011,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2011 CL Q7(b)",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-dietary-guidelines",
+    "questionText": "Outline the dietary guidelines that should be followed in order to reduce the risk of obesity.",
+    "stem": "Health professionals warn that overweight and obesity can cause serious health problems.",
+    "kind": "question",
+    "totalMarks": 15,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 5 points @ 3 marks each Choose low fat alternatives e.g. milk / cheese, Cut visible fat off meat, Eat more white fish and chicken Grill /bake /steam instead of frying/ drain excess fat off when cooking, Reduce sugary high fat snack foods, increase intake of vegetables, increase fibre, Eat regular balanced meals, include low g.i. foods, reduce fizzy drinks, etc",
+        "marks": 15,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9,
+          12,
+          15
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Point 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Point 4",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-5",
+            "verbatim": "Point 5",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      16
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2011-cl-q7-c",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2011,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2011 CL Q7(c)",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-dinner-menu",
+    "questionText": "Plan a two course dinner menu for an overweight adult aiming to achieve a healthy weight.",
+    "stem": "Health professionals warn that overweight and obesity can cause serious health problems.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Menu",
+      "pages": [
+        15
+      ],
+      "regions": [
+        {
+          "p": 15,
+          "r": [
+            0.10752,
+            0.09264,
+            0.87195,
+            0.53919
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2011 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 14,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Menu Expect a two course meal Starter / Dessert @ 2 marks Main course @ 4 marks Menu related to diet @ 4 marks Balance @ 2 marks Format @ 2 marks",
+        "marks": 14,
+        "permittedMarks": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          12,
+          14
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Starter / Dessert",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Main course",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Menu related to diet",
+            "marks": 4,
+            "permittedMarks": [
+              0,
+              4
+            ]
+          },
+          {
+            "id": "part-4",
+            "verbatim": "Balance",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          },
+          {
+            "id": "part-5",
+            "verbatim": "Format",
+            "marks": 2,
+            "permittedMarks": [
+              0,
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      17
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2011-cl-q7-d",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2011,
+    "level": "common",
+    "section": "Q7",
+    "questionRef": "2011 CL Q7(d)",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-menu-evaluation",
+    "questionText": "Evaluate the nutritive and the dietary value of the menu you have planned.",
+    "stem": "Health professionals warn that overweight and obesity can cause serious health problems. Plan a two course dinner menu for an overweight adult aiming to achieve a healthy weight.",
+    "kind": "question",
+    "totalMarks": 9,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 3 points @ 3 marks each",
+        "marks": 9,
+        "permittedMarks": [
+          0,
+          3,
+          6,
+          9
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-3",
+            "verbatim": "Point 3",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      17
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2011-cl-q8-a",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2011,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2011 CL Q8(a) — Italy · Dish",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-beef-and-lamb",
+    "questionText": "Name a different beef or lamb dish associated with each of the following countries and suggest a different accompaniment for each dish.",
+    "stem": "The high quality of Irish beef and lamb is recognised at home and abroad.",
+    "practiceFocus": "Italy · Dish",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Dishes and accompaniments",
+      "pages": [
+        16
+      ],
+      "regions": [
+        {
+          "p": 16,
+          "r": [
+            0.14952,
+            0.15202,
+            0.86691,
+            0.43943
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2011 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect dish @ 2 marks",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      18
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2011-cl-q8-a-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2011,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2011 CL Q8(a) — Italy · Accompaniment",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-beef-and-lamb",
+    "questionText": "Name a different beef or lamb dish associated with each of the following countries and suggest a different accompaniment for each dish.",
+    "stem": "The high quality of Irish beef and lamb is recognised at home and abroad.",
+    "practiceFocus": "Italy · Accompaniment",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Dishes and accompaniments",
+      "pages": [
+        16
+      ],
+      "regions": [
+        {
+          "p": 16,
+          "r": [
+            0.14952,
+            0.15202,
+            0.86691,
+            0.43943
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2011 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect accompaniment @ 2 marks",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      18
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2011-cl-q8-a-3",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2011,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2011 CL Q8(a) — China · Dish",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-beef-and-lamb",
+    "questionText": "Name a different beef or lamb dish associated with each of the following countries and suggest a different accompaniment for each dish.",
+    "stem": "The high quality of Irish beef and lamb is recognised at home and abroad.",
+    "practiceFocus": "China · Dish",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Dishes and accompaniments",
+      "pages": [
+        16
+      ],
+      "regions": [
+        {
+          "p": 16,
+          "r": [
+            0.14952,
+            0.15202,
+            0.86691,
+            0.43943
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2011 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect dish @ 2 marks",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      18
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2011-cl-q8-a-4",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2011,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2011 CL Q8(a) — China · Accompaniment",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-beef-and-lamb",
+    "questionText": "Name a different beef or lamb dish associated with each of the following countries and suggest a different accompaniment for each dish.",
+    "stem": "The high quality of Irish beef and lamb is recognised at home and abroad.",
+    "practiceFocus": "China · Accompaniment",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Dishes and accompaniments",
+      "pages": [
+        16
+      ],
+      "regions": [
+        {
+          "p": 16,
+          "r": [
+            0.14952,
+            0.15202,
+            0.86691,
+            0.43943
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2011 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect accompaniment @ 2 marks",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      18
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2011-cl-q8-a-5",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2011,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2011 CL Q8(a) — Mexico · Dish",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-beef-and-lamb",
+    "questionText": "Name a different beef or lamb dish associated with each of the following countries and suggest a different accompaniment for each dish.",
+    "stem": "The high quality of Irish beef and lamb is recognised at home and abroad.",
+    "practiceFocus": "Mexico · Dish",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Dishes and accompaniments",
+      "pages": [
+        16
+      ],
+      "regions": [
+        {
+          "p": 16,
+          "r": [
+            0.14952,
+            0.15202,
+            0.86691,
+            0.43943
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2011 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect dish @ 2 marks",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      18
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2011-cl-q8-a-6",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2011,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2011 CL Q8(a) — Mexico · Accompaniment",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-beef-and-lamb",
+    "questionText": "Name a different beef or lamb dish associated with each of the following countries and suggest a different accompaniment for each dish.",
+    "stem": "The high quality of Irish beef and lamb is recognised at home and abroad.",
+    "practiceFocus": "Mexico · Accompaniment",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Dishes and accompaniments",
+      "pages": [
+        16
+      ],
+      "regions": [
+        {
+          "p": 16,
+          "r": [
+            0.14952,
+            0.15202,
+            0.86691,
+            0.43943
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2011 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect accompaniment @ 2 marks",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      18
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2011-cl-q8-a-7",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2011,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2011 CL Q8(a) — India · Dish",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-beef-and-lamb",
+    "questionText": "Name a different beef or lamb dish associated with each of the following countries and suggest a different accompaniment for each dish.",
+    "stem": "The high quality of Irish beef and lamb is recognised at home and abroad.",
+    "practiceFocus": "India · Dish",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Dishes and accompaniments",
+      "pages": [
+        16
+      ],
+      "regions": [
+        {
+          "p": 16,
+          "r": [
+            0.14952,
+            0.15202,
+            0.86691,
+            0.43943
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2011 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect dish @ 2 marks",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      18
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2011-cl-q8-a-8",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2011,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2011 CL Q8(a) — India · Accompaniment",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-beef-and-lamb",
+    "questionText": "Name a different beef or lamb dish associated with each of the following countries and suggest a different accompaniment for each dish.",
+    "stem": "The high quality of Irish beef and lamb is recognised at home and abroad.",
+    "practiceFocus": "India · Accompaniment",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Dishes and accompaniments",
+      "pages": [
+        16
+      ],
+      "regions": [
+        {
+          "p": 16,
+          "r": [
+            0.14952,
+            0.15202,
+            0.86691,
+            0.43943
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2011 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect accompaniment @ 2 marks",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      18
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2011-cl-q8-a-9",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2011,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2011 CL Q8(a) — England · Dish",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-beef-and-lamb",
+    "questionText": "Name a different beef or lamb dish associated with each of the following countries and suggest a different accompaniment for each dish.",
+    "stem": "The high quality of Irish beef and lamb is recognised at home and abroad.",
+    "practiceFocus": "England · Dish",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Dishes and accompaniments",
+      "pages": [
+        16
+      ],
+      "regions": [
+        {
+          "p": 16,
+          "r": [
+            0.14952,
+            0.15202,
+            0.86691,
+            0.43943
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2011 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect dish @ 2 marks",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      18
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2011-cl-q8-a-10",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2011,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2011 CL Q8(a) — England · Accompaniment",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-beef-and-lamb",
+    "questionText": "Name a different beef or lamb dish associated with each of the following countries and suggest a different accompaniment for each dish.",
+    "stem": "The high quality of Irish beef and lamb is recognised at home and abroad.",
+    "practiceFocus": "England · Accompaniment",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Dishes and accompaniments",
+      "pages": [
+        16
+      ],
+      "regions": [
+        {
+          "p": 16,
+          "r": [
+            0.14952,
+            0.15202,
+            0.86691,
+            0.43943
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2011 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect accompaniment @ 2 marks",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      18
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2011-cl-q8-b",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2011,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2011 CL Q8(b) — Medium",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-cooking-meat",
+    "questionText": "Explain what is meant by the terms ‘medium’ and ‘rare’ when cooking meat.",
+    "stem": "The high quality of Irish beef and lamb is recognised at home and abroad.",
+    "practiceFocus": "Medium",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect explanation @ 4 marks Medium Term used to describe a stage in the cooking of beef and lamb, inside of the meat is slightly pink",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          4
+        ]
+      }
+    ],
+    "schemePages": [
+      18
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2011-cl-q8-b-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2011,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2011 CL Q8(b) — Rare",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-cooking-meat",
+    "questionText": "Explain what is meant by the terms ‘medium’ and ‘rare’ when cooking meat.",
+    "stem": "The high quality of Irish beef and lamb is recognised at home and abroad.",
+    "practiceFocus": "Rare",
+    "kind": "question",
+    "totalMarks": 4,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect explanation @ 4 marks Rare Term used to describe a stage in the cooking of beef and lamb, inside of the meat is pink",
+        "marks": 4,
+        "permittedMarks": [
+          0,
+          4
+        ]
+      }
+    ],
+    "schemePages": [
+      18
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2011-cl-q8-c",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2011,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2011 CL Q8(c) — Soy sauce",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-ingredient-uses",
+    "questionText": "Suggest a different use for each of the following.",
+    "stem": "The high quality of Irish beef and lamb is recognised at home and abroad.",
+    "practiceFocus": "Soy sauce",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Ingredients and uses",
+      "pages": [
+        17
+      ],
+      "regions": [
+        {
+          "p": 17,
+          "r": [
+            0.11424,
+            0.10808,
+            0.86691,
+            0.52969
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2011 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect a different use for each @ 2 marks each",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      19
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2011-cl-q8-c-2",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2011,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2011 CL Q8(c) — Olive oil",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-ingredient-uses",
+    "questionText": "Suggest a different use for each of the following.",
+    "stem": "The high quality of Irish beef and lamb is recognised at home and abroad.",
+    "practiceFocus": "Olive oil",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Ingredients and uses",
+      "pages": [
+        17
+      ],
+      "regions": [
+        {
+          "p": 17,
+          "r": [
+            0.11424,
+            0.10808,
+            0.86691,
+            0.52969
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2011 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect a different use for each @ 2 marks each",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      19
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2011-cl-q8-c-3",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2011,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2011 CL Q8(c) — Coriander",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-ingredient-uses",
+    "questionText": "Suggest a different use for each of the following.",
+    "stem": "The high quality of Irish beef and lamb is recognised at home and abroad.",
+    "practiceFocus": "Coriander",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Ingredients and uses",
+      "pages": [
+        17
+      ],
+      "regions": [
+        {
+          "p": 17,
+          "r": [
+            0.11424,
+            0.10808,
+            0.86691,
+            0.52969
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2011 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect a different use for each @ 2 marks each",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      19
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2011-cl-q8-c-4",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2011,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2011 CL Q8(c) — Tomato puree",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-ingredient-uses",
+    "questionText": "Suggest a different use for each of the following.",
+    "stem": "The high quality of Irish beef and lamb is recognised at home and abroad.",
+    "practiceFocus": "Tomato puree",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Ingredients and uses",
+      "pages": [
+        17
+      ],
+      "regions": [
+        {
+          "p": 17,
+          "r": [
+            0.11424,
+            0.10808,
+            0.86691,
+            0.52969
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2011 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect a different use for each @ 2 marks each",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      19
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2011-cl-q8-c-5",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2011,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2011 CL Q8(c) — Honey",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-ingredient-uses",
+    "questionText": "Suggest a different use for each of the following.",
+    "stem": "The high quality of Irish beef and lamb is recognised at home and abroad.",
+    "practiceFocus": "Honey",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Ingredients and uses",
+      "pages": [
+        17
+      ],
+      "regions": [
+        {
+          "p": 17,
+          "r": [
+            0.11424,
+            0.10808,
+            0.86691,
+            0.52969
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2011 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect a different use for each @ 2 marks each",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      19
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2011-cl-q8-c-6",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2011,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2011 CL Q8(c) — Salsa",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-ingredient-uses",
+    "questionText": "Suggest a different use for each of the following.",
+    "stem": "The high quality of Irish beef and lamb is recognised at home and abroad.",
+    "practiceFocus": "Salsa",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Ingredients and uses",
+      "pages": [
+        17
+      ],
+      "regions": [
+        {
+          "p": 17,
+          "r": [
+            0.11424,
+            0.10808,
+            0.86691,
+            0.52969
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2011 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect a different use for each @ 2 marks each",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      19
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2011-cl-q8-c-7",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2011,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2011 CL Q8(c) — Pesto",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-ingredient-uses",
+    "questionText": "Suggest a different use for each of the following.",
+    "stem": "The high quality of Irish beef and lamb is recognised at home and abroad.",
+    "practiceFocus": "Pesto",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Ingredients and uses",
+      "pages": [
+        17
+      ],
+      "regions": [
+        {
+          "p": 17,
+          "r": [
+            0.11424,
+            0.10808,
+            0.86691,
+            0.52969
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2011 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect a different use for each @ 2 marks each",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      19
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2011-cl-q8-c-8",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2011,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2011 CL Q8(c) — Ginger",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-ingredient-uses",
+    "questionText": "Suggest a different use for each of the following.",
+    "stem": "The high quality of Irish beef and lamb is recognised at home and abroad.",
+    "practiceFocus": "Ginger",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Ingredients and uses",
+      "pages": [
+        17
+      ],
+      "regions": [
+        {
+          "p": 17,
+          "r": [
+            0.11424,
+            0.10808,
+            0.86691,
+            0.52969
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2011 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect a different use for each @ 2 marks each",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      19
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
+  },
+  {
+    "id": "lca-hotel-catering-and-tourism-2011-cl-q8-d",
+    "subjectId": "lca-hotel-catering-and-tourism",
+    "year": 2011,
+    "level": "common",
+    "section": "Q8",
+    "questionRef": "2011 CL Q8(d)",
+    "topicId": "lca-hotel-catering-and-tourism-3-0",
+    "conceptId": "lca-hotel-catering-and-tourism-quality-assurance",
+    "questionText": "What information does this symbol convey?",
+    "stem": "The high quality of Irish beef and lamb is recognised at home and abroad.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Symbol",
+      "pages": [
+        17
+      ],
+      "regions": [
+        {
+          "p": 17,
+          "r": [
+            0.65858,
+            0.61639,
+            0.86355,
+            0.81116
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Hotel, Catering and Tourism 2011 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 6,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Expect 2 points @ 3 marks each Quality assurance mark, Found on Irish products, Guarantees good quality / high standards are met, Often on meat / chicken,",
+        "marks": 6,
+        "permittedMarks": [
+          0,
+          3,
+          6
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 3,
+            "permittedMarks": [
+              0,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      19
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-01"
+    }
   }
 ]
