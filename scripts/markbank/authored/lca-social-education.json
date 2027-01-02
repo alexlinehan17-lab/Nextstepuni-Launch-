@@ -13969,5 +13969,3403 @@
       "humanReviewedBy": "agent-verified",
       "humanReviewedAt": "2027-01-01"
     }
+  },
+  {
+    "id": "lca-social-education-2022-cl-b-q1",
+    "subjectId": "lca-social-education",
+    "year": 2022,
+    "level": "common",
+    "section": "QB.1",
+    "questionRef": "2022 CL Section B Q1",
+    "topicId": "lca-social-education-1-0",
+    "conceptId": "lca-social-education-contraception",
+    "questionText": "Which of the following is a barrier method of contraception?",
+    "stem": "Tick ✓ the box beside the correct answer for each question.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Answer choices",
+      "pages": [
+        6
+      ],
+      "regions": [
+        {
+          "p": 6,
+          "r": [
+            0.08064,
+            0.26722,
+            0.92571,
+            0.43349
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Condom",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      7
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2022-cl-b-q2",
+    "subjectId": "lca-social-education",
+    "year": 2022,
+    "level": "common",
+    "section": "QB.2",
+    "questionRef": "2022 CL Section B Q2",
+    "topicId": "lca-social-education-1-0",
+    "conceptId": "lca-social-education-graphs",
+    "questionText": "This is an example of a",
+    "stem": "Tick ✓ the box beside the correct answer for each question.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Answer choices",
+      "pages": [
+        6
+      ],
+      "regions": [
+        {
+          "p": 6,
+          "r": [
+            0.08064,
+            0.48717,
+            0.92571,
+            0.64454
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Line Graph",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      7
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2022-cl-b-q3",
+    "subjectId": "lca-social-education",
+    "year": 2022,
+    "level": "common",
+    "section": "QB.3",
+    "questionRef": "2022 CL Section B Q3",
+    "topicId": "lca-social-education-1-0",
+    "conceptId": "lca-social-education-council-services",
+    "questionText": "The Local Authority is responsible for which one of the following?",
+    "stem": "Tick ✓ the box beside the correct answer for each question.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Answer choices",
+      "pages": [
+        6
+      ],
+      "regions": [
+        {
+          "p": 6,
+          "r": [
+            0.08064,
+            0.70784,
+            0.92571,
+            0.86936
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Fire Service",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      7
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2022-cl-b-q4",
+    "subjectId": "lca-social-education",
+    "year": 2022,
+    "level": "common",
+    "section": "QB.4",
+    "questionRef": "2022 CL Section B Q4",
+    "topicId": "lca-social-education-1-0",
+    "conceptId": "lca-social-education-youth-justice",
+    "questionText": "In Ireland, a person given a Garda caution is under the supervision of a Juvenile Liaison Officer for",
+    "stem": "Tick ✓ the box beside the correct answer for each question.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Answer choices",
+      "pages": [
+        7
+      ],
+      "regions": [
+        {
+          "p": 7,
+          "r": [
+            0.08064,
+            0.11354,
+            0.92571,
+            0.27328
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "12 months",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      8
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2022-cl-b-q5",
+    "subjectId": "lca-social-education",
+    "year": 2022,
+    "level": "common",
+    "section": "QB.5",
+    "questionRef": "2022 CL Section B Q5",
+    "topicId": "lca-social-education-1-0",
+    "conceptId": "lca-social-education-alcohol",
+    "questionText": "When drinking alcohol, it is recommended that men should not drink more than",
+    "stem": "Tick ✓ the box beside the correct answer for each question.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Answer choices",
+      "pages": [
+        7
+      ],
+      "regions": [
+        {
+          "p": 7,
+          "r": [
+            0.08064,
+            0.31948,
+            0.92571,
+            0.49929
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "17 units per week",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      8
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2022-cl-b-q6",
+    "subjectId": "lca-social-education",
+    "year": 2022,
+    "level": "common",
+    "section": "QB.6",
+    "questionRef": "2022 CL Section B Q6",
+    "topicId": "lca-social-education-1-0",
+    "conceptId": "lca-social-education-planning",
+    "questionText": "Full planning permission expires after",
+    "stem": "Tick ✓ the box beside the correct answer for each question.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Answer choices",
+      "pages": [
+        7
+      ],
+      "regions": [
+        {
+          "p": 7,
+          "r": [
+            0.08064,
+            0.53955,
+            0.92571,
+            0.67708
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "5 years",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      8
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2022-cl-b-q7",
+    "subjectId": "lca-social-education",
+    "year": 2022,
+    "level": "common",
+    "section": "QB.7",
+    "questionRef": "2022 CL Section B Q7",
+    "topicId": "lca-social-education-1-0",
+    "conceptId": "lca-social-education-drugs",
+    "questionText": "Heroin is an",
+    "stem": "Tick ✓ the box beside the correct answer for each question.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Answer choices",
+      "pages": [
+        7
+      ],
+      "regions": [
+        {
+          "p": 7,
+          "r": [
+            0.08064,
+            0.71746,
+            0.92571,
+            0.88385
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Opiate",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      8
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2022-cl-b-q8",
+    "subjectId": "lca-social-education",
+    "year": 2022,
+    "level": "common",
+    "section": "QB.8",
+    "questionRef": "2022 CL Section B Q8",
+    "topicId": "lca-social-education-1-0",
+    "conceptId": "lca-social-education-government",
+    "questionText": "Which of these Irish politicians has served as Taoiseach?",
+    "stem": "Tick ✓ the box beside the correct answer for each question.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Answer choices",
+      "pages": [
+        8
+      ],
+      "regions": [
+        {
+          "p": 8,
+          "r": [
+            0.08064,
+            0.09062,
+            0.92571,
+            0.27245
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Michéal Martin",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ],
+        "contextNote": "The marked option is spelled “Micheál Martin” on the paper and “Michéal Martin” in the scheme."
+      }
+    ],
+    "schemePages": [
+      9
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2022-cl-b-q9",
+    "subjectId": "lca-social-education",
+    "year": 2022,
+    "level": "common",
+    "section": "QB.9",
+    "questionRef": "2022 CL Section B Q9",
+    "topicId": "lca-social-education-1-0",
+    "conceptId": "lca-social-education-insurance",
+    "questionText": "When getting a mortgage, which of these insurances is compulsory?",
+    "stem": "Tick ✓ the box beside the correct answer for each question.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Answer choices",
+      "pages": [
+        8
+      ],
+      "regions": [
+        {
+          "p": 8,
+          "r": [
+            0.08064,
+            0.3361,
+            0.92571,
+            0.50867
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Life insurance",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      9
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2022-cl-b-q10",
+    "subjectId": "lca-social-education",
+    "year": 2022,
+    "level": "common",
+    "section": "QB.10",
+    "questionRef": "2022 CL Section B Q10",
+    "topicId": "lca-social-education-1-0",
+    "conceptId": "lca-social-education-homelessness",
+    "questionText": "Focus Ireland helps people facing",
+    "stem": "Tick ✓ the box beside the correct answer for each question.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Answer choices",
+      "pages": [
+        8
+      ],
+      "regions": [
+        {
+          "p": 8,
+          "r": [
+            0.08064,
+            0.57945,
+            0.92571,
+            0.72185
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Homelessness",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      9
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2022-cl-b-q11",
+    "subjectId": "lca-social-education",
+    "year": 2022,
+    "level": "common",
+    "section": "Q11",
+    "questionRef": "2022 CL Section B Q11",
+    "topicId": "lca-social-education-1-0",
+    "conceptId": "lca-social-education-payment",
+    "questionText": "Which one of the following is a standing order?",
+    "stem": "Tick ✓ the box beside the correct answer for each question.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Answer choices",
+      "pages": [
+        8
+      ],
+      "regions": [
+        {
+          "p": 8,
+          "r": [
+            0.08064,
+            0.78824,
+            0.92571,
+            0.88432
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Automatic payment of fixed amounts at regular intervals from your bank account",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      9
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2022-cl-b-q12",
+    "subjectId": "lca-social-education",
+    "year": 2022,
+    "level": "common",
+    "section": "Q12",
+    "questionRef": "2022 CL Section B Q12",
+    "topicId": "lca-social-education-1-0",
+    "conceptId": "lca-social-education-nutrition",
+    "questionText": "How many servings of dairy foods should adults eat every day?",
+    "stem": "Tick ✓ the box beside the correct answer for each question.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Answer choices",
+      "pages": [
+        9
+      ],
+      "regions": [
+        {
+          "p": 9,
+          "r": [
+            0.08064,
+            0.09157,
+            0.92571,
+            0.27447
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "3 servings",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      10
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2022-cl-b-q13",
+    "subjectId": "lca-social-education",
+    "year": 2022,
+    "level": "common",
+    "section": "Q13",
+    "questionRef": "2022 CL Section B Q13",
+    "topicId": "lca-social-education-1-0",
+    "conceptId": "lca-social-education-euro",
+    "questionText": "Which one of the following countries does not use the Euro?",
+    "stem": "Tick ✓ the box beside the correct answer for each question.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Answer choices",
+      "pages": [
+        9
+      ],
+      "regions": [
+        {
+          "p": 9,
+          "r": [
+            0.08064,
+            0.32067,
+            0.92571,
+            0.47328
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Sweden",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      10
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2022-cl-b-q14",
+    "subjectId": "lca-social-education",
+    "year": 2022,
+    "level": "common",
+    "section": "Q14",
+    "questionRef": "2022 CL Section B Q14",
+    "topicId": "lca-social-education-1-0",
+    "conceptId": "lca-social-education-european-parliament",
+    "questionText": "The seat of the European Parliament is in",
+    "stem": "Tick ✓ the box beside the correct answer for each question.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Answer choices",
+      "pages": [
+        9
+      ],
+      "regions": [
+        {
+          "p": 9,
+          "r": [
+            0.08064,
+            0.51568,
+            0.92571,
+            0.68824
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Strasburg",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      10
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2022-cl-b-q15",
+    "subjectId": "lca-social-education",
+    "year": 2022,
+    "level": "common",
+    "section": "Q15",
+    "questionRef": "2022 CL Section B Q15",
+    "topicId": "lca-social-education-1-0",
+    "conceptId": "lca-social-education-reproduction",
+    "questionText": "In the female reproductive system, eggs are released from the",
+    "stem": "Tick ✓ the box beside the correct answer for each question.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Answer choices",
+      "pages": [
+        9
+      ],
+      "regions": [
+        {
+          "p": 9,
+          "r": [
+            0.08064,
+            0.73432,
+            0.92571,
+            0.88575
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Ovaries",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      10
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2022-cl-c1-q1-a",
+    "subjectId": "lca-social-education",
+    "year": 2022,
+    "level": "common",
+    "section": "QC.1",
+    "questionRef": "2022 CL Section C1 Q1(a)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-stress",
+    "questionText": "Name a common source of stress in modern life. Explain why it is a cause of stress.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Question illustration",
+      "pages": [
+        10
+      ],
+      "regions": [
+        {
+          "p": 10,
+          "r": [
+            0.34172,
+            0.24846,
+            0.66463,
+            0.38325
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "School work, social media, parental expectations, exams, sport, friendship and relationship difficulties, trauma, illness, peer pressure, social settings, etc. Must explain how this source can cause stress.",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Source",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Explanation",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      11
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2022-cl-c1-q1-b",
+    "subjectId": "lca-social-education",
+    "year": 2022,
+    "level": "common",
+    "section": "QC.1",
+    "questionRef": "2022 CL Section C1 Q1(b)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-stress",
+    "questionText": "Outline one piece of advice you would give to someone to help manage stress.",
+    "stem": "Living with high levels of stress puts your entire wellbeing at risk. Stress affects your emotional state as well as your physical health.",
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Exercise, talk to a trusted friend, talk to a professional, tapping technique, reduce Caffeine, mindful colouring, meditation, journaling, mindfulness, etc.",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      11
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2022-cl-c1-q2-a",
+    "subjectId": "lca-social-education",
+    "year": 2022,
+    "level": "common",
+    "section": "QC.1",
+    "questionRef": "2022 CL Section C1 Q2(a)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-mental-health",
+    "questionText": "Name one mental health issue that may be caused by stress.",
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Anxiety, depression, sleep issues, substance abuse, etc.",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      11
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2022-cl-c1-q2-b",
+    "subjectId": "lca-social-education",
+    "year": 2022,
+    "level": "common",
+    "section": "QC.1",
+    "questionRef": "2022 CL Section C1 Q2(b)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-mental-health",
+    "questionText": "Outline one action schools could take to help young people cope with stress.",
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Poster campaign/awareness campaign/yoga classes/mediation group/counselling/discuss in SPHE classes/realistic expectations of students/more P.E./anti-stress week/limit homework overload/guest speakers/sensory room, etc.",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      11
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2022-cl-c1-q3-a",
+    "subjectId": "lca-social-education",
+    "year": 2022,
+    "level": "common",
+    "section": "QC.1",
+    "questionRef": "2022 CL Section C1 Q3(a)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-alcohol",
+    "questionText": "Name one disease caused by problem drinking.",
+    "stem": "Long-term health risks associated with alcohol misuse can have devastating effects on the person, the family and society.",
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Heart disease, cancers, stroke, cirrhosis of the liver, liver disease, pancreatitis, ulcers, high blood pressure, etc.",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      12
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2022-cl-c1-q3-b",
+    "subjectId": "lca-social-education",
+    "year": 2022,
+    "level": "common",
+    "section": "QC.1",
+    "questionRef": "2022 CL Section C1 Q3(b)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-alcohol",
+    "questionText": "Name one organisation that provides help for those addicted to alcohol.",
+    "stem": "Long-term health risks associated with alcohol misuse can have devastating effects on the person, the family and society.",
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Alcoholics Anonymous, Al-Anon, Al-Ateen, accept local organisations.",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      12
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2022-cl-c1-q3-c",
+    "subjectId": "lca-social-education",
+    "year": 2022,
+    "level": "common",
+    "section": "QC.1",
+    "questionRef": "2022 CL Section C1 Q3(c)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-alcohol",
+    "questionText": "Why do you think the legal age for purchasing alcohol is set at 18 in Ireland?",
+    "stem": "Long-term health risks associated with alcohol misuse can have devastating effects on the person, the family and society.",
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "To reduce risk of addiction and harm, to avoid harm as brain/body developing before this, so people are mature enough to drink responsibly, to allow young people an opportunity to see they can socialise without alcohol, etc.",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      12
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2022-cl-c1-q4-a",
+    "subjectId": "lca-social-education",
+    "year": 2022,
+    "level": "common",
+    "section": "QC.1",
+    "questionRef": "2022 CL Section C1 Q4(a)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-exercise",
+    "questionText": "Describe one reason why girls’ participation levels in sport can drop during the teenage years.",
+    "stem": "Almost 90% of children are involved in weekly organised exercise by the age of 10. Evidence shows that participation levels plummet during adolescence with just 7% of girls aged 14-15 meeting the recommended physical activity levels.",
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Anxiety around appearance/periods, peer pressure, fear of not performing well, lack of encouragement, only very talented are valued, focus on schoolwork, not seen as feminine, not funded as well, fewer sports offered to girls, lack of facilities for girls, etc.",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      12
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2022-cl-c1-q4-b",
+    "subjectId": "lca-social-education",
+    "year": 2022,
+    "level": "common",
+    "section": "QC.1",
+    "questionRef": "2022 CL Section C1 Q4(b)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-exercise",
+    "questionText": "Explain one action sporting organisations could take to encourage adolescent girls to participate in sport.",
+    "stem": "Almost 90% of children are involved in weekly organised exercise by the age of 10. Evidence shows that participation levels plummet during adolescence with just 7% of girls aged 14-15 meeting the recommended physical activity levels.",
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Female role models/coaches/referees, non-competitive teams, value all players, highlight importance for mental health, adequate toilet facilities, link sport to success in school/life/career, change clothing to reduce anxiety around clothing they must wear, etc.",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      12
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2022-cl-c1-q4-c",
+    "subjectId": "lca-social-education",
+    "year": 2022,
+    "level": "common",
+    "section": "QC.1",
+    "questionRef": "2022 CL Section C1 Q4(c)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-exercise",
+    "questionText": "Explain two reasons why meeting the recommended physical activity levels is important for all teenagers.",
+    "stem": "Almost 90% of children are involved in weekly organised exercise by the age of 10. Evidence shows that participation levels plummet during adolescence with just 7% of girls aged 14-15 meeting the recommended physical activity levels.",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "To avoid illness, to de-stress, for mental health, lower blood pressure, improve self -esteem, maintain healthy weight, build strong bones and muscle, reduce risk of type 2 diabetes, to keep fit, etc.",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      12
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2022-cl-c1-q5-a",
+    "subjectId": "lca-social-education",
+    "year": 2022,
+    "level": "common",
+    "section": "QC.1",
+    "questionRef": "2022 CL Section C1 Q5(a)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-eating-disorders",
+    "questionText": "Name one eating disorder.",
+    "stem": "An estimated 188,895 people in Ireland will experience an eating disorder at some point in their lives. It is estimated that approximately 1,757 new cases occur in Ireland each year in the 10-49 age group.",
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Anorexia nervosa/bulimia/binge eating disorder.",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      13
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2022-cl-c1-q5-b",
+    "subjectId": "lca-social-education",
+    "year": 2022,
+    "level": "common",
+    "section": "QC.1",
+    "questionRef": "2022 CL Section C1 Q5(b)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-eating-disorders",
+    "questionText": "Describe the behaviour associated with this eating disorder.",
+    "stem": "An estimated 188,895 people in Ireland will experience an eating disorder at some point in their lives. It is estimated that approximately 1,757 new cases occur in Ireland each year in the 10-49 age group. Name one eating disorder.",
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Anorexia-extreme control of calories, refusal to eat, extreme exercising. Bulimia-overeat then purge the food through laxative use, vomiting, excessive exercise. Binge-eating disorder-overeating, feeling a lack of control, leads to obesity/overweight.",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      13
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2022-cl-c1-q5-c",
+    "subjectId": "lca-social-education",
+    "year": 2022,
+    "level": "common",
+    "section": "QC.1",
+    "questionRef": "2022 CL Section C1 Q5(c)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-eating-disorders",
+    "questionText": "Name one organisation that offers support to people suffering from eating disorders.",
+    "stem": "An estimated 188,895 people in Ireland will experience an eating disorder at some point in their lives. It is estimated that approximately 1,757 new cases occur in Ireland each year in the 10-49 age group.",
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Bodywhys/HSE.",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      13
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2022-cl-c2-q1-a",
+    "subjectId": "lca-social-education",
+    "year": 2022,
+    "level": "common",
+    "section": "QC.2",
+    "questionRef": "2022 CL Section C2 Q1(a)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-community-centre",
+    "questionText": "List two benefits of a new community centre for members of the community.",
+    "stem": "Killnabeg Community Walk Raises €15,000 for New Community Centre.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Question illustration",
+      "pages": [
+        13
+      ],
+      "regions": [
+        {
+          "p": 13,
+          "r": [
+            0.42505,
+            0.16152,
+            0.88035,
+            0.33729
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Healthy place to socialise, build strong sense of community/belonging, social interaction, encourages volunteering, intergenerational social opportunities, builds civic and community pride, promotes healthy living, shares community information, offers educational opportunities, can offer programmes for childcare/after school care, meet new people, etc.",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      14
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2022-cl-c2-q1-b",
+    "subjectId": "lca-social-education",
+    "year": 2022,
+    "level": "common",
+    "section": "QC.2",
+    "questionRef": "2022 CL Section C2 Q1(b)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-community-centre",
+    "questionText": "Other than a community centre, name one public building that benefits your community.",
+    "stem": "Killnabeg Community Walk Raises €15,000 for New Community Centre.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Question illustration",
+      "pages": [
+        13
+      ],
+      "regions": [
+        {
+          "p": 13,
+          "r": [
+            0.42505,
+            0.16152,
+            0.88035,
+            0.33729
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Hospital, library, health centres, churches, police station, schools, County Hall, Town Hall, courthouse, etc.",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      14
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2022-cl-c2-q2-a",
+    "subjectId": "lca-social-education",
+    "year": 2022,
+    "level": "common",
+    "section": "QC.2",
+    "questionRef": "2022 CL Section C2 Q2(a)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-surveys",
+    "questionText": "Why are true or false questions useful in a survey?",
+    "stem": "Surveys are a unique way to gather information from a large group of people. To be useful they must be well designed.",
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Easy to calculate results, easier for people to answer, increase number of responses, quicker Useful, simple data, easy to interpret, easier to make, easier to conduct.",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      14
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2022-cl-c2-q2-b",
+    "subjectId": "lca-social-education",
+    "year": 2022,
+    "level": "common",
+    "section": "QC.2",
+    "questionRef": "2022 CL Section C2 Q2(b)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-surveys",
+    "questionText": "Suggest one method you would use to present the results of a survey to your class.",
+    "stem": "Surveys are a unique way to gather information from a large group of people. To be useful they must be well designed.",
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Pie chart, bar chart, line graph, PowerPoint presentation, etc.",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      14
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2022-cl-c2-q3-a",
+    "subjectId": "lca-social-education",
+    "year": 2022,
+    "level": "common",
+    "section": "QC.2",
+    "questionRef": "2022 CL Section C2 Q3(a)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-planning",
+    "questionText": "List two items that must be included in a planning application.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Question illustration",
+      "pages": [
+        14
+      ],
+      "regions": [
+        {
+          "p": 14,
+          "r": [
+            0.33954,
+            0.08622,
+            0.62061,
+            0.20226
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Fee, application form, O.S. map with site marked, house plans, copy of site notice, site plan, map, advertisement from the local paper stating name of applicant and proposed development.",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      15
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2022-cl-c2-q3-b",
+    "subjectId": "lca-social-education",
+    "year": 2022,
+    "level": "common",
+    "section": "QC.2",
+    "questionRef": "2022 CL Section C2 Q3(b)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-planning",
+    "questionText": "List two reasons a planning application may be refused by the local authority.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Question illustration",
+      "pages": [
+        14
+      ],
+      "regions": [
+        {
+          "p": 14,
+          "r": [
+            0.33954,
+            0.08622,
+            0.62061,
+            0.20226
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Environmental impact, safety, overshadowing, loss of light, noise disturbance, visual amenity but not loss of private view, encroach on adjoining property, etc.",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      15
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2022-cl-c2-q3-c",
+    "subjectId": "lca-social-education",
+    "year": 2022,
+    "level": "common",
+    "section": "QC.2",
+    "questionRef": "2022 CL Section C2 Q3(c)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-planning",
+    "questionText": "Explain why one-off housing in the countryside is less likely to be granted planning permission.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Question illustration",
+      "pages": [
+        14
+      ],
+      "regions": [
+        {
+          "p": 14,
+          "r": [
+            0.33954,
+            0.08622,
+            0.62061,
+            0.20226
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Damage to the environment due to individual septic tanks and water supplies etc., distribution of infrastructure and services e.g., water, broadband, public transport is easier when housing is in clusters, too expensive for providing services, etc.",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      15
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2022-cl-c2-q4-a",
+    "subjectId": "lca-social-education",
+    "year": 2022,
+    "level": "common",
+    "section": "QC.2",
+    "questionRef": "2022 CL Section C2 Q4(a)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-local-history",
+    "questionText": "Describe two things this picture tells us about agriculture in the past.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Question illustration",
+      "pages": [
+        14
+      ],
+      "regions": [
+        {
+          "p": 14,
+          "r": [
+            0.28326,
+            0.52933,
+            0.68193,
+            0.67447
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "People worked together to farm, they used hand tools, the work was done by men, there was no machinery, it was very labour-intensive work, etc.",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      15
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2022-cl-c2-q4-b",
+    "subjectId": "lca-social-education",
+    "year": 2022,
+    "level": "common",
+    "section": "QC.2",
+    "questionRef": "2022 CL Section C2 Q4(b)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-local-history",
+    "questionText": "Write one question you would ask about family life if you were interviewing an elderly person about life in the past.",
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Any relevant question relating to family life in the past e.g., distribution of work, roles of women and men, education, hobbies, social life, family size, intergenerational living, etc.",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      15
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2022-cl-c2-q5",
+    "subjectId": "lca-social-education",
+    "year": 2022,
+    "level": "common",
+    "section": "QC.2",
+    "questionRef": "2022 CL Section C2 Q5",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-tourism",
+    "questionText": "Outline one advantage and one disadvantage tourism might have for your local area.",
+    "stem": "Return of Tourists Welcomed by Businesses, Chamber of Commerce and Locals",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Employment, more facilities, vibrancy to town, business opportunities, cultural events, etc. Litter, noise, pollution, traffic, seasonal and low paid employment, congestion, higher prices in restaurants, etc.",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Advantage",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Disadvantage",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      16
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2022-cl-c3-q1-a",
+    "subjectId": "lca-social-education",
+    "year": 2022,
+    "level": "common",
+    "section": "QC.3",
+    "questionRef": "2022 CL Section C3 Q1(a)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-elections",
+    "questionText": "Choose two of the terms from the blue box above. Explain what each term means.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Question illustration",
+      "pages": [
+        16
+      ],
+      "regions": [
+        {
+          "p": 16,
+          "r": [
+            0.13104,
+            0.15202,
+            0.90723,
+            0.29454
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "General election- to elect TDs to the Dáil Bye-election- to elect a TD to the Dáil in the event of the resignation or death of a sitting TD. Referendum-vote to alter the constitution.",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Term 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Term 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      17
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2022-cl-c3-q1-b",
+    "subjectId": "lca-social-education",
+    "year": 2022,
+    "level": "common",
+    "section": "QC.3",
+    "questionRef": "2022 CL Section C3 Q1(b)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-elections",
+    "questionText": "What is a spoiled vote?",
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "A spoiled vote is one that is not counted because it may be blank/voting for more than one option/candidate, the order of preference is not clear, it is not stamped, it identifies the voter, etc.",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      17
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2022-cl-c3-q1-c",
+    "subjectId": "lca-social-education",
+    "year": 2022,
+    "level": "common",
+    "section": "QC.3",
+    "questionRef": "2022 CL Section C3 Q1(c)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-elections",
+    "questionText": "Why is it important for citizens to vote?",
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "To have a say on issues that affect you, to choose who represents you, to achieve social change, to take part in democracy, etc.",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      17
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2022-cl-c3-q2-a",
+    "subjectId": "lca-social-education",
+    "year": 2022,
+    "level": "common",
+    "section": "QC.3",
+    "questionRef": "2022 CL Section C3 Q2(a)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-legislation",
+    "questionText": "Why is it important for new legislation to pass through the Dáil and Seanad before the President signs it into law?",
+    "stem": "Legislation must pass through Dáil Éireann and Seanad Éireann before it is signed into law by the President of Ireland.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Question illustration",
+      "pages": [
+        17
+      ],
+      "regions": [
+        {
+          "p": 17,
+          "r": [
+            0.18733,
+            0.09109,
+            0.50519,
+            0.25036
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "To ensure it has the support of the representatives of the people, to ensure it is lawful, to ensure it is debated and improved through discussion, all political parties can express views on it, etc.",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      18
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2022-cl-c3-q2-b",
+    "subjectId": "lca-social-education",
+    "year": 2022,
+    "level": "common",
+    "section": "QC.3",
+    "questionRef": "2022 CL Section C3 Q2(b)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-legislation",
+    "questionText": "Other than signing new legislation into law, name one responsibility of the President of Ireland.",
+    "stem": "Legislation must pass through Dáil Éireann and Seanad Éireann before it is signed into law by the President of Ireland.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Question illustration",
+      "pages": [
+        17
+      ],
+      "regions": [
+        {
+          "p": 17,
+          "r": [
+            0.18733,
+            0.09109,
+            0.50519,
+            0.25036
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Representing Ireland abroad, commander in chief of the defence forces, appoints Taoiseach, ministers, judges, summoning and dissolving the Dáil, convenes the Oireachtas, refers bills to the Supreme Court, hosts other heads of state, etc.",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      18
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2022-cl-c3-q3-a",
+    "subjectId": "lca-social-education",
+    "year": 2022,
+    "level": "common",
+    "section": "QC.3",
+    "questionRef": "2022 CL Section C3 Q3(a)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-lobbying",
+    "questionText": "Explain what is meant by lobbying the government.",
+    "stem": "In March 2015, the Regulation of Lobbying Act 2015, was signed into law by the President of Ireland",
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "An attempt to influence the government to make or change a decision.",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      18
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2022-cl-c3-q3-b",
+    "subjectId": "lca-social-education",
+    "year": 2022,
+    "level": "common",
+    "section": "QC.3",
+    "questionRef": "2022 CL Section C3 Q3(b)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-lobbying",
+    "questionText": "Name one organisation that might lobby the government.",
+    "stem": "In March 2015, the Regulation of Lobbying Act 2015, was signed into law by the President of Ireland",
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "IBEC, ICTU, IFA, trade unions, any charity, any relevant organisation.",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      18
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2022-cl-c3-q3-c",
+    "subjectId": "lca-social-education",
+    "year": 2022,
+    "level": "common",
+    "section": "QC.3",
+    "questionRef": "2022 CL Section C3 Q3(c)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-lobbying",
+    "questionText": "Why would this organisation lobby the government?",
+    "stem": "In March 2015, the Regulation of Lobbying Act 2015, was signed into law by the President of Ireland Name one organisation that might lobby the government.",
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Reason and organisation must match. To promote the interests of the members of the organisation.",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      18
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2022-cl-c3-q4-a",
+    "subjectId": "lca-social-education",
+    "year": 2022,
+    "level": "common",
+    "section": "QC.3",
+    "questionRef": "2022 CL Section C3 Q4(a)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-climate-change",
+    "questionText": "Explain why climate change is a global issue.",
+    "stem": "One of the major global issues of the 21st century is climate change.",
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Changing weather leads to rising sea levels/impacts production of food/increased number of storms/more wildfires, etc. Must reference global issue.",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      19
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2022-cl-c3-q4-b",
+    "subjectId": "lca-social-education",
+    "year": 2022,
+    "level": "common",
+    "section": "QC.3",
+    "questionRef": "2022 CL Section C3 Q4(b)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-climate-change",
+    "questionText": "Describe one action the government can take to positively affect climate change.",
+    "stem": "One of the major global issues of the 21st century is climate change.",
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Electrify public transport vehicles/Raise carbon tax, grants for retrofitting geothermal heating/solar panels/windmills/insulation, increase on subsidies electric cars/increased public transport funding, etc.",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      19
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2022-cl-c3-q5-a",
+    "subjectId": "lca-social-education",
+    "year": 2022,
+    "level": "common",
+    "section": "QC.3",
+    "questionRef": "2022 CL Section C3 Q5(a)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-media",
+    "questionText": "Give an example of one contemporary issue you have read about in the media.",
+    "stem": "The media, including television, radio, newspapers and social media, gives us information about contemporary issues. How these issues are reported in the media can help shape and change our opinions.",
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Any relevant contemporary issue.",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      19
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2022-cl-c3-q5-b",
+    "subjectId": "lca-social-education",
+    "year": 2022,
+    "level": "common",
+    "section": "QC.3",
+    "questionRef": "2022 CL Section C3 Q5(b)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-media",
+    "questionText": "Explain how media reports influenced your view of this issue.",
+    "stem": "The media, including television, radio, newspapers and social media, gives us information about contemporary issues. How these issues are reported in the media can help shape and change our opinions. Give an example of one contemporary issue you have read about in the media.",
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Must explain clearly how media reporting influenced/changed/modified opinion.",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      19
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2022-cl-c3-q5-c",
+    "subjectId": "lca-social-education",
+    "year": 2022,
+    "level": "common",
+    "section": "QC.3",
+    "questionRef": "2022 CL Section C3 Q5(c)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-media",
+    "questionText": "Explain one way that you could check if information on social media is reliable.",
+    "stem": "The media, including television, radio, newspapers and social media, gives us information about contemporary issues. How these issues are reported in the media can help shape and change our opinions.",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Check if reliable source, check for bias, check multiple sources, check for references, etc.",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      19
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2022-cl-c4-q1-a",
+    "subjectId": "lca-social-education",
+    "year": 2022,
+    "level": "common",
+    "section": "QC.4",
+    "questionRef": "2022 CL Section C4 Q1(a)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-moving-out",
+    "questionText": "List two positive reasons why a young person might want to move out of the family home.",
+    "stem": "Young people often want to move out of the family home.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Question illustration",
+      "pages": [
+        19
+      ],
+      "regions": [
+        {
+          "p": 19,
+          "r": [
+            0.13961,
+            0.14097,
+            0.53946,
+            0.28373
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "To be independent, to start a new job away from home area, for privacy, to move in with a partner, to go to college, to escape an abusive family member, etc.",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      20
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2022-cl-c4-q1-b",
+    "subjectId": "lca-social-education",
+    "year": 2022,
+    "level": "common",
+    "section": "QC.4",
+    "questionRef": "2022 CL Section C4 Q1(b)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-moving-out",
+    "questionText": "Describe one piece of advice you would give to a young person thinking of moving out of the family home.",
+    "stem": "Young people often want to move out of the family home.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Question illustration",
+      "pages": [
+        19
+      ],
+      "regions": [
+        {
+          "p": 19,
+          "r": [
+            0.13961,
+            0.14097,
+            0.53946,
+            0.28373
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Budget, make sure to stay in contact with family and friends, choose accommodation you can afford/suits your needs, etc.",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      20
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2022-cl-c4-q2-a",
+    "subjectId": "lca-social-education",
+    "year": 2022,
+    "level": "common",
+    "section": "QC.4",
+    "questionRef": "2022 CL Section C4 Q2(a)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-renting",
+    "questionText": "Name one organisation that protects the rights of tenants.",
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "RTB/Threshold/Local Authority.",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      20
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2022-cl-c4-q2-b",
+    "subjectId": "lca-social-education",
+    "year": 2022,
+    "level": "common",
+    "section": "QC.4",
+    "questionRef": "2022 CL Section C4 Q2(b)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-renting",
+    "questionText": "Select one rental term from the box below. Explain what the term means. Lease Inventory of contents Rent book Deposit",
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Lease-contract defining terms of the rental agreement e.g., length, conditions, rent etc. Inventory of contents-list of contents of the property and their condition. Rent book-document that records details of tenancy and rent payments. Deposit- amount paid to secure a property/amount paid to cover damage or breakages during tenancy.",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      20
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2022-cl-c4-q3-a",
+    "subjectId": "lca-social-education",
+    "year": 2022,
+    "level": "common",
+    "section": "QC.4",
+    "questionRef": "2022 CL Section C4 Q3(a)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-credit",
+    "questionText": "Why is it important to protect your credit rating?",
+    "stem": "A credit rating is essential for financial planning.",
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "To access loans/mortgage/credit cards, etc. in the future.",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      21
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2022-cl-c4-q3-b",
+    "subjectId": "lca-social-education",
+    "year": 2022,
+    "level": "common",
+    "section": "QC.4",
+    "questionRef": "2022 CL Section C4 Q3(b)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-credit",
+    "questionText": "Outline two pieces of advice you would give to someone to help them ensure that they protect their credit rating.",
+    "stem": "A credit rating is essential for financial planning.",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Ensure your credit card minimum payment is made on time, know when your direct debits are presented and ensure enough money in account to cover them, don’t co-sign loans, only apply for credit when necessary, monitor your accounts to make sure you are not overspending, use Revolut for everyday spending, avoid arrears on all loans, etc.",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      21
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2022-cl-c4-q3-c",
+    "subjectId": "lca-social-education",
+    "year": 2022,
+    "level": "common",
+    "section": "QC.4",
+    "questionRef": "2022 CL Section C4 Q3(c)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-credit",
+    "questionText": "Name two services available to people who have a current account.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Question illustration",
+      "pages": [
+        20
+      ],
+      "regions": [
+        {
+          "p": 20,
+          "r": [
+            0.21286,
+            0.44667,
+            0.72561,
+            0.61793
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Overdraft, debit card, ATM, direct debits, standing orders, cheque book, online banking, Apple Pay, Google Pay.",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      21
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2022-cl-c4-q4-a",
+    "subjectId": "lca-social-education",
+    "year": 2022,
+    "level": "common",
+    "section": "QC.4",
+    "questionRef": "2022 CL Section C4 Q4(a)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-insurance",
+    "questionText": "Explain each of the following insurance terms: No claims bonus: Excess:",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Question illustration",
+      "pages": [
+        21
+      ],
+      "regions": [
+        {
+          "p": 21,
+          "r": [
+            0.3261,
+            0.10107,
+            0.72713,
+            0.21627
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2022 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Discount on premium as a reward for not claiming against the policy. The amount you must pay of every claim before the insurance will pay out.",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "No claims bonus",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Excess",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      22
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2022-cl-c4-q4-b",
+    "subjectId": "lca-social-education",
+    "year": 2022,
+    "level": "common",
+    "section": "QC.4",
+    "questionRef": "2022 CL Section C4 Q4(b)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-insurance",
+    "questionText": "Explain why the government needed to introduce new limits on insurance compensation.",
+    "stem": "New limits on insurance claims for injuries such as whiplash were introduced in 2020.",
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "To reduce and discourage fraudulent claims, to reduce premiums.",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      22
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2022-cl-c4-q5",
+    "subjectId": "lca-social-education",
+    "year": 2022,
+    "level": "common",
+    "section": "QC.4",
+    "questionRef": "2022 CL Section C4 Q5",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-home-purchase",
+    "questionText": "These are terms you will encounter when buying a home. Select two of the terms and explain what they mean. BER Certificate Surveyor’s Report Stamp Duty",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "BER Certificate-energy rating of the building, indicates energy efficiency of the home. Surveyor’s Report-report on the condition of the house and any services to the house. Stamp Duty-a tax on the purchase of property.",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Term 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Term 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      22
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
   }
 ]

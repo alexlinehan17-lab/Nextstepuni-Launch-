@@ -1,0 +1,207 @@
+{
+  "year": 2022,
+  "fileid": "LB815CLP000EV.pdf",
+  "paperSha256": "15349a13c3fb40aed6cc2206f2ec21f76a146f7dc83e23ff8915fb7b8e4d685e",
+  "schemeSha256": "6fd8af6eefed0f9f0dcab6d42f10b4613be9f45818c88cfdbddba50caea0e4da",
+  "directionsPage": 1,
+  "attempt": "Section A is a 35-mark aural test. For the written 65 marks answer ten of the 15 questions in Section B, then C1 and two of C2, C3 and C4. Practice includes all 90 available written marks.",
+  "choiceReview": {
+    "21b": "One public building apart from a community centre.",
+    "22a": "True or false describes one question format. Give one reason for using it.",
+    "31a": "Explain two different terms from the printed blue box.",
+    "32b": "Name one presidential duty apart from signing legislation.",
+    "34a": "Climate change is the specified issue throughout. No choice of issue.",
+    "34b": "Climate change is the specified issue throughout. No choice of issue.",
+    "42b": "Explain one of the four rental terms.",
+    "44a": "Explain both the no claims bonus and the excess.",
+    "45": "Pick two different terms from the three printed. Explain each.",
+    "B1": "Select one of the three printed options for two marks.",
+    "B2": "Select one of the three printed options for two marks.",
+    "B3": "Select one of the three printed options for two marks.",
+    "B4": "Select one of the three printed options for two marks.",
+    "B5": "Select one of the three printed options for two marks.",
+    "B6": "Select one of the three printed options for two marks.",
+    "B7": "Select one of the three printed options for two marks.",
+    "B8": "Select one of the three printed options for two marks.",
+    "B9": "Select one of the three printed options for two marks.",
+    "B10": "Select one of the three printed options for two marks.",
+    "B11": "Select one of the three printed options for two marks.",
+    "B12": "Select one of the three printed options for two marks.",
+    "B13": "Select one of the three printed options for two marks.",
+    "B14": "Select one of the three printed options for two marks.",
+    "B15": "Select one of the three printed options for two marks."
+  },
+  "multipleChoicePages": [
+    6,
+    6,
+    6,
+    7,
+    7,
+    7,
+    7,
+    8,
+    8,
+    8,
+    8,
+    9,
+    9,
+    9,
+    9
+  ],
+  "writtenQuestions": [
+    [
+      [
+        10,
+        [
+          2,
+          1
+        ]
+      ],
+      [
+        10,
+        [
+          1,
+          1
+        ]
+      ],
+      [
+        11,
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      [
+        11,
+        [
+          1,
+          1,
+          2
+        ]
+      ],
+      [
+        12,
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    ],
+    [
+      [
+        13,
+        [
+          2,
+          1
+        ]
+      ],
+      [
+        13,
+        [
+          1,
+          1
+        ]
+      ],
+      [
+        14,
+        [
+          2,
+          2,
+          1
+        ]
+      ],
+      [
+        14,
+        [
+          2,
+          1
+        ]
+      ],
+      [
+        15,
+        [
+          2
+        ]
+      ]
+    ],
+    [
+      [
+        16,
+        [
+          2,
+          1,
+          1
+        ]
+      ],
+      [
+        17,
+        [
+          1,
+          1
+        ]
+      ],
+      [
+        17,
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      [
+        18,
+        [
+          1,
+          1
+        ]
+      ],
+      [
+        18,
+        [
+          1,
+          1,
+          2
+        ]
+      ]
+    ],
+    [
+      [
+        19,
+        [
+          2,
+          1
+        ]
+      ],
+      [
+        19,
+        [
+          1,
+          1
+        ]
+      ],
+      [
+        20,
+        [
+          1,
+          2,
+          2
+        ]
+      ],
+      [
+        21,
+        [
+          2,
+          1
+        ]
+      ],
+      [
+        21,
+        [
+          2
+        ]
+      ]
+    ]
+  ]
+}
