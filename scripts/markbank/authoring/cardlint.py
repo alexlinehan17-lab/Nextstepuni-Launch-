@@ -135,6 +135,11 @@ FIG_REF = re.compile(r'\bshown\b|' + _FIG_REF_CORE, re.I)
 # "shown" counts only when it points somewhere ("shown below", "shown on
 # page 6"), rather than weakening the rule for every deck.
 FIG_REF_BY_SUBJECT = {
+    # Social Education 2018 C1 Q5 quotes a news article. "Statistics ...
+    # have shown that" introduces the finding itself. Keep every other
+    # figure reference, including any later "shown" on the same card.
+    'lca-social-education': re.compile(
+        r'\bshown\b(?! that the number of teenage pregnancies\b)|' + _FIG_REF_CORE, re.I),
     'english': re.compile(
         r'\bshown (?:below|above|opposite|overleaf|on (?:the )?(?:page|right|left))\b|'
         + _FIG_REF_CORE, re.I),

@@ -65,15 +65,23 @@ describe('Mark Bank advertised card totals', () => {
   it('covers the written Social Education options without confusing them with the aural test', async () => {
     const id = 'lca-social-education';
     await loadAtlasModel(id);
-    const years = [2023, 2024, 2025, 2026];
+    const years = [2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026];
     const cards = await loadCards(id, 'common');
+    // Scheme pages are build evidence. The serving deck keeps the citation only.
+    const authored = JSON.parse(readFileSync(`scripts/markbank/authored/${id}.json`, 'utf8')) as {
+      id: string;
+      schemePages: number[];
+    }[];
+    const schemePages = new Map(authored.map(card => [card.id, card.schemePages]));
     expect(isShownDeck(id)).toBe(true);
     expect([...new Set(cards.map(card => card.year))].sort()).toEqual(years);
     for (const year of years) {
       const review = JSON.parse(readFileSync(`scripts/markbank/lca/${id}/${year}.json`, 'utf8')) as {
         multipleChoicePages: number[];
         writtenQuestions: [number, number[]][][];
+        writtenPageTurns?: Record<string, number>;
       };
+      const offset = year === 2026 ? -1 : year === 2025 || year === 2024 ? 0 : 1;
       const sitting = cards.filter(card => card.year === year);
       const byRef = new Map(sitting.map(card => [card.questionRef, card]));
       const find = (ref: string) => byRef.get(`${year} CL Section ${ref}`);
@@ -86,18 +94,25 @@ describe('Mark Bank advertised card totals', () => {
         // Paper links 1–10 point to Section A, so the first ten need a prefix.
         expect(card?.section).toBe(q <= 10 ? `QB.${q}` : `Q${q}`);
         expect(card?.sourceMaterial?.displayInline).toBe(true);
+        const page = review.multipleChoicePages[q - 1];
+        expect(card?.sourceMaterial?.pages).toEqual([page]);
+        expect(schemePages.get(card!.id)).toEqual([page + offset]);
       }
       let count = 15;
       expect(review.writtenQuestions).toHaveLength(4);
       review.writtenQuestions.forEach((tasks, index) => {
         expect(tasks).toHaveLength(5);
         let marks = 0;
-        tasks.forEach(([, tariffs], task) => {
+        tasks.forEach(([page, tariffs], task) => {
           tariffs.forEach((mark, letter) => {
             const suffix = tariffs.length === 1 ? '' : `(${String.fromCharCode(97 + letter)})`;
             const ref = `C${index + 1} Q${task + 1}${suffix}`;
             const card = find(ref);
             expect(card?.section, ref).toBe(`QC.${index + 1}`);
+            const key = `C${index + 1}.${task + 1}.${String.fromCharCode(97 + letter)}`;
+            const source = review.writtenPageTurns?.[key] ?? page;
+            const pages = year === 2024 && key === 'C1.4.c' ? [12, 13] : [source + offset];
+            expect(schemePages.get(card!.id), ref).toEqual(pages);
             expect(card?.totalMarks, ref).toBe(mark);
             expect(card?.topicId, ref).toBe(`${id}-2-0`);
             expect(askRecord(card!.id)?.topics, ref).toHaveLength(1);
