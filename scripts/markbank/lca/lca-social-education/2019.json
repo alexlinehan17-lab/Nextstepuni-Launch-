@@ -1,0 +1,220 @@
+{
+  "year": 2019,
+  "fileid": "LB815CLP000EV.pdf",
+  "paperSha256": "7bb9df2e0b9db53949e7662b6f2940326945b6cd552ebf1395e0c9b8042497c5",
+  "schemeSha256": "3d089461939d34a2e9542bca0897679cdd70fda8d2d5d2b2671561688bb35fe4",
+  "directionsPage": 1,
+  "attempt": "Section A is a 35-mark aural test. For the written 65 marks answer ten of the 15 questions in Section B, then C1 and two of C2, C3 and C4. Practice includes all 90 available written marks.",
+  "choiceReview": {
+    "13a": "Tick one cause and explain why it could lead to a relationship breaking down.",
+    "14b": "One societal problem other than health risks.",
+    "15b": "Give two reasons for the rise. The figures in the introduction are context.",
+    "21a": "One proposed action in (a) and the importance of the same post office in (b).",
+    "21b": "One proposed action in (a) and the importance of the same post office in (b).",
+    "22b": "Choose one resource and describe the information it could supply.",
+    "23a": "One method. Give both an advantage and a disadvantage for it.",
+    "23b": "One library benefit besides book lending.",
+    "33b": "Give one position and a reason. Either position is possible.",
+    "34a": "Use one issue throughout the three parts. Select one category in (c) and justify it.",
+    "34b": "Use one issue throughout the three parts. Select one category in (c) and justify it.",
+    "34c": "Use one issue throughout the three parts. Select one category in (c) and justify it.",
+    "35a": "One case of discrimination. The quoted incident applies to all three parts.",
+    "35b": "One case of discrimination. The quoted incident applies to all three parts.",
+    "35c": "One case of discrimination. The quoted incident applies to all three parts.",
+    "42a": "Choose one method of saving and explain the choice.",
+    "44a": "One of deposit, credit history and income. Explain the importance of the selection.",
+    "45a": "Leases or contracts occurs in the source. List two rights.",
+    "45b": "Explain two of the three printed rental terms. The additional lease entry in the scheme is not an extra printed option.",
+    "B1": "Select one of the three printed options for two marks.",
+    "B2": "Select one of the three printed options for two marks.",
+    "B3": "Select one of the three printed options for two marks.",
+    "B4": "Select one of the three printed options for two marks.",
+    "B5": "Select one of the three printed options for two marks.",
+    "B6": "Select one of the three printed options for two marks.",
+    "B7": "Select one of the three printed options for two marks.",
+    "B8": "Select one of the three printed options for two marks.",
+    "B9": "Select one of the three printed options for two marks.",
+    "B10": "Select one of the three printed options for two marks.",
+    "B11": "Select one of the three printed options for two marks.",
+    "B12": "Select one of the three printed options for two marks.",
+    "B13": "Select one of the three printed options for two marks.",
+    "B14": "Select one of the three printed options for two marks.",
+    "B15": "Select one of the three printed options for two marks."
+  },
+  "multipleChoicePages": [
+    6,
+    6,
+    6,
+    7,
+    7,
+    7,
+    7,
+    8,
+    8,
+    8,
+    8,
+    9,
+    9,
+    9,
+    9
+  ],
+  "writtenQuestions": [
+    [
+      [
+        10,
+        [
+          2,
+          1
+        ]
+      ],
+      [
+        10,
+        [
+          1,
+          2
+        ]
+      ],
+      [
+        11,
+        [
+          1,
+          1,
+          2
+        ]
+      ],
+      [
+        12,
+        [
+          1,
+          1
+        ]
+      ],
+      [
+        12,
+        [
+          1,
+          2
+        ]
+      ]
+    ],
+    [
+      [
+        13,
+        [
+          1,
+          1
+        ]
+      ],
+      [
+        13,
+        [
+          2,
+          1
+        ]
+      ],
+      [
+        14,
+        [
+          2,
+          1
+        ]
+      ],
+      [
+        15,
+        [
+          2,
+          1
+        ]
+      ],
+      [
+        15,
+        [
+          2,
+          1,
+          1
+        ]
+      ]
+    ],
+    [
+      [
+        16,
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      [
+        16,
+        [
+          1,
+          1
+        ]
+      ],
+      [
+        17,
+        [
+          2,
+          1
+        ]
+      ],
+      [
+        18,
+        [
+          1,
+          2,
+          1
+        ]
+      ],
+      [
+        18,
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    ],
+    [
+      [
+        19,
+        [
+          2
+        ]
+      ],
+      [
+        19,
+        [
+          1,
+          2
+        ]
+      ],
+      [
+        20,
+        [
+          2,
+          2
+        ]
+      ],
+      [
+        20,
+        [
+          1,
+          1
+        ]
+      ],
+      [
+        21,
+        [
+          2,
+          2
+        ]
+      ]
+    ]
+  ],
+  "writtenPageTurns": {
+    "C1.2.b": 11,
+    "C2.2.b": 14,
+    "C3.2.b": 17
+  }
+}

@@ -1,0 +1,219 @@
+{
+  "year": 2018,
+  "fileid": "LB815CLP000EV.pdf",
+  "paperSha256": "4d035960621f518c795178aa228057085604d1d97ca974d8732855df1c7ef1b9",
+  "schemeSha256": "311adfd64cc60e681c38ce2931152b56285b0425adcaf2f7366234bd39f6d3c4",
+  "directionsPage": 1,
+  "attempt": "Section A is a 35-mark aural test. For the written 65 marks answer ten of the 15 questions in Section B, then C1 and two of C2, C3 and C4. Practice includes all 90 available written marks.",
+  "choiceReview": {
+    "11a": "Give one source for each of two selected nutrients.",
+    "21a": "Age, background or ability appears in the source. Both parts address the same organisation.",
+    "21b": "Age, background or ability appears in the source. Both parts address the same organisation.",
+    "22b": "Give one way other than census records.",
+    "24a": "Take one position and explain it. Neither answer is required in preference to the other.",
+    "31a": "Carry through the same issue. The printed box offers examples and does not limit the choice.",
+    "31b": "Carry through the same issue. The printed box offers examples and does not limit the choice.",
+    "31c": "Carry through the same issue. The printed box offers examples and does not limit the choice.",
+    "32b": "Explain two different terms, one mark each.",
+    "35a": "Eighteen or older defines the age group. Exempt and excused mean the same thing for part (b).",
+    "35b": "Eighteen or older defines the age group. Exempt and excused mean the same thing for part (b).",
+    "41b": "One organisation offering either information or advice.",
+    "43a": "The bank or building society is the lender. Name one type of loan.",
+    "43b": "House or apartment is the context. Exclude the deposit from (b). Explain the limit in (c).",
+    "43c": "House or apartment is the context. Exclude the deposit from (b). Explain the limit in (c).",
+    "44": "Select one payment method and give both an advantage and a disadvantage of that method.",
+    "45a": "Both parts refer to the same rental scam. No choice of scenario.",
+    "45b": "Both parts refer to the same rental scam. No choice of scenario.",
+    "45c": "Explain one of the three listed rental terms.",
+    "B1": "Select one of the three printed options for two marks.",
+    "B2": "Select one of the three printed options for two marks.",
+    "B3": "Select one of the three printed options for two marks.",
+    "B4": "Select one of the three printed options for two marks.",
+    "B5": "Select one of the three printed options for two marks.",
+    "B6": "Select one of the three printed options for two marks.",
+    "B7": "Select one of the three printed options for two marks.",
+    "B8": "Select one of the three printed options for two marks.",
+    "B9": "Select one of the three printed options for two marks.",
+    "B10": "Select one of the three printed options for two marks.",
+    "B11": "Select one of the three printed options for two marks.",
+    "B12": "Select one of the three printed options for two marks.",
+    "B13": "Select one of the three printed options for two marks.",
+    "B14": "Select one of the three printed options for two marks.",
+    "B15": "Select one of the three printed options for two marks."
+  },
+  "multipleChoicePages": [
+    6,
+    6,
+    6,
+    7,
+    7,
+    7,
+    7,
+    8,
+    8,
+    8,
+    8,
+    9,
+    9,
+    9,
+    9
+  ],
+  "writtenQuestions": [
+    [
+      [
+        10,
+        [
+          2,
+          1
+        ]
+      ],
+      [
+        10,
+        [
+          2,
+          1,
+          1
+        ]
+      ],
+      [
+        11,
+        [
+          2,
+          2
+        ]
+      ],
+      [
+        12,
+        [
+          1,
+          1
+        ]
+      ],
+      [
+        12,
+        [
+          1,
+          1
+        ]
+      ]
+    ],
+    [
+      [
+        13,
+        [
+          1,
+          2
+        ]
+      ],
+      [
+        13,
+        [
+          2,
+          1
+        ]
+      ],
+      [
+        14,
+        [
+          2,
+          1
+        ]
+      ],
+      [
+        14,
+        [
+          1,
+          1
+        ]
+      ],
+      [
+        15,
+        [
+          2,
+          2
+        ]
+      ]
+    ],
+    [
+      [
+        16,
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      [
+        16,
+        [
+          1,
+          2
+        ]
+      ],
+      [
+        17,
+        [
+          2,
+          2
+        ]
+      ],
+      [
+        18,
+        [
+          1,
+          1
+        ]
+      ],
+      [
+        18,
+        [
+          2,
+          1
+        ]
+      ]
+    ],
+    [
+      [
+        19,
+        [
+          2,
+          1,
+          1
+        ]
+      ],
+      [
+        19,
+        [
+          2
+        ]
+      ],
+      [
+        20,
+        [
+          1,
+          1,
+          2
+        ]
+      ],
+      [
+        20,
+        [
+          2
+        ]
+      ],
+      [
+        21,
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    ]
+  ],
+  "writtenPageTurns": {
+    "C1.2.b": 11,
+    "C1.2.c": 11,
+    "C3.2.b": 17
+  }
+}

@@ -54,6 +54,8 @@ def social_written(review):
         raise ValueError(f'{year} expected B1–15 and C1–4')
     leaves = [{'key': ['B', q, None, None], 'page': page, 'marks': 2}
               for q, page in enumerate(multiple, 1)]
+    # Some questions start on one page and continue on the next.
+    turns = dict(review.get('writtenPageTurns', {}))
     for section, questions in enumerate(long, 1):
         if len(questions) != 5 or sum(sum(marks) for _, marks in questions) != 15:
             raise ValueError(f'{year} C{section} needs five tasks worth 15 marks in total')
@@ -62,7 +64,10 @@ def social_written(review):
                 raise ValueError(f'{year} C{section} Q{q} invalid tariffs')
             for index, value in enumerate(marks):
                 letter = chr(97 + index) if len(marks) > 1 else None
-                leaves.append({'key': [f'C{section}', q, letter, None], 'page': page, 'marks': value})
+                part_page = turns.pop(f'C{section}.{q}.{letter}', page) if index else page
+                leaves.append({'key': [f'C{section}', q, letter, None], 'page': part_page, 'marks': value})
+    if turns:
+        raise ValueError(f'{year} unused page turns: {sorted(turns)}')
     if any(type(leaf['page']) is not int or leaf['page'] < 1 for leaf in leaves):
         raise ValueError(f'{year} invalid page in written section')
     return {'year': year, 'level': 'cl', 'paper': None, 'fileid': review['fileid'],
