@@ -24517,5 +24517,3600 @@
       "humanReviewedBy": "agent-verified",
       "humanReviewedAt": "2027-01-02"
     }
+  },
+  {
+    "id": "lca-social-education-2018-cl-b-q1",
+    "subjectId": "lca-social-education",
+    "year": 2018,
+    "level": "common",
+    "section": "QB.1",
+    "questionRef": "2018 CL Section B Q1",
+    "topicId": "lca-social-education-1-0",
+    "conceptId": "lca-social-education-justice",
+    "questionText": "In 2017, Ibrahim Halawa from Dublin was finally acquitted after spending four years in prison awaiting trial. What country was he imprisoned in?",
+    "stem": "Tick ✓ the box beside the correct answer for each question.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Answer choices",
+      "pages": [
+        6
+      ],
+      "regions": [
+        {
+          "p": 6,
+          "r": [
+            0.08064,
+            0.27233,
+            0.92571,
+            0.42031
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2018 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Egypt",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      7
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2018-cl-b-q2",
+    "subjectId": "lca-social-education",
+    "year": 2018,
+    "level": "common",
+    "section": "QB.2",
+    "questionRef": "2018 CL Section B Q2",
+    "topicId": "lca-social-education-1-0",
+    "conceptId": "lca-social-education-eating-disorders",
+    "questionText": "Which of the following organisations provide help and support for people dealing with eating disorders?",
+    "stem": "Tick ✓ the box beside the correct answer for each question.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Answer choices",
+      "pages": [
+        6
+      ],
+      "regions": [
+        {
+          "p": 6,
+          "r": [
+            0.08064,
+            0.5177,
+            0.92571,
+            0.62779
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2018 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Bodywhys",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      7
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2018-cl-b-q3",
+    "subjectId": "lca-social-education",
+    "year": 2018,
+    "level": "common",
+    "section": "QB.3",
+    "questionRef": "2018 CL Section B Q3",
+    "topicId": "lca-social-education-1-0",
+    "conceptId": "lca-social-education-renting",
+    "questionText": "In private rented accommodation a landlord is allowed to increase rent by no more than",
+    "stem": "Tick ✓ the box beside the correct answer for each question.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Answer choices",
+      "pages": [
+        6
+      ],
+      "regions": [
+        {
+          "p": 6,
+          "r": [
+            0.08064,
+            0.72209,
+            0.92571,
+            0.87589
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2018 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Four percent per year",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      7
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2018-cl-b-q4",
+    "subjectId": "lca-social-education",
+    "year": 2018,
+    "level": "common",
+    "section": "QB.4",
+    "questionRef": "2018 CL Section B Q4",
+    "topicId": "lca-social-education-1-0",
+    "conceptId": "lca-social-education-politicians",
+    "questionText": "This Irish politician is called",
+    "stem": "Tick ✓ the box beside the correct answer for each question.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Answer choices",
+      "pages": [
+        7
+      ],
+      "regions": [
+        {
+          "p": 7,
+          "r": [
+            0.48049,
+            0.06651,
+            0.73922,
+            0.20428
+          ]
+        },
+        {
+          "p": 7,
+          "r": [
+            0.10584,
+            0.09264,
+            0.37969,
+            0.20428
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2018 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Leo Varadkar",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      8
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2018-cl-b-q5",
+    "subjectId": "lca-social-education",
+    "year": 2018,
+    "level": "common",
+    "section": "QB.5",
+    "questionRef": "2018 CL Section B Q5",
+    "topicId": "lca-social-education-1-0",
+    "conceptId": "lca-social-education-hydration",
+    "questionText": "The recommended daily intake of water is",
+    "stem": "Tick ✓ the box beside the correct answer for each question.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Answer choices",
+      "pages": [
+        7
+      ],
+      "regions": [
+        {
+          "p": 7,
+          "r": [
+            0.08064,
+            0.25451,
+            0.92571,
+            0.42482
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2018 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "2 litres",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      8
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2018-cl-b-q6",
+    "subjectId": "lca-social-education",
+    "year": 2018,
+    "level": "common",
+    "section": "QB.6",
+    "questionRef": "2018 CL Section B Q6",
+    "topicId": "lca-social-education-1-0",
+    "conceptId": "lca-social-education-credit",
+    "questionText": "When lending money, finance companies carry out a background investigation to check borrower’s credit history.",
+    "stem": "Tick ✓ the box beside the correct answer for each question.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Answer choices",
+      "pages": [
+        7
+      ],
+      "regions": [
+        {
+          "p": 7,
+          "r": [
+            0.08064,
+            0.49323,
+            0.92571,
+            0.66378
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2018 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Credit check",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      8
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2018-cl-b-q7",
+    "subjectId": "lca-social-education",
+    "year": 2018,
+    "level": "common",
+    "section": "QB.7",
+    "questionRef": "2018 CL Section B Q7",
+    "topicId": "lca-social-education-1-0",
+    "conceptId": "lca-social-education-contraception",
+    "questionText": "Which of the following methods of contraception helps to prevent the spread of sexually transmitted infections?",
+    "stem": "Tick ✓ the box beside the correct answer for each question.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Answer choices",
+      "pages": [
+        7
+      ],
+      "regions": [
+        {
+          "p": 7,
+          "r": [
+            0.08064,
+            0.74335,
+            0.92571,
+            0.89632
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2018 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Condom",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      8
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2018-cl-b-q8",
+    "subjectId": "lca-social-education",
+    "year": 2018,
+    "level": "common",
+    "section": "QB.8",
+    "questionRef": "2018 CL Section B Q8",
+    "topicId": "lca-social-education-1-0",
+    "conceptId": "lca-social-education-government",
+    "questionText": "In Ireland the Budget is presented each year by the",
+    "stem": "Tick ✓ the box beside the correct answer for each question.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Answer choices",
+      "pages": [
+        8
+      ],
+      "regions": [
+        {
+          "p": 8,
+          "r": [
+            0.08064,
+            0.08444,
+            0.92571,
+            0.17993
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2018 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Minister for Finance",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      9
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2018-cl-b-q9",
+    "subjectId": "lca-social-education",
+    "year": 2018,
+    "level": "common",
+    "section": "QB.9",
+    "questionRef": "2018 CL Section B Q9",
+    "topicId": "lca-social-education-1-0",
+    "conceptId": "lca-social-education-payment",
+    "questionText": "A direct debit is set up to pay bills from a bank account. This directs the bank to",
+    "stem": "Tick ✓ the box beside the correct answer for each question.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Answer choices",
+      "pages": [
+        8
+      ],
+      "regions": [
+        {
+          "p": 8,
+          "r": [
+            0.08064,
+            0.26698,
+            0.92571,
+            0.47565
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2018 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Pay an unfixed amount of money from your bank account on a regular basis",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      9
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2018-cl-b-q10",
+    "subjectId": "lca-social-education",
+    "year": 2018,
+    "level": "common",
+    "section": "QB.10",
+    "questionRef": "2018 CL Section B Q10",
+    "topicId": "lca-social-education-1-0",
+    "conceptId": "lca-social-education-courts",
+    "questionText": "In Ireland family law cases are held ‘in camera’. This means that",
+    "stem": "Tick ✓ the box beside the correct answer for each question.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Answer choices",
+      "pages": [
+        8
+      ],
+      "regions": [
+        {
+          "p": 8,
+          "r": [
+            0.08064,
+            0.53848,
+            0.92571,
+            0.66841
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2018 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "The court proceedings are held in private",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      9
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2018-cl-b-q11",
+    "subjectId": "lca-social-education",
+    "year": 2018,
+    "level": "common",
+    "section": "Q11",
+    "questionRef": "2018 CL Section B Q11",
+    "topicId": "lca-social-education-1-0",
+    "conceptId": "lca-social-education-tobacco",
+    "questionText": "Which of the following statements is true?",
+    "stem": "Tick ✓ the box beside the correct answer for each question.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Answer choices",
+      "pages": [
+        8
+      ],
+      "regions": [
+        {
+          "p": 8,
+          "r": [
+            0.08064,
+            0.70855,
+            0.92571,
+            0.87625
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2018 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "It is against the law to advertise cigarettes in shops and to have them on display",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      9
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2018-cl-b-q12",
+    "subjectId": "lca-social-education",
+    "year": 2018,
+    "level": "common",
+    "section": "Q12",
+    "questionRef": "2018 CL Section B Q12",
+    "topicId": "lca-social-education-1-0",
+    "conceptId": "lca-social-education-sexuality",
+    "questionText": "A person who is sexually attracted only to people of the opposite sex is",
+    "stem": "Tick ✓ the box beside the correct answer for each question.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Answer choices",
+      "pages": [
+        9
+      ],
+      "regions": [
+        {
+          "p": 9,
+          "r": [
+            0.08064,
+            0.09097,
+            0.92571,
+            0.19264
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2018 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Hetrosexual",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ],
+        "contextNote": "The paper and scheme spell heterosexual as “Hetrosexual”."
+      }
+    ],
+    "schemePages": [
+      10
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2018-cl-b-q13",
+    "subjectId": "lca-social-education",
+    "year": 2018,
+    "level": "common",
+    "section": "Q13",
+    "questionRef": "2018 CL Section B Q13",
+    "topicId": "lca-social-education-1-0",
+    "conceptId": "lca-social-education-european-union",
+    "questionText": "Irish citizens living in a European Union (EU) country other than Ireland are entitled to",
+    "stem": "Tick ✓ the box beside the correct answer for each question.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Answer choices",
+      "pages": [
+        9
+      ],
+      "regions": [
+        {
+          "p": 9,
+          "r": [
+            0.08064,
+            0.24371,
+            0.92571,
+            0.45451
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2018 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Vote and stand in the local elections in the EU country they are living in",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      10
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2018-cl-b-q14",
+    "subjectId": "lca-social-education",
+    "year": 2018,
+    "level": "common",
+    "section": "Q14",
+    "questionRef": "2018 CL Section B Q14",
+    "topicId": "lca-social-education-1-0",
+    "conceptId": "lca-social-education-maps",
+    "questionText": "Which of the following maps should be used to examine the housing and local amenities in your community?",
+    "stem": "Tick ✓ the box beside the correct answer for each question.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Answer choices",
+      "pages": [
+        9
+      ],
+      "regions": [
+        {
+          "p": 9,
+          "r": [
+            0.08064,
+            0.53836,
+            0.92571,
+            0.70214
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2018 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Ordnance survey map",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      10
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2018-cl-b-q15",
+    "subjectId": "lca-social-education",
+    "year": 2018,
+    "level": "common",
+    "section": "Q15",
+    "questionRef": "2018 CL Section B Q15",
+    "topicId": "lca-social-education-1-0",
+    "conceptId": "lca-social-education-tourism",
+    "questionText": "Which of the following lists shows only natural resources that attract tourists to an area?",
+    "stem": "Tick ✓ the box beside the correct answer for each question.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Answer choices",
+      "pages": [
+        9
+      ],
+      "regions": [
+        {
+          "p": 9,
+          "r": [
+            0.08064,
+            0.77482,
+            0.92571,
+            0.85238
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2018 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Waterfall Beach Caves",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      10
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2018-cl-c1-q1-a",
+    "subjectId": "lca-social-education",
+    "year": 2018,
+    "level": "common",
+    "section": "QC.1",
+    "questionRef": "2018 CL Section C1 Q1(a)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-nutrition",
+    "questionText": "Select two nutrients listed above and name one source of each nutrient.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Question illustration",
+      "pages": [
+        10
+      ],
+      "regions": [
+        {
+          "p": 10,
+          "r": [
+            0.13104,
+            0.22209,
+            0.90891,
+            0.38005
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2018 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Item and source must match",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Nutrient and source 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Nutrient and source 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      11
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2018-cl-c1-q1-b",
+    "subjectId": "lca-social-education",
+    "year": 2018,
+    "level": "common",
+    "section": "QC.1",
+    "questionRef": "2018 CL Section C1 Q1(b)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-nutrition",
+    "questionText": "Why is it important to maintain a healthy diet?",
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "maintain a healthy weight / reduce the risk of heart disease / promote overall health or wellness / to live longer / for energy / avoid illness / improve sporting ability / look good =1",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      11
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2018-cl-c1-q2-a",
+    "subjectId": "lca-social-education",
+    "year": 2018,
+    "level": "common",
+    "section": "QC.1",
+    "questionRef": "2018 CL Section C1 Q2(a)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-domestic-violence",
+    "questionText": "What message does this image tell you about domestic violence?",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Question illustration",
+      "pages": [
+        10
+      ],
+      "regions": [
+        {
+          "p": 10,
+          "r": [
+            0.37516,
+            0.65214,
+            0.66614,
+            0.7829
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2018 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "verbal shouting is a form of violence abuse = 2 Verbal abuse hurts / words hurt =1 Comparison or link of verbal abuse to domestic violence or physical abuse = 2",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      11
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2018-cl-c1-q2-b",
+    "subjectId": "lca-social-education",
+    "year": 2018,
+    "level": "common",
+    "section": "QC.1",
+    "questionRef": "2018 CL Section C1 Q2(b)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-domestic-violence",
+    "questionText": "Name an organisation that provides help and support to victims of domestic violence.",
+    "stem": "Domestic violence – the hidden misery Domestic violence is more common than people realise and is often not reported by the victims. Research suggests that in the region of 213,000 women and 88,000 men in Ireland have been severely abused by a partner at some point in their lives. It occurs in all social classes, all ethnic groups and among people of every educational background.",
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Rape crisis centre / Barnardos / Childline / ISPCC / Womens Aid / AMEN allow local organisation and groups/named homeless charity = 1",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      12
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2018-cl-c1-q2-c",
+    "subjectId": "lca-social-education",
+    "year": 2018,
+    "level": "common",
+    "section": "QC.1",
+    "questionRef": "2018 CL Section C1 Q2(c)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-domestic-violence",
+    "questionText": "Why do you think that many cases of domestic violence are not reported?",
+    "stem": "Domestic violence – the hidden misery Domestic violence is more common than people realise and is often not reported by the victims. Research suggests that in the region of 213,000 women and 88,000 men in Ireland have been severely abused by a partner at some point in their lives. It occurs in all social classes, all ethnic groups and among people of every educational background.",
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "people are afraid they won’t be believed / afraid of their partner / ashamed / believe they are to blame / fear for children / no where to go / have no money (economic) /",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      12
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2018-cl-c1-q3-a",
+    "subjectId": "lca-social-education",
+    "year": 2018,
+    "level": "common",
+    "section": "QC.1",
+    "questionRef": "2018 CL Section C1 Q3(a)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-parenting",
+    "questionText": "Describe two lifestyle choices that an expectant mother should take to protect her unborn child?",
+    "stem": "Doctors regularly remind expectant mothers that, by taking care of their health during pregnancy, they are also taking care of their unborn child.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Question illustration",
+      "pages": [
+        11
+      ],
+      "regions": [
+        {
+          "p": 11,
+          "r": [
+            0.5524,
+            0.37827,
+            0.88068,
+            0.51758
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2018 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "exercise / eat a healthy diet / take folic acid / get enough sleep / relax / go to the doctor / don’t drink and or use drugs and or use medication and or smoke",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      12
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2018-cl-c1-q3-b",
+    "subjectId": "lca-social-education",
+    "year": 2018,
+    "level": "common",
+    "section": "QC.1",
+    "questionRef": "2018 CL Section C1 Q3(b)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-parenting",
+    "questionText": "Describe two responsibilities a parent has when caring for a three‐month‐old baby.",
+    "stem": "Doctors regularly remind expectant mothers that, by taking care of their health during pregnancy, they are also taking care of their unborn child.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Question illustration",
+      "pages": [
+        11
+      ],
+      "regions": [
+        {
+          "p": 11,
+          "r": [
+            0.5524,
+            0.37827,
+            0.88068,
+            0.51758
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2018 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "daily baths / hugs / warm clothing / talk to your baby / give them safe floor time / keep small objects out of reach / place in a car seat for travel / strap into their buggy / don’t leave unattended on a raised surface / feed with formula or breast feeding / nappy changing / get vaccinations / Accept one physical responsibility and one other for 2nd mark",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Physical responsibility",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Other responsibility",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      12
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2018-cl-c1-q4-a",
+    "subjectId": "lca-social-education",
+    "year": 2018,
+    "level": "common",
+    "section": "QC.1",
+    "questionRef": "2018 CL Section C1 Q4(a)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-addiction",
+    "questionText": "Why do you think there is a decrease in the number of young people smoking and drinking?",
+    "stem": "European report states fewer teens drinking and smoking The number of 15 and 16‐year‐olds smoking and drinking has declined in Ireland over the past 20 years according to the European School Survey Project on Alcohol and Drugs. The report also says children use the internet on average six days a week and the development of patterns of addictive use among children and adolescents needs to be closely monitored and investigated. (www.rte.ie)",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Question illustration",
+      "pages": [
+        12
+      ],
+      "regions": [
+        {
+          "p": 12,
+          "r": [
+            0.67185,
+            0.09596,
+            0.87816,
+            0.22031
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2018 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "aware of the dangers / education programmes / pictures on packets of cigarettes / cost / involvement in sports / positive role models / advertising about health/ teens are on the internet instead / it is not popular = 1 Vaping = 0",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      13
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2018-cl-c1-q4-b",
+    "subjectId": "lca-social-education",
+    "year": 2018,
+    "level": "common",
+    "section": "QC.1",
+    "questionRef": "2018 CL Section C1 Q4(b)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-addiction",
+    "questionText": "How might a parent prevent their child developing patterns of addictive internet use?",
+    "stem": "European report states fewer teens drinking and smoking The number of 15 and 16‐year‐olds smoking and drinking has declined in Ireland over the past 20 years according to the European School Survey Project on Alcohol and Drugs. The report also says children use the internet on average six days a week and the development of patterns of addictive use among children and adolescents needs to be closely monitored and investigated. (www.rte.ie)",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Question illustration",
+      "pages": [
+        12
+      ],
+      "regions": [
+        {
+          "p": 12,
+          "r": [
+            0.67185,
+            0.09596,
+            0.87816,
+            0.22031
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2018 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "encourage them to play sports / join a team / get them involved in other activities / encourage friends to call / don’t allow them to have a computer in their room / limit screen time / disconnect the internet / parents control access / netnanny / set a good example = 1",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      13
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2018-cl-c1-q5-a",
+    "subjectId": "lca-social-education",
+    "year": 2018,
+    "level": "common",
+    "section": "QC.1",
+    "questionRef": "2018 CL Section C1 Q5(a)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-sexual-health",
+    "questionText": "Why do you think there is a decrease in the numbers of teenagers giving birth in Ireland?",
+    "stem": "The number of teenage pregnancies in Ireland has fallen by 64% - but sexually transmitted infections are on the rise New statistics from the Central Statistics Office have shown that the number of teenage pregnancies in Ireland has fallen by 64% over the last 15 years. While the number of pregnancies are down, sexually transmitted infections (STIs) are on the rise among young Irish people. (www.thejournal.ie)",
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "are are having protected sex / using contraception or morning after pill / more using the abortion pill / more education about contraception or SPHE/ do not want to be tied down by a child / = 1",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      13
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2018-cl-c1-q5-b",
+    "subjectId": "lca-social-education",
+    "year": 2018,
+    "level": "common",
+    "section": "QC.1",
+    "questionRef": "2018 CL Section C1 Q5(b)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-sexual-health",
+    "questionText": "Why is there an increase in the numbers of teenagers getting sexually transmitted infections?",
+    "stem": "The number of teenage pregnancies in Ireland has fallen by 64% - but sexually transmitted infections are on the rise New statistics from the Central Statistics Office have shown that the number of teenage pregnancies in Ireland has fallen by 64% over the last 15 years. While the number of pregnancies are down, sexually transmitted infections (STIs) are on the rise among young Irish people. (www.thejournal.ie)",
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "not using condoms / more people having sex with a variety of partners / having unprotected sex / more getting drunk and having unprotected sex /are uninformed about STIs / =1",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      13
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2018-cl-c2-q1-a",
+    "subjectId": "lca-social-education",
+    "year": 2018,
+    "level": "common",
+    "section": "QC.2",
+    "questionRef": "2018 CL Section C2 Q1(a)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-volunteering",
+    "questionText": "Name one voluntary community organisation other than ‘Men’s Shed’.",
+    "stem": "The Irish Men’s Sheds Association was formed in January 2011. Today there are over 400 Men’s Sheds in Ireland. A Men’s Shed is a community based organisation where men, regardless of age, background, or ability can come together to share their practical skills and knowledge. Members might take on a project to help out in their communities. For many it is an opportunity to have a chat and a cup of tea. They can talk about things that are important to them, and can improve their own wellbeing by keeping physically, mentally and socially active. (www.menssheds.ie)",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Question illustration",
+      "pages": [
+        13
+      ],
+      "regions": [
+        {
+          "p": 13,
+          "r": [
+            0.68042,
+            0.16865,
+            0.90051,
+            0.31829
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2018 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "GAA / Tidytowns / Neighbourhood watch etc (must be voluntary)",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      14
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2018-cl-c2-q1-b",
+    "subjectId": "lca-social-education",
+    "year": 2018,
+    "level": "common",
+    "section": "QC.2",
+    "questionRef": "2018 CL Section C2 Q1(b)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-volunteering",
+    "questionText": "Describe two advantages that voluntary community organisations give to their local community.",
+    "stem": "The Irish Men’s Sheds Association was formed in January 2011. Today there are over 400 Men’s Sheds in Ireland. A Men’s Shed is a community based organisation where men, regardless of age, background, or ability can come together to share their practical skills and knowledge. Members might take on a project to help out in their communities. For many it is an opportunity to have a chat and a cup of tea. They can talk about things that are important to them, and can improve their own wellbeing by keeping physically, mentally and socially active. (www.menssheds.ie)",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Question illustration",
+      "pages": [
+        13
+      ],
+      "regions": [
+        {
+          "p": 13,
+          "r": [
+            0.68042,
+            0.16865,
+            0.90051,
+            0.31829
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2018 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "advantages at (a) must be relevant to the local community. Sense of belonging / clean up the area / brings people together / gives pride in their community / keeps people out of trouble / improves facilities in the area / improve the quality of life for others",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      14
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2018-cl-c2-q2-a",
+    "subjectId": "lca-social-education",
+    "year": 2018,
+    "level": "common",
+    "section": "QC.2",
+    "questionRef": "2018 CL Section C2 Q2(a)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-family-history",
+    "questionText": "Outline two pieces of information census records can give about your family in the past.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Question illustration",
+      "pages": [
+        13
+      ],
+      "regions": [
+        {
+          "p": 13,
+          "r": [
+            0.23689,
+            0.60451,
+            0.82323,
+            0.73159
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2018 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "age / occupation / literacy / number in family / language spoken / order of family members / religion / names / where they lived / who else lived with them / =1+1",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      14
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2018-cl-c2-q2-b",
+    "subjectId": "lca-social-education",
+    "year": 2018,
+    "level": "common",
+    "section": "QC.2",
+    "questionRef": "2018 CL Section C2 Q2(b)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-family-history",
+    "questionText": "List one other way to find out about your family in the past.",
+    "stem": "Outline two pieces of information census records can give about your family in the past.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Question illustration",
+      "pages": [
+        13
+      ],
+      "regions": [
+        {
+          "p": 13,
+          "r": [
+            0.23689,
+            0.60451,
+            0.82323,
+            0.73159
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2018 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "school records / interview older members of the community / church records / graveyard / ask a grandparent / photos / old letters / newspapers / = 1",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      14
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2018-cl-c2-q3-a",
+    "subjectId": "lca-social-education",
+    "year": 2018,
+    "level": "common",
+    "section": "QC.2",
+    "questionRef": "2018 CL Section C2 Q3(a)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-development",
+    "questionText": "Describe one advantage and one disadvantage of a new factory in your area.",
+    "stem": "The Daily News Canning factory planning permission rejected but appeal still possible The Ballymaher Community First group will host an information evening to plan their opposition to a proposed canning factory in the area. Glenheaven Canning Limited have submitted plans for a factory on the outskirts of the town near the local primary school. The application has been rejected by the county council but locals now fear that this decision will be appealed to An Bord Pleanála.",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "jobs / money to spend in the local community / sponsor for local activities / new people moving into the community / attract other businesses / improve community spirit / increase numbers to the school = 1 pollution / increased traffic / damage the scenery / make a quiet area very busy / increased noise in the area / increase property prices = 1",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Advantage",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Disadvantage",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      15
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2018-cl-c2-q3-b",
+    "subjectId": "lca-social-education",
+    "year": 2018,
+    "level": "common",
+    "section": "QC.2",
+    "questionRef": "2018 CL Section C2 Q3(b)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-development",
+    "questionText": "Describe one action that you could take to protest against a development in your local community.",
+    "stem": "The Daily News Canning factory planning permission rejected but appeal still possible The Ballymaher Community First group will host an information evening to plan their opposition to a proposed canning factory in the area. Glenheaven Canning Limited have submitted plans for a factory on the outskirts of the town near the local primary school. The application has been rejected by the county council but locals now fear that this decision will be appealed to An Bord Pleanála.",
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "meet with politicians / write to government officials / hold a protest march / sign a petition / write letters to papers / go on the radio / put up posters / action should be appropriate and positive",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      15
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2018-cl-c2-q4-a",
+    "subjectId": "lca-social-education",
+    "year": 2018,
+    "level": "common",
+    "section": "QC.2",
+    "questionRef": "2018 CL Section C2 Q4(a)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-recycling",
+    "questionText": "Do you agree or disagree with this proposal? (tick ✓ your choice) Agree Disagree Explain:",
+    "stem": "There are proposals to impose fines for people who regularly put the wrong rubbish into green recycling bins.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Question illustration",
+      "pages": [
+        14
+      ],
+      "regions": [
+        {
+          "p": 14,
+          "r": [
+            0.73637,
+            0.54976,
+            0.82877,
+            0.61366
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2018 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "answer should reflect choice ticked it should not damage the environment agree because they should not do it = 0 it contaminates the waste / to promote recycling = 1 because people might make a mistake = 1",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      15
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2018-cl-c2-q4-b",
+    "subjectId": "lca-social-education",
+    "year": 2018,
+    "level": "common",
+    "section": "QC.2",
+    "questionRef": "2018 CL Section C2 Q4(b)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-recycling",
+    "questionText": "Explain what your community can do to protect their environment.",
+    "stem": "There are proposals to impose fines for people who regularly put the wrong rubbish into green recycling bins.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Question illustration",
+      "pages": [
+        14
+      ],
+      "regions": [
+        {
+          "p": 14,
+          "r": [
+            0.73637,
+            0.54976,
+            0.82877,
+            0.61366
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2018 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "have recycling bins in the town / get the county council to provide gloves for a local clean up / organise a local clean up/ prevent large trucks etc driving through your area / plant trees / have a community garden = 1 must have impact in local community",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      15
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2018-cl-c2-q5-a",
+    "subjectId": "lca-social-education",
+    "year": 2018,
+    "level": "common",
+    "section": "QC.2",
+    "questionRef": "2018 CL Section C2 Q5(a)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-local-authorities",
+    "questionText": "When building a house, a person must apply for planning permission. Outline two reasons why this is important.",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "not be an eyesore / must blend in with the surroundings / must be safe / should not damage the environment / does not block light or neighbours view / it is the law",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      16
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2018-cl-c2-q5-b",
+    "subjectId": "lca-social-education",
+    "year": 2018,
+    "level": "common",
+    "section": "QC.2",
+    "questionRef": "2018 CL Section C2 Q5(b)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-local-authorities",
+    "questionText": "List two services provided by the local authority (county council / city council) in your area.",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "street cleaning / public parking / library / car tax / housing / planning / road development incentives and controls / environmental protection including rivers, lakes, air and noise / recreation facilities and amenities / parks / play grounds / swimming pools / lifeguards / maintain burial grounds / fire brigade service etc",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      16
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2018-cl-c3-q1-a",
+    "subjectId": "lca-social-education",
+    "year": 2018,
+    "level": "common",
+    "section": "QC.3",
+    "questionRef": "2018 CL Section C3 Q1(a)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-contemporary-issues",
+    "questionText": "Name one human right affected by this contemporary iIssue.",
+    "stem": "Name a contemporary issue you have researched.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Question illustration",
+      "pages": [
+        16
+      ],
+      "regions": [
+        {
+          "p": 16,
+          "r": [
+            0.11592,
+            0.12352,
+            0.91227,
+            0.24228
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2018 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "answers at (a) (b) and (c) must be relevant to issue named. CI does not have to be from the box",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      17
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2018-cl-c3-q1-b",
+    "subjectId": "lca-social-education",
+    "year": 2018,
+    "level": "common",
+    "section": "QC.3",
+    "questionRef": "2018 CL Section C3 Q1(b)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-contemporary-issues",
+    "questionText": "Name one voluntary organisation who positively affect the issue named.",
+    "stem": "Name a contemporary issue you have researched.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Question illustration",
+      "pages": [
+        16
+      ],
+      "regions": [
+        {
+          "p": 16,
+          "r": [
+            0.11592,
+            0.12352,
+            0.91227,
+            0.24228
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2018 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "answers at (a) (b) and (c) must be relevant to issue named. CI does not have to be from the box",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      17
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2018-cl-c3-q1-c",
+    "subjectId": "lca-social-education",
+    "year": 2018,
+    "level": "common",
+    "section": "QC.3",
+    "questionRef": "2018 CL Section C3 Q1(c)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-contemporary-issues",
+    "questionText": "Describe one way you positively affected the issue named.",
+    "stem": "Name a contemporary issue you have researched.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Question illustration",
+      "pages": [
+        16
+      ],
+      "regions": [
+        {
+          "p": 16,
+          "r": [
+            0.11592,
+            0.12352,
+            0.91227,
+            0.24228
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2018 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "answers at (a) (b) and (c) must be relevant to issue named. CI does not have to be from the box",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      17
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2018-cl-c3-q2-a",
+    "subjectId": "lca-social-education",
+    "year": 2018,
+    "level": "common",
+    "section": "QC.3",
+    "questionRef": "2018 CL Section C3 Q2(a)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-democracy",
+    "questionText": "Explain the term democracy.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Question illustration",
+      "pages": [
+        16
+      ],
+      "regions": [
+        {
+          "p": 16,
+          "r": [
+            0.126,
+            0.57007,
+            0.90555,
+            0.78029
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2018 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "government voted for by the people",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      17
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2018-cl-c3-q2-b",
+    "subjectId": "lca-social-education",
+    "year": 2018,
+    "level": "common",
+    "section": "QC.3",
+    "questionRef": "2018 CL Section C3 Q2(b)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-democracy",
+    "questionText": "Select two of the following terms and explain each.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Question illustration",
+      "pages": [
+        17
+      ],
+      "regions": [
+        {
+          "p": 17,
+          "r": [
+            0.12432,
+            0.10095,
+            0.91227,
+            0.30523
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2018 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Term and explanation must match",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Term and explanation 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Term and explanation 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      18
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2018-cl-c3-q3-a",
+    "subjectId": "lca-social-education",
+    "year": 2018,
+    "level": "common",
+    "section": "QC.3",
+    "questionRef": "2018 CL Section C3 Q3(a)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-taxation",
+    "questionText": "Name two different forms of tax collected by the government.",
+    "stem": "In order for the government to provide services they must collect taxes.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Question illustration",
+      "pages": [
+        17
+      ],
+      "regions": [
+        {
+          "p": 17,
+          "r": [
+            0.34609,
+            0.55701,
+            0.65018,
+            0.68884
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2018 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "cigarettes / alcohol / clothing / car or motor or road tax / sugar / VAT / pension levy / USC / PAYE / VRT / betting tax / property or household tax / emergency tax = 1+1 Water tax = 0",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      18
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2018-cl-c3-q3-b",
+    "subjectId": "lca-social-education",
+    "year": 2018,
+    "level": "common",
+    "section": "QC.3",
+    "questionRef": "2018 CL Section C3 Q3(b)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-taxation",
+    "questionText": "List two ways the government spends the money collected in taxes.",
+    "stem": "In order for the government to provide services they must collect taxes.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Question illustration",
+      "pages": [
+        17
+      ],
+      "regions": [
+        {
+          "p": 17,
+          "r": [
+            0.34609,
+            0.55701,
+            0.65018,
+            0.68884
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2018 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "education / health / social welfare / housing / sporting facilities Accept examples",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      18
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2018-cl-c3-q4-a",
+    "subjectId": "lca-social-education",
+    "year": 2018,
+    "level": "common",
+    "section": "QC.3",
+    "questionRef": "2018 CL Section C3 Q4(a)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-presidency",
+    "questionText": "Name the current President of Ireland.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Question illustration",
+      "pages": [
+        18
+      ],
+      "regions": [
+        {
+          "p": 18,
+          "r": [
+            0.42488,
+            0.1,
+            0.57491,
+            0.23931
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2018 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Michael D Higgins",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ],
+        "contextNote": "The question refers to the President in 2018."
+      }
+    ],
+    "schemePages": [
+      19
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2018-cl-c3-q4-b",
+    "subjectId": "lca-social-education",
+    "year": 2018,
+    "level": "common",
+    "section": "QC.3",
+    "questionRef": "2018 CL Section C3 Q4(b)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-presidency",
+    "questionText": "Describe one duty performed by the President of Ireland.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Question illustration",
+      "pages": [
+        18
+      ],
+      "regions": [
+        {
+          "p": 18,
+          "r": [
+            0.42488,
+            0.1,
+            0.57491,
+            0.23931
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2018 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "meeting foreign dignitaries / signing acts into law/ signing to set up and dissolve government / being present at national and international sporting events / representing Ireland abroad",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      19
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2018-cl-c3-q5-a",
+    "subjectId": "lca-social-education",
+    "year": 2018,
+    "level": "common",
+    "section": "QC.3",
+    "questionRef": "2018 CL Section C3 Q5(a)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-jury-duty",
+    "questionText": "Why is it important for the citizens of a country to do jury duty?",
+    "stem": "In Ireland a person who is eighteen years or older and on the Register of Electors may be called to serve on a jury in a court of law.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Question illustration",
+      "pages": [
+        18
+      ],
+      "regions": [
+        {
+          "p": 18,
+          "r": [
+            0.12096,
+            0.44181,
+            0.91899,
+            0.57601
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2018 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "people should be judged by their peers / ordinary people need to understand how the law works in Ireland / ordinary people can make fair decisions / the decision is fairer It is the law =1 Two points or one point developed for 2 marks.",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ]
+      }
+    ],
+    "schemePages": [
+      19
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2018-cl-c3-q5-b",
+    "subjectId": "lca-social-education",
+    "year": 2018,
+    "level": "common",
+    "section": "QC.3",
+    "questionRef": "2018 CL Section C3 Q5(b)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-jury-duty",
+    "questionText": "List one reason why a person might be exempt / excused from doing jury duty.",
+    "stem": "In Ireland a person who is eighteen years or older and on the Register of Electors may be called to serve on a jury in a court of law.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Question illustration",
+      "pages": [
+        18
+      ],
+      "regions": [
+        {
+          "p": 18,
+          "r": [
+            0.12096,
+            0.44181,
+            0.91899,
+            0.57601
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2018 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "they know the person being tried / they are biased against the person / they know the victim / they are ill / out of the country / on maternity leave / convicted of a serious crime / have spent 5 years or more in prison / not a citizen / over 65 / member of the Oireachtas / have a letter from their employer saying they cannot be done without",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      19
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2018-cl-c4-q1-a",
+    "subjectId": "lca-social-education",
+    "year": 2018,
+    "level": "common",
+    "section": "QC.4",
+    "questionRef": "2018 CL Section C4 Q1(a)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-tenancy",
+    "questionText": "Describe two situations where a landlord can legally evict a tenant.",
+    "stem": "Theresa and her daughter Kate have been living in a rented house for the past three years. Two weeks ago, she received an eviction notice. The landlord stated that she needed the property for a family member. Theresa said that she had been warned that the landlord could be evicting her under false pretences to increase the rent. She is packing up to move to a new property which is located fifteen kilometres from her daughter’s school. In order to secure this new property, she had to pay two months rent as a deposit. She is now afraid that her landlord will not return her deposit when they leave.",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "non payment of rent / breaching the lease agreement (accept examples) / landlord wants to sell the property / landlord needs it for own use",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      20
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2018-cl-c4-q1-b",
+    "subjectId": "lca-social-education",
+    "year": 2018,
+    "level": "common",
+    "section": "QC.4",
+    "questionRef": "2018 CL Section C4 Q1(b)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-tenancy",
+    "questionText": "Name an organisation that provides information or advice to tenants who believe they are being treated unfairly by their landlord.",
+    "stem": "Theresa and her daughter Kate have been living in a rented house for the past three years. Two weeks ago, she received an eviction notice. The landlord stated that she needed the property for a family member. Theresa said that she had been warned that the landlord could be evicting her under false pretences to increase the rent. She is packing up to move to a new property which is located fifteen kilometres from her daughter’s school. In order to secure this new property, she had to pay two months rent as a deposit. She is now afraid that her landlord will not return her deposit when they leave.",
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "PRTB / Threshold / Citizens Information / Local authority /",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      20
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2018-cl-c4-q1-c",
+    "subjectId": "lca-social-education",
+    "year": 2018,
+    "level": "common",
+    "section": "QC.4",
+    "questionRef": "2018 CL Section C4 Q1(c)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-tenancy",
+    "questionText": "When is it legal for a landlord to refuse to return a tenant’s deposit?",
+    "stem": "Theresa and her daughter Kate have been living in a rented house for the past three years. Two weeks ago, she received an eviction notice. The landlord stated that she needed the property for a family member. Theresa said that she had been warned that the landlord could be evicting her under false pretences to increase the rent. She is packing up to move to a new property which is located fifteen kilometres from her daughter’s school. In order to secure this new property, she had to pay two months rent as a deposit. She is now afraid that her landlord will not return her deposit when they leave.",
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "if the property has been damaged beyond normal wear and tear / rent arrears / outstanding utility bills / insufficient notice to leave",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      20
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2018-cl-c4-q2",
+    "subjectId": "lca-social-education",
+    "year": 2018,
+    "level": "common",
+    "section": "QC.4",
+    "questionRef": "2018 CL Section C4 Q2",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-insurance",
+    "questionText": "List two factors which affect the cost of car insurance.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Question illustration",
+      "pages": [
+        19
+      ],
+      "regions": [
+        {
+          "p": 19,
+          "r": [
+            0.15792,
+            0.62945,
+            0.85011,
+            0.76485
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2018 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "age / penalty points / driving experience / if you have had an accident in the past / no claims bonus / engine capacity / age of the car / cost of the car / modifications to the car / convictions",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      20
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2018-cl-c4-q3-a",
+    "subjectId": "lca-social-education",
+    "year": 2018,
+    "level": "common",
+    "section": "QC.4",
+    "questionRef": "2018 CL Section C4 Q3(a)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-mortgage",
+    "questionText": "When purchasing a property a person needs to get a loan from a bank or building society. What is this loan called?",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Question illustration",
+      "pages": [
+        20
+      ],
+      "regions": [
+        {
+          "p": 20,
+          "r": [
+            0.26881,
+            0.07245,
+            0.68546,
+            0.1924
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2018 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "mortgage",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      21
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2018-cl-c4-q3-b",
+    "subjectId": "lca-social-education",
+    "year": 2018,
+    "level": "common",
+    "section": "QC.4",
+    "questionRef": "2018 CL Section C4 Q3(b)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-mortgage",
+    "questionText": "Other than the deposit list one cost involved in purchasing a house or apartment.",
+    "stem": "From the 1st of January 2017, banks must limit the amount of money they can lend to first time buyers and this must not be greater than 90% of the cost of the property. This means that if a property costs €200,000 to buy, a person will need to have a deposit of €20,000 before they can get a loan to buy the house or apartment.",
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "solicitor fees / auctioneer’s fees / stamp duty / surveyors fees / engineers fees",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      21
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2018-cl-c4-q3-c",
+    "subjectId": "lca-social-education",
+    "year": 2018,
+    "level": "common",
+    "section": "QC.4",
+    "questionRef": "2018 CL Section C4 Q3(c)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-mortgage",
+    "questionText": "Why are banks limited to lending a maximum of 90% of the cost of the property to first time buyers?",
+    "stem": "From the 1st of January 2017, banks must limit the amount of money they can lend to first time buyers and this must not be greater than 90% of the cost of the property. This means that if a property costs €200,000 to buy, a person will need to have a deposit of €20,000 before they can get a loan to buy the house or apartment.",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "to show that people can afford to pay it back / that people show they can save / in case property prices go down / to prevent the bank lending more money than people can pay back.= 2",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Point 1",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Point 2",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      21
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2018-cl-c4-q4",
+    "subjectId": "lca-social-education",
+    "year": 2018,
+    "level": "common",
+    "section": "QC.4",
+    "questionRef": "2018 CL Section C4 Q4",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-payment",
+    "questionText": "Select one way Darren could pay for the computer. (Tick ✓ your choice) Credit card Credit Union loan Hire purchase State one advantage and one disadvantage of purchasing goods using this method.",
+    "stem": "Darren needs a new computer.",
+    "kind": "question",
+    "totalMarks": 2,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "method and advantage and disadvantage must match",
+        "marks": 2,
+        "permittedMarks": [
+          0,
+          1,
+          2
+        ],
+        "parts": [
+          {
+            "id": "part-1",
+            "verbatim": "Advantage",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          },
+          {
+            "id": "part-2",
+            "verbatim": "Disadvantage",
+            "marks": 1,
+            "permittedMarks": [
+              0,
+              1
+            ]
+          }
+        ]
+      }
+    ],
+    "schemePages": [
+      21
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2018-cl-c4-q5-a",
+    "subjectId": "lca-social-education",
+    "year": 2018,
+    "level": "common",
+    "section": "QC.4",
+    "questionRef": "2018 CL Section C4 Q5(a)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-rental-scams",
+    "questionText": "How could a person protect themselves from this type of scam?",
+    "stem": "Rental scams on the rise In a desperate effort to find accommodation potential tenants become victims of rental scams. One of the most common scams is the “meet and greet” scam. A tenant who is leaving an apartment might decide to show the property pretending to be the landlord. Potential tenants view the property, pay a deposit and at least one month’s rent in advance. When they turn up to move in they find the keys don’t work. The person who showed the property is long gone with their money and cannot be contacted.",
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "don’t pay deposit in cash / check out who the landlord is / ask for references from the landlord / use a reputable agency / go to an auctioneer / do not hand over cash = 1",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      22
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2018-cl-c4-q5-b",
+    "subjectId": "lca-social-education",
+    "year": 2018,
+    "level": "common",
+    "section": "QC.4",
+    "questionRef": "2018 CL Section C4 Q5(b)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-rental-scams",
+    "questionText": "Why should tenants always inspect a property before renting?",
+    "stem": "Rental scams on the rise In a desperate effort to find accommodation potential tenants become victims of rental scams. One of the most common scams is the “meet and greet” scam. A tenant who is leaving an apartment might decide to show the property pretending to be the landlord. Potential tenants view the property, pay a deposit and at least one month’s rent in advance. When they turn up to move in they find the keys don’t work. The person who showed the property is long gone with their money and cannot be contacted.",
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "so they know what it is like/ they can see what is broken etc / so they know what they will be renting / can assess the cost involved in heating etc. / to document or photograph any damage / to check facilities / check for damp / check if the electrics are working",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      22
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
+  },
+  {
+    "id": "lca-social-education-2018-cl-c4-q5-c",
+    "subjectId": "lca-social-education",
+    "year": 2018,
+    "level": "common",
+    "section": "QC.4",
+    "questionRef": "2018 CL Section C4 Q5(c)",
+    "topicId": "lca-social-education-2-0",
+    "conceptId": "lca-social-education-rental-scams",
+    "questionText": "Explain one of the following terms.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "Image",
+      "title": "Question illustration",
+      "pages": [
+        21
+      ],
+      "regions": [
+        {
+          "p": 21,
+          "r": [
+            0.15792,
+            0.49169,
+            0.88875,
+            0.61164
+          ]
+        }
+      ],
+      "displayInline": true,
+      "attribution": "As printed in the SEC Leaving Certificate Applied Social Education 2018 Common Level paper — © State Examinations Commission.",
+      "presentationNote": "The original image from the question paper."
+    },
+    "kind": "question",
+    "totalMarks": 1,
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "rows": [
+      {
+        "id": "answer",
+        "kind": "criterion",
+        "verbatim": "Lease: legal agreement between tenant and landlord / conditions for renting Rent book: book which keeps a record of the rent payments / has rental details / has contact details / acts as a lease Inventory of contents: list of items in the house /",
+        "marks": 1,
+        "permittedMarks": [
+          0,
+          1
+        ]
+      }
+    ],
+    "schemePages": [
+      22
+    ],
+    "qa": {
+      "gates": [
+        "paper-text-lift",
+        "scheme-text-lift",
+        "printed-tariff"
+      ],
+      "humanReviewedBy": "agent-verified",
+      "humanReviewedAt": "2027-01-02"
+    }
   }
 ]
