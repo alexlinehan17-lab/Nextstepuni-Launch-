@@ -1,0 +1,211 @@
+{
+  "year": 2021,
+  "fileid": "LB815CLP000EV.pdf",
+  "paperSha256": "5a6abfe293fa9b39c951f986f11da095ddfd812918505a7df72be840c89d212d",
+  "schemeSha256": "3728d0db51d603241c7d601c69e4a9738512453eabac5f1e5359ed3a4273faec",
+  "directionsPage": 1,
+  "attempt": "Section A is a 35-mark aural test. For the written 65 marks answer ten of the 15 questions in Section B, then C1 and two of C2, C3 and C4. Practice includes all 90 available written marks.",
+  "choiceReview": {
+    "11a": "Disease or infirmity is part of the quoted definition. Describe one choice and explain its importance.",
+    "14a": "Select a single listed nutrient. Give its source in (a) and explain its importance in (b).",
+    "14b": "Select a single listed nutrient. Give its source in (a) and explain its importance in (b).",
+    "15a": "Thinking or feeling is in the introduction. Give an example in (a) and the reason in (b).",
+    "15b": "Thinking or feeling is in the introduction. Give an example in (a) and the reason in (b).",
+    "21a": "Give two ways apart from a clean-up.",
+    "22b": "Name an environmental service and one different service.",
+    "23b": "Give one source besides a census.",
+    "25a": "Select one activity and classify that activity in one of the three sectors.",
+    "35b": "Classify the example of discrimination under one heading.",
+    "42b": "Pick one listed insurance type and explain its importance.",
+    "43b": "Name two expenses absent from the printed budget.",
+    "45": "Select and justify one of the printed recommendations.",
+    "B1": "Select one of the three printed options for two marks.",
+    "B2": "Select one of the three printed options for two marks.",
+    "B3": "Select one of the three printed options for two marks.",
+    "B4": "Select one of the three printed options for two marks.",
+    "B5": "Select one of the three printed options for two marks.",
+    "B6": "Select one of the three printed options for two marks.",
+    "B7": "Select one of the three printed options for two marks.",
+    "B8": "Select one of the three printed options for two marks.",
+    "B9": "Select one of the three printed options for two marks.",
+    "B10": "Select one of the three printed options for two marks.",
+    "B11": "Select one of the three printed options for two marks.",
+    "B12": "Select one of the three printed options for two marks.",
+    "B13": "Select one of the three printed options for two marks.",
+    "B14": "Select one of the three printed options for two marks.",
+    "B15": "Select one of the three printed options for two marks."
+  },
+  "multipleChoicePages": [
+    6,
+    6,
+    6,
+    7,
+    7,
+    7,
+    7,
+    8,
+    8,
+    8,
+    8,
+    9,
+    9,
+    9,
+    9
+  ],
+  "writtenQuestions": [
+    [
+      [
+        10,
+        [
+          2,
+          1
+        ]
+      ],
+      [
+        10,
+        [
+          1,
+          1
+        ]
+      ],
+      [
+        11,
+        [
+          1,
+          2
+        ]
+      ],
+      [
+        11,
+        [
+          1,
+          1
+        ]
+      ],
+      [
+        12,
+        [
+          2,
+          1,
+          2
+        ]
+      ]
+    ],
+    [
+      [
+        13,
+        [
+          2,
+          2
+        ]
+      ],
+      [
+        13,
+        [
+          1,
+          1
+        ]
+      ],
+      [
+        14,
+        [
+          2,
+          2
+        ]
+      ],
+      [
+        14,
+        [
+          1,
+          1
+        ]
+      ],
+      [
+        15,
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    ],
+    [
+      [
+        16,
+        [
+          2,
+          1,
+          1
+        ]
+      ],
+      [
+        16,
+        [
+          1,
+          1
+        ]
+      ],
+      [
+        17,
+        [
+          2,
+          1
+        ]
+      ],
+      [
+        17,
+        [
+          1,
+          1
+        ]
+      ],
+      [
+        18,
+        [
+          1,
+          1,
+          2
+        ]
+      ]
+    ],
+    [
+      [
+        19,
+        [
+          2
+        ]
+      ],
+      [
+        19,
+        [
+          1,
+          1
+        ]
+      ],
+      [
+        20,
+        [
+          2,
+          2
+        ]
+      ],
+      [
+        21,
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      [
+        21,
+        [
+          1
+        ]
+      ]
+    ]
+  ],
+  "writtenPageTurns": {
+    "C3.2.b": 17
+  }
+}
