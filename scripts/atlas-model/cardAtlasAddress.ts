@@ -133,6 +133,14 @@ export function atlasAddress(c: SecCard, atlas: string, ctx: ReturnType<typeof a
   const fid = pdf(c.paperFileid);
   const ref = c.questionRef;
   switch (c.subjectId) {
+    case 'lca-social-education': {
+      // The original paper links reserve 1–10 for listening and 11–15
+      // for the last five short questions. Long questions have five tasks.
+      const m = /Section (B|C[1-4]) Q(\d+)/.exec(ref);
+      if (!m) return { fail: 'unreadable-ref', cls: 'test' };
+      const short = +m[2] <= 10 ? 'B.' + m[2] : m[2];
+      return { fileid: fid, cands: [m[1] === 'B' ? short : 'C.' + m[1][1]], cls: 'test' };
+    }
     case 'history': {
       const a = historyAtlasQuestion(c);
       return a ? { atlas: a.subjectId, fileid: a.fileid, cands: [a.n], cls: 'test' } : { fail: 'unreadable-ref', cls: 'test' };

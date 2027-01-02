@@ -1,6 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { builtDecks, deckSize, HAND_BUILT, isShownDeck, loadAuthoredCards, loadCards } from '../components/MarkBank/deck';
+import { askRecord, isCurrentCard, loadAtlasModel } from '../components/PaperTrail/atlasModel';
 import { CARDS as biologyHigher } from '../components/MarkBank/cards/biology/higher';
 import { isJuniorDeck } from '../utils/markBankSubjectFamily.mjs';
 
@@ -18,6 +19,7 @@ describe('Mark Bank advertised card totals', () => {
         ['lca-agriculture-horticulture', 'common'],
         ['lca-office-admin-and-customer', 'common'],
         ['lca-hotel-catering-and-tourism', 'common'],
+        ['lca-social-education', 'common'],
       ]));
     for (const { subjectId, level } of decks) {
       const cards = await loadCards(subjectId, level);
@@ -58,6 +60,56 @@ describe('Mark Bank advertised card totals', () => {
     const card = cards.find(c => c.id === `${id}-${part}`);
     expect(card?.sourceMaterial?.pages).toEqual([page]);
     expect(card?.figure).toMatchObject({ solution: true, candId: `${id}-${part}-s${keyPage}` });
+  });
+
+  it('covers the written Social Education options without confusing them with the aural test', async () => {
+    const id = 'lca-social-education';
+    await loadAtlasModel(id);
+    const years = [2023, 2024, 2025, 2026];
+    const cards = await loadCards(id, 'common');
+    expect(isShownDeck(id)).toBe(true);
+    expect([...new Set(cards.map(card => card.year))].sort()).toEqual(years);
+    for (const year of years) {
+      const review = JSON.parse(readFileSync(`scripts/markbank/lca/${id}/${year}.json`, 'utf8')) as {
+        multipleChoicePages: number[];
+        writtenQuestions: [number, number[]][][];
+      };
+      const sitting = cards.filter(card => card.year === year);
+      const byRef = new Map(sitting.map(card => [card.questionRef, card]));
+      const find = (ref: string) => byRef.get(`${year} CL Section ${ref}`);
+      expect(sitting.reduce((sum, card) => sum + card.totalMarks, 0)).toBe(90);
+      expect(review.multipleChoicePages).toHaveLength(15);
+      for (let q = 1; q <= 15; q++) {
+        const card = find(`B Q${q}`);
+        expect(card?.totalMarks).toBe(2);
+        expect(card?.topicId).toBe(`${id}-1-0`);
+        // Paper links 1–10 point to Section A, so the first ten need a prefix.
+        expect(card?.section).toBe(q <= 10 ? `QB.${q}` : `Q${q}`);
+        expect(card?.sourceMaterial?.displayInline).toBe(true);
+      }
+      let count = 15;
+      expect(review.writtenQuestions).toHaveLength(4);
+      review.writtenQuestions.forEach((tasks, index) => {
+        expect(tasks).toHaveLength(5);
+        let marks = 0;
+        tasks.forEach(([, tariffs], task) => {
+          tariffs.forEach((mark, letter) => {
+            const suffix = tariffs.length === 1 ? '' : `(${String.fromCharCode(97 + letter)})`;
+            const ref = `C${index + 1} Q${task + 1}${suffix}`;
+            const card = find(ref);
+            expect(card?.section, ref).toBe(`QC.${index + 1}`);
+            expect(card?.totalMarks, ref).toBe(mark);
+            expect(card?.topicId, ref).toBe(`${id}-2-0`);
+            expect(askRecord(card!.id)?.topics, ref).toHaveLength(1);
+            expect(isCurrentCard(card!), ref).toBe(index !== 0);
+            marks += mark;
+            count++;
+          });
+        });
+        expect(marks).toBe(15);
+      });
+      expect(sitting).toHaveLength(count);
+    }
   });
 
   it.each([

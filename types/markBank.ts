@@ -565,6 +565,10 @@ export interface SecCardBase extends CardBase {
   // Junior Cycle Business Studies prints eighteen QUESTIONS (2026: Section A
   // Questions 1-15, Section B 16-18) and files each under its question.
   | 'Q9' | 'Q10' | 'Q11' | 'Q12' | 'Q13' | 'Q14' | 'Q15' | 'Q16' | 'Q17' | 'Q18'
+  // LCA Social Education restarts numbering after the aural test. Keep the
+  // existing paper anchors for overlapping B1–10 and the four C questions.
+  // B11–15 already have unambiguous Q11–15 anchors above.
+  | `QB.${1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10}` | `QC.${1 | 2 | 3 | 4}`
   // Lithuanian, Latvian and Czech print no lettered section a card could be
   // filed under either: "Dalis A" and "Dalis B" divide reading from writing
   // and nothing else, while the unit a student navigates by is the TASK —

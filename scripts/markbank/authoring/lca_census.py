@@ -11,9 +11,11 @@ ARCHIVE = Path(os.environ.get('PAPER_TRAIL_CORPUS', ROOT / 'paper-trail-corpus')
 
 AGRICULTURE = 'lca-agriculture-horticulture'
 HOTEL = 'lca-hotel-catering-and-tourism'
+SOCIAL = 'lca-social-education'
 OFFICE = 'lca-office-admin-and-customer'
 ROMANS = ('i', 'ii', 'iii', 'iv', 'v', 'vi', 'vii', 'viii', 'ix', 'x', 'xi', 'xii')
 BOOKLETS = {
+    SOCIAL: ('LB815CLP000EV.pdf', 19),
     HOTEL: ('LB833CLP000EV.pdf', 8),
     OFFICE: ('LB847CLP000EV.pdf', 8),
     AGRICULTURE: ('LB832CLP000EV.pdf', 7),
@@ -43,10 +45,38 @@ def reviewed_sittings(subject):
         yield record
 
 
+def social_written(review):
+    # A is a 35-mark listening test. In B, answer ten questions out of
+    # fifteen. In C, answer C1 and two more. Price all the written options.
+    year = review['year']
+    multiple, long = review['multipleChoicePages'], review['writtenQuestions']
+    if len(multiple) + len(long) != BOOKLETS[SOCIAL][1] or len(long) != 4:
+        raise ValueError(f'{year} expected B1–15 and C1–4')
+    leaves = [{'key': ['B', q, None, None], 'page': page, 'marks': 2}
+              for q, page in enumerate(multiple, 1)]
+    for section, questions in enumerate(long, 1):
+        if len(questions) != 5 or sum(sum(marks) for _, marks in questions) != 15:
+            raise ValueError(f'{year} C{section} needs five tasks worth 15 marks in total')
+        for q, (page, marks) in enumerate(questions, 1):
+            if not 1 <= len(marks) <= 26 or any(type(m) is not int or m <= 0 for m in marks):
+                raise ValueError(f'{year} C{section} Q{q} invalid tariffs')
+            for index, value in enumerate(marks):
+                letter = chr(97 + index) if len(marks) > 1 else None
+                leaves.append({'key': [f'C{section}', q, letter, None], 'page': page, 'marks': value})
+    if any(type(leaf['page']) is not int or leaf['page'] < 1 for leaf in leaves):
+        raise ValueError(f'{year} invalid page in written section')
+    return {'year': year, 'level': 'cl', 'paper': None, 'fileid': review['fileid'],
+            'leaves': leaves, 'leafCount': len(leaves), 'marksSum': 65, 'marksQuestions': 13,
+            'availableMarks': sum(leaf['marks'] for leaf in leaves), 'flags': []}
+
+
 def census_applied(subject):
     _, n = BOOKLETS[subject]
     papers = []
     for review in reviewed_sittings(subject):
+        if subject == SOCIAL:
+            papers.append(social_written(review))
+            continue
         # A practice deck includes all the choices. In Agriculture students
         # answer 12 of Q1's 18 parts and four of Q2–7. Other booklets ask
         # for four whole questions. Hotel carries 200 marks, the rest 240.
@@ -104,4 +134,4 @@ def census_applied(subject):
                        'availableMarks': sum(map(sum, marks)), 'flags': []})
     if not papers:
         raise ValueError(f'No reviewed LCA papers for {subject}')
-    return {'subject': subject, 'mode': 'merged', 'papers': papers}
+    return {'subject': subject, 'mode': 'sections' if subject == SOCIAL else 'merged', 'papers': papers}
